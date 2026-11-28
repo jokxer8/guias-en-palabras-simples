@@ -12,8 +12,9 @@ Cada capítulo reúne temas cortos. Cada tema responde **¿Por qué?**, **¿Para
 | [02 · Tu primer issue](02-primer-issue.md) | Registrar una tarea y reconocer cuándo cerrarla. | Disponible |
 | [03 · Tu primer commit](03-primer-commit.md) | Crear un archivo, guardar el cambio y comprobarlo en el historial. | Disponible |
 | [04 · Ramas y pull requests](04-ramas-y-pull-requests.md) | Revisar un cambio y confirmar el cierre del issue al fusionarlo. | Disponible |
-| Projects | Organizar tareas en un tablero sin copiarlas. | Próximamente |
-| Releases y Packages | Distinguir una versión anunciada de un paquete que puedes instalar. | Próximamente |
+| [05 · GitHub Projects](05-github-projects.md) | Organizar tareas en un tablero sin copiarlas. | Disponible |
+| [06 · Tu primera Release](06-tu-primera-release.md) | Publicar una versión de práctica y verificar sus archivos desde la etiqueta. | Disponible |
+| Packages | Entender cuándo conviene distribuir algo que otra persona pueda instalar. | Próximamente |
 
 **Para empezar:** una cuenta de GitHub y un navegador. Usaremos `mi-primer-proyecto` con contenido de ejemplo. Si apenas estás practicando, déjalo **privado**.
 

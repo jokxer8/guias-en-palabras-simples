@@ -12,6 +12,8 @@ Guías visuales en español para aprender tecnología haciendo. **Una guía, una
 - **[02 · Crea tu primer issue](github/02-primer-issue.md)**: registra una mejora concreta para ese mismo proyecto.
 - **[03 · Tu primer commit](github/03-primer-commit.md)**: crea un archivo, guarda el cambio y encuéntralo en el historial.
 - **[04 · Ramas y pull requests](github/04-ramas-y-pull-requests.md)**: revisa un cambio, incorpóralo y comprueba el cierre de la tarea.
+- **[05 · GitHub Projects](github/05-github-projects.md)**: organiza un issue en un tablero y comprueba su cierre.
+- **[06 · Tu primera Release](github/06-tu-primera-release.md)**: identifica una versión y cuenta qué incluye.
 
 ![Ruta de práctica: crea el repositorio, registra una tarea y comprueba el resultado cuando esté hecho.](assets/ruta-de-practica.svg)
 

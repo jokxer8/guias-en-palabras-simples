@@ -1,6 +1,6 @@
 # 04 · Propón y revisa un cambio con ramas y pull requests
 
-[← Índice](README.md) · [Anterior: tu primer commit](03-primer-commit.md)
+[← Índice](README.md) · [Anterior: tu primer commit](03-primer-commit.md) · [Siguiente: GitHub Projects →](05-github-projects.md)
 
 **Meta:** completar «Agregar un ejemplo al README» sin editar primero la versión principal. **Tiempo estimado:** 10–15 minutos. Usa tu repositorio privado `mi-primer-proyecto`, el issue abierto de la guía 02 y `ejemplo.md` de la guía 03.
 

@@ -1,0 +1,51 @@
+# 06 · Publica tu primera Release en GitHub
+
+[← Índice](README.md) · [Anterior: GitHub Projects](05-github-projects.md)
+
+**Meta:** guardar una versión de tu lista de estudio como `v0.1.0` y comprobar qué contiene. **Tiempo estimado:** 10 minutos. Usa tu repositorio privado `mi-primer-proyecto`. Si aún no verificaste el enlace de la portada, hazlo antes de publicar.
+
+## En palabras simples
+
+Un **commit** guarda un cambio. Una **etiqueta** (tag) le da un nombre a un punto exacto del historial. Una **Release** usa esa etiqueta para presentar una versión con notas para quien la va a usar.
+
+![Maqueta: un commit contiene el cambio, la etiqueta v0.1.0 marca ese punto y la Release explica qué cambió.](../assets/ruta-primera-release.svg)
+
+## 1. Elige qué vas a publicar
+
+- **¿Por qué?** Un repositorio puede tener muchos cambios; una versión debe reunir un resultado que ya comprobaste.
+- **¿Para qué?** Para saber qué archivos van a aparecer al abrir esa versión en el futuro.
+- **¿Cómo?** En **Code**, selecciona la rama principal. Abre el README y su enlace a `ejemplo.md`. Confirma que ambos son los archivos que quieres compartir. En este ejercicio, escribe `v0.1.0` como nombre de primera versión de práctica.
+- **¿Cuándo usarlo?** Cuando tienes un resultado que vale la pena identificar y explicar, no después de cada cambio pequeño.
+
+## 2. Prepara la etiqueta y las notas
+
+- **¿Por qué?** Si la rama sigue cambiando, su portada puede mostrar contenido diferente del que publicaste hoy.
+- **¿Para qué?** Para señalar la versión exacta y contar qué incluye.
+- **¿Cómo?** En la portada del repositorio, abre **Releases → Draft a new release**. En **Choose a tag**, escribe `v0.1.0` y selecciona la opción de crear esa etiqueta si todavía no existe. En **Target**, elige la rama principal que revisaste. Usa el título `v0.1.0 · Primera lista de estudio` y notas como las de abajo. Mantén el repositorio privado; no necesitas adjuntar archivos ni configurar GitHub Packages.
+- **¿Cuándo usarlo?** Cuando quieras que otra persona, o tú más adelante, pueda identificar qué versión está consultando.
+
+```markdown
+## Qué incluye
+- Un ejemplo de lista de estudio en la portada.
+- Un enlace desde el README a ejemplo.md.
+
+## Cómo comprobarlo
+Abre la versión v0.1.0 y sigue el enlace del README a la lista.
+```
+
+## 3. Publica y comprueba la versión
+
+- **¿Por qué?** Un borrador no es una versión publicada y las notas no prueban que elegiste el contenido correcto.
+- **¿Para qué?** Para confirmar que la Release muestra las notas y que su etiqueta apunta a los archivos esperados.
+- **¿Cómo?** Revisa el destino y pulsa **Publish release**. Vuelve a **Releases** para confirmar que aparece `v0.1.0`. En **Code**, abre el selector de ramas y etiquetas, entra en **Tags** y elige `v0.1.0`. En esa vista, abre el README y sigue el enlace a `ejemplo.md`. La Release queda dentro del repositorio privado: «Publish» no vuelve público el repositorio.
+- **¿Cuándo usarlo?** Antes de compartir el enlace a una versión con personas que ya tengan acceso.
+
+## Comprueba que funcionó
+
+- [ ] La Release tiene la etiqueta `v0.1.0` y el título y las notas esperados.
+- [ ] Al navegar por la etiqueta se ven el README y `ejemplo.md`.
+- [ ] El enlace abre la lista desde esa versión, no solo desde la rama principal.
+
+**¿La etiqueta ya existe?** Revisa a qué contenido apunta antes de reutilizarla. Si corresponde a una versión anterior, no la muevas para este ejercicio; elige una etiqueta nueva y usa ese mismo nombre en las notas. Si no aparece el botón de publicar, comprueba que tienes acceso de escritura al repositorio.
+
+[GitHub: gestionar Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) · [GitHub: sobre Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
