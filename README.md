@@ -25,7 +25,7 @@ En cada capítulo, cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Có
 2. **Practica** en un repositorio propio con datos de ejemplo.
 3. **Comprueba** que obtuviste el resultado. Usa la documentación oficial si necesitas más detalle.
 
-Las imágenes son **maquetas didácticas**, no capturas exactas de GitHub. No necesitas publicar datos reales para practicar.
+Cada tema tiene una **maqueta de GitHub** junto a las instrucciones. Señala el control que debes buscar y qué debería verse después. Las maquetas simplifican la pantalla y usan datos de ejemplo; cada capítulo enlaza la ayuda oficial para comparar.
 
 ## Sigue practicando
 

@@ -6,6 +6,8 @@
 
 ## En palabras simples
 
+Las imágenes de los pasos son **maquetas de la interfaz**, con datos de práctica. [Consulta la pantalla o el paso oficial: crea y cierra issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/closing-an-issue).
+
 Un **issue** es una ficha para seguir una tarea, un error o una mejora. Si el repositorio es el cuaderno del proyecto, un issue es la nota que dice **qué falta hacer**. Crear la ficha no cambia los archivos.
 
 ![Maqueta de un issue abierto con el título Agregar un ejemplo al README, número 1 y criterio de cierre.](../assets/ejemplo-issue.svg)
@@ -17,12 +19,16 @@ Un **issue** es una ficha para seguir una tarea, un error o una mejora. Si el re
 - **¿Cómo?** En tu repositorio de práctica, abre **Issues → New issue**. Si ves plantillas, elige una de tarea o el formulario en blanco. Usa el título **Agregar un ejemplo al README** y escribe: «El README no muestra un ejemplo. Está listo cuando incluya un ejemplo y explique cómo usarlo». Pulsa **Create** o el botón de envío.
 - **¿Cuándo usarlo?** Cuando descubras un error, quieras proponer una mejora o necesites anotar una tarea que no resolverás ahora.
 
+![Maqueta: Issues › New issue. Pon el resultado esperado en la descripción. La ficha nueva muestra un número y Open.](../assets/interfaz/02-1-crear-issue.svg)
+
 ## 2. Decidir cuándo cerrar un issue
 
 - **¿Por qué?** Si cierras la ficha antes de tiempo, la tarea deja de aparecer entre las pendientes.
 - **¿Para qué?** Para que quede claro que se cumplió lo que pedía la ficha, y dónde se puede ver.
 - **¿Cómo?** Lee el criterio de la ficha. Cuando el ejemplo y las instrucciones estén en el README, añade un comentario que indique dónde quedaron y pulsa **Close issue**. En este ejercicio todavía no hay que cerrarlo.
 - **¿Cuándo usarlo?** Cierra el issue después de comprobar que el trabajo cumple su criterio. Si aún falta algo, déjalo abierto.
+
+![Maqueta: Issues › Ficha de trabajo. Busca el botón al pie de la conversación. En esta práctica déjalo Open hasta la guía 04.](../assets/interfaz/02-2-cerrar-issue.svg)
 
 ## Comprueba que funcionó
 

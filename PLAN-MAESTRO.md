@@ -24,7 +24,7 @@ Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprob
 
 - Mantener el mismo ejercicio de práctica cuando el siguiente capítulo dependa del anterior.
 - En cada tema de cada capítulo responder **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**.
-- Usar ilustraciones con texto alternativo; distinguir las maquetas de las capturas exactas.
+- Mantener una ilustración conceptual al inicio y una referencia visual de interfaz por tema. Marcar las maquetas como tales, usar texto alternativo, destacar el control pertinente y describir qué debería verse después. Enlazar la ayuda oficial sin exigir datos reales ni cuentas públicas.
 - Mostrar qué resultado debería ver el lector y qué revisar si no aparece. Enlazar la documentación oficial para profundizar.
 
 ## Sugerencias para el siguiente capítulo

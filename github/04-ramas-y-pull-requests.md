@@ -6,6 +6,8 @@
 
 ## En palabras simples
 
+Las imágenes de los pasos son **maquetas de la interfaz**, con datos de práctica. [Consulta la pantalla o el paso oficial: crea un pull request](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request).
+
 Una **rama** te deja trabajar aparte. Un **pull request** muestra lo que quieres cambiar para que se pueda revisar. **Fusionar** incorpora el cambio revisado a la rama de destino.
 
 ![Maqueta: crea una rama, añade el ejemplo al README, revisa el PR y confirma que el issue se cerró.](../assets/ruta-ramas-y-pr.svg)
@@ -17,12 +19,16 @@ Una **rama** te deja trabajar aparte. Un **pull request** muestra lo que quieres
 - **¿Cómo?** En **Code**, abre el selector de ramas y confirma que estás en la rama predeterminada (normalmente `main`). Escribe `docs/ejemplo-readme` y selecciona **Create branch**. Comprueba que el selector ahora muestra la rama nueva.
 - **¿Cuándo usarlo?** Cuando el cambio necesita revisión o quieres probar algo sin alterar la versión de referencia.
 
+![Maqueta: Code › Selector de ramas. Crea la rama a partir de la principal. El selector cambia a docs/ejemplo-readme.](../assets/interfaz/04-1-crear-rama.svg)
+
 ## 2. Añade el ejemplo al README
 
 - **¿Por qué?** La tarea pide que el ejemplo se pueda entender desde la portada; tener `ejemplo.md` por separado no basta.
 - **¿Para qué?** Mostrar un ejemplo breve y enlazar la lista completa.
 - **¿Cómo?** En la rama nueva, abre `README.md`, pulsa el lápiz y añade el bloque de abajo. Usa **Preview** y guarda con **Commit changes** en esa rama. Mensaje: `Explicar el ejemplo de lista en el README`.
 - **¿Cuándo usarlo?** Cuando un archivo de ejemplo necesita instrucciones o no se encuentra fácilmente desde la portada.
+
+![Maqueta: Code › README.md › Editor. Mira la rama antes de guardar. El ejemplo aparece en tu rama de trabajo.](../assets/interfaz/04-2-editar-en-rama.svg)
 
 ```markdown
 ## Ejemplo de lista de estudio
@@ -41,12 +47,16 @@ Marca una tarea con [x] cuando la termines. Deja [ ] para las pendientes.
 - **¿Cómo?** Ve a **Pull requests → New pull request**. Elige la rama predeterminada como **base** y `docs/ejemplo-readme` como **compare**. Titula el PR `Agregar ejemplo de lista al README`. En su descripción pon `Closes #1` si tu issue es el número 1; usa tu número real. Abre **Files changed** y comprueba que solo cambió el README.
 - **¿Cuándo usarlo?** Cuando quieras evaluar una propuesta antes de incorporarla al trabajo principal.
 
+![Maqueta: Pull requests › New pull request. Base recibe el cambio; compare lo propone. Comprueba que solo cambió README.md.](../assets/interfaz/04-3-comparar-pr.svg)
+
 ## 4. Fusiona y confirma el cierre
 
 - **¿Por qué?** Una propuesta abierta todavía no es el resultado en la rama principal.
 - **¿Para qué?** Incorporar el cambio revisado y confirmar que resolvió la tarea.
 - **¿Cómo?** Antes de fusionar, comprueba que el issue vinculado sigue abierto. Si el cambio está bien, en tu repositorio de práctica usa **Merge pull request** y confirma. Abre **Code** en la rama predeterminada, sigue el enlace a `ejemplo.md` y vuelve a **Issues** para verificar el cierre.
 - **¿Cuándo usarlo?** Cuando la propuesta cumple lo acordado. En un proyecto compartido, respeta los permisos y revisiones requeridos.
+
+![Maqueta: Pull requests › Conversación. Comprueba el PR y luego el issue. El enlace de main abre ejemplo.md.](../assets/interfaz/04-4-fusionar-pr.svg)
 
 ## Comprueba que funcionó
 

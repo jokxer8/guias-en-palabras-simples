@@ -6,6 +6,8 @@
 
 ## En palabras simples
 
+Las imágenes de los pasos son **maquetas de la interfaz**, con datos de práctica. [Consulta la pantalla o el paso oficial: gestiona Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
+
 Un **commit** guarda un cambio. Una **etiqueta** (tag) le da un nombre a un punto exacto del historial. Una **Release** usa esa etiqueta para presentar una versión con notas para quien la va a usar.
 
 ![Maqueta: un commit contiene el cambio, la etiqueta v0.1.0 marca ese punto y la Release explica qué cambió.](../assets/ruta-primera-release.svg)
@@ -17,12 +19,16 @@ Un **commit** guarda un cambio. Una **etiqueta** (tag) le da un nombre a un punt
 - **¿Cómo?** En **Code**, selecciona la rama principal. Abre el README y su enlace a `ejemplo.md`. Confirma que ambos son los archivos que quieres compartir. En este ejercicio, escribe `v0.1.0` como nombre de primera versión de práctica.
 - **¿Cuándo usarlo?** Cuando tienes un resultado que vale la pena identificar y explicar, no después de cada cambio pequeño.
 
+![Maqueta: Code › Selector de ramas. Revisa en main lo que vas a versionar. Estos archivos deben verse luego en la etiqueta.](../assets/interfaz/06-1-preparar-version.svg)
+
 ## 2. Prepara la etiqueta y las notas
 
 - **¿Por qué?** Si la rama sigue cambiando, su portada puede mostrar contenido diferente del que publicaste hoy.
 - **¿Para qué?** Para señalar la versión exacta y contar qué incluye.
 - **¿Cómo?** En la portada del repositorio, abre **Releases → Draft a new release**. En **Choose a tag**, escribe `v0.1.0` y selecciona la opción de crear esa etiqueta si todavía no existe. En **Target**, elige la rama principal que revisaste. Usa el título `v0.1.0 · Primera lista de estudio` y notas como las de abajo. Mantén el repositorio privado; no necesitas adjuntar archivos ni configurar GitHub Packages.
 - **¿Cuándo usarlo?** Cuando quieras que otra persona, o tú más adelante, pueda identificar qué versión está consultando.
+
+![Maqueta: Releases › Draft a new release. Dale un nombre a la versión y revisa el destino. Explica qué incluye en las notas de la Release.](../assets/interfaz/06-2-etiqueta-y-notas.svg)
 
 ```markdown
 ## Qué incluye
@@ -39,6 +45,8 @@ Abre la versión v0.1.0 y sigue el enlace del README a la lista.
 - **¿Para qué?** Para confirmar que la Release muestra las notas y que su etiqueta apunta a los archivos esperados.
 - **¿Cómo?** Revisa el destino y pulsa **Publish release**. Vuelve a **Releases** para confirmar que aparece `v0.1.0`. En **Code**, abre el selector de ramas y etiquetas, entra en **Tags** y elige `v0.1.0`. En esa vista, abre el README y sigue el enlace a `ejemplo.md`. La Release queda dentro del repositorio privado: «Publish» no vuelve público el repositorio.
 - **¿Cuándo usarlo?** Antes de compartir el enlace a una versión con personas que ya tengan acceso.
+
+![Maqueta: Releases › v0.1.0  +  Code › Tags. Verifica las notas y luego los archivos. Ya no es borrador; la etiqueta abre tu versión.](../assets/interfaz/06-3-verificar-release.svg)
 
 ## Comprueba que funcionó
 

@@ -6,6 +6,8 @@
 
 ## En palabras simples
 
+Las imágenes de los pasos son **maquetas de la interfaz**, con datos de práctica. [Consulta la pantalla o el paso oficial: crea archivos en GitHub](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files).
+
 Un **commit** es un punto guardado en el historial del proyecto. Lleva un mensaje que cuenta qué cambió. Es como guardar una versión de tu trabajo con una etiqueta que luego puedes reconocer.
 
 ![Maqueta de tres pasos: crear ejemplo.md, guardarlo con el mensaje Agregar lista de estudio y encontrar ese mensaje en History.](../assets/ejemplo-commit.svg)
@@ -16,6 +18,8 @@ Un **commit** es un punto guardado en el historial del proyecto. Lleva un mensaj
 - **¿Para qué?** Para preparar una lista de estudio en un archivo de ejemplo sin tocar el README.
 - **¿Cómo?** En **Code → Add file → Create new file**, nombra el archivo `ejemplo.md`. Copia la lista de abajo y pulsa **Preview** para ver las casillas.
 - **¿Cuándo usarlo?** Cuando agregues una nota o un ejemplo en Markdown y quieras revisar cómo se leerá.
+
+![Maqueta: Code › Add file › Create new file. Comprueba las casillas con Preview. Ver las casillas aún no guarda el archivo.](../assets/interfaz/03-1-crear-archivo.svg)
 
 ```markdown
 # Lista de estudio
@@ -31,12 +35,16 @@ Un **commit** es un punto guardado en el historial del proyecto. Lleva un mensaj
 - **¿Cómo?** Pulsa **Commit changes…** y escribe `Agregar lista de estudio`. En tu repositorio privado de práctica, elige guardar en la rama actual (normalmente `main`) si GitHub lo permite. Confirma con **Commit changes**. En un proyecto compartido, sigue sus reglas de revisión.
 - **¿Cuándo usarlo?** Al terminar un cambio con sentido propio, como añadir un ejemplo o corregir una instrucción.
 
+![Maqueta: Editor › Commit changes…. El mensaje identifica el cambio guardado. El archivo queda visible al volver a Code.](../assets/interfaz/03-2-guardar-commit.svg)
+
 ## 3. Consultar el historial del archivo
 
 - **¿Por qué?** Ver el archivo actual no siempre te dice en qué cambio apareció cada parte.
 - **¿Para qué?** Para identificar qué commit añadió el archivo y comprobar las líneas guardadas.
 - **¿Cómo?** Abre `ejemplo.md`, pulsa **History**, busca **Agregar lista de estudio** y abre el commit para ver el archivo y sus líneas nuevas.
 - **¿Cuándo usarlo?** Después de guardar un cambio para comprobarlo, o más adelante cuando necesites saber qué se modificó.
+
+![Maqueta: Code › ejemplo.md › History. Busca el mensaje que acabas de escribir. Verifica el mensaje y el archivo del cambio.](../assets/interfaz/03-3-historial-archivo.svg)
 
 ## Comprueba que funcionó
 

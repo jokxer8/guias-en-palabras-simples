@@ -6,6 +6,8 @@
 
 ## En palabras simples
 
+Las imágenes de los pasos son **maquetas de la interfaz**, con datos de práctica. [Consulta la pantalla o el paso oficial: crea tu repositorio](https://docs.github.com/en/get-started/start-your-journey/creating-a-repository-for-your-project-on-github).
+
 Un **repositorio** es el espacio de tu proyecto: guarda archivos y su historial. El **README** es la hoja de bienvenida. Dice qué es el proyecto y por dónde empezar.
 
 ![Maqueta del repositorio privado con README.md en la lista de archivos y su texto debajo.](../assets/ejemplo-repositorio.svg)
@@ -17,12 +19,16 @@ Un **repositorio** es el espacio de tu proyecto: guarda archivos y su historial.
 - **¿Cómo?** Abre **+ → New repository**, nómbralo `mi-primer-proyecto`, confirma que tu cuenta sea la propietaria, elige **Private**, activa **Add README** y pulsa **Create repository**.
 - **¿Cuándo usarlo?** Al iniciar un trabajo que quieras ordenar y guardar por versiones, aunque todavía no tenga código.
 
+![Maqueta: GitHub › New repository. Ajusta la visibilidad antes de crear. La portada muestra Private y README.md.](../assets/interfaz/01-1-nuevo-repositorio.svg)
+
 ## 2. Escribir el README
 
 - **¿Por qué?** Quien entra al proyecto por primera vez no conoce tus archivos ni sabe por dónde empezar.
 - **¿Para qué?** Para explicar qué es el proyecto y qué se puede encontrar o hacer en él.
 - **¿Cómo?** Abre `README.md`, pulsa el lápiz **Edit this file**, copia el ejemplo de abajo y guarda con **Commit changes**. Usa un mensaje claro como `Explicar el propósito del proyecto`. En tu repositorio privado de práctica puedes guardar en la rama actual si GitHub lo permite.
 - **¿Cuándo usarlo?** Escríbelo al crear el proyecto y actualízalo si cambian los pasos de uso o el contenido que ofreces.
+
+![Maqueta: Code › README.md › Editor. Usa el lápiz para abrir el editor. Vuelve a la portada y revisa el título.](../assets/interfaz/01-2-editar-readme.svg)
 
 ```markdown
 # Mi primer proyecto

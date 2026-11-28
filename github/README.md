@@ -4,7 +4,7 @@
 
 **Objetivo:** usar GitHub para guardar un proyecto y organizar el trabajo sin depender de la terminal.
 
-Cada capítulo reúne temas cortos. Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**.
+Cada capítulo reúne temas cortos. Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**. Junto al «¿Cómo?» encontrarás una maqueta del paso y una señal para comprobar el resultado.
 
 | Guía | Qué harás | Estado |
 |---|---|---|

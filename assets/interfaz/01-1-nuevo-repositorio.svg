@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="464" viewBox="0 0 660 464" role="img" aria-labelledby="title desc">
+<title id="title">Ajusta la visibilidad antes de crear</title><desc id="desc">GitHub › New repository. Repository name: mi-primer-proyecto: Choose visibility: Private ▾: Add README: Activado. Create repository. La portada muestra Private y README.md.</desc>
+<rect width="660" height="464" rx="19" fill="#112139"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="24" y="23" width="6" height="18" rx="3" fill="#EE8D80"/>
+<text x="40" y="38" font-size="15" font-weight="700" fill="#B8F1D1">MAQUETA DE GITHUB · INTERFAZ SIMPLIFICADA</text>
+<text x="25" y="77" font-size="24" font-weight="700" fill="#FFF9F0">GitHub › New repository</text>
+<rect x="24" y="96" width="612" height="309" rx="14" fill="#FBF9F4"/>
+<text x="42" y="128" font-size="21" font-weight="700" fill="#172F4B">Ajusta la visibilidad antes de crear</text>
+<text x="44" y="158" font-size="15" font-weight="700" fill="#3C546D">Repository name</text><rect x="42" y="165" width="576" height="35" rx="7" fill="#FFFFFF" stroke="#ACBACA"/><text x="55" y="189" font-size="19" font-weight="600" fill="#162D46">mi-primer-proyecto</text>
+<text x="44" y="220" font-size="15" font-weight="700" fill="#3C546D">Choose visibility</text><rect x="42" y="227" width="576" height="35" rx="7" fill="#FFFFFF" stroke="#ACBACA"/><text x="55" y="251" font-size="19" font-weight="600" fill="#162D46">Private ▾</text>
+<text x="44" y="282" font-size="15" font-weight="700" fill="#3C546D">Add README</text><rect x="42" y="289" width="576" height="35" rx="7" fill="#FFFFFF" stroke="#ACBACA"/><text x="55" y="313" font-size="19" font-weight="600" fill="#162D46">Activado</text>
+<rect x="42" y="348" width="204" height="36" rx="8" fill="#176744" stroke="#ED9589" stroke-width="3"/>
+<text x="55" y="372" font-size="18" font-weight="700" fill="#FFFFFF">Create repository</text>
+<text x="25" y="441" font-size="18" font-weight="600" fill="#EDF4FF">La portada muestra Private y README.md.</text>
+</g></svg>
