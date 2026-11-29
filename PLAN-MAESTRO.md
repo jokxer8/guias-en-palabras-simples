@@ -1,5 +1,7 @@
 # Plan Maestro · En palabras simples
 
+[Vista visual: Mapa del ejercicio de principio a fin](README.md#mapa-del-ejercicio-de-principio-a-fin)
+
 [Inicio](README.md) · [Ruta GitHub desde cero](github/README.md)
 
 ## Propósito
