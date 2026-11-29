@@ -25,7 +25,7 @@ Un **commit** guarda un cambio. Una **etiqueta** (tag) le da un nombre a un punt
 
 - **¿Por qué?** Si la rama sigue cambiando, su portada puede mostrar contenido diferente del que publicaste hoy.
 - **¿Para qué?** Para señalar la versión exacta y contar qué incluye.
-- **¿Cómo?** En la portada del repositorio, abre **Releases → Draft a new release**. En **Choose a tag**, escribe `v0.1.0` y selecciona la opción de crear esa etiqueta si todavía no existe. En **Target**, elige la rama principal que revisaste. Usa el título `v0.1.0 · Primera lista de estudio` y notas como las de abajo. Mantén el repositorio privado; no necesitas adjuntar archivos ni configurar GitHub Packages.
+- **¿Cómo?** En la portada del repositorio, abre **Releases → Draft a new release**. En **Choose a tag**, escribe `v0.1.0` y selecciona la opción de crear esa etiqueta si todavía no existe. Si creas la etiqueta ahora, en **Target** elige la rama principal que revisaste. La nueva etiqueta quedará en el último commit de esa rama al publicarla. Si ya existe, seleccionar la etiqueta reutiliza su destino: revísalo antes de continuar. Usa el título `v0.1.0 · Primera lista de estudio` y notas como las de abajo. Mantén el repositorio privado; no necesitas adjuntar archivos ni configurar GitHub Packages.
 - **¿Cuándo usarlo?** Cuando quieras que otra persona, o tú más adelante, pueda identificar qué versión está consultando.
 
 ![Maqueta: Releases › Draft a new release. Dale un nombre a la versión y revisa el destino. Explica qué incluye en las notas de la Release.](../assets/interfaz/06-2-etiqueta-y-notas.svg)
@@ -36,14 +36,14 @@ Un **commit** guarda un cambio. Una **etiqueta** (tag) le da un nombre a un punt
 - Un enlace desde el README a ejemplo.md.
 
 ## Cómo comprobarlo
-Abre la versión v0.1.0 y sigue el enlace del README a la lista.
+En Code, abre la etiqueta v0.1.0 y sigue el enlace del README a la lista.
 ```
 
 ## 3. Publica y comprueba la versión
 
 - **¿Por qué?** Un borrador no es una versión publicada y las notas no prueban que elegiste el contenido correcto.
 - **¿Para qué?** Para confirmar que la Release muestra las notas y que su etiqueta apunta a los archivos esperados.
-- **¿Cómo?** Revisa el destino y pulsa **Publish release**. Vuelve a **Releases** para confirmar que aparece `v0.1.0`. En **Code**, abre el selector de ramas y etiquetas, entra en **Tags** y elige `v0.1.0`. En esa vista, abre el README y sigue el enlace a `ejemplo.md`. La Release queda dentro del repositorio privado: «Publish» no vuelve público el repositorio.
+- **¿Cómo?** Revisa el destino y pulsa **Publish release**. Vuelve a **Releases** para confirmar que aparece `v0.1.0`. En **Code**, abre el selector de ramas y etiquetas, entra en **Tags** y elige `v0.1.0`. En esa vista, confirma que el selector muestra `v0.1.0`, no `main`. Abre el README y sigue su enlace a `ejemplo.md`. La Release queda dentro del repositorio privado: «Publish» no vuelve público el repositorio.
 - **¿Cuándo usarlo?** Antes de compartir el enlace a una versión con personas que ya tengan acceso.
 
 ![Maqueta: Releases › v0.1.0  +  Code › Tags. Verifica las notas y luego los archivos. Ya no es borrador; la etiqueta abre tu versión.](../assets/interfaz/06-3-verificar-release.svg)

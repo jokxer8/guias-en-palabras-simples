@@ -16,7 +16,7 @@ Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprob
 | [02 · Issue](github/02-primer-issue.md) | Publicado | La tarea queda abierta con objetivo y criterio de cierre. |
 | [03 · Commit](github/03-primer-commit.md) | Publicado | El archivo de ejemplo aparece en su historial con el mensaje esperado. |
 | [04 · Ramas y pull requests](github/04-ramas-y-pull-requests.md) | Publicado | Un cambio revisado llega al README y el issue vinculado se cierra al fusionar. |
-| [05 · GitHub Projects](github/05-github-projects.md) | Publicado | El mismo issue aparece cerrado en el repositorio y en Hecho en el tablero. |
+| [05 · GitHub Projects](github/05-github-projects.md) | Publicado | El issue de las casillas aparece cerrado en el repositorio y en Hecho en el tablero. |
 | [06 · Tu primera Release](github/06-tu-primera-release.md) | Publicado | La Release muestra sus notas y la etiqueta abre los archivos esperados. |
 | Packages | Pendiente | Diferenciar un paquete instalable de las notas de una Release. |
 
@@ -31,4 +31,4 @@ Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprob
 
 ## Sugerencias para el siguiente capítulo
 
-Usar un caso corto para distinguir una Release de un paquete instalable. Pedirle a una persona que siga el ejercicio sin ayuda y anotar el primer paso que le genere dudas.
+Usar un caso corto para distinguir una Release de un paquete instalable. La lista de estudio no necesita convertirse en un paquete: conviene usar un ejemplo separado que tenga sentido instalar. Pedirle a una persona que siga el ejercicio sin ayuda y anotar el primer paso que le genere dudas.

@@ -44,7 +44,7 @@ Marca una tarea con [x] cuando la termines. Deja [ ] para las pendientes.
 
 - **¿Por qué?** Comparar el antes y el después ayuda a descubrir cambios accidentales.
 - **¿Para qué?** Revisar la propuesta y vincularla con la tarea que resuelve.
-- **¿Cómo?** Ve a **Pull requests → New pull request**. Elige la rama predeterminada como **base** y `docs/ejemplo-readme` como **compare**. Titula el PR `Agregar ejemplo de lista al README`. En su descripción pon `Closes #1` si tu issue es el número 1; usa tu número real. Abre **Files changed** y comprueba que solo cambió el README.
+- **¿Cómo?** Ve a **Pull requests → New pull request**. Elige la rama predeterminada como **base** y `docs/ejemplo-readme` como **compare**. Revisa que solo cambie `README.md` y pulsa **Create pull request**. Usa el título `Agregar ejemplo de lista al README` y pon `Closes #1` en la descripción si tu issue es el número 1; usa tu número real. Pulsa **Create pull request** para enviarlo. En el PR abierto usa **Files changed** para volver a comprobar el cambio.
 - **¿Cuándo usarlo?** Cuando quieras evaluar una propuesta antes de incorporarla al trabajo principal.
 
 ![Maqueta: Pull requests › New pull request. Base recibe el cambio; compare lo propone. Comprueba que solo cambió README.md.](../assets/interfaz/04-3-comparar-pr.svg)
