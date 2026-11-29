@@ -46,4 +46,4 @@ En la pestaña **Code**, debes ver `README.md` en la lista y el título **Mi pri
 
 **Antes de compartir:** guardar un archivo no cambia la visibilidad del repositorio. Si quieres hacerlo público más adelante, revisa los archivos y su historial; no subas secretos, datos privados ni material ajeno sin permiso.
 
-[Documentación oficial de GitHub: crear un repositorio](https://docs.github.com/es/repositories/creating-and-managing-repositories/creating-a-new-repository)
+[GitHub: crear un repositorio](https://docs.github.com/es/repositories/creating-and-managing-repositories/creating-a-new-repository) · [GitHub: editar un archivo](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)

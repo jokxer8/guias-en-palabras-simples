@@ -51,8 +51,8 @@ Un **commit** es un punto guardado en el historial del proyecto. Lleva un mensaj
 - [ ] `ejemplo.md` aparece en **Code** y muestra la lista.
 - [ ] **History** contiene **Agregar lista de estudio**, y el cambio corresponde a ese archivo.
 
-**¿No ves el archivo?** Comprueba que estés mirando la misma rama en la que guardaste el commit. Confirma también que escribiste el nombre con la extensión `.md`.
+**¿No ves el archivo?** Comprueba que estés mirando la misma rama en la que guardaste el commit. Si solo viste las casillas en **Preview**, aún no guardaste el archivo. Confirma también que escribiste el nombre con la extensión `.md`.
 
 Deja abierto el issue **Agregar un ejemplo al README** de la guía anterior: ya creaste el archivo de ejemplo, pero todavía no lo explicaste en el README. Ese será el trabajo de la próxima guía.
 
-[Documentación oficial de GitHub: crear archivos desde el navegador](https://docs.github.com/es/repositories/working-with-files/managing-files/creating-new-files)
+[GitHub: crear archivos](https://docs.github.com/es/repositories/working-with-files/managing-files/creating-new-files) · [GitHub: historial del archivo y del repositorio](https://docs.github.com/en/pull-requests/how-tos/commit-changes/comparing-commits#differences-between-commit-views)
