@@ -1,6 +1,6 @@
 # 06 · Publica tu primera Release en GitHub
 
-[← Índice](README.md) · [Anterior: GitHub Projects](05-github-projects.md)
+[← Índice](README.md) · [Anterior: GitHub Projects](05-github-projects.md) · [Siguiente: GitHub Packages](07-github-packages.md)
 
 **Meta:** guardar una versión de tu lista de estudio como `v0.1.0` y comprobar qué contiene. **Tiempo estimado:** 10 minutos. Usa tu repositorio privado `mi-primer-proyecto`. Si aún no verificaste el enlace de la portada, hazlo antes de publicar.
 

@@ -15,11 +15,13 @@ Guías visuales en español para aprender tecnología haciendo. **Una guía, una
 - **[05 · GitHub Projects](github/05-github-projects.md)**: organiza un issue en un tablero y comprueba su cierre.
 - **[06 · Tu primera Release](github/06-tu-primera-release.md)**: identifica una versión y cuenta qué incluye.
 
+- **[07 · GitHub Packages](github/07-github-packages.md)**: encuentra un paquete real y lee su versión sin instalarlo.
+
 ## Mapa del ejercicio de principio a fin
 
-![Seis capítulos publicados: repositorio y README, issue, commit, ramas y pull requests, Projects y Release. Packages sigue pendiente.](./assets/diagramas/mapa-github-desde-cero.svg)
+![Repositorio e issue, commit y revisión, tablero y Release, y Packages para localizar un artefacto instalable.](./assets/diagramas/mapa-github-desde-cero.svg)
 
-Las seis guías siguen el mismo repositorio de práctica. El mapa sirve para retomar el ejercicio sin confundir un issue, un commit, el tablero y una versión publicada.
+Las primeras seis guías siguen tu repositorio de práctica. La séptima abre un paquete público de ejemplo para distinguir el código, las notas de una versión y el archivo instalable.
 
 [Índice y ejercicios](github/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
