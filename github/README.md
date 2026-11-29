@@ -15,6 +15,7 @@ Cada capítulo reúne temas cortos. Cada tema responde **¿Por qué?**, **¿Para
 | [05 · GitHub Projects](05-github-projects.md) | Organizar tareas en un tablero sin copiarlas. | Disponible |
 | [06 · Tu primera Release](06-tu-primera-release.md) | Publicar una versión de práctica y verificar sus archivos desde la etiqueta. | Disponible |
 | [07 · GitHub Packages](07-github-packages.md) | Localizar un paquete real y anotar su versión y visibilidad. | Disponible |
+| [08 · GitHub Actions](08-github-actions.md) | Ejecutar un flujo manual y encontrar el resultado en Summary. | Disponible |
 
 **Para empezar:** una cuenta de GitHub y un navegador. Usaremos `mi-primer-proyecto` con contenido de ejemplo. Si apenas estás practicando, déjalo **privado**.
 

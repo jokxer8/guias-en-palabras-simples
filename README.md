@@ -17,11 +17,13 @@ Guías visuales en español para aprender tecnología haciendo. **Una guía, una
 
 - **[07 · GitHub Packages](github/07-github-packages.md)**: encuentra un paquete real y lee su versión sin instalarlo.
 
+- **[08 · GitHub Actions](github/08-github-actions.md)**: ejecuta una tarea manual y comprueba el resultado.
+
 ## Mapa del ejercicio de principio a fin
 
-![Repositorio e issue, commit y revisión, tablero y Release, y Packages para localizar un artefacto instalable.](./assets/diagramas/mapa-github-desde-cero.svg)
+![Repositorio e issue, commit y revisión, tablero y Release, y Packages y Actions para localizar instalables y comprobar tareas.](./assets/diagramas/mapa-github-desde-cero.svg)
 
-Las primeras seis guías siguen tu repositorio de práctica. La séptima abre un paquete público de ejemplo para distinguir el código, las notas de una versión y el archivo instalable.
+Las primeras seis guías siguen tu repositorio de práctica. Con la séptima consultas un paquete público sin instalarlo. La octava vuelve a tu repositorio para ejecutar una primera tarea manual y leer su resultado.
 
 [Índice y ejercicios](github/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 

@@ -19,8 +19,9 @@ Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprob
 | [05 · GitHub Projects](github/05-github-projects.md) | Publicado | El issue de las casillas aparece cerrado en el repositorio y en Hecho en el tablero. |
 | [06 · Tu primera Release](github/06-tu-primera-release.md) | Publicado | La Release muestra sus notas y la etiqueta abre los archivos esperados. |
 | [07 · GitHub Packages](github/07-github-packages.md) | Publicado | Identificar el nombre, la etiqueta y la visibilidad de un paquete sin instalarlo. |
+| [08 · GitHub Actions](github/08-github-actions.md) | Publicado | Ver una ejecución satisfactoria con «Práctica completada» en Summary. |
 
-**Avance editorial:** siete capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
+**Avance editorial:** ocho capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
 
 ## Decisiones de edición
 
@@ -31,4 +32,4 @@ Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprob
 
 ## Sugerencias para el siguiente capítulo
 
-Introducir Actions con una ejecución manual, un resultado visible y sin publicar paquetes ni desplegar proyectos. Pedirle a una persona que siga el ejercicio sin ayuda y anotar el primer paso que le genere dudas.
+Probar el capítulo 08 con un lector antes de avanzar a comprobaciones de código. Un siguiente capítulo puede comparar un resultado correcto con otro fallido sobre un archivo de práctica, sin publicar paquetes ni desplegar proyectos.

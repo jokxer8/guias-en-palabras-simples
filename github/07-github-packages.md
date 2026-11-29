@@ -1,6 +1,6 @@
 # 07 · GitHub Packages: encuentra una versión instalable
 
-[← Índice](README.md) · [Anterior: Tu primera Release](06-tu-primera-release.md)
+[← Índice](README.md) · [Anterior: Tu primera Release](06-tu-primera-release.md) · [Siguiente: GitHub Actions](08-github-actions.md)
 
 **Meta:** encontrar un paquete real y reconocer qué dato necesitarías para usarlo. **Tiempo estimado:** 8 minutos. Solo necesitas un navegador. No vas a instalar ni publicar nada.
 
