@@ -21,4 +21,5 @@ Los números cuentan capítulos publicados. Los temas pendientes y las comprobac
 - Responder en cada tema **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**
 - Incluir un apoyo visual que aclare el paso, con texto alternativo y etiqueta de maqueta cuando no sea una captura.
 - Decir qué necesita el lector, qué puede cambiar la práctica y cómo comprobar el resultado. Usar datos de ejemplo y enlazar fuentes oficiales cuando ayuden.
-- Al añadir una serie, incorporar su carpeta y enlazar su índice y su plan desde el catálogo. Los requisitos, herramientas, mapas y ejercicios específicos se documentan dentro de esa serie.
+- Al añadir una serie, usar la misma estructura: `README.md` (índice de la serie), `PLAN-MAESTRO.md` y `capitulos/` para las lecturas numeradas. Enlazar el índice y el plan desde el catálogo.
+- En cada capítulo, mantener este orden de navegación: catálogo, índice de la serie, Plan Maestro y, cuando existan, capítulo anterior y siguiente. Los mapas y los ejercicios solo se enlazan desde la serie a la que pertenecen.

@@ -1,6 +1,6 @@
 # GitHub desde cero
 
-[← Catálogo de guías](../README.md) · [Plan Maestro de GitHub](PLAN-MAESTRO.md)
+[← Catálogo de guías](../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Carpeta de capítulos](capitulos/README.md)
 
 Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revisó y cuándo se entregó, esta ruta te enseña a verlo en GitHub desde el navegador. Practicarás con un ejemplo: una lista de tareas a la que le vas agregando mejoras.
 
@@ -20,29 +20,29 @@ Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revis�
 
 | Capítulo | Qué comprobarás | Estado |
 |---|---|---|
-| [01 · Repositorio y README](01-repositorio-y-readme.md) | Crear tu espacio de práctica y escribir su presentación. | Disponible |
-| [02 · Tu primer issue](02-primer-issue.md) | Registrar una tarea y reconocer cuándo cerrarla. | Disponible |
-| [03 · Tu primer commit](03-primer-commit.md) | Crear un archivo, guardar el cambio y comprobarlo en el historial. | Disponible |
-| [04 · Ramas y pull requests](04-ramas-y-pull-requests.md) | Revisar un cambio y confirmar el cierre del issue al fusionarlo. | Disponible |
+| [01 · Repositorio y README](capitulos/01-repositorio-y-readme.md) | Crear tu espacio de práctica y escribir su presentación. | Disponible |
+| [02 · Tu primer issue](capitulos/02-primer-issue.md) | Registrar una tarea y reconocer cuándo cerrarla. | Disponible |
+| [03 · Tu primer commit](capitulos/03-primer-commit.md) | Crear un archivo, guardar el cambio y comprobarlo en el historial. | Disponible |
+| [04 · Ramas y pull requests](capitulos/04-ramas-y-pull-requests.md) | Revisar un cambio y confirmar el cierre del issue al fusionarlo. | Disponible |
 
 ### Organiza y entrega una versión
 
 | Capítulo | Qué comprobarás | Estado |
 |---|---|---|
-| [05 · GitHub Projects](05-github-projects.md) | Organizar tareas en un tablero sin copiarlas. | Disponible |
-| [06 · Tu primera Release](06-tu-primera-release.md) | Publicar una versión de práctica y verificar sus archivos desde la etiqueta. | Disponible |
+| [05 · GitHub Projects](capitulos/05-github-projects.md) | Organizar tareas en un tablero sin copiarlas. | Disponible |
+| [06 · Tu primera Release](capitulos/06-tu-primera-release.md) | Publicar una versión de práctica y verificar sus archivos desde la etiqueta. | Disponible |
 
 ### Consulta paquetes, comprueba tareas e investiga dudas
 
 | Capítulo | Qué comprobarás | Estado |
 |---|---|---|
-| [07 · GitHub Packages](07-github-packages.md) | Localizar un paquete real y anotar su versión y visibilidad. | Disponible |
-| [08 · GitHub Actions](08-github-actions.md) | Ejecutar un flujo manual y encontrar el resultado en Summary. | Disponible |
-| [09 · Lee un error en Actions](09-leer-un-error-en-actions.md) | Encontrar el paso que falló y anotar el mensaje que explica el fallo. | Disponible |
-| [10 · Comprueba una respuesta en Discussions](10-respuestas-en-discussions.md) | Identificar una respuesta marcada y separar lo que documenta GitHub de lo que sugiere el hilo. | Disponible |
+| [07 · GitHub Packages](capitulos/07-github-packages.md) | Localizar un paquete real y anotar su versión y visibilidad. | Disponible |
+| [08 · GitHub Actions](capitulos/08-github-actions.md) | Ejecutar un flujo manual y encontrar el resultado en Summary. | Disponible |
+| [09 · Lee un error en Actions](capitulos/09-leer-un-error-en-actions.md) | Encontrar el paso que falló y anotar el mensaje que explica el fallo. | Disponible |
+| [10 · Comprueba una respuesta en Discussions](capitulos/10-respuestas-en-discussions.md) | Identificar una respuesta marcada y separar lo que documenta GitHub de lo que sugiere el hilo. | Disponible |
 
 ## Comprueba tu recorrido
 
 Al terminar, intenta ubicar sin volver al tutorial el commit que cambió tu archivo, el pull request que lo incorporó y la etiqueta de la versión. Para una ejecución fallida, trata de nombrar el paso y el mensaje que explica el fallo. Si todavía no puedes hacerlo, vuelve al capítulo de esa tarea.
 
-**Dos palabras que conviene separar:** Git guarda versiones de archivos. GitHub aloja esos proyectos y ofrece herramientas para trabajar con otras personas. [El capítulo 01](01-repositorio-y-readme.md) es el punto de partida.
+**Dos palabras que conviene separar:** Git guarda versiones de archivos. GitHub aloja esos proyectos y ofrece herramientas para trabajar con otras personas. [El capítulo 01](capitulos/01-repositorio-y-readme.md) es el punto de partida.

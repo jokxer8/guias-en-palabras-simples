@@ -2,7 +2,7 @@
 
 # Linux de 0 a profesional
 
-[← Catálogo de guías](../README.md) · [Plan Maestro de Linux](PLAN-MAESTRO.md)
+[← Catálogo de guías](../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Carpeta de capítulos](capitulos/README.md)
 
 ¿Tu equipo va lento? ¿Te hablaron de Ubuntu o Debian y no sabes qué cambiaría para ti? Empieza por entender qué hace Linux y comprobar qué programas y dispositivos necesitas. Los primeros capítulos no requieren instalar nada ni escribir comandos.
 

@@ -1,6 +1,6 @@
 # Plan Maestro · Linux de 0 a profesional
 
-[← Índice de Linux](README.md) · [Plan Maestro de la colección](../PLAN-MAESTRO.md)
+[← Índice de la serie](README.md) · [Carpeta de capítulos](capitulos/README.md) · [Plan Maestro de la colección](../PLAN-MAESTRO.md)
 
 Los primeros capítulos no requieren terminal. Más adelante se distingue entre **mirar** y **cambiar**, y las prácticas de administración empiezan en una máquina virtual propia, sin discos físicos compartidos ni servicios expuestos a internet.
 

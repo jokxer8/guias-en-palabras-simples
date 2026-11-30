@@ -1,6 +1,6 @@
 # 02 · Elige y prueba Linux sin instalarlo
 
-[Inicio](../README.md) · [Anterior: ¿Qué es Linux?](01-que-es-linux.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](01-que-es-linux.md)
 
 **Meta:** elegir una primera distribución con criterio y preparar una prueba que no cambie tu sistema habitual. **Tiempo:** 10 minutos de lectura; la prueba es opcional.
 

@@ -1,35 +1,5 @@
 # 10 · GitHub Discussions: comprueba una respuesta marcada
 
-[← Índice](README.md) · [Anterior: Lee un error en Actions](09-leer-un-error-en-actions.md)
+Este capítulo ahora forma parte de la carpeta de capítulos de la serie.
 
-Ya encontraste una respuesta en un foro. ¿Resuelve tu pregunta o una parecida? **Meta:** leer una respuesta marcada y contrastar una afirmación concreta con la ayuda oficial. **Tiempo estimado:** 8 minutos. Solo vas a leer: no hace falta responder, votar ni ejecutar el código del hilo.
-
-![Ruta de lectura: pregunta original, respuesta marcada, documentación oficial y conclusión.](../assets/ruta-respuesta-discussions.svg)
-
-## 1. Encuentra la respuesta que marcaron en el hilo
-
-- **¿Por qué?** Un hilo puede tener varios comentarios. El primero o el más reciente no necesariamente es el que se marcó.
-- **¿Para qué?** Para ubicar la respuesta destacada y distinguirla de las demás opiniones.
-- **¿Cómo?** Abre [GitHub Community #137079](https://github.com/orgs/community/discussions/137079). La pregunta es si se puede preseleccionar otra rama al lanzar un flujo manual, sin cambiar la rama predeterminada. Busca **Answered** junto al encabezado y abre el enlace a la respuesta de `therealdwright`. Los comentarios de abajo también pueden aportar contexto, aunque no estén marcados.
-- **¿Cuándo usarlo?** Cuando un resultado de búsqueda te lleva a una conversación larga y quieres ubicar rápido la respuesta destacada.
-
-![Maqueta del encabezado de Discussions: la marca Answered identifica la respuesta de therealdwright.](../assets/interfaz/10-1-respuesta.svg)
-
-## 2. Comprueba qué parte puedes aplicar
-
-- **¿Por qué?** La marca indica que el hilo destacó una respuesta. No garantiza que todas sus afirmaciones sigan vigentes.
-- **¿Para qué?** Para distinguir lo que GitHub documenta de una solución sugerida para el caso de otra persona.
-- **¿Cómo?** Compara el hilo con la sección [Web browser de la ayuda oficial](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow#running-a-workflow). La ayuda confirma dos cosas: el archivo del flujo debe existir en la rama predeterminada para habilitar el disparo manual, y el menú **Branch** permite elegir la rama de esa ejecución. Ese paso confirma la selección manual; no demuestra que puedas fijar otra selección inicial desde el YAML. No copies el ejemplo de despliegue del hilo para verificar esta diferencia.
-- **¿Cuándo usarlo?** Antes de copiar una solución, sobre todo si toca una rama compartida o un despliegue.
-
-![Maqueta comparativa: el hilo pregunta por preseleccionar; la documentación confirma cómo seleccionar la rama al ejecutar.](../assets/interfaz/10-2-contraste.svg)
-
-## Comprueba que lo entendiste
-
-- [ ] Puedo indicar qué persona escribió la respuesta marcada y volver al hilo.
-- [ ] Puedo anotar una conclusión con su límite: «La ayuda explica cómo elegir la rama al ejecutar. No encontré allí una opción de YAML para cambiar la selección inicial».
-- [ ] Puedo explicar la diferencia entre **rama predeterminada del repositorio** y **rama elegida para una ejecución**.
-
-Si desaparece el indicador o el hilo cambia, da prioridad a la documentación oficial y no atribuyas a GitHub lo que solo dice un comentario.
-
-[GitHub: cómo se destacan las respuestas](https://docs.github.com/en/discussions/managing-discussions-for-your-community/moderating-discussions#marking-a-comment-as-an-answer)
+**[Abrir el capítulo en su nueva ubicación](capitulos/10-respuestas-en-discussions.md)** · [Índice de la serie](README.md)
