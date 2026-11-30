@@ -1,6 +1,6 @@
 # 08 · GitHub Actions: ejecuta y lee tu primer flujo
 
-[← Índice](README.md) · [Anterior: GitHub Packages](07-github-packages.md)
+[← Índice](README.md) · [Anterior: GitHub Packages](07-github-packages.md) · [Siguiente: Lee un error en Actions](09-leer-un-error-en-actions.md)
 
 **Meta:** pedirle a GitHub que ejecute una tarea corta y encontrar su resultado. **Tiempo estimado:** 10 minutos. Usa un repositorio privado de práctica con permiso de escritura. No necesitas instalar nada, añadir secretos ni desplegar una web. Los ejecutores de GitHub pueden consumir minutos de tu cuota: revisa tu disponibilidad antes de correr el ejemplo. Si no puedes ejecutarlo, haz solo la lectura de las maquetas.
 

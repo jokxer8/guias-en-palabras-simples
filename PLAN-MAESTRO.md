@@ -20,8 +20,9 @@ Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprob
 | [06 · Tu primera Release](github/06-tu-primera-release.md) | Publicado | La Release muestra sus notas y la etiqueta abre los archivos esperados. |
 | [07 · GitHub Packages](github/07-github-packages.md) | Publicado | Identificar el nombre, la etiqueta y la visibilidad de un paquete sin instalarlo. |
 | [08 · GitHub Actions](github/08-github-actions.md) | Publicado | Ver una ejecución satisfactoria con «Práctica completada» en Summary. |
+| [09 · Lee un error en Actions](github/09-leer-un-error-en-actions.md) | Publicado | Encontrar el paso que falló y anotar el mensaje que explica el fallo. |
 
-**Avance editorial:** ocho capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
+**Avance editorial:** nueve capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
 
 ## Decisiones de edición
 
@@ -32,4 +33,4 @@ Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprob
 
 ## Sugerencias para el siguiente capítulo
 
-Probar el capítulo 08 con un lector antes de avanzar a comprobaciones de código. Un siguiente capítulo puede comparar un resultado correcto con otro fallido sobre un archivo de práctica, sin publicar paquetes ni desplegar proyectos.
+Probar la lectura de registros con un lector y comprobar si identifica el mensaje sin quedarse solo con el código de salida.

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="302" viewBox="0 0 900 302" role="img" aria-labelledby="title desc">
+<title id="title">El paso te muestra la causa</title><desc id="desc">El mensaje de práctica aparece encima del aviso de salida.</desc>
+<g font-family="system-ui, Segoe UI, Arial, sans-serif">
+<rect width="900" height="302" rx="18" fill="#FAF6EC"/><rect x="12" y="12" width="876" height="87" rx="12" fill="#14253B"/>
+<text x="32" y="42" font-size="16" font-weight="750" fill="#D7EBDF">09.2 / MAQUETA DE GITHUB</text>
+<text x="32" y="78" font-size="29" font-weight="750" fill="#FFFFFF">El paso te muestra la causa</text>
+<rect x="24" y="118" width="852" height="162" rx="10" fill="#FFFFFF" stroke="#ADC0B5"/><text x="46" y="149" font-size="18" font-weight="600" fill="#3A5368">Actions  /  Práctica de registros  /  practica</text><text x="46" y="183" font-size="22" font-weight="750" fill="#8A3032">×  Comprobar la opción</text><rect x="45" y="198" width="808" height="43" rx="10" fill="#FBE4E1" stroke="#C88784"/><text x="65" y="226" font-size="22" font-weight="600" fill="#732C2C">Práctica: seleccionaste falla.</text><text x="65" y="265" font-size="17" font-weight="600" fill="#3A5368">Process completed with exit code 1.</text>
+</g></svg>

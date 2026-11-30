@@ -19,11 +19,13 @@ Guías visuales en español para aprender tecnología haciendo. **Una guía, una
 
 - **[08 · GitHub Actions](github/08-github-actions.md)**: ejecuta una tarea manual y comprueba el resultado.
 
+- **[09 · Lee un error en Actions](github/09-leer-un-error-en-actions.md)**: encuentra el paso fallido y lee el mensaje que lo explica.
+
 ## Mapa del ejercicio de principio a fin
 
-![Repositorio e issue, commit y revisión, tablero y Release, y Packages y Actions para localizar instalables y comprobar tareas.](./assets/diagramas/mapa-github-desde-cero.svg)
+![Ruta de nueve capítulos: repositorio, tareas, cambios, entrega, paquetes, automatización y registros.](./assets/diagramas/mapa-github-desde-cero.svg)
 
-Las primeras seis guías siguen tu repositorio de práctica. Con la séptima consultas un paquete público sin instalarlo. La octava vuelve a tu repositorio para ejecutar una primera tarea manual y leer su resultado.
+Las primeras seis guías siguen tu repositorio de práctica. Después consultas un paquete público, ejecutas una tarea manual y aprendes a leer el registro cuando algo falla.
 
 [Índice y ejercicios](github/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
