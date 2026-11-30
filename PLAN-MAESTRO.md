@@ -2,13 +2,20 @@
 
 [Vista visual: Mapa del ejercicio de principio a fin](README.md#mapa-del-ejercicio-de-principio-a-fin)
 
-[Inicio](README.md) · [Ruta GitHub desde cero](github/README.md)
+[Inicio](README.md) · [GitHub desde cero](github/README.md) · [Linux de 0 a profesional](linux/README.md)
 
 ## Propósito
 
-Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprobación que el lector pueda repetir. La primera serie permite practicar en el navegador en un repositorio privado propio, sin instalar herramientas ni usar datos reales.
+Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprobación que el lector pueda repetir. Cada serie tiene su propio índice. GitHub se practica desde el navegador con datos de ejemplo. Linux empieza por reconocer sus componentes.
+
+| Serie | Publicados | Dónde continuar |
+|---|---:|---|
+| [GitHub desde cero](github/README.md) | 10 | [Ruta y estado](#ruta-y-estado) |
+| [Linux de 0 a profesional](linux/README.md) | 1 | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
 
 ## Ruta y estado
+
+La tabla siguiente corresponde a **GitHub desde cero**. Para instalación, controladores y administración, consulta el [Plan Maestro de Linux](linux/PLAN-MAESTRO.md).
 
 | Capítulo o tema | Estado | Comprobación del lector |
 |---|---|---|
@@ -23,7 +30,7 @@ Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprob
 | [09 · Lee un error en Actions](github/09-leer-un-error-en-actions.md) | Publicado | Encontrar el paso que falló y anotar el mensaje que explica el fallo. |
 | [10 · Comprueba una respuesta en Discussions](github/10-respuestas-en-discussions.md) | Publicado | Identificar una respuesta marcada y separar lo que documenta GitHub de lo que sugiere el hilo. |
 
-**Avance editorial:** diez capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
+**Avance editorial de GitHub:** diez capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
 
 ## Decisiones de edición
 

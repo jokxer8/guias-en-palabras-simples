@@ -1,6 +1,6 @@
 # GitHub desde cero
 
-[← Inicio](../README.md)
+[← Todas las series](../README.md) · [Plan Maestro de GitHub](../PLAN-MAESTRO.md#ruta-y-estado)
 
 **Objetivo:** usar GitHub para guardar un proyecto y organizar el trabajo sin depender de la terminal.
 

@@ -1,0 +1,18 @@
+# Plan Maestro · Linux de 0 a profesional
+
+[← Índice de Linux](README.md) · [Plan Maestro de la colección](../PLAN-MAESTRO.md)
+
+Los primeros capítulos no requieren terminal. Más adelante se distingue entre **mirar** y **cambiar**, y las prácticas de administración empiezan en una máquina virtual propia, sin discos físicos compartidos ni servicios expuestos a internet.
+
+| Tramo | Temas | Resultado que comprueba el lector | Estado |
+|---|---|---|---|
+| 01 | [Núcleo, distribución y escritorio](capitulos/01-que-es-linux.md) · Android, Debian, Ubuntu, AnduinOS y Kali | Explica por qué compartir núcleo no da compatibilidad entre aplicaciones. | Disponible |
+| 02 | Elegir según el equipo y probar sin instalar · recursos, aplicaciones y periféricos | Completa su ficha de compatibilidad y decide si vale la pena seguir. | Planificado |
+| 03 | Descarga, ISO, verificación y USB de arranque | Identifica la imagen correcta y comprueba su integridad antes de grabar un USB propio. | Planificado |
+| 04 | Instalación en disco virtual y primer arranque · instalación física como ruta posterior, con respaldo verificado y opción de detenerse | Reinicia la VM, retira la ISO virtual y confirma que arranca desde su disco virtual. | Planificado |
+| 05 | Wi-Fi, sonido y vídeo · identificación del dispositivo, controlador y firmware · fuentes oficiales para cada edición | Identifica una pieza y registra antes/después sin instalar controladores al azar. | Planificado |
+| 06 | Escritorio, archivos, terminal, paquetes y actualizaciones | Organiza una carpeta y deja el sistema actualizado desde fuentes reconocidas. | Planificado |
+| 07 | Usuarios y permisos, almacenamiento, procesos, servicios y registros | Diagnostica un servicio de práctica sin dar permisos excesivos. | Planificado |
+| 08 | Redes, SSH en red privada, respaldos, recuperación y automatización | Restaura un archivo y deja evidencia de un mantenimiento reproducible. | Planificado |
+
+Cada tema responde **¿Por qué? ¿Para qué? ¿Cómo? ¿Cuándo usarlo?**, con una ilustración o maqueta marcada, una tarea concreta y un resultado comprobable. Los requisitos y la interfaz se verifican por edición. Los mínimos del fabricante no equivalen a rendimiento garantizado.
