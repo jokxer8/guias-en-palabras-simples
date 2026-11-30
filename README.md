@@ -2,29 +2,21 @@
 
 # En palabras simples
 
-Guías visuales en español para aprender tecnología haciendo. Elige una serie, sigue los capítulos en orden y comprueba el resultado de cada práctica.
+Una biblioteca de guías visuales en español para aprender tecnología desde cero. Cada serie tiene su propio punto de partida. Puedes empezar por la que necesitas, sin haber leído las demás.
 
-## Empieza por aquí
+## Catálogo de guías
 
-| Serie | Qué aprenderás | Capítulos disponibles |
+| Serie | Qué puedes hacer al empezar | Capítulos publicados |
 |---|---|---:|
-| [GitHub desde cero](github/README.md) | Crea un repositorio, organiza tareas, revisa cambios y comprueba automatizaciones. | 10 |
-| [Linux de 0 a profesional](linux/README.md) | Entiende qué es Linux, elige una distribución y pruébala sin instalar. | 2 |
+| [GitHub desde cero](github/README.md) | Llevar un cambio desde la primera idea hasta una versión y comprobar qué pasó en cada paso. | 10 |
+| [Linux de 0 a profesional](linux/README.md) | Entender qué es Linux, elegir una distribución y comprobar qué funciona antes de instalar. | 2 |
 
-[Plan Maestro de la colección](PLAN-MAESTRO.md)
+[Ver el Plan Maestro de la colección](PLAN-MAESTRO.md)
 
-## Cómo usar estas guías
+## Cómo usar las guías
 
-Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**. Encontrarás un ejemplo visual, una práctica y una forma de comprobar el resultado. Las maquetas están identificadas y muestran datos de ejemplo.
+1. **Elige una serie.** Su índice indica qué necesitas, con qué capítulo empezar y cuáles están disponibles.
+2. **Lee y practica.** Cada tema explica **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?** Los diagramas explican ideas; las maquetas señalan qué buscar en pantalla.
+3. **Comprueba el resultado.** Cada ejercicio muestra qué deberías ver o poder explicar al terminar.
 
-## Mapa del ejercicio de principio a fin
-
-![Ruta de diez capítulos de GitHub: del primer repositorio a comprobar registros y respuestas.](./assets/diagramas/mapa-github-desde-cero.svg)
-
-En tu repositorio de práctica vas de la primera tarea a su entrega. Luego consultas un paquete público, ejecutas una tarea manual, aprendes a leer un fallo y contrastas una respuesta de la comunidad con la ayuda oficial.
-
-[Índice y ejercicios de GitHub](github/README.md) · [Trayecto del lector](PLAN-MAESTRO.md#ruta-y-estado)
-
-## Sigue practicando
-
-Explora el [portafolio académico](https://github.com/jokxer8/soluciones-programacion-academica) para ver ejemplos de documentación, ejercicios y resultados. También puedes volver al [perfil de Jokxer8](https://github.com/jokxer8#guías-visuales-en-palabras-simples).
+El estado «publicado» se refiere al material disponible, no a las prácticas que un lector haya completado.

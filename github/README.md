@@ -1,24 +1,48 @@
 # GitHub desde cero
 
-[← Todas las series](../README.md) · [Plan Maestro de GitHub](../PLAN-MAESTRO.md#ruta-y-estado)
+[← Catálogo de guías](../README.md) · [Plan Maestro de GitHub](PLAN-MAESTRO.md)
 
-**Objetivo:** usar GitHub para guardar un proyecto y organizar el trabajo sin depender de la terminal.
+Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revisó y cuándo se entregó, esta ruta te enseña a verlo en GitHub desde el navegador. Practicarás con un ejemplo: una lista de tareas a la que le vas agregando mejoras.
 
-Cada capítulo reúne temas cortos. Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**. Junto al «¿Cómo?» encontrarás una maqueta del paso y una señal para comprobar el resultado.
+## Antes de empezar
 
-| Guía | Qué harás | Estado |
+- Para los ejercicios prácticos, usa una cuenta de GitHub, un navegador y un repositorio **privado y propio**, llamado `mi-primer-proyecto`. No necesitas instalar Git ni usar la terminal.
+- Usa textos inventados. No subas archivos del trabajo, datos de clientes ni contraseñas.
+- Packages y Discussions tienen ejercicios de lectura. Actions es opcional: revisa los permisos y los minutos disponibles antes de ejecutar; también puedes seguir las maquetas.
+
+## Tu ruta de aprendizaje
+
+![Cinco etapas de GitHub: repositorio y tarea, cambio y revisión, tablero y versión, paquetes y automatización, registros y respuestas.](../assets/diagramas/mapa-github-desde-cero.svg)
+
+**Si nunca has usado GitHub**, empieza por 01–04. Si ya tienes un repositorio y quieres organizar una entrega, ve a 05–06. Si necesitas encontrar por qué falló una tarea, empieza por 08 y sigue con 09.
+
+### Empieza un proyecto y haz tu primer cambio
+
+| Capítulo | Qué comprobarás | Estado |
 |---|---|---|
 | [01 · Repositorio y README](01-repositorio-y-readme.md) | Crear tu espacio de práctica y escribir su presentación. | Disponible |
 | [02 · Tu primer issue](02-primer-issue.md) | Registrar una tarea y reconocer cuándo cerrarla. | Disponible |
 | [03 · Tu primer commit](03-primer-commit.md) | Crear un archivo, guardar el cambio y comprobarlo en el historial. | Disponible |
 | [04 · Ramas y pull requests](04-ramas-y-pull-requests.md) | Revisar un cambio y confirmar el cierre del issue al fusionarlo. | Disponible |
+
+### Organiza y entrega una versión
+
+| Capítulo | Qué comprobarás | Estado |
+|---|---|---|
 | [05 · GitHub Projects](05-github-projects.md) | Organizar tareas en un tablero sin copiarlas. | Disponible |
 | [06 · Tu primera Release](06-tu-primera-release.md) | Publicar una versión de práctica y verificar sus archivos desde la etiqueta. | Disponible |
+
+### Consulta paquetes, comprueba tareas e investiga dudas
+
+| Capítulo | Qué comprobarás | Estado |
+|---|---|---|
 | [07 · GitHub Packages](07-github-packages.md) | Localizar un paquete real y anotar su versión y visibilidad. | Disponible |
 | [08 · GitHub Actions](08-github-actions.md) | Ejecutar un flujo manual y encontrar el resultado en Summary. | Disponible |
 | [09 · Lee un error en Actions](09-leer-un-error-en-actions.md) | Encontrar el paso que falló y anotar el mensaje que explica el fallo. | Disponible |
 | [10 · Comprueba una respuesta en Discussions](10-respuestas-en-discussions.md) | Identificar una respuesta marcada y separar lo que documenta GitHub de lo que sugiere el hilo. | Disponible |
 
-**Para empezar:** una cuenta de GitHub y un navegador. Usaremos `mi-primer-proyecto` con contenido de ejemplo. Si apenas estás practicando, déjalo **privado**.
+## Comprueba tu recorrido
 
-> Git guarda versiones de tus archivos. GitHub te da un lugar para alojar ese trabajo y colaborar. En esta ruta vas a usar la interfaz web.
+Al terminar, intenta ubicar sin volver al tutorial el commit que cambió tu archivo, el pull request que lo incorporó y la etiqueta de la versión. Para una ejecución fallida, trata de nombrar el paso y el mensaje que explica el fallo. Si todavía no puedes hacerlo, vuelve al capítulo de esa tarea.
+
+**Dos palabras que conviene separar:** Git guarda versiones de archivos. GitHub aloja esos proyectos y ofrece herramientas para trabajar con otras personas. [El capítulo 01](01-repositorio-y-readme.md) es el punto de partida.
