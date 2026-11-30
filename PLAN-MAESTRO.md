@@ -21,8 +21,9 @@ Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprob
 | [07 · GitHub Packages](github/07-github-packages.md) | Publicado | Identificar el nombre, la etiqueta y la visibilidad de un paquete sin instalarlo. |
 | [08 · GitHub Actions](github/08-github-actions.md) | Publicado | Ver una ejecución satisfactoria con «Práctica completada» en Summary. |
 | [09 · Lee un error en Actions](github/09-leer-un-error-en-actions.md) | Publicado | Encontrar el paso que falló y anotar el mensaje que explica el fallo. |
+| [10 · Comprueba una respuesta en Discussions](github/10-respuestas-en-discussions.md) | Publicado | Identificar una respuesta marcada y separar lo que documenta GitHub de lo que sugiere el hilo. |
 
-**Avance editorial:** nueve capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
+**Avance editorial:** diez capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
 
 ## Decisiones de edición
 
@@ -33,4 +34,4 @@ Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprob
 
 ## Sugerencias para el siguiente capítulo
 
-Probar la lectura de registros con un lector y comprobar si identifica el mensaje sin quedarse solo con el código de salida.
+Probar los capítulos 09 y 10 con un lector. Anotar qué encuentra sin ayuda: el primer mensaje útil de un fallo y una afirmación del foro que pueda contrastar con la documentación oficial.

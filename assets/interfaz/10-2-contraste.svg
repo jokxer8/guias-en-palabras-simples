@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="274" viewBox="0 0 900 274" role="img" aria-labelledby="title desc">
+<title id="title">Separa la pregunta del paso confirmado</title><desc id="desc">El hilo pregunta por preselección; la ayuda explica la selección manual.</desc>
+<g font-family="system-ui, Segoe UI, Arial, sans-serif">
+<rect width="900" height="274" rx="18" fill="#FAF6EC"/><rect x="12" y="12" width="876" height="87" rx="12" fill="#14253B"/>
+<text x="32" y="42" font-size="16" font-weight="750" fill="#D7EBDF">10.2 / MAQUETA DE COMPARACIÓN</text>
+<text x="32" y="78" font-size="29" font-weight="750" fill="#FFFFFF">Separa la pregunta del paso confirmado</text>
+<rect x="24" y="120" width="413" height="132" rx="10" fill="#FFFFFF" stroke="#ADC0B5"/><text x="43" y="155" font-size="17" font-weight="750" fill="#3A5368">HILO #137079</text><text x="43" y="193" font-size="23" font-weight="600" fill="#14253B">¿Puedo preseleccionar</text><text x="43" y="223" font-size="23" font-weight="600" fill="#14253B">otra rama desde el YAML?</text><rect x="463" y="120" width="413" height="132" rx="10" fill="#D7EBDF" stroke="#ADC0B5"/><text x="482" y="155" font-size="17" font-weight="750" fill="#165642">DOCUMENTACIÓN OFICIAL</text><text x="482" y="193" font-size="23" font-weight="600" fill="#14253B">Abre Branch y elige</text><text x="482" y="223" font-size="23" font-weight="600" fill="#14253B">la rama al ejecutar.</text>
+</g></svg>

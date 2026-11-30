@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="285" viewBox="0 0 900 285" role="img" aria-labelledby="title desc">
+<title id="title">Ubica la respuesta marcada</title><desc id="desc">El encabezado identifica el autor de la respuesta marcada.</desc>
+<g font-family="system-ui, Segoe UI, Arial, sans-serif">
+<rect width="900" height="285" rx="18" fill="#FAF6EC"/><rect x="12" y="12" width="876" height="87" rx="12" fill="#14253B"/>
+<text x="32" y="42" font-size="16" font-weight="750" fill="#D7EBDF">10.1 / MAQUETA DE GITHUB</text>
+<text x="32" y="78" font-size="29" font-weight="750" fill="#FFFFFF">Ubica la respuesta marcada</text>
+<rect x="23" y="120" width="854" height="143" rx="10" fill="#FFFFFF" stroke="#ADC0B5"/><text x="46" y="153" font-size="18" font-weight="600" fill="#3A5368">GitHub Community  /  Discussions  /  #137079</text><text x="46" y="190" font-size="25" font-weight="600" fill="#14253B">¿Se puede preseleccionar otra rama?</text><rect x="46" y="208" width="140" height="35" rx="10" fill="#D7EBDF" stroke="#165642"/><text x="60" y="232" font-size="18" font-weight="750" fill="#165642">✓  Answered</text><text x="202" y="232" font-size="18" font-weight="600" fill="#14253B">therealdwright  →  Ver respuesta</text>
+</g></svg>

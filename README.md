@@ -21,11 +21,13 @@ Guías visuales en español para aprender tecnología haciendo. **Una guía, una
 
 - **[09 · Lee un error en Actions](github/09-leer-un-error-en-actions.md)**: encuentra el paso fallido y lee el mensaje que lo explica.
 
+- **[10 · Comprueba una respuesta en Discussions](github/10-respuestas-en-discussions.md)**: encuentra una respuesta marcada y compárala con la ayuda oficial.
+
 ## Mapa del ejercicio de principio a fin
 
 ![Ruta de nueve capítulos: repositorio, tareas, cambios, entrega, paquetes, automatización y registros.](./assets/diagramas/mapa-github-desde-cero.svg)
 
-Las primeras seis guías siguen tu repositorio de práctica. Después consultas un paquete público, ejecutas una tarea manual y aprendes a leer el registro cuando algo falla.
+En tu repositorio de práctica vas de la primera tarea a su entrega. Luego consultas un paquete público, ejecutas una tarea manual, aprendes a leer un fallo y contrastas una respuesta de la comunidad con la ayuda oficial.
 
 [Índice y ejercicios](github/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 

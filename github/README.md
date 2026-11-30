@@ -17,6 +17,7 @@ Cada capítulo reúne temas cortos. Cada tema responde **¿Por qué?**, **¿Para
 | [07 · GitHub Packages](07-github-packages.md) | Localizar un paquete real y anotar su versión y visibilidad. | Disponible |
 | [08 · GitHub Actions](08-github-actions.md) | Ejecutar un flujo manual y encontrar el resultado en Summary. | Disponible |
 | [09 · Lee un error en Actions](09-leer-un-error-en-actions.md) | Encontrar el paso que falló y anotar el mensaje que explica el fallo. | Disponible |
+| [10 · Comprueba una respuesta en Discussions](10-respuestas-en-discussions.md) | Identificar una respuesta marcada y separar lo que documenta GitHub de lo que sugiere el hilo. | Disponible |
 
 **Para empezar:** una cuenta de GitHub y un navegador. Usaremos `mi-primer-proyecto` con contenido de ejemplo. Si apenas estás practicando, déjalo **privado**.
 

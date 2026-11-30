@@ -1,6 +1,6 @@
 # 09 · GitHub Actions: encuentra el primer error
 
-[← Índice](README.md) · [Anterior: GitHub Actions](08-github-actions.md)
+[← Índice](README.md) · [Anterior: GitHub Actions](08-github-actions.md) · [Siguiente: Comprueba una respuesta](10-respuestas-en-discussions.md)
 
 Un círculo rojo te avisa que algo falló. El registro del paso te dice dónde empezar. **Meta:** encontrar el nombre del paso y la línea que explica un fallo. **Tiempo estimado:** 12 minutos. Usa el repositorio privado de la [guía 08](08-github-actions.md).
 
