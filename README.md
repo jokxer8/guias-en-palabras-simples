@@ -9,7 +9,7 @@ Guías visuales en español para aprender tecnología haciendo. Elige una serie,
 | Serie | Qué aprenderás | Capítulos disponibles |
 |---|---|---:|
 | [GitHub desde cero](github/README.md) | Crea un repositorio, organiza tareas, revisa cambios y comprueba automatizaciones. | 10 |
-| [Linux de 0 a profesional](linux/README.md) | Entiende qué es Linux, desde el teléfono hasta el servidor. | 1 |
+| [Linux de 0 a profesional](linux/README.md) | Entiende qué es Linux, elige una distribución y pruébala sin instalar. | 2 |
 
 [Plan Maestro de la colección](PLAN-MAESTRO.md)
 

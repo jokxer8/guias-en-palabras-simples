@@ -7,7 +7,7 @@ Los primeros capítulos no requieren terminal. Más adelante se distingue entre 
 | Tramo | Temas | Resultado que comprueba el lector | Estado |
 |---|---|---|---|
 | 01 | [Núcleo, distribución y escritorio](capitulos/01-que-es-linux.md) · Android, Debian, Ubuntu, AnduinOS y Kali | Explica por qué compartir núcleo no da compatibilidad entre aplicaciones. | Disponible |
-| 02 | Elegir según el equipo y probar sin instalar · recursos, aplicaciones y periféricos | Completa su ficha de compatibilidad y decide si vale la pena seguir. | Planificado |
+| 02 | [Elegir según el equipo y probar sin instalar](capitulos/02-elige-y-prueba-linux.md) · recursos, aplicaciones y periféricos | Completa su ficha de compatibilidad y decide si vale la pena seguir. | Disponible |
 | 03 | Descarga, ISO, verificación y USB de arranque | Identifica la imagen correcta y comprueba su integridad antes de grabar un USB propio. | Planificado |
 | 04 | Instalación en disco virtual y primer arranque · instalación física como ruta posterior, con respaldo verificado y opción de detenerse | Reinicia la VM, retira la ISO virtual y confirma que arranca desde su disco virtual. | Planificado |
 | 05 | Wi-Fi, sonido y vídeo · identificación del dispositivo, controlador y firmware · fuentes oficiales para cada edición | Identifica una pieza y registra antes/después sin instalar controladores al azar. | Planificado |

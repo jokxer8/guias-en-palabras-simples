@@ -6,12 +6,12 @@
 
 ## Propósito
 
-Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprobación que el lector pueda repetir. Cada serie tiene su propio índice. GitHub se practica desde el navegador con datos de ejemplo. Linux empieza por reconocer sus componentes.
+Enseñar tareas técnicas con palabras sencillas, una ilustración y una comprobación que el lector pueda repetir. Cada serie tiene su propio índice. GitHub se practica desde el navegador con datos de ejemplo. Linux empieza por reconocer sus componentes y comprobar compatibilidad sin instalarlo.
 
 | Serie | Publicados | Dónde continuar |
 |---|---:|---|
 | [GitHub desde cero](github/README.md) | 10 | [Ruta y estado](#ruta-y-estado) |
-| [Linux de 0 a profesional](linux/README.md) | 1 | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
+| [Linux de 0 a profesional](linux/README.md) | 2 | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
 
 ## Ruta y estado
 

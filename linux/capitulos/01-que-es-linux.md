@@ -1,6 +1,6 @@
 # 01 · ¿Qué es Linux y dónde lo usas?
 
-[Inicio](../README.md)
+[Inicio](../README.md) · [Siguiente: Elige y prueba Linux](02-elige-y-prueba-linux.md)
 
 **Meta:** distinguir el núcleo, la distribución y el escritorio. **Tiempo:** 8 minutos. No necesitas instalar nada.
 
