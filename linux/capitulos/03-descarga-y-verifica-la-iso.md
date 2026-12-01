@@ -1,6 +1,6 @@
 # 03 · Descarga y verifica tu ISO antes de usarla
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](02-elige-y-prueba-linux.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](02-elige-y-prueba-linux.md) · [Siguiente →](04-instala-linux-en-una-maquina-virtual.md)
 
 **Meta:** elegir la imagen correcta y comprobarla antes de arrancar. No necesitas grabar un USB ni instalar Linux para hacer este capítulo. **Tiempo estimado:** 12 minutos, sin contar la descarga.
 
