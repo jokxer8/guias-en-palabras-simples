@@ -23,3 +23,15 @@ Los números cuentan capítulos publicados. Los temas pendientes y las comprobac
 - Decir qué necesita el lector, qué puede cambiar la práctica y cómo comprobar el resultado. Usar datos de ejemplo y enlazar fuentes oficiales cuando ayuden.
 - Al añadir una serie, usar la misma estructura: `README.md` (índice de la serie), `PLAN-MAESTRO.md` y `capitulos/` para las lecturas numeradas. Enlazar el índice y el plan desde el catálogo.
 - En cada capítulo, mantener este orden de navegación: catálogo, índice de la serie, Plan Maestro y, cuando existan, capítulo anterior y siguiente. Los mapas y los ejercicios solo se enlazan desde la serie a la que pertenecen.
+
+## Antes de publicar: prueba de navegación y lectura
+
+| Paso | Comprobación |
+|---|---|
+| Localización | Desde el catálogo, entra a cada serie y abre el primer y último capítulo. Los archivos numerados viven solo en `capitulos/`, sin fichas espejo fuera. |
+| Secuencia | Avanza y retrocede entre capítulos. Comprueba los enlaces del capítulo nuevo y sus vecinos. |
+| Visual | Abre cada imagen. Confirma que la maqueta está rotulada y que su texto explica cómo localizar el control o resultado. |
+| Práctica | Anota si alguien que empieza pudo completar el ejercicio y dónde se detuvo. Una lectura editorial no equivale a ejecutar la práctica. |
+| Rutas movidas | Revisa usos en perfiles e índices. Solo un enlace a una revisión fija preserva una versión histórica; los índices deben apuntar al capítulo vigente. |
+
+Si se detecta un fallo, anota serie, capítulo, revisión, acción y resultado esperado. Una corrección editorial no cuenta como capítulo nuevo.
