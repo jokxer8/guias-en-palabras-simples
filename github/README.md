@@ -41,6 +41,12 @@ Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revis�
 | [09 · Lee un error en Actions](capitulos/09-leer-un-error-en-actions.md) | Encontrar el paso que falló y anotar el mensaje que explica el fallo. | Disponible |
 | [10 · Comprueba una respuesta en Discussions](capitulos/10-respuestas-en-discussions.md) | Identificar una respuesta marcada y separar lo que documenta GitHub de lo que sugiere el hilo. | Disponible |
 
+### Reporta y revisa un cambio concreto
+
+| Capítulo | Qué comprobarás | Estado |
+|---|---|---|
+| [11 · Reporta un enlace roto](capitulos/11-reportar-un-enlace-roto.md) | Otra persona puede repetir el fallo a partir del issue y entender qué se considera resuelto. | Disponible |
+
 ## Comprueba tu recorrido
 
 Al terminar, intenta ubicar sin volver al tutorial el commit que cambió tu archivo, el pull request que lo incorporó y la etiqueta de la versión. Para una ejecución fallida, trata de nombrar el paso y el mensaje que explica el fallo. Si todavía no puedes hacerlo, vuelve al capítulo de esa tarea.

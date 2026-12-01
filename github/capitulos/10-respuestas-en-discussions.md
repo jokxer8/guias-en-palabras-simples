@@ -1,6 +1,6 @@
 # 10 · GitHub Discussions: comprueba una respuesta marcada
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-leer-un-error-en-actions.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-leer-un-error-en-actions.md) · [Siguiente →](11-reportar-un-enlace-roto.md)
 
 Ya encontraste una respuesta en un foro. ¿Resuelve tu pregunta o una parecida? **Meta:** leer una respuesta marcada y contrastar una afirmación concreta con la ayuda oficial. **Tiempo estimado:** 8 minutos. Solo vas a leer: no hace falta responder, votar ni ejecutar el código del hilo.
 
