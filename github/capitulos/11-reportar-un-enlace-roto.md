@@ -1,6 +1,6 @@
 # 11 · Reporta un enlace roto con un issue que se pueda comprobar
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-respuestas-en-discussions.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-respuestas-en-discussions.md) · [Siguiente →](12-revisar-un-cambio-pequeno.md)
 
 **Meta:** dejar una descripción que otra persona pueda seguir sin preguntarte dónde está el error. Usa tu repositorio privado de práctica, `mi-primer-proyecto`. **Tiempo estimado:** 12 minutos.
 

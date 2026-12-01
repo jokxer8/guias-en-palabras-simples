@@ -46,6 +46,7 @@ Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revis�
 | Capítulo | Qué comprobarás | Estado |
 |---|---|---|
 | [11 · Reporta un enlace roto](capitulos/11-reportar-un-enlace-roto.md) | Otra persona puede repetir el fallo a partir del issue y entender qué se considera resuelto. | Disponible |
+| [12 · Revisa un cambio pequeño](capitulos/12-revisar-un-cambio-pequeno.md) | Solo cambia el enlace acordado; al funcionar en la rama predeterminada, el issue queda cerrado. | Disponible |
 
 ## Comprueba tu recorrido
 

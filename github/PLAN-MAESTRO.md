@@ -19,9 +19,10 @@ Llevar un cambio pequeño desde una idea hasta una versión publicada, y enseña
 | [09 · Lee un error en Actions](capitulos/09-leer-un-error-en-actions.md) | Publicado | Encontrar el paso que falló y anotar el mensaje que explica el fallo. |
 | [10 · Comprueba una respuesta en Discussions](capitulos/10-respuestas-en-discussions.md) | Publicado | Identificar una respuesta marcada y separar lo que documenta GitHub de lo que sugiere el hilo. |
 | [11 · Reporta un enlace roto](capitulos/11-reportar-un-enlace-roto.md) | Publicado | El issue separa pasos, resultado observado y criterio de cierre. |
+| [12 · Revisa un cambio pequeño](capitulos/12-revisar-un-cambio-pequeno.md) | Publicado | Verifica el cambio de una línea, el enlace por destino y el estado del issue. |
 
-**Avance editorial:** once capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
+**Avance editorial:** doce capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
 
 ## Próximo paso propuesto
 
-Probar los capítulos 09 y 10 con una persona que recién empieza. Observar si puede señalar la primera línea útil de un error y distinguir qué dice el foro de lo que confirma la documentación oficial. Registrar esos resultados y probar si otra persona puede repetir el fallo descrito en el capítulo 11.
+Probar los capítulos 09 y 10 con una persona que recién empieza. Observar si puede señalar la primera línea útil de un error y distinguir qué dice el foro de lo que confirma la documentación oficial. Registrar esos resultados y probar el ejercicio encadenado de los capítulos 11 y 12: reproducir el fallo, proponer el cambio y verificar qué quedó intacto.
