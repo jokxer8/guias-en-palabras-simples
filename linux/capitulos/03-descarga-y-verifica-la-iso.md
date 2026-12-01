@@ -1,0 +1,39 @@
+# 03 · Descarga y verifica tu ISO antes de usarla
+
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](02-elige-y-prueba-linux.md)
+
+**Meta:** elegir la imagen correcta y comprobarla antes de arrancar. No necesitas grabar un USB ni instalar Linux para hacer este capítulo. **Tiempo estimado:** 12 minutos, sin contar la descarga.
+
+## 1. Elige la imagen de instalación correcta
+
+**¿Por qué?** Una edición de servidor o una imagen para otro procesador puede no servir para la práctica de escritorio.
+
+**¿Para qué?** Para descargar una sola vez lo que necesitas y saber exactamente qué archivo revisar.
+
+**¿Cómo?** Abre el [directorio oficial de versiones de Ubuntu](https://releases.ubuntu.com/), elige una versión Desktop LTS con soporte y confirma su arquitectura. `amd64` significa x86-64, tanto para procesadores Intel como AMD compatibles; no significa «solo AMD». Si tu equipo es ARM, comprueba qué imagen y herramienta admite tu modelo. El siguiente capítulo sigue la ruta x86-64. Descarga el archivo `.iso`, `SHA256SUMS` y `SHA256SUMS.gpg` de la misma versión; anota el nombre completo de la ISO. Una ISO es un archivo que la máquina virtual puede leer como un disco de instalación.
+
+**¿Cuándo usarlo?** Antes de una práctica en máquina virtual o de preparar un USB de prueba.
+
+![Maqueta de un listado oficial: selección Desktop para x86-64 y los dos archivos de verificación de la misma versión.](../assets/03-1-elegir-iso.svg)
+
+## 2. Comprueba de quién viene la referencia y si coincide la ISO
+
+**¿Por qué?** Una descarga puede quedar incompleta. Además, encontrar una huella que coincide en un sitio desconocido no prueba su origen.
+
+**¿Para qué?** SHA-256 genera una huella del contenido. La firma digital valida el archivo de huellas contra una clave oficial que ya comprobaste. Son dos comprobaciones distintas.
+
+**¿Cómo?** Sigue la [verificación oficial de Canonical](https://documentation.ubuntu.com/security/software-integrity/image-verification/) para obtener y comprobar la clave oficial, y verificar la firma de `SHA256SUMS`. «No public key» significa que todavía no verificaste la firma. Luego calcula la huella de **tu ISO**, no la de `SHA256SUMS`. En la carpeta de descarga, usa solo la opción de tu sistema y sustituye `TU-ARCHIVO.iso` por el nombre real:
+
+| Sistema | Comando |
+|---|---|
+| Windows, PowerShell | `Get-FileHash -Algorithm SHA256 -LiteralPath './TU-ARCHIVO.iso'` |
+| Linux | `sha256sum -- './TU-ARCHIVO.iso'` |
+| macOS | `shasum -a 256 './TU-ARCHIVO.iso'` |
+
+Compara los 64 caracteres hexadecimales con la línea de ese archivo exacto en el `SHA256SUMS` ya autenticado. Mayúsculas y minúsculas son equivalentes. Si la firma queda sin verificar o la huella no coincide, no arranques la imagen: vuelve a la fuente oficial y repite. Una huella que coincide con una lista no autenticada solo confirma coincidencia con esa lista.
+
+**¿Cuándo usarlo?** Cada vez que cambies de versión, arquitectura o archivo descargado, aunque el nombre se parezca.
+
+![Maqueta de comprobación: firma verificada primero y huella completa coincidente después; las huellas abreviadas solo ilustran.](../assets/03-2-verificar.svg)
+
+**Comprueba:** registra en una nota privada «archivo exacto · firma verificada sí/no · SHA-256 coincide sí/no». Si ambos resultados son positivos, puedes usar la ISO directamente en la VM del capítulo 04. Si en cambio vas a probar periféricos por USB, sigue la [guía oficial para crear un USB](https://documentation.ubuntu.com/desktop/en/latest/how-to/create-a-bootable-usb-stick/) con uno tuyo que puedas borrar. La escritura elimina su contenido: identifica modelo y capacidad antes de confirmar.

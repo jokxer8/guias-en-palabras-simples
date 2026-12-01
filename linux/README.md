@@ -12,6 +12,7 @@
 |---|---|---|
 | [01 · ¿Qué es Linux y dónde lo usas?](capitulos/01-que-es-linux.md) | Distinguir núcleo, distribución y escritorio. Comparar Android, Debian, Ubuntu, AnduinOS y Kali. | Puedes explicar por qué compartir un núcleo no hace que dos sistemas ejecuten las mismas aplicaciones. |
 | [02 · Elige y prueba Linux sin instalarlo](capitulos/02-elige-y-prueba-linux.md) | Revisar memoria, procesador, programas y periféricos. Si quieres, probar el escritorio desde un USB. | Puedes anotar qué funcionó, qué falló y qué quedó sin probar antes de decidir si continúas. |
+| [03 · Descarga y verifica la ISO](capitulos/03-descarga-y-verifica-la-iso.md) | Elegir la imagen correcta y distinguir la firma de la huella SHA-256. | Puedes anotar la imagen exacta y el resultado de ambas comprobaciones. |
 
 ## Elige cómo empezar
 
@@ -23,7 +24,7 @@
 
 | Etapa | Qué aprenderás | Estado |
 |---|---|---|
-| Preparar e instalar | Descargar y comprobar una imagen oficial; instalar primero en un disco virtual de práctica. | Planificada |
+| Instalar en una máquina virtual | Practicar primero en un disco virtual nuevo. La instalación en un disco físico no forma parte de esta práctica. | Planificada |
 | Resolver problemas de hardware | Identificar qué dispositivo falla y distinguir controlador, firmware y configuración. | Planificada |
 | Usar y mantener el sistema | Manejar archivos, terminal, paquetes, actualizaciones, permisos y servicios. | Planificada |
 | Administrar y recuperar | Practicar redes privadas, automatización, respaldos y restauración. | Planificada |
