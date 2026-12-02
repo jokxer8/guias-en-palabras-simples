@@ -1,6 +1,6 @@
 # 04 · Instala Linux en una máquina virtual y comprueba que arranca
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](03-descarga-y-verifica-la-iso.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](03-descarga-y-verifica-la-iso.md) · [Siguiente →](05-identifica-un-dispositivo.md)
 
 **Meta:** instalar Ubuntu Desktop en un disco virtual vacío y arrancar sin la ISO. Esta ruta es para un equipo x86-64 con VirtualBox ya instalado, espacio libre suficiente y la ISO verificada del capítulo 03. **Tiempo estimado:** 25–45 minutos, según el equipo.
 
