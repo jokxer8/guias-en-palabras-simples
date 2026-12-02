@@ -1,6 +1,6 @@
 # 12 · Revisa un pull request: un cambio, una comprobación
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](11-reportar-un-enlace-roto.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](11-reportar-un-enlace-roto.md) · [Siguiente →](13-enlace-permanente.md)
 
 **Meta:** corregir el enlace de «Guía rápida» y verificar que la propuesta no toca nada más. Necesitas el issue del capítulo 11 y tu repositorio privado de práctica. **Tiempo estimado:** 12 minutos.
 

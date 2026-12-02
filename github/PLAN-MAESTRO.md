@@ -20,8 +20,9 @@ Llevar un cambio pequeño desde una idea hasta una versión publicada, y enseña
 | [10 · Comprueba una respuesta en Discussions](capitulos/10-respuestas-en-discussions.md) | Publicado | Identificar una respuesta marcada y separar lo que documenta GitHub de lo que sugiere el hilo. |
 | [11 · Reporta un enlace roto](capitulos/11-reportar-un-enlace-roto.md) | Publicado | El issue separa pasos, resultado observado y criterio de cierre. |
 | [12 · Revisa un cambio pequeño](capitulos/12-revisar-un-cambio-pequeno.md) | Publicado | Verifica el cambio de una línea, el enlace por destino y el estado del issue. |
+| [13 · Comparte un enlace que no cambie](capitulos/13-enlace-permanente.md) | Publicado | Verifica dos enlaces para el mismo archivo, uno con rama y otro con commit. |
 
-**Avance editorial:** doce capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
+**Avance editorial:** trece capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
 
 ## Próximo paso propuesto
 
