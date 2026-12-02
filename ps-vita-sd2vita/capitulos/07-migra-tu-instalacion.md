@@ -11,14 +11,25 @@
 - **¿Cómo?** Compara origen, respaldo y destino, incluidos los archivos ocultos.
 - **¿Cuándo usarlo?** Cuando la original todavía funciona y quieres mantener la instalación.
 
-## Copia antes de cambiar
+## 1. Haz el respaldo antes de cambiar
 
-1. Apaga completamente la Vita; no la dejes en reposo. Retira la microSD original y colócala en el lector. Si Windows pide formatearla, **cancela**. En ese caso prueba la copia por FTP con la original otra vez en la consola.
+1. Apaga completamente la Vita; no la dejes en reposo. Retira la microSD original y colócala en el lector. Si Windows pide formatearla, **cancela**. En ese caso, vuelve a colocar la original con la Vita apagada y usa la [copia al PC por FTP](08-transferencia-ftp.md#1-de-la-vita-al-pc-haz-el-respaldo). Los pasos 2 y 3 son para el lector de Windows; el paso 4 aplica a ambos métodos.
 2. En el Explorador de Windows, activa **Elementos ocultos**. En **Opciones del Explorador → Ver**, desmarca temporalmente **Ocultar archivos protegidos del sistema operativo**. No muevas ni borres datos de la original.
 3. Copia el **contenido de la raíz** a una carpeta local nueva. Comprueba que no haya errores y revisa las carpetas esperadas. `app` contiene datos de aplicaciones, `appmeta` metadatos, `license` licencias, `data` datos de aplicaciones y `user` datos de usuario, incluidas partidas según el juego. No todos los equipos tienen todos esos directorios. `System Volume Information` lo gestiona Windows y no es un dato de Vita que debas migrar.
 4. Comprueba el respaldo comparando recuento, tamaños y, si puedes, huellas SHA-256 de los archivos seleccionados en origen y destino. Abre algunos archivos que puedas leer. Si hay diferencias, anótalas y resuélvelas antes de seguir.
-5. Expulsa la original y guárdala intacta. Prepara la nueva según el capítulo 05. Copia lo que hay **dentro del respaldo** a la raíz del nuevo volumen: debe verse `app` directamente en la unidad si estaba en el origen, no dentro de una carpeta «Respaldo».
-6. Repite la comparación, expulsa la nueva de forma segura y colócala con la Vita apagada. Enciéndela y pasa a las verificaciones del capítulo 09. Vuelve a ocultar los archivos protegidos en Windows.
+## 2. Elige la ruta para copiar a la nueva
+
+Guarda la original intacta y prepara solo la nueva según el [capítulo 05](05-prepara-microsd-en-windows.md).
+
+| Situación | Qué hacer |
+|---|---|
+| Windows abre la nueva y confirmas que es la unidad correcta | Copia **el contenido** del respaldo a la raíz del volumen; si en el origen había una carpeta `app`, debe quedar directamente en la unidad, no dentro de «Respaldo». Compara los archivos, expulsa la nueva y colócala con la Vita apagada. |
+| Windows no lee la nueva, pero la Vita sí la monta | Cancela el aviso de formato de Windows. Sigue la [copia del PC a la Vita](08-transferencia-ftp.md#2-del-pc-a-la-vita-confirma-el-destino-antes-de-escribir) solo si puedes abrir VitaShell sin la tarjeta original y comprobar qué unidad es la nueva. |
+| Ambas microSD usan el mismo adaptador y no puedes acceder a la nueva sin depender de la original | **Detente en el respaldo verificado.** Guarda la original intacta. No cambies tarjetas con la consola encendida ni escribas en una unidad elegida por su nombre. |
+
+La [transferencia documentada para la instalación inicial de YAMT](https://vita.hacks.guide/yamt.html#section-iii---transferring-data) parte de una **memoria Sony o un almacenamiento interno** como origen. En ese ejemplo, la nueva SD2Vita se monta temporalmente en `uma0:`. No significa que `uma0:` sea siempre el destino ni que dos microSD con un solo adaptador estén disponibles al mismo tiempo.
+
+Cuando hayas comprobado la copia en la nueva, pasa al [capítulo 09](09-validacion-final.md). Si cambiaste la vista del Explorador, vuelve a ocultar los archivos protegidos.
 
 Una carpeta llena de instaladores VPK no equivale a una copia completa de lo que había en `ux0:`. Conserva los archivos propios y las licencias sin alterar; copiar archivos no reinstala el firmware.
 

@@ -26,7 +26,7 @@ En el caso de la guía, el propietario reportó que la preparación en Windows l
 
 ## Si ya tienes YAMT y VitaDeploy
 
-Con la original guardada y solo la nueva dentro del adaptador, abre VitaDeploy desde el almacenamiento desde el cual ya sea accesible. En **Miscellaneous → Format a storage device**, verifica **Target: SD2Vita** y **Filesystem: TexFAT** antes de confirmar. Si al cambiar de tarjeta VitaDeploy desaparece, vuelve a la original: no selecciones otro destino para salir del paso. Conserva los ajustes originales y usa VitaShell para transferir si Windows no puede montar el resultado.
+Con la original guardada y solo la nueva dentro del adaptador, abre VitaDeploy desde el almacenamiento desde el cual ya sea accesible. En **Miscellaneous → Format a storage device**, verifica **Target: SD2Vita** y **Filesystem: TexFAT** antes de confirmar. Si al cambiar de tarjeta VitaDeploy desaparece, vuelve a la original: no selecciones otro destino para salir del paso. Si Windows no puede montar el resultado, **no aceptes el formato que ofrece Windows**. Antes de escribir archivos, sigue la [comprobación del destino en el capítulo 07](07-migra-tu-instalacion.md#2-elige-la-ruta-para-copiar-a-la-nueva). VitaShell solo sirve para la copia de vuelta si puede abrirse sin la tarjeta original y la Vita ha montado la nueva.
 
 ## Ruta de Windows con Win32 Disk Imager
 
