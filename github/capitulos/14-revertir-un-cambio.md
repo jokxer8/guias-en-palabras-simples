@@ -1,0 +1,33 @@
+# 14 · Deshaz un cambio sin borrar el historial
+
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](13-enlace-permanente.md)
+
+**Meta:** Revertir un pull request de práctica y comprobar qué se deshizo. Usa solo tu repositorio privado `mi-primer-proyecto`. **Tiempo estimado:** 15 minutos.
+
+## 1. Crea un cambio descartable y deja evidencia
+
+**¿Por qué?** Si practicas con un arreglo real, puedes romper algo útil. Una prueba separada hace inequívoco qué se debe deshacer.
+
+**¿Para qué?** Para tener dos estados comparables sin tocar el arreglo del capítulo 12.
+
+**¿Cómo?** En la rama predeterminada, crea el archivo aparte `aviso-practica.md`, con una línea: `Aviso: en revisión.`. Crea una rama de práctica desde ahí. Cambia solo esa línea por `Aviso: listo.` y abre un pull request hacia la rama predeterminada. Comprueba **Files changed**; debe mostrar ese único archivo. Si las reglas de tu repositorio lo permiten, fusiónalo en GitHub y verifica que la rama predeterminada muestre `Aviso: listo.`. No modifiques el README de la práctica anterior.
+
+**¿Cuándo usarlo?** Cuando quieres aprender a revertir sin tocar trabajo real ni modificar una rama protegida.
+
+![Maqueta: Antes del PR; Aviso: en revisión.; aviso-practica.md; Después del PR; Aviso: listo.; Un archivo, una línea.](../../assets/interfaz/14-1-revertir-un-cambio.svg)
+
+## 2. Revisa la reversión antes de fusionarla
+
+**¿Por qué?** Revertir añade un cambio inverso; no borra lo ocurrido. Puede entrar en conflicto si después se modificó lo mismo.
+
+**¿Para qué?** Para recuperar el estado deseado sin reescribir el historial.
+
+**¿Cómo?** Abre el PR fusionado y pulsa **Revert** si GitHub lo muestra. Completa la propuesta de reversión apuntando a la rama predeterminada. Antes de fusionar, abre **Files changed**: la línea añadida debe ser `Aviso: en revisión.` y la eliminada, `Aviso: listo.`. Si falta el botón, hay conflicto o aparece un archivo inesperado, detente y anota qué pasó. Si el diff coincide y tienes permiso, fusiona y revisa el archivo y su historial.
+
+**¿Cuándo usarlo?** Cuando un cambio ya se incorporó y necesitas deshacer sus efectos dejando registro. En un equipo, coordina antes de revertir.
+
+![Maqueta: Pull request original; Aviso: listo.; Merged; Pull request de reversión; Aviso: en revisión.; Revisa Files changed.](../../assets/interfaz/14-2-revertir-un-cambio.svg)
+
+**Comprueba:** La rama predeterminada vuelve a mostrar `Aviso: en revisión.`. El historial conserva la introducción del cambio y su reversión; los archivos de los capítulos 11 y 12 quedan intactos.
+
+[GitHub Docs: revertir un pull request](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/reverting-a-pull-request)

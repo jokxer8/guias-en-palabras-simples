@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="218" viewBox="0 0 780 218" role="img" aria-labelledby="title desc">
+<title id="title">Revisa la reversión antes de fusionarla</title><desc id="desc">Pull request original. Aviso: listo.. Merged. Pull request de reversión. Aviso: en revisión.. Revisa Files changed</desc>
+<rect width="780" height="218" rx="18" fill="#0d2231"/><rect x="28" y="27" width="15" height="4" rx="2" fill="#ff8e80"/>
+<g font-family="system-ui,sans-serif"><text x="54" y="34" fill="#bfedda" font-size="14" letter-spacing="1.2">EN PALABRAS SIMPLES · GITHUB · MAQUETA</text>
+<g transform="translate(28 63)"><rect width="339" height="124" rx="12" fill="#1c374e" stroke="#476c88"/><text x="17" y="29" fill="#fff6eb" font-weight="700" font-size="19">Pull request original</text><text x="17" y="65" fill="#fff6eb" font-size="19">Aviso: listo.</text><text x="17" y="99" fill="#cfede5" font-size="15">Merged</text></g>
+<g transform="translate(413 63)"><rect width="339" height="124" rx="12" fill="#214b44" stroke="#629787"/><text x="17" y="29" fill="#fff6eb" font-weight="700" font-size="19">Pull request de reversión</text><text x="17" y="65" fill="#fff6eb" font-size="19">Aviso: en revisión.</text><text x="17" y="99" fill="#cfede5" font-size="15">Revisa Files changed</text></g>
+<path d="M377 125h25m-8-8 8 8-8 8" fill="none" stroke="#f5c3ad" stroke-width="2.5"/></g></svg>

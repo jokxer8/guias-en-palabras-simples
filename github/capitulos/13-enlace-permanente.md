@@ -1,6 +1,6 @@
 # 13 · Comparte un enlace que no cambie
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](12-revisar-un-cambio-pequeno.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](12-revisar-un-cambio-pequeno.md) · [Siguiente →](14-revertir-un-cambio.md)
 
 **Meta:** Compartir una revisión concreta de un archivo desde el navegador. No necesitas permisos de edición. **Tiempo estimado:** 8 minutos.
 
