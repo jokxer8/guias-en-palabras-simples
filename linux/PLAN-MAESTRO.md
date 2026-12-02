@@ -11,7 +11,7 @@ Los primeros capítulos no requieren terminal. Más adelante se distingue entre 
 | 03 | [Descarga, ISO, firma y huella](capitulos/03-descarga-y-verifica-la-iso.md) · USB como alternativa de prueba | Verifica la firma y la huella de la imagen antes de usarla. | Disponible |
 | 04 | [Instalación en disco virtual y primer arranque](capitulos/04-instala-linux-en-una-maquina-virtual.md) · instalación física como ruta posterior, con respaldo verificado y opción de detenerse | Arranca sin la ISO y comprueba que conserva un archivo tras reiniciar. | Disponible |
 | 05 | [05 · Identifica un dispositivo que Linux no reconoce](capitulos/05-identifica-un-dispositivo.md) | El invitado muestra Ethernet virtual y el Wi-Fi físico queda sin probar. | Disponible |
-| 06 | Escritorio, archivos, terminal, paquetes y actualizaciones | Organiza una carpeta y deja el sistema actualizado desde fuentes reconocidas. | Planificado |
+| 06 | [06 · Encuentra tus archivos y actualiza tus aplicaciones](capitulos/06-archivos-y-actualizaciones.md) | Encuentras prueba.txt y distingues actualizaciones normales de un cambio de versión. | Disponible |
 | 07 | Usuarios y permisos, almacenamiento, procesos, servicios y registros | Diagnostica un servicio de práctica sin dar permisos excesivos. | Planificado |
 | 08 | Redes, SSH en red privada, respaldos, recuperación y automatización | Restaura un archivo y deja evidencia de un mantenimiento reproducible. | Planificado |
 

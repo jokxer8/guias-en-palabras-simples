@@ -15,6 +15,7 @@
 | [03 · Descarga y verifica la ISO](capitulos/03-descarga-y-verifica-la-iso.md) | Elegir la imagen correcta y distinguir la firma de la huella SHA-256. | Puedes anotar la imagen exacta y el resultado de ambas comprobaciones. |
 | [04 · Instala Linux en una máquina virtual](capitulos/04-instala-linux-en-una-maquina-virtual.md) | Instalar en un disco virtual nuevo, retirar la ISO e iniciar el sistema. | Ubuntu abre sin la ISO y puedes volver a abrir un archivo después de reiniciar. |
 | [05 · Identifica un dispositivo que Linux no reconoce](capitulos/05-identifica-un-dispositivo.md) | Identificar qué hardware ve Linux sin instalar controladores. | El invitado muestra Ethernet virtual y el Wi-Fi físico queda sin probar. |
+| [06 · Encuentra tus archivos y actualiza tus aplicaciones](capitulos/06-archivos-y-actualizaciones.md) | Ver un mismo archivo en Archivos y en la terminal; revisar actualizaciones ordinarias. | Encuentras prueba.txt y distingues actualizaciones normales de un cambio de versión. |
 
 ## Elige cómo empezar
 
@@ -28,7 +29,7 @@
 |---|---|---|
 | Instalación física | Considerarla solo después de una prueba de compatibilidad y con un respaldo verificado. Queda fuera de los capítulos 03 y 04. | Planificada |
 | Resolver problemas de hardware | Identificar dispositivo y controlador; aplicar soluciones específicas queda para otra práctica. | Iniciada en 05 |
-| Usar y mantener el sistema | Manejar archivos, terminal, paquetes, actualizaciones, permisos y servicios. | Planificada |
+| Usar y mantener el sistema | Ya puedes ubicar archivos y revisar actualizaciones; faltan permisos, procesos y servicios. | Iniciada en 06 |
 | Administrar y recuperar | Practicar redes privadas, automatización, respaldos y restauración. | Planificada |
 
 Las instrucciones de compatibilidad dependen del equipo y de la edición: un escritorio ligero puede ayudar, pero no sustituye comprobar tus aplicaciones, el Wi-Fi, el sonido y los periféricos. Si la prueba falla, anota el resultado antes de intentar instalar un controlador.

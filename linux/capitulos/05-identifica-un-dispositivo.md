@@ -1,6 +1,6 @@
 # 05 · Identifica un dispositivo que Linux no reconoce
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-instala-linux-en-una-maquina-virtual.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-instala-linux-en-una-maquina-virtual.md) · [Siguiente →](06-archivos-y-actualizaciones.md)
 
 **Meta:** Distinguir lo que detecta Ubuntu de lo que el dispositivo consigue hacer. Usa la VM del capítulo 04; la prueba física es opcional. **Tiempo estimado:** 12 minutos.
 
