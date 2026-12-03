@@ -2,7 +2,11 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](03-descarga-y-verifica-la-iso.md) · [Siguiente →](05-identifica-un-dispositivo.md)
 
+**Antes de empezar:** Identifica la ISO verificada y confirma que puedes usar VirtualBox y un disco virtual nuevo; si no, lectura. Consulta: [03](03-descarga-y-verifica-la-iso.md).
+
 **Meta:** instalar Ubuntu Desktop en un disco virtual vacío y arrancar sin la ISO. Esta ruta es para un equipo x86-64 con VirtualBox ya instalado, espacio libre suficiente y la ISO verificada del capítulo 03. **Tiempo estimado:** 25–45 minutos, según el equipo.
+
+**Si todavía no tienes VirtualBox:** consulta el [manual de instalación de Oracle](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/installation.html) para tu sistema anfitrión. Si el equipo es administrado por otra persona, no tienes permisos o la plataforma no es compatible con esta ruta, sigue las maquetas como lectura. No cambies la configuración del equipo a ciegas para continuar.
 
 ## 1. Prepara un equipo de práctica dentro del tuyo
 

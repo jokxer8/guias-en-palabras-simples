@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-elige-y-prueba-linux.md)
 
+**Antes de empezar:** No necesitas Linux, una cuenta ni instalar nada.
+
 **Meta:** distinguir el núcleo, la distribución y el escritorio. **Tiempo:** 8 minutos. No necesitas instalar nada.
 
 ## 1. El núcleo hace de puente con el equipo

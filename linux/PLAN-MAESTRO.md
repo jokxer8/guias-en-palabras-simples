@@ -1,19 +1,52 @@
 # Plan Maestro · Linux de 0 a profesional
 
-[← Índice de la serie](README.md) · [Carpeta de capítulos](capitulos/README.md) · [Plan Maestro de la colección](../PLAN-MAESTRO.md)
+[← Catálogo](../README.md) · [Índice de la serie](README.md) · [Carpeta de capítulos](capitulos/README.md)
 
-Los primeros capítulos no requieren terminal. Más adelante se distingue entre **mirar** y **cambiar**, y las prácticas de administración empiezan en una máquina virtual propia, sin discos físicos compartidos ni servicios expuestos a internet.
+## Empieza aquí
 
-| Tramo | Temas | Resultado que comprueba el lector | Estado |
+Los capítulos 01 y 02 se pueden leer sin instalar nada. Para el laboratorio publicado se usa Ubuntu Desktop en una máquina virtual compatible. Si no tienes equipo o permisos para crearla, usa las maquetas y anota «solo lectura»; no toques los discos del equipo para seguir.
+
+**Objetivo:** Pasar de entender qué es Linux a operar un laboratorio propio y diagnosticar problemas sencillos sin aplicar cambios a ciegas. La ruta de administración continúa en los capítulos planificados.
+
+Sigue 01 → 08. En 02 completa la ficha; si harás la prueba con USB, verifica primero la ISO en 03 y vuelve a 02. La ruta en VM continúa de 03 a 04.
+
+## Etapas y señales para avanzar
+
+| Capítulos | Etapa | Señal de que puedes continuar |
+|---|---|---|
+| 01–02 | Entiende y elige | Puedes explicar qué es una distribución y escoger una para tus necesidades. |
+| 03–04 | Prepara un laboratorio seguro | Verificas una ISO y arrancas Ubuntu desde su disco virtual; la prueba USB de 02 es opcional y se hace después de 03. |
+| 05–06 | Reconoce tu entorno y tus archivos | Sabes qué ve la VM, dónde está tu archivo y cómo revisar actualizaciones. |
+| 07–08 | Aprende a observar antes de cambiar | Cambias un permiso reversible y consultas un servicio sin modificar su estado. |
+
+## Secuencia publicada · 8 capítulos
+
+| Capítulo | De dónde vienes | Qué debes poder comprobar |
+|---|---|---|
+| [01 · ¿Qué es Linux y dónde lo usas?](capitulos/01-que-es-linux.md) | Ningún capítulo previo. | Distingues núcleo, distribución y escritorio con un ejemplo. |
+| [02 · Elige y prueba Linux sin instalarlo](capitulos/02-elige-y-prueba-linux.md) | [01](capitulos/01-que-es-linux.md) | Puedes justificar tu elección. Si no probaste periféricos, quedan «no probados». |
+| [03 · Descarga y verifica tu ISO antes de usarla](capitulos/03-descarga-y-verifica-la-iso.md) | [02](capitulos/02-elige-y-prueba-linux.md) | Anotas el nombre de la ISO, firma verificada y huella coincidente. |
+| [04 · Instala Linux en una máquina virtual y comprueba que arranca](capitulos/04-instala-linux-en-una-maquina-virtual.md) | [03](capitulos/03-descarga-y-verifica-la-iso.md) | Ubuntu arranca sin la ISO y `Documentos/prueba.txt` permanece tras reiniciar. |
+| [05 · Identifica un dispositivo que Linux no reconoce](capitulos/05-identifica-un-dispositivo.md) | [02](capitulos/02-elige-y-prueba-linux.md), [04](capitulos/04-instala-linux-en-una-maquina-virtual.md) | Distingues lo que el sistema detecta de lo que realmente funciona. |
+| [06 · Encuentra tus archivos y actualiza tus aplicaciones](capitulos/06-archivos-y-actualizaciones.md) | [04](capitulos/04-instala-linux-en-una-maquina-virtual.md) | Abres el mismo archivo desde el escritorio y la terminal y distingues actualizar de cambiar de versión. |
+| [07 · Entiende los permisos de un archivo](capitulos/07-permisos-de-un-archivo.md) | [06](capitulos/06-archivos-y-actualizaciones.md) | Retiras y recuperas un permiso de escritura sin cambiar el archivo original. |
+| [08 · Distingue un proceso de un servicio](capitulos/08-procesos-y-servicios.md) | [04](capitulos/04-instala-linux-en-una-maquina-virtual.md), [06](capitulos/06-archivos-y-actualizaciones.md) | Registras un PID y el estado del servicio sin detenerlo ni reiniciarlo. |
+
+**Si no puedes comprobarlo:** vuelve al requisito enlazado. Si hiciste la práctica como lectura, anota «solo lectura» y qué entendiste; no lo cuentes como ejecución. En esta serie, «publicado» indica que el capítulo está disponible, no que alguien haya completado la práctica.
+
+## Siguiente tramo: todavía no publicado
+
+Los números indican el orden propuesto, no una fecha. Se publican cuando existe una práctica segura y una forma de reconocer el resultado. Si un tema exige algo que aún no está explicado, se prepara primero ese requisito.
+
+| Capítulo previsto | Tema | Base publicada o prevista | Evidencia para darlo por listo |
 |---|---|---|---|
-| 01 | [Núcleo, distribución y escritorio](capitulos/01-que-es-linux.md) · Android, Debian, Ubuntu, AnduinOS y Kali | Explica por qué compartir núcleo no da compatibilidad entre aplicaciones. | Disponible |
-| 02 | [Elegir según el equipo y probar sin instalar](capitulos/02-elige-y-prueba-linux.md) · recursos, aplicaciones y periféricos | Completa su ficha de compatibilidad y decide si vale la pena seguir. | Disponible |
-| 03 | [Descarga, ISO, firma y huella](capitulos/03-descarga-y-verifica-la-iso.md) · USB como alternativa de prueba | Verifica la firma y la huella de la imagen antes de usarla. | Disponible |
-| 04 | [Instalación en disco virtual y primer arranque](capitulos/04-instala-linux-en-una-maquina-virtual.md) · instalación física como ruta posterior, con respaldo verificado y opción de detenerse | Arranca sin la ISO y comprueba que conserva un archivo tras reiniciar. | Disponible |
-| 05 | [05 · Identifica un dispositivo que Linux no reconoce](capitulos/05-identifica-un-dispositivo.md) | El invitado muestra Ethernet virtual y el Wi-Fi físico queda sin probar. | Disponible |
-| 06 | [06 · Encuentra tus archivos y actualiza tus aplicaciones](capitulos/06-archivos-y-actualizaciones.md) | Encuentras prueba.txt y distingues actualizaciones normales de un cambio de versión. | Disponible |
-| 07 | [07 · Entiende los permisos de un archivo](capitulos/07-permisos-de-un-archivo.md) | Quita y devuelve solo la escritura del propietario. | Disponible |
-| 08 | [08 · Distingue un proceso de un servicio](capitulos/08-procesos-y-servicios.md) | Anota un PID y el estado de una unidad sin modificarla. | Disponible |
-| Más adelante | Usuarios y grupos, almacenamiento, registros, redes privadas, respaldos y automatización | Diagnostica un servicio con sus registros y restaura un archivo de práctica. | Planificado |
+| 09 | Lee registros antes de dar un diagnóstico | 08 | Relacionas una entrada con su unidad, hora y mensaje sin exponer registros privados. |
+| 10 | Instala y retira un paquete de práctica | 06 y 07 | Identificas su origen y verificas qué cambió en la VM. |
+| 11 | Comprueba espacio y recupera una copia | 06 y 07 | Recuperas un archivo de práctica y comparas su huella. |
+| 12 | Entiende la red de tu VM | 05 y 08 | Distingues equipo anfitrión, invitado y puerta de enlace en un entorno privado. |
+| 13 | Gestiona usuarios y permisos compartidos | 07 | Verificas el acceso con una cuenta de laboratorio sin darle privilegios innecesarios. |
+| 14 | Configura y comprueba un servicio de laboratorio | 08, 09 y 13 | Observas estado y registro, y puedes revertir la configuración. |
+| 15 | Programa y verifica un respaldo pequeño | 09, 11 y 14 | Puedes comprobar cuándo corrió y restaurar lo que produjo. |
+| 16 | Proyecto integrador: opera y recupera tu laboratorio | 11–15 | Presentas evidencias de cambios, estado, respaldo y recuperación. |
 
-Cada tema responde **¿Por qué? ¿Para qué? ¿Cómo? ¿Cuándo usarlo?**, con una ilustración o maqueta marcada, una tarea concreta y un resultado comprobable. Los requisitos y la interfaz se verifican por edición. Los mínimos del fabricante no equivalen a rendimiento garantizado.
+**Rutas aparte:** la instalación física y las reparaciones de hardware dependen del modelo. No son requisitos para seguir la ruta en VM. Se documentarán como prácticas opcionales cuando tengan respaldo y criterios de recuperación.

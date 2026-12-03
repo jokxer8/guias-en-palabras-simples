@@ -4,6 +4,8 @@
 
 [← Catálogo de guías](../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Carpeta de capítulos](capitulos/README.md)
 
+**Desde cero:** [empieza por el capítulo 01](capitulos/01-que-es-linux.md). El [Plan Maestro](PLAN-MAESTRO.md) indica qué saber antes de cada capítulo, qué comprobar y qué viene después.
+
 ¿Tu equipo va lento? ¿Te hablaron de Ubuntu o Debian y no sabes qué cambiaría para ti? Empieza por entender qué hace Linux y comprobar qué programas y dispositivos necesitas. Los primeros capítulos no requieren instalar nada ni escribir comandos.
 
 ## Capítulos disponibles
@@ -27,7 +29,7 @@ Encuentra `prueba.txt` en el 06, usa una copia para aprender permisos en el 07 y
 
 - **Solo quieres entender qué es:** empieza por 01. No necesitas un equipo con Linux para hacer la práctica.
 - **Quieres saber si te conviene:** pasa a 02 con las especificaciones de tu equipo y una lista de los programas y periféricos que no puedes sustituir.
-- **Quieres probar en tu propio equipo:** hazlo solo con un USB tuyo cuyo contenido puedas borrar. La preparación borra ese USB. Selecciona la opción de prueba y no abras el instalador ni cambies las particiones.
+- **Quieres probar en tu propio equipo:** hazlo solo con un USB tuyo cuyo contenido puedas borrar. La preparación borra ese USB. Verifica la ISO en el capítulo 03 antes de preparar el USB; luego vuelve al 02 y elige la opción de prueba sin abrir el instalador ni cambiar particiones.
 
 ## Qué viene después
 

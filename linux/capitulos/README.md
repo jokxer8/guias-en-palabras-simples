@@ -3,3 +3,14 @@
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **[Empieza por el capítulo 01](01-que-es-linux.md).** Para elegir por tema, consulta el índice de la serie. Dentro de cada capítulo puedes volver al índice o pasar al anterior o siguiente.
+
+## Orden de lectura
+
+- [01 · ¿Qué es Linux y dónde lo usas?](01-que-es-linux.md)
+- [02 · Elige y prueba Linux sin instalarlo](02-elige-y-prueba-linux.md)
+- [03 · Descarga y verifica tu ISO antes de usarla](03-descarga-y-verifica-la-iso.md)
+- [04 · Instala Linux en una máquina virtual y comprueba que arranca](04-instala-linux-en-una-maquina-virtual.md)
+- [05 · Identifica un dispositivo que Linux no reconoce](05-identifica-un-dispositivo.md)
+- [06 · Encuentra tus archivos y actualiza tus aplicaciones](06-archivos-y-actualizaciones.md)
+- [07 · Entiende los permisos de un archivo](07-permisos-de-un-archivo.md)
+- [08 · Distingue un proceso de un servicio](08-procesos-y-servicios.md)

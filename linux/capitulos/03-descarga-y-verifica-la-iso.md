@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](02-elige-y-prueba-linux.md) · [Siguiente →](04-instala-linux-en-una-maquina-virtual.md)
 
+**Antes de empezar:** Ten la arquitectura del equipo y una edición compatible. Trabaja en tu sistema actual, sin arrancar la descarga. Consulta: [02](02-elige-y-prueba-linux.md).
+
 **Meta:** elegir la imagen correcta y comprobarla antes de arrancar. No necesitas grabar un USB ni instalar Linux para hacer este capítulo. **Tiempo estimado:** 12 minutos, sin contar la descarga.
 
 ## 1. Elige la imagen de instalación correcta
@@ -22,7 +24,9 @@
 
 **¿Para qué?** SHA-256 genera una huella del contenido. La firma digital valida el archivo de huellas contra una clave oficial que ya comprobaste. Son dos comprobaciones distintas.
 
-**¿Cómo?** Sigue la [verificación oficial de Canonical](https://documentation.ubuntu.com/security/software-integrity/image-verification/) para obtener y comprobar la clave oficial, y verificar la firma de `SHA256SUMS`. «No public key» significa que todavía no verificaste la firma. Luego calcula la huella de **tu ISO**, no la de `SHA256SUMS`. En la carpeta de descarga, usa solo la opción de tu sistema y sustituye `TU-ARCHIVO.iso` por el nombre real:
+**¿Cómo?** Sigue la [verificación oficial de Canonical](https://documentation.ubuntu.com/security/software-integrity/image-verification/) para obtener y comprobar la clave oficial, y verificar la firma de `SHA256SUMS`. «No public key» significa que todavía no verificaste la firma. Luego calcula la huella de **tu ISO**, no la de `SHA256SUMS`. Si nunca abriste una terminal, primero abre la carpeta donde guardaste los tres archivos. En Windows 11 puedes usar el menú de la carpeta **Abrir en Terminal** y elegir PowerShell; en Ubuntu, el menú **Abrir en una terminal** cuando esté disponible. Si abres la terminal desde el menú general, para situarte en la carpeta escribe `cd` y un espacio, arrastra la carpeta desde el explorador a la terminal si tu aplicación lo permite, verifica la ruta antes de pulsar Intro. Si tiene espacios y no quedó entre comillas, añade comillas dobles alrededor de la ruta. Puedes comprobar que ves la ISO con `ls` antes de calcular su huella. Si no puedes llegar a la carpeta, detente; no necesitas modificar permisos.
+
+Desde esa carpeta, usa solo la opción de tu sistema y sustituye `TU-ARCHIVO.iso` por el nombre real:
 
 | Sistema | Comando |
 |---|---|

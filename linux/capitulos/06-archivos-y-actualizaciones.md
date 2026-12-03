@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-identifica-un-dispositivo.md) · [Siguiente →](07-permisos-de-un-archivo.md)
 
+**Antes de empezar:** Arranca Ubuntu en la VM y localiza `prueba.txt`; si falta, créalo como en el 04. Consulta: [04](04-instala-linux-en-una-maquina-virtual.md).
+
 **Meta:** Ubicar el archivo del capítulo 04 y distinguir las actualizaciones ordinarias de un salto a otra versión de Ubuntu. **Tiempo estimado:** 15 minutos, sin contar descargas.
 
 ## 1. Encuentra el mismo archivo desde dos lugares

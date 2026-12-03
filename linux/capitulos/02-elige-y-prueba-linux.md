@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](01-que-es-linux.md) · [Siguiente →](03-descarga-y-verifica-la-iso.md)
 
+**Antes de empezar:** Completa primero la ficha de tu equipo. Para probar con USB, pasa al 03 y vuelve con la ISO verificada. Consulta: [01](01-que-es-linux.md).
+
 **Meta:** elegir una primera distribución con criterio y preparar una prueba que no cambie tu sistema habitual. **Tiempo:** 10 minutos de lectura; la prueba es opcional.
 
 ## 1. Elige por lo que necesitas, no por el nombre
@@ -25,7 +27,7 @@ No elijas una edición sin mantenimiento solo porque pide menos recursos. Verifi
 
 - **¿Por qué?** Ver que arranca no es lo mismo que ver que funciona el sonido o el Wi-Fi.
 - **¿Para qué?** Una sesión de prueba desde USB permite comprobar periféricos reales antes de considerar una instalación.
-- **¿Cómo?** Si ya tienes un USB cuyo contenido puedes borrar, respáldalo y sigue la [guía oficial de creación del USB](https://documentation.ubuntu.com/desktop/en/latest/how-to/create-a-bootable-usb-stick/) desde tu sistema actual. **Crear el USB borra su contenido:** confirma modelo y capacidad antes de escribirlo. Arranca desde el menú temporal del equipo y elige **Try Ubuntu / Probar Ubuntu** cuando aparezca la opción. No abras el instalador, no montes discos internos y no toques particiones. Al terminar, apaga, retira el USB y vuelve a iniciar normalmente. Si no tienes un USB adecuado, completa solo la ficha del primer tema.
+- **¿Cómo?** Antes de crear el USB, sigue el [capítulo 03](03-descarga-y-verifica-la-iso.md) y vuelve solo si la firma y la huella coinciden. Si ya tienes un USB cuyo contenido puedes borrar, respáldalo y sigue la [guía oficial de creación del USB](https://documentation.ubuntu.com/desktop/en/latest/how-to/create-a-bootable-usb-stick/) desde tu sistema actual. **Crear el USB borra su contenido:** confirma modelo y capacidad antes de escribirlo. Arranca desde el menú temporal del equipo y elige **Try Ubuntu / Probar Ubuntu** cuando aparezca la opción. No abras el instalador, no montes discos internos y no toques particiones. Al terminar, apaga, retira el USB y vuelve a iniciar normalmente. Si no tienes un USB adecuado, completa solo la ficha del primer tema.
 - **¿Cuándo usarlo?** Cuando ya elegiste una opción y quieres probar pantalla, teclado, Wi-Fi, sonido o un periférico antes de comprometerte. No cambies Secure Boot ni ajustes de almacenamiento para forzar esta primera prueba.
 
 ![Maqueta de la pantalla inicial: selecciona Probar Ubuntu; instalar queda fuera de esta práctica.](../assets/02-probar.svg)

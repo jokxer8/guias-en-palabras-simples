@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-instala-linux-en-una-maquina-virtual.md) · [Siguiente →](06-archivos-y-actualizaciones.md)
 
+**Antes de empezar:** Usa la VM para el adaptador virtual. Para el Wi-Fi físico, necesitas una sesión de prueba opcional del 02, preparada con 03. Consulta: [02](02-elige-y-prueba-linux.md), [04](04-instala-linux-en-una-maquina-virtual.md).
+
 **Meta:** Distinguir lo que detecta Ubuntu de lo que el dispositivo consigue hacer. Usa la VM del capítulo 04; la prueba física es opcional. **Tiempo estimado:** 12 minutos.
 
 ## 1. Distingue la red virtual del Wi-Fi físico
@@ -10,7 +12,7 @@
 
 **¿Para qué?** Para no confundir Ethernet virtual con el controlador de la tarjeta Wi-Fi física.
 
-**¿Cómo?** Dentro de Ubuntu en la VM, abre **Configuración → Red**. Si Ubuntu muestra una conexión cableada pero tu computadora usa Wi-Fi, no hay contradicción: el invitado puede usar un adaptador Ethernet virtual y el anfitrión conectarse por Wi-Fi. Si quieres probar el adaptador físico, hazlo solo desde la sesión de prueba del capítulo 02 en el propio equipo, sin instalar Ubuntu ni conectar discos físicos a la VM.
+**¿Cómo?** Dentro de Ubuntu en la VM, abre **Configuración → Red**. Si Ubuntu muestra una conexión cableada pero tu computadora usa Wi-Fi, no hay contradicción: el invitado puede usar un adaptador Ethernet virtual y el anfitrión conectarse por Wi-Fi. Si quieres probar el adaptador físico, hazlo solo desde la [sesión de prueba del capítulo 02](02-elige-y-prueba-linux.md#2-haz-una-prueba-desde-un-usb-sin-abrir-el-instalador) en el propio equipo, sin instalar Ubuntu ni conectar discos físicos a la VM.
 
 **¿Cuándo usarlo?** Antes de sacar conclusiones sobre compatibilidad de Wi-Fi o decidir si necesitas un controlador.
 

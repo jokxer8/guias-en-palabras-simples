@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-archivos-y-actualizaciones.md) · [Siguiente →](08-procesos-y-servicios.md)
 
+**Antes de empezar:** Abre la terminal en Documentos. Trabaja con una copia nueva y como usuario normal. Consulta: [06](06-archivos-y-actualizaciones.md).
+
 **Meta:** Usar una copia de `prueba.txt` de la práctica anterior para leer y cambiar un permiso de forma reversible. **Tiempo estimado:** 12 minutos.
 
 ## 1. Lee los permisos de tu copia
