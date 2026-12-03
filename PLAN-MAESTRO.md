@@ -2,37 +2,41 @@
 
 [← Catálogo](README.md)
 
-## Propósito
+La colección está pensada para quien nunca abrió un repositorio ni usó Linux. No tienes que completar una serie para empezar otra: cada una explica su punto de partida y cómo saber si estás listo para avanzar.
 
-Publicar series independientes para que una persona pueda aprender un tema desde cero, practicarlo y reconocer si obtuvo el resultado esperado. Todas las series viven en esta colección; cada una conserva su índice, capítulos y Plan Maestro.
+## Elige por dónde empezar
 
-## Ruta y estado
-
-| Serie | Publicados | Índice | Plan por tema |
+| Serie | Publicados | Primer ejercicio | Recorrido y comprobaciones |
 |---|---:|---|---|
-| GitHub desde cero | 16 | [Consulta los capítulos](github/README.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
-| Linux de 0 a profesional | 8 | [Consulta los capítulos](linux/README.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
-| PS Vita y SD2Vita | 11 | [Consulta los capítulos](ps-vita-sd2vita/README.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
+| GitHub desde cero | 16 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
+| Linux de 0 a profesional | 8 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
+| PS Vita y SD2Vita | 11 | [Distingue consola, adaptador y tarjeta](ps-vita-sd2vita/capitulos/01-introduccion.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
 
-Los números cuentan capítulos publicados. Los temas pendientes y las comprobaciones de cada práctica se mantienen dentro de su serie.
+```mermaid
+flowchart LR
+  A["Entiende el concepto"] --> B["Prepara lo necesario"]
+  B --> C["Practica con un ejemplo"]
+  C --> D{"¿Puedes comprobarlo?"}
+  D -->|Sí| E["Avanza al siguiente capítulo"]
+  D -->|Todavía no| F["Vuelve al requisito o practica en lectura"]
+  F --> B
+```
 
-## Estándar editorial
+## Cómo se decide qué publicar
 
-- Escribir para quien empieza. Explicar a qué se refiere cada término técnico la primera vez que se usa.
-- Responder en cada tema **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**
-- Incluir un apoyo visual que aclare el paso, con texto alternativo y etiqueta de maqueta cuando no sea una captura.
-- Decir qué necesita el lector, qué puede cambiar la práctica y cómo comprobar el resultado. Usar datos de ejemplo y enlazar fuentes oficiales cuando ayuden.
-- Al añadir una serie, usar la misma estructura: `README.md` (índice de la serie), `PLAN-MAESTRO.md` y `capitulos/` para las lecturas numeradas. Enlazar el índice y el plan desde el catálogo.
-- En cada capítulo, mantener este orden de navegación: catálogo, índice de la serie, Plan Maestro y, cuando existan, capítulo anterior y siguiente. Los mapas y los ejercicios solo se enlazan desde la serie a la que pertenecen.
+1. **Empieza por el resultado.** Define qué debe poder hacer o explicar el lector, no solo qué término leerá.
+2. **Ordena los requisitos.** Enlaza el capítulo exacto que los enseña. Define cada término nuevo antes de usarlo y no conviertas una práctica opcional en requisito sin señalarlo.
+3. **Enseña y practica.** Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?** Incluye un ejemplo y un apoyo visual con texto alternativo. Una maqueta va rotulada como tal.
+4. **Cierra con una comprobación.** Indica qué resultado esperar, qué hacer si no coincide y cómo avanzar. Separa lectura, práctica ejecutada y resultado confirmado. Nunca presentes una lectura de la guía como una prueba real.
+5. **Publica en secuencia.** Si falta un concepto indispensable, publica ese puente primero. El plan de cada serie dice qué está disponible y qué está previsto; la cadencia no sustituye la preparación.
 
-## Antes de publicar: prueba de navegación y lectura
+## Lista de revisión antes de publicar
 
-| Paso | Comprobación |
-|---|---|
-| Localización | Desde el catálogo, entra a cada serie y abre el primer y último capítulo. Los archivos numerados viven solo en `capitulos/`, sin fichas espejo fuera. |
-| Secuencia | Avanza y retrocede entre capítulos. Comprueba los enlaces del capítulo nuevo y sus vecinos. |
-| Visual | Abre cada imagen. Confirma que la maqueta está rotulada y que su texto explica cómo localizar el control o resultado. |
-| Práctica | Anota si alguien que empieza pudo completar el ejercicio y dónde se detuvo. Una lectura editorial no equivale a ejecutar la práctica. |
-| Rutas movidas | Revisa usos en perfiles e índices. Solo un enlace a una revisión fija preserva una versión histórica; los índices deben apuntar al capítulo vigente. |
+- La persona puede entrar desde el catálogo, abrir el capítulo 01 y pasar al anterior o siguiente sin volver a buscar el índice. El capítulo numerado tiene una sola ubicación en `capitulos/`.
+- Las rutas, anclajes, imágenes y fuentes necesarias están comprobados. Al cambiar una ruta, se actualizan los índices y los capítulos que enlazan a ella.
+- Se distinguen las acciones de lectura de las que cambian archivos, permisos o dispositivos. Las prácticas que pueden borrar datos incluyen un punto explícito para detenerse.
+- Si se hace una prueba con un lector nuevo, se anota dónde se detuvo y qué logró sin ayuda. Si solo se hizo auditoría documental, se registra como tal.
 
-Si se detecta un fallo, anota serie, capítulo, revisión, acción y resultado esperado. Una corrección editorial no cuenta como capítulo nuevo.
+## Revisión del recorrido
+
+Se revisaron los 35 capítulos publicados, los planes por serie y la conexión entre las prácticas. Se aclaró, entre otros puntos, cuándo cerrar el primer issue, que el USB de Linux se prepara después de verificar la ISO y que la PS Vita debe tener un respaldo antes de preparar la tarjeta nueva. Queda pendiente una prueba con lectores principiantes; la revisión documental no mide ese resultado.
