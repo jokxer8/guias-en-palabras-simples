@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](13-enlace-permanente.md) · [Siguiente →](15-compara-dos-versiones.md)
 
+**Antes de empezar:** Prepara el cambio descartable que indica el capítulo; no reviertas el arreglo real del 12. Consulta: [04](04-ramas-y-pull-requests.md), [12](12-revisar-un-cambio-pequeno.md).
+
 **Meta:** Revertir un pull request de práctica y comprobar qué se deshizo. Usa solo tu repositorio privado `mi-primer-proyecto`. **Tiempo estimado:** 15 minutos.
 
 ## 1. Crea un cambio descartable y deja evidencia

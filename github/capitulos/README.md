@@ -3,3 +3,22 @@
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **[Empieza por el capítulo 01](01-repositorio-y-readme.md).** Para elegir por tema, consulta el índice de la serie. Dentro de cada capítulo puedes volver al índice o pasar al anterior o siguiente.
+
+## Orden de lectura
+
+- [01 · Crea tu repositorio con un README](01-repositorio-y-readme.md)
+- [02 · Crea tu primer issue](02-primer-issue.md)
+- [03 · Tu primer commit, sin usar la terminal](03-primer-commit.md)
+- [04 · Propón y revisa un cambio con ramas y pull requests](04-ramas-y-pull-requests.md)
+- [05 · Organiza tus tareas con GitHub Projects](05-github-projects.md)
+- [06 · Publica tu primera Release en GitHub](06-tu-primera-release.md)
+- [07 · GitHub Packages: encuentra una versión instalable](07-github-packages.md)
+- [08 · GitHub Actions: ejecuta y lee tu primer flujo](08-github-actions.md)
+- [09 · GitHub Actions: encuentra el primer error](09-leer-un-error-en-actions.md)
+- [10 · GitHub Discussions: comprueba una respuesta marcada](10-respuestas-en-discussions.md)
+- [11 · Reporta un enlace roto con un issue que se pueda comprobar](11-reportar-un-enlace-roto.md)
+- [12 · Revisa un pull request: un cambio, una comprobación](12-revisar-un-cambio-pequeno.md)
+- [13 · Comparte un enlace que no cambie](13-enlace-permanente.md)
+- [14 · Deshaz un cambio sin borrar el historial](14-revertir-un-cambio.md)
+- [15 · Compara dos versiones](15-compara-dos-versiones.md)
+- [16 · Crea una plantilla para reportar errores](16-plantilla-para-reportar-errores.md)

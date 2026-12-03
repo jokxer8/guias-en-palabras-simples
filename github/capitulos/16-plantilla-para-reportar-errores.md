@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](15-compara-dos-versiones.md)
 
+**Antes de empezar:** Parte del reporte reproducible del 11; usa una rama y el repositorio privado. Consulta: [04](04-ramas-y-pull-requests.md), [11](11-reportar-un-enlace-roto.md), [12](12-revisar-un-cambio-pequeno.md).
+
 **Meta:** Convertir el ejemplo del capítulo 11 en una plantilla reutilizable en tu repositorio privado `mi-primer-proyecto`. **Tiempo estimado:** 12 minutos.
 
 ## 1. Convierte un buen reporte en preguntas

@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-respuestas-en-discussions.md) · [Siguiente →](12-revisar-un-cambio-pequeno.md)
 
+**Antes de empezar:** Usa el repositorio privado. El enlace de esta práctica se prepara aparte del ejemplo anterior. Consulta: [02](02-primer-issue.md), [04](04-ramas-y-pull-requests.md).
+
 **Meta:** dejar una descripción que otra persona pueda seguir sin preguntarte dónde está el error. Usa tu repositorio privado de práctica, `mi-primer-proyecto`. **Tiempo estimado:** 12 minutos.
 
 ## 1. Reproduce el problema con datos de práctica

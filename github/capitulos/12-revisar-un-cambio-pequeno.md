@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](11-reportar-un-enlace-roto.md) · [Siguiente →](13-enlace-permanente.md)
 
+**Antes de empezar:** Ten a mano el reporte y reproduce el fallo antes de tocar el enlace. Consulta: [11](11-reportar-un-enlace-roto.md).
+
 **Meta:** corregir el enlace de «Guía rápida» y verificar que la propuesta no toca nada más. Necesitas el issue del capítulo 11 y tu repositorio privado de práctica. **Tiempo estimado:** 12 minutos.
 
 ## 1. Propón un cambio con un alcance claro

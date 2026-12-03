@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-tu-primera-release.md) · [Siguiente →](08-github-actions.md)
 
+**Antes de empezar:** Lee primero qué diferencia una Release de una etiqueta; aquí solo vas a observar. Consulta: [06](06-tu-primera-release.md).
+
 **Meta:** encontrar un paquete real y reconocer qué dato necesitarías para usarlo. **Tiempo estimado:** 8 minutos. Solo necesitas un navegador. No vas a instalar ni publicar nada.
 
 ![Mapa conceptual: Code guarda el código; Releases explica las versiones; Packages aloja artefactos instalables.](../../assets/ruta-packages.svg)

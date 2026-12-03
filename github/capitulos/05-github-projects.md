@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-ramas-y-pull-requests.md) · [Siguiente →](06-tu-primera-release.md)
 
+**Antes de empezar:** Confirma que el enlace a `ejemplo.md` ya funciona. El tablero también debe ser privado. Consulta: [04](04-ramas-y-pull-requests.md).
+
 **Meta:** organizar una tarea de comprobación en tu repositorio privado `mi-primer-proyecto` y comprobar en el tablero y en el issue que terminó. **Tiempo estimado:** 10–15 minutos. En la guía anterior confirmaste que el enlace del README abre `ejemplo.md`. Aquí comprobarás algo distinto: cómo se ven las casillas dentro del archivo.
 
 ## En palabras simples

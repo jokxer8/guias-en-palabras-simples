@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](03-primer-commit.md) · [Siguiente →](05-github-projects.md)
 
+**Antes de empezar:** Ten a mano el número del issue abierto y el archivo `ejemplo.md`. Consulta: [02](02-primer-issue.md), [03](03-primer-commit.md).
+
 **Meta:** completar «Agregar un ejemplo al README» sin editar primero la versión principal. **Tiempo estimado:** 10–15 minutos. Usa tu repositorio privado `mi-primer-proyecto`, el issue abierto de la guía 02 y `ejemplo.md` de la guía 03.
 
 ## En palabras simples

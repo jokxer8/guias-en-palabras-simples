@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-leer-un-error-en-actions.md) · [Siguiente →](11-reportar-un-enlace-roto.md)
 
+**Antes de empezar:** Vuelve a los ejemplos de rama y flujo manual si no reconoces esos términos. Solo vas a leer. Consulta: [08](08-github-actions.md), [09](09-leer-un-error-en-actions.md).
+
 Ya encontraste una respuesta en un foro. ¿Resuelve tu pregunta o una parecida? **Meta:** leer una respuesta marcada y contrastar una afirmación concreta con la ayuda oficial. **Tiempo estimado:** 8 minutos. Solo vas a leer: no hace falta responder, votar ni ejecutar el código del hilo.
 
 ![Ruta de lectura: pregunta original, respuesta marcada, documentación oficial y conclusión.](../../assets/ruta-respuesta-discussions.svg)

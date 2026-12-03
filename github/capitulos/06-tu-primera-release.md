@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-github-projects.md) · [Siguiente →](07-github-packages.md)
 
+**Antes de empezar:** Comprueba el ejemplo del README y el estado de la práctica anterior antes de marcar la entrega. Consulta: [04](04-ramas-y-pull-requests.md), [05](05-github-projects.md).
+
 **Meta:** guardar una versión de tu lista de estudio como `v0.1.0` y comprobar qué contiene. **Tiempo estimado:** 10 minutos. Usa tu repositorio privado `mi-primer-proyecto`. Si aún no verificaste el enlace de la portada, hazlo antes de publicar.
 
 ## En palabras simples

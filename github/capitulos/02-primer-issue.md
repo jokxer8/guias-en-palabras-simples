@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](01-repositorio-y-readme.md) · [Siguiente →](03-primer-commit.md)
 
+**Antes de empezar:** Usa el repositorio privado del capítulo 01. Consulta: [01](01-repositorio-y-readme.md).
+
 **Meta:** registrar una mejora para tu propio proyecto y saber cuándo cerrarla. **Tiempo estimado:** 5 minutos.
 
 ## En palabras simples

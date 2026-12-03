@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](12-revisar-un-cambio-pequeno.md) · [Siguiente →](14-revertir-un-cambio.md)
 
+**Antes de empezar:** Reconoce un commit y la rama predeterminada. La práctica de lectura usa la guía pública. Consulta: [03](03-primer-commit.md), [12](12-revisar-un-cambio-pequeno.md).
+
 **Meta:** Compartir una revisión concreta de un archivo desde el navegador. No necesitas permisos de edición. **Tiempo estimado:** 8 minutos.
 
 ## 1. Distingue el enlace de una rama del enlace de un commit

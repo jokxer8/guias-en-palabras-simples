@@ -2,13 +2,17 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-primer-issue.md)
 
+**Antes de empezar:** Navegador y cuenta para la práctica. Si solo quieres leer, no abras una cuenta todavía.
+
 **Meta:** crear `mi-primer-proyecto` en GitHub y dejar una presentación que se lea al entrar. **Tiempo estimado:** 5–8 minutos.
 
 ## En palabras simples
 
 Las imágenes de los pasos son **maquetas de la interfaz**, con datos de práctica. [Consulta la pantalla o el paso oficial: crea tu repositorio](https://docs.github.com/en/get-started/start-your-journey/creating-a-repository-for-your-project-on-github).
 
-Un **repositorio** es el espacio de tu proyecto: guarda archivos y su historial. El **README** es la hoja de bienvenida. Dice qué es el proyecto y por dónde empezar.
+**Git** registra versiones de archivos. **GitHub** es el sitio donde puedes guardar esos proyectos y trabajar con otras personas. En este capítulo todo se hace en el navegador.
+
+Un **repositorio** es el espacio de tu proyecto: guarda archivos y su historial. El **README** es la hoja de bienvenida. Dice qué es el proyecto y por dónde empezar. Un **commit** registra un cambio con una nota que explica qué hiciste. Aquí guardarás uno con el botón **Commit changes**; en el capítulo 03 aprenderás a encontrarlo en el historial.
 
 ![Maqueta del repositorio privado con README.md en la lista de archivos y su texto debajo.](../../assets/ejemplo-repositorio.svg)
 
@@ -16,7 +20,7 @@ Un **repositorio** es el espacio de tu proyecto: guarda archivos y su historial.
 
 - **¿Por qué?** Si el trabajo queda repartido entre carpetas y correos, cuesta saber cuál es la versión actual.
 - **¿Para qué?** Para reunir los archivos de un proyecto y ver su historial en un solo lugar.
-- **¿Cómo?** Abre **+ → New repository**, nómbralo `mi-primer-proyecto`, confirma que tu cuenta sea la propietaria, elige **Private**, activa **Add README** y pulsa **Create repository**.
+- **¿Cómo?** Con sesión iniciada en GitHub, abre **+ → New repository** en la barra superior, nómbralo `mi-primer-proyecto`, confirma que tu cuenta sea la propietaria, elige **Private**, activa **Add README** y pulsa **Create repository**.
 - **¿Cuándo usarlo?** Al iniciar un trabajo que quieras ordenar y guardar por versiones, aunque todavía no tenga código.
 
 ![Maqueta: GitHub › New repository. Ajusta la visibilidad antes de crear. La portada muestra Private y README.md.](../../assets/interfaz/01-1-nuevo-repositorio.svg)

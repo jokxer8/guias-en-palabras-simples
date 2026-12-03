@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](14-revertir-un-cambio.md) · [Siguiente →](16-plantilla-para-reportar-errores.md)
 
+**Antes de empezar:** Conserva `v0.1.0`. Si no tienes la primera etiqueta, vuelve al 06 antes de preparar la segunda. Consulta: [06](06-tu-primera-release.md), [13](13-enlace-permanente.md).
+
 **Meta:** Usar la etiqueta `v0.1.0` del capítulo 06 y un cambio de documentación en tu repositorio privado. **Tiempo estimado:** 12 minutos.
 
 ## 1. Prepara dos puntos de referencia

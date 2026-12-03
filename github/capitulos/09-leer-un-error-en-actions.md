@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-github-actions.md) · [Siguiente →](10-respuestas-en-discussions.md)
 
+**Antes de empezar:** Entiende qué es un flujo manual. Si no ejecutaste el anterior, completa este con las maquetas. Consulta: [08](08-github-actions.md).
+
 Un círculo rojo te avisa que algo falló. El registro del paso te dice dónde empezar. **Meta:** encontrar el nombre del paso y la línea que explica un fallo. **Tiempo estimado:** 12 minutos. Usa el repositorio privado de la [guía 08](08-github-actions.md).
 
 ![Ruta para localizar un fallo: abre la ejecución, luego el trabajo y finalmente el registro del paso.](../../assets/ruta-error-actions.svg)

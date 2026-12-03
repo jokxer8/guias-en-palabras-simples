@@ -2,6 +2,8 @@
 
 [Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](02-primer-issue.md) · [Siguiente →](04-ramas-y-pull-requests.md)
 
+**Antes de empezar:** Usa el repositorio que ya creaste; conserva abierto el issue del 02. Consulta: [01](01-repositorio-y-readme.md).
+
 **Meta:** crear `ejemplo.md` y encontrar el cambio guardado en el historial. **Tiempo estimado:** 5 minutos. Usa tu repositorio privado `mi-primer-proyecto`.
 
 ## En palabras simples
