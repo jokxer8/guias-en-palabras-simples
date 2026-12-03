@@ -41,7 +41,7 @@ Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revis�
 | [09 · Lee un error en Actions](capitulos/09-leer-un-error-en-actions.md) | Encontrar el paso que falló y anotar el mensaje que explica el fallo. | Disponible |
 | [10 · Comprueba una respuesta en Discussions](capitulos/10-respuestas-en-discussions.md) | Identificar una respuesta marcada y separar lo que documenta GitHub de lo que sugiere el hilo. | Disponible |
 
-### Reporta y revisa un cambio concreto
+### Reporta, revisa y da seguimiento a los cambios
 
 | Capítulo | Qué comprobarás | Estado |
 |---|---|---|
@@ -49,6 +49,7 @@ Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revis�
 | [12 · Revisa un cambio pequeño](capitulos/12-revisar-un-cambio-pequeno.md) | Solo cambia el enlace acordado; al funcionar en la rama predeterminada, el issue queda cerrado. | Disponible |
 | [13 · Comparte un enlace que no cambie](capitulos/13-enlace-permanente.md) | Distinguir una URL de rama de una revisión exacta. | Disponible |
 | [14 · Deshaz un cambio sin borrar el historial](capitulos/14-revertir-un-cambio.md) | Recuperar una línea y conservar ambos cambios en el historial. | Disponible |
+| [15 · Compara dos versiones](capitulos/15-compara-dos-versiones.md) | Comparar dos entregas de práctica en el mismo repositorio. | Disponible |
 
 ## Comprueba tu recorrido
 

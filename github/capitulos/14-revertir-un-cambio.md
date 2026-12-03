@@ -1,6 +1,6 @@
 # 14 · Deshaz un cambio sin borrar el historial
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](13-enlace-permanente.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](13-enlace-permanente.md) · [Siguiente →](15-compara-dos-versiones.md)
 
 **Meta:** Revertir un pull request de práctica y comprobar qué se deshizo. Usa solo tu repositorio privado `mi-primer-proyecto`. **Tiempo estimado:** 15 minutos.
 

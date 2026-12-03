@@ -22,8 +22,9 @@ Llevar un cambio pequeño desde una idea hasta una versión publicada, y enseña
 | [12 · Revisa un cambio pequeño](capitulos/12-revisar-un-cambio-pequeno.md) | Publicado | Verifica el cambio de una línea, el enlace por destino y el estado del issue. |
 | [13 · Comparte un enlace que no cambie](capitulos/13-enlace-permanente.md) | Publicado | Verifica dos enlaces para el mismo archivo, uno con rama y otro con commit. |
 | [14 · Deshaz un cambio sin borrar el historial](capitulos/14-revertir-un-cambio.md) | Publicado | Confirma que el PR inverso solo restaura la línea de práctica. |
+| [15 · Compara dos versiones](capitulos/15-compara-dos-versiones.md) | Publicado | Encuentra el archivo añadido entre dos etiquetas. |
 
-**Avance editorial:** catorce capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
+**Avance editorial:** quince capítulos publicados. Su publicación no demuestra que lectores externos hayan completado los ejercicios.
 
 ## Próximo paso propuesto
 
