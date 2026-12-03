@@ -1,6 +1,6 @@
 # 15 · Compara dos versiones
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](14-revertir-un-cambio.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](14-revertir-un-cambio.md) · [Siguiente →](16-plantilla-para-reportar-errores.md)
 
 **Meta:** Usar la etiqueta `v0.1.0` del capítulo 06 y un cambio de documentación en tu repositorio privado. **Tiempo estimado:** 12 minutos.
 

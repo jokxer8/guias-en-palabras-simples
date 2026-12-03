@@ -10,7 +10,7 @@ Publicar series independientes para que una persona pueda aprender un tema desde
 
 | Serie | Publicados | Índice | Plan por tema |
 |---|---:|---|---|
-| GitHub desde cero | 15 | [Consulta los capítulos](github/README.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
+| GitHub desde cero | 16 | [Consulta los capítulos](github/README.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
 | Linux de 0 a profesional | 6 | [Consulta los capítulos](linux/README.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
 | PS Vita y SD2Vita | 11 | [Consulta los capítulos](ps-vita-sd2vita/README.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
 
