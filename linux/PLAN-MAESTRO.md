@@ -12,7 +12,8 @@ Los primeros capítulos no requieren terminal. Más adelante se distingue entre 
 | 04 | [Instalación en disco virtual y primer arranque](capitulos/04-instala-linux-en-una-maquina-virtual.md) · instalación física como ruta posterior, con respaldo verificado y opción de detenerse | Arranca sin la ISO y comprueba que conserva un archivo tras reiniciar. | Disponible |
 | 05 | [05 · Identifica un dispositivo que Linux no reconoce](capitulos/05-identifica-un-dispositivo.md) | El invitado muestra Ethernet virtual y el Wi-Fi físico queda sin probar. | Disponible |
 | 06 | [06 · Encuentra tus archivos y actualiza tus aplicaciones](capitulos/06-archivos-y-actualizaciones.md) | Encuentras prueba.txt y distingues actualizaciones normales de un cambio de versión. | Disponible |
-| 07 | Usuarios y permisos, almacenamiento, procesos, servicios y registros | Diagnostica un servicio de práctica sin dar permisos excesivos. | Planificado |
-| 08 | Redes, SSH en red privada, respaldos, recuperación y automatización | Restaura un archivo y deja evidencia de un mantenimiento reproducible. | Planificado |
+| 07 | [07 · Entiende los permisos de un archivo](capitulos/07-permisos-de-un-archivo.md) | Quita y devuelve solo la escritura del propietario. | Disponible |
+| 08 | Procesos y servicios | Distingue un proceso de una unidad administrada. | Planificado |
+| Más adelante | Usuarios y grupos, almacenamiento, registros, redes privadas, respaldos y automatización | Diagnostica un servicio con sus registros y restaura un archivo de práctica. | Planificado |
 
 Cada tema responde **¿Por qué? ¿Para qué? ¿Cómo? ¿Cuándo usarlo?**, con una ilustración o maqueta marcada, una tarea concreta y un resultado comprobable. Los requisitos y la interfaz se verifican por edición. Los mínimos del fabricante no equivalen a rendimiento garantizado.

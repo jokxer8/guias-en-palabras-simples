@@ -1,6 +1,6 @@
 # 06 · Encuentra tus archivos y actualiza tus aplicaciones
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-identifica-un-dispositivo.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-identifica-un-dispositivo.md) · [Siguiente →](07-permisos-de-un-archivo.md)
 
 **Meta:** Ubicar el archivo del capítulo 04 y distinguir las actualizaciones ordinarias de un salto a otra versión de Ubuntu. **Tiempo estimado:** 15 minutos, sin contar descargas.
 

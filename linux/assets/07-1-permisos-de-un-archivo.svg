@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="222" viewBox="0 0 800 222" role="img" aria-labelledby="title desc">
+<title id="title">Lee los permisos de tu copia</title><desc id="desc">-rw-r--r--. rw- · propietario. r-- · grupo. Permisos de ejemplo. r-- · demás. No es una captura</desc>
+<rect width="800" height="222" rx="17" fill="#0e2130"/><rect x="27" y="27" width="17" height="4" rx="2" fill="#fb877b"/>
+<g font-family="system-ui,sans-serif"><text x="53" y="34" fill="#b8e0d2" font-size="14" letter-spacing="1">EN PALABRAS SIMPLES · 07.1 · MAQUETA</text>
+<g transform="translate(27,63)"><rect width="351" height="128" rx="12" fill="#1d354d" stroke="#4d7089"/><text x="16" y="31" font-size="20" font-weight="700" fill="#fff7ed">-rw-r--r--</text><text x="16" y="68" font-size="18" fill="#fff7ed">rw- · propietario</text><text x="16" y="101" font-size="15" fill="#c3e7da">r-- · grupo</text></g>
+<g transform="translate(422,63)"><rect width="351" height="128" rx="12" fill="#224943" stroke="#659887"/><text x="16" y="31" font-size="20" font-weight="700" fill="#fff7ed">Permisos de ejemplo</text><text x="16" y="68" font-size="18" fill="#fff7ed">r-- · demás</text><text x="16" y="101" font-size="15" fill="#c3e7da">No es una captura</text></g>
+<path d="M385 127h29m-8-8l8 8-8 8" fill="none" stroke="#ffd0b2" stroke-width="2.4"/></g></svg>

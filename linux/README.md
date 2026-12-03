@@ -16,6 +16,7 @@
 | [04 · Instala Linux en una máquina virtual](capitulos/04-instala-linux-en-una-maquina-virtual.md) | Instalar en un disco virtual nuevo, retirar la ISO e iniciar el sistema. | Ubuntu abre sin la ISO y puedes volver a abrir un archivo después de reiniciar. |
 | [05 · Identifica un dispositivo que Linux no reconoce](capitulos/05-identifica-un-dispositivo.md) | Identificar qué hardware ve Linux sin instalar controladores. | El invitado muestra Ethernet virtual y el Wi-Fi físico queda sin probar. |
 | [06 · Encuentra tus archivos y actualiza tus aplicaciones](capitulos/06-archivos-y-actualizaciones.md) | Ver un mismo archivo en Archivos y en la terminal; revisar actualizaciones ordinarias. | Encuentras prueba.txt y distingues actualizaciones normales de un cambio de versión. |
+| [07 · Entiende los permisos de un archivo](capitulos/07-permisos-de-un-archivo.md) | Leer los permisos de una copia y cambiar un solo permiso. | Quita y devuelve solo la escritura del propietario. |
 
 ## Elige cómo empezar
 
