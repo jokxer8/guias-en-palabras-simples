@@ -32,4 +32,6 @@ Puedes volver a abrir Drive al terminar. No hace falta desinstalarlo para probar
 
 Reabre el programa con Drive cerrado y comprueba si aparece la tarjeta. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
 
-[← Anterior: 05](05-prepara-microsd-en-windows.md) · [Siguiente: 07 →](07-migra-tu-instalacion.md)
+**Vuelve a la práctica:** si el programa ya abre y estás usando el método de Windows, vuelve a [preparar la nueva](05-prepara-microsd-en-windows.md#ruta-de-windows-con-win32-disk-imager). Si no abre, conserva la original y no repitas el formateo.
+
+**Lectura por número:** [← Anterior: 05](05-prepara-microsd-en-windows.md) · [Siguiente: 07 →](07-migra-tu-instalacion.md)

@@ -30,4 +30,6 @@ Montar una unidad es asignar un nombre al que el sistema puede acceder. El nombr
 
 Identifica qué unidad contiene tus aplicaciones. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
 
-[← Anterior: 03](03-consola-y-firmware.md) · [Siguiente: 05 →](05-prepara-microsd-en-windows.md)
+**Siguiente paso de práctica:** con el origen identificado, [respalda la original](07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar). Todavía no formatees.
+
+**Lectura por número:** [← Anterior: 03](03-consola-y-firmware.md) · [Siguiente: 05 →](05-prepara-microsd-en-windows.md)

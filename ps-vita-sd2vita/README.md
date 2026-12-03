@@ -13,7 +13,15 @@
 > [!IMPORTANT]
 > Conserva la tarjeta original intacta. Si Windows o la Vita piden formatearla, cancela. La única tarjeta que puedes preparar o borrar es la nueva, después de identificarla y verificar el respaldo.
 
-## Capítulos disponibles
+## Ruta de práctica: sigue estos pasos en orden
+
+1. **Identifica tu consola.** Lee [01](capitulos/01-introduccion.md) a [04](capitulos/04-almacenamiento.md). Si no puedes identificar el controlador o la original no funciona, no formatees.
+2. **Respalda la original.** Haz la [primera parte del 07](capitulos/07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar). Si Windows no la lee pero la Vita sí, usa [FTP para guardar la copia en el PC](capitulos/08-transferencia-ftp.md#1-de-la-vita-al-pc-haz-el-respaldo). Verifica la copia y guarda la tarjeta original intacta.
+3. **Prepara solo la nueva.** Sigue el [05](capitulos/05-prepara-microsd-en-windows.md) con el método que corresponda a tu controlador. Si Win32 Disk Imager no abre, consulta el [06](capitulos/06-google-drive-y-win32-disk-imager.md) antes de volver a intentar.
+4. **Copia a la tarjeta nueva.** Vuelve a la [segunda parte del 07](capitulos/07-migra-tu-instalacion.md#2-elige-la-ruta-para-copiar-a-la-nueva). Si Windows no la lee, el [08 explica cuándo puedes copiar de vuelta por FTP](capitulos/08-transferencia-ftp.md#2-del-pc-a-la-vita-confirma-el-destino-antes-de-escribir). Si no puedes confirmar el destino, quédate en el respaldo.
+5. **Verifica el resultado.** Usa la [lista del 09](capitulos/09-validacion-final.md) para comprobar almacenamiento, aplicaciones y partidas. Si algo falla, ve al [diagnóstico del 10](capitulos/10-solucion-de-problemas.md).
+
+## Capítulos disponibles por número
 
 | Capítulo | Qué vas a hacer |
 |---|---|
@@ -31,7 +39,6 @@
 
 ## ¿Por dónde empiezo?
 
-- **Ya tienes SD2Vita funcionando:** confirma qué monta `ux0:` en el capítulo 04. Haz y verifica el respaldo en [07, sección 1](capitulos/07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar) antes de preparar la tarjeta nueva en 05. Luego vuelve a 07, sección 2, para copiar.
 - **Win32 Disk Imager no abre:** empieza por el [capítulo 06](capitulos/06-google-drive-y-win32-disk-imager.md). No necesitas escribir nada para probar si abre.
 - **Windows no lee la original:** cancela el aviso y usa el [capítulo 08](capitulos/08-transferencia-ftp.md) si VitaShell sí puede leerla.
 - **No sabes si la consola está preparada:** identifica el modelo y el estado en el [capítulo 03](capitulos/03-consola-y-firmware.md). No compres ni formatees hasta saber qué instalación tienes.

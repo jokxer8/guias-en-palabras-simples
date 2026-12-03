@@ -47,4 +47,6 @@ Si Windows pide inicializar un dispositivo con datos, se pierde la letra, el tam
 
 Verifica letra, tamaño y formato de la nueva sin borrar la original. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
 
-[← Anterior: 04](04-almacenamiento.md) · [Siguiente: 06 →](06-google-drive-y-win32-disk-imager.md)
+**Siguiente paso de práctica:** si la nueva está preparada, [confirma dónde copiar el respaldo](07-migra-tu-instalacion.md#2-elige-la-ruta-para-copiar-a-la-nueva). Si Win32 Disk Imager no abre, revisa primero [el diagnóstico del 06](06-google-drive-y-win32-disk-imager.md).
+
+**Lectura por número:** [← Anterior: 04](04-almacenamiento.md) · [Siguiente: 06 →](06-google-drive-y-win32-disk-imager.md)

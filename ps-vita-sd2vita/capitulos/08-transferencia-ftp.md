@@ -20,6 +20,8 @@
 3. En el cliente FTP de la PC usa esa IP y puerto. Navega a la unidad de origen y selecciona una carpeta local de destino. Haz una prueba con un archivo pequeño. Comprueba que el cliente incluya los archivos ocultos al copiar carpetas.
 4. Descarga el contenido de tu unidad, revisa los errores del cliente, compara carpetas y tamaños y cierra el servidor FTP al terminar. No expongas el puerto a Internet: el FTP simple no cifra la conexión.
 
+**Si viniste para hacer el respaldo:** vuelve al [capítulo 07](07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar) y verifica la copia antes de preparar la nueva. No necesitas pasar directamente a la sección siguiente.
+
 ## 2. Del PC a la Vita: confirma el destino antes de escribir
 
 Este paso es **opcional** y parte de un respaldo ya verificado en el PC. Úsalo solo si Windows no lee la nueva, pero puedes abrir VitaShell desde otro almacenamiento que funcione sin la original.

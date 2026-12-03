@@ -19,6 +19,8 @@
 2. En el Explorador de Windows, activa **Elementos ocultos**. En **Opciones del Explorador → Ver**, desmarca temporalmente **Ocultar archivos protegidos del sistema operativo**. No muevas ni borres datos de la original.
 3. Copia el **contenido de la raíz** a una carpeta local nueva. Comprueba que no haya errores y revisa las carpetas esperadas. `app` contiene datos de aplicaciones, `appmeta` metadatos, `license` licencias, `data` datos de aplicaciones y `user` datos de usuario, incluidas partidas según el juego. No todos los equipos tienen todos esos directorios. `System Volume Information` lo gestiona Windows y no es un dato de Vita que debas migrar.
 4. Comprueba el respaldo comparando recuento, tamaños y, si puedes, huellas SHA-256 de los archivos seleccionados en origen y destino. Abre algunos archivos que puedas leer. Si hay diferencias, anótalas y resuélvelas antes de seguir.
+**Punto de paso:** cuando el respaldo esté verificado, [prepara solo la tarjeta nueva](05-prepara-microsd-en-windows.md). Luego vuelve a la sección 2 de este capítulo para copiar.
+
 ## 2. Elige la ruta para copiar a la nueva
 
 Guarda la original intacta y prepara solo la nueva según el [capítulo 05](05-prepara-microsd-en-windows.md).
