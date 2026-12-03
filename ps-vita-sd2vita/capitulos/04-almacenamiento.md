@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** En la consola que ya funciona, mira la asignación de almacenamiento sin cambiarla. Consulta: [03](03-consola-y-firmware.md).
+
 ![microSD original → YAMT → ux0: principal](../assets/04-almacenamiento.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*

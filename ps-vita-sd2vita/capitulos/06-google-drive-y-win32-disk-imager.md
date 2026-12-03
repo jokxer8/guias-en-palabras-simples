@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** Solo si falla Win32 Disk Imager: basta comprobar si vuelve a abrir, sin escribir la tarjeta. Consulta: [05](05-prepara-microsd-en-windows.md).
+
 ![Falla al abrir → Salir de Drive → Reabrir y observar](../assets/06-google-drive-y-win32-disk-imager.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*

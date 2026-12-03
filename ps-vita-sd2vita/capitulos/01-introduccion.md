@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** Solo lectura. Identifica qué es la consola, el adaptador y la tarjeta.
+
 ![PS Vita → SD2Vita Pro → microSD](../assets/01-introduccion.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*

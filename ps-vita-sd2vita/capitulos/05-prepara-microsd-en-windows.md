@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** Haz primero el respaldo del capítulo 07, sección 1. Solo se prepara la tarjeta nueva. Consulta: [04](04-almacenamiento.md) y [07, sección 1](07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar).
+
 ![Identifica la nueva → Prepara el medio → Comprueba exFAT](../assets/05-prepara-microsd-en-windows.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*
@@ -12,6 +14,8 @@
 - **¿Cuándo usarlo?** Cuando tienes una tarjeta nueva y ya identificaste el controlador.
 
 > [!CAUTION]
+> **Primero el respaldo.** Si aún no comprobaste una copia de la original fuera de ambas tarjetas, ve a la [sección 1 del capítulo 07](07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar). Vuelve aquí solo después de verificar el respaldo.
+>
 > **Solo la tarjeta nueva.** Escribir una imagen o formatear borra datos. Retira la tarjeta original del lector antes de abrir herramientas de escritura; cancela si no puedes identificar el destino con certeza.
 
 ## Escoge el procedimiento según el controlador

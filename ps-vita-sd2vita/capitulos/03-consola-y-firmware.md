@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** Si tienes una instalación funcional, empieza con la original puesta. No la restablezcas. Consulta: [02](02-requisitos.md).
+
 ![Modelo → Versión → Estado actual](../assets/03-consola-y-firmware.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*

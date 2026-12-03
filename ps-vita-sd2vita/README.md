@@ -4,6 +4,8 @@
 
 [← Catálogo de guías](../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Carpeta de capítulos](capitulos/README.md)
 
+**Desde cero:** [empieza por el capítulo 01](capitulos/01-introduccion.md). El [Plan Maestro](PLAN-MAESTRO.md) indica qué saber antes de cada capítulo, qué comprobar y qué viene después.
+
 **Caso de partida:** una PS Vita 1000, un adaptador SD2Vita Pro y una tarjeta original funcional. Al cambiar a una tarjeta nueva, desaparecieron las aplicaciones. Al reinstalar la original, volvieron a aparecer. El propietario reportó que Win32 Disk Imager abrió después de cerrar Google Drive para escritorio y que la preparación desde Windows le funcionó. La guía distingue ese relato de lo que documenta cada herramienta. No se repitió físicamente la migración para publicar esta edición.
 
 **Elaboración y revisión documental:** 2 de diciembre de 2026. **Nivel:** principiante e intermedio. **Alcance:** migración y diagnóstico de una instalación ya preparada, sin depender de Linux ni de un cable USB de datos. No incluye métodos de modificación inicial del firmware ni enlaces directos a archivos o instaladores.
@@ -29,7 +31,7 @@
 
 ## ¿Por dónde empiezo?
 
-- **Ya tienes SD2Vita funcionando:** confirma qué monta `ux0:` en el capítulo 04. Lee el 07 antes de ejecutar el 05: primero el respaldo, después la escritura.
+- **Ya tienes SD2Vita funcionando:** confirma qué monta `ux0:` en el capítulo 04. Haz y verifica el respaldo en [07, sección 1](capitulos/07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar) antes de preparar la tarjeta nueva en 05. Luego vuelve a 07, sección 2, para copiar.
 - **Win32 Disk Imager no abre:** empieza por el [capítulo 06](capitulos/06-google-drive-y-win32-disk-imager.md). No necesitas escribir nada para probar si abre.
 - **Windows no lee la original:** cancela el aviso y usa el [capítulo 08](capitulos/08-transferencia-ftp.md) si VitaShell sí puede leerla.
 - **No sabes si la consola está preparada:** identifica el modelo y el estado en el [capítulo 03](capitulos/03-consola-y-firmware.md). No compres ni formatees hasta saber qué instalación tienes.

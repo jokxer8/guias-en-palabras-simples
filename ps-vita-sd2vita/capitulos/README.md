@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Ruta de práctica:** lee 01–04, [respalda en 07 §1](07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar) y solo entonces prepara la nueva en 05. El [Plan Maestro](../PLAN-MAESTRO.md) indica cuándo usar 06 y 08.
+
 - [01 · PS Vita, homebrew y SD2Vita](01-introduccion.md)
 - [02 · Prepara lo necesario](02-requisitos.md)
 - [03 · Identifica el punto de partida](03-consola-y-firmware.md)

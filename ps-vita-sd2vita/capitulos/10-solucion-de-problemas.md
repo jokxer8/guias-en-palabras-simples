@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** Usa el síntoma exacto. Si la nueva ni siquiera monta, empieza por ese caso de la tabla. Consulta: [04](04-almacenamiento.md), [09](09-validacion-final.md).
+
 ![Síntoma → Comprobación → Una decisión](../assets/10-solucion-de-problemas.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*

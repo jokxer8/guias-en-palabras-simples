@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** Para la sección 1 basta la original funcional; para la sección 2 necesitas la nueva preparada en el 05 y un destino reconocible. Consulta: [04](04-almacenamiento.md).
+
 ![Tarjeta original → Copia verificada → Tarjeta nueva](../assets/07-migra-tu-instalacion.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*

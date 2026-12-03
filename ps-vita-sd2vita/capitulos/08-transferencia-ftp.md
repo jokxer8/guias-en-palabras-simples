@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** FTP requiere VitaShell ya funcional en red privada. Para copiar de vuelta identifica la nueva sin depender de la original. Consulta: [04](04-almacenamiento.md), [07](07-migra-tu-instalacion.md).
+
 ![VitaShell → Red local → Carpeta de respaldo](../assets/08-transferencia-ftp.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*

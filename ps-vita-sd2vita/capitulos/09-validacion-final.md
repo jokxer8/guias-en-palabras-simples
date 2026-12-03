@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** Empieza solo después de comprobar los archivos en la nueva. Mantén disponible la original. Consulta: [07](07-migra-tu-instalacion.md).
+
 ![Montaje → Apps y partidas → Reinicio](../assets/09-validacion-final.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*

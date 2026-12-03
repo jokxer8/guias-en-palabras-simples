@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** Es una referencia que puedes consultar desde cualquier punto; no tienes que ejecutar nada.
+
 ![¿Lee la tarjeta? → ¿Están los datos? → ¿Abren las apps?](../assets/11-preguntas-frecuentes.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*

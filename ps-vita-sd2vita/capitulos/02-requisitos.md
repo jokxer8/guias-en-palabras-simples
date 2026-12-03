@@ -2,6 +2,8 @@
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+**Antes de empezar:** Revisa qué equipo y qué tarjetas tienes. No necesitas reunir todas las herramientas de la lista. Consulta: [01](01-introduccion.md).
+
 ![Tarjeta original → Lector y PC → Tarjeta nueva](../assets/02-requisitos.svg)
 
 *Esquema ilustrativo, no es una captura de pantalla.*
