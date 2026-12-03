@@ -23,6 +23,8 @@
 
 No elijas una edición sin mantenimiento solo porque pide menos recursos. Verifica el soporte y los requisitos de **esa** edición antes de descargar.
 
+**Siguiente paso de la ruta:** con tu ficha completa, [elige y verifica la ISO en el capítulo 03](03-descarga-y-verifica-la-iso.md). Vuelve a la sección 2 solo si vas a probar desde USB.
+
 ## 2. Haz una prueba desde un USB, sin abrir el instalador
 
 - **¿Por qué?** Ver que arranca no es lo mismo que ver que funciona el sonido o el Wi-Fi.

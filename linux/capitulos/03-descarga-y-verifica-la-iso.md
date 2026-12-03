@@ -40,4 +40,11 @@ Compara los 64 caracteres hexadecimales con la línea de ese archivo exacto en e
 
 ![Maqueta de comprobación: firma verificada primero y huella completa coincidente después; las huellas abreviadas solo ilustran.](../assets/03-2-verificar.svg)
 
-**Comprueba:** registra en una nota privada «archivo exacto · firma verificada sí/no · SHA-256 coincide sí/no». Si ambos resultados son positivos, puedes usar la ISO directamente en la VM del capítulo 04. Si en cambio vas a probar periféricos por USB, sigue la [guía oficial para crear un USB](https://documentation.ubuntu.com/desktop/en/latest/how-to/create-a-bootable-usb-stick/) con uno tuyo que puedas borrar. La escritura elimina su contenido: identifica modelo y capacidad antes de confirmar.
+## Elige cómo continuar
+
+**Comprueba:** registra en una nota privada «archivo exacto · firma verificada sí/no · SHA-256 coincide sí/no». Si ambos resultados son positivos, elige una ruta:
+
+- **Quieres aprender dentro de tu sistema actual:** sigue el [capítulo 04 para instalar en un disco virtual](04-instala-linux-en-una-maquina-virtual.md). No necesitas preparar un USB.
+- **Quieres probar el Wi-Fi, el sonido u otro periférico del equipo físico:** vuelve a la [prueba opcional del capítulo 02](02-elige-y-prueba-linux.md#2-haz-una-prueba-desde-un-usb-sin-abrir-el-instalador). Usa solo un USB propio que puedas borrar; no selecciones instalar Ubuntu.
+
+Si la firma no se pudo verificar o la huella no coincide, no uses la ISO en ninguna de las dos rutas.
