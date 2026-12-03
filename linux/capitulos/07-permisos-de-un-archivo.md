@@ -1,6 +1,6 @@
 # 07 · Entiende los permisos de un archivo
 
-[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-archivos-y-actualizaciones.md)
+[Catálogo](../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-archivos-y-actualizaciones.md) · [Siguiente →](08-procesos-y-servicios.md)
 
 **Meta:** Usar una copia de `prueba.txt` de la práctica anterior para leer y cambiar un permiso de forma reversible. **Tiempo estimado:** 12 minutos.
 

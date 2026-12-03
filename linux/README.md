@@ -17,6 +17,11 @@
 | [05 · Identifica un dispositivo que Linux no reconoce](capitulos/05-identifica-un-dispositivo.md) | Identificar qué hardware ve Linux sin instalar controladores. | El invitado muestra Ethernet virtual y el Wi-Fi físico queda sin probar. |
 | [06 · Encuentra tus archivos y actualiza tus aplicaciones](capitulos/06-archivos-y-actualizaciones.md) | Ver un mismo archivo en Archivos y en la terminal; revisar actualizaciones ordinarias. | Encuentras prueba.txt y distingues actualizaciones normales de un cambio de versión. |
 | [07 · Entiende los permisos de un archivo](capitulos/07-permisos-de-un-archivo.md) | Leer los permisos de una copia y cambiar un solo permiso. | Quita y devuelve solo la escritura del propietario. |
+| [08 · Distingue un proceso de un servicio](capitulos/08-procesos-y-servicios.md) | Distinguir una instancia en ejecución de una unidad administrada. | Anota un PID y el estado de una unidad sin modificarla. |
+
+### De tus archivos al sistema
+
+Encuentra `prueba.txt` en el 06, usa una copia para aprender permisos en el 07 y luego observa tu sesión y un servicio en el 08. Los ejercicios distinguen cuándo puedes cambiar algo y cuándo conviene solo mirar.
 
 ## Elige cómo empezar
 
@@ -30,7 +35,7 @@
 |---|---|---|
 | Instalación física | Considerarla solo después de una prueba de compatibilidad y con un respaldo verificado. Queda fuera de los capítulos 03 y 04. | Planificada |
 | Resolver problemas de hardware | Identificar dispositivo y controlador; aplicar soluciones específicas queda para otra práctica. | Iniciada en 05 |
-| Usar y mantener el sistema | Ya puedes ubicar archivos y revisar actualizaciones; faltan permisos, procesos y servicios. | Iniciada en 06 |
+| Usar y mantener el sistema | Archivos y actualizaciones en 06; permisos en 07; observación de procesos y servicios en 08. Quedan usuarios, almacenamiento y registros en detalle. | En curso |
 | Administrar y recuperar | Practicar redes privadas, automatización, respaldos y restauración. | Planificada |
 
 Las instrucciones de compatibilidad dependen del equipo y de la edición: un escritorio ligero puede ayudar, pero no sustituye comprobar tus aplicaciones, el Wi-Fi, el sonido y los periféricos. Si la prueba falla, anota el resultado antes de intentar instalar un controlador.
