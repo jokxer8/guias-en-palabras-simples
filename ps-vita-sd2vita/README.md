@@ -1,14 +1,34 @@
-![En palabras simples: PS Vita y SD2Vita](assets/portada.svg)
+![En palabras simples: PlayStation Vita](assets/portada.svg)
 
-# PS Vita y SD2Vita: migra tu microSD desde Windows sin perder tus aplicaciones
+# PlayStation Vita de cero a multiconsola
 
-[← Catálogo de guías](../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Carpeta de capítulos](capitulos/README.md)
+[← Catálogo](../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Todos los capítulos](capitulos/README.md) · [Cambios y fuentes](REVISION.md)
 
-**Desde cero:** [empieza por el capítulo 01](capitulos/01-introduccion.md). El [Plan Maestro](PLAN-MAESTRO.md) indica qué saber antes de cada capítulo, qué comprobar y qué viene después.
+De identificar tu consola a organizar y verificar una biblioteca de emulación. **26 capítulos**: se conservan los 11 originales de SD2Vita y se suman 15 sin mover ni repetir archivos.
 
-**Caso de partida:** una PS Vita 1000, un adaptador SD2Vita Pro y una tarjeta original funcional. Al cambiar a una tarjeta nueva, desaparecieron las aplicaciones. Al reinstalar la original, volvieron a aparecer. El propietario reportó que Win32 Disk Imager abrió después de cerrar Google Drive para escritorio y que la preparación desde Windows le funcionó. La guía distingue ese relato de lo que documenta cada herramienta. No se repitió físicamente la migración para publicar esta edición.
+**Caso práctico de Kelvin:** PS Vita 1000, `3.65 変革-2`, HENkaku/Ensō, YAMT y SD2Vita Pro. La nueva tarjeta mostraba aproximadamente 116 GiB. Se usó Windows con lector cuando el volumen era legible y la Vita se conectó por Wi-Fi cuando hacía falta. No había un cable USB funcional para transferir datos. En esa instalación, YAMT quedó activo con **ux0: SD2Vita** y **uma0: Memory Card**; no copies ese ajuste a otro equipo sin identificar sus medios.
 
-**Elaboración y revisión documental:** 2 de diciembre de 2026. **Nivel:** principiante e intermedio. **Alcance:** migración y diagnóstico de una instalación ya preparada, sin depender de Linux ni de un cable USB de datos. No incluye métodos de modificación inicial del firmware ni enlaces directos a archivos o instaladores.
+```mermaid
+flowchart TD
+    A["Identifica modelo, firmware y estado"] --> B{"¿Ya está preparada?"}
+    B -->|"No o no sé"| C["Consulta los requisitos y qué admite Sony"]
+    B -->|"Sí"| D{"¿Migras a otra tarjeta?"}
+    D -->|"Sí"| E["Respalda la original, prepara solo la nueva y valida"]
+    D -->|"No"| F["Confirma el montaje y el gestor de archivos"]
+    E --> F
+    F --> G["Prueba emuladores de uno en uno"]
+    G --> H["Ordena tu biblioteca y verifica partidas"]
+    H --> I["Crea la imagen y comprueba la copia en el NAS"]
+```
+
+## Parte 1 · Identifica el punto de partida
+
+- **Vita de fábrica o estado desconocido:** abre el [12 · Identifica una PS Vita de fábrica o ya preparada](capitulos/12-antes-de-cambiar-la-consola.md). Puedes identificar modelo, versión y almacenamiento admitido antes de decidir qué hacer. No incluye un procedimiento de explotación o modificación inicial del firmware.
+- **Vita preparada con una tarjeta que ya funciona:** si la vas a sustituir, entra en la Parte 2. Si ya verificaste la tarjeta, puedes ir a la Parte 3.
+
+## Parte 2 · Almacenamiento y SD2Vita
+
+Esta es la guía original, sin mover sus enlaces ni duplicar capítulos.
 
 > [!IMPORTANT]
 > Conserva la tarjeta original intacta. Si Windows o la Vita piden formatearla, cancela. La única tarjeta que puedes preparar o borrar es la nueva, después de identificarla y verificar el respaldo.
@@ -42,6 +62,30 @@
 - **Win32 Disk Imager no abre:** empieza por el [capítulo 06](capitulos/06-google-drive-y-win32-disk-imager.md). No necesitas escribir nada para probar si abre.
 - **Windows no lee la original:** cancela el aviso y usa el [capítulo 08](capitulos/08-transferencia-ftp.md) si VitaShell sí puede leerla.
 - **No sabes si la consola está preparada:** identifica el modelo y el estado en el [capítulo 03](capitulos/03-consola-y-firmware.md). No compres ni formatees hasta saber qué instalación tienes.
+
+## Parte 3 · Apps, emulación y biblioteca
+
+| Capítulo | Objetivo |
+|---|---|
+| [13 · Prepara las carpetas e instala un VPK propio](capitulos/13-apps-y-carpetas.md) | Reducir extracciones de la microSD y saber qué archivo corresponde a cada herramienta. |
+| [14 · RetroArch: abre un núcleo, prueba y guarda](capitulos/14-retroarch-primera-prueba.md) | Saber si falla RetroArch, el motor de emulación, el archivo o los controles. |
+| [15 · NES y Super Nintendo: prueba una consola a la vez](capitulos/15-nes-y-super-nintendo.md) | Asociar una extensión y una biblioteca a su núcleo sin adivinar. |
+| [16 · Game Boy, Color y Advance sin mezclar núcleos](capitulos/16-game-boy-gbc-gba.md) | Elegir Gambatte o gpSP y distinguir datos del juego de la BIOS. |
+| [17 · Mega Drive y Genesis son la misma familia](capitulos/17-sega-mega-drive.md) | Evitar categorías y copias duplicadas. |
+| [18 · VitaDB y dependencias: instala solo lo necesario](capitulos/18-vita-db-y-dependencias.md) | Separar actualización de una aplicación, requisito obligatorio y comodidad opcional. |
+| [19 · Nintendo 64 con DaedalusX64: diagnostica el compilador gráfico](capitulos/19-nintendo-64-daedalusx64.md) | Separar un error de la aplicación de la compatibilidad de cada título. |
+| [20 · PSP con Adrenaline: comprueba primero el menú](capitulos/20-psp-adrenaline.md) | Distinguir instalación inicial, ruta del juego y problema del archivo. |
+| [21 · PlayStation 1: identifica EBOOT.PBP y los datos dañados](capitulos/21-ps1-eboot.md) | Evitar borrar juegos funcionales por un fallo individual. |
+| [22 · PKGj, catálogos y licencias: qué se comprobó](capitulos/22-paquetes-licencias.md) | Distinguir conexión, espacio, instalación y permiso de uso. |
+| [23 · Neo Geo y FBNeo: diagnostica BIOS, ROMset y CRC](capitulos/23-neo-geo-finalburn-neo.md) | Encontrar el componente que no coincide sin cambiar cinco cosas a la vez. |
+| [24 · RetroFlow: organiza la biblioteca y las portadas](capitulos/24-retroflow-biblioteca.md) | Usar un lanzador como índice visual sin cambiar las rutas al azar. |
+
+## Parte 4 · Respaldo y mantenimiento
+
+- [25 · Respalda la microSD en imagen y verifica la copia en el NAS](capitulos/25-imagen-y-respaldo-nas.md)
+- [26 · Verificación final, matriz de errores y glosario](capitulos/26-verifica-y-manten.md)
+
+**Evidencia:** se distinguen procedimientos de los autores, pruebas reportadas en la Vita del proyecto y pasos pendientes. La imagen maestra en el NAS y una restauración de prueba todavía no se han realizado en este caso.
 
 ## Fuentes y créditos
 

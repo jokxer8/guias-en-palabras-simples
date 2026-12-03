@@ -1,8 +1,17 @@
-# Plan Maestro · PS Vita y SD2Vita
+# Plan Maestro · PlayStation Vita de cero a multiconsola
 
 [← Catálogo](../README.md) · [Índice de la serie](README.md) · [Carpeta de capítulos](capitulos/README.md)
 
-## Empieza aquí
+## Secuencia maestra
+
+| Parte | Entrada | Señal de salida |
+|---|---|---|
+| 1 · Identificar | [Consola de fábrica o preparada](capitulos/12-antes-de-cambiar-la-consola.md) | Sabes qué modelo tienes y qué ruta aplica. |
+| 2 · Almacenamiento | [Ruta de migración](README.md#parte-2--almacenamiento-y-sd2vita) | La nueva funciona y la original sigue intacta. |
+| 3 · Aplicaciones y biblioteca | [Instaladores y carpetas](capitulos/13-apps-y-carpetas.md) | Puedes abrir al menos una muestra de cada sistema que decidiste configurar. |
+| 4 · Respaldo y mantenimiento | [Imagen y SHA-256](capitulos/25-imagen-y-respaldo-nas.md) | Distingues copia íntegra de restauración validada y sabes qué quedó pendiente. |
+
+## Parte 2 · Detalle de la migración
 
 Los capítulos 01–04 se pueden leer sin modificar ni formatear nada. Para migrar debes tener una Vita ya preparada, una tarjeta original funcional y un respaldo verificado fuera de ambas tarjetas. Esta guía no enseña a modificar una consola de fábrica.
 
@@ -36,12 +45,34 @@ Orden de práctica seguro: 01–04 → respaldo en 07 §1 (08 §1 si Windows no 
 | [10 · Diagnostica antes de formatear otra vez](capitulos/10-solucion-de-problemas.md) | [04](capitulos/04-almacenamiento.md), [09](capitulos/09-validacion-final.md) | Pruebas una comprobación reversible y puedes distinguir si la original todavía funciona. |
 | [11 · Preguntas frecuentes](capitulos/11-preguntas-frecuentes.md) | Ningún capítulo previo. | Puedes elegir a qué capítulo volver para resolver una duda de copia, montaje o formato. |
 
-**Si no puedes comprobarlo:** vuelve al requisito enlazado. Si hiciste la práctica como lectura, anota «solo lectura» y qué entendiste; no lo cuentes como ejecución. En esta serie, «publicado» indica que el capítulo está disponible, no que alguien haya completado la práctica.
+**Si no puedes comprobarlo:** vuelve al requisito enlazado. Si hiciste la práctica como lectura, anota «solo lectura» y qué entendiste; no lo cuentes como ejecución. En esta guía, «publicado» indica que el capítulo está disponible, no que alguien haya completado la práctica.
 
 ## Evidencia y límites
 
-- **Publicados:** 11 capítulos con índice, esquemas y comprobaciones.
+- **Publicados:** 26 capítulos con índice, esquemas y comprobaciones; los 11 de migración permanecen sin mover.
 - **Reportado en el caso:** regreso de los iconos al reinstalar la original y reapertura de Win32 Disk Imager al cerrar Google Drive.
 - **Contrastado documentalmente:** ticket #85, unidad virtual de Google, alcance de MBR y 64 KB para StorageMgr, y ruta TexFAT para YAMT.
-- **No ejecutado para esta publicación:** pruebas físicas, formateo de una tarjeta, verificación de partidas específicas ni validación en otros modelos y versiones.
+- **No ejecutado para esta publicación:** pruebas físicas independientes, validación en otros modelos y versiones, imagen maestra al NAS ni restauración de esa imagen. Los resultados en el equipo de Kelvin se identifican como reportados.
 - **Mejora futura:** registrar una migración reproducible con consentimiento, sin publicar copias de licencias, partidas, rutas personales ni direcciones de red.
+
+## Capítulos 12–26 · Preparación, aplicaciones y cuidado
+
+| Capítulo | Resultado que puedes comprobar |
+|---|---|
+| [12 · Identifica una PS Vita de fábrica o ya preparada](capitulos/12-antes-de-cambiar-la-consola.md) | Elegir la ruta correcta antes de cambiar archivos o comprar un adaptador. |
+| [13 · Prepara las carpetas e instala un VPK propio](capitulos/13-apps-y-carpetas.md) | Reducir extracciones de la microSD y saber qué archivo corresponde a cada herramienta. |
+| [14 · RetroArch: abre un núcleo, prueba y guarda](capitulos/14-retroarch-primera-prueba.md) | Saber si falla RetroArch, el motor de emulación, el archivo o los controles. |
+| [15 · NES y Super Nintendo: prueba una consola a la vez](capitulos/15-nes-y-super-nintendo.md) | Asociar una extensión y una biblioteca a su núcleo sin adivinar. |
+| [16 · Game Boy, Color y Advance sin mezclar núcleos](capitulos/16-game-boy-gbc-gba.md) | Elegir Gambatte o gpSP y distinguir datos del juego de la BIOS. |
+| [17 · Mega Drive y Genesis son la misma familia](capitulos/17-sega-mega-drive.md) | Evitar categorías y copias duplicadas. |
+| [18 · VitaDB y dependencias: instala solo lo necesario](capitulos/18-vita-db-y-dependencias.md) | Separar actualización de una aplicación, requisito obligatorio y comodidad opcional. |
+| [19 · Nintendo 64 con DaedalusX64: diagnostica el compilador gráfico](capitulos/19-nintendo-64-daedalusx64.md) | Separar un error de la aplicación de la compatibilidad de cada título. |
+| [20 · PSP con Adrenaline: comprueba primero el menú](capitulos/20-psp-adrenaline.md) | Distinguir instalación inicial, ruta del juego y problema del archivo. |
+| [21 · PlayStation 1: identifica EBOOT.PBP y los datos dañados](capitulos/21-ps1-eboot.md) | Evitar borrar juegos funcionales por un fallo individual. |
+| [22 · PKGj, catálogos y licencias: qué se comprobó](capitulos/22-paquetes-licencias.md) | Distinguir conexión, espacio, instalación y permiso de uso. |
+| [23 · Neo Geo y FBNeo: diagnostica BIOS, ROMset y CRC](capitulos/23-neo-geo-finalburn-neo.md) | Encontrar el componente que no coincide sin cambiar cinco cosas a la vez. |
+| [24 · RetroFlow: organiza la biblioteca y las portadas](capitulos/24-retroflow-biblioteca.md) | Usar un lanzador como índice visual sin cambiar las rutas al azar. |
+| [25 · Respalda la microSD en imagen y verifica la copia en el NAS](capitulos/25-imagen-y-respaldo-nas.md) | Conservar el estado completo de la tarjeta y comprobar que llegó intacto a un segundo equipo. |
+| [26 · Verificación final, matriz de errores y glosario](capitulos/26-verifica-y-manten.md) | Mantener una bitácora que separe lo observado de lo pendiente. |
+
+La etapa de aplicaciones es modular: puedes saltar una plataforma que no uses. Haz la primera prueba directamente en el emulador antes de incorporarla a RetroFlow. El cierre exige marcar qué verificaste, no completar todas las plataformas.

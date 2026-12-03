@@ -10,7 +10,7 @@ Una biblioteca de guías visuales en español para aprender tecnología desde ce
 |---|---|---:|
 | [GitHub desde cero](github/README.md) | Llevar un cambio desde la primera idea hasta una versión y comprobar qué pasó en cada paso. | 16 |
 | [Linux de 0 a profesional](linux/README.md) | Entender qué es Linux, elegir una distribución y comprobar qué funciona antes de instalar. | 8 |
-| [PS Vita y SD2Vita](ps-vita-sd2vita/README.md) | Preparar una microSD, conservar tus aplicaciones y diagnosticar fallos sin tocar la tarjeta original. | 11 |
+| [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/README.md) | Identificar tu Vita, preparar la microSD, probar emuladores y organizar un respaldo. | 26 |
 
 [Ver el Plan Maestro de la colección](PLAN-MAESTRO.md) para elegir una ruta, comprobar qué ya puedes hacer y ver qué capítulos siguen.
 

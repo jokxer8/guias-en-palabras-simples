@@ -1,6 +1,8 @@
-# Capítulos · PS Vita y SD2Vita
+# Capítulos · PlayStation Vita
 
 [← Catálogo](../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+## Almacenamiento y migración · 01–11
 
 **Para migrar una tarjeta, sigue la [ruta de práctica del índice](../README.md#ruta-de-práctica-sigue-estos-pasos-en-orden).** La lista de abajo sirve para localizar capítulos por número, no para decidir cuándo formatear.
 
@@ -15,3 +17,27 @@
 - [09 · Comprueba la tarjeta nueva](09-validacion-final.md)
 - [10 · Diagnostica antes de formatear otra vez](10-solucion-de-problemas.md)
 - [11 · Preguntas frecuentes](11-preguntas-frecuentes.md)
+
+## Identifica tu punto de partida · 12
+
+- [12 · Identifica una PS Vita de fábrica o ya preparada](12-antes-de-cambiar-la-consola.md)
+
+## Aplicaciones, emuladores y biblioteca · 13–24
+
+- [13 · Prepara las carpetas e instala un VPK propio](13-apps-y-carpetas.md)
+- [14 · RetroArch: abre un núcleo, prueba y guarda](14-retroarch-primera-prueba.md)
+- [15 · NES y Super Nintendo: prueba una consola a la vez](15-nes-y-super-nintendo.md)
+- [16 · Game Boy, Color y Advance sin mezclar núcleos](16-game-boy-gbc-gba.md)
+- [17 · Mega Drive y Genesis son la misma familia](17-sega-mega-drive.md)
+- [18 · VitaDB y dependencias: instala solo lo necesario](18-vita-db-y-dependencias.md)
+- [19 · Nintendo 64 con DaedalusX64: diagnostica el compilador gráfico](19-nintendo-64-daedalusx64.md)
+- [20 · PSP con Adrenaline: comprueba primero el menú](20-psp-adrenaline.md)
+- [21 · PlayStation 1: identifica EBOOT.PBP y los datos dañados](21-ps1-eboot.md)
+- [22 · PKGj, catálogos y licencias: qué se comprobó](22-paquetes-licencias.md)
+- [23 · Neo Geo y FBNeo: diagnostica BIOS, ROMset y CRC](23-neo-geo-finalburn-neo.md)
+- [24 · RetroFlow: organiza la biblioteca y las portadas](24-retroflow-biblioteca.md)
+
+## Respaldo y verificación · 25–26
+
+- [25 · Respalda la microSD en imagen y verifica la copia en el NAS](25-imagen-y-respaldo-nas.md)
+- [26 · Verificación final, matriz de errores y glosario](26-verifica-y-manten.md)

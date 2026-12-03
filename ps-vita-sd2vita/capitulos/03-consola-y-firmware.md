@@ -20,7 +20,7 @@
 3. Comprueba en **Ajustes → Dispositivos → Dispositivos de almacenamiento** si aparece YAMT y cómo están asignadas las unidades. El autor de [YAMT](https://github.com/SKGleba/yamt-vita) documenta compatibilidad con 3.60 y 3.65 con Ensō.
 4. Si ya funciona con SD2Vita, conserva el entorno y pasa al capítulo 04. No actualices, restablezcas ni cambies el controlador para solucionar un problema que solo aparece con la nueva tarjeta.
 
-En equipos de fábrica, el cambio físico de tarjeta no habilita SD2Vita. HENkaku y Ensō se citan para que puedas reconocer los nombres del entorno existente; esta guía no ejecuta ni enseña a aplicar la modificación inicial del firmware. El flujo de migración empieza cuando ya tienes una consola con almacenamiento alternativo funcional.
+En equipos de fábrica, el cambio físico de tarjeta no habilita SD2Vita. HENkaku y Ensō se citan para que puedas reconocer los nombres del entorno existente; esta guía no ejecuta ni enseña a aplicar la modificación inicial del firmware. El flujo de migración empieza cuando ya tienes una consola con almacenamiento alternativo funcional. Si la consola está de fábrica o no estás seguro de su estado, consulta [qué comprobar antes de cambiarla](12-antes-de-cambiar-la-consola.md).
 
 ## Comprueba que lo entendiste
 

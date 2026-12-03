@@ -37,4 +37,4 @@
 
 Decide si necesitas copiar, preparar el medio o diagnosticar el montaje. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
 
-[← Anterior: 10](10-solucion-de-problemas.md)
+[← Anterior: 10](10-solucion-de-problemas.md) · [Sigue a aplicaciones cuando la tarjeta esté validada →](13-apps-y-carpetas.md)
