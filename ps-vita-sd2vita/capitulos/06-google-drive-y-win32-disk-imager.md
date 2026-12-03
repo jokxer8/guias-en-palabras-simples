@@ -28,6 +28,10 @@
 
 Puedes volver a abrir Drive al terminar. No hace falta desinstalarlo para probar esta hipótesis.
 
+## Si abre pero falla al leer: Error 21
+
+En una lectura del proyecto, Win32 Disk Imager alcanzó aproximadamente el 93 % y mostró «El dispositivo no está listo». No se confirmó la causa. Puede ser un lector inestable, una desconexión o un fallo de lectura. No es lo mismo que el fallo al abrir, y tampoco equivale a un error de escritura. No uses una imagen parcial para restaurar. Consulta [cómo comprobar una lectura completa](25-imagen-y-respaldo-nas.md).
+
 ## Comprueba que lo entendiste
 
 Reabre el programa con Drive cerrado y comprueba si aparece la tarjeta. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
