@@ -6,6 +6,10 @@
 
 Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revisó y cuándo se entregó, esta ruta te enseña a verlo en GitHub desde el navegador. Practicarás con un ejemplo: una lista de tareas a la que le vas agregando mejoras.
 
+## Tu primera práctica, en unos minutos
+
+Si nunca abriste un repositorio, usa la [ficha de primera práctica](PRIMERA-PRACTICA.md) junto al capítulo 01. Te ayuda a distinguir lo que entendiste en las maquetas de lo que comprobaste por tu cuenta.
+
 ## Antes de empezar
 
 - Para los ejercicios prácticos, usa una cuenta de GitHub, un navegador y un repositorio **privado y propio**, llamado `mi-primer-proyecto`. No necesitas instalar Git ni usar la terminal.

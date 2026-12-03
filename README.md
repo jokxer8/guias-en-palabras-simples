@@ -14,6 +14,12 @@ Una biblioteca de guías visuales en español para aprender tecnología desde ce
 
 [Ver el Plan Maestro de la colección](PLAN-MAESTRO.md) para elegir una ruta, comprobar qué ya puedes hacer y ver qué capítulos siguen.
 
+## ¿Es tu primera vez en GitHub?
+
+Abre la [ficha de primera práctica](github/PRIMERA-PRACTICA.md). Puedes empezar mirando las maquetas o seguir los pasos en un repositorio privado propio. Al terminar, podrás comprobar si tu README aparece y anotar en qué paso te detuviste.
+
+Si la colección te resulta útil, puedes guardarla con **Star** para encontrarla después o compartir el enlace al capítulo que te ayudó.
+
 ## Cómo usar las guías
 
 1. **Elige una serie.** Su índice indica qué necesitas, con qué capítulo empezar y cuáles están disponibles.
