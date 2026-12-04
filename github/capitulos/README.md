@@ -23,3 +23,4 @@
 - [15 · Compara dos versiones](15-compara-dos-versiones.md)
 - [16 · Crea una plantilla para reportar errores](16-plantilla-para-reportar-errores.md)
 - [17 · Resuelve tu primer conflicto de edición](17-resuelve-un-conflicto.md)
+- [18 · Qué comprobar antes de fusionar](18-comprueba-antes-de-fusionar.md)

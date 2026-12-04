@@ -41,3 +41,5 @@
 [GitHub Docs: resolver conflictos de texto en el navegador](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-on-github)
 
 [← Capítulo 16](16-plantilla-para-reportar-errores.md) · [Volver al índice](../README.md)
+
+[Siguiente: capítulo 18 →](18-comprueba-antes-de-fusionar.md)

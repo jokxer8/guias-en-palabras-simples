@@ -58,6 +58,7 @@ Si nunca abriste un repositorio, usa la [ficha de primera práctica](PRIMERA-PRA
 | [15 · Compara dos versiones](capitulos/15-compara-dos-versiones.md) | Comparar dos entregas de práctica en el mismo repositorio. | Disponible |
 | [16 · Crea una plantilla para reportar errores](capitulos/16-plantilla-para-reportar-errores.md) | Convertir un reporte reproducible en una plantilla reusable. | Disponible |
 | [17 · Resuelve tu primer conflicto de edición](capitulos/17-resuelve-un-conflicto.md) | Comparar dos cambios sobre la misma línea sin tocar la rama principal. | Disponible |
+| [18 · Qué comprobar antes de fusionar](capitulos/18-comprueba-antes-de-fusionar.md) | Distinguir conflicto, revisión de archivos y resultado automático. | Disponible |
 
 Los capítulos 13–15 te ayudan a señalar una revisión exacta, deshacer un cambio y explicar qué llegó entre dos entregas. El 16 convierte el reporte del 11 en una práctica que otra persona puede repetir.
 
