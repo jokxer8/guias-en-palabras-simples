@@ -42,3 +42,5 @@ systemctl is-active systemd-journald.service
 **Comprueba:** Anota el PID de tu sesión y el estado observado del servicio. Explica por qué lo primero identifica un proceso y lo segundo describe una unidad administrada. No cambiaste ningún estado.
 
 [systemd: manual de systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) · [Manual de ps](https://manpages.debian.org/trixie/procps/ps.1.en.html)
+
+[Siguiente: capítulo 09 →](09-lee-registros.md)

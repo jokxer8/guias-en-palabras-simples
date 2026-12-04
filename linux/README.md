@@ -20,6 +20,7 @@
 | [06 · Encuentra tus archivos y actualiza tus aplicaciones](capitulos/06-archivos-y-actualizaciones.md) | Ver un mismo archivo en Archivos y en la terminal; revisar actualizaciones ordinarias. | Encuentras prueba.txt y distingues actualizaciones normales de un cambio de versión. |
 | [07 · Entiende los permisos de un archivo](capitulos/07-permisos-de-un-archivo.md) | Leer los permisos de una copia y cambiar un solo permiso. | Quita y devuelve solo la escritura del propietario. |
 | [08 · Distingue un proceso de un servicio](capitulos/08-procesos-y-servicios.md) | Distinguir una instancia en ejecución de una unidad administrada. | Anota un PID y el estado de una unidad sin modificarla. |
+| [09 · Lee los registros antes de diagnosticar](capitulos/09-lee-registros.md) | Relacionar una entrada del diario con su unidad y arranque. | Anotas hora, unidad y mensaje o indicas por qué no pudiste leerlo. |
 
 ### De tus archivos al sistema
 

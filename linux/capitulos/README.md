@@ -14,3 +14,4 @@
 - [06 · Encuentra tus archivos y actualiza tus aplicaciones](06-archivos-y-actualizaciones.md)
 - [07 · Entiende los permisos de un archivo](07-permisos-de-un-archivo.md)
 - [08 · Distingue un proceso de un servicio](08-procesos-y-servicios.md)
+- [09 · Lee los registros antes de diagnosticar](09-lee-registros.md)
