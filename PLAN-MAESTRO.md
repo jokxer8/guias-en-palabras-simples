@@ -8,8 +8,10 @@ La colección está pensada para quien nunca abrió un repositorio ni usó Linux
 
 | Serie | Publicados | Primer ejercicio | Recorrido y comprobaciones |
 |---|---:|---|---|
+| Git desde cero | 0 | Previsto: primer historial local | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
 | GitHub desde cero | 18 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
 | Linux de 0 a profesional | 10 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
+| Bash desde cero | 0 | Previsto: primer comando | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
 | PlayStation Vita de cero a multiconsola | 26 | [Identifica modelo, firmware y estado](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
 
 ```mermaid
