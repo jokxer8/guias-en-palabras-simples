@@ -29,7 +29,7 @@ Orden de práctica seguro: 01–04 → respaldo en 07 §1 (08 §1 si Windows no 
 | 07 §2 → 09 | Copia y valida | Pruebas tus propias aplicaciones y partidas y mantienes la original intacta. |
 | 10–11 | Diagnostica y consulta | Sabes qué revisar sin repetir un formato ni cambiar varios ajustes a la vez. |
 
-## Secuencia publicada · 11 capítulos
+## Secuencia publicada de la Parte 2 · 11 capítulos
 
 | Capítulo | De dónde vienes | Qué debes poder comprobar |
 |---|---|---|
