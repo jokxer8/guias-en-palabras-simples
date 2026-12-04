@@ -17,9 +17,9 @@ Sigue 01 → 08. En 02 completa la ficha; si harás la prueba con USB, verifica 
 | 01–02 | Entiende y elige | Puedes explicar qué es una distribución y escoger una para tus necesidades. |
 | 03–04 | Prepara un laboratorio seguro | Verificas una ISO y arrancas Ubuntu desde su disco virtual; la prueba USB de 02 es opcional y se hace después de 03. |
 | 05–06 | Reconoce tu entorno y tus archivos | Sabes qué ve la VM, dónde está tu archivo y cómo revisar actualizaciones. |
-| 07–08 | Aprende a observar antes de cambiar | Cambias un permiso reversible y consultas un servicio sin modificar su estado. |
+| 07–10 | Observa antes de cambiar | Practicas permisos, consultas estado y registros, y pruebas un paquete en una VM. |
 
-## Secuencia publicada · 9 capítulos
+## Secuencia publicada · 10 capítulos
 
 | Capítulo | De dónde vienes | Qué debes poder comprobar |
 |---|---|---|
@@ -32,6 +32,7 @@ Sigue 01 → 08. En 02 completa la ficha; si harás la prueba con USB, verifica 
 | [07 · Entiende los permisos de un archivo](capitulos/07-permisos-de-un-archivo.md) | [06](capitulos/06-archivos-y-actualizaciones.md) | Retiras y recuperas un permiso de escritura sin cambiar el archivo original. |
 | [08 · Distingue un proceso de un servicio](capitulos/08-procesos-y-servicios.md) | [04](capitulos/04-instala-linux-en-una-maquina-virtual.md), [06](capitulos/06-archivos-y-actualizaciones.md) | Registras un PID y el estado del servicio sin detenerlo ni reiniciarlo. |
 | [09 · Lee los registros antes de diagnosticar](capitulos/09-lee-registros.md) | [08: procesos y servicios](capitulos/08-procesos-y-servicios.md) | Anotas hora, unidad y mensaje o indicas por qué no pudiste leerlo. |
+| [10 · Instala y retira un paquete de práctica](capitulos/10-instala-y-retira-un-paquete.md) | [06: archivos y actualizaciones](capitulos/06-archivos-y-actualizaciones.md) y [07: permisos](capitulos/07-permisos-de-un-archivo.md) | Distingues el estado del paquete, la versión candidata y tus propios archivos. |
 
 **Si no puedes comprobarlo:** vuelve al requisito enlazado. Si hiciste la práctica como lectura, anota «solo lectura» y qué entendiste; no lo cuentes como ejecución. En esta serie, «publicado» indica que el capítulo está disponible, no que alguien haya completado la práctica.
 
@@ -41,7 +42,6 @@ Los números indican el orden propuesto, no una fecha. Se publican cuando existe
 
 | Capítulo previsto | Tema | Base publicada o prevista | Evidencia para darlo por listo |
 |---|---|---|---|
-| 10 | Instala y retira un paquete de práctica | 06 y 07 | Identificas su origen y verificas qué cambió en la VM. |
 | 11 | Comprueba espacio y recupera una copia | 06 y 07 | Recuperas un archivo de práctica y comparas su huella. |
 | 12 | Entiende la red de tu VM | 05 y 08 | Distingues equipo anfitrión, invitado y puerta de enlace en un entorno privado. |
 | 13 | Gestiona usuarios y permisos compartidos | 07 | Verificas el acceso con una cuenta de laboratorio sin darle privilegios innecesarios. |

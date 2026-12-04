@@ -40,3 +40,5 @@ Si no ves entradas o aparecen avisos de acceso, anota qué ocurrió. Un administ
 [systemd: manual de journalctl](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html)
 
 [← Capítulo 08](08-procesos-y-servicios.md) · [Volver al índice](../README.md)
+
+[Siguiente: capítulo 10 →](10-instala-y-retira-un-paquete.md)

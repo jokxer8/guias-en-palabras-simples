@@ -21,6 +21,7 @@
 | [07 · Entiende los permisos de un archivo](capitulos/07-permisos-de-un-archivo.md) | Leer los permisos de una copia y cambiar un solo permiso. | Quita y devuelve solo la escritura del propietario. |
 | [08 · Distingue un proceso de un servicio](capitulos/08-procesos-y-servicios.md) | Distinguir una instancia en ejecución de una unidad administrada. | Anota un PID y el estado de una unidad sin modificarla. |
 | [09 · Lee los registros antes de diagnosticar](capitulos/09-lee-registros.md) | Relacionar una entrada del diario con su unidad y arranque. | Anotas hora, unidad y mensaje o indicas por qué no pudiste leerlo. |
+| [10 · Instala y retira un paquete de práctica](capitulos/10-instala-y-retira-un-paquete.md) | Consultar el origen y probar una instalación reversible en la VM. | Distingues el estado del paquete, la versión candidata y tus propios archivos. |
 
 ### De tus archivos al sistema
 
@@ -38,7 +39,7 @@ Encuentra `prueba.txt` en el 06, usa una copia para aprender permisos en el 07 y
 |---|---|---|
 | Instalación física | Considerarla solo después de una prueba de compatibilidad y con un respaldo verificado. Queda fuera de los capítulos 03 y 04. | Planificada |
 | Resolver problemas de hardware | Identificar dispositivo y controlador; aplicar soluciones específicas queda para otra práctica. | Iniciada en 05 |
-| Usar y mantener el sistema | Archivos y actualizaciones en 06; permisos en 07; observación de procesos y servicios en 08. Quedan usuarios, almacenamiento y registros en detalle. | En curso |
+| Usar y mantener el sistema | Archivos y actualizaciones en 06; permisos en 07; procesos y servicios en 08, registros en 09 y un paquete de práctica en 10. Quedan usuarios y almacenamiento. | En curso |
 | Administrar y recuperar | Practicar redes privadas, automatización, respaldos y restauración. | Planificada |
 
 Las instrucciones de compatibilidad dependen del equipo y de la edición: un escritorio ligero puede ayudar, pero no sustituye comprobar tus aplicaciones, el Wi-Fi, el sonido y los periféricos. Si la prueba falla, anota el resultado antes de intentar instalar un controlador.
