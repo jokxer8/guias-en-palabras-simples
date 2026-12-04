@@ -2,4 +2,7 @@
 
 [← Guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../README.md)
 
-**Próximo:** 01 · Tu primer historial local. Guardarás el primer cambio de una lista de tareas y verificarás que aparece en el historial. Aún no hay capítulos publicados.
+## Disponibles
+
+- [01 · Tu primer historial local](01-primer-historial-local.md)
+- [02 · Compara antes de registrar un cambio](02-compara-tus-cambios.md)

@@ -67,3 +67,5 @@ Los capítulos 13–15 te ayudan a señalar una revisión exacta, deshacer un ca
 Al terminar, intenta ubicar sin volver al tutorial el commit que cambió tu archivo, el pull request que lo incorporó y la etiqueta de la versión. Para una ejecución fallida, trata de nombrar el paso y el mensaje que explica el fallo. Si todavía no puedes hacerlo, vuelve al capítulo de esa tarea.
 
 **Dos palabras que conviene separar:** Git guarda versiones de archivos. GitHub aloja esos proyectos y ofrece herramientas para trabajar con otras personas. [El capítulo 01](capitulos/01-repositorio-y-readme.md) es el punto de partida.
+
+**Si quieres trabajar desde tu computadora:** sigue [Git desde cero](../git/README.md). Esta guía de GitHub no requiere terminal.

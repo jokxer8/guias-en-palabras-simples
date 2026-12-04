@@ -2,7 +2,9 @@
 
 [← Guía](README.md) · [Capítulos](capitulos/README.md)
 
-| Tramo previsto | Qué aprenderás | Cómo lo compruebas |
+**Publicados:** [01 · Primer historial local](capitulos/01-primer-historial-local.md) y [02 · Compara cambios](capitulos/02-compara-tus-cambios.md). Los capítulos 03–08 son la ruta prevista.
+
+| Tramo | Qué aprenderás | Cómo lo compruebas |
 |---|---|---|
 | 01–03 · Historial local | Primer registro, diferencias y archivos que Git debe ignorar. | Distingues lo modificado, lo preparado y lo registrado. |
 | 04–06 · Cambios en paralelo | Ramas, fusión y corrección sin borrar el historial. | Compruebas en qué rama estás y qué cambio quedó registrado. |
