@@ -52,3 +52,5 @@ about: Explica cómo reproducir un fallo y qué debería pasar.
 **Comprueba:** Otra persona podría escribir un reporte concreto con la plantilla. La práctica se verifica en el editor sin publicar un issue de relleno.
 
 [GitHub Docs: configurar plantillas de issues](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
+
+[Siguiente: capítulo 17 →](17-resuelve-un-conflicto.md)

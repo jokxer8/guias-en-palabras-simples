@@ -22,3 +22,4 @@
 - [14 · Deshaz un cambio sin borrar el historial](14-revertir-un-cambio.md)
 - [15 · Compara dos versiones](15-compara-dos-versiones.md)
 - [16 · Crea una plantilla para reportar errores](16-plantilla-para-reportar-errores.md)
+- [17 · Resuelve tu primer conflicto de edición](17-resuelve-un-conflicto.md)

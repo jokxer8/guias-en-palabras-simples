@@ -8,7 +8,7 @@ La colección está pensada para quien nunca abrió un repositorio ni usó Linux
 
 | Serie | Publicados | Primer ejercicio | Recorrido y comprobaciones |
 |---|---:|---|---|
-| GitHub desde cero | 16 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
+| GitHub desde cero | 17 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
 | Linux de 0 a profesional | 8 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
 | PlayStation Vita de cero a multiconsola | 26 | [Identifica modelo, firmware y estado](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
 
@@ -39,4 +39,4 @@ flowchart LR
 
 ## Revisión del recorrido
 
-En la revisión anterior se revisaron los 35 capítulos que estaban publicados, los planes por serie y la conexión entre las prácticas. Se aclaró, entre otros puntos, cuándo cerrar el primer issue, que el USB de Linux se prepara después de verificar la ISO y que la PS Vita debe tener un respaldo antes de preparar la tarjeta nueva. Con la ampliación de PlayStation Vita, la colección suma 50 capítulos. El plan de Vita enlaza las cuatro etapas sin mover los capítulos de migración. Queda pendiente una prueba con lectores principiantes; la revisión documental no mide ese resultado.
+En la revisión anterior se revisaron los 35 capítulos que estaban publicados, los planes por serie y la conexión entre las prácticas. Se aclaró, entre otros puntos, cuándo cerrar el primer issue, que el USB de Linux se prepara después de verificar la ISO y que la PS Vita debe tener un respaldo antes de preparar la tarjeta nueva. Con la ampliación de PlayStation Vita, la colección suma 51 capítulos. El plan de Vita enlaza las cuatro etapas sin mover los capítulos de migración. Queda pendiente una prueba con lectores principiantes; la revisión documental no mide ese resultado.

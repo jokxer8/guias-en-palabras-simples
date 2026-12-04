@@ -57,6 +57,7 @@ Si nunca abriste un repositorio, usa la [ficha de primera práctica](PRIMERA-PRA
 | [14 · Deshaz un cambio sin borrar el historial](capitulos/14-revertir-un-cambio.md) | Recuperar una línea y conservar ambos cambios en el historial. | Disponible |
 | [15 · Compara dos versiones](capitulos/15-compara-dos-versiones.md) | Comparar dos entregas de práctica en el mismo repositorio. | Disponible |
 | [16 · Crea una plantilla para reportar errores](capitulos/16-plantilla-para-reportar-errores.md) | Convertir un reporte reproducible en una plantilla reusable. | Disponible |
+| [17 · Resuelve tu primer conflicto de edición](capitulos/17-resuelve-un-conflicto.md) | Comparar dos cambios sobre la misma línea sin tocar la rama principal. | Disponible |
 
 Los capítulos 13–15 te ayudan a señalar una revisión exacta, deshacer un cambio y explicar qué llegó entre dos entregas. El 16 convierte el reporte del 11 en una práctica que otra persona puede repetir.
 
