@@ -2,4 +2,7 @@
 
 [← Guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../README.md)
 
-**Próximo:** 01 · Qué es Bash y tu primer comando. Distinguirás la terminal del intérprete y mostrarás una frase sin modificar archivos. Aún no hay capítulos publicados.
+## Disponibles
+
+- [01 · Qué es Bash y tu primer comando](01-que-es-bash.md)
+- [02 · Mantén juntas las palabras con comillas](02-argumentos-y-comillas.md)

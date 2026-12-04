@@ -45,3 +45,5 @@ Encuentra `prueba.txt` en el 06, usa una copia para aprender permisos en el 07 y
 Las instrucciones de compatibilidad dependen del equipo y de la edición: un escritorio ligero puede ayudar, pero no sustituye comprobar tus aplicaciones, el Wi-Fi, el sonido y los periféricos. Si la prueba falla, anota el resultado antes de intentar instalar un controlador.
 
 [Ver la secuencia y las comprobaciones de cada etapa](PLAN-MAESTRO.md)
+
+**Para aprender comandos y automatización paso a paso:** sigue [Bash desde cero](../bash/README.md). Bash es un intérprete; no reemplaza la guía del sistema.

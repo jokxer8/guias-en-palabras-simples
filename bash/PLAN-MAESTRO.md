@@ -2,7 +2,9 @@
 
 [← Guía](README.md) · [Capítulos](capitulos/README.md)
 
-| Tramo previsto | Qué aprenderás | Cómo lo compruebas |
+**Publicados:** [01 · Qué es Bash](capitulos/01-que-es-bash.md) y [02 · Argumentos y comillas](capitulos/02-argumentos-y-comillas.md). Los capítulos 03–08 son la ruta prevista.
+
+| Tramo | Qué aprenderás | Cómo lo compruebas |
 |---|---|---|
 | 01–02 · Primeras órdenes | Terminal, Bash, comandos, argumentos y comillas. | Explicas qué leyó Bash y por qué una frase con espacios se mantiene unida. |
 | 03–04 · Manejo de datos | Variables, entrada, salida y tuberías. | Pasas datos inventados entre comandos sin sobrescribir archivos. |
