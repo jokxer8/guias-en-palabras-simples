@@ -47,3 +47,5 @@ practica=$(mktemp -d) && touch "$practica/nota.txt" && tree "$practica"
 [Canonical: gestión de paquetes en Ubuntu](https://documentation.ubuntu.com/server/how-to/software/package-management/)
 
 [← Capítulo 09](09-lee-registros.md) · [Volver al índice](../README.md)
+
+[Siguiente: capítulo 11](11-comprueba-espacio-y-recupera-una-copia.md)

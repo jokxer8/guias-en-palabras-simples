@@ -10,7 +10,7 @@ Una biblioteca de guías visuales en español para aprender tecnología desde ce
 |---|---|---:|
 | [Git desde cero](git/README.md) | Guardar y comparar cambios en tu equipo antes de compartirlos. | 4 |
 | [GitHub desde cero](github/README.md) | Llevar un cambio desde la primera idea hasta una versión y comprobar qué pasó en cada paso. | 20 |
-| [Linux de 0 a profesional](linux/README.md) | Entender qué es Linux, elegir una distribución y comprobar qué funciona antes de instalar. | 10 |
+| [Linux de 0 a profesional](linux/README.md) | Entender qué es Linux, elegir una distribución y comprobar qué funciona antes de instalar. | 11 |
 | [Bash desde cero](bash/README.md) | Entender qué interpreta una orden y empezar a automatizar tareas. | 2 |
 | [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/README.md) | Identificar tu Vita, preparar la microSD, probar emuladores y organizar un respaldo. | 26 |
 
