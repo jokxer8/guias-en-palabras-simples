@@ -19,9 +19,9 @@ Sigue 01 → 16. Si llegaste por un tema, consulta «De dónde vienes» antes de
 | 07–10 | Aprende a leer herramientas sin depender de ellas | Distingues un paquete, un resultado de Actions y una respuesta documentada. |
 | 11–16 | Pasa del reporte a una mejora que se pueda repetir | Puedes reportar, revisar, citar una revisión, revertir, comparar entregas y preparar una plantilla. |
 | 17–18 | Resuelve diferencias y revisa antes de fusionar | Puedes distinguir conflicto, diff y comprobaciones automáticas. |
-| 19 | Prepara y entrega una contribución | Un reporte de ejemplo se puede repetir. |
+| 19–20 | Prepara y entrega una contribución | Demuestras qué cambió, en cuál revisión y con qué prueba. |
 
-## Secuencia publicada · 19 capítulos
+## Secuencia publicada · 20 capítulos
 
 | Capítulo | De dónde vienes | Qué debes poder comprobar |
 |---|---|---|
@@ -44,15 +44,10 @@ Sigue 01 → 16. Si llegaste por un tema, consulta «De dónde vienes» antes de
 | [17 · Resuelve tu primer conflicto de edición](capitulos/17-resuelve-un-conflicto.md) | [04: ramas y pull requests](capitulos/04-ramas-y-pull-requests.md) y [14: revertir](capitulos/14-revertir-un-cambio.md) | La propuesta conserva solo la línea acordada. |
 | [18 · Qué comprobar antes de fusionar](capitulos/18-comprueba-antes-de-fusionar.md) | [08: GitHub Actions](capitulos/08-github-actions.md), [09: leer un fallo](capitulos/09-leer-un-error-en-actions.md) y [17: resolver un conflicto](capitulos/17-resuelve-un-conflicto.md) | Puedes explicar qué aprobó cada comprobación y qué no se ejecutó. |
 | [19 · Prepara instrucciones para colaborar](capitulos/19-prepara-instrucciones-para-colaborar.md) | [16](capitulos/16-plantilla-para-reportar-errores.md) y [18](capitulos/18-comprueba-antes-de-fusionar.md) | La propuesta deja claro cómo reportar, probar y revisar. |
+| [20 · Integra lo aprendido en una entrega verificable](capitulos/20-integra-y-demuestra-tu-entrega.md) | [13](capitulos/13-enlace-permanente.md), [18](capitulos/18-comprueba-antes-de-fusionar.md) y [19](capitulos/19-prepara-instrucciones-para-colaborar.md) | El informe enlaza el issue, la propuesta y la revisión con la prueba manual. |
 
 **Si no puedes comprobarlo:** vuelve al requisito enlazado. Si hiciste la práctica como lectura, anota «solo lectura» y qué entendiste; no lo cuentes como ejecución. En esta serie, «publicado» indica que el capítulo está disponible, no que alguien haya completado la práctica.
 
-## Siguiente tramo: todavía no publicado
-
-Los números indican el orden propuesto, no una fecha. Se publican cuando existe una práctica segura y una forma de reconocer el resultado. Si un tema exige algo que aún no está explicado, se prepara primero ese requisito.
-
-| Capítulo previsto | Tema | Base publicada o prevista | Evidencia para darlo por listo |
-|---|---|---|---|
-| 20 | Proyecto integrador: entrega un cambio de principio a fin | 06, 13, 15, 18 y 19 | Un segundo lector puede seguir el issue, la propuesta, la comprobación y la versión entregada. |
+## Verifica la ruta con un lector nuevo
 
 **Prueba de continuidad:** si el lector se pierde al pasar del issue a una rama, del PR a su historial o de la etiqueta a la entrega, se corrige ese paso antes de ampliar la ruta.

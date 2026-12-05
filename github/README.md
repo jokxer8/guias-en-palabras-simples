@@ -60,6 +60,7 @@ Si nunca abriste un repositorio, usa la [ficha de primera práctica](PRIMERA-PRA
 | [17 · Resuelve tu primer conflicto de edición](capitulos/17-resuelve-un-conflicto.md) | Comparar dos cambios sobre la misma línea sin tocar la rama principal. | Disponible |
 | [18 · Qué comprobar antes de fusionar](capitulos/18-comprueba-antes-de-fusionar.md) | Distinguir conflicto, revisión de archivos y resultado automático. | Disponible |
 | [19 · Prepara instrucciones para colaborar](capitulos/19-prepara-instrucciones-para-colaborar.md) | Escribe instrucciones para que cualquiera pueda reproducir un reporte. | Disponible |
+| [20 · Integra lo aprendido en una entrega verificable](capitulos/20-integra-y-demuestra-tu-entrega.md) | Relaciona el reporte, la propuesta y la revisión que entregaste. | Disponible |
 
 Los capítulos 13–15 te ayudan a señalar una revisión exacta, deshacer un cambio y explicar qué llegó entre dos entregas. El 16 convierte el reporte del 11 en una práctica que otra persona puede repetir.
 

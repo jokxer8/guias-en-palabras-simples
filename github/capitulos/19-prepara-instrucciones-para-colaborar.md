@@ -1,6 +1,6 @@
 # 19 · Prepara instrucciones para colaborar
 
-[← Capítulo 18](18-comprueba-antes-de-fusionar.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[← Capítulo 18](18-comprueba-antes-de-fusionar.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: capítulo 20](20-integra-y-demuestra-tu-entrega.md)
 
 «El enlace no funciona» no le dice a otra persona dónde mirar ni qué debería ocurrir.
 

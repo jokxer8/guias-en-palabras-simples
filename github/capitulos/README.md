@@ -25,3 +25,4 @@
 - [17 · Resuelve tu primer conflicto de edición](17-resuelve-un-conflicto.md)
 - [18 · Qué comprobar antes de fusionar](18-comprueba-antes-de-fusionar.md)
 - [19 · Prepara instrucciones para colaborar](19-prepara-instrucciones-para-colaborar.md)
+- [20 · Integra lo aprendido en una entrega verificable](20-integra-y-demuestra-tu-entrega.md)
