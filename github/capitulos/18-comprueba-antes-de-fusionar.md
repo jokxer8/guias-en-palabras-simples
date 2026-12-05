@@ -42,3 +42,5 @@
 [GitHub Docs: comprobaciones de estado](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/about-status-checks)
 
 [← Capítulo 17](17-resuelve-un-conflicto.md) · [Volver al índice](../README.md)
+
+[Siguiente: capítulo 19](19-prepara-instrucciones-para-colaborar.md)
