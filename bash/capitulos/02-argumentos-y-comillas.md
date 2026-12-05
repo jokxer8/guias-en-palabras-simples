@@ -35,3 +35,5 @@ flowchart LR
 **Comprueba:** predice la salida con «informe semanal» y repite la prueba con y sin comillas. Debes poder señalar cada argumento por separado. Más adelante veremos por qué las comillas simples y dobles no siempre hacen lo mismo.
 
 **Fuente:** [Comillas en el manual oficial de GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Quoting.html).
+
+[Siguiente: capítulo 03](03-guarda-un-valor-en-una-variable.md)

@@ -2,7 +2,7 @@
 
 [← Guía](README.md) · [Capítulos](capitulos/README.md)
 
-**Publicados:** [01 · Qué es Bash](capitulos/01-que-es-bash.md) y [02 · Argumentos y comillas](capitulos/02-argumentos-y-comillas.md). Los capítulos 03–08 son la ruta prevista.
+**Publicados:** [capítulos 01–03](capitulos/README.md), hasta [Guarda un valor y úsalo con comillas](capitulos/03-guarda-un-valor-en-una-variable.md). Los capítulos 04–08 son la ruta prevista.
 
 | Tramo | Qué aprenderás | Cómo lo compruebas |
 |---|---|---|

@@ -6,3 +6,4 @@
 
 - [01 · Qué es Bash y tu primer comando](01-que-es-bash.md)
 - [02 · Mantén juntas las palabras con comillas](02-argumentos-y-comillas.md)
+- [03 · Guarda un valor y úsalo con comillas](03-guarda-un-valor-en-una-variable.md)
