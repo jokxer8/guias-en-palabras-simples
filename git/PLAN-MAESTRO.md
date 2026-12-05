@@ -2,7 +2,7 @@
 
 [← Guía](README.md) · [Capítulos](capitulos/README.md)
 
-**Publicados:** [01 · Primer historial local](capitulos/01-primer-historial-local.md) y [02 · Compara cambios](capitulos/02-compara-tus-cambios.md). Los capítulos 03–08 son la ruta prevista.
+**Publicados:** [capítulos 01–03](capitulos/README.md), hasta [Ignora archivos generados sin perderlos](capitulos/03-ignora-archivos-generados.md). Los capítulos 04–08 son la ruta prevista.
 
 | Tramo | Qué aprenderás | Cómo lo compruebas |
 |---|---|---|

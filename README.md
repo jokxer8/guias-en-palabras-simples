@@ -8,7 +8,7 @@ Una biblioteca de guías visuales en español para aprender tecnología desde ce
 
 | Serie | Qué puedes hacer al empezar | Capítulos publicados |
 |---|---|---:|
-| [Git desde cero](git/README.md) | Guardar y comparar cambios en tu equipo antes de compartirlos. | 2 |
+| [Git desde cero](git/README.md) | Guardar y comparar cambios en tu equipo antes de compartirlos. | 3 |
 | [GitHub desde cero](github/README.md) | Llevar un cambio desde la primera idea hasta una versión y comprobar qué pasó en cada paso. | 18 |
 | [Linux de 0 a profesional](linux/README.md) | Entender qué es Linux, elegir una distribución y comprobar qué funciona antes de instalar. | 10 |
 | [Bash desde cero](bash/README.md) | Entender qué interpreta una orden y empezar a automatizar tareas. | 2 |

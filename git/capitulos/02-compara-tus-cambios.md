@@ -56,3 +56,5 @@ flowchart LR
 **Comprueba:** antes de registrar, solo la comparación de cambios preparados debe mostrar la nueva tarea, siempre que no hayas vuelto a editar el archivo. Al final, el historial debe mostrar dos registros y el estado debe estar limpio.
 
 **Fuente:** [Manual de git diff](https://git-scm.com/docs/git-diff).
+
+[Siguiente: capítulo 03](03-ignora-archivos-generados.md)
