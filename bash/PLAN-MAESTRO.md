@@ -27,5 +27,10 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 | 08 · Reutiliza una comprobación con funciones | 06 y 07 | Llamas a una función con dos entradas distintas y compruebas que no duplica lógica. | Pendiente |
 | 09 · Valida argumentos y evita sobrescribir datos | 05 y 08 | Compruebas la entrada válida, la ausencia de argumentos y una ruta que no se debe modificar. | Pendiente |
 | 10 · Proyecto: genera un informe repetible de archivos de prueba | 07–09 | Dos ejecuciones sobre datos iguales producen un resultado coherente y no alteran los originales. | Pendiente |
+| 11 · Prácticas fáciles: predice qué hará cada orden | 01–10 · Ruta base | Resuelves casos breves de argumentos, comillas, variables, tuberías, salidas y lectura de condiciones, bucles y funciones. | Pendiente |
+| 12 · Prácticas intermedias: crea un resumen a partir de una lista | 11 | En datos nuevos, recorres entradas con espacios, separas validación y transformación y distingues lista vacía de dato inválido. | Pendiente |
+| 13 · Prácticas difíciles: ejecuta y valida un informe reproducible | 12 | En un directorio desechable, pruebas argumentos ausentes, rutas con espacios y resultados repetidos; verificas que el guion falla con claridad y no sobrescribe los originales. | Pendiente |
+
+**Cierre práctico · 11–13.** Estos son los últimos capítulos de la ruta. Cada nivel presenta problemas distintos y trae dos documentos separados: **Pistas** y **Rectifica tu solución**. Los enunciados incluyen el resultado que se espera, pero no los pasos de la solución. Intenta resolver primero el ejercicio, consulta las pistas solo si te hacen falta y luego compara tu evidencia con la solución explicada. [Formato de las prácticas](../PLAN-MAESTRO.md#cierre-práctico-de-cada-guía).
 
 **Fuentes:** [manual oficial de GNU Bash](https://www.gnu.org/software/bash/manual/bash.html) y, como apoyo complementario, [Bash Notes for Professionals](https://goalkicker.com/BashBook/) (GoalKicker y colaboradores de Stack Overflow Documentation).

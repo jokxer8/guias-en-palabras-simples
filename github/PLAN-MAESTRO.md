@@ -54,6 +54,11 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 | 24 · Comprueba documentación al abrir una propuesta | 08, 09 y 23 | Una comprobación de ejemplo pasa y otra falla en datos ficticios; identificas su alcance y mantienes permisos mínimos. | Pendiente |
 | 25 · Escribe notas de versión que se puedan comprobar | 06, 15, 21 y 24 | Relacionas el hito, los cambios y sus pruebas con una versión sin prometer más de lo que comprobaste. | Pendiente |
 | 26 · Proyecto: mantén una entrega después de publicarla | 22–25 | Recorres un reporte, su arreglo y una entrega de mantenimiento con pruebas y enlaces verificables. | Pendiente |
+| 27 · Prácticas fáciles: sigue el rastro de un cambio | 01–26 · Ruta base | En un repositorio de ejemplo, ubicas README, issue, propuesta, proyecto e hito, y distingues revisión, versión, paquete y registros de comprobación. | Pendiente |
+| 28 · Prácticas intermedias: prepara una contribución revisable | 27 | En un repositorio privado nuevo organizas reportes y tareas, usas una plantilla, manejas una observación y eliges qué comprobación resuelve la duda. | Pendiente |
+| 29 · Prácticas difíciles: entrega y corrige una versión | 28 | Ejecutas una entrega ficticia con una comprobación fallida preparada; documentas la corrección, las notas de versión y las pruebas que respaldan su publicación privada. | Pendiente |
+
+**Cierre práctico · 27–29.** Estos son los últimos capítulos de la ruta. Cada nivel presenta problemas distintos y trae dos documentos separados: **Pistas** y **Rectifica tu solución**. Los enunciados incluyen el resultado que se espera, pero no los pasos de la solución. Intenta resolver primero el ejercicio, consulta las pistas solo si te hacen falta y luego compara tu evidencia con la solución explicada. [Formato de las prácticas](../PLAN-MAESTRO.md#cierre-práctico-de-cada-guía).
 
 **Si no puedes comprobarlo:** vuelve al requisito enlazado. Si hiciste la práctica como lectura, anota «solo lectura» y qué entendiste; no lo cuentes como ejecución. En esta serie, «publicado» indica que el capítulo está disponible, no que alguien haya completado la práctica.
 

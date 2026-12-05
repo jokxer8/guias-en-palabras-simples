@@ -46,6 +46,11 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 | 16 · Proyecto integrador: opera y recupera tu laboratorio | 11–15 | Presentas pruebas de estado, respaldo y recuperación en la VM sin tocar el equipo principal. | Pendiente |
 | 17 · Aísla la causa de un servicio local que no responde | 09, 12 y 14–16 | Separas proceso, escucha y configuración mediante consultas de solo lectura en la VM. | Pendiente |
 | 18 · Documenta el incidente y comprueba la recuperación | 15–17 | Dejas una cronología reproducible, documentas la corrección y verificas que se sostuvo tras reiniciar la VM. | Pendiente |
+| 19 · Prácticas fáciles: reconoce y revisa tu entorno | 01–18 · Ruta base | En una VM, recorres distribución, archivos, permisos, paquetes, procesos, espacio, red y registros con consultas breves; distingues lo leído de lo ejecutado. | Pendiente |
+| 20 · Prácticas intermedias: prepara una carpeta compartida y recupera sus datos | 19 | Con cuentas y archivos de prueba, compruebas el acceso previsto, una copia programada y su restauración en otra carpeta. | Pendiente |
+| 21 · Prácticas difíciles: recupera un servicio de laboratorio | 20 | En una VM aislada con instantánea, identificas una avería de configuración preparada, recuperas el servicio local y verificas estado, registros y datos tras reiniciar. | Pendiente |
+
+**Cierre práctico · 19–21.** Estos son los últimos capítulos de la ruta. Cada nivel presenta problemas distintos y trae dos documentos separados: **Pistas** y **Rectifica tu solución**. Los enunciados incluyen el resultado que se espera, pero no los pasos de la solución. Intenta resolver primero el ejercicio, consulta las pistas solo si te hacen falta y luego compara tu evidencia con la solución explicada. [Formato de las prácticas](../PLAN-MAESTRO.md#cierre-práctico-de-cada-guía).
 
 **Si no puedes comprobarlo:** vuelve al requisito enlazado. Si hiciste la práctica como lectura, anota «solo lectura» y qué entendiste; no lo cuentes como ejecución. En esta serie, «publicado» indica que el capítulo está disponible, no que alguien haya completado la práctica.
 

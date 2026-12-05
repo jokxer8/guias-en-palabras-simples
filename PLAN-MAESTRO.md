@@ -8,11 +8,11 @@ La colección está pensada para quien nunca abrió un repositorio ni usó Linux
 
 | Serie | Publicados | Pendientes | Primer ejercicio | Recorrido y comprobaciones |
 |---|---:|---:|---|---|
-| Git desde cero | 4 | 6 | [Guarda tu primer cambio](git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
-| GitHub desde cero | 20 | 6 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
-| Linux de 0 a profesional | 12 | 6 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
-| Bash desde cero | 4 | 6 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
-| PlayStation Vita de cero a multiconsola | 26 | 3 | [Identifica modelo, firmware y estado](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
+| Git desde cero | 4 | 9 | [Guarda tu primer cambio](git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
+| GitHub desde cero | 20 | 9 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
+| Linux de 0 a profesional | 12 | 9 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
+| Bash desde cero | 4 | 9 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
+| PlayStation Vita de cero a multiconsola | 26 | 6 | [Identifica modelo, firmware y estado](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
 
 ```mermaid
 flowchart LR
@@ -35,6 +35,30 @@ flowchart LR
 | [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/PLAN-MAESTRO.md) | 27 · Respalda partidas por separado de la biblioteca | 28 · Ensaya la recuperación en una microSD de repuesto |
 
 Las cuatro guías de publicación habitual avanzan en paralelo. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
+
+## Cierre práctico de cada guía
+
+Cada guía termina con tres capítulos pendientes que van **después de la ruta base**, en este orden:
+
+1. **Fácil:** ejercicios breves que repasan todos los bloques de la guía. No es un examen de memoria: el lector reconoce conceptos, observa resultados y explica lo que ve.
+2. **Intermedio:** problemas nuevos que combinan herramientas o decisiones distintas. No se repite el ejercicio fácil con más pasos.
+3. **Difícil:** una práctica de ejecución de principio a fin, con entorno controlado, condiciones de éxito y evidencia. Lo que solo se haya leído o simulado se identifica como tal.
+
+| Guía | Fácil | Intermedio | Difícil |
+|---|---:|---:|---:|
+| [Git desde cero](git/PLAN-MAESTRO.md) | 11 | 12 | 13 |
+| [GitHub desde cero](github/PLAN-MAESTRO.md) | 27 | 28 | 29 |
+| [Linux de 0 a profesional](linux/PLAN-MAESTRO.md) | 19 | 20 | 21 |
+| [Bash desde cero](bash/PLAN-MAESTRO.md) | 11 | 12 | 13 |
+| [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/PLAN-MAESTRO.md) | 30 | 31 | 32 |
+
+Cada capítulo tendrá tres piezas con los mismos identificadores de ejercicio:
+
+- **Enunciados:** situación, entorno seguro, tarea y evidencia esperada. Una tabla relacionará los ejercicios con los bloques de aprendizaje; así se puede comprobar que el nivel fácil cubre toda la ruta base.
+- **Pistas:** ayudas progresivas, de una pregunta orientadora a una comprobación concreta, sin dar la respuesta de entrada.
+- **Rectifica tu solución:** una solución explicada, una forma de verificarla, errores frecuentes y, cuando proceda, otras soluciones válidas. En el nivel difícil se añade una lista para cotejar la evidencia.
+
+Enunciados, pistas y soluciones se publican juntos, pero en archivos separados. Las dos ayudas no cuentan como capítulos extra. La ruta actual ofrece un punto de llegada comprobable, no un techo: si después se amplía la guía, se repasan las prácticas para conservarlas al final del recorrido.
 
 ## Cómo se decide qué publicar
 

@@ -26,5 +26,10 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 | 08 · Trae cambios remotos sin integrarlos a ciegas | 07 | Distingues descargar cambios de incorporarlos y sincronizas un cambio ensayado solo si no hay divergencias. | Pendiente |
 | 09 · Resuelve un conflicto de texto en dos ramas locales | 05 y 08 | Explicas por qué hubo conflicto y verificas que el archivo final conserva el texto acordado. | Pendiente |
 | 10 · Proyecto: entrega y recupera una versión de tu lista | 06–09 | Etiquetas una versión de práctica, muestras sus diferencias y demuestras qué cambio se revierte sin borrar el historial. | Pendiente |
+| 11 · Prácticas fáciles: reconoce qué guardó Git | 01–10 · Ruta base | Con ejercicios cortos, distingues archivos cambiados, preparados e ignorados, y lees historial, ramas, etiquetas y estado del remoto de práctica sin tocar proyectos reales. | Pendiente |
+| 12 · Prácticas intermedias: ordena cambios que llegaron por separado | 11 | En una lista nueva, reconcilias dos cambios, conservas el historial y justificas con una comparación qué versión llegó al remoto de práctica. | Pendiente |
+| 13 · Prácticas difíciles: recupera y entrega una revisión | 12 | Resuelves un conflicto preparado, recuperas una corrección y dejas una entrega con etiqueta y evidencia reproducible sin reescribir el historial. | Pendiente |
+
+**Cierre práctico · 11–13.** Estos son los últimos capítulos de la ruta. Cada nivel presenta problemas distintos y trae dos documentos separados: **Pistas** y **Rectifica tu solución**. Los enunciados incluyen el resultado que se espera, pero no los pasos de la solución. Intenta resolver primero el ejercicio, consulta las pistas solo si te hacen falta y luego compara tu evidencia con la solución explicada. [Formato de las prácticas](../PLAN-MAESTRO.md#cierre-práctico-de-cada-guía).
 
 **Fuentes:** [tutorial oficial de Git](https://git-scm.com/docs/gittutorial) y, como apoyo complementario, [Git Notes for Professionals](https://goalkicker.com/GitBook/) (GoalKicker y colaboradores de Stack Overflow Documentation).

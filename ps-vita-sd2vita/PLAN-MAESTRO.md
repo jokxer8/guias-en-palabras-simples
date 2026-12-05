@@ -57,7 +57,7 @@ Los capítulos 27–29 son una ampliación opcional de mantenimiento. El capítu
 - **No ejecutado para esta publicación:** pruebas físicas independientes, validación en otros modelos y versiones, imagen maestra al NAS ni restauración de esa imagen. Los resultados en el equipo de Kelvin se identifican como reportados.
 - **Mejora futura:** registrar una migración reproducible con consentimiento, sin publicar copias de licencias, partidas, rutas personales ni direcciones de red.
 
-## Capítulos 12–29 · Preparación, aplicaciones y cuidado
+## Capítulos 12–32 · Preparación, cuidado y práctica final
 
 La tabla combina capítulos disponibles y próximos capítulos en el orden de aprendizaje. **Pendiente** significa planificado, sin archivo ni fecha comprometida; **Publicado** significa que el capítulo está accesible, no que el lector ya hizo la práctica.
 
@@ -81,5 +81,10 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 | 27 · Respalda partidas por separado de la biblioteca | 14, 20 y 25 | Distingues partida guardada, estado rápido y archivo del juego; verificas la copia de una partida propia sin reemplazar el original. | Pendiente |
 | 28 · Ensaya la recuperación en una microSD de repuesto | 09, 25 y 27 | Identificas el destino sin tocar la tarjeta original y verificas qué se pudo restaurar; sin tarjeta de repuesto, queda como lectura. | Pendiente |
 | 29 · Comprueba qué se conserva antes y después de actualizar una aplicación | 18 y 27–28 | Comparas una muestra antes y después en un entorno de prueba y decides si conservar o revertir el cambio. | Pendiente |
+| 30 · Prácticas fáciles: identifica tu ruta antes de tocar la consola | Ruta de las cuatro partes y 27–29 | Con casos ilustrados, eliges según modelo, adaptador y preparación; distingues almacenamiento, biblioteca, lanzador, partidas y tipos de respaldo. | Pendiente |
+| 31 · Prácticas intermedias: comprueba una partida y su copia | 30 | Con material propio autorizado, registras qué ejecuta la consola, separas un problema de biblioteca de uno de guardado y compruebas una copia sin reemplazar el original. | Pendiente |
+| 32 · Prácticas difíciles: ensaya una recuperación completa | 31 | En una microSD de repuesto ya identificada, ejecutas la recuperación de una muestra propia y conservas evidencia de arranque, lectura y partida; sin repuesto, solo maqueta. | Pendiente |
+
+**Cierre práctico · 30–32.** Estos son los últimos capítulos de la ruta. Cada nivel presenta problemas distintos y trae dos documentos separados: **Pistas** y **Rectifica tu solución**. Los enunciados incluyen el resultado que se espera, pero no los pasos de la solución. Intenta resolver primero el ejercicio, consulta las pistas solo si te hacen falta y luego compara tu evidencia con la solución explicada. [Formato de las prácticas](../PLAN-MAESTRO.md#cierre-práctico-de-cada-guía).
 
 La etapa de aplicaciones es modular: puedes saltar una plataforma que no uses. Haz la primera prueba directamente en el emulador antes de incorporarla a RetroFlow. El cierre exige marcar qué verificaste, no completar todas las plataformas.
