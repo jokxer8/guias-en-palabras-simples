@@ -1,0 +1,39 @@
+# 04 · Conecta entrada y salida con tuberías
+
+[← Capítulo 03](03-guarda-un-valor-en-una-variable.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+Tienes una lista de tareas. En vez de copiar las pendientes a otro archivo, deja que un comando entregue esos datos al siguiente.
+
+**Meta:** Filtra una lista y cuenta coincidencias sin crear archivos.  
+**Antes de empezar:** Usa Bash y datos inventados. Este ejercicio no escribe archivos.
+
+## 1. Pasa texto de un programa a otro
+
+- **¿Por qué?** La salida normal de un comando puede convertirse en la entrada del siguiente.
+- **¿Para qué?** Combinar herramientas pequeñas sin copiar resultados a mano.
+- **¿Cómo?** El símbolo `|` conecta la salida normal del comando de la izquierda con la entrada normal del de la derecha.
+- **¿Cuándo usarlo?** Cuando quieres seleccionar, contar u ordenar lo que produjo otro comando.
+
+```mermaid
+flowchart LR
+    A["printf genera tres líneas"] --> B["grep conserva dos"] --> C["wc cuenta las líneas recibidas"]
+```
+
+**El recorrido en texto:** printf genera tres líneas → grep conserva dos → wc cuenta las líneas recibidas.
+
+## Práctica
+
+Primero mira qué líneas selecciona el filtro; después cuenta únicamente esas líneas.
+
+```bash
+printf '%s\n' 'pendiente: leer' 'hecho: probar' 'pendiente: revisar' | grep '^pendiente:'
+printf '%s\n' 'pendiente: leer' 'hecho: probar' 'pendiente: revisar' | grep '^pendiente:' | wc -l
+```
+
+La primera orden muestra dos líneas; la segunda debe dar `2` (puede traer espacios al inicio). `^` pide que `pendiente:` esté al comienzo. Cambia `hecho: probar` a `pendiente: probar` en ambas órdenes y comprueba el nuevo total.
+
+## Un paso más
+
+Los mensajes de error no pasan por `|` de forma predeterminada. Un `0` del contador significa cero líneas recibidas, no demuestra que todo lo anterior se ejecutó correctamente.
+
+**Fuente de consulta:** [Manual de GNU Bash](https://www.gnu.org/software/bash/manual/bash.html).

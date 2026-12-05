@@ -11,7 +11,7 @@ La colección está pensada para quien nunca abrió un repositorio ni usó Linux
 | Git desde cero | 4 | [Guarda tu primer cambio](git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
 | GitHub desde cero | 20 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
 | Linux de 0 a profesional | 12 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
-| Bash desde cero | 3 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
+| Bash desde cero | 4 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
 | PlayStation Vita de cero a multiconsola | 26 | [Identifica modelo, firmware y estado](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
 
 ```mermaid
@@ -41,4 +41,4 @@ flowchart LR
 
 ## Revisión del recorrido
 
-En la revisión anterior se revisaron los 35 capítulos que estaban publicados, los planes por serie y la conexión entre las prácticas. Se aclaró, entre otros puntos, cuándo cerrar el primer issue, que el USB de Linux se prepara después de verificar la ISO y que la PS Vita debe tener un respaldo antes de preparar la tarjeta nueva. Con los capítulos nuevos de GitHub y Linux, la colección sumaba 54 capítulos antes de abrir Git y Bash; ahora suma 58. El plan de Vita enlaza las cuatro etapas sin mover los capítulos de migración. Queda pendiente una prueba con lectores principiantes; la revisión documental no mide ese resultado.
+En la revisión anterior se revisaron los 35 capítulos que estaban publicados, los planes por serie y la conexión entre las prácticas. Se aclaró, entre otros puntos, cuándo cerrar el primer issue, que el USB de Linux se prepara después de verificar la ISO y que la PS Vita debe tener un respaldo antes de preparar la tarjeta nueva. Con los capítulos nuevos de GitHub y Linux, la colección sumaba 54 capítulos antes de abrir Git y Bash; la siguiente revisión arrancó con 58 y esta tanda llevó el catálogo a 66. La tanda completó el proyecto integrador de GitHub, añadió una práctica de restauración y otra de red a Linux, y amplió Git y Bash a cuatro capítulos cada uno. El plan de Vita enlaza las cuatro etapas sin mover los capítulos de migración. Queda pendiente una prueba con lectores principiantes; la revisión documental no mide ese resultado.

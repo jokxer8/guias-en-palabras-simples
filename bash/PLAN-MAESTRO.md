@@ -2,7 +2,7 @@
 
 [← Guía](README.md) · [Capítulos](capitulos/README.md)
 
-**Publicados:** [capítulos 01–03](capitulos/README.md), hasta [Guarda un valor y úsalo con comillas](capitulos/03-guarda-un-valor-en-una-variable.md). Los capítulos 04–08 son la ruta prevista.
+**Publicados:** [capítulos 01–04](capitulos/README.md), hasta [Conecta entrada y salida con tuberías](capitulos/04-conecta-comandos-con-tuberias.md). Los capítulos 05–08 son la ruta prevista.
 
 | Tramo | Qué aprenderás | Cómo lo compruebas |
 |---|---|---|

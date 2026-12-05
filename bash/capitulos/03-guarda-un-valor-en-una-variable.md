@@ -1,6 +1,6 @@
 # 03 · Guarda un valor y úsalo con comillas
 
-[← Capítulo 02](02-argumentos-y-comillas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[← Capítulo 02](02-argumentos-y-comillas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: capítulo 04](04-conecta-comandos-con-tuberias.md)
 
 Si escribes el nombre de un informe cinco veces, corregirlo luego da más trabajo.
 
