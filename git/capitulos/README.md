@@ -7,3 +7,4 @@
 - [01 · Tu primer historial local](01-primer-historial-local.md)
 - [02 · Compara antes de registrar un cambio](02-compara-tus-cambios.md)
 - [03 · Ignora archivos generados sin perderlos](03-ignora-archivos-generados.md)
+- [04 · Crea una rama para probar una idea](04-crea-una-rama-local.md)

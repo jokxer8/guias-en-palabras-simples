@@ -1,6 +1,6 @@
 # 03 · Ignora archivos generados sin perderlos
 
-[← Capítulo 02](02-compara-tus-cambios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[← Capítulo 02](02-compara-tus-cambios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: capítulo 04](04-crea-una-rama-local.md)
 
 Los informes temporales se mezclan con tu lista de tareas. No necesitas borrarlos para que Git deje de sugerirlos.
 

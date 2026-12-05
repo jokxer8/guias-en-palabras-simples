@@ -10,4 +10,4 @@ Aprende a guardar, comparar y recuperar cambios en tu computadora. Empieza con u
 
 Puedes empezar por cualquiera de las dos guías. Para practicar desde el navegador, sigue [GitHub desde cero](../github/README.md). Aquí empezarás con Git instalado y una carpeta de práctica nueva.
 
-**Empieza aquí:** [tu primer historial local](capitulos/01-primer-historial-local.md). Ya están disponibles los capítulos 01 a 03.
+**Empieza aquí:** [tu primer historial local](capitulos/01-primer-historial-local.md). Ya están disponibles los capítulos 01 a 04.

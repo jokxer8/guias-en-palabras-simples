@@ -2,7 +2,7 @@
 
 [← Guía](README.md) · [Capítulos](capitulos/README.md)
 
-**Publicados:** [capítulos 01–03](capitulos/README.md), hasta [Ignora archivos generados sin perderlos](capitulos/03-ignora-archivos-generados.md). Los capítulos 04–08 son la ruta prevista.
+**Publicados:** [capítulos 01–04](capitulos/README.md), hasta [Crea una rama para probar una idea](capitulos/04-crea-una-rama-local.md). Los capítulos 05–08 son la ruta prevista.
 
 | Tramo | Qué aprenderás | Cómo lo compruebas |
 |---|---|---|
