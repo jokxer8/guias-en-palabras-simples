@@ -2,14 +2,29 @@
 
 [← Guía](README.md) · [Capítulos](capitulos/README.md)
 
-**Publicados:** [capítulos 01–04](capitulos/README.md), hasta [Crea una rama para probar una idea](capitulos/04-crea-una-rama-local.md). Los capítulos 05–08 son la ruta prevista.
-
 | Tramo | Qué aprenderás | Cómo lo compruebas |
 |---|---|---|
 | 01–03 · Historial local | Primer registro, diferencias y archivos que Git debe ignorar. | Distingues lo modificado, lo preparado y lo registrado. |
 | 04–06 · Cambios en paralelo | Ramas, fusión y corrección sin borrar el historial. | Compruebas en qué rama estás y qué cambio quedó registrado. |
-| 07–08 · De tu equipo a GitHub | Repositorio remoto y primera sincronización en un proyecto privado. | Identificas el mismo commit en Git local y en GitHub. |
+| 07–10 · De tu equipo a GitHub | Remoto privado, sincronización, resolución de conflictos y entrega. | Identificas el mismo commit en Git local y en GitHub. |
 
 Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**, con un gráfico propio y una práctica comprobable. No practiques con archivos reales, secretos ni repositorios ajenos.
+
+## Recorrido capítulo a capítulo
+
+La tabla combina capítulos disponibles y próximos capítulos en el orden de aprendizaje. **Pendiente** significa planificado, sin archivo ni fecha comprometida; **Publicado** significa que el capítulo está accesible, no que el lector ya hizo la práctica.
+
+| Capítulo | Aprende antes | Qué puedes comprobar | Estado |
+|---|---|---|---|
+| [01 · Tu primer historial local](capitulos/01-primer-historial-local.md) | Ninguno | Registras una primera versión de la lista. | Publicado |
+| [02 · Compara antes de registrar un cambio](capitulos/02-compara-tus-cambios.md) | 01 | Distingues el archivo editado de los cambios preparados. | Publicado |
+| [03 · Ignora archivos generados sin perderlos](capitulos/03-ignora-archivos-generados.md) | 02 | Compruebas que el informe queda en disco y fuera del historial. | Publicado |
+| [04 · Crea una rama para probar una idea](capitulos/04-crea-una-rama-local.md) | 03 | Compruebas que el cambio está en la rama de trabajo, no en la base. | Publicado |
+| 05 · Integra una rama y comprueba qué llegó | 04 | Fusionas una rama de práctica y verificas el contenido y la rama de destino sin perder el historial. | Pendiente |
+| 06 · Revierte un cambio ya registrado | 05 | El contenido vuelve al estado esperado y aparece un registro nuevo que explica la reversión. | Pendiente |
+| 07 · Conecta tu repositorio local con un remoto privado | 01–06; GitHub 01 como lectura opcional | Identificas origen y destino; compruebas qué rama y qué registro subiste al repositorio de práctica. | Pendiente |
+| 08 · Trae cambios remotos sin integrarlos a ciegas | 07 | Distingues descargar cambios de incorporarlos y sincronizas un cambio ensayado solo si no hay divergencias. | Pendiente |
+| 09 · Resuelve un conflicto de texto en dos ramas locales | 05 y 08 | Explicas por qué hubo conflicto y verificas que el archivo final conserva el texto acordado. | Pendiente |
+| 10 · Proyecto: entrega y recupera una versión de tu lista | 06–09 | Etiquetas una versión de práctica, muestras sus diferencias y demuestras qué cambio se revierte sin borrar el historial. | Pendiente |
 
 **Fuentes:** [tutorial oficial de Git](https://git-scm.com/docs/gittutorial) y, como apoyo complementario, [Git Notes for Professionals](https://goalkicker.com/GitBook/) (GoalKicker y colaboradores de Stack Overflow Documentation).

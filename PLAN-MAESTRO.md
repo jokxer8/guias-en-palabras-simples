@@ -6,13 +6,13 @@ La colección está pensada para quien nunca abrió un repositorio ni usó Linux
 
 ## Elige por dónde empezar
 
-| Serie | Publicados | Primer ejercicio | Recorrido y comprobaciones |
-|---|---:|---|---|
-| Git desde cero | 4 | [Guarda tu primer cambio](git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
-| GitHub desde cero | 20 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
-| Linux de 0 a profesional | 12 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
-| Bash desde cero | 4 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
-| PlayStation Vita de cero a multiconsola | 26 | [Identifica modelo, firmware y estado](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
+| Serie | Publicados | Pendientes | Primer ejercicio | Recorrido y comprobaciones |
+|---|---:|---:|---|---|
+| Git desde cero | 4 | 6 | [Guarda tu primer cambio](git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
+| GitHub desde cero | 20 | 6 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
+| Linux de 0 a profesional | 12 | 6 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
+| Bash desde cero | 4 | 6 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
+| PlayStation Vita de cero a multiconsola | 26 | 3 | [Identifica modelo, firmware y estado](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
 
 ```mermaid
 flowchart LR
@@ -24,13 +24,25 @@ flowchart LR
   F --> B
 ```
 
+## Próximos capítulos por guía
+
+| Serie | Siguiente | Después |
+|---|---|---|
+| [Git desde cero](git/PLAN-MAESTRO.md) | 05 · Integra una rama y comprueba qué llegó | 06 · Revierte un cambio ya registrado |
+| [GitHub desde cero](github/PLAN-MAESTRO.md) | 21 · Agrupa trabajo para una entrega con hitos | 22 · Crea una plantilla para propuestas de cambio |
+| [Linux de 0 a profesional](linux/PLAN-MAESTRO.md) | 13 · Gestiona usuarios y permisos compartidos | 14 · Configura y comprueba un servicio de laboratorio |
+| [Bash desde cero](bash/PLAN-MAESTRO.md) | 05 · Lee el resultado de un comando con su código de salida | 06 · Escribe tu primer guion con una decisión |
+| [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/PLAN-MAESTRO.md) | 27 · Respalda partidas por separado de la biblioteca | 28 · Ensaya la recuperación en una microSD de repuesto |
+
+Las cuatro guías de publicación habitual avanzan en paralelo. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
+
 ## Cómo se decide qué publicar
 
 1. **Empieza por el resultado.** Define qué debe poder hacer o explicar el lector, no solo qué término leerá.
 2. **Ordena los requisitos.** Enlaza el capítulo exacto que los enseña. Define cada término nuevo antes de usarlo y no conviertas una práctica opcional en requisito sin señalarlo.
 3. **Enseña y practica.** Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?** Incluye un ejemplo y un apoyo visual con texto alternativo. Una maqueta va rotulada como tal.
 4. **Cierra con una comprobación.** Indica qué resultado esperar, qué hacer si no coincide y cómo avanzar. Separa lectura, práctica ejecutada y resultado confirmado. Nunca presentes una lectura de la guía como una prueba real.
-5. **Publica en secuencia.** Si falta un concepto indispensable, publica ese puente primero. El plan de cada serie dice qué está disponible y qué está previsto; la cadencia no sustituye la preparación.
+5. **Publica en secuencia.** Si falta un concepto indispensable, publica ese puente primero. Toma el primer capítulo pendiente de la serie. Al publicarlo, enlaza el archivo canónico y cambia el estado de esa misma fila a **Publicado**; sincroniza el índice y los totales del catálogo y del perfil. No crees otra fila para el mismo capítulo. La cadencia no sustituye la preparación.
 
 ## Lista de revisión antes de publicar
 
