@@ -1,6 +1,6 @@
 # 11 · Comprueba espacio y recupera una copia
 
-[← Capítulo 10](10-instala-y-retira-un-paquete.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[← Capítulo 10](10-instala-y-retira-un-paquete.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: capítulo 12](12-entiende-la-red-de-tu-maquina-virtual.md)
 
 Hiciste una copia. ¿Puedes recuperar el archivo sin tocar el original?
 

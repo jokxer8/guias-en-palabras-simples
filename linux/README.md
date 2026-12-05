@@ -23,6 +23,7 @@
 | [09 · Lee los registros antes de diagnosticar](capitulos/09-lee-registros.md) | Relacionar una entrada del diario con su unidad y arranque. | Anotas hora, unidad y mensaje o indicas por qué no pudiste leerlo. |
 | [10 · Instala y retira un paquete de práctica](capitulos/10-instala-y-retira-un-paquete.md) | Consultar el origen y probar una instalación reversible en la VM. | Distingues el estado del paquete, la versión candidata y tus propios archivos. |
 | [11 · Comprueba espacio y recupera una copia](capitulos/11-comprueba-espacio-y-recupera-una-copia.md) | Distingue el espacio libre del tamaño de una carpeta y restaura sin reemplazar. | El original y el restaurado coinciden; el original permanece intacto. |
+| [12 · Entiende la red de tu máquina virtual](capitulos/12-entiende-la-red-de-tu-maquina-virtual.md) | Identifica el adaptador, la dirección y la ruta sin tocar la conexión. | Registra interfaz, dirección y ruta, o qué dato no aparece. |
 
 ### De tus archivos al sistema
 
@@ -41,7 +42,7 @@ Encuentra `prueba.txt` en el 06, usa una copia para aprender permisos en el 07 y
 | Instalación física | Considerarla solo después de una prueba de compatibilidad y con un respaldo verificado. Queda fuera de los capítulos 03 y 04. | Planificada |
 | Resolver problemas de hardware | Identificar dispositivo y controlador; aplicar soluciones específicas queda para otra práctica. | Iniciada en 05 |
 | Usar y mantener el sistema | Archivos y actualizaciones en 06; permisos en 07; procesos y servicios en 08, registros en 09 un paquete de práctica en 10 y espacio en 11. Quedan usuarios y permisos compartidos. | En curso |
-| Administrar y recuperar | La primera restauración está en 11; quedan redes privadas y automatización. | En curso |
+| Administrar y recuperar | Restaura una copia en 11 y observa la red de tu VM en 12; la automatización sigue prevista. | En curso |
 
 Las instrucciones de compatibilidad dependen del equipo y de la edición: un escritorio ligero puede ayudar, pero no sustituye comprobar tus aplicaciones, el Wi-Fi, el sonido y los periféricos. Si la prueba falla, anota el resultado antes de intentar instalar un controlador.
 
