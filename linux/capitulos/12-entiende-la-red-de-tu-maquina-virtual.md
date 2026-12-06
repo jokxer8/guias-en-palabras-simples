@@ -47,3 +47,5 @@ Anota el adaptador distinto de `lo`, si tiene dirección IPv4 y si aparece una r
 NAT permite que el invitado use una salida intermediada por la virtualización. No puedes deducir el modo solo por ver una dirección privada ni concluir que Internet o DNS funcionan mirando la ruta.
 
 **Fuente de consulta:** [Documentación de redes de Ubuntu](https://ubuntu.com/server/docs/explanation/networking/configuring-networks/).
+
+[Siguiente: 13 · Gestiona usuarios y permisos compartidos](13-gestiona-usuarios-y-permisos-compartidos.md)

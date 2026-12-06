@@ -18,3 +18,4 @@
 - [10 · Instala y retira un paquete de práctica](10-instala-y-retira-un-paquete.md)
 - [11 · Comprueba espacio y recupera una copia](11-comprueba-espacio-y-recupera-una-copia.md)
 - [12 · Entiende la red de tu máquina virtual](12-entiende-la-red-de-tu-maquina-virtual.md)
+- [13 · Gestiona usuarios y permisos compartidos](13-gestiona-usuarios-y-permisos-compartidos.md)
