@@ -40,3 +40,5 @@ Anota el identificador. Ejecuta `git switch -` solo si venías de la rama inicia
 Volver a la base no integra ni borra tu ensayo. No uses opciones de forzado si Git se niega a cambiar de rama.
 
 **Fuente de consulta:** [Manual oficial de Git](https://git-scm.com/docs/git-switch).
+
+[Siguiente: 05 · Integra una rama y comprueba qué llegó](05-integra-una-rama-y-comprueba-que-llego.md)
