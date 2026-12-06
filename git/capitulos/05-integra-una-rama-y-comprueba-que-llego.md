@@ -1,6 +1,6 @@
 # 05 · Integra una rama y comprueba qué llegó
 
-[Anterior](04-crea-una-rama-local.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](04-crea-una-rama-local.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](06-revierte-un-cambio-ya-registrado.md)
 
 Tienes un cambio en otra rama. Ahora quieres incorporarlo a la lista principal sin perder los registros anteriores.
 

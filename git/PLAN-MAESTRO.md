@@ -21,7 +21,7 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 | [03 · Ignora archivos generados sin perderlos](capitulos/03-ignora-archivos-generados.md) | 02 | Compruebas que el informe queda en disco y fuera del historial. | Publicado |
 | [04 · Crea una rama para probar una idea](capitulos/04-crea-una-rama-local.md) | 03 | Compruebas que el cambio está en la rama de trabajo, no en la base. | Publicado |
 | [05 · Integra una rama y comprueba qué llegó](capitulos/05-integra-una-rama-y-comprueba-que-llego.md) | 04 | Fusionas una rama de práctica y verificas el contenido y la rama de destino sin perder el historial. | Publicado |
-| 06 · Revierte un cambio ya registrado | 05 | El contenido vuelve al estado esperado y aparece un registro nuevo que explica la reversión. | Pendiente |
+| [06 · Revierte un cambio ya registrado](capitulos/06-revierte-un-cambio-ya-registrado.md) | 05 | El contenido vuelve al estado esperado y aparece un registro nuevo que explica la reversión. | Publicado |
 | 07 · Conecta tu repositorio local con un remoto privado | 01–06; GitHub 01 como lectura opcional | Identificas origen y destino; compruebas qué rama y qué registro subiste al repositorio de práctica. | Pendiente |
 | 08 · Trae cambios remotos sin integrarlos a ciegas | 07 | Distingues descargar cambios de incorporarlos y sincronizas un cambio ensayado solo si no hay divergencias. | Pendiente |
 | 09 · Resuelve un conflicto de texto en dos ramas locales | 05 y 08 | Explicas por qué hubo conflicto y verificas que el archivo final conserva el texto acordado. | Pendiente |

@@ -9,3 +9,4 @@
 - [03 · Ignora archivos generados sin perderlos](03-ignora-archivos-generados.md)
 - [04 · Crea una rama para probar una idea](04-crea-una-rama-local.md)
 - [05 · Integra una rama y comprueba qué llegó](05-integra-una-rama-y-comprueba-que-llego.md)
+- [06 · Revierte un cambio ya registrado](06-revierte-un-cambio-ya-registrado.md)
