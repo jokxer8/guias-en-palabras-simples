@@ -21,7 +21,7 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 | [02 · Mantén juntas las palabras con comillas](capitulos/02-argumentos-y-comillas.md) | 01 | Compruebas cuándo una frase llega como uno o varios argumentos. | Publicado |
 | [03 · Guarda un valor y úsalo con comillas](capitulos/03-guarda-un-valor-en-una-variable.md) | 02 | Reutilizas una frase y conservas sus espacios. | Publicado |
 | [04 · Conecta entrada y salida con tuberías](capitulos/04-conecta-comandos-con-tuberias.md) | 03 | Seleccionas y cuentas líneas sin escribir un archivo. | Publicado |
-| 05 · Lee el resultado de un comando con su código de salida | 04 | Distingues salida visible de éxito o fallo con dos casos de prueba. | Pendiente |
+| [05 · Lee el resultado de un comando con su código de salida](capitulos/05-lee-el-codigo-de-salida.md) | 04 | Distingues salida visible de éxito o fallo con dos casos de prueba. | Publicado |
 | 06 · Escribe tu primer guion con una decisión | 03 y 05 | Tu script toma dos caminos con datos inventados y explica el resultado de cada uno. | Pendiente |
 | 07 · Recorre una lista sin romper nombres con espacios | 02, 03 y 06 | Procesas cada elemento exactamente una vez, incluido el que contiene espacios. | Pendiente |
 | 08 · Reutiliza una comprobación con funciones | 06 y 07 | Llamas a una función con dos entradas distintas y compruebas que no duplica lógica. | Pendiente |

@@ -37,3 +37,5 @@ La primera orden muestra dos líneas; la segunda debe dar `2` (puede traer espac
 Los mensajes de error no pasan por `|` de forma predeterminada. Un `0` del contador significa cero líneas recibidas, no demuestra que todo lo anterior se ejecutó correctamente.
 
 **Fuente de consulta:** [Manual de GNU Bash](https://www.gnu.org/software/bash/manual/bash.html).
+
+[Siguiente: 05 · Lee el resultado de un comando con su código de salida](05-lee-el-codigo-de-salida.md)
