@@ -1,6 +1,6 @@
 # 21 · Agrupa trabajo para una entrega con hitos
 
-[Anterior](20-integra-y-demuestra-tu-entrega.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](20-integra-y-demuestra-tu-entrega.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](22-crea-una-plantilla-para-propuestas-de-cambio.md)
 
 Planeas publicar una versión de práctica, pero entre todas las tarjetas no se ve qué queda por terminar para esa entrega.
 

@@ -27,3 +27,4 @@
 - [19 · Prepara instrucciones para colaborar](19-prepara-instrucciones-para-colaborar.md)
 - [20 · Integra lo aprendido en una entrega verificable](20-integra-y-demuestra-tu-entrega.md)
 - [21 · Agrupa trabajo para una entrega con hitos](21-agrupa-trabajo-para-una-entrega-con-hitos.md)
+- [22 · Crea una plantilla para propuestas de cambio](22-crea-una-plantilla-para-propuestas-de-cambio.md)
