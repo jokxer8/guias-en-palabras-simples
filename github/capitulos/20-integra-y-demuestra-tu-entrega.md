@@ -36,3 +36,5 @@ Compara el antes y el después. Tu ficha de entrega debe contener el número de 
 Una versión referencia una revisión; no prueba por sí sola que el enlace funcione. Separa siempre prueba manual y automática.
 
 **Fuente de consulta:** [Documentación de GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
+
+[Siguiente: 21 · Agrupa trabajo para una entrega con hitos](21-agrupa-trabajo-para-una-entrega-con-hitos.md)

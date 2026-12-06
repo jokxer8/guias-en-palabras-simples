@@ -61,6 +61,7 @@ Si nunca abriste un repositorio, usa la [ficha de primera práctica](PRIMERA-PRA
 | [18 · Qué comprobar antes de fusionar](capitulos/18-comprueba-antes-de-fusionar.md) | Distinguir conflicto, revisión de archivos y resultado automático. | Disponible |
 | [19 · Prepara instrucciones para colaborar](capitulos/19-prepara-instrucciones-para-colaborar.md) | Escribe instrucciones para que cualquiera pueda reproducir un reporte. | Disponible |
 | [20 · Integra lo aprendido en una entrega verificable](capitulos/20-integra-y-demuestra-tu-entrega.md) | Relaciona el reporte, la propuesta y la revisión que entregaste. | Disponible |
+| [21 · Agrupa trabajo para una entrega con hitos](capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md) | Distingues el tablero del hito y compruebas qué tarea falta para una versión de práctica. | Disponible |
 
 Los capítulos 13–15 te ayudan a señalar una revisión exacta, deshacer un cambio y explicar qué llegó entre dos entregas. El 16 convierte el reporte del 11 en una práctica que otra persona puede repetir.
 
