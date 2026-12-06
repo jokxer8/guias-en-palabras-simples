@@ -25,6 +25,7 @@
 | [11 · Comprueba espacio y recupera una copia](capitulos/11-comprueba-espacio-y-recupera-una-copia.md) | Distingue el espacio libre del tamaño de una carpeta y restaura sin reemplazar. | El original y el restaurado coinciden; el original permanece intacto. |
 | [12 · Entiende la red de tu máquina virtual](capitulos/12-entiende-la-red-de-tu-maquina-virtual.md) | Identifica el adaptador, la dirección y la ruta sin tocar la conexión. | Registra interfaz, dirección y ruta, o qué dato no aparece. |
 | [13 · Gestiona usuarios y permisos compartidos](capitulos/13-gestiona-usuarios-y-permisos-compartidos.md) | Controlar el acceso con un grupo de práctica. | Una cuenta de práctica tiene el acceso previsto a una carpeta de laboratorio, sin privilegios innecesarios. |
+| [14 · Configura y comprueba un servicio de laboratorio](capitulos/14-configura-y-comprueba-un-servicio-de-laboratorio.md) | Comprobar una tarea local de systemd sin abrir puertos. | Verificas el estado y el registro de un servicio local y puedes revertir el cambio sin exponerlo. |
 
 ### De tus archivos al sistema
 

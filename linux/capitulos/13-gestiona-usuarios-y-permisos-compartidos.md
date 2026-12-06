@@ -1,6 +1,6 @@
 # 13 · Gestiona usuarios y permisos compartidos
 
-[Anterior](12-entiende-la-red-de-tu-maquina-virtual.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](12-entiende-la-red-de-tu-maquina-virtual.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](14-configura-y-comprueba-un-servicio-de-laboratorio.md)
 
 Una persona debe consultar un informe, pero no debería cambiarlo ni abrirlo desde cualquier cuenta.
 
