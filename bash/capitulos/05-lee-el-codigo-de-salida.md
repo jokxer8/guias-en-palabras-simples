@@ -1,6 +1,6 @@
 # 05 · Lee el resultado de un comando con su código de salida
 
-[Anterior](04-conecta-comandos-con-tuberias.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](04-conecta-comandos-con-tuberias.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](06-escribe-tu-primer-guion-con-una-decision.md)
 
 Dos órdenes no muestran nada. Una encontró el texto esperado y la otra no. ¿Cómo distinguirlas?
 

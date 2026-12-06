@@ -1,0 +1,56 @@
+# 06 · Escribe tu primer guion con una decisión
+
+[Anterior](05-lee-el-codigo-de-salida.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+Una misma orden debe decir si recibió un nombre o si falta el dato. No quieres editar el archivo para cada prueba.
+
+## ¿Por qué?
+
+Decidir una vez en el guion evita repetir comprobaciones a mano.
+
+## ¿Para qué?
+
+`if` ejecuta un bloque u otro según el código de salida de la condición. Aquí `[[ -n ... ]]` comprueba que haya texto.
+
+## ¿Cómo?
+
+```text
+Nombre con texto → saludo (0). Sin texto → aviso (2).
+```
+
+En Bash, crea una carpeta temporal. `BASH` entre comillas preserva las variables para el momento de ejecutar el guion, no para cuando lo escribes.
+
+```bash
+cd "$(mktemp -d)"
+cat > saluda.sh <<'BASH'
+#!/usr/bin/env bash
+nombre=${1-}
+if [[ -n "$nombre" ]]; then
+  printf 'Hola, %s\n' "$nombre"
+else
+  printf 'Falta el nombre.\n' >&2
+  exit 2
+fi
+BASH
+
+bash saluda.sh 'Ana María'
+printf 'Estado: %s\n' "$?"
+bash saluda.sh
+printf 'Estado: %s\n' "$?"
+```
+
+## ¿Cuándo usarlo?
+
+Cuando quieres tratar de forma distinta un dato válido y uno ausente.
+
+## Comprueba el resultado
+
+Con el nombre se conserva el espacio y el estado es `0`; sin argumento se muestra el aviso y el estado es `2`. Prueba también `bash saluda.sh ''`: un nombre vacío debe dar el mismo aviso.
+
+## Un paso más
+
+`${1-}` convierte un primer argumento ausente en texto vacío. Si en otro ejercicio necesitas distinguir «ausente» de «vacío», comprueba primero cuántos argumentos llegaron con `$#`.
+
+**Referencia:** [documentación oficial](https://www.gnu.org/software/bash/manual/html_node/Conditional-Constructs.html).
+
+**Verificación editorial:** práctica reproducida con datos desechables.
