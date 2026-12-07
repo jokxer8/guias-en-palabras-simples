@@ -10,3 +10,5 @@
 - [04 · Conecta entrada y salida con tuberías](04-conecta-comandos-con-tuberias.md)
 - [05 · Lee el resultado de un comando con su código de salida](05-lee-el-codigo-de-salida.md)
 - [06 · Escribe tu primer guion con una decisión](06-escribe-tu-primer-guion-con-una-decision.md)
+- [07 · Recorre una lista sin romper nombres con espacios](07-recorre-una-lista-sin-romper-nombres-con-espacios.md)
+- [08 · Reutiliza una comprobación con funciones](08-reutiliza-una-comprobacion-con-funciones.md)
