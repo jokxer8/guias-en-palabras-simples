@@ -26,6 +26,8 @@
 | [12 · Entiende la red de tu máquina virtual](capitulos/12-entiende-la-red-de-tu-maquina-virtual.md) | Identifica el adaptador, la dirección y la ruta sin tocar la conexión. | Registra interfaz, dirección y ruta, o qué dato no aparece. |
 | [13 · Gestiona usuarios y permisos compartidos](capitulos/13-gestiona-usuarios-y-permisos-compartidos.md) | Controlar el acceso con un grupo de práctica. | Una cuenta de práctica tiene el acceso previsto a una carpeta de laboratorio, sin privilegios innecesarios. |
 | [14 · Configura y comprueba un servicio de laboratorio](capitulos/14-configura-y-comprueba-un-servicio-de-laboratorio.md) | Comprobar una tarea local de systemd sin abrir puertos. | Verificas el estado y el registro de un servicio local y puedes revertir el cambio sin exponerlo. |
+| [15 · Programa y verifica un respaldo pequeño](capitulos/15-programa-y-verifica-un-respaldo-pequeno.md) | Programar una sola copia en la VM sin permisos de administrador. | Distingues la ejecución programada de una restauración comprobada. |
+| [16 · Proyecto integrador: opera y recupera tu laboratorio](capitulos/16-opera-y-recupera-tu-laboratorio.md) | Simular la ausencia de un archivo sin borrarlo. | Recuperas el archivo y comparas su contenido con una referencia. |
 
 ### De tus archivos al sistema
 
@@ -43,8 +45,8 @@ Encuentra `prueba.txt` en el 06, usa una copia para aprender permisos en el 07 y
 |---|---|---|
 | Instalación física | Considerarla solo después de una prueba de compatibilidad y con un respaldo verificado. Queda fuera de los capítulos 03 y 04. | Planificada |
 | Resolver problemas de hardware | Identificar dispositivo y controlador; aplicar soluciones específicas queda para otra práctica. | Iniciada en 05 |
-| Usar y mantener el sistema | Archivos y actualizaciones en 06; permisos en 07; procesos y servicios en 08, registros en 09 un paquete de práctica en 10 y espacio en 11. Quedan usuarios y permisos compartidos. | En curso |
-| Administrar y recuperar | Restaura una copia en 11 y observa la red de tu VM en 12; la automatización sigue prevista. | En curso |
+| Usar y mantener el sistema | Archivos y actualizaciones en 06; permisos en 07; procesos y servicios en 08, registros en 09, un paquete de práctica en 10, espacio en 11 y permisos compartidos en 13. | En curso |
+| Administrar y recuperar | Observa la red de tu VM en 12, prueba un servicio local en 14 y practica el respaldo programado y la recuperación en 15–16. | En curso |
 
 Las instrucciones de compatibilidad dependen del equipo y de la edición: un escritorio ligero puede ayudar, pero no sustituye comprobar tus aplicaciones, el Wi-Fi, el sonido y los periféricos. Si la prueba falla, anota el resultado antes de intentar instalar un controlador.
 
