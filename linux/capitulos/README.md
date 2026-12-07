@@ -20,3 +20,5 @@
 - [12 · Entiende la red de tu máquina virtual](12-entiende-la-red-de-tu-maquina-virtual.md)
 - [13 · Gestiona usuarios y permisos compartidos](13-gestiona-usuarios-y-permisos-compartidos.md)
 - [14 · Configura y comprueba un servicio de laboratorio](14-configura-y-comprueba-un-servicio-de-laboratorio.md)
+- [15 · Programa y verifica un respaldo pequeño](15-programa-y-verifica-un-respaldo-pequeno.md)
+- [16 · Proyecto integrador: opera y recupera tu laboratorio](16-opera-y-recupera-tu-laboratorio.md)
