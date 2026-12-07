@@ -1,6 +1,6 @@
 # 22 · Crea una plantilla para propuestas de cambio
 
-[Anterior](21-agrupa-trabajo-para-una-entrega-con-hitos.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](21-agrupa-trabajo-para-una-entrega-con-hitos.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md)
 
 Una propuesta dice «arreglado», pero no indica qué cambió ni cómo comprobarlo. Eso obliga a pedir la misma información cada vez.
 
