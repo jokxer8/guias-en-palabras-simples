@@ -1,6 +1,6 @@
 # 06 · Revierte un cambio ya registrado
 
-[Anterior](05-integra-una-rama-y-comprueba-que-llego.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](05-integra-una-rama-y-comprueba-que-llego.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](07-conecta-tu-repositorio-con-un-remoto-privado.md)
 
 Agregaste un cuaderno por error y ese cambio ya tiene su registro. Quieres quitarlo de la lista, pero dejar constancia de lo ocurrido.
 
