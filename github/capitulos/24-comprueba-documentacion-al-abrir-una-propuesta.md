@@ -57,7 +57,15 @@ jobs:
 Para una regla repetible, objetiva y barata. Si necesitas saber si el ejemplo explica bien un tema, sigue haciendo una revisión humana.
 
 ## Comprueba el resultado
-Conserva la referencia de una ejecución exitosa y otra fallida, o los códigos locales 0 y 1. Si el flujo ni siquiera se ejecutó, no lo apuntes como prueba fallida: revisa el nombre, la carpeta y la disponibilidad de Actions.
+En la propuesta, abre **Comprobaciones** y selecciona la ejecución de la versión que acabas de guardar. Dentro de ella, abre el paso **Comprueba que el ejemplo tiene contenido**. No te quedes solo con el color del indicador: un paso anterior puede haber fallado antes de que se evalúe el archivo.
+
+| Lo que ves | Qué significa | Qué hacer |
+|---|---|---|
+| `Ejemplo presente y no vacío.` | La comprobación se ejecutó y pasó. | Guarda el enlace de esta ejecución. |
+| `Falta ejemplos/datos.txt o está vacío.` | La comprobación se ejecutó y detectó el caso previsto. | Restaura el texto ficticio en la misma rama y comprueba la ejecución nueva. |
+| El paso no aparece o no llegó a ejecutarse. | Todavía no sabes si el archivo pasaría la prueba. | Si falló un paso anterior, lee ese error. Si no se creó ninguna ejecución, revisa la ubicación del flujo y que Actions esté habilitado. |
+
+Conserva los enlaces de los tres resultados: pasó → falló al vaciar el archivo → volvió a pasar. Si hiciste solo la alternativa local, anota los códigos `0 → 1 → 0` y marca la prueba como local.
 
 ## Un paso más
 Este control no revisa enlaces externos ni la calidad del contenido. Antes de adoptar una acción en un proyecto real, revisa su origen y considera fijarla a un commit completo revisado.
