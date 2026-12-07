@@ -10,3 +10,5 @@
 - [04 · Crea una rama para probar una idea](04-crea-una-rama-local.md)
 - [05 · Integra una rama y comprueba qué llegó](05-integra-una-rama-y-comprueba-que-llego.md)
 - [06 · Revierte un cambio ya registrado](06-revierte-un-cambio-ya-registrado.md)
+- [07 · Conecta tu repositorio local con un remoto privado](07-conecta-tu-repositorio-con-un-remoto-privado.md)
+- [08 · Trae cambios remotos sin integrarlos a ciegas](08-trae-cambios-remotos-sin-integrarlos-a-ciegas.md)
