@@ -28,3 +28,5 @@
 - [20 · Integra lo aprendido en una entrega verificable](20-integra-y-demuestra-tu-entrega.md)
 - [21 · Agrupa trabajo para una entrega con hitos](21-agrupa-trabajo-para-una-entrega-con-hitos.md)
 - [22 · Crea una plantilla para propuestas de cambio](22-crea-una-plantilla-para-propuestas-de-cambio.md)
+- [23 · Revisa una línea y responde con un cambio comprobable](23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md)
+- [24 · Comprueba documentación al abrir una propuesta](24-comprueba-documentacion-al-abrir-una-propuesta.md)
