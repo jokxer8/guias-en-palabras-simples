@@ -1,6 +1,6 @@
 # 06 · Escribe tu primer guion con una decisión
 
-[Anterior](05-lee-el-codigo-de-salida.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](05-lee-el-codigo-de-salida.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](07-recorre-una-lista-sin-romper-nombres-con-espacios.md)
 
 Una misma orden debe decir si recibió un nombre o si falta el dato. No quieres editar el archivo para cada prueba.
 
