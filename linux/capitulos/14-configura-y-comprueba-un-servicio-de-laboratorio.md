@@ -1,6 +1,6 @@
 # 14 · Configura y comprueba un servicio de laboratorio
 
-[Anterior](13-gestiona-usuarios-y-permisos-compartidos.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](13-gestiona-usuarios-y-permisos-compartidos.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](15-programa-y-verifica-un-respaldo-pequeno.md)
 
 Quieres comprobar que Linux puede ejecutar una tarea definida sin dejar ningún servidor abierto en la red.
 
