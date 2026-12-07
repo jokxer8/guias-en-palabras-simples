@@ -59,4 +59,4 @@ Conserva la carpeta para el capítulo 16. Distingue `copia/` (de donde recuperas
 
 **Fuentes:** [systemd-run](https://www.freedesktop.org/software/systemd/man/latest/systemd-run.html) y [systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html).
 
-**Verificación editorial:** Copia y recuperación reproducidas con datos ficticios. El temporizador y el diario de systemd quedan pendientes de prueba en una máquina virtual.
+**Verificación editorial:** Probado el 7 de diciembre de 2026 en una VM desechable de Ubuntu 24.04 LTS con systemd 255. La copia no existía antes del disparo. El temporizador de usuario inició la tarea por sí solo aproximadamente 45 segundos después; el diario registró la ejecución y la copia restaurada coincidió byte por byte con el original.
