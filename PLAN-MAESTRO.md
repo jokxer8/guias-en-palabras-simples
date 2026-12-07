@@ -81,4 +81,4 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 
 **6 de diciembre:** la colección llega a 74 capítulos publicados. Se añadieron dos por cada guía activa; PS Vita conserva sus 26 capítulos. Se reprodujeron las prácticas de Git y Bash. GitHub se revisó documentalmente y Linux queda pendiente de ejecución en la VM.
 
-**7 de diciembre:** 82 capítulos publicados. Git y Bash se probaron en local, al igual que la comprobación del archivo de ejemplo y la restauración. Quedan por ejecutar el flujo alojado de GitHub y el temporizador de Linux en una máquina virtual.
+**7 de diciembre:** 82 capítulos publicados. Git y Bash se probaron en local, al igual que la comprobación del archivo de ejemplo y la restauración. También se validaron el flujo alojado de GitHub (éxito, fallo deliberado y recuperación) y el temporizador de Linux en Ubuntu 24.04 LTS (disparo automático, registro y restauración idéntica).
