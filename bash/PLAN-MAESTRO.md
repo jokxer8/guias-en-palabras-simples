@@ -23,8 +23,8 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 | [04 · Conecta entrada y salida con tuberías](capitulos/04-conecta-comandos-con-tuberias.md) | 03 | Seleccionas y cuentas líneas sin escribir un archivo. | Publicado |
 | [05 · Lee el resultado de un comando con su código de salida](capitulos/05-lee-el-codigo-de-salida.md) | 04 | Distingues salida visible de éxito o fallo con dos casos de prueba. | Publicado |
 | [06 · Escribe tu primer guion con una decisión](capitulos/06-escribe-tu-primer-guion-con-una-decision.md) | 03 y 05 | Tu script toma dos caminos con datos inventados y explica el resultado de cada uno. | Publicado |
-| 07 · Recorre una lista sin romper nombres con espacios | 02, 03 y 06 | Procesas cada elemento exactamente una vez, incluido el que contiene espacios. | Pendiente |
-| 08 · Reutiliza una comprobación con funciones | 06 y 07 | Llamas a una función con dos entradas distintas y compruebas que no duplica lógica. | Pendiente |
+| [07 · Recorre una lista sin romper nombres con espacios](capitulos/07-recorre-una-lista-sin-romper-nombres-con-espacios.md) | 02, 03 y 06 | Procesas cada elemento exactamente una vez, incluido el que contiene espacios. | Publicado |
+| [08 · Reutiliza una comprobación con funciones](capitulos/08-reutiliza-una-comprobacion-con-funciones.md) | 06 y 07 | Llamas a una función con dos entradas distintas y compruebas que no duplica lógica. | Publicado |
 | 09 · Valida argumentos y evita sobrescribir datos | 05 y 08 | Compruebas la entrada válida, la ausencia de argumentos y una ruta que no se debe modificar. | Pendiente |
 | 10 · Proyecto: genera un informe repetible de archivos de prueba | 07–09 | Dos ejecuciones sobre datos iguales producen un resultado coherente y no alteran los originales. | Pendiente |
 | 11 · Prácticas fáciles: predice qué hará cada orden | 01–10 · Ruta base | Resuelves casos breves de argumentos, comillas, variables, tuberías, salidas y lectura de condiciones, bucles y funciones. | Pendiente |
