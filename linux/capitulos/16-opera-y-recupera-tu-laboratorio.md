@@ -60,4 +60,4 @@ Si la copia no existe o no coincide, detente. Conserva el origen y la evidencia;
 
 **Fuentes:** [journalctl](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) y [GNU Diffutils: comparación con cmp](https://www.gnu.org/software/diffutils/manual/html_node/Invoking-cmp.html).
 
-**Verificación editorial:** Copia y recuperación reproducidas con datos ficticios. El temporizador y el diario de systemd quedan pendientes de prueba en una máquina virtual.
+**Verificación editorial:** Probado el 7 de diciembre de 2026 en una VM desechable de Ubuntu 24.04 LTS con systemd 255. Después de verificar el respaldo programado, se simuló la ausencia del archivo de trabajo, se restauró desde la copia y se comprobó con `cmp` que el contenido era idéntico a la referencia. Se usó un archivo ficticio en el mismo disco; no se probó recuperación ante pérdida del disco.
