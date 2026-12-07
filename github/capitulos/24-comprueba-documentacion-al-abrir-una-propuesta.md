@@ -64,4 +64,4 @@ Este control no revisa enlaces externos ni la calidad del contenido. Antes de ad
 
 **Fuentes:** [GitHub: sintaxis de flujos](https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions) y [acción oficial checkout](https://github.com/actions/checkout).
 
-**Verificación editorial:** Se probó localmente la condición con archivo ausente, vacío y con contenido. El flujo no se ejecutó en GitHub Actions.
+**Verificación editorial:** El 7 de diciembre de 2026 se ejecutó el flujo del ejemplo en una propuesta de un repositorio privado de prueba: pasó con el archivo de ejemplo, falló en la comprobación prevista al dejarlo vacío (código 1) y volvió a pasar al restaurar el contenido. No se fusionó la propuesta ni se activó el flujo en este repositorio.
