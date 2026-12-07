@@ -63,6 +63,8 @@ Si nunca abriste un repositorio, usa la [ficha de primera práctica](PRIMERA-PRA
 | [20 · Integra lo aprendido en una entrega verificable](capitulos/20-integra-y-demuestra-tu-entrega.md) | Relaciona el reporte, la propuesta y la revisión que entregaste. | Disponible |
 | [21 · Agrupa trabajo para una entrega con hitos](capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md) | Distingues el tablero del hito y compruebas qué tarea falta para una versión de práctica. | Disponible |
 | [22 · Crea una plantilla para propuestas de cambio](capitulos/22-crea-una-plantilla-para-propuestas-de-cambio.md) | Una propuesta nueva muestra espacios para el motivo, la prueba y el vínculo al reporte. | Disponible |
+| [23 · Revisa una línea y responde con un cambio comprobable](capitulos/23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md) | Señalas una línea, corriges el texto y enlazas una comprobación. | Disponible |
+| [24 · Comprueba documentación al abrir una propuesta](capitulos/24-comprueba-documentacion-al-abrir-una-propuesta.md) | Compruebas si el archivo de ejemplo existe y tiene contenido. | Disponible |
 
 Los capítulos 13–15 te ayudan a señalar una revisión exacta, deshacer un cambio y explicar qué llegó entre dos entregas. El 16 convierte el reporte del 11 en una práctica que otra persona puede repetir.
 
