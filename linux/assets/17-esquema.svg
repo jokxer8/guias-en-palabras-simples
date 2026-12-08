@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 244" role="img" aria-labelledby="titulo descripcion"><title id="titulo">Diagnostica por capas</title><desc id="descripcion">PROCESO: ¿Arrancó?; PUERTO: ¿Escucha local?; RESPUESTA: ¿Devuelve texto?; REGISTRO: ¿Qué falló?</desc><rect width="850" height="244" rx="24" fill="#0d1a2b"/><rect x="27" y="25" width="4" height="57" rx="2" fill="#8ed9bb"/><g font-family="system-ui, sans-serif"><text x="43" y="44" fill="#8ed9bb" font-size="16" font-weight="650">Linux / 17 · En palabras simples</text><text x="43" y="78" fill="#fff9ef" font-size="28" font-weight="700">Diagnostica por capas</text>
+<rect x="27" y="109" width="183" height="100" rx="13" fill="#172841" stroke="#3a5068"/><text x="41" y="145" fill="#8ed9bb" font-size="13" font-weight="700">PROCESO</text><text x="41" y="176" fill="#fff9ef" font-size="17" font-weight="600">¿Arrancó?</text>
+<path d="M209 158h12l-4-4m4 4-4 4" stroke="#8ed9bb" fill="none" stroke-width="2"/>
+<rect x="228" y="109" width="183" height="100" rx="13" fill="#172841" stroke="#3a5068"/><text x="242" y="145" fill="#8ed9bb" font-size="13" font-weight="700">PUERTO</text><text x="242" y="176" fill="#fff9ef" font-size="17" font-weight="600">¿Escucha local?</text>
+<path d="M410 158h12l-4-4m4 4-4 4" stroke="#8ed9bb" fill="none" stroke-width="2"/>
+<rect x="429" y="109" width="183" height="100" rx="13" fill="#172841" stroke="#3a5068"/><text x="443" y="145" fill="#8ed9bb" font-size="13" font-weight="700">RESPUESTA</text><text x="443" y="176" fill="#fff9ef" font-size="17" font-weight="600">¿Devuelve texto?</text>
+<path d="M611 158h12l-4-4m4 4-4 4" stroke="#8ed9bb" fill="none" stroke-width="2"/>
+<rect x="630" y="109" width="183" height="100" rx="13" fill="#172841" stroke="#3a5068"/><text x="644" y="145" fill="#8ed9bb" font-size="13" font-weight="700">REGISTRO</text><text x="644" y="176" fill="#fff9ef" font-size="17" font-weight="600">¿Qué falló?</text>
+</g></svg>
