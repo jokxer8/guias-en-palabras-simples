@@ -1,0 +1,38 @@
+# 26 · Proyecto: mantén una entrega después de publicarla
+
+[Anterior](25-escribe-notas-de-version-verificables.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+Entregaste una guía. Después una lectora te avisó de que el botón «Empezar» abre el archivo equivocado. Tu tarea no es solo corregir el enlace: es dejar claro cuál entrega contiene la corrección.
+
+## ¿Por qué?
+Una corrección en la rama principal no cambia el contenido que alguien ya descargó de una entrega anterior.
+
+## ¿Para qué?
+Conectar reporte, propuesta, comprobación y entrega de mantenimiento permite seguir el problema de principio a fin. Una **entrega de mantenimiento** corrige una entrega anterior sin añadir funciones ajenas a la incidencia.
+
+## ¿Cómo?
+
+![REPORTE: El enlace falla; PROPUESTA: Solo un cambio; COMPROBACIÓN: El enlace abre; ENTREGA: Versión del arreglo](../assets/26-esquema.svg)
+
+```text
+Reporte #N → propuesta de cambio → prueba → fusión → notas de mantenimiento
+  qué falla      cuál enlace        abre      commit       desde qué versión
+                  se corrige         bien     exacto       está corregido
+```
+
+1. En un repositorio privado de práctica, crea `inicio.md` y `actividad.md` con contenido ficticio. La versión inicial del README debe apuntar «Empezar» a `actividad.md` en vez de `inicio.md`. Registra el commit inicial para la comparación; si ya existe una etiqueta de práctica, consérvala.
+2. Abre un reporte de error (*issue*) con tres datos: dónde está «Empezar», qué archivo abre y qué archivo debía abrir. Anota el número.
+3. Desde una rama, cambia solo el destino a `inicio.md`. Abre una propuesta de cambio (*pull request*) hacia la rama predeterminada. Enlaza el reporte con `Fixes #N`, sustituyendo `N` por el número real. Antes de fusionar, abre el README desde la rama de la propuesta y prueba el enlace. Si existe una comprobación automática, revisa el resultado sin sustituir esa prueba.
+4. Sigue las reglas del repositorio. Si puedes fusionar, vuelve a probar el enlace en la rama de destino; comprueba el reporte y anota el identificador del commit integrado. Si no puedes fusionar, registra ese límite, no te saltes protecciones.
+5. Prepara un borrador de notas de mantenimiento: «Empezar ahora abre inicio.md», enlace al reporte, enlace a la propuesta, commit del arreglo y comprobación. No publiques el ejercicio en un proyecto real.
+
+## ¿Cuándo usarlo?
+Cuando se encuentra un defecto después de una entrega, incluso si es solo de documentación. Si todavía no hubo fusión o publicación, preséntalo como borrador, no como corrección ya disponible.
+
+## Comprueba el resultado
+Desde el commit inicial, el enlace todavía va al destino equivocado. Desde la corrección, va a `inicio.md`. Tus notas permiten recorrer reporte → propuesta → commit sin adivinar números. Si usaste `Fixes #N` y fusionaste a la rama predeterminada, comprueba también que el reporte se cerró.
+
+## Un paso más
+En un repositorio real, distingue «fusionado» de «entregado». Si las notas están en borrador, aún no tienes una nueva entrega accesible para tus lectores.
+
+**Fuentes:** [Vincular una propuesta a un reporte](https://docs.github.com/es/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue) y [gestionar publicaciones](https://docs.github.com/es/repositories/releasing-projects-on-github/managing-releases-in-a-repository), GitHub Docs.
