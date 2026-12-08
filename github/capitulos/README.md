@@ -30,3 +30,5 @@
 - [22 · Crea una plantilla para propuestas de cambio](22-crea-una-plantilla-para-propuestas-de-cambio.md)
 - [23 · Revisa una línea y responde con un cambio comprobable](23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md)
 - [24 · Comprueba documentación al abrir una propuesta](24-comprueba-documentacion-al-abrir-una-propuesta.md)
+- [25 · Escribe notas de versión que se puedan comprobar](25-escribe-notas-de-version-verificables.md)
+- [26 · Proyecto: mantén una entrega después de publicarla](26-manten-una-entrega-despues-de-publicarla.md)

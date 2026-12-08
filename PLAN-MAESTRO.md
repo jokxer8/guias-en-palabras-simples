@@ -8,10 +8,10 @@ La colección está pensada para quien nunca abrió un repositorio ni usó Linux
 
 | Serie | Publicados | Pendientes | Primer ejercicio | Recorrido y comprobaciones |
 |---|---:|---:|---|---|
-| Git desde cero | 8 | 5 | [Guarda tu primer cambio](git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
-| GitHub desde cero | 24 | 5 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
-| Linux de 0 a profesional | 16 | 5 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
-| Bash desde cero | 8 | 5 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
+| Git desde cero | 10 | 3 | [Guarda tu primer cambio](git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
+| GitHub desde cero | 26 | 3 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
+| Linux de 0 a profesional | 18 | 3 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
+| Bash desde cero | 10 | 3 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
 | PlayStation Vita de cero a multiconsola | 26 | 6 | [Identifica modelo, firmware y estado](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
 
 ```mermaid
@@ -28,10 +28,10 @@ flowchart LR
 
 | Serie | Siguiente | Después |
 |---|---|---|
-| [Git desde cero](git/PLAN-MAESTRO.md) | 09 · Resuelve un conflicto de texto en dos ramas locales | 10 · Proyecto: entrega y recupera una versión de tu lista |
-| [GitHub desde cero](github/PLAN-MAESTRO.md) | 25 · Escribe notas de versión que se puedan comprobar | 26 · Proyecto: mantén una entrega después de publicarla |
-| [Linux de 0 a profesional](linux/PLAN-MAESTRO.md) | 17 · Aísla la causa de un servicio local que no responde | 18 · Documenta el incidente y comprueba la recuperación |
-| [Bash desde cero](bash/PLAN-MAESTRO.md) | 09 · Valida argumentos y evita sobrescribir datos | 10 · Proyecto: genera un informe repetible de archivos de prueba |
+| [Git desde cero](git/PLAN-MAESTRO.md) | 11 · Prácticas fáciles: reconoce qué guardó Git | 12 · Prácticas intermedias: ordena cambios que llegaron por separado |
+| [GitHub desde cero](github/PLAN-MAESTRO.md) | 27 · Prácticas fáciles: sigue el rastro de un cambio | 28 · Prácticas intermedias: prepara una contribución revisable |
+| [Linux de 0 a profesional](linux/PLAN-MAESTRO.md) | 19 · Prácticas fáciles: reconoce y revisa tu entorno | 20 · Prácticas intermedias: prepara una carpeta compartida y recupera sus datos |
+| [Bash desde cero](bash/PLAN-MAESTRO.md) | 11 · Prácticas fáciles: predice qué hará cada orden | 12 · Prácticas intermedias: crea un resumen a partir de una lista |
 | [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/PLAN-MAESTRO.md) | 27 · Respalda partidas por separado de la biblioteca | 28 · Ensaya la recuperación en una microSD de repuesto |
 
 Las cuatro guías de publicación habitual avanzan en paralelo. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
@@ -82,3 +82,5 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 **6 de diciembre:** la colección llega a 74 capítulos publicados. Se añadieron dos por cada guía activa; PS Vita conserva sus 26 capítulos. Se reprodujeron las prácticas de Git y Bash. GitHub se revisó documentalmente y Linux queda pendiente de ejecución en la VM.
 
 **7 de diciembre:** 82 capítulos publicados. Git y Bash se probaron en local, al igual que la comprobación del archivo de ejemplo y la restauración. También se validaron el flujo alojado de GitHub (éxito, fallo deliberado y recuperación) y el temporizador de Linux en Ubuntu 24.04 LTS (disparo automático, registro y restauración idéntica).
+
+**8 de diciembre:** 90 capítulos publicados. Git y Bash se probaron con datos de práctica. GitHub se contrastó con su documentación oficial. En Linux se comprobó el fallo de la ruta de trabajo y la respuesta local tras corregirla; queda pendiente verificar el ciclo completo con systemd tras reiniciar la máquina virtual.

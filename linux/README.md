@@ -28,6 +28,8 @@
 | [14 · Configura y comprueba un servicio de laboratorio](capitulos/14-configura-y-comprueba-un-servicio-de-laboratorio.md) | Comprobar una tarea local de systemd sin abrir puertos. | Verificas el estado y el registro de un servicio local y puedes revertir el cambio sin exponerlo. |
 | [15 · Programa y verifica un respaldo pequeño](capitulos/15-programa-y-verifica-un-respaldo-pequeno.md) | Programar una sola copia en la VM sin permisos de administrador. | Distingues la ejecución programada de una restauración comprobada. |
 | [16 · Proyecto integrador: opera y recupera tu laboratorio](capitulos/16-opera-y-recupera-tu-laboratorio.md) | Simular la ausencia de un archivo sin borrarlo. | Recuperas el archivo y comparas su contenido con una referencia. |
+| [17 · Aísla la causa de un servicio local que no responde](capitulos/17-aisla-la-causa-de-un-servicio-local.md) | Distingue fallos de proceso, escucha y respuesta. | Sigue la comprobación del capítulo. |
+| [18 · Documenta el incidente y comprueba la recuperación](capitulos/18-documenta-y-comprueba-la-recuperacion.md) | Registra la reparación y compruébala tras un nuevo arranque. | Sigue la comprobación del capítulo. |
 
 ### De tus archivos al sistema
 

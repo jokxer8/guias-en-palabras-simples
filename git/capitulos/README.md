@@ -12,3 +12,5 @@
 - [06 · Revierte un cambio ya registrado](06-revierte-un-cambio-ya-registrado.md)
 - [07 · Conecta tu repositorio local con un remoto privado](07-conecta-tu-repositorio-con-un-remoto-privado.md)
 - [08 · Trae cambios remotos sin integrarlos a ciegas](08-trae-cambios-remotos-sin-integrarlos-a-ciegas.md)
+- [09 · Resuelve un conflicto de texto en dos ramas locales](09-resuelve-un-conflicto-de-texto.md)
+- [10 · Proyecto: entrega y recupera una versión de tu lista](10-entrega-y-recupera-una-version.md)

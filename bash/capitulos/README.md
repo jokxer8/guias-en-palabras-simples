@@ -12,3 +12,5 @@
 - [06 · Escribe tu primer guion con una decisión](06-escribe-tu-primer-guion-con-una-decision.md)
 - [07 · Recorre una lista sin romper nombres con espacios](07-recorre-una-lista-sin-romper-nombres-con-espacios.md)
 - [08 · Reutiliza una comprobación con funciones](08-reutiliza-una-comprobacion-con-funciones.md)
+- [09 · Valida argumentos y evita sobrescribir datos](09-valida-argumentos-y-evita-sobrescribir.md)
+- [10 · Proyecto: genera un informe repetible de archivos de prueba](10-genera-un-informe-repetible.md)
