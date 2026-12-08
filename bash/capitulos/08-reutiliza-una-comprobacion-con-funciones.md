@@ -1,6 +1,6 @@
 # 08 · Reutiliza una comprobación con funciones
 
-[Anterior](07-recorre-una-lista-sin-romper-nombres-con-espacios.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](07-recorre-una-lista-sin-romper-nombres-con-espacios.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](09-valida-argumentos-y-evita-sobrescribir.md)
 
 Un guion revisa varios archivos. Si copias la regla para cada uno, algún día cambiarás una copia y olvidarás las demás.
 
