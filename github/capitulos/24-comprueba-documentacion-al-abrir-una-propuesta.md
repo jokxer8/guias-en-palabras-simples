@@ -1,6 +1,6 @@
 # 24 · Comprueba documentación al abrir una propuesta
 
-[Anterior](23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](25-escribe-notas-de-version-verificables.md)
 
 En el capítulo anterior comprobaste una corrección a mano. Ahora quieres que GitHub avise si desaparece un archivo que el README promete.
 

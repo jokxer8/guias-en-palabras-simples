@@ -1,0 +1,43 @@
+# 25 · Escribe notas de versión que se puedan comprobar
+
+[Anterior](24-comprueba-documentacion-al-abrir-una-propuesta.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](26-manten-una-entrega-despues-de-publicarla.md)
+
+Alguien te pregunta qué cambió en la última entrega. Un título como «Mejoras generales» no le permite saber si debe actualizar ni cómo reconocer el cambio.
+
+## ¿Por qué?
+Una lista de commits explica cómo se hizo el trabajo. Las notas de versión explican qué cambió para quien lo usa y qué falta por confirmar.
+
+## ¿Para qué?
+La **etiqueta** identifica un punto del historial; la **publicación** de GitHub (release) puede reunir ese punto, una explicación y archivos de entrega. Un hito agrupa trabajo, pero no significa que ya lo entregaste.
+
+## ¿Cómo?
+
+![REFERENCIA: Commit exacto; CAMBIO: Qué se ve; PRUEBA: Qué se revisó; LÍMITE: Qué falta](../assets/25-esquema.svg)
+
+```text
+┌ BORRADOR DE PUBLICACIÓN ────────────────────┐
+│ Etiqueta → versión exacta que estás contando│
+│ Cambios  → qué notará quien usa el proyecto │
+│ Pruebas  → qué comprobaste y en qué entorno  │
+│ Límites  → qué no probaste todavía           │
+└─────────────────────────────────────────────┘
+```
+
+1. En un repositorio tuyo de práctica, parte del hito del capítulo 21 o registra en local una mejora sencilla del README. Elige el cambio exacto por su identificador de commit; no uses la rama sin revisar dónde apunta.
+2. Redacta un borrador. Escribe un cambio visible («El README ahora indica con qué archivo empezar»), enlaza al cambio concreto y añade una comprobación real («El enlace funciona desde la portada»). Anota también algo que no se comprobó, si aplica.
+3. Con permiso de escritura, desde **Releases** elige **Draft a new release** y revisa la etiqueta y su destino. Si estás practicando solo la redacción, no necesitas crear una etiqueta ni publicar: guarda el texto localmente o conserva el borrador en el repositorio de práctica. No confundas la fecha del hito con la de publicación.
+
+### Un ejemplo del portafolio
+
+La [identidad gráfica V2 del Control Center](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/control-center/control-center.md) es un hito de diseño: cambió el emblema y se ajustó la cabecera. Los controles de verificación de los nueve archivos de identidad y las tres comprobaciones de estilos corresponden al despliegue revisado; no indican que el panel completo sea una versión nueva. La reconstrucción equivalente desde el código fuente no se da por confirmada. Es un ejemplo de redacción, no una publicación de versión del NAS ni una instrucción de acceso al panel.
+
+## ¿Cuándo usarlo?
+Cuando otras personas deban reconocer una actualización, instalarla o comparar su resultado. Si solo reordenaste notas internas, un commit bien descrito puede bastar.
+
+## Comprueba el resultado
+Pídele a otra persona, o relee tú mismo en una segunda pasada: ¿se sabe qué cambió, en qué commit, con qué prueba y con qué límite? Cada afirmación de comprobación debe apuntar a una evidencia que tu audiencia pueda abrir.
+
+## Un paso más
+Las notas automáticas son un punto de partida, no una comprobación. Ordénalas por lo que una persona necesita saber y separa lo verificado de lo esperado.
+
+**Fuente:** [GitHub Docs: gestionar publicaciones](https://docs.github.com/es/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
