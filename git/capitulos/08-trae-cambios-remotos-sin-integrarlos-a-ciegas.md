@@ -1,6 +1,6 @@
 # 08 · Trae cambios remotos sin integrarlos a ciegas
 
-[Anterior](07-conecta-tu-repositorio-con-un-remoto-privado.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](07-conecta-tu-repositorio-con-un-remoto-privado.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](09-resuelve-un-conflicto-de-texto.md)
 
 Editaste tu lista de práctica desde la web. Antes de incorporar ese cambio, quieres ver qué se modificó y si tu historial local puede avanzar sin conflictos.
 

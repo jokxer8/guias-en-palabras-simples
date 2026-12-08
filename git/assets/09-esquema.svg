@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 244" role="img" aria-labelledby="titulo descripcion"><title id="titulo">Dos ramas, una decisión</title><desc id="descripcion">BASE: 10:00; RAMA PRINCIPAL: 11:00; OTRA RAMA: Sala B; ACUERDO: 11:00, sala B</desc><rect width="850" height="244" rx="24" fill="#0d1a2b"/><rect x="27" y="25" width="4" height="57" rx="2" fill="#f4aa68"/><g font-family="system-ui, sans-serif"><text x="43" y="44" fill="#f4aa68" font-size="16" font-weight="650">Git / 09 · En palabras simples</text><text x="43" y="78" fill="#fff9ef" font-size="28" font-weight="700">Dos ramas, una decisión</text>
+<rect x="27" y="109" width="183" height="100" rx="13" fill="#172841" stroke="#3a5068"/><text x="41" y="145" fill="#f4aa68" font-size="13" font-weight="700">BASE</text><text x="41" y="176" fill="#fff9ef" font-size="17" font-weight="600">10:00</text>
+<path d="M209 158h12l-4-4m4 4-4 4" stroke="#f4aa68" fill="none" stroke-width="2"/>
+<rect x="228" y="109" width="183" height="100" rx="13" fill="#172841" stroke="#3a5068"/><text x="242" y="145" fill="#f4aa68" font-size="13" font-weight="700">RAMA PRINCIPAL</text><text x="242" y="176" fill="#fff9ef" font-size="17" font-weight="600">11:00</text>
+<path d="M410 158h12l-4-4m4 4-4 4" stroke="#f4aa68" fill="none" stroke-width="2"/>
+<rect x="429" y="109" width="183" height="100" rx="13" fill="#172841" stroke="#3a5068"/><text x="443" y="145" fill="#f4aa68" font-size="13" font-weight="700">OTRA RAMA</text><text x="443" y="176" fill="#fff9ef" font-size="17" font-weight="600">Sala B</text>
+<path d="M611 158h12l-4-4m4 4-4 4" stroke="#f4aa68" fill="none" stroke-width="2"/>
+<rect x="630" y="109" width="183" height="100" rx="13" fill="#172841" stroke="#3a5068"/><text x="644" y="145" fill="#f4aa68" font-size="13" font-weight="700">ACUERDO</text><text x="644" y="176" fill="#fff9ef" font-size="17" font-weight="600">11:00, sala B</text>
+</g></svg>
