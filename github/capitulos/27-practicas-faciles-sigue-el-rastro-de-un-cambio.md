@@ -1,6 +1,6 @@
 # 27 · Prácticas fáciles: sigue el rastro de un cambio
 
-[Anterior](26-manten-una-entrega-despues-de-publicarla.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](26-manten-una-entrega-despues-de-publicarla.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](28-practicas-intermedias-prepara-una-contribucion-revisable.md)
 
 Alguien dijo «ya lo arreglé», pero no sabes si habló de una propuesta, una prueba o una entrega. Lee el tablero ficticio como si acabaras de llegar al equipo.
 
