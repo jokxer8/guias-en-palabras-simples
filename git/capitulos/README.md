@@ -15,3 +15,4 @@
 - [09 · Resuelve un conflicto de texto en dos ramas locales](09-resuelve-un-conflicto-de-texto.md)
 - [10 · Proyecto: entrega y recupera una versión de tu lista](10-entrega-y-recupera-una-version.md)
 - [11 · Prácticas fáciles: reconoce qué guardó Git](11-practicas-faciles-reconoce-que-guardo-git.md)
+- [12 · Prácticas intermedias: ordena cambios que llegaron por separado](12-practicas-intermedias-ordena-cambios-que-llegaron-por-separado.md)

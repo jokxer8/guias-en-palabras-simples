@@ -1,6 +1,6 @@
 # 11 · Prácticas fáciles: reconoce qué guardó Git
 
-[Anterior](10-entrega-y-recupera-una-version.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](10-entrega-y-recupera-una-version.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](12-practicas-intermedias-ordena-cambios-que-llegaron-por-separado.md)
 
 Te entregan una carpeta y te dicen que todo está guardado. Antes de confiar, averigua qué existe solo en tu carpeta, qué está preparado y qué quedó registrado.
 
