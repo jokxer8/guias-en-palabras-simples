@@ -30,6 +30,7 @@
 | [16 · Proyecto integrador: opera y recupera tu laboratorio](capitulos/16-opera-y-recupera-tu-laboratorio.md) | Simular la ausencia de un archivo sin borrarlo. | Recuperas el archivo y comparas su contenido con una referencia. |
 | [17 · Aísla la causa de un servicio local que no responde](capitulos/17-aisla-la-causa-de-un-servicio-local.md) | Distingue fallos de proceso, escucha y respuesta. | Sigue la comprobación del capítulo. |
 | [18 · Documenta el incidente y comprueba la recuperación](capitulos/18-documenta-y-comprueba-la-recuperacion.md) | Registra la reparación y compruébala tras un nuevo arranque. | Sigue la comprobación del capítulo. |
+| [19 · Prácticas fáciles: reconoce y revisa tu entorno](capitulos/19-practicas-faciles-reconoce-y-revisa-tu-entorno.md) | Reconoce la distribución, permisos, procesos, almacenamiento, red y registros. | Sigue la comprobación del capítulo. |
 
 ### De tus archivos al sistema
 

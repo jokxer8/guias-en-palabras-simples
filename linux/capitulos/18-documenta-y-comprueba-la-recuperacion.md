@@ -1,6 +1,6 @@
 # 18 · Documenta el incidente y comprueba la recuperación
 
-[Anterior](17-aisla-la-causa-de-un-servicio-local.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](17-aisla-la-causa-de-un-servicio-local.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](19-practicas-faciles-reconoce-y-revisa-tu-entorno.md)
 
 Sabes por qué se cayó el servicio del aula. Ahora necesitas demostrar que volvió a funcionar y que la corrección se conserva al reiniciar la VM.
 
