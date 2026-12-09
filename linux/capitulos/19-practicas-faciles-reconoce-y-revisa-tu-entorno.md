@@ -1,6 +1,6 @@
 # 19 · Prácticas fáciles: reconoce y revisa tu entorno
 
-[Anterior](18-documenta-y-comprueba-la-recuperacion.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](18-documenta-y-comprueba-la-recuperacion.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md)
 
 Te prestan una máquina virtual de práctica. Antes de instalar o tocar algo, necesitas describir qué hay y separar las observaciones de las conclusiones.
 

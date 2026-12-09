@@ -25,3 +25,4 @@
 - [17 · Aísla la causa de un servicio local que no responde](17-aisla-la-causa-de-un-servicio-local.md)
 - [18 · Documenta el incidente y comprueba la recuperación](18-documenta-y-comprueba-la-recuperacion.md)
 - [19 · Prácticas fáciles: reconoce y revisa tu entorno](19-practicas-faciles-reconoce-y-revisa-tu-entorno.md)
+- [20 · Prácticas intermedias: prepara una carpeta compartida y recupera sus datos](20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md)
