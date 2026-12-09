@@ -1,6 +1,6 @@
 # 10 · Proyecto: entrega y recupera una versión de tu lista
 
-[Anterior](09-resuelve-un-conflicto-de-texto.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](09-resuelve-un-conflicto-de-texto.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](11-practicas-faciles-reconoce-que-guardo-git.md)
 
 Entregaste una lista de materiales. Después alguien cambió la cantidad por error. Necesitas saber qué se entregó y corregir el estado actual sin ocultar el error.
 
