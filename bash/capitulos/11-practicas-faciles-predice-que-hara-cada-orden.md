@@ -1,6 +1,6 @@
 # 11 · Prácticas fáciles: predice qué hará cada orden
 
-[Anterior](10-genera-un-informe-repetible.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](10-genera-un-informe-repetible.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](12-practicas-intermedias-crea-un-resumen-a-partir-de-una-lista.md)
 
 Un compañero te enseña tres órdenes que parecen iguales. Antes de ejecutarlas, explica cuántos argumentos reciben y qué salida puedes esperar.
 
