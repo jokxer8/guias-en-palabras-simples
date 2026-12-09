@@ -1,6 +1,6 @@
 # 10 · Proyecto: genera un informe repetible de archivos de prueba
 
-[Anterior](09-valida-argumentos-y-evita-sobrescribir.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](09-valida-argumentos-y-evita-sobrescribir.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](11-practicas-faciles-predice-que-hara-cada-orden.md)
 
 Tienes varias fichas con extensión `.txt`. Quieres saber cuántas líneas completas tiene cada una y obtener el mismo informe si nada cambió.
 
