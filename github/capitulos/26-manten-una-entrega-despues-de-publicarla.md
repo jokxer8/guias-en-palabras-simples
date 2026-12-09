@@ -1,6 +1,6 @@
 # 26 · Proyecto: mantén una entrega después de publicarla
 
-[Anterior](25-escribe-notas-de-version-verificables.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](25-escribe-notas-de-version-verificables.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](27-practicas-faciles-sigue-el-rastro-de-un-cambio.md)
 
 Entregaste una guía. Después una lectora te avisó de que el botón «Empezar» abre el archivo equivocado. Tu tarea no es solo corregir el enlace: es dejar claro cuál entrega contiene la corrección.
 

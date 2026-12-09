@@ -32,3 +32,4 @@
 - [24 · Comprueba documentación al abrir una propuesta](24-comprueba-documentacion-al-abrir-una-propuesta.md)
 - [25 · Escribe notas de versión que se puedan comprobar](25-escribe-notas-de-version-verificables.md)
 - [26 · Proyecto: mantén una entrega después de publicarla](26-manten-una-entrega-despues-de-publicarla.md)
+- [27 · Prácticas fáciles: sigue el rastro de un cambio](27-practicas-faciles-sigue-el-rastro-de-un-cambio.md)
