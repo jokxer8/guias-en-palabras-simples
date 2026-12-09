@@ -10,14 +10,14 @@ Puedes empezar sin conocimientos previos, volver a un tema puntual si ya tienes 
 
 ## Elige tu guía
 
-**90 capítulos disponibles en 5 guías.** Abre el índice para ver toda la ruta, o entra directamente a la primera lección.
+**98 capítulos disponibles en 5 guías.** Abre el índice para ver toda la ruta, o entra directamente a la primera lección.
 
 | Guía | Elígela si quieres… | Para empezar | Capítulos |
 |---|---|---|---:|
-| [Git desde cero](git/README.md) | Guardar, comparar o deshacer cambios en tu computadora. | [Primera lección](git/capitulos/01-primer-historial-local.md). Git instalado y una carpeta de práctica. | 10 |
-| [GitHub desde cero](github/README.md) | Compartir un proyecto, revisar cambios y organizar entregas. | [Primera lección](github/capitulos/01-repositorio-y-readme.md). Navegador; cuenta propia solo para practicar. | 26 |
-| [Linux de 0 a profesional](linux/README.md) | Entender Linux, elegir una distribución y practicar archivos, permisos, red y servicios. | [Primera lección](linux/capitulos/01-que-es-linux.md). Nada que instalar para empezar; más adelante, una máquina virtual. | 18 |
-| [Bash desde cero](bash/README.md) | Pasar de escribir una orden a automatizar tareas con un guion (script). | [Primera lección](bash/capitulos/01-que-es-bash.md). Una terminal con Bash para ejecutar los ejemplos. | 10 |
+| [Git desde cero](git/README.md) | Guardar, comparar o deshacer cambios en tu computadora. | [Primera lección](git/capitulos/01-primer-historial-local.md). Git instalado y una carpeta de práctica. | 12 |
+| [GitHub desde cero](github/README.md) | Compartir un proyecto, revisar cambios y organizar entregas. | [Primera lección](github/capitulos/01-repositorio-y-readme.md). Navegador; cuenta propia solo para practicar. | 28 |
+| [Linux de 0 a profesional](linux/README.md) | Entender Linux, elegir una distribución y practicar archivos, permisos, red y servicios. | [Primera lección](linux/capitulos/01-que-es-linux.md). Nada que instalar para empezar; más adelante, una máquina virtual. | 20 |
+| [Bash desde cero](bash/README.md) | Pasar de escribir una orden a automatizar tareas con un guion (script). | [Primera lección](bash/capitulos/01-que-es-bash.md). Una terminal con Bash para ejecutar los ejemplos. | 12 |
 | [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/README.md) | Identificar tu consola, organizar la biblioteca y preparar copias de seguridad. | [Primera lección](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md). Identifica modelo y versión del sistema antes de modificar nada. | 26 |
 
 ### Cómo se relacionan las guías
