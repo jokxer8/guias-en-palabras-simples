@@ -1,0 +1,25 @@
+# Plan Maestro · Algoritmia desde cero
+
+[← Portada](README.md) · [Capítulos](capitulos/README.md)
+
+Diseñar y comparar dos maneras de encontrar un dato en una lista, con pruebas que expliquen cuándo conviene cada una.
+
+Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** significa que el tema está previsto, no que tiene fecha.
+
+| N.º | Capítulo | Estado |
+|---:|---|---|
+| 01 | [Convierte una pregunta en pasos](capitulos/01-datos-pasos-y-resultado.md) | Publicado |
+| 02 | [Toma una decisión y comprueba el límite](capitulos/02-toma-decisiones-y-prueba-los-limites.md) | Publicado |
+| 03 | Repite pasos con un contador | Pendiente |
+| 04 | Recorre una lista y encuentra su mayor valor | Pendiente |
+| 05 | Divide un problema en funciones | Pendiente |
+| 06 | Busca un elemento y explica qué pasa si no aparece | Pendiente |
+| 07 | Ordena una lista pequeña paso a paso | Pendiente |
+| 08 | Prueba la búsqueda binaria con datos ordenados | Pendiente |
+| 09 | Cuenta operaciones y compara tiempos de crecimiento | Pendiente |
+| 10 | Elige una estrategia y justifica sus límites | Pendiente |
+| 11 | Prácticas fáciles: comprueba pasos y resultados | Pendiente |
+| 12 | Prácticas intermedias: combina búsqueda, orden y pruebas | Pendiente |
+| 13 | Prácticas difíciles: diseña y defiende una solución completa | Pendiente |
+
+Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.

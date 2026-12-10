@@ -1,0 +1,18 @@
+# Algoritmia desde cero
+
+[← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
+
+**Estado:** 2 capítulos publicados de 13 previstos.
+
+**Qué necesitas:** Papel y lápiz o un editor de texto. No hace falta instalar nada ni saber un lenguaje.
+
+## Empieza aquí
+
+1. [Convierte una pregunta en pasos](capitulos/01-datos-pasos-y-resultado.md)
+2. [Toma una decisión y comprueba el límite](capitulos/02-toma-decisiones-y-prueba-los-limites.md)
+
+**Meta del recorrido:** Diseñar y comparar dos maneras de encontrar un dato en una lista, con pruebas que expliquen cuándo conviene cada una.
+
+Los ejemplos son propios. Para ampliar: [Algorithms Notes for Professionals (GoalKicker)](https://goalkicker.com/AlgorithmsBook/) y [Diccionario de algoritmos del NIST](https://xlinux.nist.gov/dads/HTML/algorithm.html).

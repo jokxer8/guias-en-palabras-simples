@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 126" role="img" aria-labelledby="t d">
+<title id="t">ALGORITMIA · EJEMPLO DEL CAPÍTULO 02</title><desc id="d">Lee el subtotal → ¿Alcanza RD$500? → Sí: 0 · No: 75</desc>
+<rect width="660" height="126" rx="16" fill="#101d30"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="21" y="30" fill="#f5ecd8" font-weight="700" font-size="15">ALGORITMIA · EJEMPLO DEL CAPÍTULO 02</text>
+<rect x="19" y="49" width="188" height="53" rx="9" fill="#223550"/>
+<text x="113" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#fffaf0">Lee el subtotal</text><path d="M214 75h18m-6-5 6 5-6 5" fill="none" stroke="#f0b86d" stroke-width="2"/>
+<rect x="236" y="49" width="188" height="53" rx="9" fill="#223550"/>
+<text x="330" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#fffaf0">¿Alcanza RD$500?</text><path d="M431 75h18m-6-5 6 5-6 5" fill="none" stroke="#f0b86d" stroke-width="2"/>
+<rect x="453" y="49" width="188" height="53" rx="9" fill="#18483f"/>
+<text x="547" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#fffaf0">Sí: 0 · No: 75</text>
+</g></svg>
