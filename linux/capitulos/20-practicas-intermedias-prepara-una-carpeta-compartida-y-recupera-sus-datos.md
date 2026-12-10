@@ -1,6 +1,6 @@
 # 20 · Prácticas intermedias: prepara una carpeta compartida y recupera sus datos
 
-[Anterior](19-practicas-faciles-reconoce-y-revisa-tu-entorno.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](19-practicas-faciles-reconoce-y-revisa-tu-entorno.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md)
 
 Quieres que otra cuenta lea una entrega del laboratorio, pero no que la modifique. Además necesitas demostrar que puedes recuperarla desde una copia.
 

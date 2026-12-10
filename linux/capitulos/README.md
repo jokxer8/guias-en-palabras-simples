@@ -26,3 +26,4 @@
 - [18 · Documenta el incidente y comprueba la recuperación](18-documenta-y-comprueba-la-recuperacion.md)
 - [19 · Prácticas fáciles: reconoce y revisa tu entorno](19-practicas-faciles-reconoce-y-revisa-tu-entorno.md)
 - [20 · Prácticas intermedias: prepara una carpeta compartida y recupera sus datos](20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md)
+- [21 · Prácticas difíciles: recupera un servicio de laboratorio](21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md)

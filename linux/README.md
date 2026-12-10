@@ -32,6 +32,7 @@
 | [18 · Documenta el incidente y comprueba la recuperación](capitulos/18-documenta-y-comprueba-la-recuperacion.md) | Registra la reparación y compruébala tras un nuevo arranque. | Sigue la comprobación del capítulo. |
 | [19 · Prácticas fáciles: reconoce y revisa tu entorno](capitulos/19-practicas-faciles-reconoce-y-revisa-tu-entorno.md) | Reconoce la distribución, permisos, procesos, almacenamiento, red y registros. | Sigue la comprobación del capítulo. |
 | [20 · Prácticas intermedias: prepara una carpeta compartida y recupera sus datos](capitulos/20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md) | Comprueba permisos, respaldo y recuperación en una carpeta de práctica. | Sigue la comprobación del capítulo. |
+| [21 · Prácticas difíciles: recupera un servicio de laboratorio](capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) | Recupera un servicio local y compara los archivos tras reiniciar. | Sigue la comprobación del capítulo. |
 
 ### De tus archivos al sistema
 
