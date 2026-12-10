@@ -1,6 +1,6 @@
 # 12 · Prácticas intermedias: ordena cambios que llegaron por separado
 
-[Anterior](11-practicas-faciles-reconoce-que-guardo-git.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](11-practicas-faciles-reconoce-que-guardo-git.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](13-practicas-dificiles-recupera-y-entrega-una-revision.md)
 
 Dos personas propusieron cambios útiles para una actividad. Uno ajusta el aforo; el otro añade un contacto. La entrega necesita ambos y debe mostrar de dónde llegó cada uno.
 

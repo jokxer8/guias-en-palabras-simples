@@ -16,3 +16,4 @@
 - [10 · Proyecto: entrega y recupera una versión de tu lista](10-entrega-y-recupera-una-version.md)
 - [11 · Prácticas fáciles: reconoce qué guardó Git](11-practicas-faciles-reconoce-que-guardo-git.md)
 - [12 · Prácticas intermedias: ordena cambios que llegaron por separado](12-practicas-intermedias-ordena-cambios-que-llegaron-por-separado.md)
+- [13 · Prácticas difíciles: recupera y entrega una revisión](13-practicas-dificiles-recupera-y-entrega-una-revision.md)

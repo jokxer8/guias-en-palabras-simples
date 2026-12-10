@@ -1,0 +1,35 @@
+# 13 · Prácticas difíciles: recupera y entrega una revisión
+
+[Anterior](12-practicas-intermedias-ordena-cambios-que-llegaron-por-separado.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+Debes entregar el horario de un taller. Dos ramas cambiaron la misma fila y una entrega posterior introdujo un dato incorrecto. Tu tarea es conservar lo ocurrido y señalar la revisión que sí se puede usar.
+
+## ¿Por qué?
+
+Mover una etiqueta o borrar un registro haría difícil saber qué recibió cada persona.
+
+## ¿Para qué?
+
+Para resolver un conflicto, corregir un cambio ya guardado y señalar la revisión exacta de una entrega.
+
+## ¿Cómo?
+
+Crea un repositorio desechable con un archivo que diga «Horario: 9:00». En dos ramas cambia la misma línea a 10:00 y a 11:00. Integra una rama y luego la otra. Cuando Git detenga la segunda integración, registra el conflicto y acuerda «Horario: 10:30». Después guarda un cambio separado que sustituya el horario por 00:00; reviértelo sin borrar el historial. Solo entonces crea la etiqueta anotada `taller-1`. No necesitas remoto ni debes publicar la etiqueta.
+
+![Recorrido: Dos ramas difieren, Acuerdo en el archivo, Entrega con evidencia](../assets/13-esquema.svg)
+
+## ¿Cuándo usarlo?
+
+Cuando dos cambios válidos se contradicen y necesitas dejar evidencia de cómo se resolvieron.
+
+## Comprueba tu resultado
+
+Guarda el registro del conflicto, las dos ramas que dieron origen a la integración y el identificador de la revisión etiquetada. Al leer el archivo desde la etiqueta debe aparecer 10:30; el historial debe mostrar tanto el cambio a 00:00 como su reversión.
+
+Intenta resolverlo primero. Si te atoras, abre [Pistas](13-practicas-dificiles-recupera-y-entrega-una-revision-pistas.md). Al terminar, abre [Rectifica tu solución](13-practicas-dificiles-recupera-y-entrega-una-revision-rectifica-tu-solucion.md) y compara tus evidencias.
+
+## Un paso más
+
+La rama seguirá avanzando. Consulta el archivo desde la etiqueta para comprobar lo que entregaste, no desde tu carpeta de trabajo.
+
+**Fuentes:** [Integración](https://git-scm.com/docs/git-merge) · [Reversión](https://git-scm.com/docs/git-revert) · [Etiquetas](https://git-scm.com/docs/git-tag).
