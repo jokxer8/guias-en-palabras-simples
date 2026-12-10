@@ -4,7 +4,7 @@
 
 Guías gratuitas en español para aprender tecnología desde cero. Aquí aprendes con ejemplos, haces una práctica y compruebas si funcionó.
 
-**Ya terminamos de publicar las guías de Git, GitHub, Linux y Bash.** Las cuatro llegan hasta su práctica final. En total hay **102 capítulos en cinco guías**, incluida PlayStation Vita, que sigue su propio recorrido.
+**110 capítulos en nueve guías.** Hay cuatro guías completas (Git, GitHub, Linux y Bash), cuatro que acaban de empezar (Algoritmia, C, C++ y C#), y un recorrido aparte de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -12,27 +12,37 @@ Guías gratuitas en español para aprender tecnología desde cero. Aquí aprende
 
 ## Elige tu guía
 
-No tienes que leerlas en orden. Empieza por la que resuelva tu duda.
+Busca por tema. Si no sabes nada de programación, [empieza con lápiz y papel](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md).
 
-- **[Git desde cero](git/README.md)** · 13 capítulos. Aprende a guardar cambios en tus archivos y a volver a una versión anterior. [Empezar](git/capitulos/01-primer-historial-local.md) · [Práctica final](git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md).
-- **[GitHub desde cero](github/README.md)** · 29 capítulos. Comparte un proyecto y revisa cambios con otras personas desde el navegador. [Empezar](github/capitulos/01-repositorio-y-readme.md) · [Práctica final](github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md).
-- **[Linux de 0 a profesional](linux/README.md)** · 21 capítulos. Conoce Linux y practica cómo usar archivos, revisar servicios y recuperar una copia. [Empezar](linux/capitulos/01-que-es-linux.md) · [Práctica final](linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md).
-- **[Bash desde cero](bash/README.md)** · 13 capítulos. Escribe instrucciones que hagan por ti tareas repetitivas. [Empezar](bash/capitulos/01-que-es-bash.md) · [Práctica final](bash/capitulos/13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md).
-- **[PlayStation Vita](ps-vita-sd2vita/README.md)** · 26 capítulos disponibles. Identifica tu consola, organiza tus juegos y protege tus partidas. [Antes de cambiar la tarjeta](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md).
+### [Programación](programacion/README.md)
 
-### Cómo se relacionan las guías
+Aprende a resolver problemas y a escribir tus primeros programas. Cada guía tiene **dos capítulos publicados**.
 
-- **Git** guarda el historial de tus archivos. **GitHub** permite compartir un proyecto en línea y revisar cambios en equipo.
-- **Linux** es el sistema que aprendes a usar. **Bash** recibe las órdenes que escribes y puede ejecutarlas por ti.
+- **[Algoritmia desde cero](programacion/algoritmia/README.md):** Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
+- **[C desde cero](programacion/c/README.md):** Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
+- **[C++ desde cero](programacion/cpp/README.md):** Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje.
+- **[C# desde cero](programacion/csharp/README.md):** Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
+
+### [Control de versiones](control-de-versiones/README.md)
+
+- **[Git](control-de-versiones/git/README.md)** · Completa, 13 capítulos. Guarda el historial en tu equipo.
+- **[GitHub](control-de-versiones/github/README.md)** · Completa, 29 capítulos. Comparte un proyecto y revisa cambios en línea.
+
+### [Sistemas operativos](sistemas-operativos/README.md)
+
+- **[Linux](sistemas-operativos/linux/README.md)** · Completa, 21 capítulos. Aprende a usar el sistema, revisar servicios y recuperar una copia.
+- **[Bash](sistemas-operativos/bash/README.md)** · Completa, 13 capítulos. Da instrucciones a la terminal y automatiza tareas.
+
+### [Videojuegos y consolas](videojuegos-y-consolas/README.md)
+
+- **[PlayStation Vita](videojuegos-y-consolas/ps-vita-sd2vita/README.md)** · 26 capítulos publicados. Configura la consola y protege tus partidas.
 
 ## Cómo estudiar aquí
 
 1. **Lee el ejemplo.** Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**
-2. **Pruébalo.** Usa los archivos de ejemplo y el lugar de práctica que indica el capítulo.
-3. **Comprueba el resultado.** El capítulo te dice qué deberías ver. Si te atoras en una práctica final, abre las pistas. Después compara tu respuesta con la solución explicada.
+2. **Pruébalo.** Cambia un dato o repite el ejemplo con uno tuyo.
+3. **Comprueba el resultado.** El capítulo te dice qué debería pasar. Si no coincide, revisa el dato o el paso que cambiaste.
 
 ## Cómo encontrar lo que sigue
 
-Abre el **índice de la guía** para seguir sus capítulos en orden. Cada una de las cuatro guías terminadas tiene tres prácticas de cierre: **fácil, intermedia y difícil**, con pistas y soluciones en archivos separados.
-
-El [Plan Maestro](PLAN-MAESTRO.md) muestra qué se publicó y qué queda por probar. La publicación de las guías terminó; siguen anotadas las pruebas pendientes de GitHub Actions y del reinicio de Linux en una máquina virtual.
+Cada portada enlaza a su índice y a su **Plan Maestro**. Ahí verás qué capítulos puedes leer y cuáles vienen después. Las rutas completas tienen tres prácticas de cierre, con pistas y soluciones aparte. Las pruebas técnicas pendientes están anotadas en el [Plan Maestro general](PLAN-MAESTRO.md).

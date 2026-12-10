@@ -2,17 +2,21 @@
 
 [← Catálogo](README.md)
 
-La colección está pensada para quien nunca abrió un repositorio ni usó Linux. No tienes que completar una serie para empezar otra: cada una explica su punto de partida y cómo saber si estás listo para avanzar.
+La colección está pensada para quien empieza de cero, incluso si nunca escribió un programa, abrió un repositorio o usó Linux. No tienes que completar una serie para empezar otra: cada una explica su punto de partida y cómo saber si estás listo para avanzar.
 
 ## Elige por dónde empezar
 
 | Serie | Publicados | Pendientes | Primer ejercicio | Recorrido y comprobaciones |
 |---|---:|---:|---|---|
-| Git desde cero | 13 | 0 | [Guarda tu primer cambio](git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
-| GitHub desde cero | 29 | 0 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
-| Linux de 0 a profesional | 21 | 0 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
-| Bash desde cero | 13 | 0 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
-| PlayStation Vita de cero a multiconsola | 26 | 6 | [Identifica modelo, firmware y estado](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
+| Algoritmia desde cero | 2 | 11 | [Convierte una pregunta en pasos](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md) | [Plan Maestro](programacion/algoritmia/PLAN-MAESTRO.md) |
+| C desde cero | 2 | 12 | [Compila y ejecuta tu primer programa en C](programacion/c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/c/PLAN-MAESTRO.md) |
+| C++ desde cero | 2 | 11 | [Compila y ejecuta tu primer programa en C++](programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/cpp/PLAN-MAESTRO.md) |
+| C# desde cero | 2 | 11 | [Crea y ejecuta tu primera aplicación en C#](programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | [Plan Maestro](programacion/csharp/PLAN-MAESTRO.md) |
+| Git desde cero | 13 | 0 | [Guarda tu primer cambio](control-de-versiones/git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](control-de-versiones/git/PLAN-MAESTRO.md) |
+| GitHub desde cero | 29 | 0 | [Crea tu repositorio con un README](control-de-versiones/github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](control-de-versiones/github/PLAN-MAESTRO.md) |
+| Linux de 0 a profesional | 21 | 0 | [Distingue núcleo, distribución y escritorio](sistemas-operativos/linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](sistemas-operativos/linux/PLAN-MAESTRO.md) |
+| Bash desde cero | 13 | 0 | [Ejecuta tu primer comando](sistemas-operativos/bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](sistemas-operativos/bash/PLAN-MAESTRO.md) |
+| PlayStation Vita de cero a multiconsola | 26 | 6 | [Identifica modelo, firmware y estado](videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](videojuegos-y-consolas/ps-vita-sd2vita/PLAN-MAESTRO.md) |
 
 ```mermaid
 flowchart LR
@@ -30,11 +34,15 @@ flowchart LR
 
 | Serie | Estado o siguiente capítulo | Referencia o capítulo posterior |
 |---|---|---|
-| [Git desde cero](git/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md) |
-| [GitHub desde cero](github/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md) |
-| [Linux de 0 a profesional](linux/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) |
-| [Bash desde cero](bash/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](bash/capitulos/13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md) |
-| [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/PLAN-MAESTRO.md) | 27 · Respalda partidas por separado de la biblioteca | 28 · Ensaya la recuperación en una microSD de repuesto |
+| [Algoritmia desde cero](programacion/algoritmia/PLAN-MAESTRO.md) | 03 · Repite pasos con un contador | 04 · Recorre una lista y encuentra su mayor valor |
+| [C desde cero](programacion/c/PLAN-MAESTRO.md) | 03 · Toma decisiones con if y else | 04 · Repite tareas con bucles y revisa sus límites |
+| [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | 03 · Toma decisiones y repite operaciones | 04 · Divide tareas en funciones y usa referencias |
+| [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | 03 · Toma decisiones y valida texto con TryParse | 04 · Recorre datos con bucles |
+| [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md) |
+| [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md) |
+| [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) |
+| [Bash desde cero](sistemas-operativos/bash/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/bash/capitulos/13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md) |
+| [PlayStation Vita de cero a multiconsola](videojuegos-y-consolas/ps-vita-sd2vita/PLAN-MAESTRO.md) | 27 · Respalda partidas por separado de la biblioteca | 28 · Ensaya la recuperación en una microSD de repuesto |
 
 Las rutas de Git, GitHub, Linux y Bash están publicadas hasta su práctica final. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
 
@@ -48,11 +56,15 @@ Cada guía termina con tres capítulos de práctica que van **después de la rut
 
 | Guía | Fácil | Intermedio | Difícil |
 |---|---:|---:|---:|
-| [Git desde cero](git/PLAN-MAESTRO.md) | 11 | 12 | 13 |
-| [GitHub desde cero](github/PLAN-MAESTRO.md) | 27 | 28 | 29 |
-| [Linux de 0 a profesional](linux/PLAN-MAESTRO.md) | 19 | 20 | 21 |
-| [Bash desde cero](bash/PLAN-MAESTRO.md) | 11 | 12 | 13 |
-| [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/PLAN-MAESTRO.md) | 30 | 31 | 32 |
+| [Algoritmia desde cero](programacion/algoritmia/PLAN-MAESTRO.md) | 11 | 12 | 13 |
+| [C desde cero](programacion/c/PLAN-MAESTRO.md) | 12 | 13 | 14 |
+| [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | 11 | 12 | 13 |
+| [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | 11 | 12 | 13 |
+| [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | 11 | 12 | 13 |
+| [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | 27 | 28 | 29 |
+| [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | 19 | 20 | 21 |
+| [Bash desde cero](sistemas-operativos/bash/PLAN-MAESTRO.md) | 11 | 12 | 13 |
+| [PlayStation Vita de cero a multiconsola](videojuegos-y-consolas/ps-vita-sd2vita/PLAN-MAESTRO.md) | 30 | 31 | 32 |
 
 Cada capítulo tendrá tres piezas con los mismos identificadores de ejercicio:
 
@@ -90,3 +102,7 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 **9 de diciembre:** 98 capítulos publicados. Cuatro guías incorporan sus prácticas fáciles e intermedias, con pistas y soluciones separadas. Git y Bash se probaron con datos de práctica; GitHub se contrastó con su documentación. En Linux se verificó la restauración manual; queda pendiente comprobar en una VM los permisos entre dos cuentas y la ejecución del temporizador.
 
 **10 de diciembre:** 102 capítulos publicados. Las cuatro rutas activas cierran con una práctica difícil. Se ejecutaron Git y Bash completos en laboratorio; para GitHub se comprobó en local la condición de fallo y corrección, sin ejecutar Actions ni crear una entrega. Se probó la respuesta HTTP local de Linux tras corregir la ruta; la validación de systemd tras reiniciar en una máquina virtual sigue pendiente.
+
+**Nueva etapa · 10 de diciembre:** 110 capítulos publicados en nueve guías. Algoritmia, C, C++ y C# comienzan con dos capítulos cada una. Las guías se agrupan por tema sin cambiar el orden de sus capítulos.
+
+**Comprobación de la nueva tanda:** 15 ejecuciones de los ejemplos y variantes en GCC (C17), G++ (C++17) y el SDK de .NET 10; 10 casos de Algoritmia comprobados con resultados esperados. Los ocho diagramas se renderizaron y se pasaron las comprobaciones de navegación interna.
