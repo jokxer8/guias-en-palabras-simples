@@ -1,0 +1,49 @@
+# 01 · Compila y ejecuta tu primer programa en C
+
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-guarda-numeros-y-muestra-un-total.md)
+
+**Al terminar:** Distinguir el archivo que editas del ejecutable que crea GCC.
+
+![Escribe hola.c → GCC lo compila → ./hola muestra el texto](../assets/01-recorrido.svg)
+
+## ¿Por qué?
+Antes de escribir un programa grande, conviene comprobar con uno pequeño que tu equipo puede convertirlo y abrirlo.
+
+## ¿Para qué?
+Distinguir el archivo que editas del ejecutable que crea GCC.
+
+## ¿Cómo?
+Crea una carpeta de práctica y guarda este archivo como `hola.c`. `main` es donde empieza el programa. `puts` muestra el texto y baja a la línea siguiente; `stdio.h` permite usar esa función.
+
+Archivo: `hola.c`.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    puts("Taller de C listo");
+    return 0;
+}
+```
+
+```bash
+gcc -std=c17 -Wall -Wextra -pedantic hola.c -o hola && ./hola
+```
+
+**Comprueba el resultado.** La terminal imprime una línea: `Taller de C listo`. Si la compilación termina sin mensajes, eso es normal.
+
+## ¿Cuándo usarlo?
+Cuando estás preparando el entorno por primera vez o quieres confirmar que editaste el archivo correcto.
+
+## Ponlo en práctica
+Cambia el mensaje a `Hoy aprendo C`. Compila y ejecuta otra vez.
+
+<details>
+<summary>Comprueba tu respuesta</summary>
+
+Debe salir `Hoy aprendo C`. Si ves el texto inicial, comprueba que guardaste el archivo y que la nueva compilación terminó bien.
+
+</details>
+
+[Continúa al capítulo 02 →](02-guarda-numeros-y-muestra-un-total.md)
