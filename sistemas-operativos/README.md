@@ -1,8 +1,22 @@
 # Sistemas operativos
 
-[← Catálogo](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
+![Explora Linux → Prueba un comando → Automatiza con Bash](../assets/diagramas/categoria-sistemas-operativos.svg)
 
-Usa tu sistema y ahorra tiempo con la terminal.
+[← Catálogo de guías](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
-- **[Linux de 0 a profesional](linux/README.md)** · 21 capítulos · **Completa.** Aprende a usar Linux y a revisar qué pasa cuando algo falla.
-- **[Bash desde cero](bash/README.md)** · 13 capítulos · **Completa.** Escribe instrucciones para automatizar tareas repetitivas.
+Aprende a moverte en Linux, entender qué está pasando en tu equipo y automatizar tareas sencillas con Bash. Puedes hacer las prácticas en un entorno de prueba sin tocar los archivos de tu computadora principal.
+
+**2 guías completas · 34 capítulos · Los ejemplos van de lo básico a la práctica final.**
+
+## ¿Por dónde empiezo?
+
+- **[Linux de 0 a profesional](linux/README.md) · 21 capítulos.** Si nunca has usado Linux, empieza aquí. Aprenderás qué es una distribución, cómo probarla y cómo trabajar con archivos, permisos, servicios y copias de seguridad.
+  [Primer capítulo](linux/capitulos/01-que-es-linux.md) · [Práctica final](linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) · [Plan Maestro](linux/PLAN-MAESTRO.md)
+- **[Bash desde cero](bash/README.md) · 13 capítulos.** Si ya tienes acceso a Bash, empieza por escribir una orden y entender su resultado. Más adelante podrás reunir varias órdenes en un archivo para repetir una tarea sin hacerla a mano.
+  [Primer capítulo](bash/capitulos/01-que-es-bash.md) · [Práctica final](bash/capitulos/13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md) · [Plan Maestro](bash/PLAN-MAESTRO.md)
+
+## El mismo ejemplo en las dos guías
+
+En **Linux** aprendes a localizar una carpeta y comprobar si puedes leer sus archivos. En **Bash** puedes escribir unas instrucciones para revisar esa misma carpeta y guardar un informe. Primero hazlo una vez a mano; automatízalo cuando sepas qué resultado esperar.
+
+Si tu duda es **«¿Dónde están mis archivos?»**, empieza por Linux. Si es **«¿Cómo repito esta revisión sin hacerla a mano?»**, sigue con Bash.

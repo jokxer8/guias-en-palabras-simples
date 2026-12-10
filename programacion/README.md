@@ -1,16 +1,20 @@
 # Programación
 
-[← Catálogo](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
+![Aclara el problema → Elige un lenguaje → Revisa el resultado](../assets/diagramas/categoria-programacion.svg)
 
-Aquí hay cuatro guías para empezar desde cero. Si no sabes por dónde ir, prueba **Algoritmia**: solo necesitas papel. Después elige un lenguaje que quieras practicar. No hace falta terminar C para comenzar C++ o C#.
+[← Catálogo de guías](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
-- **[Algoritmia desde cero](algoritmia/README.md)** · Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código. [Capítulo 01](algoritmia/capitulos/01-datos-pasos-y-resultado.md) · [Capítulo 02](algoritmia/capitulos/02-toma-decisiones-y-prueba-los-limites.md).
-- **[C desde cero](c/README.md)** · Escribe programas pequeños y aprende cómo C guarda y maneja los datos. [Capítulo 01](c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) · [Capítulo 02](c/capitulos/02-guarda-numeros-y-muestra-un-total.md).
-- **[C++ desde cero](cpp/README.md)** · Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje. [Capítulo 01](cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) · [Capítulo 02](cpp/capitulos/02-guarda-texto-y-numeros.md).
-- **[C# desde cero](csharp/README.md)** · Crea programas de consola con .NET y aprende a trabajar con datos paso a paso. [Capítulo 01](csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) · [Capítulo 02](csharp/capitulos/02-guarda-datos-y-calcula-un-resultado.md).
+Aprende a resolver un problema pequeño antes de escribir un programa grande. Las guías parten de cero y cada capítulo termina con una prueba corta para que puedas comprobar si entendiste lo que hiciste.
 
-## Una forma de avanzar
+**4 guías en desarrollo · 8 capítulos publicados · Cada guía tiene su propio recorrido.**
 
-1. Escribe qué dato recibes y qué resultado esperas.
-2. Prueba el ejemplo en papel o en la consola, según la guía.
-3. Cambia un dato y comprueba si el resultado coincide con lo que pensaste.
+## ¿Cuál se ajusta a lo que quieres hacer?
+
+- **[Algoritmia desde cero](algoritmia/README.md).** Si no sabes cómo convertir una idea en instrucciones, empieza aquí. Con papel y lápiz aprenderás a describir los datos, el orden de los pasos y el resultado. [Empezar](algoritmia/capitulos/01-datos-pasos-y-resultado.md) · [Plan Maestro](algoritmia/PLAN-MAESTRO.md).
+- **[C desde cero](c/README.md).** Si quieres entender cómo un archivo escrito por ti se convierte en un programa, empieza por compilarlo y hacer un cálculo sencillo. [Empezar](c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) · [Plan Maestro](c/PLAN-MAESTRO.md).
+- **[C++ desde cero](cpp/README.md).** Si te interesa crear programas que organicen datos, como un catálogo de lecturas, comienza con textos y números. No necesitas haber estudiado C. [Empezar](cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) · [Plan Maestro](cpp/PLAN-MAESTRO.md).
+- **[C# desde cero](csharp/README.md).** Si quieres crear aplicaciones de consola con .NET, el primer paso es abrir un proyecto pequeño y comprobar su salida. [Empezar](csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) · [Plan Maestro](csharp/PLAN-MAESTRO.md).
+
+## Pruébalo antes de elegir un lenguaje
+
+Si tienes **11 cuadernos** y cada paquete lleva **4**, arma los grupos en papel. ¿Cuántos paquetes completos salen? ¿Cuántos cuadernos sobran? Escribe el resultado antes de usar la computadora. Ese hábito de decidir qué debería salir te ayudará a detectar errores en cualquiera de los tres lenguajes.

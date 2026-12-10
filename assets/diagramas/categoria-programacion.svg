@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 172" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Programación</title>
+  <desc id="descripcion">Aclara el problema → Elige un lenguaje → Revisa el resultado</desc>
+  <rect width="860" height="172" rx="18" fill="#111E30"/>
+  <rect x="25" y="24" width="4" height="48" rx="2" fill="#8DCBFA"/>
+  <g font-family="system-ui, DejaVu Sans, sans-serif">
+    <text x="42" y="38" font-size="13" font-weight="700" letter-spacing="1.5" fill="#8DCBFA">EN PALABRAS SIMPLES</text>
+    <text x="41" y="69" font-size="26" font-weight="700" fill="#FFFAEF">Programación</text>
+    <rect x="25" y="94" width="249" height="52" rx="9" fill="#233852"/>
+    <circle cx="50" cy="120" r="12" fill="#8DCBFA"/>
+    <text x="50" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#111E30">1</text>
+    <text x="71" y="126" font-size="16" font-weight="600" fill="#FFFAEF">Aclara el problema</text>
+    <path d="M279 120h17m-5 -5l5 5 -5 5" stroke="#8DCBFA" stroke-width="2" fill="none"/>
+    <rect x="305" y="94" width="249" height="52" rx="9" fill="#233852"/>
+    <circle cx="330" cy="120" r="12" fill="#8DCBFA"/>
+    <text x="330" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#111E30">2</text>
+    <text x="351" y="126" font-size="16" font-weight="600" fill="#FFFAEF">Elige un lenguaje</text>
+    <path d="M559 120h17m-5 -5l5 5 -5 5" stroke="#8DCBFA" stroke-width="2" fill="none"/>
+    <rect x="585" y="94" width="249" height="52" rx="9" fill="#233852"/>
+    <circle cx="610" cy="120" r="12" fill="#8DCBFA"/>
+    <text x="610" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#111E30">3</text>
+    <text x="631" y="126" font-size="16" font-weight="600" fill="#FFFAEF">Revisa el resultado</text>
+  </g>
+</svg>
