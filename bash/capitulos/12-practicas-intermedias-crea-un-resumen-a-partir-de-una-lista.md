@@ -1,6 +1,6 @@
 # 12 · Prácticas intermedias: crea un resumen a partir de una lista
 
-[Anterior](11-practicas-faciles-predice-que-hara-cada-orden.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](11-practicas-faciles-predice-que-hara-cada-orden.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md)
 
 Recibes una lista de materiales con nombres que llevan espacios y cantidades. Quieres un total, sin convertir una línea dañada en una cifra falsa.
 

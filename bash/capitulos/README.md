@@ -16,3 +16,4 @@
 - [10 · Proyecto: genera un informe repetible de archivos de prueba](10-genera-un-informe-repetible.md)
 - [11 · Prácticas fáciles: predice qué hará cada orden](11-practicas-faciles-predice-que-hara-cada-orden.md)
 - [12 · Prácticas intermedias: crea un resumen a partir de una lista](12-practicas-intermedias-crea-un-resumen-a-partir-de-una-lista.md)
+- [13 · Prácticas difíciles: ejecuta y valida un informe reproducible](13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md)
