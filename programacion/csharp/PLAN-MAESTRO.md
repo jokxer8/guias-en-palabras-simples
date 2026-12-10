@@ -1,0 +1,25 @@
+# Plan Maestro · C# desde cero
+
+[← Portada](README.md) · [Capítulos](capitulos/README.md)
+
+Construir un gestor de tareas de consola que valide entradas, guarde datos y tenga pruebas para reglas importantes.
+
+Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** significa que el tema está previsto, no que tiene fecha.
+
+| N.º | Capítulo | Estado |
+|---:|---|---|
+| 01 | [Crea y ejecuta tu primera aplicación en C#](capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | Publicado |
+| 02 | [Guarda datos y calcula un resultado en C#](capitulos/02-guarda-datos-y-calcula-un-resultado.md) | Publicado |
+| 03 | Toma decisiones y valida texto con TryParse | Pendiente |
+| 04 | Recorre datos con bucles | Pendiente |
+| 05 | Divide una tarea en métodos | Pendiente |
+| 06 | Trabaja con listas y diccionarios | Pendiente |
+| 07 | Representa tareas con clases | Pendiente |
+| 08 | Filtra y ordena datos con LINQ | Pendiente |
+| 09 | Guarda y recupera datos en JSON | Pendiente |
+| 10 | Escribe pruebas para las reglas del programa | Pendiente |
+| 11 | Prácticas fáciles: calcula, valida y muestra resultados | Pendiente |
+| 12 | Prácticas intermedias: combina listas, clases y archivos | Pendiente |
+| 13 | Prácticas difíciles: construye y prueba un gestor de tareas | Pendiente |
+
+Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.
