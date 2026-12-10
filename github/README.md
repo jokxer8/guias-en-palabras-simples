@@ -69,6 +69,7 @@ Si nunca abriste un repositorio, usa la [ficha de primera práctica](PRIMERA-PRA
 | [26 · Proyecto: mantén una entrega después de publicarla](capitulos/26-manten-una-entrega-despues-de-publicarla.md) | Sigue una corrección desde el reporte hasta la entrega. | Disponible |
 | [27 · Prácticas fáciles: sigue el rastro de un cambio](capitulos/27-practicas-faciles-sigue-el-rastro-de-un-cambio.md) | Relaciona reportes, propuestas, versiones y comprobaciones. | Disponible |
 | [28 · Prácticas intermedias: prepara una contribución revisable](capitulos/28-practicas-intermedias-prepara-una-contribucion-revisable.md) | Prepara una propuesta pequeña, verificable y fácil de revisar. | Disponible |
+| [29 · Prácticas difíciles: entrega y corrige una versión](capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md) | Corrige una comprobación y deja evidencia vinculada a la revisión. | Disponible |
 
 Los capítulos 13–15 te ayudan a señalar una revisión exacta, deshacer un cambio y explicar qué llegó entre dos entregas. El 16 convierte el reporte del 11 en una práctica que otra persona puede repetir.
 

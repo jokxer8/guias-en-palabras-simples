@@ -1,6 +1,6 @@
 # 28 · Prácticas intermedias: prepara una contribución revisable
 
-[Anterior](27-practicas-faciles-sigue-el-rastro-de-un-cambio.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](27-practicas-faciles-sigue-el-rastro-de-un-cambio.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](29-practicas-dificiles-entrega-y-corrige-una-version.md)
 
 Una guía de práctica tiene un enlace «Ejemplos» que apunta a un archivo inexistente. Deja una corrección que otra persona pueda revisar en minutos.
 

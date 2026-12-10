@@ -34,3 +34,4 @@
 - [26 · Proyecto: mantén una entrega después de publicarla](26-manten-una-entrega-despues-de-publicarla.md)
 - [27 · Prácticas fáciles: sigue el rastro de un cambio](27-practicas-faciles-sigue-el-rastro-de-un-cambio.md)
 - [28 · Prácticas intermedias: prepara una contribución revisable](28-practicas-intermedias-prepara-una-contribucion-revisable.md)
+- [29 · Prácticas difíciles: entrega y corrige una versión](29-practicas-dificiles-entrega-y-corrige-una-version.md)
