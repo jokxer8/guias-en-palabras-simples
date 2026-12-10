@@ -8,10 +8,10 @@ La colección está pensada para quien nunca abrió un repositorio ni usó Linux
 
 | Serie | Publicados | Pendientes | Primer ejercicio | Recorrido y comprobaciones |
 |---|---:|---:|---|---|
-| Git desde cero | 12 | 1 | [Guarda tu primer cambio](git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
-| GitHub desde cero | 28 | 1 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
-| Linux de 0 a profesional | 20 | 1 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
-| Bash desde cero | 12 | 1 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
+| Git desde cero | 13 | 0 | [Guarda tu primer cambio](git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](git/PLAN-MAESTRO.md) |
+| GitHub desde cero | 29 | 0 | [Crea tu repositorio con un README](github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](github/PLAN-MAESTRO.md) |
+| Linux de 0 a profesional | 21 | 0 | [Distingue núcleo, distribución y escritorio](linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](linux/PLAN-MAESTRO.md) |
+| Bash desde cero | 13 | 0 | [Ejecuta tu primer comando](bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](bash/PLAN-MAESTRO.md) |
 | PlayStation Vita de cero a multiconsola | 26 | 6 | [Identifica modelo, firmware y estado](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](ps-vita-sd2vita/PLAN-MAESTRO.md) |
 
 ```mermaid
@@ -24,17 +24,19 @@ flowchart LR
   F --> B
 ```
 
-## Próximos capítulos por guía
+<a name="próximos-capítulos-por-guía"></a>
 
-| Serie | Siguiente | Después |
+## Estado y próximos pasos por guía
+
+| Serie | Estado o siguiente capítulo | Referencia o capítulo posterior |
 |---|---|---|
-| [Git desde cero](git/PLAN-MAESTRO.md) | 13 · Prácticas difíciles: recupera y entrega una revisión | Cierre de la ruta |
-| [GitHub desde cero](github/PLAN-MAESTRO.md) | 29 · Prácticas difíciles: entrega y corrige una versión | Cierre de la ruta |
-| [Linux de 0 a profesional](linux/PLAN-MAESTRO.md) | 21 · Prácticas difíciles: recupera un servicio de laboratorio | Cierre de la ruta |
-| [Bash desde cero](bash/PLAN-MAESTRO.md) | 13 · Prácticas difíciles: ejecuta y valida un informe reproducible | Cierre de la ruta |
+| [Git desde cero](git/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md) |
+| [GitHub desde cero](github/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md) |
+| [Linux de 0 a profesional](linux/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) |
+| [Bash desde cero](bash/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](bash/capitulos/13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md) |
 | [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/PLAN-MAESTRO.md) | 27 · Respalda partidas por separado de la biblioteca | 28 · Ensaya la recuperación en una microSD de repuesto |
 
-Las cuatro guías de publicación habitual avanzan en paralelo. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
+Las rutas de Git, GitHub, Linux y Bash están publicadas hasta su práctica final. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
 
 ## Cierre práctico de cada guía
 
@@ -86,3 +88,5 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 **8 de diciembre:** 90 capítulos publicados. Git y Bash se probaron con datos de práctica. GitHub se contrastó con su documentación oficial. En Linux se comprobó el fallo de la ruta de trabajo y la respuesta local tras corregirla; queda pendiente verificar el ciclo completo con systemd tras reiniciar la máquina virtual.
 
 **9 de diciembre:** 98 capítulos publicados. Cuatro guías incorporan sus prácticas fáciles e intermedias, con pistas y soluciones separadas. Git y Bash se probaron con datos de práctica; GitHub se contrastó con su documentación. En Linux se verificó la restauración manual; queda pendiente comprobar en una VM los permisos entre dos cuentas y la ejecución del temporizador.
+
+**10 de diciembre:** 102 capítulos publicados. Las cuatro rutas activas cierran con una práctica difícil. Se ejecutaron Git y Bash completos en laboratorio; para GitHub se comprobó en local la condición de fallo y corrección, sin ejecutar Actions ni crear una entrega. Se probó la respuesta HTTP local de Linux tras corregir la ruta; la validación de systemd tras reiniciar en una máquina virtual sigue pendiente.
