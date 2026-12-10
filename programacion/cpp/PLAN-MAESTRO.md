@@ -1,0 +1,25 @@
+# Plan Maestro · C++ desde cero
+
+[← Portada](README.md) · [Capítulos](capitulos/README.md)
+
+Construir un catálogo de lecturas que permita agregar entradas, buscarlas, ordenarlas y comprobar que funcionan los casos normales y vacíos.
+
+Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** significa que el tema está previsto, no que tiene fecha.
+
+| N.º | Capítulo | Estado |
+|---:|---|---|
+| 01 | [Compila y ejecuta tu primer programa en C++](capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | Publicado |
+| 02 | [Guarda texto y números en C++](capitulos/02-guarda-texto-y-numeros.md) | Publicado |
+| 03 | Toma decisiones y repite operaciones | Pendiente |
+| 04 | Divide tareas en funciones y usa referencias | Pendiente |
+| 05 | Guarda una colección con std::vector | Pendiente |
+| 06 | Busca y ordena con la biblioteca estándar | Pendiente |
+| 07 | Modela una ficha con struct y class | Pendiente |
+| 08 | Cuida la duración de tus objetos con RAII | Pendiente |
+| 09 | Separa el programa en archivos y comprueba que compila | Pendiente |
+| 10 | Lee archivos y trata los errores | Pendiente |
+| 11 | Prácticas fáciles: explica y modifica un programa | Pendiente |
+| 12 | Prácticas intermedias: resuelve búsquedas y cambios de datos | Pendiente |
+| 13 | Prácticas difíciles: construye un catálogo de lecturas | Pendiente |
+
+Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.

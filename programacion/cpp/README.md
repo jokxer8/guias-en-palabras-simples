@@ -1,0 +1,18 @@
+# C++ desde cero
+
+[← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje.
+
+**Estado:** 2 capítulos publicados de 13 previstos.
+
+**Qué necesitas:** Un editor de texto y G++. Los comandos se muestran en Bash (Linux o WSL). No necesitas haber estudiado C.
+
+## Empieza aquí
+
+1. [Compila y ejecuta tu primer programa en C++](capitulos/01-compila-y-ejecuta-tu-primer-programa.md)
+2. [Guarda texto y números en C++](capitulos/02-guarda-texto-y-numeros.md)
+
+**Meta del recorrido:** Construir un catálogo de lecturas que permita agregar entradas, buscarlas, ordenarlas y comprobar que funcionan los casos normales y vacíos.
+
+Los ejemplos son propios. Para ampliar: [C++ Notes for Professionals (GoalKicker)](https://goalkicker.com/CPlusPlusBook/) y [Manual de GCC para C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html).
