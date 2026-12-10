@@ -1,0 +1,18 @@
+# C desde cero
+
+[← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
+
+**Estado:** 2 capítulos publicados de 14 previstos.
+
+**Qué necesitas:** Un editor de texto y GCC. Los comandos se muestran en Bash (Linux o WSL). Si no tienes un entorno, consulta primero la guía de Linux.
+
+## Empieza aquí
+
+1. [Compila y ejecuta tu primer programa en C](capitulos/01-compila-y-ejecuta-tu-primer-programa.md)
+2. [Guarda números y muestra un total en C](capitulos/02-guarda-numeros-y-muestra-un-total.md)
+
+**Meta del recorrido:** Construir una herramienta de inventario por consola que valide registros y pueda guardar y volver a leer un archivo de prueba.
+
+Los ejemplos son propios. Para ampliar: [C Notes for Professionals (GoalKicker)](https://goalkicker.com/CBook/) y [Manual de GCC para C](https://gcc.gnu.org/onlinedocs/gcc/C-Dialect-Options.html).

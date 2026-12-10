@@ -1,0 +1,26 @@
+# Plan Maestro · C desde cero
+
+[← Portada](README.md) · [Capítulos](capitulos/README.md)
+
+Construir una herramienta de inventario por consola que valide registros y pueda guardar y volver a leer un archivo de prueba.
+
+Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** significa que el tema está previsto, no que tiene fecha.
+
+| N.º | Capítulo | Estado |
+|---:|---|---|
+| 01 | [Compila y ejecuta tu primer programa en C](capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | Publicado |
+| 02 | [Guarda números y muestra un total en C](capitulos/02-guarda-numeros-y-muestra-un-total.md) | Publicado |
+| 03 | Toma decisiones con if y else | Pendiente |
+| 04 | Repite tareas con bucles y revisa sus límites | Pendiente |
+| 05 | Divide el programa en funciones | Pendiente |
+| 06 | Guarda varios datos con arreglos y cadenas | Pendiente |
+| 07 | Lee y valida texto sin superar el tamaño del búfer | Pendiente |
+| 08 | Entiende direcciones, punteros y duración de los datos | Pendiente |
+| 09 | Agrupa datos con estructuras y separa archivos | Pendiente |
+| 10 | Maneja memoria dinámica sin perderla | Pendiente |
+| 11 | Lee y escribe archivos, y comprueba errores | Pendiente |
+| 12 | Prácticas fáciles: calcula, decide y repite | Pendiente |
+| 13 | Prácticas intermedias: valida y organiza registros | Pendiente |
+| 14 | Prácticas difíciles: construye y comprueba un inventario | Pendiente |
+
+Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.
