@@ -2,38 +2,37 @@
 
 # En palabras simples
 
-**Guías visuales en español para aprender tecnología haciendo.** Si alguna vez seguiste un tutorial y al final no supiste si había funcionado, aquí cada práctica te dice qué observar, qué resultado esperar y qué revisar si no coincide.
+Guías gratuitas en español para aprender tecnología desde cero. Aquí aprendes con ejemplos, haces una práctica y compruebas si funcionó.
 
-Puedes empezar sin conocimientos previos, volver a un tema puntual si ya tienes experiencia o usar una práctica para enseñar. **No hay un orden obligatorio entre las guías**: elige la que resuelva tu duda de hoy.
+**Ya terminamos de publicar las guías de Git, GitHub, Linux y Bash.** Las cuatro llegan hasta su práctica final. En total hay **102 capítulos en cinco guías**, incluida PlayStation Vita, que sigue su propio recorrido.
 
-[Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro de la colección](PLAN-MAESTRO.md)
+[Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
+
+<a name="catálogo-de-guías"></a>
 
 ## Elige tu guía
 
-**102 capítulos disponibles en 5 guías.** Abre el índice para ver toda la ruta, o entra directamente a la primera lección.
+No tienes que leerlas en orden. Empieza por la que resuelva tu duda.
 
-| Guía | Elígela si quieres… | Para empezar | Capítulos |
-|---|---|---|---:|
-| [Git desde cero](git/README.md) | Guardar, comparar o deshacer cambios en tu computadora. | [Primera lección](git/capitulos/01-primer-historial-local.md). Git instalado y una carpeta de práctica. | 13 |
-| [GitHub desde cero](github/README.md) | Compartir un proyecto, revisar cambios y organizar entregas. | [Primera lección](github/capitulos/01-repositorio-y-readme.md). Navegador; cuenta propia solo para practicar. | 29 |
-| [Linux de 0 a profesional](linux/README.md) | Entender Linux, elegir una distribución y practicar archivos, permisos, red y servicios. | [Primera lección](linux/capitulos/01-que-es-linux.md). Nada que instalar para empezar; más adelante, una máquina virtual. | 21 |
-| [Bash desde cero](bash/README.md) | Pasar de escribir una orden a automatizar tareas con un guion (script). | [Primera lección](bash/capitulos/01-que-es-bash.md). Una terminal con Bash para ejecutar los ejemplos. | 13 |
-| [PlayStation Vita de cero a multiconsola](ps-vita-sd2vita/README.md) | Identificar tu consola, organizar la biblioteca y preparar copias de seguridad. | [Primera lección](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md). Identifica modelo y versión del sistema antes de modificar nada. | 26 |
+- **[Git desde cero](git/README.md)** · 13 capítulos. Aprende a guardar cambios en tus archivos y a volver a una versión anterior. [Empezar](git/capitulos/01-primer-historial-local.md) · [Práctica final](git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md).
+- **[GitHub desde cero](github/README.md)** · 29 capítulos. Comparte un proyecto y revisa cambios con otras personas desde el navegador. [Empezar](github/capitulos/01-repositorio-y-readme.md) · [Práctica final](github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md).
+- **[Linux de 0 a profesional](linux/README.md)** · 21 capítulos. Conoce Linux y practica cómo usar archivos, revisar servicios y recuperar una copia. [Empezar](linux/capitulos/01-que-es-linux.md) · [Práctica final](linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md).
+- **[Bash desde cero](bash/README.md)** · 13 capítulos. Escribe instrucciones que hagan por ti tareas repetitivas. [Empezar](bash/capitulos/01-que-es-bash.md) · [Práctica final](bash/capitulos/13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md).
+- **[PlayStation Vita](ps-vita-sd2vita/README.md)** · 26 capítulos disponibles. Identifica tu consola, organiza tus juegos y protege tus partidas. [Antes de cambiar la tarjeta](ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md).
 
 ### Cómo se relacionan las guías
 
-- **Git y GitHub:** Git registra cambios. GitHub es una plataforma para alojar proyectos y revisar esos cambios en equipo. Puedes practicar **Git localmente** o empezar **GitHub desde el navegador** sin usar la terminal.
-- **Linux y Bash:** Linux es el sistema que vas a aprender a usar; Bash es uno de los programas que interpreta tus órdenes. Puedes leer Linux sin escribir comandos al principio y recurrir a Bash cuando quieras automatizar una tarea.
-- **PlayStation Vita:** es una ruta independiente. Empieza por reconocer tu equipo y proteger tus partidas antes de tocar la tarjeta de memoria.
+- **Git** guarda el historial de tus archivos. **GitHub** permite compartir un proyecto en línea y revisar cambios en equipo.
+- **Linux** es el sistema que aprendes a usar. **Bash** recibe las órdenes que escribes y puede ejecutarlas por ti.
 
 ## Cómo estudiar aquí
 
-1. **Entiende el problema.** Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?** Los diagramas muestran cómo encajan las piezas; las maquetas ilustran qué buscar en pantalla.
-2. **Elige cómo practicar.** Puedes seguir la explicación en modo lectura o ejecutar el ejercicio con datos inventados. Usa el entorno indicado en cada capítulo: una carpeta de prueba, un repositorio privado propio o una máquina virtual. Por ejemplo, puedes [comprobar tu primer README](github/PRIMERA-PRACTICA.md) sin publicar tus archivos.
-3. **Comprueba antes de avanzar.** Al terminar, verifica el resultado: ¿aparece el cambio en el historial?, ¿el archivo restaurado coincide con el original?, ¿el guion tomó la decisión esperada? Si solo leíste la práctica, anótalo como lectura, no como ejecución.
+1. **Lee el ejemplo.** Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**
+2. **Pruébalo.** Usa los archivos de ejemplo y el lugar de práctica que indica el capítulo.
+3. **Comprueba el resultado.** El capítulo te dice qué deberías ver. Si te atoras en una práctica final, abre las pistas. Después compara tu respuesta con la solución explicada.
 
 ## Cómo encontrar lo que sigue
 
-El **índice de cada guía** reúne los capítulos disponibles en orden. El [**Plan Maestro**](PLAN-MAESTRO.md) muestra lo ya publicado, lo que viene después y el resultado que se espera en cada etapa. **Publicado** significa que el capítulo se puede leer; **pendiente** significa que está previsto, no que tenga fecha de salida.
+Abre el **índice de la guía** para seguir sus capítulos en orden. Cada una de las cuatro guías terminadas tiene tres prácticas de cierre: **fácil, intermedia y difícil**, con pistas y soluciones en archivos separados.
 
-Cada ruta reserva **tres capítulos finales de práctica general**: fácil, intermedia y difícil. Están planificados con **pistas** y **soluciones explicadas** en documentos separados, para que puedas intentar primero el ejercicio por tu cuenta.
+El [Plan Maestro](PLAN-MAESTRO.md) muestra qué se publicó y qué queda por probar. La publicación de las guías terminó; siguen anotadas las pruebas pendientes de GitHub Actions y del reinicio de Linux en una máquina virtual.

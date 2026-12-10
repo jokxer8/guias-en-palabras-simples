@@ -4,7 +4,7 @@
 
 [← Catálogo de guías](../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Carpeta de capítulos](capitulos/README.md)
 
-**Desde cero:** [empieza por el capítulo 01](capitulos/01-que-es-linux.md). El [Plan Maestro](PLAN-MAESTRO.md) indica qué saber antes de cada capítulo, qué comprobar y qué viene después.
+**Guía completa: 21 capítulos.** [Empieza aquí](capitulos/01-que-es-linux.md) o, si ya recorriste la guía, salta a la [práctica final](capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md).
 
 ¿Tu equipo va lento? ¿Te hablaron de Ubuntu o Debian y no sabes qué cambiaría para ti? Empieza por entender qué hace Linux y comprobar qué programas y dispositivos necesitas. Los primeros capítulos no requieren instalar nada ni escribir comandos.
 

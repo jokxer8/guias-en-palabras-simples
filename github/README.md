@@ -2,7 +2,7 @@
 
 [← Catálogo de guías](../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Carpeta de capítulos](capitulos/README.md)
 
-**Desde cero:** [empieza por el capítulo 01](capitulos/01-repositorio-y-readme.md). El [Plan Maestro](PLAN-MAESTRO.md) indica qué saber antes de cada capítulo, qué comprobar y qué viene después.
+**Guía completa: 29 capítulos.** [Empieza aquí](capitulos/01-repositorio-y-readme.md) o, si ya recorriste la guía, salta a la [práctica final](capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md).
 
 Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revisó y cuándo se entregó, esta ruta te enseña a verlo en GitHub desde el navegador. Practicarás con un ejemplo: una lista de tareas a la que le vas agregando mejoras.
 
