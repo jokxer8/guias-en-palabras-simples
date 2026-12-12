@@ -4,7 +4,7 @@
 
 Guías gratuitas en español para aprender tecnología desde cero. Aquí aprendes con ejemplos, haces una práctica y compruebas si funcionó.
 
-**118 capítulos en nueve guías.** Hay cuatro guías completas (Git, GitHub, Linux y Bash), cuatro que acaban de empezar (Algoritmia, C, C++ y C#), y un recorrido aparte de PlayStation Vita.
+**126 capítulos en nueve guías.** Hay cuatro guías completas (Git, GitHub, Linux y Bash), cuatro que acaban de empezar (Algoritmia, C, C++ y C#), y un recorrido aparte de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -16,7 +16,7 @@ Busca por tema. Si no sabes nada de programación, [empieza con lápiz y papel](
 
 ### [Programación](programacion/README.md)
 
-Aprende a resolver problemas y a escribir tus primeros programas. Cada guía tiene **cuatro capítulos publicados**.
+Aprende a resolver problemas y a escribir tus primeros programas. Cada guía tiene **seis capítulos publicados**.
 
 - **[Algoritmia desde cero](programacion/algoritmia/README.md):** Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 - **[C desde cero](programacion/c/README.md):** Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
