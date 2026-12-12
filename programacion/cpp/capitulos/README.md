@@ -6,5 +6,6 @@
 3. [Toma decisiones y repite operaciones](03-toma-decisiones-y-repite-operaciones.md)
 4. [Divide tareas en funciones y usa referencias](04-divide-tareas-en-funciones-y-usa-referencias.md)
 5. [Guarda una colección con std::vector](05-guarda-una-coleccion-con-vector.md)
+6. [Busca y ordena con la biblioteca estándar](06-busca-y-ordena-con-la-biblioteca-estandar.md)
 
-Lo próximo es **Busca y ordena con la biblioteca estándar**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
+Lo próximo es **Modela una ficha con struct y class**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).

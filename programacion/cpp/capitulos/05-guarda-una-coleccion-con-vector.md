@@ -1,6 +1,6 @@
 # 05 · Guarda una colección con std::vector
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-divide-tareas-en-funciones-y-usa-referencias.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-divide-tareas-en-funciones-y-usa-referencias.md) · [Siguiente](06-busca-y-ordena-con-la-biblioteca-estandar.md)
 
 Un club necesita guardar los minutos de lectura de hoy. Al cierre no sabe cuántas personas entregarán su dato.
 

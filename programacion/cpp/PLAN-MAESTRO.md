@@ -13,7 +13,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 03 | [Toma decisiones y repite operaciones](capitulos/03-toma-decisiones-y-repite-operaciones.md) | Publicado |
 | 04 | [Divide tareas en funciones y usa referencias](capitulos/04-divide-tareas-en-funciones-y-usa-referencias.md) | Publicado |
 | 05 | [Guarda una colección con std::vector](capitulos/05-guarda-una-coleccion-con-vector.md) | Publicado |
-| 06 | Busca y ordena con la biblioteca estándar | Pendiente |
+| 06 | [Busca y ordena con la biblioteca estándar](capitulos/06-busca-y-ordena-con-la-biblioteca-estandar.md) | Publicado |
 | 07 | Modela una ficha con struct y class | Pendiente |
 | 08 | Cuida la duración de tus objetos con RAII | Pendiente |
 | 09 | Separa el programa en archivos y comprueba que compila | Pendiente |
