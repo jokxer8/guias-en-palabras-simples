@@ -1,6 +1,6 @@
 # 05 · Divide una tarea en métodos
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-recorre-datos-con-bucles.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-recorre-datos-con-bucles.md) · [Siguiente](06-trabaja-con-listas-y-diccionarios.md)
 
 Un gestor de tareas necesita saber cuántas faltan. El cálculo no tiene por qué depender de la consola.
 
