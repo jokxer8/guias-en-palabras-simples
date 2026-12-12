@@ -1,6 +1,6 @@
 # 04 · Repite tareas con bucles y revisa sus límites
 
-[Anterior](03-toma-decisiones-con-if-y-else.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](03-toma-decisiones-con-if-y-else.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](05-divide-el-programa-en-funciones.md)
 
 Un almacén imprime una etiqueta por caja. Para tres cajas necesita las etiquetas 1, 2 y 3, sin una cuarta.
 
