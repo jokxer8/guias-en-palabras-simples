@@ -1,6 +1,6 @@
 # 03 · Toma decisiones con if y else
 
-[Anterior](02-guarda-numeros-y-muestra-un-total.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](02-guarda-numeros-y-muestra-un-total.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](04-repite-tareas-y-revisa-sus-limites.md)
 
 El inventario necesita avisar al llegar a tres unidades, no solo después de bajar a dos.
 
