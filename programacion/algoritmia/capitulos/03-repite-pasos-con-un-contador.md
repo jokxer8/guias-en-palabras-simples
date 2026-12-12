@@ -1,6 +1,6 @@
 # 03 · Repite pasos con un contador
 
-[Anterior](02-toma-decisiones-y-prueba-los-limites.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](02-toma-decisiones-y-prueba-los-limites.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](04-encuentra-el-mayor-valor-de-una-lista.md)
 
 Una mesa debe entregar la misma credencial a cada participante. Antes de automatizar, comprueba cuántas veces se ejecuta el paso.
 

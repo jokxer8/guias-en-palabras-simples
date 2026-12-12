@@ -11,7 +11,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 01 | [Convierte una pregunta en pasos](capitulos/01-datos-pasos-y-resultado.md) | Publicado |
 | 02 | [Toma una decisión y comprueba el límite](capitulos/02-toma-decisiones-y-prueba-los-limites.md) | Publicado |
 | 03 | [Repite pasos con un contador](capitulos/03-repite-pasos-con-un-contador.md) | Publicado |
-| 04 | Recorre una lista y encuentra su mayor valor | Pendiente |
+| 04 | [Recorre una lista y encuentra su mayor valor](capitulos/04-encuentra-el-mayor-valor-de-una-lista.md) | Publicado |
 | 05 | Divide un problema en funciones | Pendiente |
 | 06 | Busca un elemento y explica qué pasa si no aparece | Pendiente |
 | 07 | Ordena una lista pequeña paso a paso | Pendiente |

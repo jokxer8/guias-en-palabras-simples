@@ -4,7 +4,7 @@
 
 Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 
-**Estado:** 3 capítulos publicados de 13 previstos.
+**Estado:** 4 capítulos publicados de 13 previstos.
 
 **Qué necesitas:** Papel y lápiz o un editor de texto. No hace falta instalar nada ni saber un lenguaje.
 
@@ -13,6 +13,7 @@ Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir
 1. [Convierte una pregunta en pasos](capitulos/01-datos-pasos-y-resultado.md)
 2. [Toma una decisión y comprueba el límite](capitulos/02-toma-decisiones-y-prueba-los-limites.md)
 3. [Repite pasos con un contador](capitulos/03-repite-pasos-con-un-contador.md)
+4. [Recorre una lista y encuentra su mayor valor](capitulos/04-encuentra-el-mayor-valor-de-una-lista.md)
 
 **Meta del recorrido:** Diseñar y comparar dos maneras de encontrar un dato en una lista, con pruebas que expliquen cuándo conviene cada una.
 
