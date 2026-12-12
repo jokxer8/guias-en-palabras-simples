@@ -1,6 +1,6 @@
 # 03 · Toma decisiones y repite operaciones
 
-[Anterior](02-guarda-texto-y-numeros.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](02-guarda-texto-y-numeros.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](04-divide-tareas-en-funciones-y-usa-referencias.md)
 
 Un club quiere marcar como larga cada sesión de lectura que dura 20 minutos o más.
 
