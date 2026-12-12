@@ -4,7 +4,7 @@
 
 Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 
-**Estado:** 5 capítulos publicados de 14 previstos.
+**Estado:** 6 capítulos publicados de 14 previstos.
 
 **Qué necesitas:** Un editor de texto y GCC. Los comandos se muestran en Bash (Linux o WSL). Si no tienes un entorno, consulta primero la guía de Linux.
 
@@ -15,6 +15,7 @@ Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 3. [Toma decisiones con if y else](capitulos/03-toma-decisiones-con-if-y-else.md)
 4. [Repite tareas con bucles y revisa sus límites](capitulos/04-repite-tareas-y-revisa-sus-limites.md)
 5. [Divide el programa en funciones](capitulos/05-divide-el-programa-en-funciones.md)
+6. [Guarda varios datos con arreglos y cadenas](capitulos/06-guarda-datos-con-arreglos-y-cadenas.md)
 
 **Meta del recorrido:** Construir una herramienta de inventario por consola que valide registros y pueda guardar y volver a leer un archivo de prueba.
 

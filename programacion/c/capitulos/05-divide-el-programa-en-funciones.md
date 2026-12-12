@@ -1,6 +1,6 @@
 # 05 · Divide el programa en funciones
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-repite-tareas-y-revisa-sus-limites.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-repite-tareas-y-revisa-sus-limites.md) · [Siguiente](06-guarda-datos-con-arreglos-y-cadenas.md)
 
 Un inventario necesita calcular cuántas unidades hay dentro de varias cajas.
 

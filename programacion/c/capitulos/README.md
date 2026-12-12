@@ -6,5 +6,6 @@
 3. [Toma decisiones con if y else](03-toma-decisiones-con-if-y-else.md)
 4. [Repite tareas con bucles y revisa sus límites](04-repite-tareas-y-revisa-sus-limites.md)
 5. [Divide el programa en funciones](05-divide-el-programa-en-funciones.md)
+6. [Guarda varios datos con arreglos y cadenas](06-guarda-datos-con-arreglos-y-cadenas.md)
 
-Lo próximo es **Guarda varios datos con arreglos y cadenas**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
+Lo próximo es **Lee y valida texto sin superar el tamaño del búfer**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
