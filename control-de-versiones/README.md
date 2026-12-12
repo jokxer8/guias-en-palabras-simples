@@ -15,6 +15,8 @@ Empieza con un archivo de prueba. Aprende a guardar su historial, revisar qué c
 - **[GitHub desde cero](github/README.md) · 29 capítulos.** Si prefieres empezar en el navegador, entra aquí. Con una cuenta de GitHub puedes crear un repositorio de práctica, registrar una tarea y proponer un cambio para que alguien lo revise.
   [Primer capítulo](github/capitulos/01-repositorio-y-readme.md) · [Práctica final](github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md) · [Plan Maestro](github/PLAN-MAESTRO.md)
 
+[Consulta visual: qué rama usar en Git](git/RAMAS-EN-PALABRAS-SIMPLES.md).
+
 ## El mismo ejemplo en las dos guías
 
 Imagina que escribes una lista de tareas en `tareas.md`. Con **Git** guardas el estado de hoy y mañana puedes ver qué línea cambiaste. Con **GitHub** puedes subir ese archivo a un repositorio de práctica y abrir una propuesta de cambio para que otra persona vea exactamente qué editaste.

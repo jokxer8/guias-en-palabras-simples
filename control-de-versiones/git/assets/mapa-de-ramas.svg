@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 740" role="img" aria-labelledby="titulo descripcion"><title id="titulo">Git · Elige la rama por el trabajo</title><desc id="descripcion">Flujo básico: partir de la rama base, crear una rama corta, comprobar y volver a integrar. Nombres por tipo de cambio y ramas opcionales según el equipo.</desc>
+<rect x="0" y="0" width="1020" height="740" rx="25" fill="#101a2b"/>
+<text x="42" y="53" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#86e2b8" font-weight="700">EN PALABRAS SIMPLES  /  GIT</text>
+<text x="42" y="102" font-family="DejaVu Sans, sans-serif" font-size="39" fill="#f8f5ec" font-weight="700">¿Qué rama uso para este cambio?</text>
+<text x="43" y="137" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#c3d0e1" font-weight="400">Git no impone nombres. Sigue el acuerdo del proyecto.</text>
+<rect x="40" y="165" width="940" height="120" rx="13" fill="#1d304a"/>
+<text x="60" y="198" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#86e2b8" font-weight="700">01  ·  Flujo sencillo</text>
+<rect x="60" y="216" width="179" height="45" rx="8" fill="#29405c"/>
+<text x="74" y="246" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#f8f5ec" font-weight="700">Rama base</text>
+<rect x="269" y="216" width="200" height="45" rx="8" fill="#29405c"/>
+<text x="283" y="246" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#f8f5ec" font-weight="700">Rama de trabajo</text>
+<rect x="499" y="216" width="201" height="45" rx="8" fill="#29405c"/>
+<text x="513" y="246" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#f8f5ec" font-weight="700">Revisa y prueba</text>
+<rect x="730" y="216" width="227" height="45" rx="8" fill="#29405c"/>
+<text x="744" y="246" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#f8f5ec" font-weight="700">Integra a la base</text>
+<path d="M244 238h18m-7 -6 7 6 -7 6" fill="none" stroke="#b7c8dc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M474 238h18m-7 -6 7 6 -7 6" fill="none" stroke="#b7c8dc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M705 238h18m-7 -6 7 6 -7 6" fill="none" stroke="#b7c8dc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="332" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#86e2b8" font-weight="700">02  ·  Un nombre que diga qué cambia</text>
+<rect x="42" y="351" width="459" height="77" rx="13" fill="#1d304a"/>
+<text x="60" y="381" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#a6cdf5" font-weight="700">feature/lista</text>
+<text x="60" y="408" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#c3d0e1" font-weight="400">Añadir una función</text>
+<rect x="521" y="351" width="459" height="77" rx="13" fill="#1d304a"/>
+<text x="539" y="381" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#a6cdf5" font-weight="700">fix/total</text>
+<text x="539" y="408" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#c3d0e1" font-weight="400">Corregir un error</text>
+<rect x="42" y="441" width="459" height="77" rx="13" fill="#1d304a"/>
+<text x="60" y="471" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#a6cdf5" font-weight="700">docs/ramas</text>
+<text x="60" y="498" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#c3d0e1" font-weight="400">Aclarar documentación</text>
+<rect x="521" y="441" width="459" height="77" rx="13" fill="#1d304a"/>
+<text x="539" y="471" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#a6cdf5" font-weight="700">chore/formato</text>
+<text x="539" y="498" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#c3d0e1" font-weight="400">Hacer mantenimiento</text>
+<text x="42" y="560" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ffcf83" font-weight="700">03  ·  Solo si el proyecto lo necesita</text>
+<rect x="42" y="579" width="300" height="80" rx="11" fill="#263248"/>
+<text x="58" y="609" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#ffcf83" font-weight="700">develop</text>
+<text x="58" y="637" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#c3d0e1" font-weight="400">Integrar trabajo continuo</text>
+<rect x="361" y="579" width="300" height="80" rx="11" fill="#263248"/>
+<text x="377" y="609" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#ffcf83" font-weight="700">release/*</text>
+<text x="377" y="637" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#c3d0e1" font-weight="400">Preparar una versión</text>
+<rect x="680" y="579" width="300" height="80" rx="11" fill="#263248"/>
+<text x="696" y="609" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#ffcf83" font-weight="700">hotfix/*</text>
+<text x="696" y="637" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#c3d0e1" font-weight="400">Corregir un fallo urgente</text>
+<text x="42" y="706" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#c3d0e1" font-weight="400">* = nombre concreto. La rama base suele llamarse main, pero no siempre.</text>
+</svg>

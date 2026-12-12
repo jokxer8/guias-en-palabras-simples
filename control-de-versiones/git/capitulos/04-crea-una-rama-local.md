@@ -7,6 +7,8 @@ Quieres probar un cambio en tu lista sin tocar la versión que ya funciona.
 **Meta:** Aísla una mejora y verifica en qué historial quedó.  
 **Antes de empezar:** Usa el repositorio local del capítulo 03. Si `git status --short` muestra cambios pendientes, detente antes de cambiar de rama.
 
+> [Mapa de ramas: qué nombre usar y cuándo](../RAMAS-EN-PALABRAS-SIMPLES.md)
+
 ## 1. Separa el ensayo de la base
 
 - **¿Por qué?** Una rama señala la línea de trabajo donde quedarán los nuevos registros.
