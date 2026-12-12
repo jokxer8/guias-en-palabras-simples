@@ -6,7 +6,7 @@
 
 Aprende a resolver un problema pequeño antes de escribir un programa grande. Las guías parten de cero y cada capítulo termina con una prueba corta para que puedas comprobar si entendiste lo que hiciste.
 
-**4 guías en desarrollo · 8 capítulos publicados · Cada guía tiene su propio recorrido.**
+**4 guías en desarrollo · 16 capítulos publicados · Cada guía tiene su propio recorrido.**
 
 ## ¿Cuál se ajusta a lo que quieres hacer?
 

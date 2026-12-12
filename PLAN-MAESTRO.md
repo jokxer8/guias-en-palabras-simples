@@ -8,10 +8,10 @@ La colección está pensada para quien empieza de cero, incluso si nunca escribi
 
 | Serie | Publicados | Pendientes | Primer ejercicio | Recorrido y comprobaciones |
 |---|---:|---:|---|---|
-| Algoritmia desde cero | 2 | 11 | [Convierte una pregunta en pasos](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md) | [Plan Maestro](programacion/algoritmia/PLAN-MAESTRO.md) |
-| C desde cero | 2 | 12 | [Compila y ejecuta tu primer programa en C](programacion/c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/c/PLAN-MAESTRO.md) |
-| C++ desde cero | 2 | 11 | [Compila y ejecuta tu primer programa en C++](programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/cpp/PLAN-MAESTRO.md) |
-| C# desde cero | 2 | 11 | [Crea y ejecuta tu primera aplicación en C#](programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | [Plan Maestro](programacion/csharp/PLAN-MAESTRO.md) |
+| Algoritmia desde cero | 4 | 9 | [Convierte una pregunta en pasos](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md) | [Plan Maestro](programacion/algoritmia/PLAN-MAESTRO.md) |
+| C desde cero | 4 | 10 | [Compila y ejecuta tu primer programa en C](programacion/c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/c/PLAN-MAESTRO.md) |
+| C++ desde cero | 4 | 9 | [Compila y ejecuta tu primer programa en C++](programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/cpp/PLAN-MAESTRO.md) |
+| C# desde cero | 4 | 9 | [Crea y ejecuta tu primera aplicación en C#](programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | [Plan Maestro](programacion/csharp/PLAN-MAESTRO.md) |
 | Git desde cero | 13 | 0 | [Guarda tu primer cambio](control-de-versiones/git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](control-de-versiones/git/PLAN-MAESTRO.md) |
 | GitHub desde cero | 29 | 0 | [Crea tu repositorio con un README](control-de-versiones/github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](control-de-versiones/github/PLAN-MAESTRO.md) |
 | Linux de 0 a profesional | 21 | 0 | [Distingue núcleo, distribución y escritorio](sistemas-operativos/linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](sistemas-operativos/linux/PLAN-MAESTRO.md) |
@@ -34,10 +34,10 @@ flowchart LR
 
 | Serie | Estado o siguiente capítulo | Referencia o capítulo posterior |
 |---|---|---|
-| [Algoritmia desde cero](programacion/algoritmia/PLAN-MAESTRO.md) | 03 · Repite pasos con un contador | 04 · Recorre una lista y encuentra su mayor valor |
-| [C desde cero](programacion/c/PLAN-MAESTRO.md) | 03 · Toma decisiones con if y else | 04 · Repite tareas con bucles y revisa sus límites |
-| [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | 03 · Toma decisiones y repite operaciones | 04 · Divide tareas en funciones y usa referencias |
-| [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | 03 · Toma decisiones y valida texto con TryParse | 04 · Recorre datos con bucles |
+| [Algoritmia desde cero](programacion/algoritmia/PLAN-MAESTRO.md) | 05 · Divide un problema en funciones | 06 · Busca un elemento y explica qué pasa si no aparece |
+| [C desde cero](programacion/c/PLAN-MAESTRO.md) | 05 · Divide el programa en funciones | 06 · Guarda varios datos con arreglos y cadenas |
+| [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | 05 · Guarda una colección con std::vector | 06 · Busca y ordena con la biblioteca estándar |
+| [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | 05 · Divide una tarea en métodos | 06 · Trabaja con listas y diccionarios |
 | [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md) |
 | [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md) |
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) |
@@ -56,10 +56,10 @@ Cada guía termina con tres capítulos de práctica que van **después de la rut
 
 | Guía | Fácil | Intermedio | Difícil |
 |---|---:|---:|---:|
-| [Algoritmia desde cero](programacion/algoritmia/PLAN-MAESTRO.md) | 11 | 12 | 13 |
-| [C desde cero](programacion/c/PLAN-MAESTRO.md) | 12 | 13 | 14 |
-| [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | 11 | 12 | 13 |
-| [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | 11 | 12 | 13 |
+| [Algoritmia desde cero](programacion/algoritmia/PLAN-MAESTRO.md) | 05 · Divide un problema en funciones | 06 · Busca un elemento y explica qué pasa si no aparece |
+| [C desde cero](programacion/c/PLAN-MAESTRO.md) | 05 · Divide el programa en funciones | 06 · Guarda varios datos con arreglos y cadenas |
+| [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | 05 · Guarda una colección con std::vector | 06 · Busca y ordena con la biblioteca estándar |
+| [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | 05 · Divide una tarea en métodos | 06 · Trabaja con listas y diccionarios |
 | [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | 11 | 12 | 13 |
 | [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | 27 | 28 | 29 |
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | 19 | 20 | 21 |
@@ -106,3 +106,5 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 **Nueva etapa · 10 de diciembre:** 110 capítulos publicados en nueve guías. Algoritmia, C, C++ y C# comienzan con dos capítulos cada una. Las guías se agrupan por tema sin cambiar el orden de sus capítulos.
 
 **Comprobación de la nueva tanda:** 15 ejecuciones de los ejemplos y variantes en GCC (C17), G++ (C++17) y el SDK de .NET 10; 10 casos de Algoritmia comprobados con resultados esperados. Los ocho diagramas se renderizaron y se pasaron las comprobaciones de navegación interna.
+
+**11 de diciembre (Santo Domingo):** 118 capítulos en nueve guías. Algoritmia, C, C++ y C# ya tienen publicados los capítulos 03 y 04. Se comprobaron 7 trazas de Algoritmia, 12 ejecuciones de C y C++ y 9 de C# con datos de práctica. El capítulo 05 de cada guía sigue pendiente.
