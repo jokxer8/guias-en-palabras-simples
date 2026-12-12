@@ -1,6 +1,6 @@
 # 03 · Toma decisiones y valida texto con TryParse
 
-[Anterior](02-guarda-datos-y-calcula-un-resultado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](02-guarda-datos-y-calcula-un-resultado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](04-recorre-datos-con-bucles.md)
 
 La consola pide cuántas tareas quedan. A veces recibe `0`, otras veces `abc`, un número negativo o una línea vacía.
 

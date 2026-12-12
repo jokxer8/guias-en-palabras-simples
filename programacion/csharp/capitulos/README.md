@@ -4,5 +4,6 @@
 1. [Crea y ejecuta tu primera aplicación en C#](01-crea-y-ejecuta-una-aplicacion-de-consola.md)
 2. [Guarda datos y calcula un resultado en C#](02-guarda-datos-y-calcula-un-resultado.md)
 3. [Toma decisiones y valida texto con TryParse](03-toma-decisiones-y-valida-texto-con-tryparse.md)
+4. [Recorre datos con bucles](04-recorre-datos-con-bucles.md)
 
-Lo próximo es **Recorre datos con bucles**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
+Lo próximo es **Divide una tarea en métodos**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).

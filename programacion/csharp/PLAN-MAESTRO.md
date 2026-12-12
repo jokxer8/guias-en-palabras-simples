@@ -11,7 +11,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 01 | [Crea y ejecuta tu primera aplicación en C#](capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | Publicado |
 | 02 | [Guarda datos y calcula un resultado en C#](capitulos/02-guarda-datos-y-calcula-un-resultado.md) | Publicado |
 | 03 | [Toma decisiones y valida texto con TryParse](capitulos/03-toma-decisiones-y-valida-texto-con-tryparse.md) | Publicado |
-| 04 | Recorre datos con bucles | Pendiente |
+| 04 | [Recorre datos con bucles](capitulos/04-recorre-datos-con-bucles.md) | Publicado |
 | 05 | Divide una tarea en métodos | Pendiente |
 | 06 | Trabaja con listas y diccionarios | Pendiente |
 | 07 | Representa tareas con clases | Pendiente |
