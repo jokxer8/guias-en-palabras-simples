@@ -1,6 +1,6 @@
 # 04 · Recorre datos con bucles
 
-[Anterior](03-toma-decisiones-y-valida-texto-con-tryparse.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](03-toma-decisiones-y-valida-texto-con-tryparse.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](05-divide-una-tarea-en-metodos.md)
 
 Una lista de verificación tiene tres tareas: dos completas y una pendiente. Quieres leerlas sin decidir a mano cuántas revisar cada vez.
 
