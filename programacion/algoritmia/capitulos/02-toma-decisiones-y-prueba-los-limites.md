@@ -39,4 +39,4 @@ Los envíos son 75, 0 y 0. Si 700 paga, revisa si usaste > en vez de ≥. Si 699
 
 </details>
 
-Siguiente capítulo: **Repite pasos con un contador**. Está pendiente en el [Plan Maestro](../PLAN-MAESTRO.md).
+Siguiente capítulo: [Repite pasos con un contador](03-repite-pasos-con-un-contador.md).
