@@ -1,6 +1,6 @@
 # 04 · Recorre una lista y encuentra su mayor valor
 
-[Anterior](03-repite-pasos-con-un-contador.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](03-repite-pasos-con-un-contador.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](05-divide-un-problema-en-funciones.md)
 
 Tienes una lista de cambios de saldo y quieres saber cuál fue el mayor. Si todos son negativos, empezar en cero te daría un resultado que nunca apareció.
 
