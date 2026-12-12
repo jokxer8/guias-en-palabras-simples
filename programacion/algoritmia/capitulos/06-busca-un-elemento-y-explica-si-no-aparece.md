@@ -1,0 +1,54 @@
+# 06 · Busca un elemento y explica qué pasa si no aparece
+
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-un-problema-en-funciones.md)
+
+Tienes una lista de casilleros asignados y quieres saber dónde está el 23.
+
+## ¿Por qué?
+
+La lista puede estar desordenada: comparar uno por uno no exige ordenarla.
+
+## ¿Para qué?
+
+Una búsqueda lineal revisa los elementos desde el principio y devuelve la primera coincidencia.
+
+## ¿Cómo?
+
+Prueba el valor de cada posición. Si coincide, termina de inmediato. Si agotas la lista, devuelve 0, que aquí significa «no encontrado» porque contamos posiciones desde 1.
+
+![Ejemplo: 18 | 23 | 31 | 23; 18 no coincide → 23 sí; Primera posición: 2.](../assets/06-recorrido.svg)
+
+Puedes hacer la prueba a mano. Sustituye los datos en cada llamada y anota qué devuelve.
+
+```text
+FUNCIÓN buscarPrimeraPosicion(lista, objetivo):
+    posición ← 1
+    PARA cada valor en lista:
+        SI valor = objetivo:
+            DEVOLVER posición
+        posición ← posición + 1
+    DEVOLVER 0
+
+MOSTRAR buscarPrimeraPosicion([18, 23, 31, 23], 23)
+```
+
+## ¿Cuándo usarlo?
+
+Úsala en listas pequeñas o sin ordenar. Si buscas muchas veces en datos grandes, valdrá la pena comparar otras estrategias.
+
+## Práctica: comprueba qué cambió
+
+Busca 23, 31 y 99 en la lista del ejemplo. Después busca 23 en una lista vacía.
+
+<details>
+<summary>Comprueba tu resultado</summary>
+
+Debes obtener 2, 3, 0 y 0, respectivamente.
+
+</details>
+
+## Un paso más
+
+En el peor caso revisas toda la lista. Varios lenguajes usan índices desde 0: no copies este valor centinela sin adaptar el contrato.
+
+**Fuente de consulta:** [NIST: búsqueda lineal](https://xlinux.nist.gov/dads/HTML/linearSearch.html).

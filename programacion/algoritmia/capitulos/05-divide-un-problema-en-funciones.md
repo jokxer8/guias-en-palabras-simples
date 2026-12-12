@@ -1,6 +1,6 @@
 # 05 · Divide un problema en funciones
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-encuentra-el-mayor-valor-de-una-lista.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-encuentra-el-mayor-valor-de-una-lista.md) · [Siguiente](06-busca-un-elemento-y-explica-si-no-aparece.md)
 
 En una feria, el precio de una impresión es el mismo para todos, pero cada pedido tiene una cantidad distinta.
 

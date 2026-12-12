@@ -6,5 +6,6 @@
 3. [Repite pasos con un contador](03-repite-pasos-con-un-contador.md)
 4. [Recorre una lista y encuentra su mayor valor](04-encuentra-el-mayor-valor-de-una-lista.md)
 5. [Divide un problema en funciones](05-divide-un-problema-en-funciones.md)
+6. [Busca un elemento y explica qué pasa si no aparece](06-busca-un-elemento-y-explica-si-no-aparece.md)
 
-Lo próximo es **Busca un elemento y explica qué pasa si no aparece**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
+Lo próximo es **Ordena una lista pequeña paso a paso**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
