@@ -52,4 +52,4 @@ Con 120 imprime 0. Con 130 imprime −10 (en la terminal: `-10`), señal de que 
 
 </details>
 
-Siguiente capítulo: **Toma decisiones y repite operaciones**. Está pendiente en el [Plan Maestro](../PLAN-MAESTRO.md).
+Siguiente capítulo: [Toma decisiones y repite operaciones](03-toma-decisiones-y-repite-operaciones.md).

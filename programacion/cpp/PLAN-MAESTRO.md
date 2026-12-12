@@ -10,7 +10,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 |---:|---|---|
 | 01 | [Compila y ejecuta tu primer programa en C++](capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | Publicado |
 | 02 | [Guarda texto y números en C++](capitulos/02-guarda-texto-y-numeros.md) | Publicado |
-| 03 | Toma decisiones y repite operaciones | Pendiente |
+| 03 | [Toma decisiones y repite operaciones](capitulos/03-toma-decisiones-y-repite-operaciones.md) | Publicado |
 | 04 | Divide tareas en funciones y usa referencias | Pendiente |
 | 05 | Guarda una colección con std::vector | Pendiente |
 | 06 | Busca y ordena con la biblioteca estándar | Pendiente |
