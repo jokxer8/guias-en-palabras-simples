@@ -4,7 +4,7 @@
 
 Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 
-**Estado:** 2 capítulos publicados de 13 previstos.
+**Estado:** 3 capítulos publicados de 13 previstos.
 
 **Qué necesitas:** Un editor y el SDK de .NET instalado; el paquete para ejecutar aplicaciones por sí solo no permite crear el proyecto. Puedes usar PowerShell o Bash.
 
@@ -12,6 +12,7 @@ Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 
 1. [Crea y ejecuta tu primera aplicación en C#](capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md)
 2. [Guarda datos y calcula un resultado en C#](capitulos/02-guarda-datos-y-calcula-un-resultado.md)
+3. [Toma decisiones y valida texto con TryParse](capitulos/03-toma-decisiones-y-valida-texto-con-tryparse.md)
 
 **Meta del recorrido:** Construir un gestor de tareas de consola que valide entradas, guarde datos y tenga pruebas para reglas importantes.
 

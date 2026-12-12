@@ -45,4 +45,4 @@ Con 0 quedan 8; con 9 saldría −1 (en la consola: `-1`). Una tarea no puede te
 
 </details>
 
-Siguiente capítulo: **Toma decisiones y valida texto con TryParse**. Está pendiente en el [Plan Maestro](../PLAN-MAESTRO.md).
+Siguiente capítulo: [Toma decisiones y valida texto con TryParse](03-toma-decisiones-y-valida-texto-con-tryparse.md).
