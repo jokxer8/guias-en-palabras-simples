@@ -50,4 +50,4 @@ Debe salir 42 y luego 0. Si no ves el cambio, guarda y vuelve a compilar. Si usa
 
 </details>
 
-Siguiente capítulo: **Toma decisiones con if y else**. Está pendiente en el [Plan Maestro](../PLAN-MAESTRO.md).
+Siguiente capítulo: [Toma decisiones con if y else](03-toma-decisiones-con-if-y-else.md).

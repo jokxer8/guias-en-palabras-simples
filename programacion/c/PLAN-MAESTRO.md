@@ -10,7 +10,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 |---:|---|---|
 | 01 | [Compila y ejecuta tu primer programa en C](capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | Publicado |
 | 02 | [Guarda números y muestra un total en C](capitulos/02-guarda-numeros-y-muestra-un-total.md) | Publicado |
-| 03 | Toma decisiones con if y else | Pendiente |
+| 03 | [Toma decisiones con if y else](capitulos/03-toma-decisiones-con-if-y-else.md) | Publicado |
 | 04 | Repite tareas con bucles y revisa sus límites | Pendiente |
 | 05 | Divide el programa en funciones | Pendiente |
 | 06 | Guarda varios datos con arreglos y cadenas | Pendiente |
