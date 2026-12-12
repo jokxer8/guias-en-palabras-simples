@@ -1,6 +1,6 @@
 # 04 · Divide tareas en funciones y usa referencias
 
-[Anterior](03-toma-decisiones-y-repite-operaciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[Anterior](03-toma-decisiones-y-repite-operaciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](05-guarda-una-coleccion-con-vector.md)
 
 Tu registro de lectura calcula minutos y acumula páginas. Separar ambas tareas deja claro cuál devuelve un dato y cuál cambia el original.
 
