@@ -1,6 +1,6 @@
 # 06 · Guarda varios datos con arreglos y cadenas
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-el-programa-en-funciones.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-el-programa-en-funciones.md) · [Siguiente →](07-lee-y-valida-texto-con-fgets.md)
 
 Hay tres estantes con cantidades anotadas y quieres imprimir un total con su nombre de zona.
 
