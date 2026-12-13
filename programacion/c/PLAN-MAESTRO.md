@@ -14,8 +14,8 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 04 | [Repite tareas con bucles y revisa sus límites](capitulos/04-repite-tareas-y-revisa-sus-limites.md) | Publicado |
 | 05 | [Divide el programa en funciones](capitulos/05-divide-el-programa-en-funciones.md) | Publicado |
 | 06 | [Guarda varios datos con arreglos y cadenas](capitulos/06-guarda-datos-con-arreglos-y-cadenas.md) | Publicado |
-| 07 | Lee y valida texto sin superar el tamaño del búfer | Pendiente |
-| 08 | Entiende direcciones, punteros y duración de los datos | Pendiente |
+| 07 | [Lee y valida texto sin superar el tamaño del búfer](capitulos/07-lee-y-valida-texto-con-fgets.md) | Publicado |
+| 08 | [Entiende direcciones, punteros y duración de los datos](capitulos/08-entiende-direcciones-punteros-y-duracion.md) | Publicado |
 | 09 | Agrupa datos con estructuras y separa archivos | Pendiente |
 | 10 | Maneja memoria dinámica sin perderla | Pendiente |
 | 11 | Lee y escribe archivos, y comprueba errores | Pendiente |
