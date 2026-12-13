@@ -1,6 +1,6 @@
 # 06 · Busca un elemento y explica qué pasa si no aparece
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-un-problema-en-funciones.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-un-problema-en-funciones.md) · [Siguiente →](07-ordena-una-lista-pequena-paso-a-paso.md)
 
 Tienes una lista de casilleros asignados y quieres saber dónde está el 23.
 
