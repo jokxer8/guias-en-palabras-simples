@@ -7,5 +7,7 @@
 4. [Recorre una lista y encuentra su mayor valor](04-encuentra-el-mayor-valor-de-una-lista.md)
 5. [Divide un problema en funciones](05-divide-un-problema-en-funciones.md)
 6. [Busca un elemento y explica qué pasa si no aparece](06-busca-un-elemento-y-explica-si-no-aparece.md)
+7. [Ordena una lista pequeña paso a paso](07-ordena-una-lista-pequena-paso-a-paso.md)
+8. [Prueba la búsqueda binaria con datos ordenados](08-prueba-la-busqueda-binaria-con-datos-ordenados.md)
 
 Lo próximo es **Ordena una lista pequeña paso a paso**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
