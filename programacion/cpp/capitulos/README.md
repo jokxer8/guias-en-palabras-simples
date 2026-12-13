@@ -7,5 +7,7 @@
 4. [Divide tareas en funciones y usa referencias](04-divide-tareas-en-funciones-y-usa-referencias.md)
 5. [Guarda una colección con std::vector](05-guarda-una-coleccion-con-vector.md)
 6. [Busca y ordena con la biblioteca estándar](06-busca-y-ordena-con-la-biblioteca-estandar.md)
+7. [Modela una ficha con struct y class](07-modela-una-ficha-con-struct-y-class.md)
+8. [Cuida la duración de tus objetos con RAII](08-cuida-la-duracion-de-tus-objetos-con-raii.md)
 
 Lo próximo es **Modela una ficha con struct y class**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
