@@ -1,6 +1,6 @@
 # 06 · Trabaja con listas y diccionarios
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-una-tarea-en-metodos.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-una-tarea-en-metodos.md) · [Siguiente →](07-representa-tareas-con-clases.md)
 
 Necesitas mostrar tareas en el orden en que llegaron y consultar una duración estimada por nombre.
 
