@@ -1,6 +1,6 @@
 # 06 · Busca y ordena con la biblioteca estándar
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-guarda-una-coleccion-con-vector.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-guarda-una-coleccion-con-vector.md) · [Siguiente →](07-modela-una-ficha-con-struct-y-class.md)
 
 Organizas un catálogo pequeño y quieres saber si ya hay una entrada llamada Luna antes de ordenar los títulos.
 
