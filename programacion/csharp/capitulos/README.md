@@ -7,5 +7,7 @@
 4. [Recorre datos con bucles](04-recorre-datos-con-bucles.md)
 5. [Divide una tarea en métodos](05-divide-una-tarea-en-metodos.md)
 6. [Trabaja con listas y diccionarios](06-trabaja-con-listas-y-diccionarios.md)
+7. [Representa tareas con clases](07-representa-tareas-con-clases.md)
+8. [Filtra y ordena datos con LINQ](08-filtra-y-ordena-datos-con-linq.md)
 
 Lo próximo es **Representa tareas con clases**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).

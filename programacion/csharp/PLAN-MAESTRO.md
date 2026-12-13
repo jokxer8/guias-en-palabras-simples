@@ -14,8 +14,8 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 04 | [Recorre datos con bucles](capitulos/04-recorre-datos-con-bucles.md) | Publicado |
 | 05 | [Divide una tarea en métodos](capitulos/05-divide-una-tarea-en-metodos.md) | Publicado |
 | 06 | [Trabaja con listas y diccionarios](capitulos/06-trabaja-con-listas-y-diccionarios.md) | Publicado |
-| 07 | Representa tareas con clases | Pendiente |
-| 08 | Filtra y ordena datos con LINQ | Pendiente |
+| 07 | [Representa tareas con clases](capitulos/07-representa-tareas-con-clases.md) | Publicado |
+| 08 | [Filtra y ordena datos con LINQ](capitulos/08-filtra-y-ordena-datos-con-linq.md) | Publicado |
 | 09 | Guarda y recupera datos en JSON | Pendiente |
 | 10 | Escribe pruebas para las reglas del programa | Pendiente |
 | 11 | Prácticas fáciles: calcula, valida y muestra resultados | Pendiente |
