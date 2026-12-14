@@ -1,6 +1,6 @@
 # 08 · Prueba la búsqueda binaria con datos ordenados
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-ordena-una-lista-pequena-paso-a-paso.md) · Siguiente: capítulo 09 (pendiente en el Plan Maestro)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-ordena-una-lista-pequena-paso-a-paso.md) · [Siguiente →](09-cuenta-operaciones.md)
 
 Si una lista ya está ordenada, no necesitas leer todos sus números para encontrar uno.
 
