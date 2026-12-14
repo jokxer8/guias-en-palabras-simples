@@ -1,6 +1,6 @@
 # 09 · Agrupa datos con estructuras y separa archivos
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-entiende-direcciones-punteros-y-duracion.md) · Siguiente: capítulo 10 (pendiente en el Plan Maestro)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-entiende-direcciones-punteros-y-duracion.md) · [Siguiente →](10-maneja-memoria-dinamica.md)
 
 ## ¿Por qué?
 

@@ -17,7 +17,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 07 | [Lee y valida texto sin superar el tamaño del búfer](capitulos/07-lee-y-valida-texto-con-fgets.md) | Publicado |
 | 08 | [Entiende direcciones, punteros y duración de los datos](capitulos/08-entiende-direcciones-punteros-y-duracion.md) | Publicado |
 | 09 | [Agrupa datos con estructuras y separa archivos](capitulos/09-agrupa-datos-y-separa-archivos.md) | Publicado |
-| 10 | Maneja memoria dinámica sin perderla | Pendiente |
+| 10 | [Maneja memoria dinámica sin perderla](capitulos/10-maneja-memoria-dinamica.md) | Publicado |
 | 11 | Lee y escribe archivos, y comprueba errores | Pendiente |
 | 12 | Prácticas fáciles: calcula, decide y repite | Pendiente |
 | 13 | Prácticas intermedias: valida y organiza registros | Pendiente |

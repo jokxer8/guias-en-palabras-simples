@@ -4,7 +4,7 @@
 
 Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 
-**Estado:** 9 capítulos publicados de 14 previstos.
+**Estado:** 10 capítulos publicados de 14 previstos.
 
 **Qué necesitas:** Un editor de texto y GCC. Los comandos se muestran en Bash (Linux o WSL). Si no tienes un entorno, consulta primero la guía de Linux.
 
@@ -19,6 +19,7 @@ Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 7. [Lee y valida texto sin superar el tamaño del búfer](capitulos/07-lee-y-valida-texto-con-fgets.md)
 8. [Entiende direcciones, punteros y duración de los datos](capitulos/08-entiende-direcciones-punteros-y-duracion.md)
 9. [Agrupa datos con estructuras y separa archivos](capitulos/09-agrupa-datos-y-separa-archivos.md)
+10. [Maneja memoria dinámica sin perderla](capitulos/10-maneja-memoria-dinamica.md)
 
 **Meta del recorrido:** Construir una herramienta de inventario por consola que valide registros y pueda guardar y volver a leer un archivo de prueba.
 
