@@ -17,7 +17,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 07 | [Modela una ficha con struct y class](capitulos/07-modela-una-ficha-con-struct-y-class.md) | Publicado |
 | 08 | [Cuida la duración de tus objetos con RAII](capitulos/08-cuida-la-duracion-de-tus-objetos-con-raii.md) | Publicado |
 | 09 | [Separa el programa en archivos y comprueba que compila](capitulos/09-separa-el-programa-en-archivos.md) | Publicado |
-| 10 | Lee archivos y trata los errores | Pendiente |
+| 10 | [Lee archivos y trata los errores](capitulos/10-lee-archivos-y-trata-errores.md) | Publicado |
 | 11 | Prácticas fáciles: explica y modifica un programa | Pendiente |
 | 12 | Prácticas intermedias: resuelve búsquedas y cambios de datos | Pendiente |
 | 13 | Prácticas difíciles: construye un catálogo de lecturas | Pendiente |

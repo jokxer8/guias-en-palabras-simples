@@ -10,5 +10,6 @@
 7. [Modela una ficha con struct y class](07-modela-una-ficha-con-struct-y-class.md)
 8. [Cuida la duración de tus objetos con RAII](08-cuida-la-duracion-de-tus-objetos-con-raii.md)
 9. [Separa el programa en archivos y comprueba que compila](09-separa-el-programa-en-archivos.md)
+10. [Lee archivos y trata los errores](10-lee-archivos-y-trata-errores.md)
 
 Lo próximo es **Modela una ficha con struct y class**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).

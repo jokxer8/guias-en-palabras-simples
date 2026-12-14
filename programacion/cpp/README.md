@@ -4,7 +4,7 @@
 
 Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje.
 
-**Estado:** 9 capítulos publicados de 13 previstos.
+**Estado:** 10 capítulos publicados de 13 previstos.
 
 **Qué necesitas:** Un editor de texto y G++. Los comandos se muestran en Bash (Linux o WSL). No necesitas haber estudiado C.
 
@@ -19,6 +19,7 @@ Escribe programas en C++ moderno y organiza datos con las herramientas del propi
 7. [Modela una ficha con struct y class](capitulos/07-modela-una-ficha-con-struct-y-class.md)
 8. [Cuida la duración de tus objetos con RAII](capitulos/08-cuida-la-duracion-de-tus-objetos-con-raii.md)
 9. [Separa el programa en archivos y comprueba que compila](capitulos/09-separa-el-programa-en-archivos.md)
+10. [Lee archivos y trata los errores](capitulos/10-lee-archivos-y-trata-errores.md)
 
 **Meta del recorrido:** Construir un catálogo de lecturas que permita agregar entradas, buscarlas, ordenarlas y comprobar que funcionan los casos normales y vacíos.
 
