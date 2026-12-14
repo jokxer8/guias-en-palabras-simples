@@ -1,6 +1,6 @@
 # 09 · Cuenta operaciones y compara tiempos de crecimiento
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-prueba-la-busqueda-binaria-con-datos-ordenados.md) · Siguiente: capítulo 10 (pendiente en el Plan Maestro)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-prueba-la-busqueda-binaria-con-datos-ordenados.md) · [Siguiente →](10-elige-una-estrategia.md)
 
 ## ¿Por qué?
 
