@@ -9,5 +9,7 @@
 6. [Busca un elemento y explica qué pasa si no aparece](06-busca-un-elemento-y-explica-si-no-aparece.md)
 7. [Ordena una lista pequeña paso a paso](07-ordena-una-lista-pequena-paso-a-paso.md)
 8. [Prueba la búsqueda binaria con datos ordenados](08-prueba-la-busqueda-binaria-con-datos-ordenados.md)
+9. [Cuenta operaciones y compara tiempos de crecimiento](09-cuenta-operaciones.md)
+10. [Elige una estrategia y justifica sus límites](10-elige-una-estrategia.md)
 
 Lo próximo es **Ordena una lista pequeña paso a paso**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).

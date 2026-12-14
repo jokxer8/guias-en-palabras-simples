@@ -1,6 +1,6 @@
 # 08 · Filtra y ordena datos con LINQ
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-representa-tareas-con-clases.md) · Siguiente: capítulo 09 (pendiente en el Plan Maestro)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-representa-tareas-con-clases.md) · [Siguiente →](09-guarda-y-recupera-json.md)
 
 Tu lista de tareas creció. Quieres ver solo las pendientes y que la más urgente aparezca primero.
 

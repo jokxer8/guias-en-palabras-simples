@@ -16,8 +16,8 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 06 | [Busca un elemento y explica qué pasa si no aparece](capitulos/06-busca-un-elemento-y-explica-si-no-aparece.md) | Publicado |
 | 07 | [Ordena una lista pequeña paso a paso](capitulos/07-ordena-una-lista-pequena-paso-a-paso.md) | Publicado |
 | 08 | [Prueba la búsqueda binaria con datos ordenados](capitulos/08-prueba-la-busqueda-binaria-con-datos-ordenados.md) | Publicado |
-| 09 | Cuenta operaciones y compara tiempos de crecimiento | Pendiente |
-| 10 | Elige una estrategia y justifica sus límites | Pendiente |
+| 09 | [Cuenta operaciones y compara tiempos de crecimiento](capitulos/09-cuenta-operaciones.md) | Publicado |
+| 10 | [Elige una estrategia y justifica sus límites](capitulos/10-elige-una-estrategia.md) | Publicado |
 | 11 | Prácticas fáciles: comprueba pasos y resultados | Pendiente |
 | 12 | Prácticas intermedias: combina búsqueda, orden y pruebas | Pendiente |
 | 13 | Prácticas difíciles: diseña y defiende una solución completa | Pendiente |

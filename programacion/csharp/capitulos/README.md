@@ -9,5 +9,7 @@
 6. [Trabaja con listas y diccionarios](06-trabaja-con-listas-y-diccionarios.md)
 7. [Representa tareas con clases](07-representa-tareas-con-clases.md)
 8. [Filtra y ordena datos con LINQ](08-filtra-y-ordena-datos-con-linq.md)
+9. [Guarda y recupera datos en JSON](09-guarda-y-recupera-json.md)
+10. [Escribe pruebas para las reglas del programa](10-prueba-reglas-del-programa.md)
 
 Lo próximo es **Representa tareas con clases**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).

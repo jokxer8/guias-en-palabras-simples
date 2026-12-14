@@ -1,6 +1,6 @@
 # 08 · Entiende direcciones, punteros y duración de los datos
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-lee-y-valida-texto-con-fgets.md) · Siguiente: capítulo 09 (pendiente en el Plan Maestro)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-lee-y-valida-texto-con-fgets.md) · [Siguiente →](09-agrupa-datos-y-separa-archivos.md)
 
 Una función debe aumentar las unidades anotadas en el inventario. Queremos que el dato original cambie, no solo una copia.
 
