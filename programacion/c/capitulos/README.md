@@ -9,5 +9,6 @@
 6. [Guarda varios datos con arreglos y cadenas](06-guarda-datos-con-arreglos-y-cadenas.md)
 7. [Lee y valida texto sin superar el tamaño del búfer](07-lee-y-valida-texto-con-fgets.md)
 8. [Entiende direcciones, punteros y duración de los datos](08-entiende-direcciones-punteros-y-duracion.md)
+9. [Agrupa datos con estructuras y separa archivos](09-agrupa-datos-y-separa-archivos.md)
 
 Lo próximo es **Lee y valida texto sin superar el tamaño del búfer**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
