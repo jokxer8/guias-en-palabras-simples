@@ -4,7 +4,7 @@
 
 Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 
-**Estado:** 8 capítulos publicados de 13 previstos.
+**Estado:** 9 capítulos publicados de 13 previstos.
 
 **Qué necesitas:** Un editor y el SDK de .NET instalado; el paquete para ejecutar aplicaciones por sí solo no permite crear el proyecto. Puedes usar PowerShell o Bash.
 
@@ -18,6 +18,7 @@ Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 6. [Trabaja con listas y diccionarios](capitulos/06-trabaja-con-listas-y-diccionarios.md)
 7. [Representa tareas con clases](capitulos/07-representa-tareas-con-clases.md)
 8. [Filtra y ordena datos con LINQ](capitulos/08-filtra-y-ordena-datos-con-linq.md)
+9. [Guarda y recupera datos en JSON](capitulos/09-guarda-y-recupera-json.md)
 
 **Meta del recorrido:** Construir un gestor de tareas de consola que valide entradas, guarde datos y tenga pruebas para reglas importantes.
 
