@@ -16,7 +16,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 06 | [Busca y ordena con la biblioteca estándar](capitulos/06-busca-y-ordena-con-la-biblioteca-estandar.md) | Publicado |
 | 07 | [Modela una ficha con struct y class](capitulos/07-modela-una-ficha-con-struct-y-class.md) | Publicado |
 | 08 | [Cuida la duración de tus objetos con RAII](capitulos/08-cuida-la-duracion-de-tus-objetos-con-raii.md) | Publicado |
-| 09 | Separa el programa en archivos y comprueba que compila | Pendiente |
+| 09 | [Separa el programa en archivos y comprueba que compila](capitulos/09-separa-el-programa-en-archivos.md) | Publicado |
 | 10 | Lee archivos y trata los errores | Pendiente |
 | 11 | Prácticas fáciles: explica y modifica un programa | Pendiente |
 | 12 | Prácticas intermedias: resuelve búsquedas y cambios de datos | Pendiente |

@@ -1,6 +1,6 @@
 # 08 · Cuida la duración de tus objetos con RAII
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-modela-una-ficha-con-struct-y-class.md) · Siguiente: capítulo 09 (pendiente en el Plan Maestro)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-modela-una-ficha-con-struct-y-class.md) · [Siguiente →](09-separa-el-programa-en-archivos.md)
 
 Vas a guardar una nota de práctica. Quieres que el archivo se cierre incluso si decides salir antes de la función.
 
