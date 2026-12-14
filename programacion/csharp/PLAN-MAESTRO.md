@@ -17,7 +17,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 07 | [Representa tareas con clases](capitulos/07-representa-tareas-con-clases.md) | Publicado |
 | 08 | [Filtra y ordena datos con LINQ](capitulos/08-filtra-y-ordena-datos-con-linq.md) | Publicado |
 | 09 | [Guarda y recupera datos en JSON](capitulos/09-guarda-y-recupera-json.md) | Publicado |
-| 10 | Escribe pruebas para las reglas del programa | Pendiente |
+| 10 | [Escribe pruebas para las reglas del programa](capitulos/10-prueba-reglas-del-programa.md) | Publicado |
 | 11 | Prácticas fáciles: calcula, valida y muestra resultados | Pendiente |
 | 12 | Prácticas intermedias: combina listas, clases y archivos | Pendiente |
 | 13 | Prácticas difíciles: construye y prueba un gestor de tareas | Pendiente |

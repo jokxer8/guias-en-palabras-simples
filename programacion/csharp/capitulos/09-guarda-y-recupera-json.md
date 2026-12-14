@@ -1,6 +1,6 @@
 # 09 · Guarda y recupera datos en JSON
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-filtra-y-ordena-datos-con-linq.md) · Siguiente: capítulo 10 (pendiente en el Plan Maestro)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-filtra-y-ordena-datos-con-linq.md) · [Siguiente →](10-prueba-reglas-del-programa.md)
 
 ## ¿Por qué?
 
