@@ -18,7 +18,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 08 | [Entiende direcciones, punteros y duración de los datos](capitulos/08-entiende-direcciones-punteros-y-duracion.md) | Publicado |
 | 09 | [Agrupa datos con estructuras y separa archivos](capitulos/09-agrupa-datos-y-separa-archivos.md) | Publicado |
 | 10 | [Maneja memoria dinámica sin perderla](capitulos/10-maneja-memoria-dinamica.md) | Publicado |
-| 11 | Lee y escribe archivos, y comprueba errores | Pendiente |
+| 11 | [Lee y escribe archivos, y comprueba errores](capitulos/11-lee-y-escribe-archivos-y-comprueba-errores.md) | Publicado |
 | 12 | Prácticas fáciles: calcula, decide y repite | Pendiente |
 | 13 | Prácticas intermedias: valida y organiza registros | Pendiente |
 | 14 | Prácticas difíciles: construye y comprueba un inventario | Pendiente |

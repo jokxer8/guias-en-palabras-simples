@@ -1,6 +1,6 @@
 # 10 · Maneja memoria dinámica sin perderla
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-agrupa-datos-y-separa-archivos.md) · Siguiente: consulta el capítulo 11 en el Plan Maestro
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-agrupa-datos-y-separa-archivos.md) · [Siguiente →](11-lee-y-escribe-archivos-y-comprueba-errores.md)
 
 ## ¿Por qué?
 
