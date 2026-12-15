@@ -1,6 +1,6 @@
 # 11 · Lee y escribe archivos, y comprueba errores
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-maneja-memoria-dinamica.md) · Siguiente: capítulo 12 en el [Plan Maestro](../PLAN-MAESTRO.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-maneja-memoria-dinamica.md) · [Siguiente →](12-practicas-faciles-calcula-decide-y-repite.md)
 
 ![Abre la entrada → copia por bloques → comprueba el cierre](../assets/11-recorrido.svg)
 
