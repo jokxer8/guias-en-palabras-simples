@@ -1,6 +1,6 @@
 # 11 · Prácticas fáciles: explica y modifica un programa
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-lee-archivos-y-trata-errores.md) · Siguiente: capítulo 12 en el [Plan Maestro](../PLAN-MAESTRO.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-lee-archivos-y-trata-errores.md) · [Siguiente →](12-practicas-intermedias-resuelve-busquedas-y-cambios-de-datos.md)
 
 ![Modelo → vector → consulta → salida](../assets/11-recorrido.svg)
 

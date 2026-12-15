@@ -12,5 +12,6 @@
 9. [Separa el programa en archivos y comprueba que compila](09-separa-el-programa-en-archivos.md)
 10. [Lee archivos y trata los errores](10-lee-archivos-y-trata-errores.md)
 11. [Prácticas fáciles: explica y modifica un programa](11-practicas-faciles-explica-y-modifica-un-programa.md)
+12. [Prácticas intermedias: resuelve búsquedas y cambios de datos](12-practicas-intermedias-resuelve-busquedas-y-cambios-de-datos.md)
 
-Próximo: **12 · Prácticas intermedias: resuelve búsquedas y cambios de datos**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).
+Próximo: **13 · Prácticas difíciles: construye un catálogo de lecturas**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).
