@@ -1,6 +1,6 @@
 # 10 · Lee archivos y trata los errores
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-separa-el-programa-en-archivos.md) · Siguiente: consulta el capítulo 11 en el Plan Maestro
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-separa-el-programa-en-archivos.md) · [Siguiente →](11-practicas-faciles-explica-y-modifica-un-programa.md)
 
 ## ¿Por qué?
 
