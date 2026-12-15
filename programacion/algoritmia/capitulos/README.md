@@ -12,5 +12,6 @@
 9. [Cuenta operaciones y compara tiempos de crecimiento](09-cuenta-operaciones.md)
 10. [Elige una estrategia y justifica sus límites](10-elige-una-estrategia.md)
 11. [Prácticas fáciles: comprueba pasos y resultados](11-practicas-faciles-comprueba-pasos-y-resultados.md)
+12. [Prácticas intermedias: combina búsqueda, orden y pruebas](12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md)
 
-Próximo: **12 · Prácticas intermedias: combina búsqueda, orden y pruebas**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).
+Próximo: **13 · Prácticas difíciles: diseña y defiende una solución completa**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).

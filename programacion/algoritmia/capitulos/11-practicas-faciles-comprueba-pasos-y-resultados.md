@@ -1,6 +1,6 @@
 # 11 · Prácticas fáciles: comprueba pasos y resultados
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-elige-una-estrategia.md) · Siguiente: capítulo 12 en el [Plan Maestro](../PLAN-MAESTRO.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-elige-una-estrategia.md) · [Siguiente →](12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md)
 
 ![Lee los datos → predice el resultado → recorre los pasos](../assets/11-recorrido.svg)
 
