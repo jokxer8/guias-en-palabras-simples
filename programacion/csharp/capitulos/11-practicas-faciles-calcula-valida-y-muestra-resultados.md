@@ -1,6 +1,6 @@
 # 11 · Prácticas fáciles: calcula, valida y muestra resultados
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-prueba-reglas-del-programa.md) · Siguiente: capítulo 12 en el [Plan Maestro](../PLAN-MAESTRO.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-prueba-reglas-del-programa.md) · [Siguiente →](12-practicas-intermedias-combina-listas-clases-y-archivos.md)
 
 ![Texto → conversión → regla → prueba](../assets/11-recorrido.svg)
 

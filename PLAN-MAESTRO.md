@@ -8,10 +8,10 @@ La colección está pensada para quien empieza de cero, incluso si nunca escribi
 
 | Serie | Publicados | Pendientes | Primer ejercicio | Recorrido y comprobaciones |
 |---|---:|---:|---|---|
-| Algoritmia desde cero | 10 | 3 | [Convierte una pregunta en pasos](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md) | [Plan Maestro](programacion/algoritmia/PLAN-MAESTRO.md) |
-| C desde cero | 10 | 4 | [Compila y ejecuta tu primer programa en C](programacion/c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/c/PLAN-MAESTRO.md) |
-| C++ desde cero | 10 | 3 | [Compila y ejecuta tu primer programa en C++](programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/cpp/PLAN-MAESTRO.md) |
-| C# desde cero | 10 | 3 | [Crea y ejecuta tu primera aplicación en C#](programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | [Plan Maestro](programacion/csharp/PLAN-MAESTRO.md) |
+| Algoritmia desde cero | 12 | 1 | [Convierte una pregunta en pasos](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md) | [Plan Maestro](programacion/algoritmia/PLAN-MAESTRO.md) |
+| C desde cero | 12 | 2 | [Compila y ejecuta tu primer programa en C](programacion/c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/c/PLAN-MAESTRO.md) |
+| C++ desde cero | 12 | 1 | [Compila y ejecuta tu primer programa en C++](programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/cpp/PLAN-MAESTRO.md) |
+| C# desde cero | 12 | 1 | [Crea y ejecuta tu primera aplicación en C#](programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | [Plan Maestro](programacion/csharp/PLAN-MAESTRO.md) |
 | Git desde cero | 13 | 0 | [Guarda tu primer cambio](control-de-versiones/git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](control-de-versiones/git/PLAN-MAESTRO.md) |
 | GitHub desde cero | 29 | 0 | [Crea tu repositorio con un README](control-de-versiones/github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](control-de-versiones/github/PLAN-MAESTRO.md) |
 | Linux de 0 a profesional | 21 | 0 | [Distingue núcleo, distribución y escritorio](sistemas-operativos/linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](sistemas-operativos/linux/PLAN-MAESTRO.md) |
@@ -34,10 +34,10 @@ flowchart LR
 
 | Serie | Estado o siguiente capítulo | Referencia o capítulo posterior |
 |---|---|---|
-| [Algoritmia desde cero](programacion/algoritmia/PLAN-MAESTRO.md) | [10 · Elige una estrategia y justifica sus límites](programacion/algoritmia/capitulos/10-elige-una-estrategia.md) publicado | 11 · Prácticas fáciles: comprueba pasos y resultados (pendiente) |
-| [C desde cero](programacion/c/PLAN-MAESTRO.md) | [10 · Maneja memoria dinámica sin perderla](programacion/c/capitulos/10-maneja-memoria-dinamica.md) publicado | 11 · Lee y escribe archivos, y comprueba errores (pendiente) |
-| [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | [10 · Lee archivos y trata los errores](programacion/cpp/capitulos/10-lee-archivos-y-trata-errores.md) publicado | 11 · Prácticas fáciles: explica y modifica un programa (pendiente) |
-| [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | [10 · Escribe pruebas para las reglas del programa](programacion/csharp/capitulos/10-prueba-reglas-del-programa.md) publicado | 11 · Prácticas fáciles: calcula, valida y muestra resultados (pendiente) |
+| [Algoritmia desde cero](programacion/algoritmia/PLAN-MAESTRO.md) | [12 · Prácticas intermedias: combina búsqueda, orden y pruebas](programacion/algoritmia/capitulos/12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md) publicado | 13 · Prácticas difíciles: diseña y defiende una solución completa (pendiente) |
+| [C desde cero](programacion/c/PLAN-MAESTRO.md) | [12 · Prácticas fáciles: calcula, decide y repite](programacion/c/capitulos/12-practicas-faciles-calcula-decide-y-repite.md) publicado | 13 · Prácticas intermedias: valida y organiza registros (pendiente) |
+| [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | [12 · Prácticas intermedias: resuelve búsquedas y cambios de datos](programacion/cpp/capitulos/12-practicas-intermedias-resuelve-busquedas-y-cambios-de-datos.md) publicado | 13 · Prácticas difíciles: construye un catálogo de lecturas (pendiente) |
+| [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | [12 · Prácticas intermedias: combina listas, clases y archivos](programacion/csharp/capitulos/12-practicas-intermedias-combina-listas-clases-y-archivos.md) publicado | 13 · Prácticas difíciles: construye y prueba un gestor de tareas (pendiente) |
 | [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md) |
 | [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md) |
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) |

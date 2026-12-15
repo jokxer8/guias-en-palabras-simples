@@ -19,7 +19,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 09 | [Guarda y recupera datos en JSON](capitulos/09-guarda-y-recupera-json.md) | Publicado |
 | 10 | [Escribe pruebas para las reglas del programa](capitulos/10-prueba-reglas-del-programa.md) | Publicado |
 | 11 | [Prácticas fáciles: calcula, valida y muestra resultados](capitulos/11-practicas-faciles-calcula-valida-y-muestra-resultados.md) | Publicado |
-| 12 | Prácticas intermedias: combina listas, clases y archivos | Pendiente |
+| 12 | [Prácticas intermedias: combina listas, clases y archivos](capitulos/12-practicas-intermedias-combina-listas-clases-y-archivos.md) | Publicado |
 | 13 | Prácticas difíciles: construye y prueba un gestor de tareas | Pendiente |
 
 Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.

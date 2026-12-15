@@ -12,5 +12,6 @@
 9. [Guarda y recupera datos en JSON](09-guarda-y-recupera-json.md)
 10. [Escribe pruebas para las reglas del programa](10-prueba-reglas-del-programa.md)
 11. [Prácticas fáciles: calcula, valida y muestra resultados](11-practicas-faciles-calcula-valida-y-muestra-resultados.md)
+12. [Prácticas intermedias: combina listas, clases y archivos](12-practicas-intermedias-combina-listas-clases-y-archivos.md)
 
-Próximo: **12 · Prácticas intermedias: combina listas, clases y archivos**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).
+Próximo: **13 · Prácticas difíciles: construye y prueba un gestor de tareas**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).
