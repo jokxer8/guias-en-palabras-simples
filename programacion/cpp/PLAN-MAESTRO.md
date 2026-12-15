@@ -18,8 +18,8 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 08 | [Cuida la duración de tus objetos con RAII](capitulos/08-cuida-la-duracion-de-tus-objetos-con-raii.md) | Publicado |
 | 09 | [Separa el programa en archivos y comprueba que compila](capitulos/09-separa-el-programa-en-archivos.md) | Publicado |
 | 10 | [Lee archivos y trata los errores](capitulos/10-lee-archivos-y-trata-errores.md) | Publicado |
-| 11 | Prácticas fáciles: explica y modifica un programa | Pendiente |
-| 12 | Prácticas intermedias: resuelve búsquedas y cambios de datos | Pendiente |
+| 11 | [Prácticas fáciles: explica y modifica un programa](capitulos/11-practicas-faciles-explica-y-modifica-un-programa.md) | Publicado |
+| 12 | [Prácticas intermedias: resuelve búsquedas y cambios de datos](capitulos/12-practicas-intermedias-resuelve-busquedas-y-cambios-de-datos.md) | Publicado |
 | 13 | Prácticas difíciles: construye un catálogo de lecturas | Pendiente |
 
 Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.

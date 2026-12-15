@@ -11,5 +11,7 @@
 8. [Entiende direcciones, punteros y duración de los datos](08-entiende-direcciones-punteros-y-duracion.md)
 9. [Agrupa datos con estructuras y separa archivos](09-agrupa-datos-y-separa-archivos.md)
 10. [Maneja memoria dinámica sin perderla](10-maneja-memoria-dinamica.md)
+11. [Lee y escribe archivos, y comprueba errores](11-lee-y-escribe-archivos-y-comprueba-errores.md)
+12. [Prácticas fáciles: calcula, decide y repite](12-practicas-faciles-calcula-decide-y-repite.md)
 
-Lo próximo es **Lee y valida texto sin superar el tamaño del búfer**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
+Próximo: **13 · Prácticas intermedias: valida y organiza registros**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).

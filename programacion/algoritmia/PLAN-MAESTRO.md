@@ -18,8 +18,8 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 08 | [Prueba la búsqueda binaria con datos ordenados](capitulos/08-prueba-la-busqueda-binaria-con-datos-ordenados.md) | Publicado |
 | 09 | [Cuenta operaciones y compara tiempos de crecimiento](capitulos/09-cuenta-operaciones.md) | Publicado |
 | 10 | [Elige una estrategia y justifica sus límites](capitulos/10-elige-una-estrategia.md) | Publicado |
-| 11 | Prácticas fáciles: comprueba pasos y resultados | Pendiente |
-| 12 | Prácticas intermedias: combina búsqueda, orden y pruebas | Pendiente |
+| 11 | [Prácticas fáciles: comprueba pasos y resultados](capitulos/11-practicas-faciles-comprueba-pasos-y-resultados.md) | Publicado |
+| 12 | [Prácticas intermedias: combina búsqueda, orden y pruebas](capitulos/12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md) | Publicado |
 | 13 | Prácticas difíciles: diseña y defiende una solución completa | Pendiente |
 
 Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.

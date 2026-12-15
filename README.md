@@ -4,7 +4,7 @@
 
 Guías gratuitas en español para aprender tecnología desde cero. Aquí aprendes con ejemplos, haces una práctica y compruebas si funcionó.
 
-**142 capítulos en nueve guías.** Hay cuatro guías completas (Git, GitHub, Linux y Bash), cuatro en desarrollo (Algoritmia, C, C++ y C#), y un recorrido aparte de PlayStation Vita.
+**150 capítulos en nueve guías.** Hay cuatro guías completas (Git, GitHub, Linux y Bash), cuatro en desarrollo (Algoritmia, C, C++ y C#), y un recorrido aparte de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
