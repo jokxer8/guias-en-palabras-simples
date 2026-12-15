@@ -11,5 +11,6 @@
 8. [Prueba la búsqueda binaria con datos ordenados](08-prueba-la-busqueda-binaria-con-datos-ordenados.md)
 9. [Cuenta operaciones y compara tiempos de crecimiento](09-cuenta-operaciones.md)
 10. [Elige una estrategia y justifica sus límites](10-elige-una-estrategia.md)
+11. [Prácticas fáciles: comprueba pasos y resultados](11-practicas-faciles-comprueba-pasos-y-resultados.md)
 
-Lo próximo es **Ordena una lista pequeña paso a paso**. Consulta el [recorrido completo](../PLAN-MAESTRO.md).
+Próximo: **12 · Prácticas intermedias: combina búsqueda, orden y pruebas**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).

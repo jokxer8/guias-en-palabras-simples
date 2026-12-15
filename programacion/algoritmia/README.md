@@ -4,7 +4,7 @@
 
 Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 
-**Estado:** 10 capítulos publicados de 13 previstos.
+**Estado:** 11 capítulos publicados de 13 previstos.
 
 **Qué necesitas:** Papel y lápiz o un editor de texto. No hace falta instalar nada ni saber un lenguaje.
 
@@ -20,6 +20,7 @@ Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir
 8. [Prueba la búsqueda binaria con datos ordenados](capitulos/08-prueba-la-busqueda-binaria-con-datos-ordenados.md)
 9. [Cuenta operaciones y compara tiempos de crecimiento](capitulos/09-cuenta-operaciones.md)
 10. [Elige una estrategia y justifica sus límites](capitulos/10-elige-una-estrategia.md)
+11. [Prácticas fáciles: comprueba pasos y resultados](capitulos/11-practicas-faciles-comprueba-pasos-y-resultados.md)
 
 **Meta del recorrido:** Diseñar y comparar dos maneras de encontrar un dato en una lista, con pruebas que expliquen cuándo conviene cada una.
 

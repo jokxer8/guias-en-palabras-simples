@@ -1,6 +1,6 @@
 # 10 · Elige una estrategia y justifica sus límites
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-cuenta-operaciones.md) · Siguiente: consulta el capítulo 11 en el Plan Maestro
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-cuenta-operaciones.md) · [Siguiente →](11-practicas-faciles-comprueba-pasos-y-resultados.md)
 
 ## ¿Por qué?
 
