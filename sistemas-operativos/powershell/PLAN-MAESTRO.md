@@ -1,0 +1,26 @@
+# Plan Maestro · PowerShell desde cero
+
+[Portada](README.md) · [Capítulos](capitulos/README.md)
+
+El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) orienta la ruta. Los números entre paréntesis corresponden al libro. Los ejercicios, textos y diagramas son propios.
+
+| N.º | Capítulo y referencia | Estado |
+|---|---|---|
+| 01 | [Reconoce la consola y sus objetos](capitulos/01-reconoce-la-consola-y-sus-objetos.md) (1 y 35–39) | Publicado |
+| 02 | Guarda datos en variables tipadas (2,18–20) | Pendiente |
+| 03 | operadores, colecciones y condiciones (3–8) | Pendiente |
+| 04 | cadenas, tablas hash y objetos (9–11,16–17) | Pendiente |
+| 05 | canalización y archivos tabulares (25,28–29,32–34) | Pendiente |
+| 06 | funciones, módulos, perfiles y parámetros (12–15,21,27,40–44,53) | Pendiente |
+| 07 | errores, flujos y pruebas (22,47,56,66) | Pendiente |
+| 08 | archivos y solicitudes a servicios de prueba (30–31,46,54; local y solo datos ficticios) | Pendiente |
+| 09 | tareas, trabajos y administración (24,26,45,48,55,57,59,61–65; por plataforma) | Pendiente |
+| 10 | cambios seguros y credenciales (38,58,67–69; sin secretos reales) | Pendiente |
+| 11 | apéndice de compatibilidad y panorama (23,49–52,60,70–72; sin publicar correo, exponer puertos o contratar servicios) | Pendiente |
+| 12 | Práctica fácil: inventario | Pendiente |
+| 13 | Práctica intermedia: informe de duplicados sin borrado | Pendiente |
+| 14 | Práctica avanzada: comando de revisión con WhatIf, Pester y salida auditable | Pendiente |
+
+**Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
+
+**Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
