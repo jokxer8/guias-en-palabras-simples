@@ -4,7 +4,7 @@
 
 Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 
-**Estado:** 12 capítulos publicados de 13 previstos.
+**Estado:** ruta completa, 13 capítulos y tres niveles de práctica.
 
 **Qué necesitas:** Un editor y el SDK de .NET instalado; el paquete para ejecutar aplicaciones por sí solo no permite crear el proyecto. Puedes usar PowerShell o Bash.
 
@@ -22,6 +22,7 @@ Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 10. [Escribe pruebas para las reglas del programa](capitulos/10-prueba-reglas-del-programa.md)
 11. [Prácticas fáciles: calcula, valida y muestra resultados](capitulos/11-practicas-faciles-calcula-valida-y-muestra-resultados.md)
 12. [Prácticas intermedias: combina listas, clases y archivos](capitulos/12-practicas-intermedias-combina-listas-clases-y-archivos.md)
+13. [Prácticas difíciles: construye y prueba un gestor de tareas](capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md)
 
 **Meta del recorrido:** Construir un gestor de tareas de consola que valide entradas, guarde datos y tenga pruebas para reglas importantes.
 

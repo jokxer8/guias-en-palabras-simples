@@ -28,3 +28,5 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 [Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md) · [Índice](README.md)
 
 [Microsoft: LINQ en C#](https://learn.microsoft.com/es-es/dotnet/csharp/fundamentals/statements/linq) · [JSON en .NET](https://learn.microsoft.com/es-es/dotnet/standard/serialization/system-text-json/how-to)
+
+[Siguiente: Prácticas difíciles: construye y prueba un gestor de tareas](13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md)

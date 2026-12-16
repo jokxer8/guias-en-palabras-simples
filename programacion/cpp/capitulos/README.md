@@ -13,5 +13,6 @@
 10. [Lee archivos y trata los errores](10-lee-archivos-y-trata-errores.md)
 11. [Prácticas fáciles: explica y modifica un programa](11-practicas-faciles-explica-y-modifica-un-programa.md)
 12. [Prácticas intermedias: resuelve búsquedas y cambios de datos](12-practicas-intermedias-resuelve-busquedas-y-cambios-de-datos.md)
+13. [Prácticas difíciles: construye un catálogo de lecturas](13-practicas-dificiles-construye-un-catalogo-de-lecturas.md)
 
-Próximo: **13 · Prácticas difíciles: construye un catálogo de lecturas**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).
+**Cierre:** la ruta termina con la práctica avanzada.

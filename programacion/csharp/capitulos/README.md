@@ -13,5 +13,6 @@
 10. [Escribe pruebas para las reglas del programa](10-prueba-reglas-del-programa.md)
 11. [Prácticas fáciles: calcula, valida y muestra resultados](11-practicas-faciles-calcula-valida-y-muestra-resultados.md)
 12. [Prácticas intermedias: combina listas, clases y archivos](12-practicas-intermedias-combina-listas-clases-y-archivos.md)
+13. [Prácticas difíciles: construye y prueba un gestor de tareas](13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md)
 
-Próximo: **13 · Prácticas difíciles: construye y prueba un gestor de tareas**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).
+**Cierre:** la ruta termina con la práctica avanzada.

@@ -28,3 +28,5 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 [Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md) · [Índice](README.md)
 
 [Python: búsqueda por bisección](https://docs.python.org/es/3/library/bisect.html)
+
+[Siguiente: Prácticas difíciles: diseña y defiende una solución completa](13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md)

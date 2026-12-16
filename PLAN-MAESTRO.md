@@ -8,10 +8,10 @@ La colección está pensada para quien empieza de cero, incluso si nunca escribi
 
 | Serie | Publicados | Pendientes | Primer ejercicio | Recorrido y comprobaciones |
 |---|---:|---:|---|---|
-| Algoritmia desde cero | 12 | 1 | [Convierte una pregunta en pasos](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md) | [Plan Maestro](programacion/algoritmia/PLAN-MAESTRO.md) |
-| C desde cero | 12 | 2 | [Compila y ejecuta tu primer programa en C](programacion/c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/c/PLAN-MAESTRO.md) |
-| C++ desde cero | 12 | 1 | [Compila y ejecuta tu primer programa en C++](programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/cpp/PLAN-MAESTRO.md) |
-| C# desde cero | 12 | 1 | [Crea y ejecuta tu primera aplicación en C#](programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | [Plan Maestro](programacion/csharp/PLAN-MAESTRO.md) |
+| Algoritmia desde cero | 13 | 0 | [Convierte una pregunta en pasos](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md) | [Plan Maestro](programacion/algoritmia/PLAN-MAESTRO.md) |
+| C desde cero | 14 | 0 | [Compila y ejecuta tu primer programa en C](programacion/c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/c/PLAN-MAESTRO.md) |
+| C++ desde cero | 13 | 0 | [Compila y ejecuta tu primer programa en C++](programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/cpp/PLAN-MAESTRO.md) |
+| C# desde cero | 13 | 0 | [Crea y ejecuta tu primera aplicación en C#](programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | [Plan Maestro](programacion/csharp/PLAN-MAESTRO.md) |
 | Git desde cero | 13 | 0 | [Guarda tu primer cambio](control-de-versiones/git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](control-de-versiones/git/PLAN-MAESTRO.md) |
 | GitHub desde cero | 29 | 0 | [Crea tu repositorio con un README](control-de-versiones/github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](control-de-versiones/github/PLAN-MAESTRO.md) |
 | Linux de 0 a profesional | 21 | 0 | [Distingue núcleo, distribución y escritorio](sistemas-operativos/linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](sistemas-operativos/linux/PLAN-MAESTRO.md) |
@@ -114,3 +114,5 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 **13 de diciembre (Santo Domingo):** 134 capítulos en nueve guías. Se publicaron los capítulos 07 y 08 de Algoritmia, C, C++ y C#. Se verificaron trazas de Algoritmia con Python, ejemplos de C con GCC, C++ con G++ y C# con .NET 10. El capítulo 09 de cada guía sigue pendiente.
 
 **14 de diciembre (Santo Domingo):** 142 capítulos en nueve guías. Algoritmia, C, C++ y C# incorporan los capítulos 09 y 10. Se verificaron 22 escenarios con Python, GCC en C17, G++ en C++17 y .NET 10. Se revisaron los ocho diagramas. El capítulo 11 de cada guía sigue pendiente.
+
+**16 de diciembre (Santo Domingo):** cierre de las cuatro rutas de Programación con cinco capítulos. Total: 53 de Programación y 155 en nueve guías. Se ejecutaron los ejemplos de Algoritmia, C y C++; C# 13 quedó revisado documentalmente y pendiente de ejecución en .NET.

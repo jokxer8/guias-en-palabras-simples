@@ -4,7 +4,7 @@
 
 Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 
-**Estado:** 12 capítulos publicados de 13 previstos.
+**Estado:** ruta completa, 13 capítulos y tres niveles de práctica.
 
 **Qué necesitas:** Papel y lápiz o un editor de texto. No hace falta instalar nada ni saber un lenguaje.
 
@@ -22,6 +22,7 @@ Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir
 10. [Elige una estrategia y justifica sus límites](capitulos/10-elige-una-estrategia.md)
 11. [Prácticas fáciles: comprueba pasos y resultados](capitulos/11-practicas-faciles-comprueba-pasos-y-resultados.md)
 12. [Prácticas intermedias: combina búsqueda, orden y pruebas](capitulos/12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md)
+13. [Prácticas difíciles: diseña y defiende una solución completa](capitulos/13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md)
 
 **Meta del recorrido:** Diseñar y comparar dos maneras de encontrar un dato en una lista, con pruebas que expliquen cuándo conviene cada una.
 

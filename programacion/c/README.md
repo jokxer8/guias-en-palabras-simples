@@ -4,7 +4,7 @@
 
 Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 
-**Estado:** 12 capítulos publicados de 14 previstos.
+**Estado:** ruta completa, 14 capítulos y tres niveles de práctica.
 
 **Qué necesitas:** Un editor de texto y GCC. Los comandos se muestran en Bash (Linux o WSL). Si no tienes un entorno, consulta primero la guía de Linux.
 
@@ -22,6 +22,8 @@ Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 10. [Maneja memoria dinámica sin perderla](capitulos/10-maneja-memoria-dinamica.md)
 11. [Lee y escribe archivos, y comprueba errores](capitulos/11-lee-y-escribe-archivos-y-comprueba-errores.md)
 12. [Prácticas fáciles: calcula, decide y repite](capitulos/12-practicas-faciles-calcula-decide-y-repite.md)
+13. [Prácticas intermedias: valida y organiza registros](capitulos/13-practicas-intermedias-valida-y-organiza-registros.md)
+14. [Prácticas difíciles: construye y comprueba un inventario](capitulos/14-practicas-dificiles-construye-y-comprueba-un-inventario.md)
 
 **Meta del recorrido:** Construir una herramienta de inventario por consola que valide registros y pueda guardar y volver a leer un archivo de prueba.
 

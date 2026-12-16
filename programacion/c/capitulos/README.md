@@ -13,5 +13,7 @@
 10. [Maneja memoria dinámica sin perderla](10-maneja-memoria-dinamica.md)
 11. [Lee y escribe archivos, y comprueba errores](11-lee-y-escribe-archivos-y-comprueba-errores.md)
 12. [Prácticas fáciles: calcula, decide y repite](12-practicas-faciles-calcula-decide-y-repite.md)
+13. [Prácticas intermedias: valida y organiza registros](13-practicas-intermedias-valida-y-organiza-registros.md)
+14. [Prácticas difíciles: construye y comprueba un inventario](14-practicas-dificiles-construye-y-comprueba-un-inventario.md)
 
-Próximo: **13 · Prácticas intermedias: valida y organiza registros**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).
+**Cierre:** la ruta termina con la práctica avanzada.
