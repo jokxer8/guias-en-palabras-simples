@@ -18,11 +18,19 @@ El cliente psql y una base de práctica a la que ya tengas acceso. El primer cap
 
 ## Tu ruta de aprendizaje
 
-1. **Ubica tu sesión.**
-2. **Consulta estaciones.**
-3. **Verifica la recuperación.**
+![Comprueba base y rol → Resume por estación → Restaura y compara el catálogo](assets/mapa-del-recorrido.svg)
+
+1. Comprueba base y rol.
+2. Resume por estación.
+3. Restaura y compara el catálogo.
 
 **Meta del recorrido:** Preparar un catálogo de estaciones, generar un informe reproducible y recuperar una copia aislada.
+
+## Una prueba para aterrizarlo
+
+Puedes tener una tabla `estaciones` en dos bases. Antes de contar bicicletas, confirma la base activa y el rol de la sesión. Si el contexto no coincide, detente aunque el nombre de la tabla sea correcto.
+
+**Evidencia que puedes guardar al terminar:** Un reporte de estaciones que se puede reconstruir, con controles de rol y una comparación después de recuperar una copia.
 
 ## Qué comprobarás en el primer capítulo
 

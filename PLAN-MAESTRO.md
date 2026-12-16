@@ -102,7 +102,7 @@ Enunciados, pistas y soluciones se publican juntos, pero en archivos separados. 
 
 ## Estándar de portada e índice por guía
 
-Cada portada abre con título y banner, accesos a categoría, catálogo, índice y Plan Maestro, y estado con el número de capítulos publicados. A continuación presenta requisitos, enlace al primer capítulo, recorrido breve y meta comprobable. Las rutas en desarrollo señalan cuál es el próximo capítulo y qué está previsto; las completas enlazan a la práctica final. Los recursos específicos de cada tema permanecen debajo de esta estructura común.
+Cada portada abre con título y banner, accesos a categoría, catálogo, índice y Plan Maestro, y estado con el número de capítulos publicados. A continuación presenta requisitos, enlace al primer capítulo, recorrido breve y meta comprobable. Las rutas en desarrollo señalan cuál es el próximo capítulo y qué está previsto; las completas enlazan a la práctica final. Los recursos específicos de cada tema permanecen debajo de esta estructura común. Cada portada incluye un mapa de tres pasos, una prueba propia y la evidencia que el lector puede conservar. Las categorías describen qué problema resuelve cada guía y llevan un mapa que complementa los enlaces; el catálogo general ofrece entradas directas por tarea. Mantén los datos del mapa general acordes con el número real de capítulos por categoría.
 
 El README de `capitulos/` conserva el orden de los capítulos y abre con enlaces a la portada, al Plan Maestro y al catálogo. El estado del índice y el de la portada se actualizan juntos. Antes de publicar, comprueba los enlaces relativos y que el banner represente esa guía.
 

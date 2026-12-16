@@ -18,11 +18,19 @@ Un editor y el SDK de .NET. Puedes usar PowerShell o Bash.
 
 ## Tu ruta de aprendizaje
 
-1. **Consola y decisiones.**
-2. **Listas y JSON.**
-3. **Verifica por ID.**
+![Valida una entrada de consola → Guarda una lista en JSON → Prueba un cambio y su relectura](assets/mapa-del-recorrido.svg)
+
+1. Valida una entrada de consola.
+2. Guarda una lista en JSON.
+3. Prueba un cambio y su relectura.
 
 **Meta del recorrido:** Cargar y actualizar tareas por ID sin tratar un JSON inválido como una lista nueva.
+
+## Una prueba para aterrizarlo
+
+Dos tareas se llaman «Revisar»; tienen IDs 7 y 8. Completa la 8 y comprueba que la 7 sigue pendiente. Un archivo con `[]` es una lista vacía; uno sin contenido no es JSON válido.
+
+**Evidencia que puedes guardar al terminar:** Un archivo de tareas que puede volver a leerse y una prueba por cada caso: ID correcto, ID ausente y JSON inválido.
 
 Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 

@@ -18,11 +18,19 @@ Un editor y G++ en Linux o WSL. No necesitas haber estudiado C.
 
 ## Tu ruta de aprendizaje
 
-1. **Compila y organiza.**
-2. **Colecciones y archivos.**
-3. **Verifica el catálogo.**
+![Representa títulos y números → Busca y actualiza por ID → Lee la copia recién guardada](assets/mapa-del-recorrido.svg)
+
+1. Representa títulos y números.
+2. Busca y actualiza por ID.
+3. Lee la copia recién guardada.
 
 **Meta del recorrido:** Cargar un catálogo, cambiar la entrada correcta por ID y verificar una copia.
+
+## Una prueba para aterrizarlo
+
+Hay dos libros llamados «Río», con IDs 7 y 8. Cambia solo el 8 a «Río revisado». Si también cambió el 7, tu búsqueda está usando el título en vez del ID.
+
+**Evidencia que puedes guardar al terminar:** Un catálogo de laboratorio y una comprobación de que sobreviven los títulos repetidos y se rechazan los IDs duplicados.
 
 Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje.
 

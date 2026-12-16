@@ -18,11 +18,19 @@ Un cliente mysql y acceso autorizado a un servidor de práctica. Usa solo regist
 
 ## Tu ruta de aprendizaje
 
-1. **Identifica tu sesión.**
-2. **Modela pedidos.**
-3. **Comprueba una copia.**
+![Comprueba versión y base → Modela precios y pedidos → Verifica una restauración](assets/mapa-del-recorrido.svg)
+
+1. Comprueba versión y base.
+2. Modela precios y pedidos.
+3. Verifica una restauración.
 
 **Meta del recorrido:** Organizar pedidos con tipos adecuados, revisar permisos y comprobar una restauración de prueba.
+
+## Una prueba para aterrizarlo
+
+Una cafetería de práctica tiene precios de 78,50 y 62,25. Al elegir el tipo de dato, la prueba no es solo que se guarden: el total exacto debe ser 140,75. El tipo de dato se desarrolla en el capítulo 02.
+
+**Evidencia que puedes guardar al terminar:** Un catálogo que conserva bien sus importes, consultas por pedidos y una restauración en una base desechable.
 
 ## Qué comprobarás en el primer capítulo
 

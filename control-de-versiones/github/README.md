@@ -18,11 +18,19 @@ Navegador, cuenta de GitHub y un repositorio privado propio. Empieza con archivo
 
 ## Tu ruta de aprendizaje
 
-1. **Repositorio y revisión.**
-2. **Tableros y entregas.**
-3. **Verifica tu entrega.**
+![Crea repositorio y tarea → Propón un cambio revisable → Compara la versión y su evidencia](assets/mapa-del-recorrido.svg)
+
+1. Crea repositorio y tarea.
+2. Propón un cambio revisable.
+3. Compara la versión y su evidencia.
 
 **Meta del recorrido:** Entregar y corregir una versión, y encontrar en GitHub la evidencia de lo que cambió.
+
+## Una prueba para aterrizarlo
+
+Para corregir un título, abre una tarea que diga qué falla, prepara el cambio en una rama y enlaza la propuesta a esa tarea. El revisor debe poder señalar exactamente dónde quedó la corrección.
+
+**Evidencia que puedes guardar al terminar:** Una entrega que conecta tarea, propuesta y versión. Si falla una comprobación, puedes distinguir fallo, ejecución pendiente y ausencia de ejecución.
 
 Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revisó y cuándo se entregó, esta ruta te enseña a verlo en GitHub desde el navegador. Practicarás con un ejemplo: una lista de tareas a la que le vas agregando mejoras.
 

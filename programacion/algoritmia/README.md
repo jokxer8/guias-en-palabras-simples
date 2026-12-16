@@ -18,11 +18,19 @@ Papel y lápiz o un editor. No necesitas instalar un lenguaje.
 
 ## Tu ruta de aprendizaje
 
-1. **Datos y decisiones.**
-2. **Búsqueda y orden.**
-3. **Defiende tu solución.**
+![Separa la entrada de la respuesta → Calcula sobre una lista corta → Explica por qué tu método sirve](assets/mapa-del-recorrido.svg)
+
+1. Separa la entrada de la respuesta.
+2. Calcula sobre una lista corta.
+3. Explica por qué tu método sirve.
 
 **Meta del recorrido:** Comprobar si una lista de instrucciones resuelve el problema antes de programar.
+
+## Una prueba para aterrizarlo
+
+Con 11 cuadernos y paquetes de 4, escribe primero la entrada y luego las dos preguntas: cuántos paquetes salen y cuántos cuadernos sobran. Deben salir 2 paquetes y sobrar 3.
+
+**Evidencia que puedes guardar al terminar:** Una traza con entradas, pasos y salida; luego dos estrategias de búsqueda comparadas con el mismo conjunto de datos.
 
 Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 
