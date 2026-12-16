@@ -1,0 +1,27 @@
+# Plan Maestro · SQL desde cero
+
+[Portada](README.md) · [Capítulos](capitulos/README.md)
+
+El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la ruta. Los números entre paréntesis corresponden al libro. Los ejercicios, textos y diagramas son propios.
+
+| N.º | Capítulo y referencia | Estado |
+|---|---|---|
+| 01 | [Elige columnas de una tabla](capitulos/01-elige-columnas-de-una-tabla.md) (1, 5 y 6) | Publicado |
+| 02 | Nombra columnas y entiende los tipos y NULL (2–4) | Pendiente |
+| 03 | ordenar y filtrar (8–13) | Pendiente |
+| 04 | grupos, agregados y HAVING (7,13,39–43) | Pendiente |
+| 05 | combinar conjuntos (15,24) | Pendiente |
+| 06 | claves y relaciones, JOIN (18,36,50,57) | Pendiente |
+| 07 | existencia y subconsultas (17,52) | Pendiente |
+| 08 | crear y poblar tablas de laboratorio (20–21,25–26,49) | Pendiente |
+| 09 | editar y eliminar dentro de una transacción desechable (19,29–33,56) | Pendiente |
+| 10 | CTE, ventanas y duplicados (38,40,44–46) | Pendiente |
+| 11 | vistas, índices y lectura de planes (16,37,47–48) | Pendiente |
+| 12 | portabilidad, permisos mínimos y parámetros defensivos (14,22–23,27–28,34–35,51,53–55,58–62) | Pendiente |
+| 13 | Práctica fácil: consulta/listado fácil | Pendiente |
+| 14 | Práctica intermedia: informes multi-tabla | Pendiente |
+| 15 | Práctica avanzada: auditoría reproducible de préstamos | Pendiente |
+
+**Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
+
+**Capítulo 01:** Ejecutado en SQLite 3.55.0: se comprobaron las filas y ambos órdenes.
