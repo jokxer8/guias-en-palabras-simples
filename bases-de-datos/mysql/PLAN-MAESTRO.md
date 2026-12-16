@@ -1,0 +1,27 @@
+# Plan Maestro · MySQL desde cero
+
+[Portada](README.md) · [Capítulos](capitulos/README.md)
+
+El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta la ruta. Los números entre paréntesis corresponden al libro. Los ejercicios, textos y diagramas son propios.
+
+| N.º | Capítulo y referencia | Estado |
+|---|---|---|
+| 01 | [Identifica tu servidor y la base seleccionada](capitulos/01-identifica-tu-servidor-y-tu-base.md) (1, 54 y 61) | Publicado |
+| 02 | Elige tipos para precios, texto y datos ausentes (2,5,42,59) | Pendiente |
+| 03 | SELECT, acentos, nombres y paginación (3–4,6,9,13,70) | Pendiente |
+| 04 | esquema y cambios de tabla (7,25–27,40) | Pendiente |
+| 05 | altas, cambios y borrados en laboratorio (8,10–12,45) | Pendiente |
+| 06 | pedidos, agrupaciones y uniones (14–18,53,60) | Pendiente |
+| 07 | texto, fecha, zona y datos faltantes (19–23,57) | Pendiente |
+| 08 | vistas, claves, índices y búsqueda (24,31–32) | Pendiente |
+| 09 | rutinas, JSON y sentencias parametrizadas (30,33–35,37,39) | Pendiente |
+| 10 | administración local y diagnóstico (28–29,36,38,41,43–44,46,55–56,68–69) | Pendiente |
+| 11 | copia, restauración e importación (47–52,58; alta disponibilidad solo panorama) | Pendiente |
+| 12 | privilegios mínimos, usuarios y TLS en laboratorio (62–67; recuperación administrativa solo conceptual, sin bypass) | Pendiente |
+| 13 | Práctica fácil: catálogo | Pendiente |
+| 14 | Práctica intermedia: validación de pedidos por zona/fecha | Pendiente |
+| 15 | Práctica avanzada: restauración verificada con InnoDB | Pendiente |
+
+**Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
+
+**Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.

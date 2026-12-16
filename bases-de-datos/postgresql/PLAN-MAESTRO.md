@@ -1,0 +1,27 @@
+# Plan Maestro · PostgreSQL desde cero
+
+[Portada](README.md) · [Capítulos](capitulos/README.md)
+
+El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) orienta la ruta. Los números entre paréntesis corresponden al libro. Los ejercicios, textos y diagramas son propios.
+
+| N.º | Capítulo y referencia | Estado |
+|---|---|---|
+| 01 | [Ubícate en una sesión de psql](capitulos/01-ubicate-en-una-sesion-de-psql.md) (1) | Publicado |
+| 02 | Elige tipos exactos y booleanos (2) | Pendiente |
+| 03 | tiempo, zonas e intervalos (3) | Pendiente |
+| 04 | tabla, consultas, cadena y valores ausentes (4–7) | Pendiente |
+| 05 | altas y cambios verificables (8–9) | Pendiente |
+| 06 | JSONB y agregación (10–11) | Pendiente |
+| 07 | CTE, ventanas y recursión (12–14) | Pendiente |
+| 08 | funciones, disparadores y diseño (15–16,18–19,22) | Pendiente |
+| 09 | CSV y acceso desde una app (17,25–26) | Pendiente |
+| 10 | roles y privacidad (20–21; criptografía solo conceptos) | Pendiente |
+| 11 | respaldos y restauración aislada (23–24) | Pendiente |
+| 12 | disponibilidad y acceso federado como panorama (27–29) | Pendiente |
+| 13 | Práctica fácil: estación simple | Pendiente |
+| 14 | Práctica intermedia: demanda por horario y mantenimiento | Pendiente |
+| 15 | Práctica avanzada: recuperar el catálogo y verificarlo | Pendiente |
+
+**Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
+
+**Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.

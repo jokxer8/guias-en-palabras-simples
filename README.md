@@ -4,7 +4,7 @@
 
 Guías gratuitas en español para aprender tecnología desde cero. Aquí aprendes con ejemplos, haces una práctica y compruebas si funcionó.
 
-**155 capítulos en nueve guías.** Ocho rutas completas y un recorrido aparte de PlayStation Vita.
+**161 capítulos en 15 guías.** Ocho rutas completas, seis nuevas en desarrollo y el recorrido independiente de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -32,6 +32,16 @@ Aprende a resolver problemas y a escribir tus primeros programas. Las cuatro rut
 
 - **[Linux](sistemas-operativos/linux/README.md)** · Completa, 21 capítulos. Aprende a usar el sistema, revisar servicios y recuperar una copia.
 - **[Bash](sistemas-operativos/bash/README.md)** · Completa, 13 capítulos. Da instrucciones a la terminal y automatiza tareas.
+
+- **[PowerShell](sistemas-operativos/powershell/README.md)** · En desarrollo, 1 capítulo. Automatiza tareas trabajando con objetos.
+
+### [Bases de datos](bases-de-datos/README.md)
+
+Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Cada ruta empieza con un capítulo propio.
+
+### [Documentación técnica](documentacion-tecnica/README.md)
+
+- **[LaTeX](documentacion-tecnica/latex/README.md)** · En desarrollo, 1 capítulo. Prepara tu primer PDF desde un archivo de texto.
 
 ### [Videojuegos y consolas](videojuegos-y-consolas/README.md)
 

@@ -1,0 +1,27 @@
+# Plan Maestro · LaTeX desde cero
+
+[Portada](README.md) · [Capítulos](capitulos/README.md)
+
+El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta la ruta. Los números entre paréntesis corresponden al libro. Los ejercicios, textos y diagramas son propios.
+
+| N.º | Capítulo y referencia | Estado |
+|---|---|---|
+| 01 | [Compila tu primer PDF](capitulos/01-compila-tu-primer-pdf.md) (1) | Publicado |
+| 02 | Prepara la portada de tu primer informe (2) | Pendiente |
+| 03 | encabezado y pie (3) | Pendiente |
+| 04 | secciones y tipografía (4) | Pendiente |
+| 05 | tablas (5) | Pendiente |
+| 06 | fórmulas (6) | Pendiente |
+| 07 | bibliografía y citas (7–8) | Pendiente |
+| 08 | clases, contadores y macros (9–10,13) | Pendiente |
+| 09 | gráfica (11) | Pendiente |
+| 10 | presentaciones y póster (12,16) | Pendiente |
+| 11 | compilación y documentación de paquetes (14–15) | Pendiente |
+| 12 | notación musical como extensión opcional (17) | Pendiente |
+| 13 | Práctica fácil: ficha breve | Pendiente |
+| 14 | Práctica intermedia: informe con tabla, fórmula y citas | Pendiente |
+| 15 | Práctica avanzada: entrega reproducible más presentación. No publicar archivos fuente de los libros ni usar servicios de pago | Pendiente |
+
+**Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
+
+**Capítulo 01:** Revisión documental; el entorno de prueba no tiene los formatos de LaTeX necesarios para compilar.

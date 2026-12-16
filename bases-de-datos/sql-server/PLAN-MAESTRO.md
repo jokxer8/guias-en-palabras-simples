@@ -1,0 +1,27 @@
+# Plan Maestro · SQL Server desde cero
+
+[Portada](README.md) · [Capítulos](capitulos/README.md)
+
+El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBook/) orienta la ruta. Los números entre paréntesis corresponden al libro. Los ejercicios, textos y diagramas son propios.
+
+| N.º | Capítulo y referencia | Estado |
+|---|---|---|
+| 01 | [Distingue la instancia y la base de datos](capitulos/01-distingue-instancia-y-base.md) (1 y 39) | Publicado |
+| 02 | Trabaja con tipos, conversiones y texto Unicode (2–3,7,97) | Pendiente |
+| 03 | consultas, alias, orden y paginación (5–6,23–24,38,40,73,79–80,87) | Pendiente |
+| 04 | variables, fechas y lógica (8–10,12–14,20–21,42) | Pendiente |
+| 05 | tablas, esquemas, claves, identidad y secuencias (15–16,35,53–58,70,78,88,111) | Pendiente |
+| 06 | combinar y resumir filas (19,22,33–34,36–37,41,43–48,52,82) | Pendiente |
+| 07 | JSON/XML (26–32) | Pendiente |
+| 08 | procedimientos y parámetros de tabla (4,17–18,50,61–62,66,93) | Pendiente |
+| 09 | índices, planes e historia de rendimiento (25 como recuadro de función de texto en 06,49,59–60,81,84–86,98) | Pendiente |
+| 10 | transacciones y bloqueos (63,72,90,105) | Pendiente |
+| 11 | copias, importación y restauración (11,51,64–65,71,75,77,89,95,99,107) | Pendiente |
+| 12 | roles, privacidad y operación (67–69,74,76,91–92,94,96,100–104,106,108,110 como panorama según edición) | Pendiente |
+| 13 | Práctica fácil: catálogo | Pendiente |
+| 14 | Práctica intermedia: reporte de movimientos | Pendiente |
+| 15 | Práctica avanzada: respaldo restaurado y control de acceso con datos ficticios | Pendiente |
+
+**Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
+
+**Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
