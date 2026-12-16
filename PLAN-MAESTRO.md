@@ -56,7 +56,7 @@ flowchart LR
 | [LaTeX desde cero](documentacion-tecnica/latex/PLAN-MAESTRO.md) | [01 · Compila tu primer PDF](documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md) publicado | 02 · Prepara la portada de tu primer informe (pendiente) |
 | [PowerShell desde cero](sistemas-operativos/powershell/PLAN-MAESTRO.md) | [01 · Reconoce la consola y sus objetos](sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md) publicado | 02 · Guarda datos en variables tipadas (pendiente) |
 
-Las rutas de Git, GitHub, Linux y Bash están publicadas hasta su práctica final. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
+Git, GitHub, Linux, Bash y las cuatro rutas de Programación están publicados hasta su práctica final. Las seis guías nuevas tienen su primer capítulo publicado. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
 
 ## Cierre práctico de cada guía
 
@@ -77,6 +77,12 @@ Cada guía termina con tres capítulos de práctica que van **después de la rut
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | 19 | 20 | 21 |
 | [Bash desde cero](sistemas-operativos/bash/PLAN-MAESTRO.md) | 11 | 12 | 13 |
 | [PlayStation Vita de cero a multiconsola](videojuegos-y-consolas/ps-vita-sd2vita/PLAN-MAESTRO.md) | 30 | 31 | 32 |
+| [SQL desde cero](bases-de-datos/sql/PLAN-MAESTRO.md) | 13 | 14 | 15 |
+| [MySQL desde cero](bases-de-datos/mysql/PLAN-MAESTRO.md) | 13 | 14 | 15 |
+| [PostgreSQL desde cero](bases-de-datos/postgresql/PLAN-MAESTRO.md) | 13 | 14 | 15 |
+| [SQL Server desde cero](bases-de-datos/sql-server/PLAN-MAESTRO.md) | 13 | 14 | 15 |
+| [LaTeX desde cero](documentacion-tecnica/latex/PLAN-MAESTRO.md) | 13 | 14 | 15 |
+| [PowerShell desde cero](sistemas-operativos/powershell/PLAN-MAESTRO.md) | 12 | 13 | 14 |
 
 Cada capítulo tendrá tres piezas con los mismos identificadores de ejercicio:
 
