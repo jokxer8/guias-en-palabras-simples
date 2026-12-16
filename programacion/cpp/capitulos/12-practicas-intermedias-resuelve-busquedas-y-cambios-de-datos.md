@@ -28,3 +28,5 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 [Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md) · [Índice](README.md)
 
 [C++ Core Guidelines: recursos y duración](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rr-raii)
+
+[Siguiente: Prácticas difíciles: construye un catálogo de lecturas](13-practicas-dificiles-construye-un-catalogo-de-lecturas.md)

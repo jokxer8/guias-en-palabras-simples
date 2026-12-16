@@ -31,3 +31,5 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 [Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md) · [Índice](README.md)
 
 [WG14: biblioteca de C, §7.21 y §7.22](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf)
+
+[Siguiente: Prácticas intermedias: valida y organiza registros](13-practicas-intermedias-valida-y-organiza-registros.md)

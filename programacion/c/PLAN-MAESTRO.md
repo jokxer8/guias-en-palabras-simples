@@ -20,7 +20,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 10 | [Maneja memoria dinámica sin perderla](capitulos/10-maneja-memoria-dinamica.md) | Publicado |
 | 11 | [Lee y escribe archivos, y comprueba errores](capitulos/11-lee-y-escribe-archivos-y-comprueba-errores.md) | Publicado |
 | 12 | [Prácticas fáciles: calcula, decide y repite](capitulos/12-practicas-faciles-calcula-decide-y-repite.md) | Publicado |
-| 13 | Prácticas intermedias: valida y organiza registros | Pendiente |
-| 14 | Prácticas difíciles: construye y comprueba un inventario | Pendiente |
+| 13 | [Prácticas intermedias: valida y organiza registros](capitulos/13-practicas-intermedias-valida-y-organiza-registros.md) | Publicado |
+| 14 | [Prácticas difíciles: construye y comprueba un inventario](capitulos/14-practicas-dificiles-construye-y-comprueba-un-inventario.md) | Publicado |
 
 Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.

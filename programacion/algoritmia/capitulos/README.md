@@ -13,5 +13,6 @@
 10. [Elige una estrategia y justifica sus límites](10-elige-una-estrategia.md)
 11. [Prácticas fáciles: comprueba pasos y resultados](11-practicas-faciles-comprueba-pasos-y-resultados.md)
 12. [Prácticas intermedias: combina búsqueda, orden y pruebas](12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md)
+13. [Prácticas difíciles: diseña y defiende una solución completa](13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md)
 
-Próximo: **13 · Prácticas difíciles: diseña y defiende una solución completa**. Consulta el [Plan Maestro](../PLAN-MAESTRO.md).
+**Cierre:** la ruta termina con la práctica avanzada.
