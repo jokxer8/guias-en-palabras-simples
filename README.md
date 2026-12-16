@@ -12,6 +12,17 @@ Guías gratuitas en español para aprender tecnología desde cero. Aquí aprende
 
 ## Elige tu guía
 
+![Mapa del catálogo: seis categorías y qué puedes aprender en cada una](assets/diagramas/mapa-biblioteca-guias.svg)
+
+| Si hoy quieres… | Prueba este primer paso |
+|---|---|
+| Convertir una idea en pasos | [Algoritmia: datos, pasos y resultado](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md). Basta papel y lápiz. |
+| Recuperar un cambio sin hacer copias a mano | [Git: guarda tu primer cambio](control-de-versiones/git/capitulos/01-primer-historial-local.md). Empieza en una carpeta de prueba. |
+| Consultar datos sin aprender cuatro motores a la vez | [SQL: elige las columnas de una tabla](bases-de-datos/sql/capitulos/01-elige-columnas-de-una-tabla.md). Primero el lenguaje, después el motor que necesites. |
+| Automatizar una revisión de archivos | [PowerShell: reconoce la consola y sus objetos](sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md), o [Bash: tu primer comando](sistemas-operativos/bash/capitulos/01-que-es-bash.md). |
+| Entregar un informe con formato consistente | [LaTeX: del archivo de texto al PDF](documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md). |
+| Revisar una consola sin tocar todavía sus datos | [PS Vita: identifica el punto de partida](videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md). |
+
 Busca por tema. Si no sabes nada de programación, [empieza con lápiz y papel](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md).
 
 ### [Programación](programacion/README.md)

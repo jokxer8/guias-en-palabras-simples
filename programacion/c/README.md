@@ -18,11 +18,19 @@ Un editor y GCC. Los ejemplos se ejecutan en Bash, Linux o WSL.
 
 ## Tu ruta de aprendizaje
 
-1. **Compila y decide.**
-2. **Memoria y archivos.**
-3. **Comprueba el inventario.**
+![Compila un cálculo pequeño → Rechaza una cantidad inválida → Reabre el inventario candidato](assets/mapa-del-recorrido.svg)
+
+1. Compila un cálculo pequeño.
+2. Rechaza una cantidad inválida.
+3. Reabre el inventario candidato.
 
 **Meta del recorrido:** Validar movimientos, generar un archivo candidato y comprobar su contenido sin tocar el original.
+
+## Una prueba para aterrizarlo
+
+Un producto tiene 7 unidades. Aplica una salida de 3 y después intenta una salida de 8. La primera deja 4; la segunda debe rechazarse sin cambiar esas 4 unidades.
+
+**Evidencia que puedes guardar al terminar:** Un registro de prueba que distinga operación válida, dato inválido y candidato guardado sin sobrescribir el original.
 
 Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 

@@ -18,11 +18,19 @@ Una sesión desechable de SQLite para el primer ejemplo. No hace falta un servid
 
 ## Tu ruta de aprendizaje
 
-1. **Elige columnas.**
-2. **Relaciona y resume.**
-3. **Audita préstamos.**
+![Elige dos columnas → Relaciona y filtra tablas → Explica un informe de préstamos](assets/mapa-del-recorrido.svg)
+
+1. Elige dos columnas.
+2. Relaciona y filtra tablas.
+3. Explica un informe de préstamos.
 
 **Meta del recorrido:** Crear un listado y explicar qué columnas, filtros, cruces y grupos cambian el resultado.
+
+## Una prueba para aterrizarlo
+
+Tres libros tienen código, título y disponibilidad. Muestra título y disponibilidad sin mostrar el código: deben salir **tres filas**, no dos. Las columnas responden «qué veo»; las filas, «cuántos registros veo».
+
+**Evidencia que puedes guardar al terminar:** Una consulta que responde una pregunta concreta y una comprobación con un registro normal, otro ausente y otro duplicado.
 
 ## Qué comprobarás en el primer capítulo
 

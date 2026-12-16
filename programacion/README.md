@@ -1,12 +1,25 @@
 # Programación
 
-![Aclara el problema → Elige un lenguaje → Revisa el resultado](../assets/diagramas/categoria-programacion.svg)
+![Separar datos y pasos → Compilar y organizar → Probar el resultado](assets/mapa-de-la-categoria.svg)
 
 [← Catálogo de guías](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
 Aprende a resolver un problema pequeño antes de escribir un programa grande. Las guías parten de cero y cada capítulo termina con una prueba corta para que puedas comprobar si entendiste lo que hiciste.
 
 **4 guías completas · 53 capítulos publicados · Cada guía tiene su propio recorrido.**
+
+## Una misma pregunta, cuatro herramientas
+
+Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C te obliga a validar números y archivos; C++ da herramientas para organizar colecciones; C# permite modelar tareas y comprobar cambios en JSON.
+
+## Elige la guía por lo que quieres hacer
+
+| Guía | Elígela si quieres… |
+|---|---|
+| [Algoritmia](algoritmia/README.md) | formular el procedimiento y anticipar el resultado. |
+| [C](c/README.md) | leer cantidades y preparar un inventario. |
+| [C++](cpp/README.md) | buscar y modificar entradas por identificador. |
+| [C#](csharp/README.md) | guardar tareas y probar sus reglas. |
 
 ## ¿Cuál se ajusta a lo que quieres hacer?
 

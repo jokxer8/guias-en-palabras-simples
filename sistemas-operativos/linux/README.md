@@ -18,11 +18,19 @@ No necesitas instalar nada para los primeros capítulos. Usa una máquina virtua
 
 ## Tu ruta de aprendizaje
 
-1. **Conoce Linux.**
-2. **Archivos y servicios.**
-3. **Recupera un servicio.**
+![Distingue sistema y escritorio → Lee permisos y registros → Restaura y verifica un servicio](assets/mapa-del-recorrido.svg)
+
+1. Distingue sistema y escritorio.
+2. Lee permisos y registros.
+3. Restaura y verifica un servicio.
 
 **Meta del recorrido:** Recuperar un servicio y comprobar en el laboratorio que volvió a responder.
+
+## Una prueba para aterrizarlo
+
+Una aplicación no abre. Antes de reinstalar, distingue si falta el proceso, si el servicio falló o si el archivo no es accesible. Guarda un dato que te permita descartar cada caso.
+
+**Evidencia que puedes guardar al terminar:** Un servicio de laboratorio recuperado, con el registro del fallo y la comprobación posterior. Las prácticas de instalación no requieren cambiar el equipo principal.
 
 ¿Tu equipo va lento? ¿Te hablaron de Ubuntu o Debian y no sabes qué cambiaría para ti? Empieza por entender qué hace Linux y comprobar qué programas y dispositivos necesitas. Los primeros capítulos no requieren instalar nada ni escribir comandos.
 

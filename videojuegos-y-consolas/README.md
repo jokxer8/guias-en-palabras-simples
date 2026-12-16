@@ -1,12 +1,22 @@
 # Videojuegos y consolas
 
-![Identifica tu consola → Respalda partidas → Revisa el resultado](../assets/diagramas/categoria-videojuegos-y-consolas.svg)
+![Identifica el modelo → Revisa qué respaldar → Comprueba la copia](assets/mapa-de-la-categoria.svg)
 
 [← Catálogo de guías](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
 Aprende a preparar una consola y organizar tus archivos sin poner en riesgo lo que quieres conservar. El primer paso es saber qué equipo tienes y dónde están guardadas tus partidas.
 
 **1 guía · 26 capítulos publicados · El recorrido de mantenimiento sigue en desarrollo.**
+
+## Una copia legible importa más que una copia grande
+
+Antes de mover una biblioteca de PS Vita, separa las partidas de los archivos recuperables. Una biblioteca que aparece completa no demuestra que puedas retomar donde estabas jugando.
+
+## Elige la guía por lo que quieres hacer
+
+| Guía | Elígela si quieres… |
+|---|---|
+| [PlayStation Vita](ps-vita-sd2vita/README.md) | identificar la consola y decidir qué verificar primero. |
 
 ## Empieza por PlayStation Vita
 

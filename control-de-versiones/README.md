@@ -1,12 +1,23 @@
 # Control de versiones
 
-![Guarda un cambio → Revisa qué cambió → Compártelo en línea](../assets/diagramas/categoria-control-de-versiones.svg)
+![Guarda una versión → Compara el cambio → Entrega con evidencia](assets/mapa-de-la-categoria.svg)
 
 [← Catálogo de guías](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
 Empieza con un archivo de prueba. Aprende a guardar su historial, revisar qué cambió y recuperar una versión anterior. Después puedes llevar ese mismo trabajo a GitHub para compartirlo o pedir que alguien lo revise.
 
 **2 guías completas · 42 capítulos · No necesitas saber programar.**
+
+## La diferencia entre guardar y compartir
+
+Si corriges un párrafo, Git te permite ver qué línea cambió y cuándo la guardaste. GitHub añade un lugar donde otra persona puede revisar esa corrección antes de incorporarla.
+
+## Elige la guía por lo que quieres hacer
+
+| Guía | Elígela si quieres… |
+|---|---|
+| [Git](git/README.md) | comparar un archivo o recuperar una revisión local. |
+| [GitHub](github/README.md) | unir una tarea, una propuesta revisable y una versión. |
 
 ## ¿Por dónde empiezo?
 

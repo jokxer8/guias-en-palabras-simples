@@ -18,11 +18,19 @@ Git instalado y una carpeta de práctica. Los primeros pasos no necesitan cuenta
 
 ## Tu ruta de aprendizaje
 
-1. **Primer historial.**
-2. **Ramas y colaboración.**
-3. **Recupera una revisión.**
+![Guarda el primer cambio → Compara dos versiones → Recupera sin perder el historial](assets/mapa-del-recorrido.svg)
+
+1. Guarda el primer cambio.
+2. Compara dos versiones.
+3. Recupera sin perder el historial.
 
 **Meta del recorrido:** Recuperar una revisión y verificarla antes de entregarla.
+
+## Una prueba para aterrizarlo
+
+Imagina dos versiones de `tareas.txt`: la segunda añade «Revisar informe». El historial guarda cuándo entró esa línea; la comparación te dice cuál fue. No hacen falta dos carpetas con copias.
+
+**Evidencia que puedes guardar al terminar:** Un historial explicable: puedes localizar un cambio, integrarlo o revertirlo y mostrar el resultado.
 
 Aprende a guardar, comparar y recuperar cambios en tu computadora. Empieza con una lista de tareas inventada, sin depender de internet ni de una cuenta. Cuando llegues al puente con GitHub, usarás un repositorio privado de práctica, no uno del trabajo.
 

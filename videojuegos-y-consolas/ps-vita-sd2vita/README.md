@@ -18,11 +18,19 @@ Puedes leer el primer capítulo sin cambiar la consola. Antes de una práctica d
 
 ## Tu ruta de aprendizaje
 
-1. **Identifica tu consola.**
-2. **Protege el almacenamiento.**
-3. **Comprueba tus copias.**
+![Identifica el modelo y el medio → Comprueba tu respaldo → Verifica una copia aparte](assets/mapa-del-recorrido.svg)
+
+1. Identifica el modelo y el medio.
+2. Comprueba tu respaldo.
+3. Verifica una copia aparte.
 
 **Meta del recorrido:** Organizar una biblioteca y distinguir una copia existente de una recuperación comprobada.
+
+## Una prueba para aterrizarlo
+
+Antes de cambiar una tarjeta, anota dónde están las partidas y abre una copia de prueba. Copiar la biblioteca de juegos no demuestra que el progreso quedó respaldado.
+
+**Evidencia que puedes guardar al terminar:** Una ruta de lectura según el estado de la consola y una lista para distinguir copia, lectura y recuperación; sin asumir que todos los equipos tienen la misma configuración.
 
 De identificar tu consola a organizar y verificar una biblioteca de emulación. Se conservan los 11 capítulos originales de SD2Vita y se suman 15 sin mover ni repetir archivos. [Cambios y fuentes](REVISION.md).
 

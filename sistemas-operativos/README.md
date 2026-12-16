@@ -1,12 +1,24 @@
 # Sistemas operativos
 
-![Explora Linux → Prueba un comando → Automatiza con Bash](../assets/diagramas/categoria-sistemas-operativos.svg)
+![Localiza y verifica → Prueba un comando → Automatiza con criterio](assets/mapa-de-la-categoria.svg)
 
 [← Catálogo de guías](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
 Aprende a moverte en Linux, entender qué está pasando en tu equipo y automatizar tareas sencillas con Bash. Puedes hacer las prácticas en un entorno de prueba sin tocar los archivos de tu computadora principal.
 
 **2 guías completas, 1 en desarrollo · 35 capítulos · Los ejemplos van de lo básico a la práctica final.**
+
+## El mismo inventario desde tres ángulos
+
+Con Linux identificas una carpeta y sus permisos. Con Bash conviertes una comprobación en un guion. Con PowerShell eliges propiedades de los archivos, como el nombre y el tamaño, sin recortar una lista de texto.
+
+## Elige la guía por lo que quieres hacer
+
+| Guía | Elígela si quieres… |
+|---|---|
+| [Linux](linux/README.md) | usar el sistema y diagnosticar servicios en una VM. |
+| [Bash](bash/README.md) | automatizar tareas y comprobar sus códigos de salida. |
+| [PowerShell](powershell/README.md) | inventariar archivos con objetos y propiedades. |
 
 ## ¿Por dónde empiezo?
 

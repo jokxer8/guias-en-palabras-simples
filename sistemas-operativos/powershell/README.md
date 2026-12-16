@@ -18,11 +18,19 @@ PowerShell moderno y una carpeta de prueba con archivos inventados. Las diferenc
 
 ## Tu ruta de aprendizaje
 
-1. **Lee objetos.**
-2. **Ordena y filtra.**
-3. **Automatiza con pruebas.**
+![Selecciona propiedades de archivos → Filtra y exporta un informe → Prueba antes de aplicar cambios](assets/mapa-del-recorrido.svg)
+
+1. Selecciona propiedades de archivos.
+2. Filtra y exporta un informe.
+3. Prueba antes de aplicar cambios.
 
 **Meta del recorrido:** Construir un informe por propiedades y verificar una automatización antes de aplicar cambios.
+
+## Una prueba para aterrizarlo
+
+Revisa dos archivos de prueba: uno vacío y otro con datos. El vacío debe mostrar `Length = 0`. Quitar la columna `Length` de la salida no cambia el archivo: solo cambia qué propiedad ves.
+
+**Evidencia que puedes guardar al terminar:** Un inventario que usa objetos con nombre y tamaño, y una automatización con salida comprobable antes de modificar nada.
 
 ## Qué comprobarás en el primer capítulo
 

@@ -18,11 +18,19 @@ Una instancia de laboratorio accesible desde SSMS u otro cliente compatible. No 
 
 ## Tu ruta de aprendizaje
 
-1. **Identifica la instancia.**
-2. **Consulta movimientos.**
-3. **Recupera y verifica.**
+![Distingue cliente e instancia → Consulta el stock del taller → Comprueba el respaldo y el acceso](assets/mapa-del-recorrido.svg)
+
+1. Distingue cliente e instancia.
+2. Consulta el stock del taller.
+3. Comprueba el respaldo y el acceso.
 
 **Meta del recorrido:** Consultar movimientos, preparar un informe y verificar el acceso y la restauración en un taller ficticio.
+
+## Una prueba para aterrizarlo
+
+Abre dos ventanas de consulta en la misma instancia de prueba. La versión del motor debe coincidir; la base activa puede variar. Esa diferencia explica por qué el mismo nombre de tabla puede referirse a datos distintos.
+
+**Evidencia que puedes guardar al terminar:** Un inventario de prueba con un informe de movimientos y controles independientes de restauración y permisos.
 
 ## Qué comprobarás en el primer capítulo
 

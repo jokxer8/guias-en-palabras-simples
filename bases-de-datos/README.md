@@ -1,6 +1,23 @@
 # Bases de datos
 
+![Aprende el lenguaje → Identifica el motor → Verifica el contexto](assets/mapa-de-la-categoria.svg)
+
 [← Catálogo](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
+
+**4 guías en desarrollo · 4 capítulos publicados.**
+
+## SQL no es lo mismo que un motor
+
+«Dame los títulos disponibles» es una pregunta que puedes expresar en SQL. En cambio, reconocer una sesión de MySQL, ver el rol de PostgreSQL o identificar una instancia de SQL Server depende del motor y de sus herramientas.
+
+## Elige la guía por lo que quieres hacer
+
+| Guía | Elígela si quieres… |
+|---|---|
+| [SQL](sql/README.md) | hacer una consulta sin depender del dialecto de un servidor. |
+| [MySQL](mysql/README.md) | identificar el servidor y modelar pedidos de una cafetería. |
+| [PostgreSQL](postgresql/README.md) | usar psql y documentar una base de estaciones. |
+| [SQL Server](sql-server/README.md) | reconocer la instancia y trabajar con T-SQL. |
 
 **SQL es el lenguaje. MySQL, PostgreSQL y SQL Server son motores** que lo usan con sus propias herramientas y variantes. Si nunca has hecho una consulta, empieza por SQL. Si ya sabes qué motor usarás, elige su ruta.
 

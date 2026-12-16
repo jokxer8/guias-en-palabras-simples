@@ -18,11 +18,19 @@ Un editor de texto y una distribución de LaTeX que incluya pdfLaTeX. No se nece
 
 ## Tu ruta de aprendizaje
 
-1. **Compila una ficha.**
-2. **Compón un informe.**
-3. **Entrega y reproduce.**
+![Escribe una ficha en texto → Añade tabla, fórmula y citas → Entrega un PDF reproducible](assets/mapa-del-recorrido.svg)
+
+1. Escribe una ficha en texto.
+2. Añade tabla, fórmula y citas.
+3. Entrega un PDF reproducible.
 
 **Meta del recorrido:** Preparar un informe reproducible con tablas, fórmulas y referencias, y acompañarlo de una presentación.
+
+## Una prueba para aterrizarlo
+
+Escribe una observación de lluvia en un `.tex`. Cambia solo «por la mañana» por «por la tarde» y recompila. El PDF debe cambiar esa frase sin que tengas que mover cuadros a mano.
+
+**Evidencia que puedes guardar al terminar:** Un informe con fuentes, tablas y fórmulas que otra persona pueda volver a generar a partir de sus archivos de texto.
 
 ## Qué comprobarás en el primer capítulo
 
