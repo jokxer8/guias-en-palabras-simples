@@ -1,6 +1,8 @@
-# Capítulos · PlayStation Vita
+# Capítulos · PlayStation Vita de cero a multiconsola
 
-[← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+[← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
+
+**Estado:** En desarrollo · 26 capítulos publicados.
 
 ## Parte 1 · Identifica tu punto de partida · 12
 

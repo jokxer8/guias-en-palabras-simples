@@ -100,6 +100,12 @@ Enunciados, pistas y soluciones se publican juntos, pero en archivos separados. 
 4. **Cierra con una comprobación.** Indica qué resultado esperar, qué hacer si no coincide y cómo avanzar. Separa lectura, práctica ejecutada y resultado confirmado. Nunca presentes una lectura de la guía como una prueba real.
 5. **Publica en secuencia.** Si falta un concepto indispensable, publica ese puente primero. Toma el primer capítulo pendiente de la serie. Al publicarlo, enlaza el archivo canónico y cambia el estado de esa misma fila a **Publicado**; sincroniza el índice y los totales del catálogo y del perfil. No crees otra fila para el mismo capítulo. La cadencia no sustituye la preparación.
 
+## Estándar de portada e índice por guía
+
+Cada portada abre con título y banner, accesos a categoría, catálogo, índice y Plan Maestro, y estado con el número de capítulos publicados. A continuación presenta requisitos, enlace al primer capítulo, recorrido breve y meta comprobable. Las rutas en desarrollo señalan cuál es el próximo capítulo y qué está previsto; las completas enlazan a la práctica final. Los recursos específicos de cada tema permanecen debajo de esta estructura común.
+
+El README de `capitulos/` conserva el orden de los capítulos y abre con enlaces a la portada, al Plan Maestro y al catálogo. El estado del índice y el de la portada se actualizan juntos. Antes de publicar, comprueba los enlaces relativos y que el banner represente esa guía.
+
 ## Lista de revisión antes de publicar
 
 - La persona puede entrar desde el catálogo, abrir el capítulo 01 y pasar al anterior o siguiente sin volver a buscar el índice. El capítulo numerado tiene una sola ubicación en `capitulos/`.

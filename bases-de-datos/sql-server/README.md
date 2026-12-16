@@ -1,7 +1,39 @@
 # SQL Server desde cero
 
-[← Categoría](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+![En palabras simples · SQL Server desde cero](assets/portada-en-palabras-simples.svg)
 
-Separar ventana de consulta, versión del motor y base activa. Antes de ejecutar un ejemplo de T-SQL o de comparar resultados entre dos instancias. La sintaxis de esta conexión no corresponde a MySQL ni a PostgreSQL.
+[← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** un capítulo publicado. Empieza por [Distingue la instancia y la base de datos](capitulos/01-distingue-instancia-y-base.md). Después sigue **Trabaja con tipos, conversiones y texto Unicode**. Las tres prácticas integradoras quedan al final del recorrido.
+**Estado:** En desarrollo · 1 capítulo publicado.
+
+Conoce el motor y su dialecto T-SQL.
+
+## Antes de empezar
+
+Una instancia de laboratorio accesible desde SSMS u otro cliente compatible. No practiques cambios en la base predeterminada del sistema.
+
+## Empieza aquí
+
+[Abre el primer capítulo](capitulos/01-distingue-instancia-y-base.md).
+
+## Tu ruta de aprendizaje
+
+1. **Identifica la instancia.**
+2. **Consulta movimientos.**
+3. **Recupera y verifica.**
+
+**Meta del recorrido:** Consultar movimientos, preparar un informe y verificar el acceso y la restauración en un taller ficticio.
+
+## Qué comprobarás en el primer capítulo
+
+**Resultado esperado:** La primera columna muestra la versión del motor. La segunda muestra la base activa de esa ventana. Puede ser master si esa es tu base predeterminada; no la uses para practicar cambios.
+
+**Práctica:** Ejecuta el bloque en dos ventanas del mismo servidor, cada una sobre una base de laboratorio distinta, si tienes ambas disponibles.
+
+[Pistas](practicas/01-pistas.md) · [Rectifica tu solución](practicas/01-rectifica-tu-solucion.md)
+
+## Qué viene después
+
+**02 · Trabaja con tipos, conversiones y texto Unicode** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+
+[Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://learn.microsoft.com/en-us/sql/t-sql/functions/serverproperty-transact-sql)

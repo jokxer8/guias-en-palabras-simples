@@ -1,14 +1,32 @@
 # Algoritmia desde cero
 
+![En palabras simples · Algoritmia desde cero](assets/portada-en-palabras-simples.svg)
+
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** Completa · 13 capítulos publicados.
+
+Datos, pasos y resultados.
+
+## Antes de empezar
+
+Papel y lápiz o un editor. No necesitas instalar un lenguaje.
+
+## Empieza aquí
+
+[Abre el primer capítulo](capitulos/01-datos-pasos-y-resultado.md). Si ya recorriste la guía, ve a la [práctica final](capitulos/13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md).
+
+## Tu ruta de aprendizaje
+
+1. **Datos y decisiones.**
+2. **Búsqueda y orden.**
+3. **Defiende tu solución.**
+
+**Meta del recorrido:** Comprobar si una lista de instrucciones resuelve el problema antes de programar.
 
 Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 
-**Estado:** ruta completa, 13 capítulos y tres niveles de práctica.
-
-**Qué necesitas:** Papel y lápiz o un editor de texto. No hace falta instalar nada ni saber un lenguaje.
-
-## Empieza aquí
+## Capítulos de la guía
 
 1. [Convierte una pregunta en pasos](capitulos/01-datos-pasos-y-resultado.md)
 2. [Toma una decisión y comprueba el límite](capitulos/02-toma-decisiones-y-prueba-los-limites.md)
@@ -23,7 +41,5 @@ Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir
 11. [Prácticas fáciles: comprueba pasos y resultados](capitulos/11-practicas-faciles-comprueba-pasos-y-resultados.md)
 12. [Prácticas intermedias: combina búsqueda, orden y pruebas](capitulos/12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md)
 13. [Prácticas difíciles: diseña y defiende una solución completa](capitulos/13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md)
-
-**Meta del recorrido:** Diseñar y comparar dos maneras de encontrar un dato en una lista, con pruebas que expliquen cuándo conviene cada una.
 
 Los ejemplos son propios. Para ampliar: [Algorithms Notes for Professionals (GoalKicker)](https://goalkicker.com/AlgorithmsBook/) y [Diccionario de algoritmos del NIST](https://xlinux.nist.gov/dads/HTML/algorithm.html).

@@ -1,14 +1,32 @@
 # C++ desde cero
 
+![En palabras simples · C++ desde cero](assets/portada-en-palabras-simples.svg)
+
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** Completa · 13 capítulos publicados.
+
+Un catálogo que puedes comprobar.
+
+## Antes de empezar
+
+Un editor y G++ en Linux o WSL. No necesitas haber estudiado C.
+
+## Empieza aquí
+
+[Abre el primer capítulo](capitulos/01-compila-y-ejecuta-tu-primer-programa.md). Si ya recorriste la guía, ve a la [práctica final](capitulos/13-practicas-dificiles-construye-un-catalogo-de-lecturas.md).
+
+## Tu ruta de aprendizaje
+
+1. **Compila y organiza.**
+2. **Colecciones y archivos.**
+3. **Verifica el catálogo.**
+
+**Meta del recorrido:** Cargar un catálogo, cambiar la entrada correcta por ID y verificar una copia.
 
 Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje.
 
-**Estado:** ruta completa, 13 capítulos y tres niveles de práctica.
-
-**Qué necesitas:** Un editor de texto y G++. Los comandos se muestran en Bash (Linux o WSL). No necesitas haber estudiado C.
-
-## Empieza aquí
+## Capítulos de la guía
 
 1. [Compila y ejecuta tu primer programa en C++](capitulos/01-compila-y-ejecuta-tu-primer-programa.md)
 2. [Guarda texto y números en C++](capitulos/02-guarda-texto-y-numeros.md)
@@ -23,7 +41,5 @@ Escribe programas en C++ moderno y organiza datos con las herramientas del propi
 11. [Prácticas fáciles: explica y modifica un programa](capitulos/11-practicas-faciles-explica-y-modifica-un-programa.md)
 12. [Prácticas intermedias: resuelve búsquedas y cambios de datos](capitulos/12-practicas-intermedias-resuelve-busquedas-y-cambios-de-datos.md)
 13. [Prácticas difíciles: construye un catálogo de lecturas](capitulos/13-practicas-dificiles-construye-un-catalogo-de-lecturas.md)
-
-**Meta del recorrido:** Construir un catálogo de lecturas que permita agregar entradas, buscarlas, ordenarlas y comprobar que funcionan los casos normales y vacíos.
 
 Los ejemplos son propios. Para ampliar: [C++ Notes for Professionals (GoalKicker)](https://goalkicker.com/CPlusPlusBook/) y [Manual de GCC para C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html).

@@ -1,8 +1,28 @@
 # Git desde cero
 
-[← Catálogo](../../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Capítulos](capitulos/README.md)
+![En palabras simples · Git desde cero](assets/portada-en-palabras-simples.svg)
 
-**Guía completa: 13 capítulos.** [Empieza aquí](capitulos/01-primer-historial-local.md) o, si ya recorriste la guía, salta a la [práctica final](capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md).
+[← Control de versiones](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** Completa · 13 capítulos publicados.
+
+Guarda, compara y recupera.
+
+## Antes de empezar
+
+Git instalado y una carpeta de práctica. Los primeros pasos no necesitan cuenta ni internet.
+
+## Empieza aquí
+
+[Abre el primer capítulo](capitulos/01-primer-historial-local.md). Si ya recorriste la guía, ve a la [práctica final](capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md).
+
+## Tu ruta de aprendizaje
+
+1. **Primer historial.**
+2. **Ramas y colaboración.**
+3. **Recupera una revisión.**
+
+**Meta del recorrido:** Recuperar una revisión y verificarla antes de entregarla.
 
 Aprende a guardar, comparar y recuperar cambios en tu computadora. Empieza con una lista de tareas inventada, sin depender de internet ni de una cuenta. Cuando llegues al puente con GitHub, usarás un repositorio privado de práctica, no uno del trabajo.
 
