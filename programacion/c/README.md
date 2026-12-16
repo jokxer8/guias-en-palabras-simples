@@ -1,14 +1,32 @@
 # C desde cero
 
+![En palabras simples · C desde cero](assets/portada-en-palabras-simples.svg)
+
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** Completa · 14 capítulos publicados.
+
+De un programa pequeño a un inventario.
+
+## Antes de empezar
+
+Un editor y GCC. Los ejemplos se ejecutan en Bash, Linux o WSL.
+
+## Empieza aquí
+
+[Abre el primer capítulo](capitulos/01-compila-y-ejecuta-tu-primer-programa.md). Si ya recorriste la guía, ve a la [práctica final](capitulos/14-practicas-dificiles-construye-y-comprueba-un-inventario.md).
+
+## Tu ruta de aprendizaje
+
+1. **Compila y decide.**
+2. **Memoria y archivos.**
+3. **Comprueba el inventario.**
+
+**Meta del recorrido:** Validar movimientos, generar un archivo candidato y comprobar su contenido sin tocar el original.
 
 Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 
-**Estado:** ruta completa, 14 capítulos y tres niveles de práctica.
-
-**Qué necesitas:** Un editor de texto y GCC. Los comandos se muestran en Bash (Linux o WSL). Si no tienes un entorno, consulta primero la guía de Linux.
-
-## Empieza aquí
+## Capítulos de la guía
 
 1. [Compila y ejecuta tu primer programa en C](capitulos/01-compila-y-ejecuta-tu-primer-programa.md)
 2. [Guarda números y muestra un total en C](capitulos/02-guarda-numeros-y-muestra-un-total.md)
@@ -24,7 +42,5 @@ Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 12. [Prácticas fáciles: calcula, decide y repite](capitulos/12-practicas-faciles-calcula-decide-y-repite.md)
 13. [Prácticas intermedias: valida y organiza registros](capitulos/13-practicas-intermedias-valida-y-organiza-registros.md)
 14. [Prácticas difíciles: construye y comprueba un inventario](capitulos/14-practicas-dificiles-construye-y-comprueba-un-inventario.md)
-
-**Meta del recorrido:** Construir una herramienta de inventario por consola que valide registros y pueda guardar y volver a leer un archivo de prueba.
 
 Los ejemplos son propios. Para ampliar: [C Notes for Professionals (GoalKicker)](https://goalkicker.com/CBook/) y [Manual de GCC para C](https://gcc.gnu.org/onlinedocs/gcc/C-Dialect-Options.html).

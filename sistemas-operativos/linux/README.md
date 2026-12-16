@@ -1,10 +1,28 @@
-![Linux de 0 a profesional. En palabras simples.](assets/portada.svg)
-
 # Linux de 0 a profesional
 
-[← Catálogo de guías](../../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Carpeta de capítulos](capitulos/README.md)
+![En palabras simples · Linux de 0 a profesional](assets/portada-en-palabras-simples.svg)
 
-**Guía completa: 21 capítulos.** [Empieza aquí](capitulos/01-que-es-linux.md) o, si ya recorriste la guía, salta a la [práctica final](capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md).
+[← Sistemas operativos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** Completa · 21 capítulos publicados.
+
+Del escritorio a los servicios.
+
+## Antes de empezar
+
+No necesitas instalar nada para los primeros capítulos. Usa una máquina virtual o entorno aparte para las prácticas del sistema.
+
+## Empieza aquí
+
+[Abre el primer capítulo](capitulos/01-que-es-linux.md). Si ya recorriste la guía, ve a la [práctica final](capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md).
+
+## Tu ruta de aprendizaje
+
+1. **Conoce Linux.**
+2. **Archivos y servicios.**
+3. **Recupera un servicio.**
+
+**Meta del recorrido:** Recuperar un servicio y comprobar en el laboratorio que volvió a responder.
 
 ¿Tu equipo va lento? ¿Te hablaron de Ubuntu o Debian y no sabes qué cambiaría para ti? Empieza por entender qué hace Linux y comprobar qué programas y dispositivos necesitas. Los primeros capítulos no requieren instalar nada ni escribir comandos.
 

@@ -1,14 +1,32 @@
 # C# desde cero
 
+![En palabras simples · C# desde cero](assets/portada-en-palabras-simples.svg)
+
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** Completa · 13 capítulos publicados.
+
+Un gestor de tareas con .NET.
+
+## Antes de empezar
+
+Un editor y el SDK de .NET. Puedes usar PowerShell o Bash.
+
+## Empieza aquí
+
+[Abre el primer capítulo](capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md). Si ya recorriste la guía, ve a la [práctica final](capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md).
+
+## Tu ruta de aprendizaje
+
+1. **Consola y decisiones.**
+2. **Listas y JSON.**
+3. **Verifica por ID.**
+
+**Meta del recorrido:** Cargar y actualizar tareas por ID sin tratar un JSON inválido como una lista nueva.
 
 Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 
-**Estado:** ruta completa, 13 capítulos y tres niveles de práctica.
-
-**Qué necesitas:** Un editor y el SDK de .NET instalado; el paquete para ejecutar aplicaciones por sí solo no permite crear el proyecto. Puedes usar PowerShell o Bash.
-
-## Empieza aquí
+## Capítulos de la guía
 
 1. [Crea y ejecuta tu primera aplicación en C#](capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md)
 2. [Guarda datos y calcula un resultado en C#](capitulos/02-guarda-datos-y-calcula-un-resultado.md)
@@ -23,7 +41,5 @@ Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 11. [Prácticas fáciles: calcula, valida y muestra resultados](capitulos/11-practicas-faciles-calcula-valida-y-muestra-resultados.md)
 12. [Prácticas intermedias: combina listas, clases y archivos](capitulos/12-practicas-intermedias-combina-listas-clases-y-archivos.md)
 13. [Prácticas difíciles: construye y prueba un gestor de tareas](capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md)
-
-**Meta del recorrido:** Construir un gestor de tareas de consola que valide entradas, guarde datos y tenga pruebas para reglas importantes.
 
 Los ejemplos son propios. Para ampliar: [C# Notes for Professionals (GoalKicker)](https://goalkicker.com/CSharpBook/) y [Microsoft Learn: crear un proyecto con dotnet new](https://learn.microsoft.com/es-es/dotnet/core/tools/dotnet-new).

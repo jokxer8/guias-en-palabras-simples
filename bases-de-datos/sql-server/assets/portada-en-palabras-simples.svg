@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 218" role="img" aria-labelledby="titulo">
+  <title id="titulo">SQL Server desde cero · En palabras simples</title>
+  <rect width="900" height="218" rx="20" fill="#101A2B"/>
+  <path d="M28 32v153" stroke="#7DD3FC" stroke-width="4" stroke-linecap="round"/>
+  <text x="51" y="55" font-family="sans-serif" font-size="18" letter-spacing="2" fill="#7DD3FC">EN PALABRAS SIMPLES · BASES DE DATOS</text>
+  <text x="49" y="107" font-family="sans-serif" font-weight="700" font-size="37" fill="#F4F6F7">SQL Server desde cero</text>
+  <text x="51" y="148" font-family="sans-serif" font-size="22" fill="#CBD6E1">Conoce el motor y su dialecto T-SQL</text>
+  <text x="51" y="183" font-family="sans-serif" font-size="15" fill="#7DD3FC">LEE  ·  PRACTICA  ·  COMPRUEBA</text>
+</svg>

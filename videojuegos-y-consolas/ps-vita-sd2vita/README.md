@@ -1,10 +1,30 @@
-![En palabras simples: PlayStation Vita](assets/portada.svg)
-
 # PlayStation Vita de cero a multiconsola
 
-[← Catálogo](../../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Todos los capítulos](capitulos/README.md) · [Cambios y fuentes](REVISION.md)
+![En palabras simples · PlayStation Vita de cero a multiconsola](assets/portada-en-palabras-simples.svg)
 
-De identificar tu consola a organizar y verificar una biblioteca de emulación. **26 capítulos**: se conservan los 11 originales de SD2Vita y se suman 15 sin mover ni repetir archivos.
+[← Videojuegos y consolas](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** En desarrollo · 26 capítulos publicados.
+
+Identifica, organiza y respalda.
+
+## Antes de empezar
+
+Puedes leer el primer capítulo sin cambiar la consola. Antes de una práctica de almacenamiento, identifica el modelo y protege tus partidas.
+
+## Empieza aquí
+
+[Abre el primer capítulo](capitulos/12-antes-de-cambiar-la-consola.md). Si estás migrando una tarjeta que ya funciona, sigue el recorrido de almacenamiento que aparece más abajo.
+
+## Tu ruta de aprendizaje
+
+1. **Identifica tu consola.**
+2. **Protege el almacenamiento.**
+3. **Comprueba tus copias.**
+
+**Meta del recorrido:** Organizar una biblioteca y distinguir una copia existente de una recuperación comprobada.
+
+De identificar tu consola a organizar y verificar una biblioteca de emulación. Se conservan los 11 capítulos originales de SD2Vita y se suman 15 sin mover ni repetir archivos. [Cambios y fuentes](REVISION.md).
 
 **Caso práctico de Kelvin:** PS Vita 1000, `3.65 変革-2`, HENkaku/Ensō, YAMT y SD2Vita Pro. La nueva tarjeta mostraba aproximadamente 116 GiB. Se usó Windows con lector cuando el volumen era legible y la Vita se conectó por Wi-Fi cuando hacía falta. No había un cable USB funcional para transferir datos. En esa instalación, YAMT quedó activo con **ux0: SD2Vita** y **uma0: Memory Card**; no copies ese ajuste a otro equipo sin identificar sus medios.
 

@@ -1,8 +1,28 @@
 # GitHub desde cero
 
-[← Catálogo de guías](../../README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Carpeta de capítulos](capitulos/README.md)
+![En palabras simples · GitHub desde cero](assets/portada-en-palabras-simples.svg)
 
-**Guía completa: 29 capítulos.** [Empieza aquí](capitulos/01-repositorio-y-readme.md) o, si ya recorriste la guía, salta a la [práctica final](capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md).
+[← Control de versiones](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** Completa · 29 capítulos publicados.
+
+Colaboración desde el navegador.
+
+## Antes de empezar
+
+Navegador, cuenta de GitHub y un repositorio privado propio. Empieza con archivos ficticios.
+
+## Empieza aquí
+
+[Abre el primer capítulo](capitulos/01-repositorio-y-readme.md). Si ya recorriste la guía, ve a la [práctica final](capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md).
+
+## Tu ruta de aprendizaje
+
+1. **Repositorio y revisión.**
+2. **Tableros y entregas.**
+3. **Verifica tu entrega.**
+
+**Meta del recorrido:** Entregar y corregir una versión, y encontrar en GitHub la evidencia de lo que cambió.
 
 Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revisó y cuándo se entregó, esta ruta te enseña a verlo en GitHub desde el navegador. Practicarás con un ejemplo: una lista de tareas a la que le vas agregando mejoras.
 
@@ -10,13 +30,13 @@ Si tienes archivos de un proyecto y quieres saber qué cambió, quién lo revis�
 
 Si nunca abriste un repositorio, usa la [ficha de primera práctica](PRIMERA-PRACTICA.md) junto al capítulo 01. Te ayuda a distinguir lo que entendiste en las maquetas de lo que comprobaste por tu cuenta.
 
-## Antes de empezar
+## Reglas del entorno de práctica
 
 - Para los ejercicios prácticos, usa una cuenta de GitHub, un navegador y un repositorio **privado y propio**, llamado `mi-primer-proyecto`. No necesitas instalar Git ni usar la terminal.
 - Usa textos inventados. No subas archivos del trabajo, datos de clientes ni contraseñas.
 - Packages y Discussions tienen ejercicios de lectura. Actions es opcional: revisa los permisos y los minutos disponibles antes de ejecutar; también puedes seguir las maquetas.
 
-## Tu ruta de aprendizaje
+## Recorrido detallado por etapas
 
 ![Cinco etapas de GitHub: repositorio y tarea, cambio y revisión, tablero y versión, paquetes y automatización, registros y respuestas.](../../assets/diagramas/mapa-github-desde-cero.svg)
 

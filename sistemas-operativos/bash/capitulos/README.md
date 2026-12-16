@@ -1,6 +1,8 @@
 # Capítulos · Bash desde cero
 
-[← Guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
+[← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
+
+**Estado:** Completa · 13 capítulos publicados.
 
 ## Disponibles
 
