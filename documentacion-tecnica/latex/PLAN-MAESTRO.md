@@ -7,8 +7,8 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 | N.º | Capítulo y referencia | Estado |
 |---|---|---|
 | 01 | [Compila tu primer PDF](capitulos/01-compila-tu-primer-pdf.md) (1) | Publicado |
-| 02 | Prepara la portada de tu primer informe (2) | Pendiente |
-| 03 | encabezado y pie (3) | Pendiente |
+| 02 | [Prepara la portada de tu primer informe](capitulos/02-prepara-la-portada-de-tu-primer-informe.md) (2) | Publicado |
+| 03 | [Añade encabezado y pie](capitulos/03-anade-encabezado-y-pie.md) (3) | Publicado |
 | 04 | secciones y tipografía (4) | Pendiente |
 | 05 | tablas (5) | Pendiente |
 | 06 | fórmulas (6) | Pendiente |

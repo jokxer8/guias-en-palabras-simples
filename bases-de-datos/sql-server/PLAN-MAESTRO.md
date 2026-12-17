@@ -7,8 +7,8 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 | N.º | Capítulo y referencia | Estado |
 |---|---|---|
 | 01 | [Distingue la instancia y la base de datos](capitulos/01-distingue-instancia-y-base.md) (1 y 39) | Publicado |
-| 02 | Trabaja con tipos, conversiones y texto Unicode (2–3,7,97) | Pendiente |
-| 03 | consultas, alias, orden y paginación (5–6,23–24,38,40,73,79–80,87) | Pendiente |
+| 02 | [Trabaja con tipos, conversiones y texto Unicode](capitulos/02-tipos-conversiones-y-texto-unicode.md) (2–3,7,97) | Publicado |
+| 03 | [Consulta con alias, orden y paginación](capitulos/03-consultas-alias-orden-y-paginacion.md) (5–6,23–24,38,40,73,79–80,87) | Publicado |
 | 04 | variables, fechas y lógica (8–10,12–14,20–21,42) | Pendiente |
 | 05 | tablas, esquemas, claves, identidad y secuencias (15–16,35,53–58,70,78,88,111) | Pendiente |
 | 06 | combinar y resumir filas (19,22,33–34,36–37,41,43–48,52,82) | Pendiente |

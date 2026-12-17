@@ -7,8 +7,8 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 | N.º | Capítulo y referencia | Estado |
 |---|---|---|
 | 01 | [Identifica tu servidor y la base seleccionada](capitulos/01-identifica-tu-servidor-y-tu-base.md) (1, 54 y 61) | Publicado |
-| 02 | Elige tipos para precios, texto y datos ausentes (2,5,42,59) | Pendiente |
-| 03 | SELECT, acentos, nombres y paginación (3–4,6,9,13,70) | Pendiente |
+| 02 | [Elige tipos para precios, texto y datos ausentes](capitulos/02-elige-tipos-para-precios-texto-y-datos-ausentes.md) (2,5,42,59) | Publicado |
+| 03 | [Consulta, ordena y pagina un catálogo](capitulos/03-consulta-ordena-y-pagina.md) (3–4,6,9,13,70) | Publicado |
 | 04 | esquema y cambios de tabla (7,25–27,40) | Pendiente |
 | 05 | altas, cambios y borrados en laboratorio (8,10–12,45) | Pendiente |
 | 06 | pedidos, agrupaciones y uniones (14–18,53,60) | Pendiente |

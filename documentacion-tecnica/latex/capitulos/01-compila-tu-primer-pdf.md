@@ -40,3 +40,5 @@ Cambia «por la mañana» por «por la tarde», recompila y vuelve a abrir el PD
 **Validación:** Revisión documental; el entorno de prueba no tiene los formatos de LaTeX necesarios para compilar.
 
 [Referencia oficial](https://www.latex-project.org/help/documentation/) · [Ver qué sigue](../PLAN-MAESTRO.md)
+
+**Siguiente:** [02 · Prepara la portada de tu primer informe](02-prepara-la-portada-de-tu-primer-informe.md).

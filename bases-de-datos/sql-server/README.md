@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 1 capítulo publicado.
+**Estado:** En desarrollo · 3 capítulos publicados.
 
 Conoce el motor y su dialecto T-SQL.
 
@@ -15,6 +15,8 @@ Una instancia de laboratorio accesible desde SSMS u otro cliente compatible. No 
 ## Empieza aquí
 
 [Abre el primer capítulo](capitulos/01-distingue-instancia-y-base.md).
+
+**Último capítulo:** [03 · Consulta con alias, orden y paginación](capitulos/03-consultas-alias-orden-y-paginacion.md).
 
 ## Tu ruta de aprendizaje
 

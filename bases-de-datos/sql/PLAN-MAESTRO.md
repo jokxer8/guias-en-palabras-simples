@@ -7,8 +7,8 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 | N.º | Capítulo y referencia | Estado |
 |---|---|---|
 | 01 | [Elige columnas de una tabla](capitulos/01-elige-columnas-de-una-tabla.md) (1, 5 y 6) | Publicado |
-| 02 | Nombra columnas y entiende los tipos y NULL (2–4) | Pendiente |
-| 03 | ordenar y filtrar (8–13) | Pendiente |
+| 02 | [Nombra columnas y entiende los tipos y NULL](capitulos/02-nombra-columnas-tipos-y-null.md) (2–4) | Publicado |
+| 03 | [Ordena y filtra resultados](capitulos/03-ordena-y-filtra-resultados.md) (8–13) | Publicado |
 | 04 | grupos, agregados y HAVING (7,13,39–43) | Pendiente |
 | 05 | combinar conjuntos (15,24) | Pendiente |
 | 06 | claves y relaciones, JOIN (18,36,50,57) | Pendiente |

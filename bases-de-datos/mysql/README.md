@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 1 capítulo publicado.
+**Estado:** En desarrollo · 3 capítulos publicados.
 
 Trabaja con el motor MySQL.
 
@@ -15,6 +15,8 @@ Un cliente mysql y acceso autorizado a un servidor de práctica. Usa solo regist
 ## Empieza aquí
 
 [Abre el primer capítulo](capitulos/01-identifica-tu-servidor-y-tu-base.md).
+
+**Último capítulo:** [03 · Consulta, ordena y pagina un catálogo](capitulos/03-consulta-ordena-y-pagina.md).
 
 ## Tu ruta de aprendizaje
 
@@ -28,7 +30,7 @@ Un cliente mysql y acceso autorizado a un servidor de práctica. Usa solo regist
 
 ## Una prueba para aterrizarlo
 
-Una cafetería de práctica tiene precios de 78,50 y 62,25. Al elegir el tipo de dato, la prueba no es solo que se guarden: el total exacto debe ser 140,75. El tipo de dato se desarrolla en el capítulo 02.
+Una cafetería de práctica tiene precios de 78,50 y 62,25. Al elegir el tipo de dato, la prueba no es solo que se guarden: el total exacto debe ser 140,75. El tipo de dato se desarrolla en el [capítulo 02](capitulos/02-elige-tipos-para-precios-texto-y-datos-ausentes.md).
 
 **Evidencia que puedes guardar al terminar:** Un catálogo que conserva bien sus importes, consultas por pedidos y una restauración en una base desechable.
 
