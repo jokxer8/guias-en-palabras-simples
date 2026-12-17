@@ -37,3 +37,5 @@ Ejecuta el bloque en dos ventanas del mismo servidor, cada una sobre una base de
 **Validación:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
 
 [Referencia oficial](https://learn.microsoft.com/en-us/sql/t-sql/functions/serverproperty-transact-sql) · [Ver qué sigue](../PLAN-MAESTRO.md)
+
+**Siguiente:** [02 · Trabaja con tipos, conversiones y texto Unicode](02-tipos-conversiones-y-texto-unicode.md).

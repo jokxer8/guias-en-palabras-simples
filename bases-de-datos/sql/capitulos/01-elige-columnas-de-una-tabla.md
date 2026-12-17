@@ -42,3 +42,5 @@ Invierte el orden de las columnas en SELECT y luego usa ORDER BY id DESC. Compru
 **Validación:** Ejecutado en SQLite 3.55.0: se comprobaron las filas y ambos órdenes.
 
 [Referencia oficial](https://www.sqlite.org/lang_select.html) · [Ver qué sigue](../PLAN-MAESTRO.md)
+
+**Siguiente:** [02 · Nombra columnas y entiende los tipos y NULL](02-nombra-columnas-tipos-y-null.md).

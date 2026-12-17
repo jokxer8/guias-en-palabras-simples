@@ -4,7 +4,7 @@
 
 [← Catálogo](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
-**1 guía en desarrollo · 1 capítulo publicado.**
+**1 guía en desarrollo · 3 capítulos publicados.**
 
 ## Tu primer documento no necesita ser largo
 

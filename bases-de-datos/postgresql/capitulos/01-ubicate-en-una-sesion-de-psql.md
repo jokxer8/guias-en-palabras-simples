@@ -36,3 +36,5 @@ Anota la base y el rol efectivo. Si tienes acceso a otra base de laboratorio del
 **Validación:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
 
 [Referencia oficial](https://www.postgresql.org/docs/18/app-psql.html) · [Ver qué sigue](../PLAN-MAESTRO.md)
+
+**Siguiente:** [02 · Elige tipos exactos y booleanos](02-elige-tipos-exactos-y-booleanos.md).

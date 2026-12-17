@@ -38,3 +38,5 @@ Añade un archivo de prueba vacío y ejecuta solo la segunda orden. Después cam
 **Validación:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
 
 [Referencia oficial](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.management/get-childitem) · [Ver qué sigue](../PLAN-MAESTRO.md)
+
+**Siguiente:** [02 · Guarda datos en variables tipadas](02-guarda-datos-en-variables-tipadas.md).

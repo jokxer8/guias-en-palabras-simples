@@ -38,3 +38,5 @@ Abre una sesión sin base predeterminada y otra con tu base de práctica selecci
 **Validación:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
 
 [Referencia oficial](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html) · [Ver qué sigue](../PLAN-MAESTRO.md)
+
+**Siguiente:** [02 · Elige tipos para precios, texto y datos ausentes](02-elige-tipos-para-precios-texto-y-datos-ausentes.md).

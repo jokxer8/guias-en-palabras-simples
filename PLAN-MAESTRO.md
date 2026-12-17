@@ -17,12 +17,12 @@ La colección está pensada para quien empieza de cero, incluso si nunca escribi
 | Linux de 0 a profesional | 21 | 0 | [Distingue núcleo, distribución y escritorio](sistemas-operativos/linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](sistemas-operativos/linux/PLAN-MAESTRO.md) |
 | Bash desde cero | 13 | 0 | [Ejecuta tu primer comando](sistemas-operativos/bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](sistemas-operativos/bash/PLAN-MAESTRO.md) |
 | PlayStation Vita de cero a multiconsola | 26 | 6 | [Identifica modelo, firmware y estado](videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](videojuegos-y-consolas/ps-vita-sd2vita/PLAN-MAESTRO.md) |
-| SQL desde cero | 1 | 14 | [Elige columnas de una tabla](bases-de-datos/sql/capitulos/01-elige-columnas-de-una-tabla.md) | [Plan Maestro](bases-de-datos/sql/PLAN-MAESTRO.md) |
-| MySQL desde cero | 1 | 14 | [Identifica tu servidor y la base seleccionada](bases-de-datos/mysql/capitulos/01-identifica-tu-servidor-y-tu-base.md) | [Plan Maestro](bases-de-datos/mysql/PLAN-MAESTRO.md) |
-| PostgreSQL desde cero | 1 | 14 | [Ubícate en una sesión de psql](bases-de-datos/postgresql/capitulos/01-ubicate-en-una-sesion-de-psql.md) | [Plan Maestro](bases-de-datos/postgresql/PLAN-MAESTRO.md) |
-| SQL Server desde cero | 1 | 14 | [Distingue la instancia y la base de datos](bases-de-datos/sql-server/capitulos/01-distingue-instancia-y-base.md) | [Plan Maestro](bases-de-datos/sql-server/PLAN-MAESTRO.md) |
-| LaTeX desde cero | 1 | 14 | [Compila tu primer PDF](documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md) | [Plan Maestro](documentacion-tecnica/latex/PLAN-MAESTRO.md) |
-| PowerShell desde cero | 1 | 13 | [Reconoce la consola y sus objetos](sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md) | [Plan Maestro](sistemas-operativos/powershell/PLAN-MAESTRO.md) |
+| SQL desde cero | 3 | 12 | [Elige columnas de una tabla](bases-de-datos/sql/capitulos/01-elige-columnas-de-una-tabla.md) | [Plan Maestro](bases-de-datos/sql/PLAN-MAESTRO.md) |
+| MySQL desde cero | 3 | 12 | [Identifica tu servidor y la base seleccionada](bases-de-datos/mysql/capitulos/01-identifica-tu-servidor-y-tu-base.md) | [Plan Maestro](bases-de-datos/mysql/PLAN-MAESTRO.md) |
+| PostgreSQL desde cero | 3 | 12 | [Ubícate en una sesión de psql](bases-de-datos/postgresql/capitulos/01-ubicate-en-una-sesion-de-psql.md) | [Plan Maestro](bases-de-datos/postgresql/PLAN-MAESTRO.md) |
+| SQL Server desde cero | 3 | 12 | [Distingue la instancia y la base de datos](bases-de-datos/sql-server/capitulos/01-distingue-instancia-y-base.md) | [Plan Maestro](bases-de-datos/sql-server/PLAN-MAESTRO.md) |
+| LaTeX desde cero | 3 | 12 | [Compila tu primer PDF](documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md) | [Plan Maestro](documentacion-tecnica/latex/PLAN-MAESTRO.md) |
+| PowerShell desde cero | 3 | 11 | [Reconoce la consola y sus objetos](sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md) | [Plan Maestro](sistemas-operativos/powershell/PLAN-MAESTRO.md) |
 
 ```mermaid
 flowchart LR
@@ -49,14 +49,14 @@ flowchart LR
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) |
 | [Bash desde cero](sistemas-operativos/bash/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/bash/capitulos/13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md) |
 | [PlayStation Vita de cero a multiconsola](videojuegos-y-consolas/ps-vita-sd2vita/PLAN-MAESTRO.md) | 27 · Respalda partidas por separado de la biblioteca | 28 · Ensaya la recuperación en una microSD de repuesto |
-| [SQL desde cero](bases-de-datos/sql/PLAN-MAESTRO.md) | [01 · Elige columnas de una tabla](bases-de-datos/sql/capitulos/01-elige-columnas-de-una-tabla.md) publicado | 02 · Nombra columnas y entiende los tipos y NULL (pendiente) |
-| [MySQL desde cero](bases-de-datos/mysql/PLAN-MAESTRO.md) | [01 · Identifica tu servidor y la base seleccionada](bases-de-datos/mysql/capitulos/01-identifica-tu-servidor-y-tu-base.md) publicado | 02 · Elige tipos para precios, texto y datos ausentes (pendiente) |
-| [PostgreSQL desde cero](bases-de-datos/postgresql/PLAN-MAESTRO.md) | [01 · Ubícate en una sesión de psql](bases-de-datos/postgresql/capitulos/01-ubicate-en-una-sesion-de-psql.md) publicado | 02 · Elige tipos exactos y booleanos (pendiente) |
-| [SQL Server desde cero](bases-de-datos/sql-server/PLAN-MAESTRO.md) | [01 · Distingue la instancia y la base de datos](bases-de-datos/sql-server/capitulos/01-distingue-instancia-y-base.md) publicado | 02 · Trabaja con tipos, conversiones y texto Unicode (pendiente) |
-| [LaTeX desde cero](documentacion-tecnica/latex/PLAN-MAESTRO.md) | [01 · Compila tu primer PDF](documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md) publicado | 02 · Prepara la portada de tu primer informe (pendiente) |
-| [PowerShell desde cero](sistemas-operativos/powershell/PLAN-MAESTRO.md) | [01 · Reconoce la consola y sus objetos](sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md) publicado | 02 · Guarda datos en variables tipadas (pendiente) |
+| [SQL desde cero](bases-de-datos/sql/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](bases-de-datos/sql/capitulos/03-ordena-y-filtra-resultados.md) | 04 · grupos, agregados y HAVING (pendiente) |
+| [MySQL desde cero](bases-de-datos/mysql/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](bases-de-datos/mysql/capitulos/03-consulta-ordena-y-pagina.md) | 04 · esquema y cambios de tabla (pendiente) |
+| [PostgreSQL desde cero](bases-de-datos/postgresql/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](bases-de-datos/postgresql/capitulos/03-tiempo-zonas-e-intervalos.md) | 04 · tabla, consultas, cadena y valores ausentes (pendiente) |
+| [SQL Server desde cero](bases-de-datos/sql-server/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](bases-de-datos/sql-server/capitulos/03-consultas-alias-orden-y-paginacion.md) | 04 · variables, fechas y lógica (pendiente) |
+| [LaTeX desde cero](documentacion-tecnica/latex/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](documentacion-tecnica/latex/capitulos/03-anade-encabezado-y-pie.md) | 04 · secciones y tipografía (pendiente) |
+| [PowerShell desde cero](sistemas-operativos/powershell/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](sistemas-operativos/powershell/capitulos/03-compara-colecciones-y-toma-decisiones.md) | 04 · cadenas, tablas hash y objetos (pendiente) |
 
-Git, GitHub, Linux, Bash y las cuatro rutas de Programación están publicados hasta su práctica final. Las seis guías nuevas tienen su primer capítulo publicado. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
+Git, GitHub, Linux, Bash y las cuatro rutas de Programación están publicados hasta su práctica final. Las seis guías nuevas tienen sus tres primeros capítulos publicados. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
 
 ## Cierre práctico de cada guía
 
@@ -142,3 +142,5 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 **16 de diciembre (Santo Domingo):** cierre de las cuatro rutas de Programación con cinco capítulos. Total: 53 de Programación y 155 en nueve guías. Se ejecutaron los ejemplos de Algoritmia, C y C++; C# 13 quedó revisado documentalmente y pendiente de ejecución en .NET.
 
 **Estreno del 16 de diciembre:** SQL, MySQL, PostgreSQL, SQL Server, LaTeX y PowerShell publican su capítulo 01. Total: 161 capítulos en 15 guías. SQL se ejecutó en SQLite; las otras cinco rutas registran revisión documental y ejecución pendiente. Las prácticas finales de las nuevas rutas se mantienen planificadas.
+
+**17 de diciembre:** se añaden los capítulos 02 y 03 de SQL, MySQL, PostgreSQL, SQL Server, LaTeX y PowerShell. El catálogo pasa a 173 capítulos en 15 guías. SQL: seis comprobaciones en SQLite 3.55.0. Las otras cinco rutas diferencian la revisión documental de la ejecución pendiente en su entorno correspondiente.

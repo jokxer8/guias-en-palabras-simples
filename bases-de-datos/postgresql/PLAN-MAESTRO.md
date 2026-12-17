@@ -7,8 +7,8 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 | N.º | Capítulo y referencia | Estado |
 |---|---|---|
 | 01 | [Ubícate en una sesión de psql](capitulos/01-ubicate-en-una-sesion-de-psql.md) (1) | Publicado |
-| 02 | Elige tipos exactos y booleanos (2) | Pendiente |
-| 03 | tiempo, zonas e intervalos (3) | Pendiente |
+| 02 | [Elige tipos exactos y booleanos](capitulos/02-elige-tipos-exactos-y-booleanos.md) (2) | Publicado |
+| 03 | [Tiempo, zonas e intervalos](capitulos/03-tiempo-zonas-e-intervalos.md) (3) | Publicado |
 | 04 | tabla, consultas, cadena y valores ausentes (4–7) | Pendiente |
 | 05 | altas y cambios verificables (8–9) | Pendiente |
 | 06 | JSONB y agregación (10–11) | Pendiente |
