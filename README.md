@@ -64,6 +64,10 @@ Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por
 2. **Pruébalo.** Cambia un dato o repite el ejemplo con uno tuyo.
 3. **Comprueba el resultado.** El capítulo te dice qué debería pasar. Si no coincide, revisa el dato o el paso que cambiaste.
 
+## Cómo leer el estado de una práctica
+
+**Publicada** indica que puedes leerla. **Ejecutada** significa que el ejemplo se probó en el entorno anotado. Una práctica **revisada documentalmente** todavía no tiene una ejecución confirmada. Por ejemplo, el primer ejercicio de SQL se ejecutó en SQLite; eso no valida las prácticas de MySQL, PostgreSQL ni SQL Server. Consulta el [registro de comprobaciones](PLAN-MAESTRO.md) y compara el resultado del capítulo con el que obtienes en tu entorno.
+
 ## Cómo encontrar lo que sigue
 
 Cada portada enlaza a su índice y a su **Plan Maestro**. Ahí verás qué capítulos puedes leer y cuáles vienen después. Las rutas completas tienen tres prácticas de cierre, con pistas y soluciones aparte. Las pruebas técnicas pendientes están anotadas en el [Plan Maestro general](PLAN-MAESTRO.md).
