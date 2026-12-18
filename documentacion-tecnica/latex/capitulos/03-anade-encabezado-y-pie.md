@@ -47,3 +47,5 @@ Conserva el nombre del proyecto a la izquierda, quita Seguimiento y mueve el nú
 **Validación:** Revisión documental; compilación de los ejemplos pendiente.
 
 [fancyhdr: ficha y manual del autor](https://ctan.org/pkg/fancyhdr) · [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [GoalKicker: temario, capítulo 3](https://goalkicker.com/LaTeXBook/)
+
+[04 · Organiza secciones y tipografía →](04-organiza-secciones-y-tipografia.md)

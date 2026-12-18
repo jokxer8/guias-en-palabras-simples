@@ -9,8 +9,8 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 | 01 | [Ubícate en una sesión de psql](capitulos/01-ubicate-en-una-sesion-de-psql.md) (1) | Publicado |
 | 02 | [Elige tipos exactos y booleanos](capitulos/02-elige-tipos-exactos-y-booleanos.md) (2) | Publicado |
 | 03 | [Tiempo, zonas e intervalos](capitulos/03-tiempo-zonas-e-intervalos.md) (3) | Publicado |
-| 04 | tabla, consultas, cadena y valores ausentes (4–7) | Pendiente |
-| 05 | altas y cambios verificables (8–9) | Pendiente |
+| 04 | [Crea una tabla y reconoce datos ausentes](capitulos/04-tablas-texto-y-null.md) (4–7) | Publicado |
+| 05 | [Confirma altas y cambios con RETURNING](capitulos/05-altas-y-cambios-con-returning.md) (8–9) | Publicado |
 | 06 | JSONB y agregación (10–11) | Pendiente |
 | 07 | CTE, ventanas y recursión (12–14) | Pendiente |
 | 08 | funciones, disparadores y diseño (15–16,18–19,22) | Pendiente |
@@ -25,3 +25,5 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
 **Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
+
+**Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.

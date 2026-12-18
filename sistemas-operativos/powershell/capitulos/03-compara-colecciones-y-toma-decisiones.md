@@ -50,4 +50,4 @@ Cambia la lista a `@(0, 5, 8, 9)`. Necesitas contar solo tamaños entre 5 y 8 **
 
 [Arrays](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.core/about/about_arrays?view=powershell-7.5) · [Comparación](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.core/about/about_comparison_operators?view=powershell-7.5) · [Operadores lógicos](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.core/about/about_logical_operators?view=powershell-7.5) · [Condiciones](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.core/about/about_if?view=powershell-7.5)
 
-[← 02 · Variables tipadas](02-guarda-datos-en-variables-tipadas.md) · [Qué sigue: cadenas, tablas hash y objetos →](../PLAN-MAESTRO.md)
+[← 02 · Variables tipadas](02-guarda-datos-en-variables-tipadas.md) · [04 · Forma registros con cadenas y objetos →](04-forma-registros-con-cadenas-y-objetos.md)

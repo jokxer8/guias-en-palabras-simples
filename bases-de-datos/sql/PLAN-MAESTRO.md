@@ -9,8 +9,8 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 | 01 | [Elige columnas de una tabla](capitulos/01-elige-columnas-de-una-tabla.md) (1, 5 y 6) | Publicado |
 | 02 | [Nombra columnas y entiende los tipos y NULL](capitulos/02-nombra-columnas-tipos-y-null.md) (2–4) | Publicado |
 | 03 | [Ordena y filtra resultados](capitulos/03-ordena-y-filtra-resultados.md) (8–13) | Publicado |
-| 04 | grupos, agregados y HAVING (7,13,39–43) | Pendiente |
-| 05 | combinar conjuntos (15,24) | Pendiente |
+| 04 | [Agrupa filas y filtra grupos](capitulos/04-agrupa-y-filtra-grupos.md) (7, 13, 39–43) | Publicado |
+| 05 | [Combina y compara conjuntos](capitulos/05-combina-conjuntos.md) (15 y 24) | Publicado |
 | 06 | claves y relaciones, JOIN (18,36,50,57) | Pendiente |
 | 07 | existencia y subconsultas (17,52) | Pendiente |
 | 08 | crear y poblar tablas de laboratorio (20–21,25–26,49) | Pendiente |
@@ -25,3 +25,5 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
 **Capítulo 01:** Ejecutado en SQLite 3.55.0: se comprobaron las filas y ambos órdenes.
+
+**Capítulos 04–05:** Ejecutados en SQLite 3.55.0; siete comprobaciones entre ambos. No se probaron otros motores.

@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 3 capítulos publicados.
+**Estado:** En desarrollo · 5 capítulos publicados.
 
 Consulta datos con el lenguaje SQL.
 
@@ -16,7 +16,7 @@ Una sesión desechable de SQLite para el primer ejemplo. No hace falta un servid
 
 [Abre el primer capítulo](capitulos/01-elige-columnas-de-una-tabla.md).
 
-**Último capítulo:** [03 · Ordena y filtra resultados](capitulos/03-ordena-y-filtra-resultados.md).
+**Último capítulo:** [05 · Combina y compara conjuntos](capitulos/05-combina-conjuntos.md).
 
 ## Tu ruta de aprendizaje
 

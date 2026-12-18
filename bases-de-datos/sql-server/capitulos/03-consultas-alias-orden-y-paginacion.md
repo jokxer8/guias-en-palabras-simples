@@ -43,4 +43,4 @@ Pasa a la página 2 sin tocar el filtro ni el orden. Explica por qué solo apare
 
 **Validación:** revisión documental; ejecución pendiente en SQL Server.
 
-[ORDER BY, OFFSET y FETCH en T-SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-order-by-clause-transact-sql) · [Orden lógico de SELECT](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql) · [Ver qué sigue](../PLAN-MAESTRO.md)
+[ORDER BY, OFFSET y FETCH en T-SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-order-by-clause-transact-sql) · [Orden lógico de SELECT](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql) · [04 · Guarda una fecha y clasifica un plazo →](04-variables-fechas-y-decisiones.md)

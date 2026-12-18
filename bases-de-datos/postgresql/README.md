@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 3 capítulos publicados.
+**Estado:** En desarrollo · 5 capítulos publicados.
 
 Usa PostgreSQL desde psql.
 
@@ -16,7 +16,7 @@ El cliente psql y una base de práctica a la que ya tengas acceso. El primer cap
 
 [Abre el primer capítulo](capitulos/01-ubicate-en-una-sesion-de-psql.md).
 
-**Último capítulo:** [03 · Tiempo, zonas e intervalos](capitulos/03-tiempo-zonas-e-intervalos.md).
+**Último capítulo:** [05 · Confirma altas y cambios con RETURNING](capitulos/05-altas-y-cambios-con-returning.md).
 
 ## Tu ruta de aprendizaje
 

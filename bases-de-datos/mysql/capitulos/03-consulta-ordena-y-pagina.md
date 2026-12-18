@@ -60,4 +60,4 @@ Obtén solo el segundo té, con páginas de una fila. Conserva filtro y orden.
 
 [SELECT y LIMIT](https://dev.mysql.com/doc/refman/8.4/en/select.html) · [Identificadores](https://dev.mysql.com/doc/refman/8.4/en/identifiers.html) · [Intercalaciones](https://dev.mysql.com/doc/refman/8.4/en/charset-collation-names.html)
 
-[← 02](02-elige-tipos-para-precios-texto-y-datos-ausentes.md) · [Siguiente tema en el Plan Maestro](../PLAN-MAESTRO.md)
+[← 02](02-elige-tipos-para-precios-texto-y-datos-ausentes.md) · [04 · Diseña una tabla y comprueba cómo cambia →](04-disena-y-modifica-una-tabla.md)
