@@ -4,7 +4,7 @@
 
 [← Sistemas operativos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 3 capítulos publicados.
+**Estado:** En desarrollo · 5 capítulos publicados.
 
 Automatiza trabajando con objetos.
 
@@ -16,7 +16,7 @@ PowerShell moderno y una carpeta de prueba con archivos inventados. Las diferenc
 
 [Abre el primer capítulo](capitulos/01-reconoce-la-consola-y-sus-objetos.md).
 
-**Último capítulo:** [03 · Operadores, colecciones y condiciones](capitulos/03-compara-colecciones-y-toma-decisiones.md).
+**Último capítulo:** [05 · Filtra objetos y exporta un CSV](capitulos/05-filtra-objetos-y-exporta-csv.md).
 
 ## Tu ruta de aprendizaje
 

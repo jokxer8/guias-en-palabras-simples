@@ -9,8 +9,8 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 | 01 | [Reconoce la consola y sus objetos](capitulos/01-reconoce-la-consola-y-sus-objetos.md) (1 y 35–39) | Publicado |
 | 02 | [Guarda datos en variables tipadas](capitulos/02-guarda-datos-en-variables-tipadas.md) (2,18–20) | Publicado |
 | 03 | [Operadores, colecciones y condiciones](capitulos/03-compara-colecciones-y-toma-decisiones.md) (3–8) | Publicado |
-| 04 | cadenas, tablas hash y objetos (9–11,16–17) | Pendiente |
-| 05 | canalización y archivos tabulares (25,28–29,32–34) | Pendiente |
+| 04 | [Forma registros con cadenas y objetos](capitulos/04-forma-registros-con-cadenas-y-objetos.md) (9–11, 16–17) | Publicado |
+| 05 | [Filtra objetos y exporta un CSV](capitulos/05-filtra-objetos-y-exporta-csv.md) (25, 28–29, 32–34) | Publicado |
 | 06 | funciones, módulos, perfiles y parámetros (12–15,21,27,40–44,53) | Pendiente |
 | 07 | errores, flujos y pruebas (22,47,56,66) | Pendiente |
 | 08 | archivos y solicitudes a servicios de prueba (30–31,46,54; local y solo datos ficticios) | Pendiente |
@@ -24,3 +24,5 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
 **Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
+
+**Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.

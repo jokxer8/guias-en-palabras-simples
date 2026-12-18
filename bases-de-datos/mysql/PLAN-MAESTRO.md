@@ -9,8 +9,8 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 | 01 | [Identifica tu servidor y la base seleccionada](capitulos/01-identifica-tu-servidor-y-tu-base.md) (1, 54 y 61) | Publicado |
 | 02 | [Elige tipos para precios, texto y datos ausentes](capitulos/02-elige-tipos-para-precios-texto-y-datos-ausentes.md) (2,5,42,59) | Publicado |
 | 03 | [Consulta, ordena y pagina un catálogo](capitulos/03-consulta-ordena-y-pagina.md) (3–4,6,9,13,70) | Publicado |
-| 04 | esquema y cambios de tabla (7,25–27,40) | Pendiente |
-| 05 | altas, cambios y borrados en laboratorio (8,10–12,45) | Pendiente |
+| 04 | [Diseña una tabla y comprueba cómo cambia](capitulos/04-disena-y-modifica-una-tabla.md) (7, 25–27 y 40) | Publicado |
+| 05 | [Da de alta, corrige y retira filas con control](capitulos/05-cambia-filas-y-verifica.md) (8, 10–12 y 45) | Publicado |
 | 06 | pedidos, agrupaciones y uniones (14–18,53,60) | Pendiente |
 | 07 | texto, fecha, zona y datos faltantes (19–23,57) | Pendiente |
 | 08 | vistas, claves, índices y búsqueda (24,31–32) | Pendiente |
@@ -25,3 +25,5 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
 **Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
+
+**Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.

@@ -43,4 +43,4 @@ Invierte solo el desempate. Luego filtra los préstamos de cocina cuyo plazo est
 
 [Documentación de SQLite](https://www.sqlite.org/lang_select.html) · [Libro de consulta SQL](https://goalkicker.com/SQLBook/)
 
-[← Anterior](02-nombra-columnas-tipos-y-null.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](02-nombra-columnas-tipos-y-null.md) · [04 · Agrupa filas y filtra grupos →](04-agrupa-y-filtra-grupos.md)

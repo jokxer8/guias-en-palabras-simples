@@ -9,8 +9,8 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 | 01 | [Compila tu primer PDF](capitulos/01-compila-tu-primer-pdf.md) (1) | Publicado |
 | 02 | [Prepara la portada de tu primer informe](capitulos/02-prepara-la-portada-de-tu-primer-informe.md) (2) | Publicado |
 | 03 | [Añade encabezado y pie](capitulos/03-anade-encabezado-y-pie.md) (3) | Publicado |
-| 04 | secciones y tipografía (4) | Pendiente |
-| 05 | tablas (5) | Pendiente |
+| 04 | [Organiza secciones y tipografía](capitulos/04-organiza-secciones-y-tipografia.md) (4) | Publicado |
+| 05 | [Presenta datos en tablas](capitulos/05-presenta-datos-en-tablas.md) (5) | Publicado |
 | 06 | fórmulas (6) | Pendiente |
 | 07 | bibliografía y citas (7–8) | Pendiente |
 | 08 | clases, contadores y macros (9–10,13) | Pendiente |
@@ -25,3 +25,5 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
 **Capítulo 01:** Revisión documental; el entorno de prueba no tiene los formatos de LaTeX necesarios para compilar.
+
+**Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.

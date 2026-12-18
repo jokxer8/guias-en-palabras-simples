@@ -49,14 +49,14 @@ flowchart LR
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) |
 | [Bash desde cero](sistemas-operativos/bash/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/bash/capitulos/13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md) |
 | [PlayStation Vita de cero a multiconsola](videojuegos-y-consolas/ps-vita-sd2vita/PLAN-MAESTRO.md) | 27 · Respalda partidas por separado de la biblioteca | 28 · Ensaya la recuperación en una microSD de repuesto |
-| [SQL desde cero](bases-de-datos/sql/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](bases-de-datos/sql/capitulos/03-ordena-y-filtra-resultados.md) | 04 · grupos, agregados y HAVING (pendiente) |
-| [MySQL desde cero](bases-de-datos/mysql/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](bases-de-datos/mysql/capitulos/03-consulta-ordena-y-pagina.md) | 04 · esquema y cambios de tabla (pendiente) |
-| [PostgreSQL desde cero](bases-de-datos/postgresql/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](bases-de-datos/postgresql/capitulos/03-tiempo-zonas-e-intervalos.md) | 04 · tabla, consultas, cadena y valores ausentes (pendiente) |
-| [SQL Server desde cero](bases-de-datos/sql-server/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](bases-de-datos/sql-server/capitulos/03-consultas-alias-orden-y-paginacion.md) | 04 · variables, fechas y lógica (pendiente) |
-| [LaTeX desde cero](documentacion-tecnica/latex/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](documentacion-tecnica/latex/capitulos/03-anade-encabezado-y-pie.md) | 04 · secciones y tipografía (pendiente) |
-| [PowerShell desde cero](sistemas-operativos/powershell/PLAN-MAESTRO.md) | Publicados 01–03 · [último capítulo](sistemas-operativos/powershell/capitulos/03-compara-colecciones-y-toma-decisiones.md) | 04 · cadenas, tablas hash y objetos (pendiente) |
+| [SQL desde cero](bases-de-datos/sql/PLAN-MAESTRO.md) | Publicados 01–05 · [último capítulo](bases-de-datos/sql/capitulos/05-combina-conjuntos.md) | 06 · claves y relaciones, JOIN (pendiente) |
+| [MySQL desde cero](bases-de-datos/mysql/PLAN-MAESTRO.md) | Publicados 01–05 · [último capítulo](bases-de-datos/mysql/capitulos/05-cambia-filas-y-verifica.md) | 06 · pedidos, agrupaciones y uniones (pendiente) |
+| [PostgreSQL desde cero](bases-de-datos/postgresql/PLAN-MAESTRO.md) | Publicados 01–05 · [último capítulo](bases-de-datos/postgresql/capitulos/05-altas-y-cambios-con-returning.md) | 06 · JSONB y agregación (pendiente) |
+| [SQL Server desde cero](bases-de-datos/sql-server/PLAN-MAESTRO.md) | Publicados 01–05 · [último capítulo](bases-de-datos/sql-server/capitulos/05-esquemas-claves-y-numeracion.md) | 06 · combinar y resumir filas (pendiente) |
+| [LaTeX desde cero](documentacion-tecnica/latex/PLAN-MAESTRO.md) | Publicados 01–05 · [último capítulo](documentacion-tecnica/latex/capitulos/05-presenta-datos-en-tablas.md) | 06 · fórmulas (pendiente) |
+| [PowerShell desde cero](sistemas-operativos/powershell/PLAN-MAESTRO.md) | Publicados 01–05 · [último capítulo](sistemas-operativos/powershell/capitulos/05-filtra-objetos-y-exporta-csv.md) | 06 · funciones, módulos, perfiles y parámetros (pendiente) |
 
-Git, GitHub, Linux, Bash y las cuatro rutas de Programación están publicados hasta su práctica final. Las seis guías nuevas tienen sus tres primeros capítulos publicados. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
+Git, GitHub, Linux, Bash y las cuatro rutas de Programación están publicados hasta su práctica final. Las seis guías nuevas tienen sus cinco primeros capítulos publicados. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
 
 ## Cierre práctico de cada guía
 

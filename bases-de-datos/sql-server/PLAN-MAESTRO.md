@@ -9,8 +9,8 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 | 01 | [Distingue la instancia y la base de datos](capitulos/01-distingue-instancia-y-base.md) (1 y 39) | Publicado |
 | 02 | [Trabaja con tipos, conversiones y texto Unicode](capitulos/02-tipos-conversiones-y-texto-unicode.md) (2–3,7,97) | Publicado |
 | 03 | [Consulta con alias, orden y paginación](capitulos/03-consultas-alias-orden-y-paginacion.md) (5–6,23–24,38,40,73,79–80,87) | Publicado |
-| 04 | variables, fechas y lógica (8–10,12–14,20–21,42) | Pendiente |
-| 05 | tablas, esquemas, claves, identidad y secuencias (15–16,35,53–58,70,78,88,111) | Pendiente |
+| 04 | [Guarda una fecha y clasifica un plazo](capitulos/04-variables-fechas-y-decisiones.md) (8–10, 12–14, 20–21 y 42) | Publicado |
+| 05 | [Separa el esquema, las claves y la numeración](capitulos/05-esquemas-claves-y-numeracion.md) (15–16, 35, 53–58, 70, 78, 88 y 111) | Publicado |
 | 06 | combinar y resumir filas (19,22,33–34,36–37,41,43–48,52,82) | Pendiente |
 | 07 | JSON/XML (26–32) | Pendiente |
 | 08 | procedimientos y parámetros de tabla (4,17–18,50,61–62,66,93) | Pendiente |
@@ -25,3 +25,5 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
 **Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
+
+**Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.

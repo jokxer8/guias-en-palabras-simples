@@ -44,3 +44,5 @@ Añade 45 minutos, no 90, y devuelve solo la hora de devolución en UTC.
 **Validación:** contraste documental; ejecución pendiente en un servidor PostgreSQL.
 
 [Tipos de fecha y hora](https://www.postgresql.org/docs/18/datatype-datetime.html) · [AT TIME ZONE](https://www.postgresql.org/docs/18/functions-datetime.html#FUNCTIONS-DATETIME-ZONECONVERT) · [Índice de referencia GoalKicker, capítulo 3](https://goalkicker.com/PostgreSQLBook/)
+
+[04 · Crea una tabla y reconoce datos ausentes →](04-tablas-texto-y-null.md)
