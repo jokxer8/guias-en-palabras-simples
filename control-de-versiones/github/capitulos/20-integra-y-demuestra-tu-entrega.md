@@ -7,6 +7,8 @@ Alguien ve que corregiste un enlace, pero el archivo actual no le dice cuál fue
 **Meta:** Relaciona el reporte, la propuesta y la revisión que entregaste.  
 **Antes de empezar:** Usa `mi-primer-proyecto`, privado y propio, con la plantilla del 16 y las comprobaciones del 18. No uses la propuesta documental que quedó abierta en el 19 como si fuera una corrección.
 
+El issue dice qué falló, la propuesta muestra cómo se corrigió y el enlace a un commit identifica lo que se entregó. Recuperas el reporte del 11, la revisión del 12 y el enlace fijo del 13 para que otra persona pueda seguirlos en ese orden.
+
 ## 1. Une el problema a la evidencia
 
 - **¿Por qué?** La etiqueta de una versión y el estado de un reporte responden preguntas distintas.
@@ -30,6 +32,8 @@ Crea en tu proyecto de práctica un issue sobre un enlace ficticio que realmente
 Revisa las ramas, el cambio y las comprobaciones como en el 18. Si la prueba manual funciona y los requisitos están cumplidos, fusiona en tu repositorio privado. Comprueba el enlace en la rama predeterminada y anota un enlace permanente a la revisión que miraste. Si no puedes fusionar, registra «pendiente» y no publiques una versión como validada.
 
 Compara el antes y el después. Tu ficha de entrega debe contener el número de issue, el enlace del pull request, la revisión exacta y la prueba manual con su resultado. Como extensión, usa el capítulo 06 para una versión de práctica nueva, sin reutilizar una etiqueta existente.
+
+**Ponlo a prueba:** Imagina que alguien abre tu evidencia cuando `main` ya cambió. Indica qué enlace le muestra la revisión original y qué otra evidencia necesita para confirmar que resolvía el problema.
 
 ## Un paso más
 
