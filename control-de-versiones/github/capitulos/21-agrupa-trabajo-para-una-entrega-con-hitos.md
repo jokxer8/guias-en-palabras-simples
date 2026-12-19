@@ -4,6 +4,8 @@
 
 Planeas publicar una versión de práctica, pero entre todas las tarjetas no se ve qué queda por terminar para esa entrega.
 
+En el capítulo 05, el tablero agrupaba tareas por etapa. Ahora seleccionarás qué debe entrar en una entrega. **Hito** es ese grupo de trabajo; **Release** es la entrega ya preparada. Cerrar una de las fichas modifica el avance del hito, no publica nada.
+
 ## ¿Por qué?
 
 Un tablero puede reunir trabajo de varias entregas. Un hito hace visible qué pertenece a una versión concreta.
@@ -23,6 +25,8 @@ Usa un repositorio privado propio de práctica. En **Incidencias (Issues) → Hi
 ## ¿Cuándo usarlo?
 
 Cuando puedes nombrar el resultado de una entrega y separar lo indispensable de lo que puede esperar.
+
+**Ponlo a prueba:** Antes de cerrar la primera incidencia, predice qué ficha debe seguir pendiente y qué indicador debería cambiar. Si usas otro ejemplo, justifica cuál tarea puede esperar para la siguiente versión.
 
 ## Comprueba el resultado
 
