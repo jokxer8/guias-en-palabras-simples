@@ -9,6 +9,8 @@ Quieres probar un cambio en tu lista sin tocar la versión que ya funciona.
 
 > [Mapa de ramas: qué nombre usar y cuándo](../RAMAS-EN-PALABRAS-SIMPLES.md)
 
+Una rama es un nombre que señala un registro y avanza cuando registras cambios en ella. `git branch --show-current` te dice cuál tienes abierta; `git switch -c` crea otra desde el punto actual y pasa a trabajar allí. Al principio, los dos nombres señalan el mismo registro.
+
 ## 1. Separa el ensayo de la base
 
 - **¿Por qué?** Una rama señala la línea de trabajo donde quedarán los nuevos registros.
@@ -36,6 +38,8 @@ git log -1 --oneline
 ```
 
 Anota el identificador. Ejecuta `git switch -` solo si venías de la rama inicial y no cambiaste a otra entre medias. Comprueba con `git branch --show-current` y `git log -1 --oneline` que volviste a la base y que allí no es el mismo registro. La rama de práctica sigue disponible.
+
+**Ponlo a prueba:** Imagina que alguien abre la rama base después de tu primer registro en `practica-lista`. Predice si esa persona verá la tarea nueva y cómo lo demostrarías sin borrar ni integrar la rama.
 
 ## Un paso más
 
