@@ -20,9 +20,9 @@ Elegir filas mediante `WHERE` y fijar el orden con `ORDER BY`, incluso si dos fi
 
 `IN` acepta cualquiera de las categorías indicadas. `AND` exige también que queden hasta tres días. `ORDER BY dias ASC, id ASC` sitúa primero lo urgente y usa el identificador para desempatar.
 
-Abre una sesión de práctica nueva en SQLite. Ejecuta el bloque completo; la tabla es temporal y no necesitas datos reales.
+**Antes de ejecutar:** Lee el filtro de izquierda a derecha y separa las filas descartadas por tema, por plazo y por falta de dato. Entre las que queden, decide cuál tiene el ID más bajo.
 
-**Antes de ejecutar:** Lee el filtro de izquierda a derecha: `IN` permite uno de dos temas, `AND` pide además un plazo de tres días o menos, y `ASC` ordena de menor a mayor. Antes de ejecutar, separa las filas descartadas por tema, por plazo y por falta de dato; entre las que queden, decide cuál tiene el ID más bajo.
+Abre una sesión de práctica nueva en SQLite. Ejecuta el bloque completo; la tabla es temporal y no necesitas datos reales.
 
 ```sql
 CREATE TEMPORARY TABLE prestamos (id INTEGER PRIMARY KEY, tema TEXT, dias INTEGER);
