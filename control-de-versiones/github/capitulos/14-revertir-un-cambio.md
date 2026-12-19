@@ -6,6 +6,8 @@
 
 **Meta:** Revertir un pull request de práctica y comprobar qué se deshizo. Usa solo tu repositorio privado `mi-primer-proyecto`. **Tiempo estimado:** 15 minutos.
 
+Cerrar una propuesta sin fusionarla impide que llegue a la rama de destino. Revertir hace otra cosa: prepara una segunda propuesta para deshacer los efectos de una que ya llegó. El historial conserva tanto el cambio original como su inverso.
+
 ## 1. Crea un cambio descartable y deja evidencia
 
 **¿Por qué?** Si practicas con un arreglo real, puedes romper algo útil. Una prueba separada hace inequívoco qué se debe deshacer.
@@ -29,6 +31,8 @@
 **¿Cuándo usarlo?** Cuando un cambio ya se incorporó y necesitas deshacer sus efectos dejando registro. En un equipo, coordina antes de revertir.
 
 ![Maqueta: Pull request original; Aviso: listo.; Merged; Pull request de reversión; Aviso: en revisión.; Revisa Files changed.](../../../assets/interfaz/14-2-revertir-un-cambio.svg)
+
+**Ponlo a prueba:** Antes de abrir la segunda propuesta, anota qué línea debería salir y cuál volver. Si ves otro archivo además de `aviso-practica.md`, explica por qué no seguirías aunque la propuesta diga «Revert».
 
 **Comprueba:** La rama predeterminada vuelve a mostrar `Aviso: en revisión.`. El historial conserva la introducción del cambio y su reversión; los archivos de los capítulos 11 y 12 quedan intactos.
 
