@@ -22,7 +22,7 @@ Abre una sesión en la base de práctica del capítulo anterior. Este ejemplo no
 
 timestamptz representa un instante y no conserva el nombre de la zona original. AT TIME ZONE aplicado a ese tipo devuelve un timestamp sin zona: la hora del reloj solicitada. Un timestamp sin zona por sí solo describe una fecha y hora de calendario, no un instante único. INTERVAL representa una duración; en este ejercicio usamos minutos para no mezclar el cálculo con días de calendario o cambios de horario.
 
-**Antes de ejecutar:** `TIMESTAMPTZ` representa un instante; `-04:00` identifica el desplazamiento en la entrada. `AT TIME ZONE` muestra ese instante en el reloj de la zona indicada e `INTERVAL` representa lo que se suma. Antes de ejecutar, calcula a mano la hora UTC y la devolución local: son dos operaciones diferentes.
+**Antes de ejecutar:** `-04:00` identifica el desplazamiento en la entrada. Calcula a mano la hora UTC del retiro y la hora de devolución en Santo Domingo: son dos operaciones diferentes.
 
 ```sql
 WITH reserva AS (
