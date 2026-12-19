@@ -18,11 +18,13 @@ Separar alta, corrección y retiro y comprobar cada cambio antes de confirmar.
 
 ![Verifica el filtro → Inspecciona el cambio → Ensaya la reversión](../assets/05-recorrido.svg)
 
-Usa InnoDB. Crea el ejemplo fuera de la transacción, comprueba cada filtro con SELECT, ejecuta el cambio y observa las filas antes de ROLLBACK.
-
-**Entorno:** MySQL 8.4, conectado a una base de práctica desechable. Primero ejecuta `SELECT DATABASE();` por separado. Continúa con el resto únicamente si corresponde a tu esquema desechable.
+**Entorno:** MySQL 8.4, conectado a una base de práctica desechable.
 
 **Antes de ejecutar:** `INSERT` agrega, `UPDATE` modifica y `DELETE` elimina. Antes de modificar o eliminar, usa `SELECT` con el mismo `WHERE` para ver qué filas alcanzarías. `START TRANSACTION` empieza el grupo de cambios y `ROLLBACK` lo deshace; la preparación queda fuera. Anticipa qué IDs verás antes de deshacer y cuáles reaparecen después.
+
+El ejemplo usa InnoDB. Examina las filas cambiadas antes de `ROLLBACK`.
+
+Comprueba primero `SELECT DATABASE();` por separado. Continúa con el resto únicamente si corresponde a tu esquema desechable.
 
 ```sql
 SELECT DATABASE();
