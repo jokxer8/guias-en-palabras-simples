@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Una dirección en pantalla y una tarjeta en la mano no son la misma cosa. El **punto de montaje** es el nombre bajo el que el sistema te muestra el contenido de un medio. Piensa en una caja con una etiqueta: si alguien coloca la etiqueta en otra caja, cambia lo que encuentras al abrirla, no lo que hay en la caja anterior. Hoy vas a observar esa diferencia sin cambiar ajustes.
+
 **Antes de empezar:** En la consola que ya funciona, mira la asignación de almacenamiento sin cambiarla. Consulta: [03](03-consola-y-firmware.md).
 
 ![microSD original → YAMT → ux0: principal](../assets/04-almacenamiento.svg)
@@ -28,7 +32,7 @@ Montar una unidad es asignar un nombre al que el sistema puede acceder. El nombr
 
 ## Comprueba que lo entendiste
 
-Identifica qué unidad contiene tus aplicaciones. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
+En papel, imagina que la etiqueta de almacenamiento principal ayer correspondía a una tarjeta con tus partidas y hoy a otra vacía. Predice qué verías en pantalla y explica por qué eso no prueba que se borraron las partidas de la anterior.
 
 **Siguiente paso de práctica:** con el origen identificado, [respalda la original](07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar). Todavía no formatees.
 
