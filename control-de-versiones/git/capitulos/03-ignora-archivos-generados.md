@@ -7,6 +7,8 @@ Los informes temporales se mezclan con tu lista de tareas. No necesitas borrarlo
 **Meta:** Evita que salidas reproducibles entren al historial.  
 **Antes de empezar:** Con el repositorio de práctica del capítulo 02, confirma con `git status --short` que no hay cambios pendientes. Si ya existe `.gitignore` o `salida-practica`, detente: no los sobrescribas.
 
+`.gitignore` es un archivo de reglas, no un comando para eliminar cosas. `git check-ignore -v` le pregunta a Git qué regla hizo que ignore una ruta; `git status --short` permite ver el efecto. La regla de este ejemplo solo cubre los archivos nuevos dentro de la carpeta indicada.
+
 ## 1. Decide qué debe quedarse fuera
 
 - **¿Por qué?** Un informe que se puede regenerar no es lo mismo que el archivo que lo produce.
@@ -34,6 +36,8 @@ git status --short
 ```
 
 Comprueba que Git muestra la regla y que el estado señala `.gitignore` como nuevo, no el informe. Abre el informe para ver que sigue ahí. Si coincide, registra solo la regla con `git add -- .gitignore` y `git commit -m 'Ignora la salida del ejercicio'`.
+
+**Ponlo a prueba:** Predice si la regla también ignoraría una nota llamada `informe.txt` guardada en la raíz, fuera de `salida-practica`. Explica qué parte de la regla respalda tu respuesta antes de comprobarla.
 
 ## Un paso más
 
