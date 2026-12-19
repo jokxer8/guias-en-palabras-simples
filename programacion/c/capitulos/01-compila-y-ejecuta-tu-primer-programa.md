@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-guarda-numeros-y-muestra-un-total.md)
 
+## De qué trata este capítulo
+
+Vas a escribir un saludo que puedas abrir como programa. `hola.c` es texto que puedes editar; el **compilador** GCC lo traduce a un ejecutable. Dentro del código, `main` marca dónde empieza y `puts` muestra un mensaje en pantalla. En la terminal usarás `gcc` para construir el programa y luego abrirás el archivo que se creó. Son dos pasos distintos: si el primero falla, todavía no hay un programa nuevo que abrir.
+
 **Al terminar:** Distinguir el archivo que editas del ejecutable que crea GCC.
 
 ![Escribe hola.c → GCC lo compila → ./hola muestra el texto](../assets/01-recorrido.svg)
