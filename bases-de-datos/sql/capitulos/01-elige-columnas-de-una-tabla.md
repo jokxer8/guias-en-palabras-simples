@@ -2,9 +2,9 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## De qué trata este capítulo
+## Elegir qué mostrar, sin borrar el resto
 
-Piensa en una tabla como una ficha por libro: cada **fila** es un libro y cada **columna** es un dato, como el título. En una tabla temporal de práctica vas a pedir solo los datos que interesan: `SELECT` indica qué columnas ver, `FROM` de qué tabla vienen y `ORDER BY` en qué orden aparecen. La consulta muestra una vista de los datos; no borra ni cambia los libros.
+Imagina que preparas un cartel para el mostrador: cada libro necesita el título y si se presta, no el código interno. Las tres partes de la consulta son `SELECT` (qué columnas mostrar), `FROM` (en qué tabla buscarlas) y `ORDER BY` (cómo ordenar). La tabla sigue guardando todos sus datos.
 
 ## ¿Por qué?
 
@@ -19,6 +19,8 @@ Entender que una fila representa un libro y que elegir columnas no elimina filas
 ![Tabla → columnas elegidas → lista ordenada](../assets/01-recorrido.svg)
 
 El código de preparación crea una tabla temporal. Ejecútalo una vez en una sesión de práctica. La última consulta es la que contesta la pregunta: `SELECT` elige columnas, `FROM` indica la tabla y `ORDER BY` fija el orden de salida. Aquí puedes ordenar por el código sin mostrarlo.
+
+**Antes de ejecutar:** Lee primero la última línea: muestra `titulo` y `disponible`, pero ordena por `id`. Con los IDs 3, 1 y 2 de la preparación, señala en el papel qué libro saldrá primero y qué dos datos verás de él. `CREATE TEMPORARY TABLE` prepara un espacio para la sesión; `INSERT` carga los tres libros ficticios.
 
 ```sql
 CREATE TEMPORARY TABLE libros (
