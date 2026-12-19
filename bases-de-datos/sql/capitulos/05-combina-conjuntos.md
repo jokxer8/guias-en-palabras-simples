@@ -46,4 +46,4 @@ Encuentra lo exclusivo del turno de la tarde.
 
 [Referencia técnica](https://www.sqlite.org/lang_select.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 15 y 24.
 
-[← Anterior](04-agrupa-y-filtra-grupos.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](04-agrupa-y-filtra-grupos.md) · [Siguiente →](06-relaciona-tablas-sin-perder-filas.md)
