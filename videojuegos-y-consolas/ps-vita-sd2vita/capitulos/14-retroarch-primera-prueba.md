@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+RetroArch ofrece el menú; el **núcleo** es la pieza que reproduce el funcionamiento de una plataforma. Abrir el menú no es lo mismo que abrir el contenido. Y guardar con el menú de un juego no es lo mismo que congelar un instante con un **estado guardado** del emulador. Vas a comparar las dos acciones con una sola muestra propia o de distribución autorizada.
+
 **Antes de empezar:** Una Vita ya preparada, almacenamiento validado y un archivo de prueba de distribución autorizada.
 
 ![App → Núcleo → Prueba](../assets/14-retroarch-primera-prueba.svg)
@@ -24,5 +28,9 @@
 4. Haz un guardado **dentro del juego** y comprueba que reaparece al cerrar y volver a abrir. Prueba aparte un **estado guardado**, que congela el instante del emulador y depende más de la versión del núcleo. Cierra el contenido antes de extraer la tarjeta o apagar.
 
 **Qué debe verse:** primero el nombre del núcleo y luego una imagen que responde a los botones. Si un título abre con pantalla negra, comprueba otro archivo autorizado y conocido de esa misma plataforma antes de cambiar de núcleo. [Documentación de RetroArch](https://docs.libretro.com/).
+
+### Práctica de lectura
+
+Ves el menú de RetroArch y una partida guardada dentro del juego. Tras volver a abrirlo, esa partida carga, pero un estado instantáneo no. ¿Qué funciona realmente y qué falta revisar? No cuentes como perdido el progreso del juego si hay evidencia separada de que se conserva.
 
 [← Capítulo 13](13-apps-y-carpetas.md) · [Capítulo 15 →](15-nes-y-super-nintendo.md)
