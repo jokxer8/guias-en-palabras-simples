@@ -4,6 +4,10 @@
 
 En una biblioteca hay un título y una cantidad de ejemplares. El título se puede leer; el número de ejemplares no debe volverse negativo.
 
+## Antes de seguir
+
+Una ficha y una regla de préstamo no son lo mismo. Tanto `struct` como `class` pueden agrupar datos; la diferencia que aprovechamos es el permiso inicial: el título se puede consultar directamente, pero la clase reserva el contador para su método `prestar`. Con una copia disponible, predice los dos resultados y qué hace cada camino con el contador.
+
 ## ¿Por qué?
 
 Cuando cualquier parte del programa puede cambiar un dato, también puede romper sus reglas. Una interfaz corta deja claras las operaciones permitidas.
