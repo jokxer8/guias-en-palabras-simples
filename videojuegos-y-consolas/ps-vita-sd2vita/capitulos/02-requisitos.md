@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Imagina que tienes una tarjeta que ya funciona y otra vacía. Una es el **origen**: conserva el contenido que no quieres perder. La otra es el **destino**: solo se usará cuando puedas distinguirla sin duda. Un **respaldo** es una copia aparte que seguirá disponible aunque las dos tarjetas no estén conectadas. Antes de pensar en herramientas, clasifica qué tienes en esos tres grupos.
+
 **Antes de empezar:** Revisa qué equipo y qué tarjetas tienes. No necesitas reunir todas las herramientas de la lista. Consulta: [01](01-introduccion.md).
 
 ![Tarjeta original → Lector y PC → Tarjeta nueva](../assets/02-requisitos.svg)
@@ -33,6 +37,6 @@ Aparta cualquier disco externo no necesario. Trabaja con el equipo con alimentac
 
 ## Comprueba que lo entendiste
 
-Reúne lo necesario para tu caso sin instalar otro controlador. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
+En papel, imagina que ambas tarjetas tienen la misma capacidad y solo hay un lector. ¿Qué señal usarías para no confundirlas? Si todavía no puedes distinguirlas, la decisión correcta es planear el respaldo y no escribir en ninguna.
 
 [← Anterior: 01](01-introduccion.md) · [Siguiente: 03 →](03-consola-y-firmware.md)
