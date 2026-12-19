@@ -8,7 +8,7 @@ En el inventario, cero significa que alguien anotó que no hubo revisiones. `NUL
 
 ## ¿Por qué?
 
-Para saber si el reloj de la sala se revisó, una celda vacía no basta: puede significar cero revisiones o que nadie registró el dato.
+Para revisar el inventario necesitas separar un conteo confirmado de un dato que nadie registró. Si los mezclas, el informe puede señalar como revisado un equipo del que no sabes nada.
 
 ## ¿Para qué?
 
@@ -20,9 +20,9 @@ Distinguir los nombres de columnas, los tipos de datos y un valor que no está r
 
 El dato se escribe como texto (`'007'`) y la columna `TEXT` lo conserva así; por eso no pierde sus ceros. `INTEGER` representa un conteo. `AS` cambia la etiqueta del resultado, no el nombre guardado en la tabla. En SQLite, el tipo declarado orienta el almacenamiento; una tabla ordinaria no hace obligatorio el tipo de todas las entradas.
 
-Abre una sesión de práctica nueva en SQLite. Ejecuta el bloque completo; la tabla es temporal y no necesitas datos reales.
+**Antes de ejecutar:** `WHERE` decide qué filas pasan. `IS NULL` busca la ausencia: no se compara con `=`. Mira las tres filas e identifica el código que pasará y el que quedará fuera por tener un cero registrado.
 
-**Antes de ejecutar:** Antes del ejemplo: `AS` da un nombre de salida a una columna y `WHERE` decide qué filas pasan. `IS NULL` busca la ausencia: no se compara con `=`. Mira las tres filas e identifica el código que pasará y el que quedará fuera aunque su total también parezca vacío en algunos informes.
+Abre una sesión de práctica nueva en SQLite. Ejecuta el bloque completo; la tabla es temporal y no necesitas datos reales.
 
 ```sql
 CREATE TEMPORARY TABLE inventario (codigo TEXT, revisiones INTEGER);
