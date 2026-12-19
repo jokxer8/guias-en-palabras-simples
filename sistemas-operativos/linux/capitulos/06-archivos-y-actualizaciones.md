@@ -34,6 +34,8 @@ Encontrarás el mismo archivo por dos caminos. El explorador muestra carpetas co
 
 ![Maqueta: Actualización ordinaria; Revisa los paquetes; Misma versión de Ubuntu; Nueva versión de Ubuntu; No iniciar en esta práctica; Requiere un plan aparte.](../assets/06-2-archivos-y-actualizaciones.svg)
 
+**Aplica la idea:** el explorador muestra el archivo y `ls` no. Dibuja las dos rutas posibles y explica qué dato de `pwd` usarías para decidir si basta con cambiar de carpeta.
+
 **Comprueba:** Puedes señalar `prueba.txt` desde Archivos y desde la terminal y explicar qué actualizaste. Si solo comprobaste la lista, registra «revisado, no instalado».
 
 [Canonical: instala y actualiza Ubuntu Desktop](https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/) · [Canonical: cambiar de versión de Ubuntu](https://ubuntu.com/desktop/docs/en/latest/how-to/upgrade-ubuntu-desktop/)
