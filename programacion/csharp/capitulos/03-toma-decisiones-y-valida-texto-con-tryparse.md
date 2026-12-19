@@ -4,6 +4,10 @@
 
 La consola pide cuántas tareas quedan. A veces recibe `0`, otras veces `abc`, un número negativo o una línea vacía.
 
+## Antes de seguir
+
+`Console.ReadLine` recoge lo que escribes como texto. `int.TryParse` intenta convertir ese texto en un entero; `out` identifica dónde deja el valor convertido. El `if` todavía debe decidir si el número convertido cumple la regla. Predice qué falla primero con `abc` y qué falla con `-1`: no son el mismo problema.
+
 ## ¿Por qué?
 
 Convertir y aplicar una regla son dos comprobaciones: algo puede ser un número y aun así no ser una cantidad válida.
