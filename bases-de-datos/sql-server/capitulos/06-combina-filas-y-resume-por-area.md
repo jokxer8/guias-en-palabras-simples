@@ -18,9 +18,9 @@ LEFT JOIN conserva el área aunque no tenga tickets; `COUNT(t.id)` cuenta ticket
 
 ![Áreas y tickets → Conserva todas las áreas → Cuenta tickets reales](../assets/06-recorrido.svg)
 
-Abre una consulta de práctica en SQL Server. Las tablas `@areas` y `@tickets` son variables locales al lote; selecciona el bloque completo al ejecutarlo. `N` preserva el texto Unicode.
+**Antes de ejecutar:** `DECLARE … TABLE` prepara datos para ese lote. `LEFT JOIN` conserva las áreas; `COUNT(t.id)` cuenta los tickets y no la fila vacía del cruce. `GROUP BY` hace un resumen por área y `CASE` muestra la etiqueta correspondiente. calcula el total de Archivo. Luego piensa qué ocurriría si usaras `COUNT(*)`.
 
-**Antes de ejecutar:** `DECLARE … TABLE` prepara datos para ese lote. `LEFT JOIN` conserva las áreas; `COUNT(t.id)` cuenta los tickets y no la fila vacía del cruce. `GROUP BY` hace un resumen por área y `CASE` muestra la etiqueta correspondiente. Antes de ejecutar, calcula el total de Archivo. Luego piensa qué ocurriría si usaras `COUNT(*)`.
+Abre una consulta de práctica en SQL Server. Las tablas `@areas` y `@tickets` son variables locales al lote; selecciona el bloque completo al ejecutarlo. `N` preserva el texto Unicode.
 
 ```sql
 DECLARE @areas TABLE (id int PRIMARY KEY, nombre nvarchar(30));
