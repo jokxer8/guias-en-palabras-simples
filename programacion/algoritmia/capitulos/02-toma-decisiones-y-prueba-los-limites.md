@@ -6,6 +6,10 @@
 
 ![Lee el subtotal → ¿Alcanza RD$500? → Sí: 0 · No: 75](../assets/02-recorrido.svg)
 
+## Antes de empezar
+
+Un pedido de RD$499 paga envío, pero uno de RD$500 ya no. La diferencia no es la cuenta, sino la regla: **desde** RD$500 incluye el propio 500. En papel escribirás una **condición**, una pregunta con respuesta sí o no. El símbolo `≥` significa «mayor o igual que». Para saber si la regla quedó bien, mirarás tres pedidos: uno justo debajo, uno en el límite y uno justo por encima.
+
 ## ¿Por qué?
 Un pedido viaja gratis desde RD$500. Si escribes la regla sin aclarar qué pasa exactamente con RD$500, el resultado puede cambiar sin que lo notes.
 
