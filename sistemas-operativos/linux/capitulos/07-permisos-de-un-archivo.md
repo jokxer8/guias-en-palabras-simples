@@ -58,6 +58,8 @@ chmod u+w permisos-practica/prueba.txt &&
 
 ![Maqueta: Antes · propietario rw-; chmod u-w; No se puede escribir; Después · propietario r--; chmod u+w; Recuperas la escritura.](../assets/07-2-permisos-de-un-archivo.svg)
 
+**Aplica la idea:** partiendo de `-rw-r--r--`, anota el estado antes, después de quitar la escritura al propietario y después de recuperarla. Señala qué bits no deberían cambiar y por qué mirar solo al grupo no demuestra que la orden funcionó.
+
 **Comprueba:** En tu copia, la primera comprobación informa que no se puede escribir y la segunda que se recuperó la escritura. El grupo y los demás no cambian; `Documentos/prueba.txt` queda intacto.
 
 [GNU Coreutils: permisos simbólicos](https://www.gnu.org/software/coreutils/manual/html_node/Setting-Permissions.html)
