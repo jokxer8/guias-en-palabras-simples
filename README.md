@@ -62,9 +62,9 @@ Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por
 
 ## Cómo estudiar aquí
 
-1. **Lee el ejemplo.** Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**
-2. **Pruébalo.** Cambia un dato o repite el ejemplo con uno tuyo.
-3. **Comprueba el resultado.** El capítulo te dice qué debería pasar. Si no coincide, revisa el dato o el paso que cambiaste.
+1. **Entiende las piezas.** Empieza por la situación y la explicación de los términos. Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**
+2. **Predice antes de probar.** Cuenta con tus palabras qué hace cada paso y qué esperas que ocurra. Después compara tu predicción con el resultado.
+3. **Resuelve un caso distinto.** Toma tus propias decisiones y usa las pistas si te atascas. Consulta la solución al final: no necesitas copiarla para empezar.
 
 ## Cómo leer el estado de una práctica
 
