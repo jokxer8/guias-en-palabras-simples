@@ -2,6 +2,10 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-permisos-de-un-archivo.md)
 
+## Antes de seguir
+
+Abre dos ventanas de un mismo programa: hay un programa instalado, pero puede haber dos **procesos** en ejecución, cada uno con su propio número o **PID**. Un **servicio** es una tarea administrada; puede usar uno o varios procesos. `ps` te ayuda a identificar un proceso concreto y `systemctl` muestra el estado de la unidad del servicio. Piensa qué respondería cada herramienta si ves dos terminales abiertas.
+
 **Antes de empezar:** Usa la terminal de Ubuntu en la VM. El 07 ya mostró la diferencia entre observar y cambiar. Consulta: [04](04-instala-linux-en-una-maquina-virtual.md), [06](06-archivos-y-actualizaciones.md).
 
 **Meta:** Identificar tu terminal y consultar un servicio habitual de Ubuntu sin detener, reiniciar ni instalar nada. **Tiempo estimado:** 10 minutos.
