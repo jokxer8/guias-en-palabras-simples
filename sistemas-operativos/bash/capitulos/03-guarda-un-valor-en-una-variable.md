@@ -2,6 +2,10 @@
 
 [← Capítulo 02](02-argumentos-y-comillas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: capítulo 04](04-conecta-comandos-con-tuberias.md)
 
+## Antes de seguir
+
+En el capítulo 02 usaste comillas para que un argumento con espacios no se dividiera. Hoy cambiarás el texto en un solo lugar. `titulo='Informe de práctica'` da al valor el nombre `titulo`; `$titulo` pide recuperarlo. Con comillas dobles, Bash lo lee y conserva sus espacios; con comillas simples, conserva el signo ` como texto. Antes de probar, explica cuál de los dos formatos mostraría el nombre en vez de su valor.
+
 Si escribes el nombre de un informe cinco veces, corregirlo luego da más trabajo.
 
 **Meta:** Reutiliza una frase sin separar sus palabras.  
