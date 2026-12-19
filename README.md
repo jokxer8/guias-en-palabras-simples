@@ -4,7 +4,7 @@
 
 Guías gratuitas en español para aprender tecnología desde cero. Aquí aprendes con ejemplos, haces una práctica y compruebas si funcionó.
 
-**185 capítulos en 15 guías.** Ocho rutas completas, seis nuevas en desarrollo y el recorrido independiente de PlayStation Vita.
+**187 capítulos en 16 guías.** Ocho rutas completas, siete en desarrollo y el recorrido independiente de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -27,12 +27,14 @@ Busca por tema. Si no sabes nada de programación, [empieza con lápiz y papel](
 
 ### [Programación](programacion/README.md)
 
-Aprende a resolver problemas y a escribir tus primeros programas. Las cuatro rutas de Programación completan **53 capítulos**: Algoritmia 13, C 14, C++ 13 y C# 13.
+Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **55 capítulos** en cinco guías: Algoritmia 13, C 14, C++ 13 y C# 13.
 
 - **[Algoritmia desde cero](programacion/algoritmia/README.md):** Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 - **[C desde cero](programacion/c/README.md):** Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 - **[C++ desde cero](programacion/cpp/README.md):** Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje.
 - **[C# desde cero](programacion/csharp/README.md):** Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
+
+- **[Python desde cero](programacion/python/README.md):** Usa Python 3 desde tu primer mensaje hasta un verificador de archivos. En desarrollo, 2 capítulos.
 
 ### [Control de versiones](control-de-versiones/README.md)
 
