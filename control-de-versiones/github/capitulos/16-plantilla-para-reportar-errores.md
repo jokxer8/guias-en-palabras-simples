@@ -6,6 +6,8 @@
 
 **Meta:** Convertir el ejemplo del capítulo 11 en una plantilla reutilizable en tu repositorio privado `mi-primer-proyecto`. **Tiempo estimado:** 12 minutos.
 
+Una plantilla no informa de un error por sí sola: ofrece preguntas que guían a quien lo reporta. Sus datos iniciales, como `name` y `about`, anuncian la plantilla; el cuerpo pide evidencia. La carpeta `.github/ISSUE_TEMPLATE/` indica a GitHub dónde encontrarla.
+
 ## 1. Convierte un buen reporte en preguntas
 
 **¿Por qué?** Un título como «No funciona» no permite repetir el problema.
@@ -48,6 +50,8 @@ about: Explica cómo reproducir un fallo y qué debería pasar.
 **¿Cuándo usarlo?** Después de crear o cambiar una plantilla, antes de decirle al equipo que la use.
 
 ![Maqueta: Issues → New issue; Elige Reporte de error; Todavía no se publica; Editor del issue; Tres secciones visibles; Completa la prueba y cancela.](../../../assets/interfaz/16-2-plantilla-para-reportar-errores.svg)
+
+**Ponlo a prueba:** Imagina un botón «Imprimir» que abre la pantalla equivocada. Sin publicar nada, decide qué escribirías en cada campo y qué eliminarías si el formulario pidiera información innecesaria.
 
 **Comprueba:** Otra persona podría escribir un reporte concreto con la plantilla. La práctica se verifica en el editor sin publicar un issue de relleno.
 
