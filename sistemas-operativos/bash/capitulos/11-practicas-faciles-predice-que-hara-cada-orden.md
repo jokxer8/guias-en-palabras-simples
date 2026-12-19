@@ -2,11 +2,9 @@
 
 [Anterior](10-genera-un-informe-repetible.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](12-practicas-intermedias-crea-un-resumen-a-partir-de-una-lista.md)
 
-## Antes de seguir
+Un compañero te enseña tres órdenes que parecen iguales. Antes de ejecutarlas, explica cuántos argumentos reciben y qué salida puedes esperar.
 
 En las prácticas anteriores cambiaste datos y comprobaste salidas. Ahora haz la lectura al revés: antes de ejecutar, señala en cada caso qué texto es dato, qué símbolo cambia su interpretación y qué esperarías observar. La predicción explica el mecanismo, no solo el resultado.
-
-Un compañero te enseña tres órdenes que parecen iguales. Antes de ejecutarlas, explica cuántos argumentos reciben y qué salida puedes esperar.
 
 ## ¿Por qué?
 
