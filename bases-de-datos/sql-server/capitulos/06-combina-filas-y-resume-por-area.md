@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Un área sin casos debe aparecer con cero
+
+Archivo no tiene tickets. Si lo quitas del informe, nadie sabrá si el área está sin casos o simplemente no se incluyó. Vas a mostrarla con un cero explícito.
+
 ## ¿Por qué?
 
 En una mesa de ayuda, el área sin solicitudes también importa. Si desaparece del informe, no sabes si es cero o si olvidaste registrarla.
@@ -15,6 +19,8 @@ LEFT JOIN conserva el área aunque no tenga tickets; `COUNT(t.id)` cuenta ticket
 ![Áreas y tickets → Conserva todas las áreas → Cuenta tickets reales](../assets/06-recorrido.svg)
 
 Abre una consulta de práctica en SQL Server. Las tablas `@areas` y `@tickets` son variables locales al lote; selecciona el bloque completo al ejecutarlo. `N` preserva el texto Unicode.
+
+**Antes de ejecutar:** `DECLARE … TABLE` prepara datos para ese lote. `LEFT JOIN` conserva las áreas; `COUNT(t.id)` cuenta los tickets y no la fila vacía del cruce. `GROUP BY` hace un resumen por área y `CASE` muestra la etiqueta correspondiente. Antes de ejecutar, calcula el total de Archivo. Luego piensa qué ocurriría si usaras `COUNT(*)`.
 
 ```sql
 DECLARE @areas TABLE (id int PRIMARY KEY, nombre nvarchar(30));
