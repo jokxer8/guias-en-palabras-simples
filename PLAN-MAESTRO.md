@@ -35,6 +35,12 @@ flowchart LR
   F --> B
 ```
 
+## Cómo está escrito cada capítulo
+
+Primero presenta una situación concreta y el resultado que el lector podrá reconocer. Antes de pedirle que escriba o ejecute algo, explica el concepto y el comando, función o control protagonista en palabras simples. Distingue dónde va cada cosa: archivo, terminal, ventana de consulta, navegador o interfaz del equipo.
+
+Después conserva las cuatro preguntas: **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**. En el paso a paso, muestra un resultado esperado y cómo reconocer al menos un tropiezo frecuente cuando corresponda. La práctica final pide cambiar algo y comprobarlo; deja pistas y solución separadas. En un tema conceptual, sustituye comandos innecesarios por una observación o decisión que se pueda comprobar.
+
 <a name="próximos-capítulos-por-guía"></a>
 
 ## Estado y próximos pasos por guía
