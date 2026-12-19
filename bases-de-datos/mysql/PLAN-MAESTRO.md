@@ -11,8 +11,8 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 | 03 | [Consulta, ordena y pagina un catálogo](capitulos/03-consulta-ordena-y-pagina.md) (3–4,6,9,13,70) | Publicado |
 | 04 | [Diseña una tabla y comprueba cómo cambia](capitulos/04-disena-y-modifica-una-tabla.md) (7, 25–27 y 40) | Publicado |
 | 05 | [Da de alta, corrige y retira filas con control](capitulos/05-cambia-filas-y-verifica.md) (8, 10–12 y 45) | Publicado |
-| 06 | pedidos, agrupaciones y uniones (14–18,53,60) | Pendiente |
-| 07 | texto, fecha, zona y datos faltantes (19–23,57) | Pendiente |
+| 06 | [Resume pedidos sin ocultar clientes](capitulos/06-resume-pedidos-y-clientes.md) (['Clientes y pedidos', 'Agrupa por ID', 'Lee cantidad y total']) | Publicado |
+| 07 | [Limpia texto y convierte una hora](capitulos/07-limpia-texto-y-convierte-una-hora.md) (['Entrada en UTC', 'Cambia de zona', 'Lee fecha local']) | Publicado |
 | 08 | vistas, claves, índices y búsqueda (24,31–32) | Pendiente |
 | 09 | rutinas, JSON y sentencias parametrizadas (30,33–35,37,39) | Pendiente |
 | 10 | administración local y diagnóstico (28–29,36,38,41,43–44,46,55–56,68–69) | Pendiente |
@@ -27,3 +27,5 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 **Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
 
 **Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.
+
+**Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.

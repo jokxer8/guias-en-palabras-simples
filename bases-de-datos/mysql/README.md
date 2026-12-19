@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 5 capítulos publicados.
+**Estado:** En desarrollo · 7 capítulos publicados.
 
 Trabaja con el motor MySQL.
 
@@ -16,7 +16,7 @@ Un cliente mysql y acceso autorizado a un servidor de práctica. Usa solo regist
 
 [Abre el primer capítulo](capitulos/01-identifica-tu-servidor-y-tu-base.md).
 
-**Último capítulo:** [05 · Da de alta, corrige y retira filas con control](capitulos/05-cambia-filas-y-verifica.md).
+**Último capítulo:** [07 · Limpia texto y convierte una hora](capitulos/07-limpia-texto-y-convierte-una-hora.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Una cafetería de práctica tiene precios de 78,50 y 62,25. Al elegir el tipo de
 
 ## Qué viene después
 
-**02 · Elige tipos para precios, texto y datos ausentes** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+**08 · vistas, claves, índices y búsqueda** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html)

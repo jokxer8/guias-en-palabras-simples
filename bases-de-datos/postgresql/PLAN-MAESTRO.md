@@ -11,8 +11,8 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 | 03 | [Tiempo, zonas e intervalos](capitulos/03-tiempo-zonas-e-intervalos.md) (3) | Publicado |
 | 04 | [Crea una tabla y reconoce datos ausentes](capitulos/04-tablas-texto-y-null.md) (4–7) | Publicado |
 | 05 | [Confirma altas y cambios con RETURNING](capitulos/05-altas-y-cambios-con-returning.md) (8–9) | Publicado |
-| 06 | JSONB y agregación (10–11) | Pendiente |
-| 07 | CTE, ventanas y recursión (12–14) | Pendiente |
+| 06 | [Lee y resume atributos con JSONB](capitulos/06-lee-y-resume-atributos-jsonb.md) (['Documento JSONB', 'Extrae un campo', 'Agrupa por zona']) | Publicado |
+| 07 | [Organiza consultas con CTE y ventanas](capitulos/07-organiza-consultas-con-cte-y-ventanas.md) (['Nombra el conjunto', 'Numera por zona', 'Filtra en otro paso']) | Publicado |
 | 08 | funciones, disparadores y diseño (15–16,18–19,22) | Pendiente |
 | 09 | CSV y acceso desde una app (17,25–26) | Pendiente |
 | 10 | roles y privacidad (20–21; criptografía solo conceptos) | Pendiente |
@@ -27,3 +27,5 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 **Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
 
 **Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.
+
+**Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.

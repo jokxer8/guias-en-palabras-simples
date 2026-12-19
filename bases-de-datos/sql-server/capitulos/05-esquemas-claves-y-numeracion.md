@@ -57,4 +57,4 @@ Antes de ROLLBACK, consulta si hay comprobantes repetidos. No insertes un duplic
 
 [Referencia técnica](https://learn.microsoft.com/en-us/sql/t-sql/statements/create-sequence-transact-sql) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/), capítulos 15–16, 35, 53–58, 70, 78, 88 y 111.
 
-[← Anterior](04-variables-fechas-y-decisiones.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](04-variables-fechas-y-decisiones.md) · [Siguiente →](06-combina-filas-y-resume-por-area.md)

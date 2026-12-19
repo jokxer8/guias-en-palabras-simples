@@ -50,4 +50,4 @@ Ensaya el cambio con un ID que no existe, el 9. Revisa el registro original.
 
 [Referencia técnica](https://www.postgresql.org/docs/current/sql-update.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/), capítulos 8–9.
 
-[← Anterior](04-tablas-texto-y-null.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](04-tablas-texto-y-null.md) · [Siguiente →](06-lee-y-resume-atributos-jsonb.md)

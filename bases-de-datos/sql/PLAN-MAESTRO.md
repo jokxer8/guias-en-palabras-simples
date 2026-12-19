@@ -11,8 +11,8 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 | 03 | [Ordena y filtra resultados](capitulos/03-ordena-y-filtra-resultados.md) (8–13) | Publicado |
 | 04 | [Agrupa filas y filtra grupos](capitulos/04-agrupa-y-filtra-grupos.md) (7, 13, 39–43) | Publicado |
 | 05 | [Combina y compara conjuntos](capitulos/05-combina-conjuntos.md) (15 y 24) | Publicado |
-| 06 | claves y relaciones, JOIN (18,36,50,57) | Pendiente |
-| 07 | existencia y subconsultas (17,52) | Pendiente |
+| 06 | [Relaciona tablas sin perder filas](capitulos/06-relaciona-tablas-sin-perder-filas.md) (['Equipos y solicitudes', 'Cruza por el ID', 'Detecta equipos sin filas']) | Publicado |
+| 07 | [Pregunta si existe una fila relacionada](capitulos/07-pregunta-si-existe-una-fila.md) (['Recorre un equipo', 'Busca coincidencias', 'Conserva sí o no']) | Publicado |
 | 08 | crear y poblar tablas de laboratorio (20–21,25–26,49) | Pendiente |
 | 09 | editar y eliminar dentro de una transacción desechable (19,29–33,56) | Pendiente |
 | 10 | CTE, ventanas y duplicados (38,40,44–46) | Pendiente |
@@ -27,3 +27,5 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 **Capítulo 01:** Ejecutado en SQLite 3.55.0: se comprobaron las filas y ambos órdenes.
 
 **Capítulos 04–05:** Ejecutados en SQLite 3.55.0; siete comprobaciones entre ambos. No se probaron otros motores.
+
+**Capítulos 06–07:** Seis comprobaciones ejecutadas en SQLite 3.55.0.

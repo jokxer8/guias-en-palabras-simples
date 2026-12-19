@@ -4,7 +4,7 @@
 
 [← Documentación técnica](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 5 capítulos publicados.
+**Estado:** En desarrollo · 7 capítulos publicados.
 
 De texto fuente a un documento PDF.
 
@@ -16,7 +16,7 @@ Un editor de texto y una distribución de LaTeX que incluya pdfLaTeX. No se nece
 
 [Abre el primer capítulo](capitulos/01-compila-tu-primer-pdf.md).
 
-**Último capítulo:** [05 · Presenta datos en tablas](capitulos/05-presenta-datos-en-tablas.md).
+**Último capítulo:** [07 · Cita y comprueba tus referencias](capitulos/07-cita-y-comprueba-referencias.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Escribe una observación de lluvia en un `.tex`. Cambia solo «por la mañana» 
 
 ## Qué viene después
 
-**02 · Prepara la portada de tu primer informe** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+**08 · clases, contadores y macros** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://www.latex-project.org/help/documentation/)

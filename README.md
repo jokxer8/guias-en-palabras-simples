@@ -4,7 +4,7 @@
 
 Guías gratuitas en español para aprender tecnología desde cero. Aquí aprendes con ejemplos, haces una práctica y compruebas si funcionó.
 
-**187 capítulos en 16 guías.** Ocho rutas completas, siete en desarrollo y el recorrido independiente de PlayStation Vita.
+**199 capítulos en 16 guías.** Ocho rutas completas, siete en desarrollo y el recorrido independiente de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -27,7 +27,7 @@ Busca por tema. Si no sabes nada de programación, [empieza con lápiz y papel](
 
 ### [Programación](programacion/README.md)
 
-Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **55 capítulos** en cinco guías: Algoritmia 13, C 14, C++ 13 y C# 13.
+Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **55 capítulos** en cinco guías: Algoritmia 13, C 14, C++ 13, C# 13 y Python 2.
 
 - **[Algoritmia desde cero](programacion/algoritmia/README.md):** Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 - **[C desde cero](programacion/c/README.md):** Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
@@ -46,15 +46,15 @@ Aprende a resolver problemas y a escribir tus primeros programas. Programación 
 - **[Linux](sistemas-operativos/linux/README.md)** · Completa, 21 capítulos. Aprende a usar el sistema, revisar servicios y recuperar una copia.
 - **[Bash](sistemas-operativos/bash/README.md)** · Completa, 13 capítulos. Da instrucciones a la terminal y automatiza tareas.
 
-- **[PowerShell](sistemas-operativos/powershell/README.md)** · En desarrollo, 5 capítulos. Automatiza tareas trabajando con objetos.
+- **[PowerShell](sistemas-operativos/powershell/README.md)** · En desarrollo, 7 capítulos. Automatiza tareas trabajando con objetos.
 
 ### [Bases de datos](bases-de-datos/README.md)
 
-Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Cada ruta tiene cinco capítulos publicados.
+Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Cada ruta tiene siete capítulos publicados.
 
 ### [Documentación técnica](documentacion-tecnica/README.md)
 
-- **[LaTeX](documentacion-tecnica/latex/README.md)** · En desarrollo, 5 capítulos. Prepara tu primer PDF desde un archivo de texto.
+- **[LaTeX](documentacion-tecnica/latex/README.md)** · En desarrollo, 7 capítulos. Prepara tu primer PDF desde un archivo de texto.
 
 ### [Videojuegos y consolas](videojuegos-y-consolas/README.md)
 

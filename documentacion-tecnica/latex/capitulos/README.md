@@ -2,12 +2,14 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 5 capítulos publicados.
+**Estado:** En desarrollo · 7 capítulos publicados.
 
 1. [Compila tu primer PDF](./01-compila-tu-primer-pdf.md)
 2. [Prepara la portada de tu primer informe](./02-prepara-la-portada-de-tu-primer-informe.md)
 3. [Añade encabezado y pie](./03-anade-encabezado-y-pie.md)
 4. [Organiza secciones y tipografía](./04-organiza-secciones-y-tipografia.md)
 5. [Presenta datos en tablas](./05-presenta-datos-en-tablas.md)
+6. [Escribe fórmulas que se puedan leer](./06-escribe-formulas-que-se-puedan-leer.md)
+7. [Cita y comprueba tus referencias](./07-cita-y-comprueba-referencias.md)
 
-**Siguiente:** 06 · fórmulas (pendiente).
+**Siguiente:** 08 · clases, contadores y macros (pendiente).

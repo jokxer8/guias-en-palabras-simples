@@ -53,4 +53,4 @@ En ese mismo esquema agrega solo el registro 24, Guía, 1 y consérvalo.
 
 [Referencia técnica](https://dev.mysql.com/doc/refman/8.4/en/commit.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/), capítulos 8, 10–12 y 45.
 
-[← Anterior](04-disena-y-modifica-una-tabla.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](04-disena-y-modifica-una-tabla.md) · [Siguiente →](06-resume-pedidos-y-clientes.md)

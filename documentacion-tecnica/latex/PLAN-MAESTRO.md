@@ -11,8 +11,8 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 | 03 | [Añade encabezado y pie](capitulos/03-anade-encabezado-y-pie.md) (3) | Publicado |
 | 04 | [Organiza secciones y tipografía](capitulos/04-organiza-secciones-y-tipografia.md) (4) | Publicado |
 | 05 | [Presenta datos en tablas](capitulos/05-presenta-datos-en-tablas.md) (5) | Publicado |
-| 06 | fórmulas (6) | Pendiente |
-| 07 | bibliografía y citas (7–8) | Pendiente |
+| 06 | [Escribe fórmulas que se puedan leer](capitulos/06-escribe-formulas-que-se-puedan-leer.md) (['Expresión en texto', 'Agrupa con llaves', 'Comprueba el PDF']) | Publicado |
+| 07 | [Cita y comprueba tus referencias](capitulos/07-cita-y-comprueba-referencias.md) (['Llave en el texto', 'Entrada bibliográfica', 'Dos compilaciones']) | Publicado |
 | 08 | clases, contadores y macros (9–10,13) | Pendiente |
 | 09 | gráfica (11) | Pendiente |
 | 10 | presentaciones y póster (12,16) | Pendiente |
@@ -27,3 +27,5 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 **Capítulo 01:** Revisión documental; el entorno de prueba no tiene los formatos de LaTeX necesarios para compilar.
 
 **Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.
+
+**Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.
