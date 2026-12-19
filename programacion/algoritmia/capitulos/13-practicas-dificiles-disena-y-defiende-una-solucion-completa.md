@@ -2,6 +2,10 @@
 
 [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de seguir
+
+El mismo pedido tiene dos datos con funciones distintas: la hora decide dónde se muestra y el código decide cuál buscas. Necesitas un orden estable, es decir, que no cambie la llegada relativa de los empates, y un índice, una tabla de búsqueda por código. Escribe una prueba para cada regla antes de combinarlas.
+
 ## ¿Por qué?
 La tienda necesita un listado por hora y poder consultar un pedido por su código. Si dos pedidos tienen la misma hora, conserva el orden en que llegaron.
 
