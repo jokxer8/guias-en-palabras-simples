@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Un catálogo puede mostrar un libro aunque todavía no lo hayas abierto. Con RetroFlow, **detectar** significa encontrarse con una entrada; **mostrar arte** es añadirle una imagen; **lanzar** es intentar abrirla con su aplicación. Esas tres señales se comprueban por separado.
+
 **Antes de empezar:** Comprueba antes un juego por plataforma directamente en su emulador.
 
 ![Carpeta → Categoría → Abrir](../assets/24-retroflow-biblioteca.svg)
@@ -37,5 +41,9 @@ ux0:
 ~~~
 
 **Resultado reportado:** biblioteca con categorías y arte, e integración PSP/PS1. **Tu comprobación:** abre una muestra desde RetroFlow y vuelve al menú. Si falta el arte pero abre, regístralo como un problema visual.
+
+### Práctica de lectura
+
+Una muestra autorizada abre desde su emulador y se ve en el catálogo, pero no tiene portada. Clasifica el resultado como fallo de lectura, ausencia de arte o falta de prueba. ¿Qué carpeta mantendrías sin mover y por qué?
 
 [← Capítulo 23](23-neo-geo-finalburn-neo.md) · [Capítulo 25 →](25-imagen-y-respaldo-nas.md)
