@@ -4,6 +4,10 @@
 
 ![Encuentra por ID → valida → modifica → ordena una copia](../assets/12-recorrido.svg)
 
+## Antes de seguir
+
+Un ID es la identidad del registro, no la posición que ocupa. Dibuja el vector antes de buscar y otra vez después del cambio; después dibuja por separado la vista que ordenarás. Con una búsqueda sin coincidencia, predice cuáles de esos dibujos deben quedarse iguales.
+
 ## ¿Por qué?
 Buscar y cambiar son pasos distintos: una búsqueda fallida no debería mover tus datos.
 
