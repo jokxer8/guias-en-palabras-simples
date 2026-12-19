@@ -6,6 +6,8 @@
 
 **Meta:** Comparar dos cambios sobre la misma línea sin tocar la rama principal. **Tiempo estimado:** 15 minutos.
 
+Dos ramas pueden partir del mismo texto, hacer ediciones válidas por separado y aun así no poder unirse automáticamente. **Resolver** no es elegir al azar un lado: es acordar qué debe quedar y revisar el resultado en la propuesta.
+
 ## 1. Crea un conflicto en un lugar seguro
 
 - **¿Por qué?** Si dos ramas cambian la misma línea de forma incompatible, Git no sabe qué versión conservar.
@@ -36,7 +38,9 @@
 
 **Si falta el botón:** el editor web solo resuelve determinados conflictos de texto. En esta práctica, comprueba primero que ambas ramas partieron de gris y que guardaste cada cambio en su propia rama. Si el editor está restringido, no cambies permisos ni reglas para seguir: haz la comprobación como lectura.
 
-**Comprueba:** el aviso de conflicto se resolvió, el diff pasa de azul a verde y `main` no recibió ningún cambio. Si solo leíste, explica en qué rama se guardaría la resolución.
+**Ponlo a prueba:** Antes de abrir el editor, apunta qué color corresponde a cada rama y cuál acordaste conservar. Explica por qué guardar la resolución en la rama de la propuesta no cambia por sí solo `main`.
+
+**Comprueba:** el aviso de conflicto se resolvió, la comparación refleja el texto acordado y `main` no recibió ningún cambio. Si solo leíste, explica en qué rama se guardaría la resolución.
 
 [GitHub Docs: resolver conflictos de texto en el navegador](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-on-github)
 
