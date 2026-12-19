@@ -4,6 +4,8 @@
 
 Una persona nueva tiene que confiar en el guion del capítulo 12. En vez de añadir otra función, vas a demostrar que funciona con nombres difíciles y que no entrega un informe a medias cuando falla.
 
+Un **caso de prueba** combina una entrada concreta con resultados esperados. Escribe una tabla antes de ejecutar: escena, informe, avisos, código de salida y estado de la entrada. Aquí importa por separado que no haya informe parcial y que el archivo fuente se conserve; un estado de error no demuestra ninguna de las dos cosas.
+
 ## ¿Por qué?
 
 Un informe puede verse correcto en una prueba y aun así perder datos con una ruta con espacios o después de una fila inválida.

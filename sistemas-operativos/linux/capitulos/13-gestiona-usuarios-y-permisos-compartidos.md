@@ -2,6 +2,10 @@
 
 [Anterior](12-entiende-la-red-de-tu-maquina-virtual.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](14-configura-y-comprueba-un-servicio-de-laboratorio.md)
 
+## Antes de seguir
+
+El capítulo 07 separaba lectura de escritura. Ahora imagina una puerta y una hoja: el permiso de paso permite llegar a la hoja; el de lectura permite ver su contenido. `getent` confirma si los nombres de práctica están libres, `chgrp` asigna el grupo y `chmod` fija los permisos. Antes de ejecutar, predice qué pasaría si la cuenta pudiera leer la hoja pero no atravesar la carpeta.
+
 Una persona debe consultar un informe, pero no debería cambiarlo ni abrirlo desde cualquier cuenta.
 
 ## ¿Por qué?

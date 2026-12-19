@@ -2,6 +2,10 @@
 
 [Anterior](16-opera-y-recupera-tu-laboratorio.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](18-documenta-y-comprueba-la-recuperacion.md)
 
+## Antes de seguir
+
+Una dirección local como `127.0.0.1` apunta a la misma VM. Un **puerto** distingue puntos de conexión dentro de ella. `systemctl` indica si arrancó la unidad, `ss` si hay una escucha y `curl` si responde la página; `journalctl` aporta mensajes del arranque. Si `curl` falla, todavía no sabes cuál de las comprobaciones anteriores explica el síntoma.
+
 La página de prueba dejó de abrir. Antes de reiniciar algo o tocar el cortafuegos, averigua si el servicio arrancó, dónde escucha y qué dejó escrito.
 
 ## ¿Por qué?

@@ -12,7 +12,7 @@ Si escribes `dos palabras`, tú ves una frase, pero Bash puede entregarle al com
 
 **¿Por qué?** Para ti «dos palabras» es una frase. Sin comillas, Bash interpreta el espacio como separación entre dos palabras de la orden.
 
-**¿Para qué?** Las comillas te ayudan a pasar una frase o un nombre de archivo con espacios como un solo dato. Cada dato que entregas al comando se llama *argumento*.
+**¿Para qué?** Las comillas te ayudan a pasar una frase o un nombre de archivo con espacios como un solo dato.
 
 **¿Cómo?** En una sesión Bash como la del capítulo 01, ejecuta las dos líneas. El formato rodea cada texto con corchetes para ayudarte a verlo; no modifica archivos.
 
@@ -36,7 +36,7 @@ flowchart LR
  A -->|"con comillas"| C["un solo dato"]
 ~~~
 
-**Comprueba:** predice la salida con «informe semanal» y repite la prueba con y sin comillas. Debes poder señalar cada argumento por separado. Más adelante veremos por qué las comillas simples y dobles no siempre hacen lo mismo.
+**Comprueba:** predice la salida con «informe semanal» y repite la prueba con y sin comillas. Después diseña una orden que muestre dos etiquetas en dos líneas: `Sala Norte` en una y `pendiente` en otra. Comprueba que cada línea tiene un solo par de corchetes y explica por qué uno de los dos datos necesita comillas. Más adelante veremos por qué las comillas simples y dobles no siempre hacen lo mismo.
 
 **Fuente:** [Comillas en el manual oficial de GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Quoting.html).
 

@@ -2,6 +2,10 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](02-elige-y-prueba-linux.md) · [Siguiente →](04-instala-linux-en-una-maquina-virtual.md)
 
+## Antes de seguir
+
+Piensa en la ISO como un disco de instalación guardado en un archivo. Antes de arrancarlo necesitas contestar dos preguntas distintas: de quién viene la lista de huellas y si tu archivo coincide con la huella de esa lista. La **firma** autentica la lista si confías en la clave de Ubuntu; la **huella** permite comprobar los bytes de tu copia. Si la firma es correcta pero la huella no coincide, todavía no puedes usar el archivo.
+
 **Antes de empezar:** Ten la arquitectura del equipo y una edición compatible. Trabaja en tu sistema actual, sin arrancar la descarga. Consulta: [02](02-elige-y-prueba-linux.md).
 
 **Meta:** elegir la imagen correcta y comprobarla antes de arrancar. No necesitas grabar un USB ni instalar Linux para hacer este capítulo. **Tiempo estimado:** 12 minutos, sin contar la descarga.
@@ -39,6 +43,8 @@ Compara los 64 caracteres hexadecimales con la línea de ese archivo exacto en e
 **¿Cuándo usarlo?** Cada vez que cambies de versión, arquitectura o archivo descargado, aunque el nombre se parezca.
 
 ![Maqueta de comprobación: firma verificada primero y huella completa coincidente después; las huellas abreviadas solo ilustran.](../assets/03-2-verificar.svg)
+
+**Aplica la idea:** alguien descarga una ISO que no coincide con la huella de la lista firmada. Redacta en una frase qué resultado sí conoce, qué resultado falta y por qué no debería arrancar la ISO.
 
 ## Elige cómo continuar
 

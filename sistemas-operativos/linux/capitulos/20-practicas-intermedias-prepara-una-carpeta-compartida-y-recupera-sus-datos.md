@@ -2,6 +2,10 @@
 
 [Anterior](19-practicas-faciles-reconoce-y-revisa-tu-entorno.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md)
 
+## Antes de seguir
+
+Traza tres columnas: **quién puede entrar**, **qué se guardó** y **qué se recuperó**. Los permisos son reglas de acceso; el temporizador solo programa la tarea; restaurar implica poder leer un contenido recuperado en otro lugar. Decide qué mostrarías en cada columna antes de ir a la VM.
+
 Quieres que otra cuenta lea una entrega del laboratorio, pero no que la modifique. Además necesitas demostrar que puedes recuperarla desde una copia.
 
 ## ¿Por qué?

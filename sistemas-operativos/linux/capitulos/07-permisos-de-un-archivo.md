@@ -2,6 +2,10 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-archivos-y-actualizaciones.md) · [Siguiente →](08-procesos-y-servicios.md)
 
+## Antes de seguir
+
+Un archivo puede abrirse sin dejarte guardar cambios. Un **permiso** es una regla de acceso: `r` permite leer, `w` escribir y `x` ejecutar un archivo. Volverás al archivo del capítulo 06, pero trabajarás con una copia: `ls -l` muestra sus permisos y `chmod u-w` retira solo el permiso de escritura del propietario. Antes de probar, predice qué letra desaparecerá y cuál debe seguir allí.
+
 **Antes de empezar:** Abre la terminal en Documentos. Trabaja con una copia nueva y como usuario normal. Consulta: [06](06-archivos-y-actualizaciones.md).
 
 **Meta:** Usar una copia de `prueba.txt` de la práctica anterior para leer y cambiar un permiso de forma reversible. **Tiempo estimado:** 12 minutos.
@@ -53,6 +57,8 @@ chmod u+w permisos-practica/prueba.txt &&
 **¿Cuándo usarlo?** Cuando necesites comprobar qué permiso explica un cambio concreto, sin tocar otros archivos.
 
 ![Maqueta: Antes · propietario rw-; chmod u-w; No se puede escribir; Después · propietario r--; chmod u+w; Recuperas la escritura.](../assets/07-2-permisos-de-un-archivo.svg)
+
+**Aplica la idea:** partiendo de `-rw-r--r--`, anota el estado antes, después de quitar la escritura al propietario y después de recuperarla. Señala qué bits no deberían cambiar y por qué mirar solo al grupo no demuestra que la orden funcionó.
 
 **Comprueba:** En tu copia, la primera comprobación informa que no se puede escribir y la segunda que se recuperó la escritura. El grupo y los demás no cambian; `Documentos/prueba.txt` queda intacto.
 

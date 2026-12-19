@@ -2,6 +2,10 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](03-descarga-y-verifica-la-iso.md) · [Siguiente →](05-identifica-un-dispositivo.md)
 
+## Antes de seguir
+
+En el capítulo anterior verificaste un disco de instalación en forma de archivo. Ahora VirtualBox lo conectará a la **máquina virtual** como una unidad de instalación. La ISO es el medio de entrada; el **disco virtual**, un archivo separado que la VM trata como un disco, es el destino. Imagina que quitas la ISO después de instalar: si aparece el escritorio y conserva tu nota tras reiniciar, arrancaste desde el destino correcto.
+
 **Antes de empezar:** Identifica la ISO verificada y confirma que puedes usar VirtualBox y un disco virtual nuevo; si no, lectura. Consulta: [03](03-descarga-y-verifica-la-iso.md).
 
 **Meta:** instalar Ubuntu Desktop en un disco virtual vacío y arrancar sin la ISO. Esta ruta es para un equipo x86-64 con VirtualBox ya instalado, espacio libre suficiente y la ISO verificada del capítulo 03. **Tiempo estimado:** 25–45 minutos, según el equipo.
@@ -31,6 +35,8 @@
 **¿Cuándo usarlo?** Después de una primera instalación en VM o cuando el arranque regresa al instalador en vez de mostrar el inicio de sesión.
 
 ![Maqueta de Almacenamiento y primer arranque: la unidad óptica queda vacía, el disco virtual sigue conectado y el escritorio vuelve a abrir prueba.txt.](../assets/04-2-primer-arranque.svg)
+
+**Aplica la idea:** si en el primer reinicio vuelve el instalador, identifica en el dibujo cuál de los dos medios revisarías primero y cómo explicarías la diferencia entre el disco virtual y la ISO.
 
 **Comprueba:** la ISO está retirada, Ubuntu abre el escritorio desde el disco virtual y `prueba.txt` sigue ahí. Si no arranca, registra qué pantalla apareció. No cambies particiones ni ajustes del equipo anfitrión para resolverlo.
 

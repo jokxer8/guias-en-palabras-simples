@@ -4,6 +4,8 @@
 
 Recibes una lista de materiales con nombres que llevan espacios y cantidades. Quieres un total, sin convertir una línea dañada en una cifra falsa.
 
+Un archivo **TSV** separa los datos de cada fila con una tabulación. Un nombre con espacios sigue siendo un solo campo. La validación decide si una cantidad se puede usar; el cálculo se hace cuando todas las filas son válidas. Antes de escribir el guion, diseña tres resultados distintos: un resumen, un aviso por archivo vacío y un aviso por fila inválida.
+
 ## ¿Por qué?
 
 Un informe parcial puede parecer correcto aunque una fila no se haya leído o validado.

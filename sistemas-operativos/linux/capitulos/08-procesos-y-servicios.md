@@ -2,6 +2,10 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-permisos-de-un-archivo.md)
 
+## Antes de seguir
+
+Abre dos ventanas de un mismo programa: hay un programa instalado, pero puede haber dos **procesos** en ejecución, cada uno con su propio número o **PID**. Un **servicio** es una tarea administrada; puede usar uno o varios procesos. `ps` te ayuda a identificar un proceso concreto y `systemctl` muestra el estado de la unidad del servicio. Piensa qué respondería cada herramienta si ves dos terminales abiertas.
+
 **Antes de empezar:** Usa la terminal de Ubuntu en la VM. El 07 ya mostró la diferencia entre observar y cambiar. Consulta: [04](04-instala-linux-en-una-maquina-virtual.md), [06](06-archivos-y-actualizaciones.md).
 
 **Meta:** Identificar tu terminal y consultar un servicio habitual de Ubuntu sin detener, reiniciar ni instalar nada. **Tiempo estimado:** 10 minutos.
@@ -38,6 +42,8 @@ systemctl is-active systemd-journald.service
 **¿Cuándo usarlo?** Al comenzar a diagnosticar por qué una tarea parece detenida; primero observa y anota, luego decide.
 
 ![Maqueta: systemctl status; Active: active (running); Main PID si está disponible; systemctl is-active; active; Resumen, no una reparación.](../assets/08-2-procesos-y-servicios.svg)
+
+**Aplica la idea:** si dos terminales tienen números distintos, escribe cuál sería la pregunta para `ps` y cuál para `systemctl`. No uses el resultado de la segunda consulta para identificar la primera terminal.
 
 **Comprueba:** Anota el PID de tu sesión y el estado observado del servicio. Explica por qué lo primero identifica un proceso y lo segundo describe una unidad administrada. No cambiaste ningún estado.
 

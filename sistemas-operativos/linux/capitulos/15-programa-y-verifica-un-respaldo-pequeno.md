@@ -2,6 +2,10 @@
 
 [Anterior](14-configura-y-comprueba-un-servicio-de-laboratorio.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](16-opera-y-recupera-tu-laboratorio.md)
 
+## Antes de seguir
+
+En el capítulo 14 tú iniciabas una tarea. Ahora `systemd-run` prepara una ejecución programada, `journalctl` recupera la hora registrada y `cmp` compara los bytes de lo restaurado. No son tres maneras de medir lo mismo: antes del disparo puedes ver el temporizador en espera sin que exista la copia. Decide qué observación necesitarías para afirmar después «se ejecutó y la copia se puede usar».
+
 Una copia manual te dice que sabes copiar. Una copia programada te permite comprobar que la tarea se ejecutó cuando no la iniciaste manualmente. Aún falta demostrar que puedes recuperar algo de ella.
 
 ## ¿Por qué?

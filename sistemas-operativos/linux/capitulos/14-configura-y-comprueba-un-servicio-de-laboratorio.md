@@ -2,6 +2,10 @@
 
 [Anterior](13-gestiona-usuarios-y-permisos-compartidos.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](15-programa-y-verifica-un-respaldo-pequeno.md)
 
+## Antes de seguir
+
+Recupera la distinción del capítulo 08: una **unidad** dice a systemd qué ejecutar, y el **registro** conserva lo que pasó. `ExecStart` apunta a una orden que escribe una frase y termina; `daemon-reload` hace que el gestor lea la nueva definición. Si una tarea termina sin error, predice qué deberías buscar además de `ActiveState` para comprobarla.
+
 Quieres comprobar que Linux puede ejecutar una tarea definida sin dejar ningún servidor abierto en la red.
 
 ## ¿Por qué?

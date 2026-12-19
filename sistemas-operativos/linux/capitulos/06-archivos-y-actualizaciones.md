@@ -2,6 +2,10 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-identifica-un-dispositivo.md) · [Siguiente →](07-permisos-de-un-archivo.md)
 
+## Antes de seguir
+
+Encontrarás el mismo archivo por dos caminos. El explorador muestra carpetas con ventanas; la **terminal** trabaja desde una carpeta actual y recibe órdenes de texto. `pwd` te dice en qué carpeta estás y `ls` te dice qué contiene. Si `prueba.txt` no sale en la lista, primero contrasta la ruta, no borres ni reinstales nada. Luego distinguirás actualizar paquetes de pasar a otra versión de Ubuntu.
+
 **Antes de empezar:** Arranca Ubuntu en la VM y localiza `prueba.txt`; si falta, créalo como en el 04. Consulta: [04](04-instala-linux-en-una-maquina-virtual.md).
 
 **Meta:** Ubicar el archivo del capítulo 04 y distinguir las actualizaciones ordinarias de un salto a otra versión de Ubuntu. **Tiempo estimado:** 15 minutos, sin contar descargas.
@@ -29,6 +33,8 @@
 **¿Cuándo usarlo?** Para mantenimiento normal de Ubuntu Desktop. Trata el cambio completo de versión como una tarea aparte, con un respaldo verificado.
 
 ![Maqueta: Actualización ordinaria; Revisa los paquetes; Misma versión de Ubuntu; Nueva versión de Ubuntu; No iniciar en esta práctica; Requiere un plan aparte.](../assets/06-2-archivos-y-actualizaciones.svg)
+
+**Aplica la idea:** el explorador muestra el archivo y `ls` no. Dibuja las dos rutas posibles y explica qué dato de `pwd` usarías para decidir si basta con cambiar de carpeta.
 
 **Comprueba:** Puedes señalar `prueba.txt` desde Archivos y desde la terminal y explicar qué actualizaste. Si solo comprobaste la lista, registra «revisado, no instalado».
 

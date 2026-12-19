@@ -4,6 +4,8 @@
 
 Tienes varias fichas con extensión `.txt`. Quieres saber cuántas líneas completas tiene cada una y obtener el mismo informe si nada cambió.
 
+Lee el ejemplo como tres trabajos distintos: preparar fichas, leerlas y comparar resultados. `wc -l` cuenta saltos de línea; por eso cada ficha de prueba se prepara con líneas completas. La salida normal (informe) y la salida de errores (avisos) se guardan aparte. Anota antes qué filas esperas y qué debería mantenerse idéntico al repetir con las mismas entradas.
+
 ## ¿Por qué?
 Un informe manual puede olvidar un archivo o cambiar de orden sin motivo. Si el guion mezcla avisos con resultados, además cuesta comparar dos ejecuciones.
 

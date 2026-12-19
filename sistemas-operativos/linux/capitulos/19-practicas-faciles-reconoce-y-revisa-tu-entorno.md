@@ -2,6 +2,10 @@
 
 [Anterior](18-documenta-y-comprueba-la-recuperacion.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md)
 
+## Antes de seguir
+
+Piensa en una ficha con tres espacios para cada consulta: **pregunta**, **resultado** y **límite**. Por ejemplo, si no puedes leer el diario, sabes que la consulta no produjo evidencia; no sabes aún si hubo fallos. Usa esa distinción para elegir herramientas conocidas sin mirar las soluciones.
+
 Te prestan una máquina virtual de práctica. Antes de instalar o tocar algo, necesitas describir qué hay y separar las observaciones de las conclusiones.
 
 ## ¿Por qué?

@@ -4,6 +4,8 @@
 
 Un guion revisa varios archivos. Si copias la regla para cada uno, algún día cambiarás una copia y olvidarás las demás.
 
+Primero separa definir de llamar: `es_archivo_regular() { … }` da nombre a una regla; `es_archivo_regular "$ruta"` la usa con un dato. `local` limita ese nombre a la función y `[[ -f … ]]` comprueba si la ruta es de un archivo regular. El `if` exterior lee ese estado. Para una carpeta, predice si la ruta puede existir y aun así entrar en `else`.
+
 ## ¿Por qué?
 Una sola regla es más fácil de mantener y probar que varias copias casi iguales.
 

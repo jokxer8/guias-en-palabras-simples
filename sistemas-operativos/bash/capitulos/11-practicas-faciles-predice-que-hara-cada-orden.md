@@ -4,6 +4,8 @@
 
 Un compañero te enseña tres órdenes que parecen iguales. Antes de ejecutarlas, explica cuántos argumentos reciben y qué salida puedes esperar.
 
+En las prácticas anteriores cambiaste datos y comprobaste salidas. Ahora haz la lectura al revés: antes de ejecutar, señala en cada caso qué texto es dato, qué símbolo cambia su interpretación y qué esperarías observar. La predicción explica el mecanismo, no solo el resultado.
+
 ## ¿Por qué?
 
 Un espacio puede separar argumentos; un código de salida puede indicar un resultado distinto del texto impreso.

@@ -4,6 +4,8 @@
 
 Vas a guardar una nota con Bash. Si olvidas el nombre o escribes el de una nota existente, el guion debe avisarte y dejar tus archivos intactos.
 
+Vuelve a los argumentos y códigos de salida de los capítulos 05 y 06. `$#` cuenta cuántos datos recibió el guion; `=~` contrasta el nombre con un patrón y `set -C` protege un archivo regular existente ante `>`. Un nombre válido puede no ser un destino disponible. Antes de ejecutar, separa cómo debe responder un nombre inválido de cómo debe responder un nombre válido que ya existe.
+
 ## ¿Por qué?
 La redirección normal `>` reemplaza el contenido de un archivo existente. Comprobar el nombre antes de usarla es necesario, pero otra ejecución podría crear el archivo entre la comprobación y la escritura.
 

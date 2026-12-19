@@ -2,6 +2,10 @@
 
 [Anterior](17-aisla-la-causa-de-un-servicio-local.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](19-practicas-faciles-reconoce-y-revisa-tu-entorno.md)
 
+## Antes de seguir
+
+Del capítulo 17 ya traes una causa concreta: la unidad apunta a una carpeta inexistente. `WorkingDirectory` fija dónde empieza el programa; `daemon-reload` hace que el gestor lea la corrección y `enable` deja configurado el inicio con la sesión de usuario. Antes de reiniciar, explica por qué ver el mensaje en este momento no basta para probar que aparecerá al volver a entrar.
+
 Sabes por qué se cayó el servicio del aula. Ahora necesitas demostrar que volvió a funcionar y que la corrección se conserva al reiniciar la VM.
 
 ## ¿Por qué?
