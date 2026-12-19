@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+En PostgreSQL, `psql` es la herramienta de terminal con la que conversas con el servidor. Una **sesión** es esa conexión abierta; el **rol** es la identidad con la que estás trabajando. `\conninfo` le pide al cliente que describa la conexión. En cambio, `SELECT current_database(), current_user;` es una consulta SQL que pregunta por la base y el rol. Vas a leer ambos resultados antes de tocar una tabla.
+
 ## ¿Por qué?
 
 En el laboratorio de bicicletas, dos bases pueden tener una tabla que se llama estaciones. El nombre de la tabla no te dice en qué base estás.

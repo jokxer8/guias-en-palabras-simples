@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+Una lista de archivos no tiene por qué ser texto para recortar. PowerShell entrega un **objeto** por archivo: un elemento con datos como el nombre (`Name`) y el tamaño (`Length`). `Get-ChildItem` pide la lista y `Select-Object` elige los datos que verás. La barra `|` pasa el resultado de un comando al siguiente. En esta primera prueba solo mirarás archivos; no cambiarás ninguno.
+
 ## ¿Por qué?
 
 Quieres revisar nombres y tamaños sin tener que recortar una salida de texto a mano.

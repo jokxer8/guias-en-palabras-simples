@@ -6,6 +6,12 @@
 
 **Meta:** calcular el precio de varios cuadernos y detectar qué pasa si escribes un número como texto.
 
+## De una compra a una cuenta
+
+Si cada cuaderno cuesta 4 pesos y llevas 3, puedes hacer la cuenta de cabeza: deben salir 12 pesos. El programa hará lo mismo para cualquier cantidad que pongas. Antes de escribirlo, mira las tres piezas: `=` guarda un valor con un nombre (por ejemplo, `cantidad = 3`), `*` multiplica y `print()` enseña el total en la terminal.
+
+La diferencia clave de hoy: `3` se puede usar para calcular; `"3"` es un texto. Python puede aceptar ambos y dar resultados distintos. Por eso, además de mirar si hay un aviso, vas a comparar la salida con la cuenta que esperabas.
+
 ### ¿Por qué?
 
 Si cambian las cantidades, puedes volver a calcular el total sin reescribir la operación. Y si el resultado no coincide con lo que esperabas, puedes revisar los datos antes de cambiar el resto del programa.

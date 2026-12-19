@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-toma-decisiones-y-prueba-los-limites.md)
 
+## De qué trata este capítulo
+
+Imagina 11 cuadernos y fundas para 4. Puedes resolverlo con una cuenta, pero otra persona necesita saber qué recibe, qué hace y qué devuelve. Esa receta de pasos es un **algoritmo**. Hoy la escribirás como **pseudocódigo**: instrucciones en papel, no un programa para pegar en la terminal. La división entera dice cuántos grupos completos caben; el resto dice cuántos quedan fuera.
+
 **Al terminar:** Separar lo que ya sabes (entrada), lo que haces (pasos) y lo que entregas (salida).
 
 ![11 cuadernos → Grupos de 4 → 2 paquetes; sobran 3](../assets/01-recorrido.svg)

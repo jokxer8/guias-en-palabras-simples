@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+Abrir el cliente `mysql` es como abrir una ventana de trabajo: aún tienes que comprobar a qué servidor está conectada y qué base eligió. `VERSION()` muestra la versión del servidor y `DATABASE()` dice qué base está seleccionada. Si devuelve `NULL`, aquí significa que todavía no elegiste una. Harás la comprobación en una conexión de práctica, sin tocar datos reales.
+
 ## ¿Por qué?
 
 En una cafetería de prueba, el cliente se abre correctamente, pero eso no dice a qué servidor te conectaste ni si estás en la base que esperabas.

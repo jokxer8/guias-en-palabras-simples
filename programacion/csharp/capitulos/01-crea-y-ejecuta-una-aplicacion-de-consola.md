@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-guarda-datos-y-calcula-un-resultado.md)
 
+## De qué trata este capítulo
+
+El primer programa no necesita ventanas. La herramienta `dotnet` prepara y ejecuta el proyecto; el texto que tú escribes va en `Program.cs`. Usarás `Console.WriteLine(...)` para mostrar una frase y pasar a la línea siguiente. Cuando veas esa frase, sabrás que guardaste el archivo correcto y ejecutaste el proyecto.
+
 **Al terminar:** Crear un proyecto con .NET y reconocer el archivo donde escribes tus instrucciones.
 
 ![Crea el proyecto → Edita Program.cs → Ejecuta dotnet run](../assets/01-recorrido.svg)

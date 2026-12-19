@@ -2,6 +2,10 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-elige-y-prueba-linux.md)
 
+## De qué trata este capítulo
+
+Cuando guardas una nota ves el editor, no todo lo que ocurre por debajo. Este capítulo separa esas capas: el **núcleo** coordina el equipo; una **distribución** lo reúne con las herramientas que hacen utilizable el sistema; el **escritorio** es la parte gráfica con la que interactúas. No hace falta abrir una terminal: vas a reconocer qué papel cumple cada pieza en una situación conocida.
+
 **Antes de empezar:** No necesitas Linux, una cuenta ni instalar nada.
 
 **Meta:** distinguir el núcleo, la distribución y el escritorio. **Tiempo:** 8 minutos. No necesitas instalar nada.

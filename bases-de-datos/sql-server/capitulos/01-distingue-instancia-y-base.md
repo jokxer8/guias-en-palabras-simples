@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+Una **instancia** de SQL Server es el motor al que se conecta tu herramienta; dentro puede haber varias **bases de datos**. La ventana de consultas de SSMS no es ninguna de las dos: es donde escribes. Usarás `SERVERPROPERTY('ProductVersion')` para identificar la versión del motor y `DB_NAME()` para comprobar qué base está activa. No necesitas crear ni modificar tablas.
+
 ## ¿Por qué?
 
 En el taller ficticio, abrir SQL Server Management Studio no garantiza que estés mirando el inventario de prueba. El cliente y el motor son programas distintos.
