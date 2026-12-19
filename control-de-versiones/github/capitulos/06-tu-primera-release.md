@@ -14,6 +14,8 @@ Un **commit** guarda un cambio. Una **etiqueta** (tag) le da un nombre a un punt
 
 ![Maqueta: un commit contiene el cambio, la etiqueta v0.1.0 marca ese punto y la Release explica qué cambió.](../../../assets/ruta-primera-release.svg)
 
+Una **etiqueta** identifica el registro que vas a entregar. Las **notas** cuentan qué contiene esa entrega y cómo reconocerla. Si al día siguiente cambias `main`, la entrega que señala la etiqueta anterior sigue siendo la misma.
+
 ## 1. Elige qué vas a publicar
 
 - **¿Por qué?** Un repositorio puede tener muchos cambios; una versión debe reunir un resultado que ya comprobaste.
@@ -49,6 +51,8 @@ En Code, abre la etiqueta v0.1.0 y sigue el enlace del README a la lista.
 - **¿Cuándo usarlo?** Antes de compartir el enlace a una versión con personas que ya tengan acceso.
 
 ![Maqueta: Releases › v0.1.0  +  Code › Tags. Verifica las notas y luego los archivos. Ya no es borrador; la etiqueta abre tu versión.](../../../assets/interfaz/06-3-verificar-release.svg)
+
+**Ponlo a prueba:** Antes de preparar las notas, elige un archivo que alguien debería encontrar en la entrega y una manera de verificarlo. Luego señala qué comprobarías si la nota menciona un archivo que no ves al abrir la etiqueta.
 
 ## Comprueba que funcionó
 
