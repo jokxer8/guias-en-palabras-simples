@@ -14,6 +14,8 @@ El **issue** dice qué hay que hacer y guarda la conversación. El **tablero** m
 
 ![Maqueta del tablero: una tarjeta pasa de Por hacer a En progreso y luego a Hecho. El número del issue no cambia.](../../../assets/tablero-projects.svg)
 
+**Status** es el campo que coloca la tarjeta en una columna. **Open** y **Closed** son estados de la ficha. Por ejemplo, ver una tarjeta en **Done** no demuestra por sí solo que alguien abrió el archivo y comprobó las dos casillas.
+
 ## 1. Crea un tablero privado
 
 - **¿Por qué?** Una lista de issues no siempre deja claro qué empezaste y qué sigue pendiente.
@@ -40,6 +42,8 @@ El **issue** dice qué hay que hacer y guarda la conversación. El **tablero** m
 - **¿Cuándo usarlo?** Cada vez que empieces una tarea o confirmes que cumple su criterio de cierre.
 
 ![Maqueta: Projects › Done  +  Issues › Ficha. Mira las dos pantallas después de verificar. No uses solo la columna para darlo por cerrado.](../../../assets/interfaz/05-3-verificar-cierre.svg)
+
+**Ponlo a prueba:** Al comprobar tu decisión de mover la tarjeta, anota qué resultado concreto justifica que el trabajo pase a Hecho. Explica qué harías si la tarjeta ya está allí pero una casilla no coincide.
 
 ## Comprueba que funcionó
 
