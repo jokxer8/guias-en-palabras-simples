@@ -7,6 +7,8 @@
 **Meta:** Escribe instrucciones para que cualquiera pueda reproducir un reporte.  
 **Antes de empezar:** Trabaja en el repositorio privado de los capítulos 16 y 18. No invites a terceros y usa solo datos inventados.
 
+El README ayuda a usar el proyecto. El archivo de contribución explica cómo ayudar a mantenerlo: qué aceptar, qué evidencia pedir y cómo revisar sin compartir datos sensibles. El reporte reproducible del 11 y la plantilla del 16 son el punto de partida.
+
 ## 1. Explica qué recibir y cómo comprobarlo
 
 - **¿Por qué?** Sin contexto, dos personas pueden estar probando enlaces distintos.
@@ -32,6 +34,8 @@ Crea una rama de práctica en GitHub. Agrega `CONTRIBUTING.md` en la raíz. Si y
 3. **Cómo comprobarlo:** abre la página, sigue el enlace corregido y anota si llegaste al destino acordado.
 
 Abre una propuesta de cambio (pull request) hacia la rama predeterminada. En **Files changed**, verifica que solo cambiaste el alcance previsto. Usa el reporte ficticio «Desde el README, hago clic en Ejemplo; esperaba ver la guía y vi un enlace roto». Deja la propuesta sin fusionar.
+
+**Ponlo a prueba:** Ponte en el lugar de alguien que nunca entró a tu proyecto. Usa tus instrucciones para describir un enlace roto ficticio y anota el primer punto en que hayas tenido que adivinar algo.
 
 ## Un paso más
 
