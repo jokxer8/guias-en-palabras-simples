@@ -20,7 +20,7 @@ Leer la base y el rol de la sesión antes de trabajar.
 
 Abre `psql` contra una base de práctica ya configurada. Dentro del cliente, `\conninfo` describe la conexión y no es SQL; se escribe solo en su línea, sin punto y coma. La segunda línea sí es SQL, termina con punto y coma y también puede ejecutarse en un cliente gráfico.
 
-**Antes de ejecutar:** Lee cada línea como una pregunta distinta: `\conninfo` se la haces al cliente; `SELECT` se la haces al servidor. Antes de ejecutar, anota el nombre de la base que crees haber abierto y el rol que esperas. Si no coincide, revisa la conexión en vez de empezar a modificar datos.
+**Antes de ejecutar:** Lee cada línea como una pregunta distinta: `\conninfo` se la haces al cliente; `SELECT` se la haces al servidor. anota el nombre de la base que crees haber abierto y el rol que esperas. Si no coincide, revisa la conexión en vez de empezar a modificar datos.
 
 ```text
 \conninfo
