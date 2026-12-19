@@ -18,11 +18,13 @@ Definir información obligatoria y cambiar el diseño de una tabla sin confundir
 
 ![Verifica el esquema → Añade la columna → Comprueba la fila](../assets/04-recorrido.svg)
 
-Inspecciona con SHOW CREATE TABLE, agrega una columna con ALTER TABLE y verifica la estructura y los datos. ENUM encaja cuando las opciones son pocas y estables.
+**Entorno:** MySQL 8.4, conectado a una base de práctica desechable.
 
-**Entorno:** MySQL 8.4, conectado a una base de práctica desechable. Primero ejecuta `SELECT DATABASE();` por separado. Continúa con el resto únicamente si corresponde a tu esquema desechable.
+**Antes de ejecutar:** `CREATE TABLE` define la estructura inicial. `DEFAULT` da un valor cuando no se aporta uno; `ENUM` limita los estados a una lista. `SHOW CREATE TABLE` muestra cómo se definió la tabla, `ALTER TABLE … ADD COLUMN` añade el dato y `SHOW COLUMNS` inspecciona el resultado. Predice qué estado y cuántos cupos leerás en el turno 101.
 
-**Antes de ejecutar:** `CREATE TABLE` define la estructura inicial. `DEFAULT` da un valor cuando no se aporta uno y `ENUM` limita los estados a las opciones declaradas. `SHOW CREATE TABLE` muestra cómo se definió la tabla, `ALTER TABLE … ADD COLUMN` añade el dato y `SHOW COLUMNS` inspecciona el resultado. Predice qué estado y cuántos cupos leerás en el turno 101.
+Usa `ENUM` cuando las opciones sean pocas y estables.
+
+Comprueba primero `SELECT DATABASE();` por separado. Continúa con el resto únicamente si corresponde a tu esquema desechable.
 
 ```sql
 SELECT DATABASE();
