@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Imagina que sostienes una tarjeta de juego y una tarjeta de memoria: pueden parecer parecidas, pero una trae el juego y la otra guarda datos. Un **adaptador** es la pieza física que conecta un medio a una ranura; no es por sí mismo almacenamiento ni cambia el software del equipo. En este capítulo vas a distinguir cartucho, tarjeta de memoria y adaptador sin conectar ni cambiar nada.
+
 **Antes de empezar:** Solo lectura. Identifica qué es la consola, el adaptador y la tarjeta.
 
 ![PS Vita → SD2Vita Pro → microSD](../assets/01-introduccion.svg)
@@ -21,6 +25,6 @@ La PlayStation Vita es una consola portátil de Sony. El modelo original PCH-100
 
 ## Comprueba que lo entendiste
 
-Identifica el modelo y señala dónde entra cada tarjeta. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
+En papel, dibuja una consola y dos ranuras etiquetadas «juego» y «memoria». ¿Dónde colocarías un cartucho físico y para qué usarías la memoria? Si dos accesorios necesitan la misma ranura, explica por qué no se pueden colocar a la vez.
 
 [Siguiente: 02 →](02-requisitos.md)
