@@ -18,8 +18,6 @@ Dar identidad a cada solicitud y mostrar una lista legible sin reescribir los da
 
 ![Recorta espacios → Detecta texto vacío → Muestra un valor alterno](../assets/04-recorrido.svg)
 
-Crea una tabla temporal con una clave primaria. btrim recorta espacios, NULLIF cambia una cadena vacía a NULL, y COALESCE aporta un valor para mostrar. IS NULL comprueba un nulo.
-
 **Entorno:** PostgreSQL, con psql o un editor de consultas, en una sesión de práctica. 
 
 **Antes de ejecutar:** `CREATE TEMP TABLE` prepara datos para la sesión y `PRIMARY KEY` identifica cada ficha. En la salida, `btrim` recorta extremos; `NULLIF` convierte la cadena vacía en `NULL`; `COALESCE` muestra un texto alterno. `IS NULL` mira el nombre original. Sigue las filas 2 y 3 a mano y decide cuál dirá que el original ya era nulo.
