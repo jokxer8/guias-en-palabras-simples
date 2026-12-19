@@ -11,8 +11,8 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 | 03 | [Operadores, colecciones y condiciones](capitulos/03-compara-colecciones-y-toma-decisiones.md) (3–8) | Publicado |
 | 04 | [Forma registros con cadenas y objetos](capitulos/04-forma-registros-con-cadenas-y-objetos.md) (9–11, 16–17) | Publicado |
 | 05 | [Filtra objetos y exporta un CSV](capitulos/05-filtra-objetos-y-exporta-csv.md) (25, 28–29, 32–34) | Publicado |
-| 06 | funciones, módulos, perfiles y parámetros (12–15,21,27,40–44,53) | Pendiente |
-| 07 | errores, flujos y pruebas (22,47,56,66) | Pendiente |
+| 06 | [Reutiliza un cálculo con un módulo](capitulos/06-reutiliza-un-calculo-con-un-modulo.md) (['Archivo del módulo', 'Importa en la sesión', 'Llama con parámetros']) | Publicado |
+| 07 | [Distingue una salida de un error](capitulos/07-distingue-una-salida-de-un-error.md) (['Intenta leer', 'Distingue éxito y fallo', 'Comprueba ambos casos']) | Publicado |
 | 08 | archivos y solicitudes a servicios de prueba (30–31,46,54; local y solo datos ficticios) | Pendiente |
 | 09 | tareas, trabajos y administración (24,26,45,48,55,57,59,61–65; por plataforma) | Pendiente |
 | 10 | cambios seguros y credenciales (38,58,67–69; sin secretos reales) | Pendiente |
@@ -26,3 +26,5 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 **Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
 
 **Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.
+
+**Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.

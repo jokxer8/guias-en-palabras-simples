@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 5 capítulos publicados.
+**Estado:** En desarrollo · 7 capítulos publicados.
 
 Consulta datos con el lenguaje SQL.
 
@@ -16,7 +16,7 @@ Una sesión desechable de SQLite para el primer ejemplo. No hace falta un servid
 
 [Abre el primer capítulo](capitulos/01-elige-columnas-de-una-tabla.md).
 
-**Último capítulo:** [05 · Combina y compara conjuntos](capitulos/05-combina-conjuntos.md).
+**Último capítulo:** [07 · Pregunta si existe una fila relacionada](capitulos/07-pregunta-si-existe-una-fila.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Tres libros tienen código, título y disponibilidad. Muestra título y disponib
 
 ## Qué viene después
 
-**02 · Nombra columnas y entiende los tipos y NULL** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+**08 · crear y poblar tablas de laboratorio** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://www.sqlite.org/lang_select.html)

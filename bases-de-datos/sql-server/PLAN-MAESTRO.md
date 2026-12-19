@@ -11,8 +11,8 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 | 03 | [Consulta con alias, orden y paginación](capitulos/03-consultas-alias-orden-y-paginacion.md) (5–6,23–24,38,40,73,79–80,87) | Publicado |
 | 04 | [Guarda una fecha y clasifica un plazo](capitulos/04-variables-fechas-y-decisiones.md) (8–10, 12–14, 20–21 y 42) | Publicado |
 | 05 | [Separa el esquema, las claves y la numeración](capitulos/05-esquemas-claves-y-numeracion.md) (15–16, 35, 53–58, 70, 78, 88 y 111) | Publicado |
-| 06 | combinar y resumir filas (19,22,33–34,36–37,41,43–48,52,82) | Pendiente |
-| 07 | JSON/XML (26–32) | Pendiente |
+| 06 | [Combina filas y resume por área](capitulos/06-combina-filas-y-resume-por-area.md) (['Áreas y tickets', 'Conserva todas las áreas', 'Cuenta tickets reales']) | Publicado |
+| 07 | [Convierte JSON y XML en filas](capitulos/07-convierte-json-y-xml-en-filas.md) (['JSON o XML', 'Extrae campos', 'Compara las filas']) | Publicado |
 | 08 | procedimientos y parámetros de tabla (4,17–18,50,61–62,66,93) | Pendiente |
 | 09 | índices, planes e historia de rendimiento (25 como recuadro de función de texto en 06,49,59–60,81,84–86,98) | Pendiente |
 | 10 | transacciones y bloqueos (63,72,90,105) | Pendiente |
@@ -27,3 +27,5 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 **Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
 
 **Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.
+
+**Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.

@@ -27,7 +27,7 @@ Con Linux identificas una carpeta y sus permisos. Con Bash conviertes una compro
 - **[Bash desde cero](bash/README.md) · 13 capítulos.** Si ya tienes acceso a Bash, empieza por escribir una orden y entender su resultado. Más adelante podrás reunir varias órdenes en un archivo para repetir una tarea sin hacerla a mano.
   [Primer capítulo](bash/capitulos/01-que-es-bash.md) · [Práctica final](bash/capitulos/13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md) · [Plan Maestro](bash/PLAN-MAESTRO.md)
 
-- **[PowerShell desde cero](powershell/README.md) · 5 capítulos.** Empieza con un inventario en una carpeta de prueba. PowerShell moderno funciona en Windows, Linux y macOS; sus cmdlets pueden pasar objetos con propiedades.
+- **[PowerShell desde cero](powershell/README.md) · 7 capítulos.** Empieza con un inventario en una carpeta de prueba. PowerShell moderno funciona en Windows, Linux y macOS; sus cmdlets pueden pasar objetos con propiedades.
   [Primer capítulo](powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md) · [Plan Maestro](powershell/PLAN-MAESTRO.md)
 
 ## El mismo ejemplo en las tres guías
