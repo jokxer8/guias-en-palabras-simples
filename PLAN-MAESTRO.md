@@ -39,7 +39,7 @@ flowchart LR
 
 Primero presenta una situación concreta y el resultado que el lector podrá reconocer. Antes de pedirle que escriba o ejecute algo, explica el concepto y el comando, función o control protagonista en palabras simples. Distingue dónde va cada cosa: archivo, terminal, ventana de consulta, navegador o interfaz del equipo.
 
-Después conserva las cuatro preguntas: **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**. En el paso a paso, muestra un resultado esperado y cómo reconocer al menos un tropiezo frecuente cuando corresponda. La práctica final pide cambiar algo y comprobarlo; deja pistas y solución separadas. En un tema conceptual, sustituye comandos innecesarios por una observación o decisión que se pueda comprobar.
+Después conserva las cuatro preguntas: **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**. En el paso a paso, recupera una idea del capítulo anterior si es útil, construye el ejemplo por partes y explica qué cambia o qué decisión toma cada parte. Invita al lector a anticipar el resultado antes de ejecutar; después muestra qué debería ver y cómo reconocer un tropiezo frecuente cuando corresponda. La práctica final plantea una situación nueva: el lector elige los datos, los pasos o la herramienta y compara su respuesta con un resultado esperado. Copiar y ejecutar sirve para verificar que el entorno funciona, no para demostrar comprensión. Deja pistas y solución separadas. En un tema conceptual, sustituye comandos innecesarios por una observación o decisión que se pueda comprobar.
 
 <a name="próximos-capítulos-por-guía"></a>
 
