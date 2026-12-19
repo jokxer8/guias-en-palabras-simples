@@ -17,6 +17,7 @@ Ejemplo: «La consulta del capítulo 03 no devuelve las filas en el orden espera
 
 - Limita la propuesta a un problema identificable. Si cambia un enlace o nombre de archivo, revisa la ida y la vuelta desde el índice del capítulo.
 - Conserva el lenguaje sencillo y las cuatro preguntas: **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**
+- Explica cada término y herramienta antes de pedir que se usen. Construye el ejemplo por pasos y deja que el lector prediga el resultado. La práctica debe plantear un caso que pueda resolver sin copiar el ejemplo. [Python 02](programacion/python/capitulos/02-guarda-datos-y-calcula-un-resultado.md) muestra cómo hacerlo.
 - Para cambios técnicos, adjunta el comando o pasos que ejecutaste, la versión y el resultado. Distingue **probado** de **revisado en documentación**. No presentes una comprobación de un motor como válida para otro.
 - Usa datos ficticios y gráficos propios. No adjuntes credenciales, información privada, libros completos ni materiales ajenos sin autorización. Si usas un fragmento permitido, identifica la fuente y su licencia.
 
