@@ -24,7 +24,7 @@ En MySQL 8.4, selecciona primero tu base de laboratorio. Necesitas permiso para 
 - `VARCHAR(60)` admite hasta 60 caracteres. `utf8mb4` define cómo almacenarlos; la intercalación define cómo se comparan.
 - `DATETIME(3)` guarda una fecha y hora con precisión de milisegundos, sin representar por sí mismo una zona horaria.
 
-**Antes de ejecutar:** `INT` admite enteros para el ID; `PRIMARY KEY` declara que ese ID identifica la fila. `VARCHAR` guarda el nombre, `DECIMAL` el precio exacto y `DATETIME` la hora de recepción. `NOT NULL` exige un dato presente; una columna que permite `NULL` puede registrar un precio desconocido. Antes de ejecutar, señala qué fila debe encontrar `IS NULL` y por qué no debe encontrar el agua.
+**Antes de ejecutar:** `INT` admite enteros para el ID y `PRIMARY KEY` declara que ese ID identifica la fila. `NOT NULL` exige un dato presente; una columna que permite `NULL` puede registrar un precio desconocido. Señala qué fila debe encontrar `IS NULL` y por qué no debe encontrar el agua.
 
 ~~~sql
 CREATE TEMPORARY TABLE menu_tipos (
