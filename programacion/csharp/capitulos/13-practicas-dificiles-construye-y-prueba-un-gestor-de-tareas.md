@@ -2,6 +2,10 @@
 
 [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de seguir
+
+Antes de diseñar el gestor, define tres verificaciones separadas: entrada válida sin IDs repetidos, cambio limitado al ID pedido y lectura de la copia candidata. Si falla la primera o no encuentras el ID, escribe qué archivos deben quedar intactos; ese resultado también es una prueba.
+
 ## ¿Por qué?
 Un gestor local debe distinguir dos tareas con igual título. Un archivo dañado no es una lista nueva vacía.
 
