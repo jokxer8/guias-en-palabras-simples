@@ -39,6 +39,8 @@ Si no ves entradas o aparecen avisos de acceso, anota qué ocurrió. Un administ
 
 ![Maqueta: un registro no es un diagnóstico. Hora 10:15 → Mensaje observado → Hipótesis → Otra evidencia.](../assets/09-2-lee-registros.svg)
 
+**Aplica la idea:** con un mensaje de las 10:15 y un servicio activo ahora, escribe dos observaciones y una afirmación que no puedes hacer todavía.
+
 **Comprueba:** tu nota incluye unidad, hora (si fue visible), mensaje y límite. No reiniciaste ni cambiaste ningún servicio.
 
 [systemd: manual de journalctl](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html)
