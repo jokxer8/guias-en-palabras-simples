@@ -14,6 +14,8 @@ Un **issue** es una ficha para seguir una tarea, un error o una mejora. Si el re
 
 ![Maqueta de un issue abierto con el título Agregar un ejemplo al README, número 1 y criterio de cierre.](../../../assets/ejemplo-issue.svg)
 
+Un criterio de cierre es una prueba que puedes expresar sin depender de quién haga el trabajo. «Que quede bonito» no da esa prueba. «Que desde la portada se pueda abrir el ejemplo y leer cómo usarlo» sí permite comprobar el resultado.
+
 ## 1. Crear una ficha de trabajo (issue)
 
 - **¿Por qué?** Una tarea que queda solo en una conversación es fácil de olvidar o interpretar de otra manera.
@@ -31,6 +33,8 @@ Un **issue** es una ficha para seguir una tarea, un error o una mejora. Si el re
 - **¿Cuándo usarlo?** Cierra el issue después de comprobar que el trabajo cumple su criterio. Si aún falta algo, déjalo abierto.
 
 ![Maqueta: Issues › Ficha de trabajo. Busca el botón al pie de la conversación. En esta práctica déjalo Open hasta la guía 04.](../../../assets/interfaz/02-2-cerrar-issue.svg)
+
+**Ponlo a prueba:** Redacta otra ficha para un proyecto inventado y explica qué observarías para cerrarla. Puedes redactarla en una nota: no hace falta abrir otro issue.
 
 ## Comprueba que funcionó
 
