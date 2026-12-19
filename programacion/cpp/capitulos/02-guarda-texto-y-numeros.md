@@ -6,6 +6,10 @@
 
 ![120 páginas → Resta 35 leídas → Quedan 85](../assets/02-recorrido.svg)
 
+## Antes de empezar
+
+Un libro tiene título, páginas totales y páginas leídas. El título no se resta; las páginas sí. En el archivo de C++ usarás `std::string` para guardar el título como texto e `int` para guardar las cantidades como enteros. El operador `-` calcula cuántas quedan y `std::cout` lo muestra junto al título. Antes de compilar, haz la cuenta: si hay 120 páginas y leíste 35, el programa debería decir que faltan 85.
+
 ## ¿Por qué?
 En un catálogo, el título de un libro y las páginas ya leídas son datos de tipos distintos. Darles nombre ayuda a saber qué puedes hacer con cada uno.
 
