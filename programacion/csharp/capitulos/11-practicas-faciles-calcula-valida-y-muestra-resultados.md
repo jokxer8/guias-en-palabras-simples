@@ -4,6 +4,10 @@
 
 ![Texto → conversión → regla → prueba](../assets/11-recorrido.svg)
 
+## Antes de seguir
+
+Primero recupera la distinción del capítulo de `TryParse`: convertir texto no te dice si el número cumple el mínimo. En el segundo reto identifica la tarea por ID, no por su nombre. Escribe un caso para cada decisión y explica qué salida demuestra que funciona antes de mirar la solución.
+
 ## ¿Por qué?
 Validar texto y calcular son tareas diferentes; dividirlas hace visible el error.
 
