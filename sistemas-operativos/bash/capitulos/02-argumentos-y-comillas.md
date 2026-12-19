@@ -2,6 +2,10 @@
 
 [← Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Anterior: tu primer comando](01-que-es-bash.md)
 
+## Antes de seguir
+
+Piensa en un formulario con una casilla para cada dato. Bash llama **argumento** a cada dato que entrega al comando. Sin comillas, los espacios aquí separan palabras; con comillas simples, las palabras llegan juntas. Los corchetes de `printf` hacen visibles esas casillas: predice cuántos pares de corchetes verás antes de usarlo.
+
 **Meta:** predecir cuántos trozos de texto recibe un comando según uses o no comillas.
 
 ## Antes de empezar
