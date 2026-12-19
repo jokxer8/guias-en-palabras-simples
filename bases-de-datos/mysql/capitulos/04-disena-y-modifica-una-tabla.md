@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Añadir un dato sin reescribir cada turno
+
+El taller empezó guardando nombres y estados; ahora necesita saber cuántos cupos tiene cada turno. Vas a añadir una columna al diseño y comprobar qué pasa con un turno que ya existía.
+
 ## ¿Por qué?
 
 Un taller quiere registrar cupos sin perder los turnos que ya tiene.
@@ -17,6 +21,8 @@ Definir información obligatoria y cambiar el diseño de una tabla sin confundir
 Inspecciona con SHOW CREATE TABLE, agrega una columna con ALTER TABLE y verifica la estructura y los datos. ENUM encaja cuando las opciones son pocas y estables.
 
 **Entorno:** MySQL 8.4, conectado a una base de práctica desechable. Primero ejecuta `SELECT DATABASE();` por separado. Continúa con el resto únicamente si corresponde a tu esquema desechable.
+
+**Antes de ejecutar:** `CREATE TABLE` define la estructura inicial. `DEFAULT` da un valor cuando no se aporta uno y `ENUM` limita los estados a las opciones declaradas. `SHOW CREATE TABLE` muestra cómo se definió la tabla, `ALTER TABLE … ADD COLUMN` añade el dato y `SHOW COLUMNS` inspecciona el resultado. Predice qué estado y cuántos cupos leerás en el turno 101.
 
 ```sql
 SELECT DATABASE();
