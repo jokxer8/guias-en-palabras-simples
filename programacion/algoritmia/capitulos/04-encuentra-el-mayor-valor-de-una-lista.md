@@ -4,6 +4,10 @@
 
 Tienes una lista de cambios de saldo y quieres saber cuál fue el mayor. Si todos son negativos, empezar en cero te daría un resultado que nunca apareció.
 
+## Antes de seguir
+
+En el capítulo anterior, el contador guardaba cuántas entregas llevabas. Ahora `mayor` guarda otro dato que cambia durante el recorrido: el mejor valor visto. Si las dos primeras cifras son −8 y −3, −3 gana porque está más cerca de cero. La comparación debe elegir entre datos reales, no empezar inventando un cero.
+
 ## ¿Por qué?
 
 Guardar el mayor visto evita ordenar toda la lista solo para responder una pregunta.
