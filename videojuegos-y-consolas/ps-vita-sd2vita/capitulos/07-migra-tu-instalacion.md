@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Si guardas una fotocopia de un documento, no necesitas entregar ni romper el original. Aquí se aplica la misma idea: **origen** es donde está el contenido que funciona, **respaldo** es la copia independiente y **destino** es donde terminaría la migración. Ver un archivo en el respaldo no confirma que ya llegó al destino. Primero comprueba la copia fuera de ambas tarjetas.
+
 **Antes de empezar:** Para la sección 1 basta la original funcional; para la sección 2 necesitas la nueva preparada en el 05 y un destino reconocible. Consulta: [04](04-almacenamiento.md).
 
 ![Tarjeta original → Copia verificada → Tarjeta nueva](../assets/07-migra-tu-instalacion.svg)
@@ -39,6 +43,6 @@ Una carpeta llena de instaladores VPK no equivale a una copia completa de lo que
 
 ## Comprueba que lo entendiste
 
-Compara origen, respaldo y destino, incluidos los archivos ocultos. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
+Haz el recorrido en papel con un archivo propio de prueba: tarjeta original → carpeta del respaldo → tarjeta nueva. Si lo abres desde el respaldo pero aún no puedes comprobar cuál es la unidad nueva, ¿qué pudiste demostrar? Escribe dónde pararías y por qué no darías la migración como terminada.
 
 [← Anterior: 06](06-google-drive-y-win32-disk-imager.md) · [Siguiente: 08 →](08-transferencia-ftp.md)
