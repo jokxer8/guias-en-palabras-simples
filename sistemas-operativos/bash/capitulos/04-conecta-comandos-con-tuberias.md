@@ -2,6 +2,10 @@
 
 [← Capítulo 03](03-guarda-un-valor-en-una-variable.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de seguir
+
+Sigue una línea de principio a fin. `printf` genera texto; `grep` se queda con las líneas que encajan con una regla y `wc -l` cuenta las que recibe. En la regla `^pendiente:`, `^` exige el comienzo de la línea. Si una tarea se llama `hecho: antes estaba pendiente: revisar`, predice si el filtro la deja pasar antes de leer la práctica.
+
 Tienes una lista de tareas. En vez de copiar las pendientes a otro archivo, deja que un comando entregue esos datos al siguiente.
 
 **Meta:** Filtra una lista y cuenta coincidencias sin crear archivos.  
