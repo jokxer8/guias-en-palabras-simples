@@ -4,6 +4,10 @@
 
 Un inventario necesita calcular cuántas unidades hay dentro de varias cajas.
 
+## Antes de seguir
+
+`total_unidades` es una **función**, una tarea con nombre. Sus parámetros son los nombres locales que reciben los datos de la llamada. `return` entrega el resultado al lugar que llamó; no lo imprime. Predice qué número recibe el `printf` que rodea `total_unidades(3, 6)`.
+
 ## ¿Por qué?
 
 Si el cálculo queda mezclado con la impresión, es más difícil probarlo solo.
