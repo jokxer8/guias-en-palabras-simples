@@ -2,6 +2,10 @@
 
 [Anterior](04-conecta-comandos-con-tuberias.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](06-escribe-tu-primer-guion-con-una-decision.md)
 
+## Antes de seguir
+
+El capítulo 04 usaba `grep` para mostrar líneas. Aquí `-F` busca texto literal y `-q` calla la salida visible; `<<<` entrega la frase de la derecha al programa. Bash deja en `$?` el estado de la última orden, así que debes guardarlo antes de ejecutar otra. Predice si los dos `grep` pueden verse iguales en la terminal y aun así dejar estados distintos.
+
 Dos órdenes no muestran nada. Una encontró el texto esperado y la otra no. ¿Cómo distinguirlas?
 
 ## ¿Por qué?
