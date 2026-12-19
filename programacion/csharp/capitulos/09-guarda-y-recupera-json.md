@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-filtra-y-ordena-datos-con-linq.md) · [Siguiente →](10-prueba-reglas-del-programa.md)
 
+## Antes de seguir
+
+JSON es un formato de texto que conserva datos con campos y valores. **Serializar** significa pasar del objeto al texto; **deserializar** es leer ese texto para reconstruir el objeto. El ejemplo separa guardar y leer para comprobar que el dato quedó en el archivo y no solo en la memoria del primer proceso. Predice qué ocurrirá al intentar leer antes de guardar.
+
 ## ¿Por qué?
 
 Si cierras el gestor de tareas, la lista en memoria desaparece. Un archivo permite recuperarla.
