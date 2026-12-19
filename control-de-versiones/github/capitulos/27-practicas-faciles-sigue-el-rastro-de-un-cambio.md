@@ -4,6 +4,8 @@
 
 Alguien dijo «ya lo arreglé», pero no sabes si habló de una propuesta, una prueba o una entrega. Lee el tablero ficticio como si acabaras de llegar al equipo.
 
+Aquí no vas a publicar nada. El reporte narra el problema; la propuesta registra el cambio; y la versión señala lo entregado. El tablero y el hito hablan de planificación. Lee cada parte como respuesta a una pregunta distinta antes de mirar la maqueta.
+
 ## ¿Por qué?
 
 Un estado verde en un sitio no certifica todo el proceso.
@@ -39,6 +41,8 @@ La última versión disponible es 1.2 y muestra un paquete de ejemplo publicado 
 ## ¿Cuándo usarlo?
 
 Cuando debes entender qué pasó en un repositorio sin alterar su contenido.
+
+**Antes de rectificar:** Al corregir tu práctica, indica qué estados no permiten decir «entregado». Da una razón basada en una evidencia que todavía no aparece en la maqueta.
 
 ## Pistas y rectificación
 
