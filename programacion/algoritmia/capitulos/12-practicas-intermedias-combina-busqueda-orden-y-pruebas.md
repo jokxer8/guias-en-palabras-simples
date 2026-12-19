@@ -4,6 +4,10 @@
 
 ![Datos originales → copia ordenada → busca → comprueba](../assets/12-recorrido.svg)
 
+## Antes de seguir
+
+Copia la lista en papel dos veces: una representa el original y la otra la vista ordenada. Así podrás comprobar dos cosas distintas: que contar repetidos da el total correcto y que el método no mueve el original. Para comparar recorridos, separa el trabajo que haces una sola vez del que repites por cada consulta.
+
 ## ¿Por qué?
 Una estrategia rápida no sirve si incumple la regla de entrega.
 
