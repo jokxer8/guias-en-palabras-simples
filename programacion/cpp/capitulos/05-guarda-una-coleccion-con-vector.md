@@ -4,6 +4,10 @@
 
 Un club necesita guardar los minutos de lectura de hoy. Al cierre no sabe cuántas personas entregarán su dato.
 
+## Antes de seguir
+
+`std::vector<int>` es una colección de enteros que puede crecer. `push_back` agrega al final; `size()` cuenta los elementos. En `for (int valor : minutos)`, `valor` toma un dato de la colección cada vez. Predice el orden del recorrido y escribe la suma parcial después de cada vuelta.
+
 ## ¿Por qué?
 
 Un número fijo de variables no se adapta bien a una colección que crece.
