@@ -18,11 +18,11 @@ Explicar si la revisión está en plazo, vence hoy o se atrasó, con fechas fác
 
 ![Declara las fechas → Calcula el vencimiento → Clasifica el plazo](../assets/04-recorrido.svg)
 
-DECLARE guarda valores en el lote. DATEFROMPARTS evita depender del formato de fecha de la sesión; DATEADD suma días. CASE devuelve una etiqueta, no ejecuta bloques como IF.
-
 **Entorno:** SQL Server, con SSMS o sqlcmd y una base de laboratorio descartable. 
 
 **Antes de ejecutar:** `DECLARE` crea variables del lote, nombres que aquí comienzan con `@` y sirven para guardar valores. `DATEFROMPARTS` construye una fecha de año, mes y día. `DATEADD` suma días; `CASE` elige qué etiqueta devuelve la consulta. Calcula primero el día de vencimiento en papel y luego decide qué prueba de `CASE` se cumple para el día 14.
+
+`DATEFROMPARTS` evita depender del formato de fecha de la sesión. `CASE` devuelve un valor; no ejecuta bloques de instrucciones como `IF`.
 
 ```sql
 DECLARE @recepcion date = DATEFROMPARTS(2026, 12, 10);
