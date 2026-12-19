@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-separa-el-programa-en-archivos.md) · [Siguiente →](11-practicas-faciles-explica-y-modifica-un-programa.md)
 
+## Antes de seguir
+
+`std::ifstream` abre un archivo para leerlo y `std::getline` intenta obtener la próxima línea. Un archivo abierto sin líneas no equivale a un archivo que nunca pudiste abrir. Usa lo aprendido de RAII: la clase se encarga de cerrar. Predice un resultado distinto para cada caso antes de mirar las instrucciones.
+
 ## ¿Por qué?
 
 Un catálogo vacío y un archivo que no se pudo abrir no significan lo mismo.
