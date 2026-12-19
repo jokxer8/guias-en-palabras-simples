@@ -4,6 +4,10 @@
 
 **Meta:** predecir cuántos trozos de texto recibe un comando según uses o no comillas.
 
+## Antes de empezar
+
+Si escribes `dos palabras`, tú ves una frase, pero Bash puede entregarle al comando dos datos separados. Cada dato se llama **argumento**. Vas a usar comillas simples para que Bash mantenga las dos palabras juntas y `printf` para comprobar lo que recibió. Los corchetes de la salida sirven para contar: un par por cada dato.
+
 ## Una frase puede llegar como uno o dos datos
 
 **¿Por qué?** Para ti «dos palabras» es una frase. Sin comillas, Bash interpreta el espacio como separación entre dos palabras de la orden.
