@@ -8,6 +8,8 @@
 
 Vas a añadir una tarea a la lista del capítulo anterior y comprobar qué se guardaría. `git status --short` te dice si hay cambios; `git diff` te muestra las líneas que cambiaste y todavía no preparaste. Después de elegir el cambio con `git add`, lo puedes ver con `git diff --staged`. Las dos comparaciones son de solo lectura: ninguna crea un registro del historial.
 
+La comparación tiene dos puntos de partida. `git diff` compara el archivo que estás editando con lo preparado; `git diff --staged` compara lo preparado con el último registro. Si editas el archivo una segunda vez sin prepararlo otra vez, puedes tener diferencias en ambas vistas.
+
 ## Qué cambió en tu lista
 
 **¿Por qué?** Un mensaje como «Actualiza la lista» no te dice qué texto cambió exactamente.
@@ -56,6 +58,8 @@ flowchart LR
  A --- D["git diff: lo que falta preparar"]
  B --- E["git diff --staged: lo que vas a registrar"]
 ~~~
+
+**Ponlo a prueba:** Como variante en tu carpeta de práctica, prepara una tarea y después añade otra distinta sin volver a ejecutar `git add`. Antes de mirar las dos comparaciones, señala cuál tarea esperas ver en cada una y cuál entraría en el próximo registro. No registres ambas por accidente.
 
 **Comprueba:** antes de registrar, solo la comparación de cambios preparados debe mostrar la nueva tarea, siempre que no hayas vuelto a editar el archivo. Al final, el historial debe mostrar dos registros y el estado debe estar limpio.
 
