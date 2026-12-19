@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Consultar una ficha que trae campos opcionales
+
+Dos eventos tienen zona, pero solo uno trae el tipo de equipo. No necesitas convertir toda la ficha en columnas antes de leer ese atributo.
+
 ## ¿Por qué?
 
 Dos sensores pueden compartir una estructura general y tener detalles distintos. No todos traen el campo zona.
@@ -15,6 +19,8 @@ Dos sensores pueden compartir una estructura general y tener detalles distintos.
 ![Documento JSONB → Extrae un campo → Agrupa por zona](../assets/06-recorrido.svg)
 
 En `psql`, usa una base de práctica. Las comillas simples delimitan el literal SQL; las comillas dobles son parte de JSON. Pon los datos fijos de uso común en columnas: JSONB no sustituye todas las tablas.
+
+**Antes de ejecutar:** `jsonb` guarda el documento como un valor consultable. `->` entra en un campo y mantiene el resultado como JSON; `->>` lo lee como texto. En el resumen, `COALESCE` da una etiqueta al evento sin zona. Predice cuál evento tiene tipo y cuál aparece en el grupo «sin zona».
 
 ```sql
 CREATE TEMP TABLE eventos06(id integer PRIMARY KEY, detalle jsonb);

@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Cada dato necesita un tipo que respete su significado
+
+El agua de cortesía cuesta cero. El café del día aún no tiene un precio decidido. El catálogo tiene que poder describir ambos casos sin confundirlos.
+
 ## ¿Por qué?
 
 Una cafetería puede no haber fijado todavía el precio de un producto. Guardar un cero lo haría parecer gratuito.
@@ -15,6 +19,12 @@ Representar importes exactos, conservar texto con tildes y distinguir un dato au
 ![Un nombre se guarda como texto; un precio usa decimales exactos o queda sin valor](../assets/02-recorrido.svg)
 
 En MySQL 8.4, selecciona primero tu base de laboratorio. Necesitas permiso para crear tablas temporales; la tabla vive en esta conexión. Abre una sesión nueva si ya ejecutaste el ejemplo. Configura tu cliente para usar UTF-8.
+
+- `DECIMAL(7,2)` reserva siete cifras en total, dos después del punto.
+- `VARCHAR(60)` admite hasta 60 caracteres. `utf8mb4` define cómo almacenarlos; la intercalación define cómo se comparan.
+- `DATETIME(3)` guarda una fecha y hora con precisión de milisegundos, sin representar por sí mismo una zona horaria.
+
+**Antes de ejecutar:** `INT` admite enteros para el ID y `PRIMARY KEY` declara que ese ID identifica la fila. `NOT NULL` exige un dato presente; una columna que permite `NULL` puede registrar un precio desconocido. Señala qué fila debe encontrar `IS NULL` y por qué no debe encontrar el agua.
 
 ~~~sql
 CREATE TEMPORARY TABLE menu_tipos (
@@ -32,10 +42,6 @@ INSERT INTO menu_tipos VALUES
 SELECT id, nombre, precio, recibido FROM menu_tipos ORDER BY id;
 SELECT id, nombre FROM menu_tipos WHERE precio IS NULL;
 ~~~
-
-- `DECIMAL(7,2)` reserva siete cifras en total, dos después del punto.
-- `VARCHAR(60)` admite hasta 60 caracteres. `utf8mb4` define cómo almacenarlos; la intercalación define cómo se comparan.
-- `DATETIME(3)` guarda una fecha y hora con precisión de milisegundos, sin representar por sí mismo una zona horaria.
 
 **Resultado esperado:** el primer resultado incluye los IDs 1, 2 y 3; el segundo solo el 3. El agua sí tiene precio: cero.
 

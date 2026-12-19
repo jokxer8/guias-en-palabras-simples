@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Una fecha local y un nombre que se pueda leer
+
+Una marca de tiempo de madrugada en UTC puede pertenecer al día anterior en Santo Domingo. Harás dos comprobaciones independientes: limpiar un texto y convertir la hora antes de extraer la fecha.
+
 ## ¿Por qué?
 
 Un turno registrado en UTC puede corresponder al día anterior en Santo Domingo. Un canal vacío no debe verse igual que uno conocido.
@@ -13,6 +17,8 @@ Un turno registrado en UTC puede corresponder al día anterior en Santo Domingo.
 ## ¿Cómo?
 
 ![Entrada en UTC → Cambia de zona → Lee fecha local](../assets/07-recorrido.svg)
+
+**Antes de ejecutar:** Lee la limpieza de dentro hacia fuera: `TRIM` recorta los extremos, `NULLIF` devuelve `NULL` cuando lo recortado es igual a `''`, y `COALESCE` muestra el reemplazo. En la otra consulta, `CONVERT_TZ` cambia la representación horaria y `DATE` toma el día. Predice la fecha local de las 02:30 UTC restando cuatro horas.
 
 En MySQL 8.4, ejecuta estas consultas en una sesión de práctica. La entrada es una fecha y hora expresada en UTC. Se usa el desplazamiento fijo `-04:00` solo para este ejercicio; para zonas por nombre se requieren tablas de zonas cargadas y se deben considerar sus reglas históricas.
 

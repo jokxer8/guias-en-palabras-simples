@@ -2,6 +2,10 @@
 
 [← Anterior](02-elige-tipos-exactos-y-booleanos.md) · [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## El mismo retiro visto en dos relojes
+
+Una bicicleta se retira a las 9:00 de Santo Domingo. El reloj de otro lugar puede marcar una hora distinta sin que se trate de otro retiro. También calcularás la devolución después de 90 minutos.
+
 ## ¿Por qué?
 
 La hora que marca el reloj al retirar una bicicleta depende del lugar. El instante de retiro no cambia aunque lo leas desde otra zona.
@@ -16,6 +20,10 @@ Guardar un instante sin ambigüedad, mostrarlo en una zona concreta y sumar una 
 
 Abre una sesión en la base de práctica del capítulo anterior. Este ejemplo no crea ni modifica tablas.
 
+timestamptz representa un instante y no conserva el nombre de la zona original. AT TIME ZONE aplicado a ese tipo devuelve un timestamp sin zona: la hora del reloj solicitada. Un timestamp sin zona por sí solo describe una fecha y hora de calendario, no un instante único. INTERVAL representa una duración; en este ejercicio usamos minutos para no mezclar el cálculo con días de calendario o cambios de horario.
+
+**Antes de ejecutar:** `-04:00` identifica el desplazamiento en la entrada. Calcula a mano la hora UTC del retiro y la hora de devolución en Santo Domingo: son dos operaciones diferentes.
+
 ```sql
 WITH reserva AS (
   SELECT TIMESTAMPTZ '2026-12-17 09:00:00-04:00' AS retirada
@@ -26,8 +34,6 @@ SELECT retirada AT TIME ZONE 'UTC' AS hora_utc,
          AT TIME ZONE 'America/Santo_Domingo' AS devolver_local
 FROM reserva;
 ```
-
-timestamptz representa un instante y no conserva el nombre de la zona original. AT TIME ZONE aplicado a ese tipo devuelve un timestamp sin zona: la hora del reloj solicitada. Un timestamp sin zona por sí solo describe una fecha y hora de calendario, no un instante único. INTERVAL representa una duración; en este ejercicio usamos minutos para no mezclar el cálculo con días de calendario o cambios de horario.
 
 **Resultado esperado:** 2026-12-17 13:00:00 en UTC, 2026-12-17 09:00:00 en Santo Domingo y 2026-12-17 10:30:00 de devolución local. La conversión explícita evita depender de la zona elegida en la sesión.
 

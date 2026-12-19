@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Dos listados, cuatro preguntas
+
+Dos turnos leyeron códigos. A veces quieres saber cuántos escaneos hubo y otras solo qué códigos aparecieron. Elige la pregunta antes del operador: unir sin repeticiones (`UNION`), unir conservando todas (`UNION ALL`), buscar coincidencias (`INTERSECT`) o buscar lo que está solo en la primera lista (`EXCEPT`).
+
 ## ¿Por qué?
 
 Dos turnos escanean códigos; una repetición puede ser un escaneo real o un duplicado que el informe no necesita.
@@ -17,6 +21,8 @@ UNION conserva filas distintas; UNION ALL mantiene todas. INTERSECT muestra coin
 Las dos consultas deben devolver el mismo número de columnas y tipos compatibles por posición. Ordena al final, no en cada SELECT del ejemplo.
 
 **Entorno:** SQLite 3.55.0 (los ejemplos son de SQL general; no se afirma que otros motores tengan el mismo soporte). 
+
+**Antes de ejecutar:** Sigue `B2`: aparece una vez por turno. Decide si debería quedar una vez, dos veces o ninguna en cada consulta. Haz lo mismo con `A1`: aparece dos veces, pero en un solo turno.
 
 ```sql
 CREATE TEMPORARY TABLE manana(codigo VARCHAR(10));

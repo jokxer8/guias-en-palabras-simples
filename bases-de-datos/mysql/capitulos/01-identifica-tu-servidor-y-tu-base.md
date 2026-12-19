@@ -2,9 +2,9 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## De qué trata este capítulo
+## Confirma dónde estás antes de consultar
 
-Abrir el cliente `mysql` es como abrir una ventana de trabajo: aún tienes que comprobar a qué servidor está conectada y qué base eligió. `VERSION()` muestra la versión del servidor y `DATABASE()` dice qué base está seleccionada. Si devuelve `NULL`, aquí significa que todavía no elegiste una. Harás la comprobación en una conexión de práctica, sin tocar datos reales.
+La ventana donde escribes no garantiza que estés en la base correcta. Primero comprobarás la versión del servidor de práctica y la base seleccionada, sin crear ni cambiar tablas.
 
 ## ¿Por qué?
 
@@ -17,6 +17,8 @@ Leer versión, contexto y selección antes de consultar el catálogo.
 ## ¿Cómo?
 
 ![Cliente mysql → servidor MySQL → base seleccionada](../assets/01-recorrido.svg)
+
+**Antes de ejecutar:** `VERSION()` pregunta la versión del motor, `DATABASE()` lee el contexto actual y `USE` cambia la base seleccionada solo para esa conexión. Si abres una sesión sin base, predice el resultado antes de ejecutar la primera consulta. Si `DATABASE()` devuelve `NULL`, significa que todavía no elegiste ninguna. Después compara el antes y el después; no necesitas inventar una base si el laboratorio no la tiene.
 
 Conéctate con el cliente `mysql` a un servidor de práctica que ya tengas configurado y pide que la contraseña se ingrese por separado, nunca escrita en el comando. No uses una base de producción. Ejecuta estas consultas dentro del cliente; en la tercera línea usa `cafeteria_lab` solo si la base ya existe en tu laboratorio y tienes permiso. Si no, detente después de comprobar versión y contexto.
 

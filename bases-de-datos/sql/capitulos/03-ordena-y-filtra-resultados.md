@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De una lista completa a una lista urgente
+
+Del listado de préstamos solo interesan los de cocina o huerto con hasta tres días. Primero elegiremos filas, como en el capítulo anterior; después las ordenaremos con una regla de desempate.
+
 ## ¿Por qué?
 
 Una biblioteca quiere decidir qué libros de cocina o huerto devolver primero. Una lista completa no indica prioridades.
@@ -15,6 +19,8 @@ Elegir filas mediante `WHERE` y fijar el orden con `ORDER BY`, incluso si dos fi
 ![Filtrar por tema → Filtrar por plazo → Ordenar y desempatar](../assets/03-recorrido.svg)
 
 `IN` acepta cualquiera de las categorías indicadas. `AND` exige también que queden hasta tres días. `ORDER BY dias ASC, id ASC` sitúa primero lo urgente y usa el identificador para desempatar.
+
+**Antes de ejecutar:** Lee el filtro de izquierda a derecha y separa las filas descartadas por tema, por plazo y por falta de dato. Entre las que queden, decide cuál tiene el ID más bajo.
 
 Abre una sesión de práctica nueva en SQLite. Ejecuta el bloque completo; la tabla es temporal y no necesitas datos reales.
 

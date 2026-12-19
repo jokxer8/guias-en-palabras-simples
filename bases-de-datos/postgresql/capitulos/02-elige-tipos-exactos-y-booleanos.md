@@ -2,6 +2,10 @@
 
 [← Anterior](01-ubicate-en-una-sesion-de-psql.md) · [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](03-tiempo-zonas-e-intervalos.md)
 
+## Una tarifa se suma; un estado se confirma
+
+Una estación puede estar abierta, cerrada o sin revisar. Además, cada ajuste de tarifa necesita conservar sus decimales. Verás cómo representar ambos datos y hacerles preguntas distintas.
+
 ## ¿Por qué?
 
 Una tarifa y el estado de una estación representan cosas distintas. Guardarlos como textos dificulta calcular la tarifa o distinguir una estación cerrada de otra cuyo estado aún no se verificó.
@@ -16,6 +20,10 @@ Elegir un decimal exacto para importes y un booleano para estados, sin confundir
 
 Abre una sesión en la base de práctica del capítulo anterior. Este ejemplo no crea ni modifica tablas.
 
+En numeric(5,2), 5 es la cantidad total de dígitos y 2 son decimales: caben hasta tres dígitos antes del punto. numeric evita la aproximación binaria de real o double precision. NULL representa que no sabemos el estado. IS TRUE solo confirma valores true; IS NULL detecta el dato desconocido.
+
+**Antes de ejecutar:** `WITH` da nombre a los datos durante la consulta y `VALUES` escribe las filas de prueba. `::` indica una conversión de tipo. Calcula el ajuste de Río y distingue «está abierta» de «todavía no sabemos».
+
 ```sql
 WITH estaciones(nombre, tarifa, abierta) AS (
   VALUES ('Centro', 1.20::numeric(5,2), true),
@@ -28,8 +36,6 @@ SELECT nombre, tarifa + 0.10::numeric AS tarifa_ajustada,
 FROM estaciones
 ORDER BY nombre COLLATE "C";
 ```
-
-En numeric(5,2), 5 es la cantidad total de dígitos y 2 son decimales: caben hasta tres dígitos antes del punto. numeric evita la aproximación binaria de real o double precision. NULL representa que no sabemos el estado. IS TRUE solo confirma valores true; IS NULL detecta el dato desconocido.
 
 **Resultado esperado:** Centro: 1.30, true, false. Parque: 0.90, false, false. Río: 1.10, false, true. psql puede mostrar t/f para booleanos.
 

@@ -2,9 +2,9 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## De qué trata este capítulo
+## Qué base estás viendo en la ventana
 
-Una **instancia** de SQL Server es el motor al que se conecta tu herramienta; dentro puede haber varias **bases de datos**. La ventana de consultas de SSMS no es ninguna de las dos: es donde escribes. Usarás `SERVERPROPERTY('ProductVersion')` para identificar la versión del motor y `DB_NAME()` para comprobar qué base está activa. No necesitas crear ni modificar tablas.
+Puedes tener dos ventanas abiertas en el mismo servidor, una para cada base de laboratorio. La versión de la instancia (el motor de SQL Server al que se conectan ambas) debe coincidir, pero el nombre de la base puede ser diferente. `SERVERPROPERTY('ProductVersion')` pregunta por esa versión y `DB_NAME()` por la base activa.
 
 ## ¿Por qué?
 
@@ -17,6 +17,8 @@ Separar ventana de consulta, versión del motor y base activa.
 ## ¿Cómo?
 
 ![Cliente → instancia de SQL Server → base activa](../assets/01-recorrido.svg)
+
+**Antes de ejecutar:** `SELECT` pide resultados, y `AS` pone etiquetas a las dos columnas. Anota qué dato debería cambiar al abrir otra base del mismo servidor: la versión de la instancia o el nombre de la base.
 
 En una instancia desechable o de práctica, abre una consulta en SSMS o un cliente que ejecute T-SQL. Selecciona `taller_lab` en el selector solo si ya existe. Ejecuta este bloque: no necesita GO y no crea ni modifica tablas.
 

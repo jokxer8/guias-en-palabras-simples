@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Una respuesta por equipo
+
+En el capítulo anterior un equipo podía salir varias veces al unirlo con sus solicitudes. Ahora solo quieres contestar sí o no por equipo: tiene alguna solicitud abierta?
+
 ## ¿Por qué?
 
 Para listar equipos con una solicitud abierta no necesitas repetir un equipo por cada solicitud.
@@ -15,6 +19,8 @@ Una subconsulta es una consulta dentro de otra. `EXISTS` pregunta si devuelve al
 ![Recorre un equipo → Busca coincidencias → Conserva sí o no](../assets/07-recorrido.svg)
 
 Sigue en la misma sesión del capítulo 06, o vuelve a crear sus datos en una sesión nueva. La consulta interior usa `e.id` de la consulta exterior. `SELECT 1` basta: aquí importa que exista una fila, no el valor que seleccionas.
+
+**Antes de ejecutar:** La consulta exterior recorre los equipos. Para cada uno, la consulta interior comprueba que el ID coincida y que el estado sea `abierta`. `EXISTS` se cumple con una coincidencia; `NOT EXISTS` se cumple con ninguna. Decide de qué lado queda Biblioteca: tiene una solicitud, pero está cerrada.
 
 ```sql
 SELECT e.nombre FROM equipos AS e

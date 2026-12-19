@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Ver la ficha editada no significa conservar el cambio
+
+Registras un cuaderno en el estante A y ensayas moverlo al B. La pantalla puede mostrar el nuevo estante durante la prueba aunque al terminar se vuelva al A.
+
 ## ¿Por qué?
 
 Corregir la ubicación de una entrega exige saber qué ficha se cambió.
@@ -14,9 +18,9 @@ Comprobar el identificador generado y la fila actualizada sin lanzar otra consul
 
 ![Registra la entrega → Inspecciona el cambio → Comprueba el rollback](../assets/05-recorrido.svg)
 
-INSERT y UPDATE aceptan RETURNING. Filtra la actualización por la clave y ensaya el cambio dentro de BEGIN y ROLLBACK.
-
 **Entorno:** PostgreSQL, con psql o un editor de consultas, en una sesión de práctica. 
+
+**Antes de ejecutar:** `IDENTITY` genera un ID al dar de alta. `RETURNING` devuelve columnas de la fila que acaba de afectar `INSERT` o `UPDATE`. `WHERE` limita la actualización a su ID. `BEGIN` inicia la prueba y `ROLLBACK` la deshace. Anota los tres estantes que esperas ver: en el alta, justo después del cambio y en la consulta final.
 
 ```sql
 CREATE TEMP TABLE entregas_practica (

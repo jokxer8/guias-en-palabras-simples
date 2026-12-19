@@ -2,9 +2,9 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## De qué trata este capítulo
+## Dos maneras de preguntar dónde estás
 
-En PostgreSQL, `psql` es la herramienta de terminal con la que conversas con el servidor. Una **sesión** es esa conexión abierta; el **rol** es la identidad con la que estás trabajando. `\conninfo` le pide al cliente que describa la conexión. En cambio, `SELECT current_database(), current_user;` es una consulta SQL que pregunta por la base y el rol. Vas a leer ambos resultados antes de tocar una tabla.
+El nombre «estaciones» podría aparecer en más de una base. Aprenderás a confirmar qué base tienes abierta y con qué rol (la identidad con la que estás trabajando) antes de consultar una tabla.
 
 ## ¿Por qué?
 
@@ -19,6 +19,8 @@ Leer la base y el rol de la sesión antes de trabajar.
 ![Terminal psql → sesión → base y rol](../assets/01-recorrido.svg)
 
 Abre `psql` contra una base de práctica ya configurada. Dentro del cliente, `\conninfo` describe la conexión y no es SQL; se escribe solo en su línea, sin punto y coma. La segunda línea sí es SQL, termina con punto y coma y también puede ejecutarse en un cliente gráfico.
+
+**Antes de ejecutar:** Lee cada línea como una pregunta distinta: `\conninfo` se la haces al cliente; `SELECT` se la haces al servidor. Anota el nombre de la base que crees haber abierto y el rol que esperas. Si no coincide, revisa la conexión en vez de empezar a modificar datos.
 
 ```text
 \conninfo
