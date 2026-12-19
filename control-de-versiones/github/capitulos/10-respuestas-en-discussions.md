@@ -8,6 +8,8 @@ Ya encontraste una respuesta en un foro. ¿Resuelve tu pregunta o una parecida? 
 
 ![Ruta de lectura: pregunta original, respuesta marcada, documentación oficial y conclusión.](../../../assets/ruta-respuesta-discussions.svg)
 
+Una respuesta marcada destaca lo que ayudó en un hilo. Para verificarla separa la pregunta exacta del consejo: **elegir** una rama al ejecutar no es lo mismo que **preseleccionarla** de antemano.
+
 ## 1. Encuentra la respuesta que marcaron en el hilo
 
 - **¿Por qué?** Un hilo puede tener varios comentarios. El primero o el más reciente no necesariamente es el que se marcó.
@@ -25,6 +27,8 @@ Ya encontraste una respuesta en un foro. ¿Resuelve tu pregunta o una parecida? 
 - **¿Cuándo usarlo?** Antes de copiar una solución, sobre todo si toca una rama compartida o un despliegue.
 
 ![Maqueta comparativa: el hilo pregunta por preseleccionar; la documentación confirma cómo seleccionar la rama al ejecutar.](../../../assets/interfaz/10-2-contraste.svg)
+
+**Ponlo a prueba:** Antes de leer el hilo, escribe qué tendría que decir la ayuda para confirmar cada afirmación. Termina con una conclusión que separe lo documentado de lo que aún no puedes afirmar.
 
 ## Comprueba que lo entendiste
 
