@@ -18,7 +18,7 @@ Separar ventana de consulta, versión del motor y base activa.
 
 ![Cliente → instancia de SQL Server → base activa](../assets/01-recorrido.svg)
 
-**Antes de ejecutar:** `SELECT` pide resultados, y `AS` pone etiquetas a las dos columnas. anota qué dato debería cambiar al abrir otra base del mismo servidor: la versión de la instancia o el nombre de la base.
+**Antes de ejecutar:** `SELECT` pide resultados, y `AS` pone etiquetas a las dos columnas. Anota qué dato debería cambiar al abrir otra base del mismo servidor: la versión de la instancia o el nombre de la base.
 
 En una instancia desechable o de práctica, abre una consulta en SSMS o un cliente que ejecute T-SQL. Selecciona `taller_lab` en el selector solo si ya existe. Ejecuta este bloque: no necesita GO y no crea ni modifica tablas.
 
