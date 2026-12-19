@@ -36,6 +36,8 @@ En el capítulo anterior verificaste un disco de instalación en forma de archiv
 
 ![Maqueta de Almacenamiento y primer arranque: la unidad óptica queda vacía, el disco virtual sigue conectado y el escritorio vuelve a abrir prueba.txt.](../assets/04-2-primer-arranque.svg)
 
+**Aplica la idea:** si en el primer reinicio vuelve el instalador, identifica en el dibujo cuál de los dos medios revisarías primero y cómo explicarías la diferencia entre el disco virtual y la ISO.
+
 **Comprueba:** la ISO está retirada, Ubuntu abre el escritorio desde el disco virtual y `prueba.txt` sigue ahí. Si no arranca, registra qué pantalla apareció. No cambies particiones ni ajustes del equipo anfitrión para resolverlo.
 
 [Ubuntu: asistente de instalación](https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/) · [VirtualBox: crear una VM](https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/Introduction.html) · [VirtualBox: almacenamiento virtual](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/working-with-vms.html)
