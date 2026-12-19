@@ -4,6 +4,8 @@
 
 Tienes un cambio en otra rama. Ahora quieres incorporarlo a la lista principal sin perder los registros anteriores.
 
+Recupera la idea del capítulo 04: cada rama señala el último registro de su línea de trabajo. Aquí `git merge --ff-only` pide a Git que adelante **la rama que está abierta** hasta el registro de otra, pero solo si puede hacerlo siguiendo una historia sin bifurcaciones. `cat` muestra el archivo y `git log` permite contrastar el historial.
+
 ## ¿Por qué?
 
 Fusionar sin mirar en qué rama estás puede modificar la rama equivocada.
@@ -44,6 +46,8 @@ Si `git status --short` muestra cambios, detente antes de fusionar.
 ## ¿Cuándo usarlo?
 
 Cuando el cambio de práctica ya está guardado y el árbol de trabajo está limpio.
+
+**Ponlo a prueba:** Antes de fusionar, explica por qué abrir `principal` es necesario. Luego predice qué pasaría si también hubieras guardado un cambio nuevo solo en `principal`: en ese caso `--ff-only` no puede hacer el avance directo.
 
 ## Comprueba el resultado
 
