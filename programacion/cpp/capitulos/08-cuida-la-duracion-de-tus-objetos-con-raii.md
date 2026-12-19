@@ -4,6 +4,10 @@
 
 Vas a guardar una nota de práctica. Quieres que el archivo se cierre incluso si decides salir antes de la función.
 
+## Antes de seguir
+
+RAII liga el cuidado de un recurso a la vida de un objeto. Al salir de la función, el objeto local `std::ofstream` se destruye y cierra el archivo; ese cierre también ocurre si hay un `return` temprano. Separa ese hecho de otro: cerrar un archivo no significa que se haya escrito una nota en él. Predice qué encontrará la lectura cuando no escribas.
+
 ## ¿Por qué?
 
 Es fácil olvidar el cierre de un archivo cuando hay varias salidas. El objeto que administra el archivo puede encargarse de liberarlo.
