@@ -10,6 +10,8 @@ Vas a escribir un saludo que puedas abrir como programa. `hola.c` es texto que p
 
 ![Escribe hola.c → GCC lo compila → ./hola muestra el texto](../assets/01-recorrido.svg)
 
+Antes de seguir, distingue dos cosas: `#include <stdio.h>` pone a disposición la declaración de `puts`; `return 0;` indica que el programa terminó bien. Predice qué frase aparecerá si cambias el texto entre comillas y qué pasará si solo guardas el archivo pero no lo compilas de nuevo.
+
 ## ¿Por qué?
 Antes de escribir un programa grande, conviene comprobar con uno pequeño que tu equipo puede convertirlo y abrirlo.
 
