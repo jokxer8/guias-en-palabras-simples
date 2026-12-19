@@ -2,11 +2,9 @@
 
 [← Capítulo 03](03-guarda-un-valor-en-una-variable.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## Antes de seguir
+Tienes una lista de tareas. En vez de copiar las pendientes a otro archivo, deja que un comando entregue esos datos al siguiente.
 
 Sigue una línea de principio a fin. `printf` genera texto; `grep` se queda con las líneas que encajan con una regla y `wc -l` cuenta las que recibe. En la regla `^pendiente:`, `^` exige el comienzo de la línea. Si una tarea se llama `hecho: antes estaba pendiente: revisar`, predice si el filtro la deja pasar antes de leer la práctica.
-
-Tienes una lista de tareas. En vez de copiar las pendientes a otro archivo, deja que un comando entregue esos datos al siguiente.
 
 **Meta:** Filtra una lista y cuenta coincidencias sin crear archivos.  
 **Antes de empezar:** Usa Bash y datos inventados. Este ejercicio no escribe archivos.
@@ -34,7 +32,7 @@ printf '%s\n' 'pendiente: leer' 'hecho: probar' 'pendiente: revisar' | grep '^pe
 printf '%s\n' 'pendiente: leer' 'hecho: probar' 'pendiente: revisar' | grep '^pendiente:' | wc -l
 ```
 
-La primera orden muestra dos líneas; la segunda debe dar `2` (puede traer espacios al inicio). `^` pide que `pendiente:` esté al comienzo. Cambia `hecho: probar` a `pendiente: probar` en ambas órdenes y comprueba el nuevo total.
+La primera orden muestra dos líneas; la segunda debe dar `2` (puede traer espacios al inicio). Inventa una lista donde solo un renglón empiece por `pendiente:` y otro mencione la misma palabra en mitad de la frase. Cambia los datos del ejemplo y comprueba que el contador vale 1. Explica por qué la otra línea no cuenta.
 
 ## Un paso más
 
