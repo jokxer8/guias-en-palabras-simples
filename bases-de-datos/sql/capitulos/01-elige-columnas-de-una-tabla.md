@@ -18,9 +18,9 @@ Entender que una fila representa un libro y que elegir columnas no elimina filas
 
 ![Tabla → columnas elegidas → lista ordenada](../assets/01-recorrido.svg)
 
-El código de preparación crea una tabla temporal. Ejecútalo una vez en una sesión de práctica. La última consulta es la que contesta la pregunta: `SELECT` elige columnas, `FROM` indica la tabla y `ORDER BY` fija el orden de salida. Aquí puedes ordenar por el código sin mostrarlo.
-
 **Antes de ejecutar:** Lee primero la última línea: muestra `titulo` y `disponible`, pero ordena por `id`. Con los IDs 3, 1 y 2 de la preparación, señala en el papel qué libro saldrá primero y qué dos datos verás de él. `CREATE TEMPORARY TABLE` prepara un espacio para la sesión; `INSERT` carga los tres libros ficticios.
+
+En una sesión de práctica de SQLite, ejecuta la preparación una sola vez. Luego ejecuta la consulta final y compara su salida con tu predicción.
 
 ```sql
 CREATE TEMPORARY TABLE libros (
