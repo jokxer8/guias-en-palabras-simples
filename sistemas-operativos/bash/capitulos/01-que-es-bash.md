@@ -2,6 +2,10 @@
 
 [← Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: argumentos y comillas](02-argumentos-y-comillas.md)
 
+## Antes de seguir
+
+Así puedes leer la orden antes de usarla: `printf` pide que aparezca un mensaje; `%s` marca dónde va la frase y `\n` hace que el cursor pase a otra línea. Si cambias solo la frase, predice qué parte verás cambiar y cuál no aparece literalmente.
+
 ## De qué trata este capítulo
 
 Una terminal es la ventana donde escribes; Bash es el programa que interpreta lo que le pides dentro de esa ventana. Vamos a probar una orden que no modifica archivos: `printf` muestra texto. Le darás un **formato** (cómo presentar el mensaje) y una **frase** (qué mostrar). Primero verás esa frase en pantalla, no un programa instalado ni un archivo nuevo.
