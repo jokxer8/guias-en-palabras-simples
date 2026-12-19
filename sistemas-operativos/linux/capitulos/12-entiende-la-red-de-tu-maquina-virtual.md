@@ -2,6 +2,10 @@
 
 [← Capítulo 11](11-comprueba-espacio-y-recupera-una-copia.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de seguir
+
+Piensa en tres datos separados. La **interfaz** es el adaptador que Ubuntu puede usar; la **dirección** IPv4 identifica un extremo en la red; la **ruta por defecto** dice por dónde intentará salir el tráfico sin ruta más concreta. Consultar esos datos con `ip` no envía una prueba a Internet. Si ves adaptador pero no IPv4, registra ambas observaciones por separado.
+
 Tu Ubuntu virtual muestra una red por cable, aunque la computadora real esté en Wi-Fi. No es una contradicción.
 
 **Meta:** Identifica el adaptador, la dirección y la ruta sin tocar la conexión.  
