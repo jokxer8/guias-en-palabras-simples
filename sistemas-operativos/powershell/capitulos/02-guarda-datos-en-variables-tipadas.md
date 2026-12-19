@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de empezar
+
+En una sala, `007` es una etiqueta; `12` es una cantidad. Si tratas ambas como números, puedes perder los ceros del código. En PowerShell, una **variable** es un nombre que empieza por `$` y guarda un dato. Pondrás `[string]` para conservar texto, `[int]` para hacer cuentas con enteros y `[bool]` para guardar verdadero o falso. Verás en la consola cómo el tipo cambia el resultado, sin editar archivos.
+
 ## ¿Por qué?
 
 El código de una sala y su número de plazas parecen números, pero no se usan igual: en la sala «007» los ceros forman parte del código; con las plazas sí quieres hacer cuentas.
