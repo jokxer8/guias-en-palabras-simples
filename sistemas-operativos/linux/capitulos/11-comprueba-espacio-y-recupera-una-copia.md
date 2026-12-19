@@ -2,6 +2,10 @@
 
 [← Capítulo 10](10-instala-y-retira-un-paquete.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: capítulo 12](12-entiende-la-red-de-tu-maquina-virtual.md)
 
+## Antes de seguir
+
+En el ejemplo, `df` responde cuánto espacio queda en el sistema de archivos y `du` cuánto ocupa una carpeta. Después `tar` reúne y recupera el archivo de prueba en destinos distintos. La huella te permite comparar lo recuperado con el original y `cmp` coteja directamente el contenido. Antes de seguir, explica qué podrías concluir si `tar` lista el nombre correcto pero `cmp` detecta una diferencia.
+
 Hiciste una copia. ¿Puedes recuperar el archivo sin tocar el original?
 
 **Meta:** Distingue el espacio libre del tamaño de una carpeta y restaura sin reemplazar.  
