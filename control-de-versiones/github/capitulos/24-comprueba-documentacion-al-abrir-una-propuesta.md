@@ -4,6 +4,8 @@
 
 En el capítulo anterior comprobaste una corrección a mano. Ahora quieres que GitHub avise si desaparece un archivo que el README promete.
 
+Antes de usar el flujo, distingue dos partes: el evento `pull_request` decide cuándo se intenta ejecutar y el paso de comprobación decide si `ejemplos/datos.txt` existe con contenido. Archivo ausente y archivo vacío son casos distintos con el mismo resultado esperado para esta regla.
+
 ## ¿Por qué?
 Un enlace puede quedar roto al renombrar una carpeta aunque el texto del README no haya cambiado.
 
@@ -55,6 +57,8 @@ jobs:
 
 ## ¿Cuándo usarlo?
 Para una regla repetible, objetiva y barata. Si necesitas saber si el ejemplo explica bien un tema, sigue haciendo una revisión humana.
+
+**Ponlo a prueba:** Predice tres casos: archivo con contenido, archivo vacío y archivo ausente. Contrasta los resultados con el paso concreto y no atribuyas a ese paso un fallo que ocurrió antes de que se ejecutara.
 
 ## Comprueba el resultado
 En la propuesta, abre **Comprobaciones** y selecciona la ejecución de la versión que acabas de guardar. Dentro de ella, abre el paso **Comprueba que el ejemplo tiene contenido**. No te quedes solo con el color del indicador: un paso anterior puede haber fallado antes de que se evalúe el archivo.
