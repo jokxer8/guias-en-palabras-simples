@@ -6,6 +6,10 @@
 
 **Meta:** elegir una primera distribución con criterio y preparar una prueba que no cambie tu sistema habitual. **Tiempo:** 10 minutos de lectura; la prueba es opcional.
 
+## Antes de empezar
+
+Probar Linux no te obliga a reemplazar tu sistema. Primero compararás una **distribución** con lo que necesitas hacer en tu equipo. La práctica opcional te permite probar en una **máquina virtual** (otra computadora simulada dentro de la tuya) o desde un **USB de arranque** sin instalar el sistema en tu disco. El USB sí requiere preparación; si no tienes una memoria de prueba, haz la comparación en papel o en una máquina virtual.
+
 ## 1. Elige por lo que necesitas, no por el nombre
 
 - **¿Por qué?** Un escritorio ligero puede dejar más memoria para tus aplicaciones. El navegador, el video y las herramientas pesadas siguen necesitando recursos.

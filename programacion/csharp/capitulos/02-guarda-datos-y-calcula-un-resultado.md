@@ -6,6 +6,10 @@
 
 ![8 pasos → Descuenta 3 hechos → Quedan 5](../assets/02-recorrido.svg)
 
+## Antes de empezar
+
+Imagina una tarea de ocho pasos con tres ya hechos. Quieres ver «Revisar notas: faltan 5 pasos», no solo el número 5. En `Program.cs` guardarás el nombre como texto (`string`) y los conteos como enteros (`int`). Con `$` delante de las comillas y los nombres entre llaves, `Console.WriteLine` muestra la frase con sus valores. Después usarás `dotnet run` en la terminal para comprobarla.
+
 ## ¿Por qué?
 Si tu programa solo muestra una frase, queda igual aunque cambien tus datos. Con variables puedes guardar el nombre de una tarea y calcular lo que falta.
 
