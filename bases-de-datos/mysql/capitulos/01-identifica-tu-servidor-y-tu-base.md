@@ -18,9 +18,9 @@ Leer versión, contexto y selección antes de consultar el catálogo.
 
 ![Cliente mysql → servidor MySQL → base seleccionada](../assets/01-recorrido.svg)
 
-Conéctate con el cliente `mysql` a un servidor de práctica que ya tengas configurado y pide que la contraseña se ingrese por separado, nunca escrita en el comando. No uses una base de producción. Ejecuta estas consultas dentro del cliente; en la tercera línea usa `cafeteria_lab` solo si la base ya existe en tu laboratorio y tienes permiso. Si no, detente después de comprobar versión y contexto.
-
 **Antes de ejecutar:** `VERSION()` pregunta la versión del motor, `DATABASE()` lee el contexto actual y `USE` cambia la base seleccionada solo para esa conexión. Si abres una sesión sin base, predice el resultado antes de ejecutar la primera consulta. Si `DATABASE()` devuelve `NULL`, significa que todavía no elegiste ninguna. Después compara el antes y el después; no necesitas inventar una base si el laboratorio no la tiene.
+
+Conéctate con el cliente `mysql` a un servidor de práctica que ya tengas configurado y pide que la contraseña se ingrese por separado, nunca escrita en el comando. No uses una base de producción. Ejecuta estas consultas dentro del cliente; en la tercera línea usa `cafeteria_lab` solo si la base ya existe en tu laboratorio y tienes permiso. Si no, detente después de comprobar versión y contexto.
 
 ```sql
 SELECT VERSION() AS version_servidor, DATABASE() AS base_actual;
