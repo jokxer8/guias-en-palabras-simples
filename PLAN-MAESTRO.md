@@ -12,17 +12,18 @@ La colección está pensada para quien empieza de cero, incluso si nunca escribi
 | C desde cero | 14 | 0 | [Compila y ejecuta tu primer programa en C](programacion/c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/c/PLAN-MAESTRO.md) |
 | C++ desde cero | 13 | 0 | [Compila y ejecuta tu primer programa en C++](programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/cpp/PLAN-MAESTRO.md) |
 | C# desde cero | 13 | 0 | [Crea y ejecuta tu primera aplicación en C#](programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | [Plan Maestro](programacion/csharp/PLAN-MAESTRO.md) |
+| Python desde cero | 2 | 16 | [Ejecuta tu primer programa en Python](programacion/python/capitulos/01-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/python/PLAN-MAESTRO.md) |
 | Git desde cero | 13 | 0 | [Guarda tu primer cambio](control-de-versiones/git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](control-de-versiones/git/PLAN-MAESTRO.md) |
 | GitHub desde cero | 29 | 0 | [Crea tu repositorio con un README](control-de-versiones/github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](control-de-versiones/github/PLAN-MAESTRO.md) |
 | Linux de 0 a profesional | 21 | 0 | [Distingue núcleo, distribución y escritorio](sistemas-operativos/linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](sistemas-operativos/linux/PLAN-MAESTRO.md) |
 | Bash desde cero | 13 | 0 | [Ejecuta tu primer comando](sistemas-operativos/bash/capitulos/01-que-es-bash.md) | [Plan Maestro de Bash](sistemas-operativos/bash/PLAN-MAESTRO.md) |
 | PlayStation Vita de cero a multiconsola | 26 | 6 | [Identifica modelo, firmware y estado](videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md) | [Plan Maestro de PS Vita](videojuegos-y-consolas/ps-vita-sd2vita/PLAN-MAESTRO.md) |
-| SQL desde cero | 3 | 12 | [Elige columnas de una tabla](bases-de-datos/sql/capitulos/01-elige-columnas-de-una-tabla.md) | [Plan Maestro](bases-de-datos/sql/PLAN-MAESTRO.md) |
-| MySQL desde cero | 3 | 12 | [Identifica tu servidor y la base seleccionada](bases-de-datos/mysql/capitulos/01-identifica-tu-servidor-y-tu-base.md) | [Plan Maestro](bases-de-datos/mysql/PLAN-MAESTRO.md) |
-| PostgreSQL desde cero | 3 | 12 | [Ubícate en una sesión de psql](bases-de-datos/postgresql/capitulos/01-ubicate-en-una-sesion-de-psql.md) | [Plan Maestro](bases-de-datos/postgresql/PLAN-MAESTRO.md) |
-| SQL Server desde cero | 3 | 12 | [Distingue la instancia y la base de datos](bases-de-datos/sql-server/capitulos/01-distingue-instancia-y-base.md) | [Plan Maestro](bases-de-datos/sql-server/PLAN-MAESTRO.md) |
-| LaTeX desde cero | 3 | 12 | [Compila tu primer PDF](documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md) | [Plan Maestro](documentacion-tecnica/latex/PLAN-MAESTRO.md) |
-| PowerShell desde cero | 3 | 11 | [Reconoce la consola y sus objetos](sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md) | [Plan Maestro](sistemas-operativos/powershell/PLAN-MAESTRO.md) |
+| SQL desde cero | 5 | 10 | [Elige columnas de una tabla](bases-de-datos/sql/capitulos/01-elige-columnas-de-una-tabla.md) | [Plan Maestro](bases-de-datos/sql/PLAN-MAESTRO.md) |
+| MySQL desde cero | 5 | 10 | [Identifica tu servidor y la base seleccionada](bases-de-datos/mysql/capitulos/01-identifica-tu-servidor-y-tu-base.md) | [Plan Maestro](bases-de-datos/mysql/PLAN-MAESTRO.md) |
+| PostgreSQL desde cero | 5 | 10 | [Ubícate en una sesión de psql](bases-de-datos/postgresql/capitulos/01-ubicate-en-una-sesion-de-psql.md) | [Plan Maestro](bases-de-datos/postgresql/PLAN-MAESTRO.md) |
+| SQL Server desde cero | 5 | 10 | [Distingue la instancia y la base de datos](bases-de-datos/sql-server/capitulos/01-distingue-instancia-y-base.md) | [Plan Maestro](bases-de-datos/sql-server/PLAN-MAESTRO.md) |
+| LaTeX desde cero | 5 | 10 | [Compila tu primer PDF](documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md) | [Plan Maestro](documentacion-tecnica/latex/PLAN-MAESTRO.md) |
+| PowerShell desde cero | 5 | 9 | [Reconoce la consola y sus objetos](sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md) | [Plan Maestro](sistemas-operativos/powershell/PLAN-MAESTRO.md) |
 
 ```mermaid
 flowchart LR
@@ -44,6 +45,7 @@ flowchart LR
 | [C desde cero](programacion/c/PLAN-MAESTRO.md) | Ruta publicada | [14 · Prácticas difíciles: construye y comprueba un inventario](programacion/c/capitulos/14-practicas-dificiles-construye-y-comprueba-un-inventario.md) |
 | [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | Ruta publicada | [13 · Prácticas difíciles: construye un catálogo de lecturas](programacion/cpp/capitulos/13-practicas-dificiles-construye-un-catalogo-de-lecturas.md) |
 | [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | Ruta publicada | [13 · Prácticas difíciles: construye y prueba un gestor de tareas](programacion/csharp/capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md) |
+| [Python desde cero](programacion/python/PLAN-MAESTRO.md) | Publicados 01–02 | 03 · Pide un dato y conviértelo (pendiente) |
 | [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md) |
 | [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md) |
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) |
@@ -72,6 +74,7 @@ Cada guía termina con tres capítulos de práctica que van **después de la rut
 | [C desde cero](programacion/c/PLAN-MAESTRO.md) | 12 | 13 | 14 |
 | [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | 11 | 12 | 13 |
 | [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | 11 | 12 | 13 |
+| [Python desde cero](programacion/python/PLAN-MAESTRO.md) | 16 | 17 | 18 |
 | [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | 11 | 12 | 13 |
 | [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | 27 | 28 | 29 |
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | 19 | 20 | 21 |
@@ -144,3 +147,5 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 **Estreno del 16 de diciembre:** SQL, MySQL, PostgreSQL, SQL Server, LaTeX y PowerShell publican su capítulo 01. Total: 161 capítulos en 15 guías. SQL se ejecutó en SQLite; las otras cinco rutas registran revisión documental y ejecución pendiente. Las prácticas finales de las nuevas rutas se mantienen planificadas.
 
 **17 de diciembre:** se añaden los capítulos 02 y 03 de SQL, MySQL, PostgreSQL, SQL Server, LaTeX y PowerShell. El catálogo pasa a 173 capítulos en 15 guías. SQL: seis comprobaciones en SQLite 3.55.0. Las otras cinco rutas diferencian la revisión documental de la ejecución pendiente en su entorno correspondiente.
+
+**19 de diciembre:** comienza Python desde cero con los capítulos 01 y 02. Catálogo: 187 capítulos en 16 guías. Se reprodujeron seis salidas de ejemplo en Linux con Python 3.12.16; no se verificó instalación ni ejecución en Windows o macOS.

@@ -1,0 +1,28 @@
+# Plan Maestro · Python desde cero
+
+[← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
+
+**2 publicados · 16 pendientes.** No necesitas conocimientos previos.
+
+| Capítulo | Tema | Comprueba que puedes… | Estado |
+|---:|---|---|---|
+| 01 | [Ejecuta tu primer programa en Python](capitulos/01-ejecuta-tu-primer-programa.md) | Cambiar un mensaje, volver a ejecutar el archivo y ver el cambio. | Publicado |
+| 02 | [Guarda datos y calcula un resultado](capitulos/02-guarda-datos-y-calcula-un-resultado.md) | Predecir un total y distinguir el número `3` del texto `"3"`. | Publicado |
+| 03 | Pide un dato y conviértelo | Leer una cantidad escrita por otra persona y usarla como número con una entrada válida. | Pendiente |
+| 04 | Toma decisiones con `if` | Distinguir cantidades válidas de una cantidad negativa y reconocer cómo funciona la sangría. | Pendiente |
+| 05 | Repite instrucciones | Recorrer una lista pequeña y comprobar el resultado para una lista vacía. | Pendiente |
+| 06 | Divide el trabajo en funciones | Llamar la misma función con dos datos distintos y comprobar lo que devuelve. | Pendiente |
+| 07 | Organiza datos con listas y diccionarios | Representar productos y consultar sus cantidades sin confundir su nombre con su número. | Pendiente |
+| 08 | Lee y escribe archivos de texto | Abrir un archivo UTF-8 en una carpeta de práctica, escribir y recuperar el contenido. | Pendiente |
+| 09 | Entiende los errores y valida entradas | Distinguir un valor inválido de un archivo ausente y mostrar un mensaje útil en vez de ocultar el error. | Pendiente |
+| 10 | Lee una tabla CSV | Distinguir filas correctas de filas incompletas y contar cada grupo. | Pendiente |
+| 11 | Guarda datos en JSON | Volver a leer datos guardados y distinguir un documento inválido de una lista vacía. | Pendiente |
+| 12 | Separa un programa en módulos | Importar una función propia sin ejecutar accidentalmente el programa entero. | Pendiente |
+| 13 | Crea un entorno de práctica aislado | Crear y reconocer un entorno virtual sin cambiar la instalación del sistema. | Pendiente |
+| 14 | Comprueba las reglas con pruebas | Ver pasar un caso válido y fallar de forma explicable un caso incorrecto. | Pendiente |
+| 15 | Construye un verificador de archivos sencillo | Presentar totales y devolver un estado útil para saber si la revisión terminó bien. | Pendiente |
+| 16 | Prácticas fáciles | Resolver ejercicios de texto, números y decisiones, con pistas y soluciones separadas. | Pendiente |
+| 17 | Prácticas intermedias | Combinar listas, funciones y errores en problemas distintos de la práctica fácil. | Pendiente |
+| 18 | Prácticas avanzadas | Entregar un verificador reproducible de CSV con datos ficticios, informes y pruebas; comparar con pistas y soluciones separadas. | Pendiente |
+
+Las tres prácticas finales tendrán enunciados, pistas y soluciones en archivos separados. Las pendientes indican el orden del aprendizaje, no una fecha.
