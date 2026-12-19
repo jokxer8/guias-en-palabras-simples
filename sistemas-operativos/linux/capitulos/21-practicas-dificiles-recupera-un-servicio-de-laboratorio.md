@@ -2,6 +2,10 @@
 
 [Anterior](20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de seguir
+
+Vuelve a la cadena de los capítulos 17 y 18: estado → escucha local → respuesta → evidencia después del reinicio. En paralelo, una **copia de referencia** permite contrastar el contenido servido. Antes de empezar, separa en tu ficha los datos que prueban la reparación de los que prueban que sobreviven al reinicio.
+
 Un servicio web local del aula no arranca. La página y su copia siguen en disco. Debes encontrar la causa y demostrar que el servicio y el contenido se recuperan tras reiniciar.
 
 ## ¿Por qué?
