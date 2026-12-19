@@ -8,6 +8,8 @@ Un círculo rojo te avisa que algo falló. El registro del paso te dice dónde e
 
 ![Ruta para localizar un fallo: abre la ejecución, luego el trabajo y finalmente el registro del paso.](../../../assets/ruta-error-actions.svg)
 
+Una ejecución tiene **trabajos**, cada trabajo tiene **pasos** y cada paso puede escribir mensajes. El código `0` suele comunicar éxito; `exit 1` termina este ejemplo como fallo a propósito. El mensaje de la práctica explica por qué se eligió esa salida.
+
 ## 1. Compara dos ejecuciones de la misma tarea
 
 - **¿Por qué?** Si solo cambias una opción, puedes relacionar el resultado con lo que cambiaste.
@@ -56,6 +58,8 @@ El flujo se inicia a mano. No usa secretos, acciones externas ni despliegues. An
 - **¿Cuándo usarlo?** Al investigar una tarea fallida. Si el trabajo ni siquiera empezó, comienza por el aviso que aparezca en el resumen.
 
 ![Maqueta de un registro: Comprobar la opción falló; el mensaje de la práctica precede al aviso sobre el código de salida.](../../../assets/interfaz/09-2-registro.svg)
+
+**Ponlo a prueba:** Antes de correr el ejemplo, predice qué paso mirarías con cada opción. Si una ejecución aparece roja pero su primer trabajo jamás arrancó, explica por qué no puedes atribuirlo al `exit 1` escrito en él.
 
 ## Comprueba que lo entendiste
 
