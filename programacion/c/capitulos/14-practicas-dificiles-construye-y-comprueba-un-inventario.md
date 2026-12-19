@@ -2,6 +2,10 @@
 
 [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de seguir
+
+El **lote** es el grupo de movimientos que se acepta o rechaza completo. La copia temporal permite probarlos sin modificar el original; el archivo candidato guarda el resultado aparte. Imagina que el primer movimiento funciona y el segundo falla: anota cómo demostrarás que no se aplicó ninguno al original.
+
 ## ¿Por qué?
 Una salida de stock no puede dejar cantidades negativas ni alterar la copia anterior de trabajo.
 

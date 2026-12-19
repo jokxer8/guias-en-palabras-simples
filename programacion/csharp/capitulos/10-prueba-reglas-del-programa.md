@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-guarda-y-recupera-json.md) · [Siguiente →](11-practicas-faciles-calcula-valida-y-muestra-resultados.md)
 
+## Antes de seguir
+
+Una prueba enfrenta un resultado esperado con el obtenido. Construye pares donde solo cambia el detalle que quieres entender: un título de 20 caracteres frente a uno de 21, o texto visible frente a espacios solos. `Trim` retira los espacios de los extremos; escribe qué esperas después de ese paso, no antes.
+
 ## ¿Por qué?
 
 Que el menú abra no garantiza que rechace una tarea sin título. Esa regla se puede comprobar sin abrir el menú.

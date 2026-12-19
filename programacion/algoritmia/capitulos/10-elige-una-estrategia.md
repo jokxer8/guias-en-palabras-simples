@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-cuenta-operaciones.md) · [Siguiente →](11-practicas-faciles-comprueba-pasos-y-resultados.md)
 
+## Antes de seguir
+
+En la búsqueda lineal del capítulo 06 no había preparación; la binaria del 08 necesitaba orden. Aquí `in` pregunta si el valor existe y `sorted` devuelve otra lista ordenada sin cambiar la original. `bisect_left` devuelve una posición de inserción, no una confirmación. Predice qué ocurre si el número entraría justo después de la última ficha.
+
 ## ¿Por qué?
 
 Ordenar una lista para hacer una sola búsqueda puede ser trabajo de más. Si buscas muchas veces en la misma lista, puede convenir ordenar una vez.

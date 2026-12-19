@@ -4,6 +4,10 @@
 
 Un club quiere marcar como larga cada sesión de lectura que dura 20 minutos o más.
 
+## Antes de seguir
+
+`for` repite el recorrido; `if` elige un mensaje en cada vuelta. `*` multiplica y `>=` significa «mayor o igual». Si la segunda vuelta da 20 minutos, predice si se imprimirá «larga» o «corta». Después comprueba que la primera y la tercera usan la misma regla, no tres reglas diferentes.
+
 ## ¿Por qué?
 
 El bucle repite la tarea y el `if` clasifica el dato actual. Son decisiones distintas.

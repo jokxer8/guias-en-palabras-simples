@@ -4,6 +4,10 @@
 
 Hay tres estantes con cantidades anotadas y quieres imprimir un total con su nombre de zona.
 
+## Antes de seguir
+
+`existencias[0]` es el primer dato, no el segundo. `total += existencias[i]` vuelve a guardar en `total` su valor anterior más el del estante actual. `sizeof` mide espacio en bytes, no cantidad de estantes; por eso la cuenta divide por lo que ocupa un elemento. Sigue la suma 0 → 4 → 11 → 11 antes de ejecutar.
+
 ## ¿Por qué?
 
 Una variable por estante obliga a cambiar muchas líneas cuando crece el ejemplo.

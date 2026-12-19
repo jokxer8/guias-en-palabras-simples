@@ -4,6 +4,10 @@
 
 Tu registro de lectura calcula minutos y acumula páginas. Separar ambas tareas deja claro cuál devuelve un dato y cuál cambia el original.
 
+## Antes de seguir
+
+Una función es una tarea con nombre y datos de entrada llamados **parámetros**. En una llamada normal, el entero se copia; en `int& total`, el parámetro es una referencia al dato original. Si empiezas con 10 páginas y registras 4, predice por separado lo que devuelve el cálculo de minutos y lo que cambia en la variable original.
+
 ## ¿Por qué?
 
 Una función con nombre explica una acción. Una referencia indica que la función puede trabajar sobre la variable de quien la llamó.

@@ -2,6 +2,10 @@
 
 [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de seguir
+
+Un texto como `9x` empieza con un número, pero no representa un entero completo para esta regla. Separa conversión, revisión del rango y ordenación: ningún resultado rechazado debe llegar a la lista que ordenas. Antes de programar, diseña un dato que falle en cada uno de los dos primeros pasos.
+
 ## ¿Por qué?
 El taller recibe unidades en texto. Un valor con letras, negativo o fuera del intervalo no debe mezclarse con el inventario válido.
 

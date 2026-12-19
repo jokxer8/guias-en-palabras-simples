@@ -4,6 +4,10 @@
 
 Pide una etiqueta corta para un cajón. Si no cabe en el espacio previsto, el programa debe avisar en lugar de aceptar solo un fragmento.
 
+## Antes de seguir
+
+Piensa en `etiqueta` como un espacio de ocho casillas. `fgets` recibe el espacio, su tamaño y `stdin` (la entrada habitual del teclado); reserva sitio para `\0`, la marca de fin del texto. Con siete letras exactas todavía queda una duda: ¿la siguiente entrada es un salto o una octava letra? Predice cuáles de esas dos entradas deben aceptarse.
+
 ## ¿Por qué?
 
 Una cadena en C necesita sitio para sus bytes y para el terminador nulo. La entrada del usuario no siempre tiene el tamaño que esperas.

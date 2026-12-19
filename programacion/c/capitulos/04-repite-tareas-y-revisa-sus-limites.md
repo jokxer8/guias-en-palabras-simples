@@ -4,6 +4,10 @@
 
 Un almacén imprime una etiqueta por caja. Para tres cajas necesita las etiquetas 1, 2 y 3, sin una cuarta.
 
+## Antes de seguir
+
+Lee `for` como «empieza aquí; sigue si esto se cumple; avanza al terminar». Igual que el `if` anterior, la condición decide qué bloque se ejecuta; la diferencia es que aquí se vuelve a preguntar. `++caja` suma uno. Dibuja la vuelta de la caja 3 y la comprobación que evita imprimir la 4.
+
 ## ¿Por qué?
 
 Un bucle reúne el inicio, el límite y el avance; puedes comprobarlos por separado.

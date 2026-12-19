@@ -2,6 +2,10 @@
 
 [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de seguir
+
+El título describe el libro; el ID señala exactamente cuál registro cambiar. Valida primero lo que llegó, modifica el ID solicitado solo si existe y escribe el resultado en otra ruta. Diseña una prueba donde dos títulos coincidan y otra donde coincidan los IDs: solo una debe rechazarse al cargar.
+
 ## ¿Por qué?
 El catálogo distingue libros por identificador. Un título repetido no es un error; repetir el identificador sí.
 

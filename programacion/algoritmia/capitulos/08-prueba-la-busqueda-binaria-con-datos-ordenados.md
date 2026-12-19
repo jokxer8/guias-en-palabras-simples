@@ -4,6 +4,10 @@
 
 Si una lista ya está ordenada, no necesitas leer todos sus números para encontrar uno.
 
+## Antes de seguir
+
+`izquierda` y `derecha` marcan las posiciones que todavía pueden contener el dato; las dos se incluyen. `piso` se queda con el entero inferior si la división del centro da decimal. Si el valor del centro es demasiado pequeño, ya sabes que tampoco sirve ninguno a su izquierda: marca qué posiciones conservarías.
+
 ## ¿Por qué?
 
 Al mirar el centro puedes descartar media lista. Eso solo es seguro cuando los valores siguen un orden.

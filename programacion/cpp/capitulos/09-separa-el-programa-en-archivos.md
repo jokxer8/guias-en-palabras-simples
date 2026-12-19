@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-cuida-la-duracion-de-tus-objetos-con-raii.md) · [Siguiente →](10-lee-archivos-y-trata-errores.md)
 
+## Antes de seguir
+
+El encabezado `.hpp` comunica cómo llamar a una función, la implementación `.cpp` dice qué hace y `main.cpp` la utiliza. Es como anunciar primero «recibo una lista y devuelvo un conteo», antes de ver la cuenta. Sigue esa promesa en los tres archivos e identifica cuál cambiarías si cambian los títulos de ejemplo, no la forma de contarlos.
+
 ## ¿Por qué?
 
 Es fácil entender un programa pequeño en un archivo. Cuando crece, cuesta encontrar dónde se calcula cada resultado.

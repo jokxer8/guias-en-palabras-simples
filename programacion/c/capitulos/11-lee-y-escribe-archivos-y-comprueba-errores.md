@@ -4,6 +4,10 @@
 
 ![Abre la entrada → copia por bloques → comprueba el cierre](../assets/11-recorrido.svg)
 
+## Antes de seguir
+
+`fopen` abre el archivo y devuelve un identificador que usas para leer o escribir. `fclose` lo cierra y también hay que comprobar su resultado en la salida, porque puede fallar al terminar de escribir. Antes del programa, predice qué debe ocurrir si falta la entrada o si ya existe la copia. Usa solo una carpeta de práctica.
+
 ## ¿Por qué?
 Un programa puede abrir un archivo, empezar a escribir y fallar al guardar. Si solo compruebas la apertura, puedes anunciar que guardaste algo que quedó incompleto.
 

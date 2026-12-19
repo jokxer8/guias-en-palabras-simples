@@ -4,6 +4,10 @@
 
 Necesitas mostrar tareas en el orden en que llegaron y consultar una duración estimada por nombre.
 
+## Antes de seguir
+
+Imagina una libreta en orden de llegada y una tabla aparte que relaciona nombre con minutos. `List<string>` es la libreta; `Dictionary<string, int>` es la tabla. `TryGetValue` separa dos cosas que se parecen en pantalla: «esta tarea dura cero» y «esta tarea no tiene duración registrada». Predice cuál de las tareas cae en cada caso.
+
 ## ¿Por qué?
 
 Orden de presentación y búsqueda por clave son dos necesidades distintas.

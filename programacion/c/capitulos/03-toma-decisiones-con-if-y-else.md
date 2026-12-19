@@ -4,6 +4,10 @@
 
 El inventario necesita avisar al llegar a tres unidades, no solo después de bajar a dos.
 
+## Antes de seguir
+
+`if` pregunta si la condición es verdadera. `else` ofrece el otro camino sin volver a comparar. Las llaves `{ }` delimitan cada bloque. Antes de compilar, predice qué mensaje darán dos, tres y cuatro unidades; decir por qué tres activa el aviso demuestra que entendiste `<=`.
+
 ## ¿Por qué?
 
 Una condición deja escrita la regla exacta y evita decidir a mano cada vez.

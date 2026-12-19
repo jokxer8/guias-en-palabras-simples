@@ -4,6 +4,10 @@
 
 ![Abre una copia JSON → valida el ID → actualiza o rechaza → relee](../assets/12-recorrido.svg)
 
+## Antes de seguir
+
+Una lista JSON vacía `[]` es un dato válido; un archivo sin contenido no representa esa lista. Dibuja tres pasos separados: leer, validar y decidir si escribes. Para cada entrada del reto, predice en qué paso se detiene o qué dato único debería cambiar.
+
 ## ¿Por qué?
 Que un archivo se pueda leer no significa que sus datos respeten tus reglas.
 

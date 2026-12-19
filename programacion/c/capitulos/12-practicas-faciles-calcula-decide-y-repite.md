@@ -4,6 +4,10 @@
 
 ![Datos de prueba → funciones pequeñas → resultados esperados](../assets/12-recorrido.svg)
 
+## Antes de seguir
+
+Trabaja por capas: primero calcula con datos escritos en el código, después valida la entrada y al final comprueba el archivo. Así no confundes un error de suma con uno de lectura. Escribe en papel la entrada que usarás para comprobar cada capa antes de mirar las pistas.
+
 ## ¿Por qué?
 Un programa corto permite detectar si el error está en la lectura, el cálculo o el archivo.
 

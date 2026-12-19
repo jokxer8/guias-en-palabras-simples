@@ -4,6 +4,10 @@
 
 Una función debe aumentar las unidades anotadas en el inventario. Queremos que el dato original cambie, no solo una copia.
 
+## Antes de seguir
+
+Un puntero es un dato que contiene la dirección de otro dato. `&unidades` obtiene esa dirección; en una expresión, `*cantidad` permite leer o cambiar el entero que está ahí. No confundas ese `*` con la multiplicación de `cajas * unidades_por_caja`: su significado depende de cómo se usa. Predice qué cambia con una dirección válida y qué se conserva con `NULL`.
+
 ## ¿Por qué?
 
 C pasa argumentos por valor. Si envías un número, la función recibe una copia del número. Si envías su dirección, recibe una copia de esa dirección.

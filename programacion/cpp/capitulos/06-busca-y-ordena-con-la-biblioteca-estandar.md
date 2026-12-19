@@ -4,6 +4,10 @@
 
 Organizas un catálogo pequeño y quieres saber si ya hay una entrada llamada Luna antes de ordenar los títulos.
 
+## Antes de seguir
+
+Sobre el vector del capítulo anterior harás dos trabajos distintos. `std::find` devuelve una posición si hay coincidencia; `end()` representa el punto después de la última y aquí sirve para decir que no encontró el texto. `std::sort` sí cambia el orden del vector. Predice primero si «Luna» existe y después cómo queda el catálogo.
+
 ## ¿Por qué?
 
 La biblioteca ya ofrece herramientas de búsqueda y orden: puedes concentrarte en qué resultado esperas.

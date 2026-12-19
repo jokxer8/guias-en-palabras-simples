@@ -4,6 +4,10 @@
 
 Tienes tres fichas: 7, 3 y 5. Ordénalas sin perder ninguna y dejando claro qué hiciste en cada paso.
 
+## Antes de seguir
+
+`datos[i]` significa «la ficha en la posición `i`», contando desde cero. La primera ficha ya forma un tramo ordenado por sí sola. `i` elige la siguiente ficha; `j` sigue el hueco mientras desplazas valores. Antes de leer el recorrido, señala dónde quedará 3 después de mover 7.
+
 ## ¿Por qué?
 
 Para ordenar sin adivinar, mantén ordenada solo la parte que ya revisaste. El resto puede seguir como llegó.

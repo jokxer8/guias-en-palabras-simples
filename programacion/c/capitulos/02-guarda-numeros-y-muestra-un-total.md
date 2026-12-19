@@ -10,6 +10,8 @@
 
 Si tienes 4 cajas de 6 unidades, esperas contar 24 sin hacer el inventario a mano. En `inventario.c` guardarás cada cantidad en una **variable**, un nombre con un valor que puedes cambiar. `int` indica que ese valor es un número entero, `*` hace la multiplicación y `printf` muestra una frase con el resultado. En `printf`, `%d` deja el espacio donde aparecerá el número. La cuenta va en el archivo; `gcc` va en la terminal.
 
+Una declaración da tipo y nombre: `int cajas = 4;` introduce la variable `cajas` y con `=` le pone el valor inicial 4. Luego `int total = cajas * unidades_por_caja;` guarda la multiplicación, no la frase que mostrarás. Como `puts` en el capítulo 01, `printf` escribe en la terminal, pero además rellena `%d` con un entero; `\n` pasa a la línea siguiente. Predice el número y la línea exacta antes de abrir el bloque.
+
 ## ¿Por qué?
 Un mensaje fijo no cambia con tus datos. Guardar cantidades con nombres permite volver a calcular sin reescribir toda la instrucción.
 

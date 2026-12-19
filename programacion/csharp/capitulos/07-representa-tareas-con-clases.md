@@ -4,6 +4,10 @@
 
 En tu lista, cada tarea tiene título y estado. Queremos completar «Leer la guía» sin completar también «Probar el ejemplo».
 
+## Antes de seguir
+
+La **clase** define cómo es una tarea; cada **objeto** es una tarea concreta creada con `new`. El constructor le da un título al nacer y `Completar` cambia solo el objeto sobre el que lo llamas. Predice los dos estados si ejecutas `lectura.Completar()` y no llamas al método sobre `practica`.
+
 ## ¿Por qué?
 
 Una variable general de completado no representa varias tareas a la vez. Cada objeto conserva su propio estado.

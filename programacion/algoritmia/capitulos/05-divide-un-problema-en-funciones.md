@@ -4,6 +4,10 @@
 
 En una feria, el precio de una impresión es el mismo para todos, pero cada pedido tiene una cantidad distinta.
 
+## Antes de seguir
+
+Escribe primero la regla en palabras: «cantidad de impresiones por precio de una impresión». En `costoImpresion(3, 5)`, el primer dato toma el lugar de `cantidad` y el segundo el de `precioPorUnidad`. La función devuelve 15; solo `MOSTRAR`, que ya usaste antes, hace visible ese número.
+
 ## ¿Por qué?
 
 Si escribes la regla en varios lugares, es fácil corregir uno y olvidar otro.

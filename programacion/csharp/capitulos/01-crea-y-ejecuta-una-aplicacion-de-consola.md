@@ -10,6 +10,8 @@ El primer programa no necesita ventanas. La herramienta `dotnet` prepara y ejecu
 
 ![Crea el proyecto → Edita Program.cs → Ejecuta dotnet run](../assets/01-recorrido.svg)
 
+Lee `dotnet new console` como «crea los archivos iniciales de una aplicación de texto» y `dotnet run` como «construye y abre el proyecto». `Program.cs` es el archivo que editas; los dos comandos van en la terminal. Antes de empezar, decide qué frase te servirá como señal de que ejecutaste tu propio cambio y no el ejemplo generado.
+
 ## ¿Por qué?
 Antes de hacer un programa con ventanas, es más fácil aprender con una salida de texto que puedas comprobar al instante.
 
