@@ -4,6 +4,10 @@
 
 Un gestor de tareas necesita saber cuántas faltan. El cálculo no tiene por qué depender de la consola.
 
+## Antes de seguir
+
+Un método es una tarea con nombre. `total` y `completadas` son parámetros que reciben valores de una llamada; `return` devuelve el resultado sin escribirlo en la terminal. La salida sigue a cargo de `Console.WriteLine`. Antes de abrir el programa, calcula qué recibe esa instrucción cuando el método se llama con 5 y 2.
+
 ## ¿Por qué?
 
 Puedes probar el cálculo y cambiar la presentación sin mezclar ambas cosas.
