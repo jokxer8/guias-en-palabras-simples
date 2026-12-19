@@ -18,9 +18,9 @@ Un turno registrado en UTC puede corresponder al día anterior en Santo Domingo.
 
 ![Entrada en UTC → Cambia de zona → Lee fecha local](../assets/07-recorrido.svg)
 
-En MySQL 8.4, ejecuta estas consultas en una sesión de práctica. La entrada es una fecha y hora expresada en UTC. Se usa el desplazamiento fijo `-04:00` solo para este ejercicio; para zonas por nombre se requieren tablas de zonas cargadas y se deben considerar sus reglas históricas.
-
 **Antes de ejecutar:** Lee la limpieza de dentro hacia fuera: `TRIM` recorta los extremos, `NULLIF` devuelve `NULL` cuando lo recortado es igual a `''`, y `COALESCE` muestra el reemplazo. En la otra consulta, `CONVERT_TZ` cambia la representación horaria y `DATE` toma el día. Predice la fecha local de las 02:30 UTC restando cuatro horas.
+
+En MySQL 8.4, ejecuta estas consultas en una sesión de práctica. La entrada es una fecha y hora expresada en UTC. Se usa el desplazamiento fijo `-04:00` solo para este ejercicio; para zonas por nombre se requieren tablas de zonas cargadas y se deben considerar sus reglas históricas.
 
 ```sql
 SELECT COALESCE(NULLIF(TRIM('  correo  '), ''),'sin canal') AS canal;
