@@ -4,6 +4,8 @@
 
 Debes entregar el horario de un taller. Dos ramas cambiaron la misma fila y una entrega posterior introdujo un dato incorrecto. Tu tarea es conservar lo ocurrido y señalar la revisión que sí se puede usar.
 
+El conflicto del 09, la reversión del 06 y la etiqueta del 10 resuelven problemas distintos: decidir una línea, deshacer un registro y señalar una entrega exacta. Antes de empezar, asigna esas herramientas a las etapas del taller y decide qué evidencia guardarás para cada una.
+
 ## ¿Por qué?
 
 Mover una etiqueta o borrar un registro haría difícil saber qué recibió cada persona.
@@ -21,6 +23,8 @@ Crea un repositorio desechable con un archivo que diga «Horario: 9:00». En dos
 ## ¿Cuándo usarlo?
 
 Cuando dos cambios válidos se contradicen y necesitas dejar evidencia de cómo se resolvieron.
+
+**Antes de rectificar:** Al comparar tus resultados, distingue el identificador de la entrega del identificador del error. Explica por qué cambiar otro día el archivo actual no cambia lo que ya identifica `taller-1`.
 
 ## Comprueba tu resultado
 

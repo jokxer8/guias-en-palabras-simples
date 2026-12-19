@@ -4,6 +4,8 @@
 
 Tienes una lista con su historial en tu equipo. Quieres guardar una versión en un espacio privado y saber exactamente cuál llegó.
 
+Un remoto es otro repositorio. `git remote add` asocia la dirección con el nombre `origin`; no envía tu trabajo. `git ls-remote` consulta qué referencias tiene ese destino y `git push` es el paso que envía la rama. El identificador del commit sirve para comparar ambos extremos.
+
 ## ¿Por qué?
 Guardar cambios con Git no los envía a otra parte. Un commit local sigue en tu equipo hasta que lo compartes.
 
@@ -50,6 +52,8 @@ git status -sb
 
 ## ¿Cuándo usarlo?
 La primera vez que enlazas un historial local con un destino nuevo. Si el destino ya tiene historial, clónalo o revisa cómo se relacionan los historiales antes de enviar; no fuerces la subida.
+
+**Ponlo a prueba:** Antes del envío, explica por qué una rama que ya aparece en la consulta es motivo para detenerte. Después, señala los dos valores que compararías para demostrar que llegó el registro correcto.
 
 ## Comprueba el resultado
 La huella local coincide con la primera columna de la consulta remota y `git status -sb` muestra `main...origin/main`. En GitHub, comprueba que el repositorio sigue marcado como privado y contiene únicamente la lista ficticia.

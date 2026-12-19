@@ -4,6 +4,8 @@
 
 Tú cambiaste la hora de una reunión y otra persona añadió el lugar en la misma línea. El resultado correcto necesita los dos datos.
 
+Una fusión combina los aportes de dos ramas. Si ambas reescribieron la misma línea, Git puede detenerse y marcar las dos versiones. Vas a leer las marcas, elegir el contenido y usar `git add` para indicar que esa decisión quedó preparada, como en el capítulo 01.
+
 ## ¿Por qué?
 Si ambas ramas cambian la misma parte de un archivo, Git no siempre puede elegir qué texto conservar. Detiene la fusión para que lo decidas tú.
 
@@ -53,6 +55,8 @@ git commit -m "Combina la hora acordada con la sala"
 
 ## ¿Cuándo usarlo?
 Al combinar cambios que compiten por el mismo texto, después de confirmar qué debe quedar. Si no tienes ese acuerdo y empezaste con la rama limpia, `git merge --abort` cancela esta fusión antes del commit.
+
+**Ponlo a prueba:** Antes de editar el conflicto, escribe qué dato aceptas de cada lado y qué línea debería quedar. Si otro caso cambiara la hora a dos horas incompatibles, explica por qué necesitarías un acuerdo antes de registrar la solución.
 
 ## Comprueba el resultado
 `cat agenda.txt` debe mostrar `Reunión: 11:00, sala B`. `git log -1 --format=%P` muestra dos identificadores de commits padres. `git status --short` no debería mostrar nada.

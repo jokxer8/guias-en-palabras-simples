@@ -8,6 +8,8 @@
 
 ![Mapa conceptual: Code guarda el código; Releases explica las versiones; Packages aloja artefactos instalables.](../../../assets/ruta-packages.svg)
 
+El código fuente se lee o cambia; una Release anuncia una entrega; un paquete se prepara para una herramienta que lo instala o usa. El nombre identifica el paquete y la versión distingue sus entregas. El acceso de quien lo descubre no necesariamente prueba el acceso de otra persona.
+
 ## 1. Decide si necesitas Code, Releases o Packages
 
 - **¿Por qué?** La misma aplicación puede aparecer en las tres secciones. Cada una resuelve una pregunta distinta.
@@ -25,6 +27,8 @@
 - **¿Cuándo usarlo?** Cuando debas documentar qué versión revisaste o preparar una instalación reproducible. Para compartir un paquete privado, revisa los permisos del registro: no todos heredan el acceso del repositorio de la misma manera.
 
 ![Maqueta de una ficha de contenedor: el nombre del paquete, Public y Versions se leen por separado. La etiqueta se consulta dentro de Versions.](../../../assets/interfaz/07-2-leer-version.svg)
+
+**Ponlo a prueba:** Imagina dos lectores: uno quiere entender cómo se hizo un programa y otro ya sabe cómo instalarlo pero necesita una versión concreta. Elige para cada uno la pestaña que abrirías primero y justifícalo.
 
 ## Comprueba que lo entendiste
 

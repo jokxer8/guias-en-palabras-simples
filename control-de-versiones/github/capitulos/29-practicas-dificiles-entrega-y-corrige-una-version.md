@@ -4,6 +4,8 @@
 
 Una propuesta cambia la ruta de la guía del taller. La página sigue existiendo, pero la comprobación busca el nombre anterior. Antes de preparar la entrega tienes que explicar ese fallo y demostrar la corrección.
 
+El capítulo 24 distinguía la regla escrita de una ejecución real. Aquí esa diferencia importa: `guia/` y `guias/` son rutas distintas. La ruta equivocada puede hacer fallar el control aunque la página exista en la carpeta correcta.
+
 ## ¿Por qué?
 
 Una comprobación que falla no dice por sí sola si falta el contenido o si la prueba apunta mal.
@@ -21,6 +23,8 @@ Usa un repositorio privado de práctica bajo tu control, con `guias/inicio.md` y
 ## ¿Cuándo usarlo?
 
 Antes de entregar una corrección que alguien más debe poder comprobar sin pedirte una explicación por chat.
+
+**Antes de rectificar:** Antes de arreglar el control, explica por qué modificar el contenido de la guía no resolvería el problema. Al final comprueba que el paso verde y el borrador corresponden al commit corregido.
 
 ## Comprueba tu resultado
 

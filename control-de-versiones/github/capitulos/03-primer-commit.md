@@ -14,11 +14,13 @@ Un **commit** es un punto guardado en el historial del proyecto. Lleva un mensaj
 
 ![Maqueta de tres pasos: crear ejemplo.md, guardarlo con el mensaje Agregar lista de estudio y encontrar ese mensaje en History.](../../../assets/ejemplo-commit.svg)
 
+El archivo `.md` contiene texto con marcas. En la lista de ejemplo, el guion inicia el elemento, `[x]` marca una tarea hecha y `[ ]` una pendiente. **Preview** muestra esas marcas como casillas, pero no crea un registro. **History** permite volver a lo que sí guardaste.
+
 ## 1. Crear y previsualizar el archivo
 
 - **¿Por qué?** Ver cómo quedará el texto antes de guardarlo ayuda a detectar una lista mal escrita.
 - **¿Para qué?** Para preparar una lista de estudio en un archivo de ejemplo sin tocar el README.
-- **¿Cómo?** En **Code → Add file → Create new file**, nombra el archivo `ejemplo.md`. Copia la lista de abajo y pulsa **Preview** para ver las casillas.
+- **¿Cómo?** En **Code → Add file → Create new file**, nombra el archivo `ejemplo.md`. Usa la lista de abajo como modelo, conserva las dos tareas iniciales y pulsa **Preview** para ver las casillas.
 - **¿Cuándo usarlo?** Cuando agregues una nota o un ejemplo en Markdown y quieras revisar cómo se leerá.
 
 ![Maqueta: Code › Add file › Create new file. Comprueba las casillas con Preview. Ver las casillas aún no guarda el archivo.](../../../assets/interfaz/03-1-crear-archivo.svg)
@@ -47,6 +49,8 @@ Un **commit** es un punto guardado en el historial del proyecto. Lleva un mensaj
 - **¿Cuándo usarlo?** Después de guardar un cambio para comprobarlo, o más adelante cuando necesites saber qué se modificó.
 
 ![Maqueta: Code › ejemplo.md › History. Busca el mensaje que acabas de escribir. Verifica el mensaje y el archivo del cambio.](../../../assets/interfaz/03-3-historial-archivo.svg)
+
+**Ponlo a prueba:** Escribe una tercera tarea ficticia y elige si estará hecha o pendiente. Antes de guardar, predice cómo se verá y usa la vista previa para verificarlo.
 
 ## Comprueba que funcionó
 

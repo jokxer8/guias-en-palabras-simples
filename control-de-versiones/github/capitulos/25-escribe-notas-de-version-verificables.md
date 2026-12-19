@@ -4,6 +4,8 @@
 
 Alguien te pregunta qué cambió en la última entrega. Un título como «Mejoras generales» no le permite saber si debe actualizar ni cómo reconocer el cambio.
 
+En el capítulo 15 comparaste etiquetas para saber qué cambió. Ahora usarás esa evidencia para escribir una nota útil para quien recibe la entrega: qué notará, qué pudo verificarse y qué falta confirmar. La etiqueta fija el alcance de lo que cuentas.
+
 ## ¿Por qué?
 Una lista de commits explica cómo se hizo el trabajo. Las notas de versión explican qué cambió para quien lo usa y qué falta por confirmar.
 
@@ -33,6 +35,8 @@ La [identidad gráfica V2 del Control Center](https://github.com/jokxer8/Jokxer-
 
 ## ¿Cuándo usarlo?
 Cuando otras personas deban reconocer una actualización, instalarla o comparar su resultado. Si solo reordenaste notas internas, un commit bien descrito puede bastar.
+
+**Ponlo a prueba:** Si solo comprobaste que la guía se abre en escritorio, propone una frase que refleje esa prueba sin afirmar que también funciona en móvil.
 
 ## Comprueba el resultado
 Pídele a otra persona, o relee tú mismo en una segunda pasada: ¿se sabe qué cambió, en qué commit, con qué prueba y con qué límite? Cada afirmación de comprobación debe apuntar a una evidencia que tu audiencia pueda abrir.

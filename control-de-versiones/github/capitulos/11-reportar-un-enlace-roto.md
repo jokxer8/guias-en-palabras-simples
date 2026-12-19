@@ -6,6 +6,8 @@
 
 **Meta:** dejar una descripción que otra persona pueda seguir sin preguntarte dónde está el error. Usa tu repositorio privado de práctica, `mi-primer-proyecto`. **Tiempo estimado:** 12 minutos.
 
+Una ruta dice en qué carpeta se busca un archivo. Si el README busca `docs/guia-rapida.md` y el archivo vive en `ayuda/`, la referencia y el archivo no coinciden. En el issue separarás **qué viste**, **qué esperabas** y **cómo sabrás que se arregló**.
+
 ## 1. Reproduce el problema con datos de práctica
 
 **¿Por qué?** «El enlace no funciona» no dice si el problema es la ruta, el acceso o la rama.
@@ -42,6 +44,8 @@ Alcance: este issue cubre solo ese enlace; el de preguntas frecuentes queda apar
 **¿Cuándo usarlo?** Cuando puedes describir un fallo y decir con qué prueba sabrás que quedó corregido. Omite datos de acceso y capturas que revelen información privada.
 
 ![Maqueta del formulario de un issue: el cuerpo separa pasos, resultado observado, resultado esperado y criterio de cierre.](../../../assets/interfaz/11-2-issue-claro.svg)
+
+**Ponlo a prueba:** Inventa un título para el reporte que mencione el lugar y el problema. Si solo ves una página que no abre, explica qué comprobarías para distinguir una ruta equivocada de un problema de acceso.
 
 **Comprueba:** desde el README puedes reproducir el fallo; desde la carpeta correcta puedes abrir el archivo; y el issue permite repetir ambas comprobaciones. Deja el issue abierto para el capítulo 12.
 

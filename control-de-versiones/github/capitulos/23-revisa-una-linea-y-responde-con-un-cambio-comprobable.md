@@ -4,6 +4,8 @@
 
 En el README de prueba se promete «Ejecuta el ejemplo en cualquier carpeta», pero el archivo de ejemplo tiene una ubicación concreta. ¿Cómo señalas el problema para que se pueda resolver y comprobar?
 
+No es lo mismo dejar una nota sobre toda la propuesta que señalar la línea que contiene la instrucción incorrecta. En **Archivos cambiados**, el `+` indica una línea añadida. Enlaza allí la observación y explica qué prueba distinguiría la instrucción útil de la que hace perder el archivo.
+
 ## ¿Por qué?
 «Revisa el README» obliga a buscar el problema. Una observación útil indica qué frase falla, en qué situación y qué resultado espera.
 
@@ -26,6 +28,8 @@ Maqueta: Archivos cambiados → README.md
 
 ## ¿Cuándo usarlo?
 Cuando la duda corresponde a una línea concreta. Si el problema afecta al propósito completo de la propuesta, explícalo en la conversación general.
+
+**Ponlo a prueba:** Imagina que otro README dice «abre el archivo desde aquí», pero no nombra la carpeta. Redacta un comentario breve que permita corregirlo y comprobarlo sin adivinar. No hace falta publicarlo.
 
 ## Comprueba el resultado
 La propuesta sigue siendo la misma, la comparación final contiene la instrucción corregida y tu comentario enlaza la prueba. Si nadie revisó el cambio, deja «autorrevisión de práctica», no «aprobado por otra persona».

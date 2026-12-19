@@ -4,6 +4,8 @@
 
 Editaste tu lista de práctica desde la web. Antes de incorporar ese cambio, quieres ver qué se modificó y si tu historial local puede avanzar sin conflictos.
 
+`origin/main` en tu equipo no es tu rama `main`: es el último estado de la rama remota que Git conoce. `git fetch` refresca esa información sin editar tu lista. Después `git diff` compara el contenido, y `git rev-list --left-right --count` cuenta los registros exclusivos de cada lado.
+
 ## ¿Por qué?
 Recibir un cambio y aplicarlo son decisiones distintas. Puedes inspeccionar primero y continuar solo si comprendes lo que llegará.
 
@@ -39,6 +41,8 @@ cat lista.txt
 
 ## ¿Cuándo usarlo?
 Antes de incorporar cambios de otra máquina o de la web, sobre todo si no sabes qué se modificó desde tu última sesión.
+
+**Ponlo a prueba:** Dibuja qué pasa con `main`, `origin/main` y el texto de `lista.txt` justo después de `fetch`, antes de integrar. Si el conteo fuese `1  1`, explica qué te impediría aplicar los pasos de avance de este ejercicio.
 
 ## Comprueba el resultado
 Tras descargar y antes de integrar, `cat lista.txt` aún no muestra `Fruta`. Tras integrar, sí la muestra y los dos contadores quedan en cero.

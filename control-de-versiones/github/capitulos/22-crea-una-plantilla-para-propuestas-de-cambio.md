@@ -4,6 +4,8 @@
 
 Una propuesta dice «arreglado», pero no indica qué cambió ni cómo comprobarlo. Eso obliga a pedir la misma información cada vez.
 
+En el 16 diste una guía a quien informa un fallo. Esta vez el formulario ayudará a quien propone un cambio. El archivo `pull_request_template.md` define texto inicial: los encabezados `##` separan motivo, prueba e incidencia.
+
 ## ¿Por qué?
 
 Una descripción breve con campos claros permite revisar sin adivinar.
@@ -33,6 +35,8 @@ Desde la rama predeterminada, crea una rama de práctica y registra en ella una 
 ## ¿Cuándo usarlo?
 
 Cuando tu repositorio repite las mismas preguntas de revisión.
+
+**Ponlo a prueba:** Antes de abrir el formulario, ensaya una respuesta concreta para un cambio ficticio. Si alguien escribe «probado» sin indicar qué vio, decide qué pregunta harías para que la revisión se pueda repetir.
 
 ## Comprueba el resultado
 

@@ -4,6 +4,8 @@
 
 Entregaste una guía. Después una lectora te avisó de que el botón «Empezar» abre el archivo equivocado. Tu tarea no es solo corregir el enlace: es dejar claro cuál entrega contiene la corrección.
 
+Publicar un arreglo en `main` y entregar una versión con ese arreglo son momentos distintos. Vas a unir la ficha del problema, la propuesta revisada, el resultado de la prueba y la etiqueta que permite recuperar el contenido exacto con el enlace corregido.
+
 ## ¿Por qué?
 Una corrección en la rama principal no cambia el contenido que alguien ya descargó de una entrega anterior.
 
@@ -28,6 +30,8 @@ Reporte #N → propuesta de cambio → prueba → fusión → notas de mantenimi
 
 ## ¿Cuándo usarlo?
 Cuando se encuentra un defecto después de una entrega, incluso si es solo de documentación. Si todavía no hubo fusión o publicación, preséntalo como borrador, no como corrección ya disponible.
+
+**Ponlo a prueba:** Imagina que la nueva etiqueta sigue apuntando al registro anterior al arreglo. Explica qué evidencias podrían verse bien y qué comprobación descubriría el error al abrir la entrega.
 
 ## Comprueba el resultado
 Desde el commit inicial, el enlace todavía va al destino equivocado. Desde la corrección, va a `inicio.md`. Tus notas permiten recorrer reporte → propuesta → commit sin adivinar números. Si usaste `Fixes #N` y fusionaste a la rama predeterminada, comprueba también que el reporte se cerró.

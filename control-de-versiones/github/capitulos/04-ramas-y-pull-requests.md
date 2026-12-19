@@ -14,6 +14,8 @@ Una **rama** te deja trabajar aparte. Un **pull request** muestra lo que quieres
 
 ![Maqueta: crea una rama, añade el ejemplo al README, revisa el PR y confirma que el issue se cerró.](../../../assets/ruta-ramas-y-pr.svg)
 
+El issue del capítulo 02 describe lo que falta y el commit del 03 registra lo que cambiaste. Ahora el selector **base** indica dónde quieres incorporar el arreglo y **compare** desde dónde se propone. **Files changed** muestra la diferencia para que puedas explicar por qué cambiaría la portada.
+
 ## 1. Trabaja en una rama
 
 - **¿Por qué?** Si editas la rama principal directamente, el cambio entra antes de que puedas revisarlo.
@@ -59,6 +61,8 @@ Marca una tarea con [x] cuando la termines. Deja [ ] para las pendientes.
 - **¿Cuándo usarlo?** Cuando la propuesta cumple lo acordado. En un proyecto compartido, respeta los permisos y revisiones requeridos.
 
 ![Maqueta: Pull requests › Conversación. Comprueba el PR y luego el issue. El enlace de main abre ejemplo.md.](../../../assets/interfaz/04-4-fusionar-pr.svg)
+
+**Ponlo a prueba:** Antes de fusionar, explica dónde se verá el ejemplo y dónde todavía no. Predice qué pasaría con el issue si cierras el pull request sin fusionarlo.
 
 ## Comprueba que funcionó
 

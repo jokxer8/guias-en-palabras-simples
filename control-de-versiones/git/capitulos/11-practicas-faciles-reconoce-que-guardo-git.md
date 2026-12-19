@@ -4,6 +4,8 @@
 
 Te entregan una carpeta y te dicen que todo está guardado. Antes de confiar, averigua qué existe solo en tu carpeta, qué está preparado y qué quedó registrado.
 
+Repasa tus tres fuentes de evidencia: `git status` te orienta sobre el estado, `git diff --staged` muestra lo preparado y `git show` puede leer una versión guardada. No necesitas una receta nueva: decide cuál consulta contesta cada pregunta y luego contrasta el resultado.
+
 ## ¿Por qué?
 
 Guardar un archivo no lo incorpora al historial de Git.
@@ -39,6 +41,8 @@ Consulta un remoto local de práctica a partir de la rama `main`.
 ## ¿Cuándo usarlo?
 
 Antes de registrar, revisar una entrega o comprobar qué llegó a otra copia.
+
+**Antes de rectificar:** Si dos consultas muestran textos distintos para el mismo nombre de archivo, indica cuál estado explica la diferencia. Conserva esa explicación junto a las salidas, no solo los comandos.
 
 ## Pistas y rectificación
 
