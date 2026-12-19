@@ -8,6 +8,8 @@
 
 ![Mapa conceptual: Run workflow inicia una ejecución; el trabajo escribe un mensaje y Summary lo muestra.](../../../assets/ruta-actions.svg)
 
+Un archivo YAML organiza instrucciones en niveles por medio de espacios. En este ejemplo, `workflow_dispatch` significa «espera un inicio manual»; `jobs` agrupa el trabajo y `steps` enumera sus pasos. Una ejecución es una ocasión concreta en la que GitHub aplica esa receta.
+
 ## 1. Define una tarea que solo arranque cuando tú la pidas
 
 - **¿Por qué?** Una tarea manual te deja comprobar cómo funciona Actions sin dispararla con cada commit.
@@ -39,6 +41,8 @@ jobs:
 - **¿Cuándo usarlo?** Cuando quieras comprobar el resultado de una tarea antes de darla por terminada. Un resultado verde aquí solo confirma que se escribió el mensaje; no se probaron archivos ni se desplegó nada.
 
 ![Maqueta de resultado: la ejecución de Primera prueba acaba en Success y Summary muestra Práctica completada.](../../../assets/interfaz/08-2-ejecutar-y-leer.svg)
+
+**Ponlo a prueba:** Antes de ejecutar nada, localiza cuál parte espera la acción manual y cuál describe lo que hará el ejecutor. Si solo lees la maqueta, explica qué evidencia distinguiría una receta guardada de una ejecución terminada.
 
 ## Comprueba que funcionó
 
