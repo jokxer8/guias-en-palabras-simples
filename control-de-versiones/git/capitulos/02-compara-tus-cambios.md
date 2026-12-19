@@ -4,6 +4,10 @@
 
 **Meta:** ver qué línea cambió y distinguir una edición pendiente de un cambio listo para guardar.
 
+## Antes de empezar
+
+Vas a añadir una tarea a la lista del capítulo anterior y comprobar qué se guardaría. `git status --short` te dice si hay cambios; `git diff` te muestra las líneas que cambiaste y todavía no preparaste. Después de elegir el cambio con `git add`, lo puedes ver con `git diff --staged`. Las dos comparaciones son de solo lectura: ninguna crea un registro del historial.
+
 ## Qué cambió en tu lista
 
 **¿Por qué?** Un mensaje como «Actualiza la lista» no te dice qué texto cambió exactamente.
