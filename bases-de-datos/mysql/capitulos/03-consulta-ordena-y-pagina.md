@@ -18,11 +18,11 @@ Elegir columnas, comparar texto según una regla explícita y obtener páginas c
 
 ![Filtra por nombre, ordena por precio e ID y escoge una página](../assets/03-recorrido.svg)
 
-Ejecuta en una base de práctica con MySQL 8.4 y cliente UTF-8. La tabla temporal solo vive en esta conexión.
-
 Los acentos graves de `\`order\`` delimitan un identificador reservado; las comillas simples de `'te%'` delimitan texto. En un diseño nuevo resulta más claro llamar a la columna `nombre`. El comentario de línea empieza con dos guiones seguidos de un espacio. En `utf8mb4_0900_ai_ci`, `ai` ignora acentos y `ci` ignora mayúsculas al comparar; los valores almacenados conservan su escritura. Ordena por ID como desempate.
 
 **Antes de ejecutar:** `LIKE 'te%'` pide un nombre que empiece por ese texto (`%` admite lo que siga). `LIMIT 2` devuelve hasta dos filas; `OFFSET` salta filas una vez ordenadas. Antes de mirar el resultado, compara los precios de los tés y usa el ID para decidir cuál va primero si hay empate.
+
+Ejecuta en una base de práctica con MySQL 8.4 y cliente UTF-8. La tabla temporal solo vive en esta conexión.
 
 ~~~sql
 CREATE TEMPORARY TABLE menu_paginas (
