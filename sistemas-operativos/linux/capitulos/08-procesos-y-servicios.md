@@ -43,6 +43,8 @@ systemctl is-active systemd-journald.service
 
 ![Maqueta: systemctl status; Active: active (running); Main PID si está disponible; systemctl is-active; active; Resumen, no una reparación.](../assets/08-2-procesos-y-servicios.svg)
 
+**Aplica la idea:** si dos terminales tienen números distintos, escribe cuál sería la pregunta para `ps` y cuál para `systemctl`. No uses el resultado de la segunda consulta para identificar la primera terminal.
+
 **Comprueba:** Anota el PID de tu sesión y el estado observado del servicio. Explica por qué lo primero identifica un proceso y lo segundo describe una unidad administrada. No cambiaste ningún estado.
 
 [systemd: manual de systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) · [Manual de ps](https://manpages.debian.org/trixie/procps/ps.1.en.html)
