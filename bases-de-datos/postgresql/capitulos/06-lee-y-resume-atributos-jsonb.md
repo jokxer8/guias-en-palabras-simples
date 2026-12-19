@@ -20,7 +20,7 @@ Dos sensores pueden compartir una estructura general y tener detalles distintos.
 
 En `psql`, usa una base de práctica. Las comillas simples delimitan el literal SQL; las comillas dobles son parte de JSON. Pon los datos fijos de uso común en columnas: JSONB no sustituye todas las tablas.
 
-**Antes de ejecutar:** `jsonb` guarda el documento como un valor consultable. `->` entra en un campo y mantiene el resultado como JSON; `->>` lo lee como texto. En el resumen, `COALESCE` da una etiqueta al evento sin zona. Predice cuál evento tiene tipo, y cuál aparece en el grupo «sin zona».
+**Antes de ejecutar:** `jsonb` guarda el documento como un valor consultable. `->` entra en un campo y mantiene el resultado como JSON; `->>` lo lee como texto. En el resumen, `COALESCE` da una etiqueta al evento sin zona. Predice cuál evento tiene tipo y cuál aparece en el grupo «sin zona».
 
 ```sql
 CREATE TEMP TABLE eventos06(id integer PRIMARY KEY, detalle jsonb);
