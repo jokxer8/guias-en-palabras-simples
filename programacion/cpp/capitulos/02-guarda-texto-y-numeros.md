@@ -10,6 +10,8 @@
 
 Un libro tiene título, páginas totales y páginas leídas. El título no se resta; las páginas sí. En el archivo de C++ usarás `std::string` para guardar el título como texto e `int` para guardar las cantidades como enteros. El operador `-` calcula cuántas quedan y `std::cout` lo muestra junto al título. Antes de compilar, haz la cuenta: si hay 120 páginas y leíste 35, el programa debería decir que faltan 85.
 
+Una **variable** tiene un nombre y un tipo. `int leidas = 35;` declara un entero llamado `leidas` e indica su valor inicial a la derecha de `=`. En `paginas - leidas`, `-` resta las páginas leídas a las totales. Antes de ejecutar, usa lo que ya sabes de `std::cout` para armar la línea: título, texto fijo, resultado y el resto de la frase.
+
 ## ¿Por qué?
 En un catálogo, el título de un libro y las páginas ya leídas son datos de tipos distintos. Darles nombre ayuda a saber qué puedes hacer con cada uno.
 
