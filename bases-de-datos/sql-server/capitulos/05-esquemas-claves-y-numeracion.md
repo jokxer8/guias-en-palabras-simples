@@ -18,11 +18,9 @@ Separar el nombre de la tabla, la identificación de la fila y un número de neg
 
 ![Califica el objeto → Distingue los números → Comprueba la unicidad](../assets/05-recorrido.svg)
 
-Califica los objetos con dbo. PRIMARY KEY identifica la fila; UNIQUE protege el comprobante. IDENTITY numera en la tabla; SEQUENCE es un objeto separado al que se le pide el próximo valor.
-
 **Entorno:** SQL Server, con SSMS o sqlcmd y una base de laboratorio descartable. Abre una conexión nueva, sin transacción pendiente, en una base vacía y desechable llamada `Guias_SQLServer_Lab`.
 
-**Antes de ejecutar:** `dbo` es el esquema que agrupa los objetos del ejemplo. `IDENTITY` asigna IDs en la tabla; `SEQUENCE` genera números que se piden con `NEXT VALUE FOR`. `PRIMARY KEY` identifica la orden y `UNIQUE` impide repetir el comprobante. Las dos comprobaciones iniciales detienen el bloque si no estás en el laboratorio vacío previsto. Predice qué pares de números saldrán antes de `ROLLBACK`.
+**Antes de ejecutar:** `dbo` es el esquema que agrupa los objetos del ejemplo. `IDENTITY` asigna IDs en la tabla; `SEQUENCE` genera números que se piden con `NEXT VALUE FOR`. `PRIMARY KEY` identifica la orden y `UNIQUE` impide repetir el comprobante. Las comprobaciones iniciales detienen el bloque si el nombre de la base no coincide o si ya existe alguno de los dos objetos de la práctica. Predice qué pares de números saldrán antes de `ROLLBACK`.
 
 ```sql
 IF DB_NAME() <> N'Guias_SQLServer_Lab'
