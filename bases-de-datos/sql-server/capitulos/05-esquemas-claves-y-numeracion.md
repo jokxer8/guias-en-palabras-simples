@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Dos números con trabajos distintos
+
+La orden necesita un ID interno. El comprobante tiene una numeración de negocio aparte. Vas a comprobar que ambos aparecen después de registrar dos órdenes, sin dejar objetos en el laboratorio.
+
 ## ¿Por qué?
 
 Una orden y un comprobante necesitan identificadores distintos.
@@ -17,6 +21,8 @@ Separar el nombre de la tabla, la identificación de la fila y un número de neg
 Califica los objetos con dbo. PRIMARY KEY identifica la fila; UNIQUE protege el comprobante. IDENTITY numera en la tabla; SEQUENCE es un objeto separado al que se le pide el próximo valor.
 
 **Entorno:** SQL Server, con SSMS o sqlcmd y una base de laboratorio descartable. Abre una conexión nueva, sin transacción pendiente, en una base vacía y desechable llamada `Guias_SQLServer_Lab`.
+
+**Antes de ejecutar:** `dbo` es el esquema que agrupa los objetos del ejemplo. `IDENTITY` asigna IDs en la tabla; `SEQUENCE` genera números que se piden con `NEXT VALUE FOR`. `PRIMARY KEY` identifica la orden y `UNIQUE` impide repetir el comprobante. Las dos comprobaciones iniciales detienen el bloque si no estás en el laboratorio vacío previsto. Predice qué pares de números saldrán antes de `ROLLBACK`.
 
 ```sql
 IF DB_NAME() <> N'Guias_SQLServer_Lab'
@@ -41,7 +47,7 @@ SELECT orden_id, comprobante, detalle FROM dbo.OrdenGuia05 ORDER BY orden_id;
 ROLLBACK TRANSACTION;
 ```
 
-**Resultado esperado:** Abre una conexión nueva, sin transacción pendiente, en una base vacía y desechable llamada Guias_SQLServer_Lab. Verás 1/1000 y 2/1001. El ensayo revierte sus objetos. Una secuencia que ya existía puede dejar saltos al revertir una transacción que consumió números. Cierra la sesión al terminar.
+**Resultado esperado:** Verás 1/1000 y 2/1001. El ensayo revierte sus objetos. Una secuencia que ya existía puede dejar saltos al revertir una transacción que consumió números. Cierra la sesión al terminar.
 
 ## ¿Cuándo usarlo?
 
