@@ -6,6 +6,10 @@
 
 ![4 cajas → 4 × 6 → 24 unidades](../assets/02-recorrido.svg)
 
+## Antes de empezar
+
+Si tienes 4 cajas de 6 unidades, esperas contar 24 sin hacer el inventario a mano. En `inventario.c` guardarás cada cantidad en una **variable**, un nombre con un valor que puedes cambiar. `int` indica que ese valor es un número entero, `*` hace la multiplicación y `printf` muestra una frase con el resultado. En `printf`, `%d` deja el espacio donde aparecerá el número. La cuenta va en el archivo; `gcc` va en la terminal.
+
 ## ¿Por qué?
 Un mensaje fijo no cambia con tus datos. Guardar cantidades con nombres permite volver a calcular sin reescribir toda la instrucción.
 
