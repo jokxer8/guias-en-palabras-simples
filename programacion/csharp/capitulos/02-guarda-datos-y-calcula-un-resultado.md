@@ -10,6 +10,8 @@
 
 Imagina una tarea de ocho pasos con tres ya hechos. Quieres ver «Revisar notas: faltan 5 pasos», no solo el número 5. En `Program.cs` guardarás el nombre como texto (`string`) y los conteos como enteros (`int`). Con `$` delante de las comillas y los nombres entre llaves, `Console.WriteLine` muestra la frase con sus valores. Después usarás `dotnet run` en la terminal para comprobarla.
 
+Una **variable** es un nombre para usar un dato. `int pasos = 8;` declara el nombre `pasos`, indica que es un entero y con `=` le da un valor inicial. `pasos - hechos` calcula una diferencia. Reutiliza `Console.WriteLine` del capítulo 01: con `$` y `{faltan}` escribe el valor calculado dentro de la frase. Escribe la línea que esperas ver antes de ejecutar el programa.
+
 ## ¿Por qué?
 Si tu programa solo muestra una frase, queda igual aunque cambien tus datos. Con variables puedes guardar el nombre de una tarea y calcular lo que falta.
 
