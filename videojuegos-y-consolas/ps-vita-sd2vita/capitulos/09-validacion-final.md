@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Que abra el menú dice que el sistema arrancó; no dice si tu progreso de un juego llegó a la tarjeta nueva. Distingue tres evidencias: **arranque** (llegas al menú), **lectura** (abres contenido propio) y **persistencia** (todavía lo encuentras después de reiniciar). Vas a comprobarlas por separado sin borrar la original.
+
 **Antes de empezar:** Empieza solo después de comprobar los archivos en la nueva. Mantén disponible la original. Consulta: [07](07-migra-tu-instalacion.md).
 
 ![Montaje → Apps y partidas → Reinicio](../assets/09-validacion-final.svg)
@@ -27,6 +31,6 @@ Puedes llevar una nota con **fecha, modelo, firmware, controlador, capacidad y r
 
 ## Comprueba que lo entendiste
 
-Abre una aplicación y una partida propia, y comprueba tras reiniciar. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
+En papel: la consola muestra la capacidad esperada y abre una aplicación, pero todavía no cargaste una partida ni reiniciaste. ¿Qué marcarías como comprobado y qué dejarías pendiente? Para la prueba real, anota por separado la partida y la lectura tras reiniciar.
 
 [← Anterior: 08](08-transferencia-ftp.md) · [Siguiente: 10 →](10-solucion-de-problemas.md)
