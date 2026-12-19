@@ -6,6 +6,8 @@
 
 **Meta:** Usar la etiqueta `v0.1.0` del capítulo 06 y un cambio de documentación en tu repositorio privado. **Tiempo estimado:** 12 minutos.
 
+En esta comparación, **base** es el punto de partida y **compare** el punto al que llegaste. Las etiquetas del capítulo 06 permiten fijar ambos puntos aunque después se siga trabajando en `main`. Un `+` en el resultado indica que algo está en la versión posterior y no en la base.
+
 ## 1. Prepara dos puntos de referencia
 
 **¿Por qué?** Una rama avanza. La etiqueta identifica el commit de una entrega concreta y te permite volver a esa foto del proyecto.
@@ -29,6 +31,8 @@
 **¿Cuándo usarlo?** Antes de explicar qué se entregó, revisar una regresión o enviar a alguien un resumen de cambios.
 
 ![Maqueta: Base · v0.1.0; Punto de partida; La versión anterior; Compare · v0.1.1; + notas-version.md; La versión posterior.](../../../assets/interfaz/15-2-compara-dos-versiones.svg)
+
+**Ponlo a prueba:** Antes de abrir la comparación, decide qué signo esperas para `notas-version.md`. Explica cómo cambiaría tu lectura si intercambiaras las etiquetas por error.
 
 **Comprueba:** Escribe una nota de una línea basada en lo que ves: «Se añadió notas-version.md entre v0.1.0 y v0.1.1». Guarda la URL y comprueba que asignaste cada etiqueta al lado correcto.
 
