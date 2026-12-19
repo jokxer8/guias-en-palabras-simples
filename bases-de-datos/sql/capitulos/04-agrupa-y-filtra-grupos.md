@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Una fila por sala, no por revisión
+
+En el capítulo anterior filtraste filas individuales. Aquí vas a reunir las revisiones hechas de cada sala y distinguir cuántas fichas existen de cuántas tienen minutos anotados.
+
 ## ¿Por qué?
 
 Cada fila es una revisión, no un resumen de la sala.
@@ -17,6 +21,8 @@ Mostrar una fila por sala y distinguir registros de minutos medidos.
 WHERE elige las filas que entran; GROUP BY las reúne. COUNT(*) cuenta registros y COUNT(minutos) solo valores no nulos. HAVING decide qué grupos salen.
 
 **Entorno:** SQLite 3.55.0 (los ejemplos son de SQL general; no se afirma que otros motores tengan el mismo soporte). 
+
+**Antes de ejecutar:** Sigue el cálculo de Norte: `WHERE` admite dos fichas hechas, `GROUP BY` las junta, `COUNT(*)` cuenta las dos y `COUNT(minutos)` solo la que tiene un número. `SUM` suma los minutos conocidos y `AVG` calcula su promedio. `HAVING` aplica el mínimo al grupo ya formado. Predice si Norte debe aparecer aunque solo tenga una medición.
 
 ```sql
 CREATE TEMPORARY TABLE revisiones (sala VARCHAR(20), minutos INTEGER, estado VARCHAR(12));
