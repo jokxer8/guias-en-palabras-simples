@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-prueba-la-busqueda-binaria-con-datos-ordenados.md) · [Siguiente →](10-elige-una-estrategia.md)
 
+## Antes de seguir
+
+Compara tres trabajos con ocho fichas: revisar cada una, tachar media lista ordenada en cada paso o juntar cada ficha con todas las que vienen detrás. En el ejemplo opcional, `range(n)` genera los números de 0 a `n - 1` y `//` divide sin conservar la parte decimal. Puedes hacer la comparación con papel antes de usar Python: predice qué cuenta crecerá más al duplicar las fichas.
+
 ## ¿Por qué?
 
 La misma búsqueda puede sentirse rápida con ocho registros y lenta con miles. Contar trabajo te permite comparar sin depender del reloj.
