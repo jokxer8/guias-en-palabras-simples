@@ -18,7 +18,7 @@ Una CTE (`WITH`) nombra un paso para esa consulta. Una ventana agrega informaci�
 
 ![Nombra el conjunto → Numera por zona → Filtra en otro paso](../assets/07-recorrido.svg)
 
-**Antes de ejecutar:** Una CTE con `WITH` es un conjunto nombrado para la consulta. `ROW_NUMBER()` asigna posiciones; `PARTITION BY` reinicia la cuenta en cada zona y `ORDER BY` fija el orden. En la CTE recursiva, `SELECT 1` arranca y `n < 3` impide seguir después del 3. señala qué ID gana en cada zona y por qué la cuenta no llega a 4.
+**Antes de ejecutar:** Una CTE con `WITH` es un conjunto nombrado para la consulta. `ROW_NUMBER()` asigna posiciones; `PARTITION BY` reinicia la cuenta en cada zona y `ORDER BY` fija el orden. En la CTE recursiva, `SELECT 1` arranca y `n < 3` impide seguir después del 3. Señala qué ID gana en cada zona y por qué la cuenta no llega a 4.
 
 Lee las dos consultas por separado y luego ejecútalas en `psql`. En el ranking, `id` desempata cuando se repite el monto.
 
