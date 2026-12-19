@@ -44,6 +44,8 @@ Compara los 64 caracteres hexadecimales con la línea de ese archivo exacto en e
 
 ![Maqueta de comprobación: firma verificada primero y huella completa coincidente después; las huellas abreviadas solo ilustran.](../assets/03-2-verificar.svg)
 
+**Aplica la idea:** alguien descarga una ISO que no coincide con la huella de la lista firmada. Redacta en una frase qué resultado sí conoce, qué resultado falta y por qué no debería arrancar la ISO.
+
 ## Elige cómo continuar
 
 **Comprueba:** registra en una nota privada «archivo exacto · firma verificada sí/no · SHA-256 coincide sí/no». Si ambos resultados son positivos, elige una ruta:
