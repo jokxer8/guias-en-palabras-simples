@@ -4,6 +4,10 @@
 
 Una lista de verificación tiene tres tareas: dos completas y una pendiente. Quieres leerlas sin decidir a mano cuántas revisar cada vez.
 
+## Antes de seguir
+
+Un arreglo junta varios datos del mismo tipo; aquí `bool` significa «verdadero o falso». A diferencia de una condición suelta, `foreach` vuelve a aplicar la misma comprobación para cada dato. Sigue el contador con `true`, `false`, `true`: predice cuántas veces sube y cuántas tareas hay en total.
+
 ## ¿Por qué?
 
 `foreach` pide un elemento a la vez y se detiene cuando ya no quedan elementos.
