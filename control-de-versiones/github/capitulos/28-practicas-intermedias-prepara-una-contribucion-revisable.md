@@ -4,6 +4,8 @@
 
 Una guía de práctica tiene un enlace «Ejemplos» que apunta a un archivo inexistente. Deja una corrección que otra persona pueda revisar en minutos.
 
+Antes de crear nada, decide qué evidencia va en cada lugar: qué falla en el reporte, qué línea cambia en la propuesta y qué observaste en la prueba. El hito indica a qué entrega se dirige el trabajo; no confirma por sí solo que el enlace funciona.
+
 ## ¿Por qué?
 
 Una descripción que dice solo «arreglé el enlace» obliga al revisor a averiguar qué debía pasar.
@@ -39,6 +41,8 @@ Simula «el texto del enlace no describe su destino». Revisa el rótulo y compr
 ## ¿Cuándo usarlo?
 
 Para correcciones acotadas con un resultado que se puede reproducir.
+
+**Antes de rectificar:** Al rectificar, explica qué necesitaría ver otra persona para repetir tu comprobación. Si no intervino nadie más, describe tu propia revisión sin presentarla como aprobación externa.
 
 ## Pistas y rectificación
 
