@@ -18,9 +18,9 @@ Una clave primaria identifica una fila; una clave foránea apunta a esa identida
 
 ![Equipos y solicitudes → Cruza por el ID → Detecta equipos sin filas](../assets/06-recorrido.svg)
 
-Abre una sesión de SQLite de práctica. Ejecuta primero las tablas y los datos juntos; después compara las dos consultas. `e` y `s` son abreviaturas para distinguir las columnas. En el segundo SELECT, cuenta `s.id`, no `*`: la fila vacía del cruce no representa una solicitud.
-
 **Antes de ejecutar:** `ON` marca el vínculo entre los dos identificadores; `AS` permite abreviar el nombre de cada tabla. Antes de contar, imagina la fila de Lab: el nombre existe en la izquierda pero el ID de solicitud queda en `NULL`. Predice por qué `COUNT(s.id)` da cero sin quitar a Lab de la lista.
+
+En una sesión de SQLite de práctica, prepara las tablas y sus datos; después ejecuta las dos consultas. Los nombres cortos `e` y `s` representan equipos y solicitudes.
 
 ```sql
 CREATE TEMP TABLE equipos(id INTEGER PRIMARY KEY, nombre TEXT);
