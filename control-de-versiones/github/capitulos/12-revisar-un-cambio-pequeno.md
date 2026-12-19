@@ -6,6 +6,8 @@
 
 **Meta:** corregir el enlace de «Guía rápida» y verificar que la propuesta no toca nada más. Necesitas el issue del capítulo 11 y tu repositorio privado de práctica. **Tiempo estimado:** 12 minutos.
 
+La ficha del capítulo 11 describe el fallo. Tu rama permite cambiar un solo enlace y **Files changed** te deja ver la línea anterior y la nueva. Una diferencia en la pantalla no garantiza que el enlace abra: esa segunda prueba requiere pulsarlo en la rama correcta.
+
 ## 1. Propón un cambio con un alcance claro
 
 **¿Por qué?** Si dos fallos se mezclan, cuesta saber cuál se comprobó y qué habría que revertir.
@@ -29,6 +31,8 @@
 **¿Cuándo usarlo?** Antes de fusionar cualquier propuesta, incluso una edición de una sola línea. Una revisión propia en un repositorio de práctica no sustituye una aprobación exigida por el equipo.
 
 ![Maqueta de Files changed: una línea eliminada y una añadida en el README; etiqueta de comprobación para el enlace de la rama.](../../../assets/interfaz/12-2-diff.svg)
+
+**Ponlo a prueba:** Sin cambiar nada más, predice qué línea saldrá como eliminada y cuál como añadida. Si también cambiara «Preguntas frecuentes», explica qué decisión tomarías antes de fusionar.
 
 **Comprueba:** puedes mostrar el issue, el PR y la página que abre el enlace. «Preguntas frecuentes» queda intacto deliberadamente: es una segunda práctica, no un arreglo que deba colarse en este cambio.
 
