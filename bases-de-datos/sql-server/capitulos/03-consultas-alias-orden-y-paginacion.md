@@ -18,9 +18,9 @@ Usa `WHERE` para elegir filas, `AS` para poner nombres legibles al resultado y `
 
 ![Filas de origen → filtro → orden con desempate → página](../assets/03-recorrido.svg)
 
-Ejecuta esta consulta en SQL Server 2012 o posterior. Las filas de `VALUES` existen solo dentro de la consulta.
+**Antes de ejecutar:** `VALUES` prepara un minicatálogo de prueba en la consulta; `v` es su nombre abreviado. Aplica `WHERE` a los precios originales, ordena por precio e ID, y usa `OFFSET` y `FETCH NEXT` para leer la página. saca del papel lo que excede 25.00 y decide cuál de las dos piezas de 12.00 tiene prioridad.
 
-**Antes de ejecutar:** `VALUES` prepara un minicatálogo de prueba en la consulta; `v` es su nombre abreviado. Aplica `WHERE` a los precios originales, ordena por precio e ID, y usa `OFFSET` y `FETCH NEXT` para leer la página. Antes de ejecutar, saca del papel lo que excede 25.00 y decide cuál de las dos piezas de 12.00 tiene prioridad.
+Ejecuta la consulta en SQL Server 2012 o posterior.
 
 ```sql
 SELECT v.id, v.pieza AS nombre_pieza, v.precio AS precio_lista
