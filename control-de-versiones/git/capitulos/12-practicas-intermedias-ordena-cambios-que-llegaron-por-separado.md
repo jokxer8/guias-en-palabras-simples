@@ -4,6 +4,8 @@
 
 Dos personas propusieron cambios útiles para una actividad. Uno ajusta el aforo; el otro añade un contacto. La entrega necesita ambos y debe mostrar de dónde llegó cada uno.
 
+Recupera ramas (04), integración (05) y comprobación remota (07–08). Una rama puede tener registros no presentes en la otra. El historial muestra dónde llegaron ambas aportaciones y la lista final permite comprobar el contenido; una de las pruebas no sustituye a la otra.
+
 ## ¿Por qué?
 
 Copiar dos archivos a mano puede perder cambios que no sospechabas ni dejar claro cómo se incorporaron.
@@ -39,6 +41,8 @@ Envía `main` a un repositorio local de práctica y consulta desde otra carpeta.
 ## ¿Cuándo usarlo?
 
 Cuando llegan cambios parciales y necesitas entregar un estado verificable sin reescribir el historial.
+
+**Antes de rectificar:** Antes de integrar el segundo aporte, escribe qué aportación debería seguir faltando y cómo lo notarías. Al final, indica qué prueba dejaría fuera una integración correcta que todavía no se ha enviado.
 
 ## Pistas y rectificación
 
