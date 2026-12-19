@@ -10,6 +10,8 @@
 
 Un pedido de RD$499 paga envío, pero uno de RD$500 ya no. La diferencia no es la cuenta, sino la regla: **desde** RD$500 incluye el propio 500. En papel escribirás una **condición**, una pregunta con respuesta sí o no. El símbolo `≥` significa «mayor o igual que». Para saber si la regla quedó bien, mirarás tres pedidos: uno justo debajo, uno en el límite y uno justo por encima.
 
+`si no` no es otra prueba: es lo que haces cuando la primera no se cumple. `envío ← 75` anota el costo de envío; el total se calcula al final sumando ese costo al subtotal. Para un pedido en el límite, predice qué rama toma la regla y por qué.
+
 ## ¿Por qué?
 Un pedido viaja gratis desde RD$500. Si escribes la regla sin aclarar qué pasa exactamente con RD$500, el resultado puede cambiar sin que lo notes.
 
