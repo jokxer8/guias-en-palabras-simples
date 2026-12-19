@@ -4,6 +4,8 @@
 
 Entregaste una lista de materiales. Después alguien cambió la cantidad por error. Necesitas saber qué se entregó y corregir el estado actual sin ocultar el error.
 
+En el capítulo 06 deshiciste un cambio sin borrar su registro. Aquí además dejarás una referencia estable a la entrega: `git tag` le pone nombre a un registro; `git show etiqueta:archivo` lee el archivo desde ese punto, y `git diff` compara esa lectura con la versión actual.
+
 ## ¿Por qué?
 La rama avanza con cada cambio. Si llamas «entrega» a lo que hay hoy en la rama, mañana ese nombre podría señalar otro contenido.
 
@@ -48,6 +50,8 @@ git diff --exit-code entrega-1 HEAD -- lista.txt
 
 ## ¿Cuándo usarlo?
 Marca entregas que otra persona deba poder identificar. Revierte si detectas un error ya registrado y necesitas preservar el historial compartido. En un proyecto real identifica el commit concreto: no des por hecho que el error sigue en `HEAD`.
+
+**Ponlo a prueba:** Antes de revertir, predice qué cantidad debería mostrar `git show` en la etiqueta y cuál debería mostrar la versión actual. Si después coinciden, explica qué prueba usarías para comprobar si los registros son el mismo o si solo coincide el archivo.
 
 ## Comprueba el resultado
 La comparación final no imprime diferencias y devuelve 0. El historial muestra tres commits, y `git show entrega-1:lista.txt` sigue diciendo `2 libretas`.
