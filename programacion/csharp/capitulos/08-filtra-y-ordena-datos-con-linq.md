@@ -4,6 +4,10 @@
 
 Tu lista de tareas creció. Quieres ver solo las pendientes y que la más urgente aparezca primero.
 
+## Antes de seguir
+
+Imagina tres bandejas: en la primera quedan solo las pendientes, en la segunda se ordenan por urgencia, y en la tercera se desempatan por título. `Where`, `OrderBy` y `ThenBy` hacen esos trabajos. En `tarea => !tarea.Completada`, la flecha introduce la regla aplicada a una tarea. Predice qué entrada igual de urgente no debe aparecer porque ya está hecha.
+
 ## ¿Por qué?
 
 La colección contiene más información de la que necesitas mostrar. No tienes que borrar ni reordenar la lista original para preparar otra vista.
