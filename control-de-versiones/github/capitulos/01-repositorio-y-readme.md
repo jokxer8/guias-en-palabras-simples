@@ -16,6 +16,8 @@ Un **repositorio** es el espacio de tu proyecto: guarda archivos y su historial.
 
 ![Maqueta del repositorio privado con README.md en la lista de archivos y su texto debajo.](../../../assets/ejemplo-repositorio.svg)
 
+El README explica el proyecto; Markdown es la forma de escribir ese texto con marcas sencillas. En el ejemplo, `#` anuncia el título y `##` abre una sección. **Preview** muestra cómo quedará antes de guardarlo.
+
 ## 1. Crear un repositorio
 
 - **¿Por qué?** Si el trabajo queda repartido entre carpetas y correos, cuesta saber cuál es la versión actual.
@@ -29,7 +31,7 @@ Un **repositorio** es el espacio de tu proyecto: guarda archivos y su historial.
 
 - **¿Por qué?** Quien entra al proyecto por primera vez no conoce tus archivos ni sabe por dónde empezar.
 - **¿Para qué?** Para explicar qué es el proyecto y qué se puede encontrar o hacer en él.
-- **¿Cómo?** Abre `README.md`, pulsa el lápiz **Edit this file**, copia el ejemplo de abajo y guarda con **Commit changes**. Usa un mensaje claro como `Explicar el propósito del proyecto`. En tu repositorio privado de práctica puedes guardar en la rama actual si GitHub lo permite.
+- **¿Cómo?** Abre `README.md`, pulsa el lápiz **Edit this file**, redacta una presentación con el ejemplo de abajo como modelo y guarda con **Commit changes**. Usa un mensaje claro como `Explicar el propósito del proyecto`. En tu repositorio privado de práctica puedes guardar en la rama actual si GitHub lo permite.
 - **¿Cuándo usarlo?** Escríbelo al crear el proyecto y actualízalo si cambian los pasos de uso o el contenido que ofreces.
 
 ![Maqueta: Code › README.md › Editor. Usa el lápiz para abrir el editor. Vuelve a la portada y revisa el título.](../../../assets/interfaz/01-2-editar-readme.svg)
@@ -44,9 +46,11 @@ Aquí practico GitHub con archivos de ejemplo.
 Notas y ejercicios que puedo compartir sin usar datos reales.
 ```
 
+**Ponlo a prueba:** En vez de copiar la presentación, ponle tu propio título a un proyecto ficticio y escribe una línea que diga para qué sirve. Antes de previsualizar, predice qué parte se verá como título principal.
+
 ## Comprueba que funcionó
 
-En la pestaña **Code**, debes ver `README.md` en la lista y el título **Mi primer proyecto** debajo. Si todavía dice el nombre antiguo, revisa si guardaste el cambio en la rama que estás viendo.
+En la pestaña **Code**, debes ver `README.md` en la lista y el título que escribiste debajo. Si todavía dice el nombre antiguo, revisa si guardaste el cambio en la rama que estás viendo.
 
 **Antes de compartir:** guardar un archivo no cambia la visibilidad del repositorio. Si quieres hacerlo público más adelante, revisa los archivos y su historial; no subas secretos, datos privados ni material ajeno sin permiso.
 
