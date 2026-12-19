@@ -2,6 +2,10 @@
 
 [Anterior](15-programa-y-verifica-un-respaldo-pequeno.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](17-aisla-la-causa-de-un-servicio-local.md)
 
+## Antes de seguir
+
+El respaldo del capítulo 15 conserva un archivo ficticio. Aquí `mv` aparta una copia de trabajo dentro de un escenario nuevo, `test` comprueba que dejó de estar en ese lugar y `cmp` compara lo restaurado con la referencia apartada. Antes de probar, explica qué evidencia faltaría si solo compararas dos archivos y no hubieras comprobado que el destino estaba vacío.
+
 Un compañero te pregunta: «Si perdemos la lista de trabajo, ¿podemos recuperar su contenido?». En este proyecto no mejoras la infraestructura: demuestras qué se recupera y qué todavía no se ha probado.
 
 ## ¿Por qué?
