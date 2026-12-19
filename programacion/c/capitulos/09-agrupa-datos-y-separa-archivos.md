@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-entiende-direcciones-punteros-y-duracion.md) · [Siguiente →](10-maneja-memoria-dinamica.md)
 
+## Antes de seguir
+
+`struct` reúne datos relacionados en un solo valor: aquí nombre y cantidad. El `.h` anuncia qué forma tiene ese valor y cómo se llama la función; los `.c` contienen el trabajo y el punto de partida. Cuando la función recibe un puntero al producto, `->` selecciona uno de sus campos. Antes de compilar, identifica qué archivo tendría que cambiar si solo cambias la presentación.
+
 ## ¿Por qué?
 
 Si guardas nombre y cantidad en arreglos distintos, puedes cambiar uno y dejar el otro desfasado.
