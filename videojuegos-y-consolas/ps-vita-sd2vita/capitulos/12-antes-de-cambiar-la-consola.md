@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de tocar la consola
+
+Antes de escoger un accesorio, necesitas saber qué consola tienes y qué almacenamiento ya funciona. El **modelo** identifica el equipo; el **firmware** es la versión del software del sistema. Hoy solo vas a mirar la carcasa y la pantalla de información y anotar lo que encuentres. No vas a instalar, formatear ni cambiar la consola.
+
 **Antes de empezar:** Para esta comprobación solo necesitas la consola encendida, papel y, si existe, la tarjeta que ya funcionaba.
 
 ![Modelo → Versión → Punto de partida](../assets/12-antes-de-cambiar-la-consola.svg)
