@@ -2,11 +2,9 @@
 
 [Anterior](06-escribe-tu-primer-guion-con-una-decision.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](08-reutiliza-una-comprobacion-con-funciones.md)
 
-## Antes de seguir
+Tienes tres títulos. Uno contiene espacios, pero sigue siendo un solo título. Vamos a recorrerlos sin cortarlos en palabras.
 
 Un **arreglo** guarda varios valores con sus límites; un **bucle** repite instrucciones para cada valor. `"${nombres[@]}"` entrega cada título completo, y `total=$((total + 1))` hace una suma al final de cada vuelta. Recorre a mano las dos primeras vueltas: anota qué texto recibiría `printf` y cuándo pasa el contador de 0 a 1.
-
-Tienes tres títulos. Uno contiene espacios, pero sigue siendo un solo título. Vamos a recorrerlos sin cortarlos en palabras.
 
 ## ¿Por qué?
 Si Bash pierde los límites entre elementos, tu guion puede informar o procesar nombres que nunca existieron.
