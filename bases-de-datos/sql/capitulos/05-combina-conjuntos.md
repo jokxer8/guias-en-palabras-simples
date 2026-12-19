@@ -22,7 +22,7 @@ Las dos consultas deben devolver el mismo número de columnas y tipos compatible
 
 **Entorno:** SQLite 3.55.0 (los ejemplos son de SQL general; no se afirma que otros motores tengan el mismo soporte). 
 
-**Antes de ejecutar:** Sigue `B2` antes de ejecutar: aparece una vez por turno. Decide si debería quedar una vez, dos veces o ninguna en cada consulta. Haz lo mismo con `A1`: aparece dos veces, pero en un solo turno.
+**Antes de ejecutar:** Sigue `B2`: aparece una vez por turno. Decide si debería quedar una vez, dos veces o ninguna en cada consulta. Haz lo mismo con `A1`: aparece dos veces, pero en un solo turno.
 
 ```sql
 CREATE TEMPORARY TABLE manana(codigo VARCHAR(10));
