@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## El equipo con cero también debe salir
+
+Si una solicitud solo guarda el ID de su equipo, necesitas enlazar ambos listados para mostrar el nombre. Con `INNER JOIN` solo verás coincidencias; con `LEFT JOIN` conservarás cada equipo aunque falte su pareja.
+
 ## ¿Por qué?
 
 El nombre de un equipo se guarda una vez. Cada solicitud guarda su identificador. Así el informe no depende de copiar el nombre correctamente.
@@ -15,6 +19,8 @@ Una clave primaria identifica una fila; una clave foránea apunta a esa identida
 ![Equipos y solicitudes → Cruza por el ID → Detecta equipos sin filas](../assets/06-recorrido.svg)
 
 Abre una sesión de SQLite de práctica. Ejecuta primero las tablas y los datos juntos; después compara las dos consultas. `e` y `s` son abreviaturas para distinguir las columnas. En el segundo SELECT, cuenta `s.id`, no `*`: la fila vacía del cruce no representa una solicitud.
+
+**Antes de ejecutar:** `ON` marca el vínculo entre los dos identificadores; `AS` permite abreviar el nombre de cada tabla. Antes de contar, imagina la fila de Lab: el nombre existe en la izquierda pero el ID de solicitud queda en `NULL`. Predice por qué `COUNT(s.id)` da cero sin quitar a Lab de la lista.
 
 ```sql
 CREATE TEMP TABLE equipos(id INTEGER PRIMARY KEY, nombre TEXT);
