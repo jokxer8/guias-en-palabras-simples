@@ -4,6 +4,10 @@
 
 Tienes una lista de casilleros asignados y quieres saber dónde está el 23.
 
+## Antes de seguir
+
+La posición sirve para distinguir *dónde* apareció un valor de *cuál* fue el valor. Aquí las posiciones cuentan desde 1. Antes de recorrer la lista, predice si al encontrar el primer 23 hace falta visitar el último: `DEVOLVER` devuelve la posición y da por terminada la búsqueda.
+
 ## ¿Por qué?
 
 La lista puede estar desordenada: comparar uno por uno no exige ordenarla.
