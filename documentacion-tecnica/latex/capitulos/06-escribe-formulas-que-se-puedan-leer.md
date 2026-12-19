@@ -1,0 +1,48 @@
+# 06 · Escribe fórmulas que se puedan leer
+
+[Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+## ¿Por qué?
+
+Cuando una fracción se escribe en texto corrido no siempre queda claro dónde termina el numerador.
+
+## ¿Para qué?
+
+Usa modo matemático en línea para expresiones cortas y un bloque centrado para relaciones que merecen su propio renglón.
+
+## ¿Cómo?
+
+![Expresión en texto → Agrupa con llaves → Comprueba el PDF](../assets/06-recorrido.svg)
+
+Guarda el archivo como `formula.tex` en tu carpeta de práctica. Compílalo con el mismo editor y motor del capítulo 01. El paquete `amsmath` debe estar en tu distribución. Las llaves agrupan el contenido de `\frac`; `^` y `_` marcan exponente y subíndice.
+
+```latex
+\documentclass{article}
+\usepackage{amsmath}
+\begin{document}
+El primer dato es \(x_1=4\).
+\[
+  \overline{x} = \frac{x_1+x_2}{2}
+               = \frac{4+6}{2} = 5 .
+\]
+Un cuadrado se escribe \(a^{2}\).
+\end{document}
+```
+
+**Resultado esperado:** Un PDF con x₁ en línea, una fracción con numerador 4 + 6 y denominador 2, y a² en línea.
+
+## ¿Cuándo usarlo?
+
+Cuando la notación debe verse igual en todo el documento. No uses el modo matemático para un párrafo; reserva las fórmulas para las expresiones.
+
+## Practica y comprueba
+
+Agrega un tercer dato `x_3=8` y muestra el promedio correcto.
+
+[Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
+
+**Validación:** Revisado con la referencia técnica. Ejecución de este ejemplo en LaTeX pendiente.
+
+[Referencia técnica](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 6.
+
+[← Anterior](05-presenta-datos-en-tablas.md) · [Siguiente →](07-cita-y-comprueba-referencias.md)
