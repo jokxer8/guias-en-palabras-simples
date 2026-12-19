@@ -4,7 +4,7 @@
 
 ## De qué trata este capítulo
 
-Una lista de archivos no tiene por qué ser texto para recortar. PowerShell entrega un **objeto** por archivo: un elemento con datos como el nombre (`Name`) y el tamaño (`Length`). `Get-ChildItem` pide la lista y `Select-Object` elige los datos que verás. La barra `|` pasa el resultado de un comando al siguiente. En esta primera prueba solo mirarás archivos; no cambiarás ninguno.
+Quieres conocer los nombres y tamaños de dos archivos de una carpeta de prueba. En PowerShell cada archivo se representa como un objeto: un elemento con propiedades como `Name` y `Length`. `Get-ChildItem` pide los archivos, `-LiteralPath .` indica la carpeta actual y `-File` pide solo archivos. `|` pasa los resultados, `Sort-Object` los ordena y `Select-Object` elige las propiedades visibles. Ninguna instrucción modifica archivos.
 
 ## ¿Por qué?
 
@@ -18,7 +18,9 @@ Reconocer la versión y pedir propiedades concretas de archivos de prueba.
 
 ![Archivos → objetos FileInfo → Nombre y tamaño](../assets/01-recorrido.svg)
 
-Abre PowerShell en una carpeta de prueba que tenga dos archivos de ejemplo. `pwsh` es PowerShell moderno y funciona en Windows, macOS y Linux; Windows PowerShell 5.1 es distinto. `Get-ChildItem` entrega objetos para poder elegir propiedades como Name y Length; Bash trabaja habitualmente con texto entre comandos. El ejemplo solo lee el directorio actual.
+Abre PowerShell en una carpeta de prueba que tenga dos archivos de ejemplo. `pwsh` es PowerShell moderno y funciona en Windows, macOS y Linux; Windows PowerShell 5.1 es distinto. El ejemplo solo lee el directorio actual.
+
+**Antes de probarlo:** El primer comando consulta la versión. Para el segundo, imagina tres pasos: listar, ordenar y elegir qué ver. Predice qué pasaría si escogieras solo Name.
 
 ```powershell
 $PSVersionTable | Select-Object PSVersion, PSEdition
@@ -36,6 +38,8 @@ Para inventariar archivos y aprovechar propiedades en el siguiente comando. No a
 ### Practica y comprueba
 
 Añade un archivo de prueba vacío y ejecuta solo la segunda orden. Después cambia Select-Object para mostrar únicamente Name.
+
+Predice el tamaño de un archivo vacío antes de mirar la tabla y explica por qué dejar de mostrar Length no cambia el archivo.
 
 [Pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 

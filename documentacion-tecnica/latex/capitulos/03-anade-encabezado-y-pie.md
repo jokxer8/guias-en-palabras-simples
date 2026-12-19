@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Anterior](02-prepara-la-portada-de-tu-primer-informe.md) · [Siguiente tema: secciones y tipografía](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+Para que alguien encuentre una observación en tu informe de huerta, quieres que todas las páginas se identifiquen arriba y se numeren abajo. Un paquete añade herramientas: `\usepackage{fancyhdr}` las carga y `\pagestyle{fancy}` activa su estilo. `\fancyhead` escribe arriba, `\fancyfoot` abajo y `\thepage` da el número de la página actual. `[L]`, `[C]` y `[R]` indican izquierda, centro y derecha.
+
 ## ¿Por qué?
 En un informe de varias páginas, el encabezado ayuda a reconocer el documento y el pie facilita indicar qué página hay que revisar.
 
@@ -11,9 +15,11 @@ Repetir el nombre del proyecto arriba y numerar las páginas automáticamente co
 ## ¿Cómo?
 ![Escoge el estilo → Define posiciones → Compara dos páginas](../assets/03-recorrido.svg)
 
-Carga `fancyhdr` y activa el estilo `fancy`. Limpia primero los campos con `\fancyhf{}`. En los campos, `L`, `C` y `R` son izquierda, centro y derecha. `\newpage` genera una segunda página para que puedas comparar. Si falta `fancyhdr.sty`, necesitas el paquete `fancyhdr` en tu distribución.
+Si falta `fancyhdr.sty`, necesitas el paquete `fancyhdr` en tu distribución.
 
 Guarda el código como `huerta-03.tex` en UTF-8. Si tienes pdfLaTeX, compílalo desde esa carpeta con `pdflatex -halt-on-error huerta-03.tex` y abre el PDF.
+
+**Antes de probarlo:** Predice qué textos se repetirán y qué cifra cambiará. En el archivo, `\fancyhf{}` limpia los campos anteriores y `\newpage` fuerza otra página para que puedas comparar.
 
 ```latex
 \documentclass{article}
@@ -41,6 +47,8 @@ Cuando debas revisar o citar páginas de un informe. Un estilo de página afecta
 
 ### Practica y comprueba
 Conserva el nombre del proyecto a la izquierda, quita Seguimiento y mueve el número de página a la derecha. Comprueba que el número cambie de 1 a 2.
+
+Dibuja el nuevo encabezado y el pie antes de programar. Decide qué instrucción borrar y qué letra cambiar para mover el número.
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 

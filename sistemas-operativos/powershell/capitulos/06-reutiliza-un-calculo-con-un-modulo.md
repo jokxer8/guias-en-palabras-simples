@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+Si tienes dos informes con el mismo cálculo y copias la fórmula, corregirla en uno no corrige el otro. Una función reúne instrucciones bajo un nombre; `param(...)` declara qué valores recibe. `Mandatory` pide el dato y `ValidateRange` comprueba su intervalo. Un archivo `.psm1` agrupa funciones como módulo; `Export-ModuleMember` vuelve esta función visible e `Import-Module` la carga en la sesión.
+
 ## ¿Por qué?
 
 Si copias el mismo cálculo en varios archivos, al corregir uno puedes dejar los otros con la fórmula anterior.
@@ -15,6 +19,8 @@ Una función recibe valores por parámetros; un módulo agrupa funciones reutili
 ![Archivo del módulo → Importa en la sesión → Llama con parámetros](../assets/06-recorrido.svg)
 
 En PowerShell 7, crea `Totales.psm1` con el editor en una carpeta de práctica y guarda el primer bloque. Abre la consola en la misma carpeta y ejecuta el segundo bloque. Un parámetro con tipo `decimal` es adecuado para este cálculo de cantidades monetarias.
+
+**Antes de probarlo:** La función va en el archivo y las llamadas van en la consola. Predice los dos totales usando cantidad por precio; el cuerpo de la función no cambia entre llamadas.
 
 ```powershell
 function Get-TotalCompra {
@@ -42,6 +48,8 @@ Para repetir una operación nombrada en proyectos pequeños. Importa explícitam
 ## Practica y comprueba
 
 Calcula cinco unidades a precio 6 y prueba qué pasa con cantidad 0.
+
+Antes de probar cantidad 0, explica por qué ese caso no equivale a un total válido de cero. Predice también el resultado de cinco unidades a precio 6.
 
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
 

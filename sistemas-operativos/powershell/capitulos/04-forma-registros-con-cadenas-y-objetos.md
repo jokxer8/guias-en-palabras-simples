@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Anterior](03-compara-colecciones-y-toma-decisiones.md) · [Siguiente](05-filtra-objetos-y-exporta-csv.md)
 
+## De qué trata este capítulo
+
+«Huerta escolar: 3 materiales» es fácil de leer, pero si el programa debe decidir si repone materiales necesita distinguir el nombre del conteo. `.Trim()` limpia espacios de los extremos de una cadena. Las comillas simples dejan el nombre de la variable tal cual y las dobles insertan su valor. `@{...}` asocia claves con valores; `[pscustomobject]` crea un registro con propiedades como `Nombre` y `Materiales`.
+
 ## ¿Por qué?
 
 Un mensaje como «Huerta escolar: 3 materiales» sirve para leerlo, pero no para filtrar por cantidad sin volver a separar el texto.
@@ -14,7 +18,9 @@ Normalizar texto, asociar campos con valores y construir un objeto que se pueda 
 
 ![Limpia el texto → Define los campos → Crea un objeto](../assets/04-recorrido.svg)
 
-Las comillas simples dejan `$nombre` como texto literal; las dobles expanden una variable. `Trim()` quita espacios de los extremos. Una tabla hash `@{}` guarda pares clave–valor; con `[pscustomobject][ordered]` defines en orden las propiedades del registro. Este ejemplo usa datos ficticios y no escribe archivos.
+`[ordered]` conserva el orden en que defines las propiedades del registro. Este ejemplo usa datos ficticios y no escribe archivos.
+
+**Antes de probarlo:** Averigua de dónde sale cada dato antes de ejecutar: `Nombre` es el texto limpio, `Zona` viene de los ajustes y `BajoMinimo` es el resultado de comparar 3 con 5 mediante `-lt` («menor que»).
 
 ```powershell
 $nombre = '  Huerta escolar  '.Trim()
@@ -40,6 +46,8 @@ Usa cadenas para mostrar mensajes, tablas hash para buscar un valor por su clave
 ### Practica y comprueba
 
 Crea un registro para `  Taller de lectura `, zona `Este`, 5 materiales y mínimo 5. Conserva la regla «por debajo» (`-lt`) y comprueba el resultado.
+
+Con 5 materiales y un mínimo de 5, decide qué estado esperas sin modificar -lt. Comprueba también que desaparezcan los espacios de los extremos del nombre.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 

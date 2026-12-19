@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+Con tres tamaños de 3, 5 y 9 MiB, la regla es revisar solo lo que supera 5. `@(...)` reúne valores en una lista y `[int[]]` restringe la lista a enteros. `foreach` toma un elemento en cada vuelta. `if` elige qué hacer si se cumple la condición y `else` qué hacer si no. `-gt` significa mayor que y no incluye el límite; `-ge` sí lo incluye.
+
 ## ¿Por qué?
 
 Con una lista de tamaños puedes detectar archivos que exceden un límite sin inspeccionarlos uno por uno.
@@ -15,6 +19,8 @@ Separar cálculos, comparaciones y decisiones. Recorrer una colección con `fore
 ![Tamaños, comparación con el límite y conteo de alertas](../assets/03-recorrido.svg)
 
 En PowerShell moderno (`pwsh`), usa una colección de tamaños ficticios en MiB. El valor que coincide exactamente con el límite debe quedar permitido.
+
+**Antes de probarlo:** Sigue el contador `$alertas` en papel: empieza en 0, permanece en 0 con 3 y con 5, y sube a 1 con 9. La suma vive dentro del `if`, no fuera.
 
 ```powershell
 [int[]]$tamanosMiB = @(3, 5, 9)
@@ -43,6 +49,8 @@ Para comprobar límites, detectar casos que requieren atención y construir res�
 ### Practica y comprueba
 
 Cambia la lista a `@(0, 5, 8, 9)`. Necesitas contar solo tamaños entre 5 y 8 **inclusive**. Muestra cada coincidencia y el total. No cuentes los demás valores.
+
+Clasifica 0, 5, 8 y 9 antes de programar el intervalo. Explica qué comparaciones deben cumplirse a la vez y por qué los dos bordes cuentan.
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 

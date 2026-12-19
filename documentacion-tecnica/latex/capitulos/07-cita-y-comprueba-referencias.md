@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+Imagina que alguien te pide encontrar la ficha que citaste. El número junto a tu frase le indica qué entrada buscar al final del documento. `\cite{registro}` pide una cita usando una clave interna; `\bibitem{registro}` asocia esa clave con la descripción escrita dentro de `thebibliography`. El 9 de `{9}` indica un ancho de referencia para la etiqueta, no cuántas obras debes incluir.
+
 ## ¿Por qué?
 
 Si alguien lee tu informe necesita saber de dónde salió una idea y cómo encontrar la obra.
@@ -15,6 +19,8 @@ Si alguien lee tu informe necesita saber de dónde salió una idea y cómo encon
 ![Llave en el texto → Entrada bibliográfica → Dos compilaciones](../assets/07-recorrido.svg)
 
 Guarda `citas.tex` y compílalo dos veces con el entorno del capítulo 01. Las obras siguientes son ficticias para aprender el mecanismo; no las cites como fuentes en un trabajo real.
+
+**Antes de probarlo:** Localiza las dos apariciones de registro antes de compilar. La primera pasada guarda información que la próxima usa para relacionar cita y fuente.
 
 ```latex
 \documentclass{article}
@@ -36,6 +42,8 @@ Este método sirve para documentos cortos con pocas fuentes. En uno grande, conv
 ## Practica y comprueba
 
 Añade una segunda obra ficticia con clave `guia` y cítala en otra oración.
+
+Decide la clave de la segunda obra antes de escribirla y señala los dos lugares donde debe aparecer. Explica por qué puedes corregir el título de la obra sin cambiar su clave.
 
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 

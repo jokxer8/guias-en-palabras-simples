@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+El promedio de 4 y 6 es 5. En un informe quieres que el lector vea, sin adivinar, que toda la suma se divide entre 2. `\( ... \)` deja la expresión en la frase y `\[ ... \]` la lleva a su propio renglón. En `\frac{4+6}{2}`, el primer grupo de llaves contiene el numerador y el segundo el denominador. `_` baja un subíndice y `^` levanta un exponente.
+
 ## ¿Por qué?
 
 Cuando una fracción se escribe en texto corrido no siempre queda claro dónde termina el numerador.
@@ -14,7 +18,9 @@ Usa modo matemático en línea para expresiones cortas y un bloque centrado para
 
 ![Expresión en texto → Agrupa con llaves → Comprueba el PDF](../assets/06-recorrido.svg)
 
-Guarda el archivo como `formula.tex` en tu carpeta de práctica. Compílalo con el mismo editor y motor del capítulo 01. El paquete `amsmath` debe estar en tu distribución. Las llaves agrupan el contenido de `\frac`; `^` y `_` marcan exponente y subíndice.
+Guarda el archivo como `formula.tex` en tu carpeta de práctica. Compílalo con el mismo editor y motor del capítulo 01. El paquete `amsmath` debe estar en tu distribución.
+
+**Antes de probarlo:** Ubica el 4 y el 6 en el mismo grupo antes de compilar. La barra sobre la x, escrita con `\overline{x}`, identifica el promedio en este ejemplo.
 
 ```latex
 \documentclass{article}
@@ -38,6 +44,8 @@ Cuando la notación debe verse igual en todo el documento. No uses el modo matem
 ## Practica y comprueba
 
 Agrega un tercer dato `x_3=8` y muestra el promedio correcto.
+
+Con un tercer dato, calcula primero el resultado a mano y explica por qué cambia también el denominador. Comprueba que el PDF muestre el grupo completo.
 
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
 
