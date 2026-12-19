@@ -33,4 +33,8 @@ Antes de escoger un accesorio, necesitas saber qué consola tienes y qué almace
 
 **Comprueba antes de avanzar:** escribe «de fábrica», «preparada con almacenamiento funcional» o «estado sin confirmar». Si no puedes identificarla, detente en la clasificación. [Manual de Sony: tipos de tarjetas](https://manuals.playstation.net/document/es/psvita/basic/media.html).
 
+### Práctica de lectura
+
+Dos personas anotan la misma versión de software. Una puede abrir contenido de la tarjeta que venía usando; la otra no ha revisado la tarjeta ni los ajustes. ¿Qué puede afirmar cada una sin cambiar nada? Distingue el dato observado (la versión) de lo que aún falta confirmar (el estado del almacenamiento).
+
 [← Índice: elige tu recorrido](../README.md) · [Parte 2: almacenamiento →](../README.md#parte-2--almacenamiento-y-sd2vita) · [Aplicaciones si ya validaste la tarjeta →](13-apps-y-carpetas.md)

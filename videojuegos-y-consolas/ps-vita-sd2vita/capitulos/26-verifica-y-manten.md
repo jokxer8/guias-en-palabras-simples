@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Imagina una foto de una biblioteca llena: prueba que se ven portadas, pero no que puedes abrir lo que aparece allí. Una **bitácora** es una nota que deja juntos el síntoma, la única comprobación realizada y su resultado. Vas a usarla para separar hechos observados de pruebas pendientes, sin convertir una captura en una garantía.
+
 **Antes de empezar:** Ten a mano el modelo, el plan de almacenamiento y una muestra autorizada por plataforma. No hace falta que tengas todos los sistemas de la guía.
 
 ![Síntoma → Una comprobación → Evidencia](../assets/26-verifica-y-manten.svg)
@@ -37,5 +41,9 @@
 **Glosario abreviado:** firmware = software del dispositivo; VPK = instalador; `ux0:` = almacenamiento principal montado; `uma0:` = montaje secundario cuando se asigna; `ur0:` = almacenamiento interno del sistema, distinto de `imc0:` cuando se usa como volumen interno de usuario; núcleo = motor de una plataforma; estado = copia instantánea del emulador; BIOS = datos base de una máquina; DAT = lista de elementos esperados; SHA-256 = huella de un archivo para comparar copias. [FAQ de almacenamiento](11-preguntas-frecuentes.md).
 
 **Cierre:** anota un éxito y un pendiente con evidencia. Una captura de portada muestra que RetroFlow detectó un título; para afirmar que lo ejecutó necesitas una prueba distinta. La copia maestra y su restauración se mantienen como pendientes del caso.
+
+### Práctica de lectura
+
+Registra este caso ficticio: la herramienta abrió, la copia se interrumpió y la tarjeta original sigue intacta. Anota un hecho verificado, una comprobación pendiente y la decisión de no usar el respaldo incompleto. No hace falta repetir la operación para resolver el ejercicio.
 
 [← Capítulo 25](25-imagen-y-respaldo-nas.md) · [Volver al índice →](../README.md)

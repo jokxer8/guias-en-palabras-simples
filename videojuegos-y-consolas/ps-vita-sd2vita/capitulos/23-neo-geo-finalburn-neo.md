@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Dos cajas pueden tener el mismo rótulo y distinto contenido. Un **ROMset** agrupa archivos que se esperan juntos; un **DAT** es la lista de referencia, no los archivos de juego. **CRC32** funciona aquí como un dato de comparación: ayuda a detectar diferencias, no verifica procedencia ni concede permisos. La práctica se limita a observar una muestra que tienes derecho a usar.
+
 **Antes de empezar:** Ten RetroArch operativo, identifica el núcleo exacto y usa solo archivos que puedes utilizar legítimamente.
 
 ![ZIP → DAT de la versión → Resultado](../assets/23-neo-geo-finalburn-neo.svg)
@@ -37,5 +41,9 @@
 Los pares nombre/CRC/tamaño del caso coinciden con las declaraciones del [código fuente de MAME](https://github.com/mamedev/mame/blob/master/src/mame/snk/neogeo.cpp#L2093-L2215). Esta tabla no sustituye el DAT de la versión de FBNeo que tengas ni representa todas sus entradas.
 
 **Qué debe verse:** que desaparezca el error de conjunto faltante para la muestra y que el juego responda. Si solo arranca uno, escribe «uno comprobado» y no «compatibilidad total». Fuentes: [FBNeo en Libretro](https://docs.libretro.com/library/fbneo/), [guía de arcade de Libretro](https://docs.libretro.com/guides/arcade-getting-started/), [FinalBurn Neo](https://github.com/finalburnneo/FBNeo).
+
+### Práctica de lectura
+
+Si el inventario indica una entrada y tu archivo tiene el mismo nombre y tamaño, pero el valor de comparación no coincide, ¿qué puedes concluir? Los nombres iguales no bastan para declarar compatibles los archivos. No cambies ni reemplaces el original para probar esa conclusión.
 
 [← Capítulo 22](22-paquetes-licencias.md) · [Capítulo 24 →](24-retroflow-biblioteca.md)

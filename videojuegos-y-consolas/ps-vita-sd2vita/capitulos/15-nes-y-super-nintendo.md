@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+NES y Super Nintendo pertenecen a la misma marca, pero son máquinas distintas. En RetroArch, el **núcleo** es el motor que interpreta el archivo para una de ellas. La **extensión**, como `.nes`, es el final del nombre y sirve como pista; renombrarla no convierte el contenido. Antes de probar, relaciona la plataforma de tu muestra autorizada con el motor previsto.
+
 **Antes de empezar:** Completa la [primera prueba de RetroArch](14-retroarch-primera-prueba.md). Usa un archivo autorizado por plataforma.
 
 ![Plataforma → Núcleo → Tres pruebas](../assets/15-nes-y-super-nintendo.svg)
@@ -28,5 +32,9 @@
 3. Si el audio va entrecortado, vuelve a los valores predeterminados, desactiva un filtro que hayas activado y compara antes y después. No des por comprobado el resto del catálogo.
 
 **Resultado reportado en la Vita del caso:** NES con imagen, sonido y controles; Super Nintendo funcional en la prueba. **Tu comprobación:** una fila separada por sistema y por archivo de prueba.
+
+### Práctica de lectura
+
+Una muestra autorizada de NES pasó imagen, sonido y controles. La de Super Nintendo todavía no se abrió. Escribe dos filas de registro: una con las tres comprobaciones y otra con «pendiente». Explica por qué los resultados de la primera no se pueden copiar a la segunda.
 
 [← Capítulo 14](14-retroarch-primera-prueba.md) · [Capítulo 16 →](16-game-boy-gbc-gba.md)

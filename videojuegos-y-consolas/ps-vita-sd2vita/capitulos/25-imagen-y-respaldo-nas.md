@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Imagina dos respaldos: en uno copias carpetas que puedes abrir; en el otro guardas una **imagen**, un archivo que reproduce el medio leído por la herramienta. Para comparar la imagen antes y después de transferirla usas una **huella SHA-256** calculada con `Get-FileHash` en PowerShell. Si coincide, es evidencia de que las dos copias tienen el mismo contenido; comprobar si una tarjeta restaurada arranca es otra prueba.
+
 **Antes de empezar:** Tarjeta funcional, lector estable, espacio local aproximadamente igual a la capacidad física, y destino privado en el NAS. No necesitas modificar la Vita.
 
 ![Leer → Calcular SHA-256 → Comparar](../assets/25-imagen-y-respaldo-nas.svg)
@@ -33,5 +37,9 @@ Get-FileHash -Algorithm SHA256 -LiteralPath 'C:\Respaldos\vita-maestra.img'
 5. Para validar recuperación, usa una **segunda tarjeta** con capacidad efectiva igual o mayor y confirma tres veces el dispositivo antes de restaurar una imagen verificada con **Write**. Retira cualquier otra unidad extraíble, deja la original a salvo y prueba arranque, capacidad y un guardado. Nunca restaures sobre la única tarjeta que funciona. No llames «restaurado» a un hash que coincide: ese hash solo prueba integridad de la copia.
 
 **Fuera de la imagen:** documenta por separado versión, controlador, montajes y ajustes internos de `ur0:`; la imagen de la microSD no contiene todo el estado interno de la consola. En este proyecto la copia maestra de la tarjeta al NAS y su restauración **siguen pendientes**. Fuentes: [Win32 Disk Imager](https://sourceforge.net/p/win32diskimager/wiki/Home/), [Get-FileHash de Microsoft](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.utility/get-filehash).
+
+### Práctica de lectura
+
+La imagen local y la del NAS tienen una huella igual. Todavía no has probado recuperar una tarjeta de repuesto. ¿Qué anotarías como verificado y qué dejarías pendiente? Si una de las huellas no coincide, no uses esa copia para restaurar.
 
 [← Capítulo 24](24-retroflow-biblioteca.md) · [Capítulo 26 →](26-verifica-y-manten.md)

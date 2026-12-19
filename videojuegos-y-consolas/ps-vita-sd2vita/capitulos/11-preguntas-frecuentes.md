@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Si buscas una respuesta rápida, empieza por distinguir **medio** (la tarjeta física), **montaje** (cómo el sistema presenta la tarjeta) y **archivos** (lo que esperas encontrar). Cada pregunta de abajo apunta a una de esas capas. Hoy puedes practicar sin cambiar nada.
+
 **Antes de empezar:** Es una referencia que puedes consultar desde cualquier punto; no tienes que ejecutar nada.
 
 ![¿Lee la tarjeta? → ¿Están los datos? → ¿Abren las apps?](../assets/11-preguntas-frecuentes.svg)
@@ -35,6 +39,6 @@
 
 ## Comprueba que lo entendiste
 
-Decide si necesitas copiar, preparar el medio o diagnosticar el montaje. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
+Imagina que Windows detecta la tarjeta, pero no ves una partida en la copia. Clasifica la duda: ver la unidad es evidencia de detección; encontrar y cargar la partida requiere comprobar los archivos. Localiza qué pregunta de la página te ayuda a elegir la siguiente comprobación.
 
 [← Anterior: 10](10-solucion-de-problemas.md) · [Sigue a aplicaciones cuando la tarjeta esté validada →](13-apps-y-carpetas.md)
