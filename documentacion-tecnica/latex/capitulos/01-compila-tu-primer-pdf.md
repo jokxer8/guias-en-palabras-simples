@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+En un editor de texto escribirás el contenido de un informe; LaTeX le da forma para producir un PDF. El archivo `.tex` guarda tus instrucciones. Por ejemplo, `\section{Observación}` indica que esa palabra debe aparecer como título de una sección. En la terminal, `pdflatex` lee el archivo y genera el PDF que puedes abrir y revisar.
+
 ## ¿Por qué?
 
 Cuando un informe crece, separar su contenido de su presentación evita corregir tamaños y estilos a mano en cada página.
