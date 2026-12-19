@@ -22,7 +22,7 @@ Abre una sesión en la base de práctica del capítulo anterior. Este ejemplo no
 
 En numeric(5,2), 5 es la cantidad total de dígitos y 2 son decimales: caben hasta tres dígitos antes del punto. numeric evita la aproximación binaria de real o double precision. NULL representa que no sabemos el estado. IS TRUE solo confirma valores true; IS NULL detecta el dato desconocido.
 
-**Antes de ejecutar:** `WITH` da nombre a unos datos de ejemplo válidos durante la consulta y `VALUES` escribe las filas de prueba. `::` indica una conversión de tipo: `numeric(5,2)` conserva decimales exactos y `boolean` representa verdadero o falso, con `NULL` si aún no hay información. Antes de ejecutar, calcula el ajuste de Río y distingue «está abierta» de «todavía no sabemos».
+**Antes de ejecutar:** `WITH` da nombre a los datos durante la consulta y `VALUES` escribe las filas de prueba. `::` indica una conversión de tipo. Calcula el ajuste de Río y distingue «está abierta» de «todavía no sabemos».
 
 ```sql
 WITH estaciones(nombre, tarifa, abierta) AS (
