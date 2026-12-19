@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-guarda-texto-y-numeros.md)
 
+## De qué trata este capítulo
+
+Un aviso en la terminal basta para comprobar que tu programa arranca. Escribirás el aviso en `catalogo.cpp`, usarás el compilador `g++` para crear el ejecutable y luego lo abrirás. Dentro del archivo, `std::cout` es la salida de texto y `<<` le pasa lo que quieres mostrar. Son instrucciones de C++, no comandos para pegar en la terminal.
+
 **Al terminar:** Comprobar que G++ funciona y reconocer cómo se muestra un mensaje en C++.
 
 ![Escribe catalogo.cpp → G++ lo compila → Ejecuta ./catalogo](../assets/01-recorrido.svg)
