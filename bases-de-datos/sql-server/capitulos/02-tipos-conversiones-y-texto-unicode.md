@@ -18,9 +18,9 @@ Elige un tipo según lo que representa el dato. Usa `decimal(8,2)` para un impor
 
 ![Nombre o importe → tipo y conversión → valor o NULL](../assets/02-recorrido.svg)
 
-Ejecuta en una conexión de laboratorio de SQL Server. No crea ni cambia tablas:
+**Antes de ejecutar:** `CAST` convierte una expresión a un tipo indicado y `AS` también se usa fuera de `CAST` para poner una etiqueta a la salida. `TRY_CONVERT` devuelve `NULL` si una conversión admitida no se logra. clasifica `N'24.50'` y `N'por revisar'`: ambos son texto al entrar, pero solo uno representa un importe.
 
-**Antes de ejecutar:** `N` indica un literal Unicode; `CAST` convierte una expresión a un tipo indicado y `AS` también se usa fuera de `CAST` para poner una etiqueta a la salida. `TRY_CONVERT` devuelve `NULL` si una conversión admitida no se logra. Antes de ejecutar, clasifica `N'24.50'` y `N'por revisar'`: ambos son texto al entrar, pero solo uno representa un importe.
+Ejecuta en una conexión de laboratorio de SQL Server. La consulta no crea ni cambia tablas.
 
 ```sql
 SELECT N'Piñón' AS pieza,
