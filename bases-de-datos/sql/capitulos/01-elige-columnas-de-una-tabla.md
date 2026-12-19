@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## De qué trata este capítulo
+
+Piensa en una tabla como una ficha por libro: cada **fila** es un libro y cada **columna** es un dato, como el título. En una tabla temporal de práctica vas a pedir solo los datos que interesan: `SELECT` indica qué columnas ver, `FROM` de qué tabla vienen y `ORDER BY` en qué orden aparecen. La consulta muestra una vista de los datos; no borra ni cambia los libros.
+
 ## ¿Por qué?
 
 Una biblioteca necesita mostrar el título y si se puede prestar, sin mostrar sus códigos internos.
