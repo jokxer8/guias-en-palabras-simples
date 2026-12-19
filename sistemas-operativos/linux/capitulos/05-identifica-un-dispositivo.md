@@ -2,6 +2,10 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-instala-linux-en-una-maquina-virtual.md) · [Siguiente →](06-archivos-y-actualizaciones.md)
 
+## Antes de seguir
+
+Piensa en dos preguntas: «Linux ve esta pieza» y «puedo usar esta pieza». El **controlador** ayuda al sistema a comunicarse con ella; el **firmware** es código que puede necesitar la propia pieza. Primero mirarás lo que ve Ubuntu. Si ves Ethernet en la ventana de la VM, eso todavía no responde si el Wi-Fi físico funciona.
+
 **Antes de empezar:** Usa la VM para el adaptador virtual. Para el Wi-Fi físico, necesitas una sesión de prueba opcional del 02, preparada con 03. Consulta: [02](02-elige-y-prueba-linux.md), [04](04-instala-linux-en-una-maquina-virtual.md).
 
 **Meta:** Distinguir lo que detecta Ubuntu de lo que el dispositivo consigue hacer. Usa la VM del capítulo 04; la prueba física es opcional. **Tiempo estimado:** 12 minutos.
