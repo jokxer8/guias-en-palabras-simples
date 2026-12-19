@@ -2,6 +2,10 @@
 
 [Anterior](12-practicas-intermedias-crea-un-resumen-a-partir-de-una-lista.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de seguir
+
+Un **caso de prueba** combina una entrada concreta con resultados esperados. Escribe una tabla antes de ejecutar: escena, informe, avisos, código de salida y estado de la entrada. Aquí importa por separado que no haya informe parcial y que el archivo fuente se conserve; un estado de error no demuestra ninguna de las dos cosas.
+
 Una persona nueva tiene que confiar en el guion del capítulo 12. En vez de añadir otra función, vas a demostrar que funciona con nombres difíciles y que no entrega un informe a medias cuando falla.
 
 ## ¿Por qué?
