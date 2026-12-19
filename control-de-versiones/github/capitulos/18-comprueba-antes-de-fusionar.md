@@ -6,6 +6,8 @@
 
 **Meta:** Distinguir conflicto, revisión de archivos y resultado automático. **Tiempo estimado:** 10 minutos.
 
+Son tres preguntas distintas: qué rama recibirá el cambio, si el cambio en el archivo corresponde a lo pedido y qué logró comprobar una ejecución. La pestaña **Files changed** contesta solo la segunda; un estado automático no reemplaza esa lectura.
+
 ## 1. Revisa el destino y el cambio
 
 - **¿Por qué?** «Se puede fusionar» describe la compatibilidad entre ramas, no si el cambio es correcto.
@@ -36,6 +38,8 @@
 ![Maqueta: lee lo que un check demuestra. Revisión actual → Estado del check → Detalle del paso → Decisión anotada.](../../../assets/interfaz/18-2-comprueba-antes-de-fusionar.svg)
 
 **Práctica:** registra cuatro resultados: destino, conflicto, diff y check. Ejemplo de un repositorio sin comprobaciones en este PR: «Base de práctica correcta; sin conflicto; una línea esperada; check no mostrado». No ejecutes un flujo de pago ni un flujo adicional para completar el ejercicio. Si quieres comparar pantallas, relee la ejecución que ya usaste en el [08](08-github-actions.md).
+
+**Ponlo a prueba:** Si el enlace abre bien pero el cambio también borró un párrafo ajeno, indica qué evidencia habría pasado, cuál habría fallado y qué decisión tomarías antes de fusionar.
 
 **Comprueba:** puedes explicar por qué «sin conflicto», «diff esperado» y «check aprobado» no significan lo mismo. No hace falta fusionar el PR de práctica.
 
