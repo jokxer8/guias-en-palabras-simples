@@ -4,6 +4,10 @@
 
 ![Modelo → vector → consulta → salida](../assets/11-recorrido.svg)
 
+## Antes de seguir
+
+Recupera dos escenas anteriores: recorrer un vector y leer un archivo línea a línea. Primero prueba el caso mínimo de cada una sin cambiar la regla. Luego escribe una entrada de frontera, como una cantidad igual al umbral, y otra que no puedas leer. Explica qué diferencia quieres ver en la salida.
+
 ## ¿Por qué?
 Leer y cambiar una parte pequeña del programa permite ver qué parte controla el resultado.
 
