@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Los nombres Game Boy, Game Boy Color y Game Boy Advance se parecen, pero no representan exactamente la misma máquina. El **núcleo** interpreta la plataforma; la **BIOS** contiene datos de inicio de una máquina y se distingue del archivo de juego. Vas a separar «elegí el núcleo correcto», «abrió» y «recuperó un guardado» como comprobaciones distintas.
+
 **Antes de empezar:** RetroArch abierto y una prueba autorizada por plataforma que vas a configurar.
 
 ![Juego → Familia → Núcleo](../assets/16-game-boy-gbc-gba.svg)
@@ -29,5 +33,9 @@
 3. Guarda dentro de cada juego de prueba y verifica al reabrir. Si solo falla GBA, revisa primero qué núcleo quedó seleccionado; no reinstales Gambatte ni RetroArch entero.
 
 **Observado:** GB, GBC y GBA funcionaron en las pruebas reportadas. **Tu comprobación:** arranque, entrada y guardado por separado; la prueba de GB no cubre GBA.
+
+### Práctica de lectura
+
+Si GB y GBC abren con Gambatte, pero una muestra GBA sigue en la lista sin abrir, ¿qué comprobarías primero? Identifica la plataforma y el núcleo seleccionado antes de atribuir el fallo a todos los archivos o reemplazar RetroArch.
 
 [← Capítulo 15](15-nes-y-super-nintendo.md) · [Capítulo 17 →](17-sega-mega-drive.md)
