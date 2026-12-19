@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Si Windows muestra una letra de unidad pero el contenido no abre, ya tienes dos datos distintos. El **síntoma** describe lo que observaste; una **causa posible** es una explicación que todavía debes poner a prueba. Una comprobación reversible te ayuda a separar ambas cosas sin borrar datos.
+
 **Antes de empezar:** Usa el síntoma exacto. Si la nueva ni siquiera monta, empieza por ese caso de la tabla. Consulta: [04](04-almacenamiento.md), [09](09-validacion-final.md).
 
 ![Síntoma → Comprobación → Una decisión](../assets/10-solucion-de-problemas.svg)
@@ -35,6 +39,6 @@
 
 ## Comprueba que lo entendiste
 
-Elige el síntoma exacto y empieza por una comprobación que no borre datos. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
+En papel: el lector pierde la conexión y la recupera al mover el cable. Elige una sola comprobación que no escriba en la tarjeta. Explica qué podrías aprender de su resultado y por qué aceptar un aviso de formato no ayudaría a comprobar la conexión.
 
 [← Anterior: 09](09-validacion-final.md) · [Siguiente: 11 →](11-preguntas-frecuentes.md)
