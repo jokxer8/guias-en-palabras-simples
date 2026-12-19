@@ -2,6 +2,10 @@
 
 [Anterior](06-escribe-tu-primer-guion-con-una-decision.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](08-reutiliza-una-comprobacion-con-funciones.md)
 
+## Antes de seguir
+
+Un **arreglo** guarda varios valores con sus límites; un **bucle** repite instrucciones para cada valor. `"${nombres[@]}"` entrega cada título completo, y `total=$((total + 1))` hace una suma al final de cada vuelta. Recorre a mano las dos primeras vueltas: anota qué texto recibiría `printf` y cuándo pasa el contador de 0 a 1.
+
 Tienes tres títulos. Uno contiene espacios, pero sigue siendo un solo título. Vamos a recorrerlos sin cortarlos en palabras.
 
 ## ¿Por qué?
@@ -18,7 +22,7 @@ Un **arreglo** conserva varios valores por separado. Un **bucle** repite el mism
      vuelta 1       vuelta 2       vuelta 3
 ```
 
-En una terminal Bash, pega el bloque. Usa solo textos ficticios; no abre ni modifica archivos.
+Escribe el ejemplo en una terminal Bash después de seguir a mano las primeras dos vueltas. Usa solo textos ficticios; no abre ni modifica archivos.
 
 ```bash
 nombres=('nota inicial.txt' 'plan.txt' 'cierre final.txt')
