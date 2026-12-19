@@ -18,7 +18,7 @@ Un sistema puede entregar pedidos en JSON y otro en XML. Antes de sumar, necesit
 
 ![JSON o XML → Extrae campos → Compara las filas](../assets/07-recorrido.svg)
 
-**Antes de ejecutar:** `DECLARE` guarda cada documento para ensayarlo. `OPENJSON` lee los elementos de la lista y su `WITH` dice qué campo y tipo usar para cada columna. En XML, `nodes()` encuentra los elementos `pedido` y `value()` extrae sus atributos con el tipo indicado. apunta los dos pares de valores que deberían coincidir en ambos resultados.
+**Antes de ejecutar:** `DECLARE` guarda cada documento para ensayarlo. `OPENJSON` lee los elementos de la lista y su `WITH` dice qué campo y tipo usar para cada columna. En XML, `nodes()` encuentra los elementos `pedido` y `value()` extrae sus atributos con el tipo indicado. Apunta los dos pares de valores que deberían coincidir en ambos resultados.
 
 Usa una base de práctica de SQL Server 2016 o posterior con nivel de compatibilidad 130 o superior para `OPENJSON`. Ejecuta todo como un lote. No modifiques la compatibilidad de una base compartida; verifica `SELECT compatibility_level FROM sys.databases WHERE name = DB_NAME();` si no conoces el nivel.
 
