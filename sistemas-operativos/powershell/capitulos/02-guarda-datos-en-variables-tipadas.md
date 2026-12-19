@@ -2,9 +2,9 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## Antes de empezar
+## De qué trata este capítulo
 
-En una sala, `007` es una etiqueta; `12` es una cantidad. Si tratas ambas como números, puedes perder los ceros del código. En PowerShell, una **variable** es un nombre que empieza por `$` y guarda un dato. Pondrás `[string]` para conservar texto, `[int]` para hacer cuentas con enteros y `[bool]` para guardar verdadero o falso. Verás en la consola cómo el tipo cambia el resultado, sin editar archivos.
+La sala 007 anuncia 12 plazas libres. Si añades tres sillas, cambian las plazas, no el código de la sala. Una variable es un nombre para utilizar un valor después: empieza por `$` en PowerShell. `=` asigna lo de la derecha, `[string]` guarda texto como `'007'`, `[int]` admite enteros y `[bool]` representa `$true` o `$false` sin comillas. `+` suma números.
 
 ## ¿Por qué?
 
@@ -19,6 +19,8 @@ Elegir texto, números enteros y valores de verdadero o falso según su función
 ![Código como texto, plazas como entero y estado como booleano](../assets/02-recorrido.svg)
 
 Abre una sesión de PowerShell moderno (`pwsh`). No se leen archivos ni se necesitan permisos especiales.
+
+**Antes de probarlo:** Lee la reasignación de plazas de derecha a izquierda: primero toma el valor anterior y suma 3; después guarda el nuevo resultado. Las comillas dobles de los mensajes permiten mostrar el valor de cada variable.
 
 ```powershell
 [string]$codigoSala = '007'
@@ -45,6 +47,8 @@ Con límites, conteos y estados que usarás en operaciones o condiciones. Guarda
 ### Practica y comprueba
 
 Un estante tiene código `004`, cuatro cupos libres y está habilitado. Declara tres variables, suma dos cupos y muestra su ficha. Comprueba que el código no se vuelva `4`.
+
+Antes de escribir las variables del estante, elige qué tipo necesita cada dato y justifica por qué no sirve usar enteros para todos. Predice el código y la cantidad después de la suma.
 
 [Pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 
