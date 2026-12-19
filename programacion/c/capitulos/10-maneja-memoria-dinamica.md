@@ -2,6 +2,10 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-agrupa-datos-y-separa-archivos.md) · [Siguiente →](11-lee-y-escribe-archivos-y-comprueba-errores.md)
 
+## Antes de seguir
+
+`malloc` pide al sistema memoria durante la ejecución. Primero decides cuántos enteros necesitas; después multiplicas por el tamaño de uno. `free` devuelve el espacio al terminar. Con tres datos, dibuja tres casillas y escribe quién conserva su dirección; si `malloc` devuelve `NULL`, no hay ninguna casilla que rellenar.
+
 ## ¿Por qué?
 
 Si la cantidad de registros se conoce al ejecutar el programa, un arreglo de tamaño fijo puede quedar corto o desperdiciar espacio.
