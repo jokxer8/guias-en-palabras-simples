@@ -34,6 +34,8 @@ Piensa en dos preguntas: «Linux ve esta pieza» y «puedo usar esta pieza». El
 
 ![Maqueta: lspci -nnk; PCI: ID y controlador; Mira Kernel driver in use; lsusb; USB: ID del dispositivo; Detectado no implica funcional.](../assets/05-2-identifica-un-dispositivo.svg)
 
+**Aplica la idea:** alguien anota «Ethernet aparece en mi VM, así que mi Wi-Fi físico funciona». Reescribe la nota separando qué vio, de qué equipo habla y qué queda sin probar.
+
 **Comprueba:** Anota el entorno, el dispositivo, si se detecta y si funciona. Ejemplo: «VM: Ethernet virtual detectada; Wi-Fi físico no probado». Si encontraste un ID, apunta solo ese dato y evita incluir direcciones de red o números de serie.
 
 [Ubuntu: comprobar el hardware inalámbrico](https://help.ubuntu.com/stable/ubuntu-help/net-wireless-troubleshooting-hardware-check.html.en) · [Manual de lspci](https://manpages.debian.org/trixie/pciutils/lspci.8.en.html) · [Manual de lsusb](https://manpages.debian.org/bookworm/usbutils/lsusb.8.en.html)
