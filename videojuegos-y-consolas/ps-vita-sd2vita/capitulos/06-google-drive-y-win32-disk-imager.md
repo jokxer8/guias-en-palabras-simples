@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Antes de reparar nada, separa tres momentos: **abrió la herramienta**, **reconoció la tarjeta** y **terminó la lectura**. Si falla el primero, todavía no sabes nada de los otros dos. Una **unidad virtual** puede aparecer en Windows con su propia letra aunque no sea la microSD del lector. Esta prueba compara el arranque de la aplicación con una sola diferencia y no escribe en la tarjeta.
+
 **Antes de empezar:** Solo si falla Win32 Disk Imager: basta comprobar si vuelve a abrir, sin escribir la tarjeta. Consulta: [05](05-prepara-microsd-en-windows.md).
 
 ![Falla al abrir → Salir de Drive → Reabrir y observar](../assets/06-google-drive-y-win32-disk-imager.svg)
@@ -34,7 +38,7 @@ En una lectura del proyecto, Win32 Disk Imager alcanzó aproximadamente el 93 % 
 
 ## Comprueba que lo entendiste
 
-Reabre el programa con Drive cerrado y comprueba si aparece la tarjeta. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
+En papel: la aplicación no abría; después de cerrar Drive, abre pero no muestra la tarjeta. Clasifica por separado qué quedó comprobado y qué falta. Abrir el programa confirma el arranque, no la detección de la tarjeta ni una copia.
 
 **Vuelve a la práctica:** si el programa ya abre y estás usando el método de Windows, vuelve a [preparar la nueva](05-prepara-microsd-en-windows.md#ruta-de-windows-con-win32-disk-imager). Si no abre, conserva la original y no repitas el formateo.
 
