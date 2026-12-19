@@ -2,6 +2,10 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-archivos-y-actualizaciones.md) · [Siguiente →](08-procesos-y-servicios.md)
 
+## Antes de seguir
+
+Un archivo puede abrirse sin dejarte guardar cambios. Un **permiso** es una regla de acceso: `r` permite leer, `w` escribir y `x` ejecutar un archivo. Volverás al archivo del capítulo 06, pero trabajarás con una copia: `ls -l` muestra sus permisos y `chmod u-w` retira solo el permiso de escritura del propietario. Antes de probar, predice qué letra desaparecerá y cuál debe seguir allí.
+
 **Antes de empezar:** Abre la terminal en Documentos. Trabaja con una copia nueva y como usuario normal. Consulta: [06](06-archivos-y-actualizaciones.md).
 
 **Meta:** Usar una copia de `prueba.txt` de la práctica anterior para leer y cambiar un permiso de forma reversible. **Tiempo estimado:** 12 minutos.
