@@ -18,8 +18,6 @@ Mostrar una fila por sala y distinguir registros de minutos medidos.
 
 ![Filtra revisiones → Agrupa por sala → Aplica el mínimo](../assets/04-recorrido.svg)
 
-WHERE elige las filas que entran; GROUP BY las reúne. COUNT(*) cuenta registros y COUNT(minutos) solo valores no nulos. HAVING decide qué grupos salen.
-
 **Entorno:** SQLite 3.55.0 (los ejemplos son de SQL general; no se afirma que otros motores tengan el mismo soporte). 
 
 **Antes de ejecutar:** Sigue el cálculo de Norte: `WHERE` admite dos fichas hechas, `GROUP BY` las junta, `COUNT(*)` cuenta las dos y `COUNT(minutos)` solo la que tiene un número. `SUM` suma los minutos conocidos y `AVG` calcula su promedio. `HAVING` aplica el mínimo al grupo ya formado. Predice si Norte debe aparecer aunque solo tenga una medición.
