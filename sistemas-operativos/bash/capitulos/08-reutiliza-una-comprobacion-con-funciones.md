@@ -2,6 +2,10 @@
 
 [Anterior](07-recorre-una-lista-sin-romper-nombres-con-espacios.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](09-valida-argumentos-y-evita-sobrescribir.md)
 
+## Antes de seguir
+
+Primero separa definir de llamar: `es_archivo_regular() { … }` da nombre a una regla; `es_archivo_regular "$ruta"` la usa con un dato. `local` limita ese nombre a la función y `[[ -f … ]]` comprueba si la ruta es de un archivo regular. El `if` exterior lee ese estado. Para una carpeta, predice si la ruta puede existir y aun así entrar en `else`.
+
 Un guion revisa varios archivos. Si copias la regla para cada uno, algún día cambiarás una copia y olvidarás las demás.
 
 ## ¿Por qué?
