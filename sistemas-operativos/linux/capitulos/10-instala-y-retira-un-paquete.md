@@ -46,6 +46,8 @@ practica=$(mktemp -d) && touch "$practica/nota.txt" && tree "$practica"
 
 ![Maqueta: comprueba qué quedó. tree funciona → Retiro revisado → Ejecutable ausente → Archivo propio intacto.](../assets/10-2-instala-y-retira-un-paquete.svg)
 
+**Aplica la idea:** si la simulación propone retirar otro paquete o `tree` ya estaba presente, indica qué comprobación puedes guardar sin modificar la VM y por qué la ruta de instalación y retiro no corresponde.
+
 **Comprueba:** anota origen, versión, resultado de la prueba y estado del paquete al terminar. Si no instalaste nada, marca «solo inspección» y explica por qué.
 
 [Canonical: gestión de paquetes en Ubuntu](https://documentation.ubuntu.com/server/how-to/software/package-management/)
