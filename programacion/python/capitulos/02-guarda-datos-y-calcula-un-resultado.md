@@ -8,60 +8,80 @@
 
 ## De una compra a una cuenta
 
-Si cada cuaderno cuesta 4 pesos y llevas 3, puedes hacer la cuenta de cabeza: deben salir 12 pesos. El programa hará lo mismo para cualquier cantidad que pongas. Antes de escribirlo, mira las tres piezas: `=` guarda un valor con un nombre (por ejemplo, `cantidad = 3`), `*` multiplica y `print()` enseña el total en la terminal.
+Vas a comprar tres cuadernos. Cada uno cuesta cuatro pesos. Antes de abrir el editor ya puedes calcular el total: 4 + 4 + 4 = 12. El programa hará esa misma cuenta. Si luego compras cinco, podrás cambiar la cantidad sin volver a escribir la fórmula.
 
-La diferencia clave de hoy: `3` se puede usar para calcular; `"3"` es un texto. Python puede aceptar ambos y dar resultados distintos. Por eso, además de mirar si hay un aviso, vas a comparar la salida con la cuenta que esperabas.
+### Las piezas que vas a usar
+
+- **Valores y variables.** `3` es un valor entero: un número sin parte decimal. `cantidad` es el nombre que le damos a ese valor en el programa. A un nombre así lo llamamos **variable**. `precio_por_cuaderno` es otra variable; los guiones bajos unen las palabras del nombre.
+- **Asignación (`=`).** Lee `cantidad = 3` como «asigna el valor 3 a `cantidad`». No es una pregunta ni una comparación: le indica a Python que use ese nombre para referirse al valor de la derecha.
+- **Operaciones.** Python usa `+` para sumar, `-` para restar, `*` para multiplicar y `/` para dividir. Para esta compra basta `*`: en vez de sumar 4 tres veces, multiplicamos 3 por 4. Escribe un asterisco, no la letra `x`.
+- **Salida (`print()`).** En el capítulo 01 mostraste un saludo con `print()`. Aquí lo reutilizas para mostrar el número que calculaste. Las comillas marcan texto literal: `"Total:"` se muestra tal cual; `total`, sin comillas, indica que quieres mostrar el valor de esa variable.
 
 ### ¿Por qué?
 
-Si cambian las cantidades, puedes volver a calcular el total sin reescribir la operación. Y si el resultado no coincide con lo que esperabas, puedes revisar los datos antes de cambiar el resto del programa.
+Porque una cuenta escrita como `3 * 4` da 12, pero no dice qué representa cada número. Al ponerle nombre a la cantidad y al precio, puedes entender la fórmula y cambiar un dato sin tocar la operación.
 
 ### ¿Para qué?
 
-Para usar **variables**, que aquí son nombres para referirte a valores, y distinguir dos tipos básicos: un **entero** es un número sin parte decimal, como `3`; una **cadena de texto** es una secuencia de caracteres, como `"3"`. Pueden verse iguales cuando aparecen solos en pantalla, pero Python no los trata igual.
+Para tomar dos datos, calcular un resultado y mostrarlo. Aquí los datos son cantidad y precio; en otra práctica podrían ser las filas de un salón y los asientos por fila.
 
 ![Cantidad 3 multiplicada por el precio 4 da un total de 12 pesos.](../assets/mapa-02.svg)
 
 ### ¿Cómo?
 
-Guarda estas instrucciones en un archivo nuevo llamado `cuadernos.py`:
+En tu editor, abre un archivo nuevo llamado `cuadernos.py`. Constrúyelo en tres pasos. Cada bloque continúa el anterior; no borres las líneas que ya escribiste.
+
+**1. Ponle nombre a cada dato.** Escribe estas dos líneas. Python registra los valores, pero todavía no muestra nada porque no le has pedido imprimir.
 
 ~~~python
 cantidad = 3
 precio_por_cuaderno = 4
+~~~
+
+**2. Escribe la cuenta.** Debajo, agrega la siguiente línea. Python primero busca los valores de los dos nombres a la derecha, multiplica `3 * 4` y luego asigna `12` al nombre `total`. Antes de seguir, intenta decir esa secuencia con tus palabras.
+
+~~~python
 total = cantidad * precio_por_cuaderno
+~~~
+
+**3. Muestra el resultado.** Agrega una última línea. Las comas separan lo que `print()` debe mostrar: la etiqueta, el valor de `total` y la palabra `pesos`. En esta llamada, Python deja un espacio entre cada parte.
+
+~~~python
 print("Total:", total, "pesos")
 ~~~
 
-1. Con `=` le das un nombre a un valor: `cantidad` se refiere al número 3.
-2. Con `*` multiplicas la cantidad de cuadernos por el precio de uno.
-3. Con `print` muestras el resultado entre dos textos. Las comas separan las tres partes; en pantalla quedan separadas por espacios.
-
-En Windows usa `py cuadernos.py` (o `python cuadernos.py` si esa fue tu opción comprobada). En Linux o macOS usa `python3 cuadernos.py`. Debe aparecer:
+Guarda el archivo. Ahora sí pasa del editor a la terminal, en la misma carpeta del capítulo 01. En Windows usa `py cuadernos.py` (o `python cuadernos.py` si fue el comando que comprobaste); en Linux o macOS, `python3 cuadernos.py`. Compara la salida con tu cuenta a mano:
 
 ~~~text
 Total: 12 pesos
 ~~~
 
-**Prueba un cambio y deshazlo:** escribe `cantidad = "3"`, guarda y vuelve a ejecutar. Verás `Total: 3333 pesos`. Python interpretó `"3" * 4` como «repite el texto cuatro veces». Quita las comillas, guarda y verifica que reaparece `12`. No todo error da un aviso: por eso conviene predecir el resultado.
+**Un programa puede correr y aun así dar un resultado incorrecto.** Antes de probarlo, piensa qué cambiaría si escribieras `cantidad = "3"`. Las comillas convierten ese dato en texto, aunque por fuera parezca un número. En Python, `"3" * 4` repite el texto cuatro veces: el resultado sería `Total: 3333 pesos`, no 12. Si quieres comprobarlo, prueba el cambio y luego quita las comillas. La cuenta a mano te ayudó a descubrir un error que Python no señaló.
 
 ### ¿Cuándo usarlo?
 
-Cuando una cuenta depende de datos que cambian, como cantidades o precios. Conserva como texto lo que no se usa para calcular, como una etiqueta; en esta primera práctica usa números enteros para la cuenta. No estamos construyendo todavía un sistema de cobros.
+Usa variables cuando una cantidad o un precio pueda cambiar. Usa enteros para contar cuadernos; usa texto para nombres o etiquetas que no participan en la cuenta. En este ejemplo ponemos nosotros los datos: en el capítulo siguiente aprenderás a pedirlos.
 
 ### Práctica
 
-Deja el precio en 4. Antes de ejecutar, anota qué saldría si compras **5 cuadernos** y qué saldría si compras **0**. Cambia solo la cantidad y verifica cada caso. Todavía no estamos validando datos negativos ni pidiendo que otra persona escriba los datos.
+Imagina que ahora vendes entradas: tienes **6 entradas** y cada una cuesta **5 pesos**. Sin mirar la solución, calcula el total a mano y escribe un programa nuevo en `entradas.py`. Elige tus propios nombres, escribe la operación y usa `print()` para que el mensaje diga cuánto cuestan las entradas. Luego prueba con **0 entradas**. Explica por qué no tuviste que cambiar la fórmula.
 
 <details><summary>Pista</summary>
 
-Solo cambia el número a la derecha de `cantidad =`. Deja que `total` se vuelva a calcular.
+Identifica los dos datos que ya sabes y ponle un nombre a cada uno. Para el tercer nombre, combina los dos primeros con el operador que expresa «tantas entradas a tantos pesos cada una». Si ves el nombre de la variable en pantalla en vez del número, mira si lo pusiste entre comillas.
 
 </details>
 
 <details><summary>Solución y comprobación</summary>
 
-Con `cantidad = 5` debe salir `Total: 20 pesos`; con `cantidad = 0`, `Total: 0 pesos`. Si el resultado es texto repetido, revisa que la cantidad y el precio no estén entre comillas. Si no cambió, comprueba que guardaste el archivo antes de ejecutarlo.
+~~~python
+entradas = 6
+precio_por_entrada = 5
+total = entradas * precio_por_entrada
+print("Total de las entradas:", total, "pesos")
+~~~
+
+Debe salir `Total de las entradas: 30 pesos`. Si cambias `entradas` a `0`, debe salir `Total de las entradas: 0 pesos`. La fórmula no cambió: siempre multiplica la cantidad por el precio de una entrada.
 
 </details>
 
