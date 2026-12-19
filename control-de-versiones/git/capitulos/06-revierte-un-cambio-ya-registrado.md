@@ -4,6 +4,8 @@
 
 Agregaste un cuaderno por error y ese cambio ya tiene su registro. Quieres quitarlo de la lista, pero dejar constancia de lo ocurrido.
 
+En el capítulo 05 quedó guardado el cuaderno. `git log` permite identificar ese registro y `HEAD` señala el registro actual. `git revert` prepara el cambio contrario; con `--no-edit`, Git guarda el mensaje que genera. La diferencia con borrar es que el primer registro seguirá siendo visible.
+
 ## ¿Por qué?
 
 En una historia compartida, reemplazar el pasado complica el trabajo de quien ya lo descargó.
@@ -39,6 +41,8 @@ git log -3 --oneline
 ## ¿Cuándo usarlo?
 
 Cuando necesitas corregir un registro concreto sin borrar la evidencia del cambio original.
+
+**Ponlo a prueba:** Antes de ejecutar la reversión, predice qué quedará en la lista y qué quedará en el historial. Si en otra práctica el último registro añadiera una regla y el penúltimo añadiera el cuaderno, explica cuál identificarías para deshacer solo lo del cuaderno.
 
 ## Comprueba el resultado
 
