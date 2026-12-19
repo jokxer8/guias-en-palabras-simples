@@ -4,6 +4,10 @@
 
 Una mesa debe entregar la misma credencial a cada participante. Antes de automatizar, comprueba cuántas veces se ejecuta el paso.
 
+## Antes de seguir
+
+En el capítulo anterior probaste una condición una vez. `MIENTRAS` vuelve a preguntarla antes de cada vuelta. Con una credencial pedida, `0 < 1` permite la primera entrega y `1 < 1` detiene el recorrido. Así puedes explicar por qué no sale una credencial extra.
+
 ## ¿Por qué?
 
 Una repetición reemplaza instrucciones copiadas; el contador dice cuántas vueltas ya terminaste.
