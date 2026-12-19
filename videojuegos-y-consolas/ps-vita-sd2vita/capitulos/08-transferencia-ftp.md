@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Lo que vas a entender
+
+Enviar y recibir son direcciones opuestas. En esta prueba, primero la consola es **origen** y la computadora recibe una copia; al copiar de vuelta, esos papeles cambian. **FTP** es una forma de trasladar archivos por la red: no prepara la tarjeta ni corrige un volumen que no se reconoce. Una muestra propia pequeña basta para comprobar la dirección de la copia.
+
 **Antes de empezar:** FTP requiere VitaShell ya funcional en red privada. Para copiar de vuelta identifica la nueva sin depender de la original. Consulta: [04](04-almacenamiento.md), [07](07-migra-tu-instalacion.md).
 
 ![VitaShell → Red local → Carpeta de respaldo](../assets/08-transferencia-ftp.svg)
@@ -37,6 +41,6 @@ FTP transfiere archivos. No escribe una imagen de disco, no crea una tabla MBR y
 
 ## Comprueba que lo entendiste
 
-Comprueba que se pueda descargar y verificar un archivo pequeño. Si también necesitas copiar de vuelta, valida primero qué unidad recibe el archivo de prueba. Si no puedes distinguirla, conserva el respaldo sin escribir.
+Antes de tocar el equipo, dibuja dos flechas: respaldo y copia de vuelta. Anota cuál es el origen y el destino de cada flecha. Si pudiste descargar la muestra, pero no sabes dónde llegaría una subida, explica por qué solo una dirección quedó comprobada.
 
 [← Anterior: 07](07-migra-tu-instalacion.md) · [Siguiente: 09 →](09-validacion-final.md)
