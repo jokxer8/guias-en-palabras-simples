@@ -10,8 +10,10 @@ Imagina 11 cuadernos y fundas para 4. Puedes resolverlo con una cuenta, pero otr
 
 ![11 cuadernos → Grupos de 4 → 2 paquetes; sobran 3](../assets/01-recorrido.svg)
 
+Lee `←` como «guarda el resultado de la derecha con el nombre de la izquierda». Antes de seguir las instrucciones, imagina dos paquetes de 4: cubren 8 cuadernos. Los otros 3 son el **resto**; no cuentan como un tercer paquete. Esa diferencia es la que el algoritmo debe comunicar.
+
 ## ¿Por qué?
-Quieres saber cuántos cuadernos puedes armar si cada paquete lleva 4. Antes de elegir un lenguaje, necesitas decir qué haces con los cuadernos que sobran.
+Quieres saber cuántos paquetes completos puedes armar si cada uno lleva 4 cuadernos. Antes de elegir un lenguaje, necesitas decir qué haces con los cuadernos que sobran.
 
 ## ¿Para qué?
 Separar lo que ya sabes (entrada), lo que haces (pasos) y lo que entregas (salida).
