@@ -10,6 +10,8 @@ Un aviso en la terminal basta para comprobar que tu programa arranca. Escribirá
 
 ![Escribe catalogo.cpp → G++ lo compila → Ejecuta ./catalogo](../assets/01-recorrido.svg)
 
+`#include <iostream>` habilita las herramientas de entrada y salida que usa el ejemplo. `std::cout << mensaje << '\n'` envía primero el mensaje y luego un salto de línea. Antes de compilar, predice qué se verá si cambias solo el texto y qué ocurrirá si guardas el `.cpp` pero abres todavía el ejecutable anterior.
+
 ## ¿Por qué?
 Que un archivo termine en `.cpp` no significa que ya puedas abrirlo como aplicación. G++ lo convierte en un programa ejecutable.
 
