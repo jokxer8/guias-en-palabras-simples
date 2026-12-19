@@ -2,6 +2,10 @@
 
 [← Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: qué cambió](02-compara-tus-cambios.md)
 
+## De qué trata este capítulo
+
+Si guardas una lista nueva encima de la anterior, lo que cambió se pierde. Git conserva puntos del historial para que puedas volver a verlos. En una carpeta de práctica usarás `git init` para iniciar ese historial, `git add` para elegir qué entra en el próximo registro y `git commit` para guardarlo. Todo queda en tu equipo; no necesitas GitHub para esta práctica.
+
 **Meta:** guardar el primer cambio de una lista de tareas y encontrarlo en el historial, sin subir nada a internet.
 
 ## Una carpeta con historial
