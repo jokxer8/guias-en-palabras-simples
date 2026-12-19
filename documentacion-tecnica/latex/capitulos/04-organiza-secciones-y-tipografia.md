@@ -2,6 +2,10 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Anterior](03-anade-encabezado-y-pie.md) · [Siguiente](05-presenta-datos-en-tablas.md)
 
+## De qué trata este capítulo
+
+La siembra y el riego son partes de un mismo tema; los agradecimientos no son otro resultado. `\section` crea un título principal, `\subsection` crea uno dentro de ese título y `\section*` crea un título sin número que no entra automáticamente en el índice. `\tableofcontents` coloca el índice. `\textbf` y `\emph` solo destacan palabras dentro de un párrafo.
+
 ## ¿Por qué?
 
 Si todos los títulos se parecen al resto del texto, cuesta encontrar un resultado en un informe de varias páginas.
@@ -14,7 +18,9 @@ Distinguir la jerarquía del documento (`\section`, `\subsection`) del énfasis 
 
 ![Ordena el contenido → Marca la jerarquía → Compila y compara](../assets/04-recorrido.svg)
 
-Usa una sección para cada bloque principal y una subsección para dividirlo. No escribas manualmente los números. `\section*` crea un encabezado sin número y no lo añade automáticamente al índice. Guarda el ejemplo como `huerta-04.tex` en UTF-8 y compílalo dos veces con `pdflatex -halt-on-error huerta-04.tex`: la segunda pasada incorpora el índice que la primera escribió.
+No escribas manualmente los números: la clase `article` organiza la numeración. Guarda el ejemplo como `huerta-04.tex` en UTF-8 y compílalo dos veces con `pdflatex -halt-on-error huerta-04.tex`: la segunda pasada incorpora el índice que la primera escribió.
+
+**Antes de probarlo:** Haz un esquema del índice en papel: debajo de «Huerta escolar» deben quedar «Siembra» y «Riego». La primera compilación guarda los datos del índice y la siguiente los usa.
 
 ```latex
 \documentclass{article}
@@ -40,6 +46,8 @@ Al ampliar un informe, manual o trabajo universitario; emplea `\emph` para expre
 ### Practica y comprueba
 
 Añade una sección principal `Resultados`, una subsección `Medición` debajo y una nota final sin numeración. Compila dos veces y compara cuerpo e índice.
+
+Decide qué partes nuevas deben figurar en el índice y justifica por qué la nota final no va ahí. Compara la numeración del PDF con tu esquema.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
