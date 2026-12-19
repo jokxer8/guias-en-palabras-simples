@@ -4,6 +4,10 @@
 
 ![Lee los datos → predice el resultado → recorre los pasos](../assets/11-recorrido.svg)
 
+## Antes de seguir
+
+Antes de abrir las soluciones, prepara tres columnas: **dato leído**, **estado que llevas** y **decisión**. Recupera el acumulador del capítulo 03 (un valor que vas actualizando), la posición de la búsqueda del 06 y el tramo ordenado del 07. En cada reto, explica qué columna te permitió detectar el primer error.
+
 ## ¿Por qué?
 Una tabla pequeña a mano ayuda a encontrar el primer paso donde te desvías.
 
