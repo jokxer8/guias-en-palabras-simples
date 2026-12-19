@@ -8,6 +8,8 @@ Si guardas una lista nueva encima de la anterior, lo que cambió se pierde. Git 
 
 **Meta:** guardar el primer cambio de una lista de tareas y encontrarlo en el historial, sin subir nada a internet.
 
+Antes de escribir la lista, separa las tres acciones: editar cambia el archivo, preparar elige una versión para guardarla y registrar la incorpora al historial. El comando `printf` produce texto y `>` lo escribe en el archivo nuevo. `git status --short` no guarda nada: ayuda a ver en cuál de esos estados estás.
+
 ## Una carpeta con historial
 
 **¿Por qué?** Si guardas «Lista final», «Lista final 2» y «Lista definitiva», pronto cuesta recordar qué cambió.
@@ -66,5 +68,7 @@ flowchart LR
 | Después del registro | El historial muestra «Crea la lista de tareas». La última consulta de estado no muestra cambios. |
 
 Si el registro no aparece, detente y lee el error de Git. Si estás siguiendo el ejemplo sin la terminal, anota «solo lectura». Nada se publicó en GitHub.
+
+**Ponlo a prueba:** En una lectura sin terminal, explica en qué momento otra persona que reciba solo el historial podría ver tu tarea. En el laboratorio, escribe una tarea distinta: antes de `git add`, predice qué mostrará el estado y por qué.
 
 **Fuente:** [Tutorial oficial de Git](https://git-scm.com/docs/gittutorial).
