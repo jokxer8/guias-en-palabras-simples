@@ -2,6 +2,10 @@
 
 [← Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de seguir
+
+En el capítulo 08 viste el estado actual de un servicio. Ahora leerás su **diario**, un conjunto de mensajes con hora. `systemctl is-active` responde cómo está la unidad ahora; `journalctl` muestra mensajes que dejó durante el arranque. Antes de consultar, piensa si una anotación de hace diez minutos permite saber cómo está el servicio ahora.
+
 **Antes de empezar:** [08: procesos y servicios](08-procesos-y-servicios.md).
 
 **Meta:** Relacionar una entrada del diario con su unidad y arranque. **Tiempo estimado:** 10 minutos.
