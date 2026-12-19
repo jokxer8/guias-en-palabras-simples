@@ -18,7 +18,7 @@ Cruza por el ID del cliente, reúne pedidos por cliente y calcula cantidad y tot
 
 ![Clientes y pedidos → Agrupa por ID → Lee cantidad y total](../assets/06-recorrido.svg)
 
-**Antes de ejecutar:** `LEFT JOIN` conserva a cada cliente. `GROUP BY` junta sus filas por identidad; `COUNT(p.id)` cuenta pedidos reales y `SUM(p.monto)` suma importes conocidos. `COALESCE` da un valor alterno cuando la suma es `NULL`. calcula el total de Marta y predice qué verá Ana en las columnas de cantidad y total.
+**Antes de ejecutar:** `LEFT JOIN` conserva a cada cliente. `GROUP BY` junta sus filas por identidad; `COUNT(p.id)` cuenta pedidos reales y `SUM(p.monto)` suma importes conocidos. `COALESCE` da un valor alterno cuando la suma es `NULL`. Calcula el total de Marta y predice qué verá Ana en las columnas de cantidad y total.
 
 En MySQL 8.4, usa la base desechable de tu sesión de práctica. No agrupes solo por nombre: dos clientes pueden llamarse igual.
 
