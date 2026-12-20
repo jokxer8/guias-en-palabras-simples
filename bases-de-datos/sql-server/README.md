@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 7 capítulos publicados.
+**Estado:** En desarrollo · 9 capítulos publicados.
 
 Conoce el motor y su dialecto T-SQL.
 
@@ -16,7 +16,7 @@ Una instancia de laboratorio accesible desde SSMS u otro cliente compatible. No 
 
 [Abre el primer capítulo](capitulos/01-distingue-instancia-y-base.md).
 
-**Último capítulo:** [07 · Convierte JSON y XML en filas](capitulos/07-convierte-json-y-xml-en-filas.md).
+**Último capítulo:** [09 · Compara lecturas y planes con un índice](capitulos/09-compara-lecturas-y-planes-con-un-indice.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Abre dos ventanas de consulta en la misma instancia de prueba. La versión del m
 
 ## Qué viene después
 
-**08 · procedimientos y parámetros de tabla** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+**10 · transacciones y bloqueos** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://learn.microsoft.com/en-us/sql/t-sql/functions/serverproperty-transact-sql)

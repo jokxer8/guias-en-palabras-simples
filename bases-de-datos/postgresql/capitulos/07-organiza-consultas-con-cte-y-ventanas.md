@@ -53,4 +53,4 @@ Muestra únicamente la venta de mayor monto por zona.
 
 [Referencia técnica](https://www.postgresql.org/docs/current/queries-with.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/), capítulos 12–14.
 
-[← Anterior](06-lee-y-resume-atributos-jsonb.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](06-lee-y-resume-atributos-jsonb.md) · [Siguiente →](08-calcula-el-estado-con-un-disparador.md)

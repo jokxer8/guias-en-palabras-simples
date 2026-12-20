@@ -49,4 +49,4 @@ Calcula el total del ejemplo JSON y compáralo con la suma esperada.
 
 [Referencia técnica](https://learn.microsoft.com/es-es/sql/t-sql/functions/openjson-transact-sql) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/), capítulos 26–32.
 
-[← Anterior](06-combina-filas-y-resume-por-area.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](06-combina-filas-y-resume-por-area.md) · [Siguiente →](08-recibe-un-lote-en-un-procedimiento.md)
