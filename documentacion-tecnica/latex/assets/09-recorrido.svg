@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Dibuja una gráfica con tus datos</title><desc id="descripcion">Prepara los pares. Dibuja en los ejes. Lee la tendencia.</desc>
+<rect width="900" height="156" rx="14" fill="#13293d"/>
+<rect x="22" y="45" width="260" height="66" rx="12" fill="#245346"/><text x="152" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="20">Prepara los pares</text>
+<rect x="320" y="45" width="260" height="66" rx="12" fill="#245346"/><text x="450" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="20">Dibuja en los ejes</text>
+<rect x="618" y="45" width="260" height="66" rx="12" fill="#245346"/><text x="748" y="84" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="20">Lee la tendencia</text>
+<path d="M288 78h22m-7-8 8 8-8 8m283-8h22m-7-8 8 8-8 8" fill="none" stroke="#a3e0be" stroke-width="3" stroke-linecap="round"/>
+</svg>

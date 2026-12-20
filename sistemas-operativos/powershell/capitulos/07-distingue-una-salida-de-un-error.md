@@ -69,4 +69,4 @@ Antes de repetir con diagnóstico, escribe qué texto será útil para entender 
 
 [Referencia técnica](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_try_catch_finally) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/), capítulos 22, 47, 56 y 66.
 
-[← Anterior](06-reutiliza-un-calculo-con-un-modulo.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](06-reutiliza-un-calculo-con-un-modulo.md) · [Siguiente →](08-lee-respuestas-json-de-prueba.md)

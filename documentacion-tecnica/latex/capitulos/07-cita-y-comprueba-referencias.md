@@ -51,4 +51,4 @@ Decide la clave de la segunda obra antes de escribirla y señala los dos lugares
 
 [Referencia técnica](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 7–8.
 
-[← Anterior](06-escribe-formulas-que-se-puedan-leer.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](06-escribe-formulas-que-se-puedan-leer.md) · [Siguiente →](08-reutiliza-formato-y-numera-fichas.md)

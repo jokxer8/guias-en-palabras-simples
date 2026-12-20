@@ -13,8 +13,8 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 | 05 | [Presenta datos en tablas](capitulos/05-presenta-datos-en-tablas.md) (5) | Publicado |
 | 06 | [Escribe fórmulas que se puedan leer](capitulos/06-escribe-formulas-que-se-puedan-leer.md) (['Expresión en texto', 'Agrupa con llaves', 'Comprueba el PDF']) | Publicado |
 | 07 | [Cita y comprueba tus referencias](capitulos/07-cita-y-comprueba-referencias.md) (['Llave en el texto', 'Entrada bibliográfica', 'Dos compilaciones']) | Publicado |
-| 08 | clases, contadores y macros (9–10,13) | Pendiente |
-| 09 | gráfica (11) | Pendiente |
+| 08 | [Reutiliza formato y numera fichas](capitulos/08-reutiliza-formato-y-numera-fichas.md) (9–10,13) | Publicado |
+| 09 | [Dibuja una gráfica con tus datos](capitulos/09-dibuja-una-grafica-con-tus-datos.md) (11) | Publicado |
 | 10 | presentaciones y póster (12,16) | Pendiente |
 | 11 | compilación y documentación de paquetes (14–15) | Pendiente |
 | 12 | notación musical como extensión opcional (17) | Pendiente |
@@ -29,3 +29,5 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 **Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.
 
 **Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.
+
+**Capítulos 08–09:** Revisión documental. Compilación pendiente: el entorno de revisión no tiene las clases y paquetes necesarios.
