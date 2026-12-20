@@ -13,8 +13,8 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 | 05 | [Combina y compara conjuntos](capitulos/05-combina-conjuntos.md) (15 y 24) | Publicado |
 | 06 | [Relaciona tablas sin perder filas](capitulos/06-relaciona-tablas-sin-perder-filas.md) (['Equipos y solicitudes', 'Cruza por el ID', 'Detecta equipos sin filas']) | Publicado |
 | 07 | [Pregunta si existe una fila relacionada](capitulos/07-pregunta-si-existe-una-fila.md) (['Recorre un equipo', 'Busca coincidencias', 'Conserva sí o no']) | Publicado |
-| 08 | crear y poblar tablas de laboratorio (20–21,25–26,49) | Pendiente |
-| 09 | editar y eliminar dentro de una transacción desechable (19,29–33,56) | Pendiente |
+| 08 | [Crea y puebla tablas de práctica](capitulos/08-crea-y-puebla-tablas-de-practica.md) (20–21,25–26,49) | Publicado |
+| 09 | [Edita y revierte en una transacción](capitulos/09-edita-y-revierte-en-una-transaccion.md) (19,29–33,56) | Publicado |
 | 10 | CTE, ventanas y duplicados (38,40,44–46) | Pendiente |
 | 11 | vistas, índices y lectura de planes (16,37,47–48) | Pendiente |
 | 12 | portabilidad, permisos mínimos y parámetros defensivos (14,22–23,27–28,34–35,51,53–55,58–62) | Pendiente |
@@ -29,3 +29,5 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 **Capítulos 04–05:** Ejecutados en SQLite 3.55.0; siete comprobaciones entre ambos. No se probaron otros motores.
 
 **Capítulos 06–07:** Seis comprobaciones ejecutadas en SQLite 3.55.0.
+
+**Capítulos 08–09:** Siete resultados comprobados en SQLite 3.55.0. No se probaron otros motores.
