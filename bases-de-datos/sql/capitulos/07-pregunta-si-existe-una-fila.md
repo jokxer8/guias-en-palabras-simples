@@ -52,4 +52,4 @@ Busca solo los equipos que no tienen ninguna solicitud.
 
 [Referencia técnica](https://www.sqlite.org/lang_expr.html#the_exists_operator) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 17 y 52.
 
-[← Anterior](06-relaciona-tablas-sin-perder-filas.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](06-relaciona-tablas-sin-perder-filas.md) · [Crea y puebla tablas de práctica →](08-crea-y-puebla-tablas-de-practica.md)

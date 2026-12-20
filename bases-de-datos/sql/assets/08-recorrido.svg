@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 200" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Crea y puebla tablas de práctica</title>
+  <desc id="desc">Define las columnas luego Añade filas luego Comprueba la ubicación.</desc>
+  <rect width="310" height="200" rx="12" fill="#172432"/>
+  <path d="M155 63v20m0 39v20" stroke="#a6e3ba" stroke-width="3"/>
+  <path d="m149 75 6 7 6-7m-12 60 6 7 6-7" fill="none" stroke="#a6e3ba" stroke-width="2"/>
+  <rect x="10" y="22" width="290" height="42" rx="8" fill="#183a31"/>
+  <text x="155" y="49" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff">Define las columnas</text>
+  <rect x="10" y="82" width="290" height="42" rx="8" fill="#183a31"/>
+  <text x="155" y="109" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff">Añade filas</text>
+  <rect x="10" y="142" width="290" height="42" rx="8" fill="#183a31"/>
+  <text x="155" y="169" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff">Comprueba la ubicación</text>
+</svg>

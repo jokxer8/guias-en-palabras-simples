@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 7 capítulos publicados.
+**Estado:** En desarrollo · 8 capítulos publicados.
 
 1. [Elige columnas de una tabla](./01-elige-columnas-de-una-tabla.md)
 2. [Nombra columnas y entiende los tipos y NULL](./02-nombra-columnas-tipos-y-null.md)
@@ -11,5 +11,6 @@
 5. [Combina y compara conjuntos](./05-combina-conjuntos.md)
 6. [Relaciona tablas sin perder filas](./06-relaciona-tablas-sin-perder-filas.md)
 7. [Pregunta si existe una fila relacionada](./07-pregunta-si-existe-una-fila.md)
+8. [Crea y puebla tablas de práctica](./08-crea-y-puebla-tablas-de-practica.md)
 
-**Siguiente:** 08 · crear y poblar tablas de laboratorio (pendiente).
+**Siguiente:** 09 · Edita y revierte en una transacción (pendiente).

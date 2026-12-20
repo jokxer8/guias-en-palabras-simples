@@ -13,7 +13,7 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 | 05 | [Combina y compara conjuntos](capitulos/05-combina-conjuntos.md) (15 y 24) | Publicado |
 | 06 | [Relaciona tablas sin perder filas](capitulos/06-relaciona-tablas-sin-perder-filas.md) (['Equipos y solicitudes', 'Cruza por el ID', 'Detecta equipos sin filas']) | Publicado |
 | 07 | [Pregunta si existe una fila relacionada](capitulos/07-pregunta-si-existe-una-fila.md) (['Recorre un equipo', 'Busca coincidencias', 'Conserva sí o no']) | Publicado |
-| 08 | crear y poblar tablas de laboratorio (20–21,25–26,49) | Pendiente |
+| 08 | [Crea y puebla tablas de práctica](capitulos/08-crea-y-puebla-tablas-de-practica.md) (20–21,25–26,49) | Publicado |
 | 09 | editar y eliminar dentro de una transacción desechable (19,29–33,56) | Pendiente |
 | 10 | CTE, ventanas y duplicados (38,40,44–46) | Pendiente |
 | 11 | vistas, índices y lectura de planes (16,37,47–48) | Pendiente |
