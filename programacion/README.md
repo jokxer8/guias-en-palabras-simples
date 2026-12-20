@@ -20,7 +20,6 @@ Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C
 | [C](c/README.md) | leer cantidades y preparar un inventario. |
 | [C++](cpp/README.md) | buscar y modificar entradas por identificador. |
 | [C#](csharp/README.md) | guardar tareas y probar sus reglas. |
-
 | [Python](python/README.md) | hacer cálculos en un archivo y luego revisar datos. |
 
 ## ¿Cuál se ajusta a lo que quieres hacer?
@@ -29,7 +28,6 @@ Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C
 - **[C desde cero](c/README.md).** Si quieres entender cómo un archivo escrito por ti se convierte en un programa, empieza por compilarlo y hacer un cálculo sencillo. [Empezar](c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) · [Plan Maestro](c/PLAN-MAESTRO.md).
 - **[C++ desde cero](cpp/README.md).** Si te interesa crear programas que organicen datos, como un catálogo de lecturas, comienza con textos y números. No necesitas haber estudiado C. [Empezar](cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) · [Plan Maestro](cpp/PLAN-MAESTRO.md).
 - **[C# desde cero](csharp/README.md).** Si quieres crear aplicaciones de consola con .NET, el primer paso es abrir un proyecto pequeño y comprobar su salida. [Empezar](csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) · [Plan Maestro](csharp/PLAN-MAESTRO.md).
-
 - **[Python desde cero](python/README.md).** Si nunca programaste, empieza por distinguir el editor de la terminal y hacer aparecer tu primer mensaje. [Empezar](python/capitulos/01-ejecuta-tu-primer-programa.md) · [Plan Maestro](python/PLAN-MAESTRO.md).
 
 ## Pruébalo antes de elegir un lenguaje
