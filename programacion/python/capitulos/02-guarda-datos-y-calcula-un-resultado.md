@@ -89,4 +89,4 @@ Debe salir `Total de las entradas: 30 pesos`. Si cambias `entradas` a `0`, debe 
 
 Fuentes: [Tutorial oficial de Python: números y texto](https://docs.python.org/3.14/tutorial/introduction.html) y [referencia de `print()`](https://docs.python.org/3/library/functions.html#print). Se consultó el índice de *Python Notes for Professionals* (GoalKicker) como referencia editorial. Los ejemplos y diagramas son originales.
 
-[← 01 · Ejecuta tu primer programa en Python](01-ejecuta-tu-primer-programa.md) · **Siguiente (pendiente):** Pide un dato y conviértelo.
+[← 01 · Ejecuta tu primer programa en Python](01-ejecuta-tu-primer-programa.md) · [Siguiente: 03 · Pide un dato y conviértelo](03-pide-un-dato-y-conviertelo.md).

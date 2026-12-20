@@ -2,14 +2,14 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**2 publicados · 16 pendientes.** No necesitas conocimientos previos.
+**4 publicados · 14 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado |
 |---:|---|---|---|
 | 01 | [Ejecuta tu primer programa en Python](capitulos/01-ejecuta-tu-primer-programa.md) | Cambiar un mensaje, volver a ejecutar el archivo y ver el cambio. | Publicado |
 | 02 | [Guarda datos y calcula un resultado](capitulos/02-guarda-datos-y-calcula-un-resultado.md) | Predecir un total y distinguir el número `3` del texto `"3"`. | Publicado |
-| 03 | Pide un dato y conviértelo | Leer una cantidad escrita por otra persona y usarla como número con una entrada válida. | Pendiente |
-| 04 | Toma decisiones con `if` | Distinguir cantidades válidas de una cantidad negativa y reconocer cómo funciona la sangría. | Pendiente |
+| 03 | [Pide un dato y conviértelo](capitulos/03-pide-un-dato-y-conviertelo.md) | Leer una cantidad escrita por otra persona y usarla como número con una entrada válida. | Publicado |
+| 04 | [Toma decisiones con `if`](capitulos/04-toma-decisiones-con-if.md) | Distinguir cantidades válidas de una cantidad negativa y reconocer cómo funciona la sangría. | Publicado |
 | 05 | Repite instrucciones | Recorrer una lista pequeña y comprobar el resultado para una lista vacía. | Pendiente |
 | 06 | Divide el trabajo en funciones | Llamar la misma función con dos datos distintos y comprobar lo que devuelve. | Pendiente |
 | 07 | Organiza datos con listas y diccionarios | Representar productos y consultar sus cantidades sin confundir su nombre con su número. | Pendiente |
