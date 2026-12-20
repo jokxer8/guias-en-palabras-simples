@@ -15,7 +15,9 @@ Vas a comprar tres cuadernos. Cada uno cuesta cuatro pesos. Antes de abrir el ed
 - **Valores y variables.** `3` es un valor entero: un número sin parte decimal. `cantidad` es el nombre que le damos a ese valor en el programa. A un nombre así lo llamamos **variable**. `precio_por_cuaderno` es otra variable; los guiones bajos unen las palabras del nombre.
 - **Asignación (`=`).** Lee `cantidad = 3` como «asigna el valor 3 a `cantidad`». No es una pregunta ni una comparación: le indica a Python que use ese nombre para referirse al valor de la derecha.
 - **Operaciones.** Python usa `+` para sumar, `-` para restar, `*` para multiplicar y `/` para dividir. Para esta compra basta `*`: en vez de sumar 4 tres veces, multiplicamos 3 por 4. Escribe un asterisco, no la letra `x`.
-- **Salida (`print()`).** En el capítulo 01 mostraste un saludo con `print()`. Aquí lo reutilizas para mostrar el número que calculaste. Las comillas marcan texto literal: `"Total:"` se muestra tal cual; `total`, sin comillas, indica que quieres mostrar el valor de esa variable.
+- **Salida (`print()`).** En el capítulo 01 mostraste un saludo con `print()`. Recuerda: los paréntesis rodean lo que le das a la función y las comillas indican qué es texto. Así, en `"Total:"` los dos puntos son parte del mensaje; no son una orden. `total`, sin comillas, indica que quieres mostrar el valor de esa variable.
+- **Coma (`,`).** Dentro de `print()`, una coma **fuera de las comillas** separa una cosa de la siguiente. A cada cosa que le das a la función se le llama *argumento*. En `print("Cuadernos:", 3)`, el primer argumento es el texto `"Cuadernos:"` y el segundo es el número `3`. Sale `Cuadernos: 3`: Python pone un espacio por defecto entre los argumentos, no imprime la coma que los separa. Una coma **dentro de las comillas**, como la de `print("Hola, Ana")`, es parte del mensaje y sí aparece.
+- **El nombre del archivo.** El final `.py` identifica el archivo de Python. Como en el capítulo 01, el código va en el editor; el nombre del archivo va después de `py`, `python` o `python3` en la terminal para indicar qué archivo ejecutar.
 
 ### ¿Por qué?
 
@@ -44,7 +46,7 @@ precio_por_cuaderno = 4
 total = cantidad * precio_por_cuaderno
 ~~~
 
-**3. Muestra el resultado.** Agrega una última línea. Las comas separan lo que `print()` debe mostrar: la etiqueta, el valor de `total` y la palabra `pesos`. En esta llamada, Python deja un espacio entre cada parte.
+**3. Muestra el resultado.** Agrega una última línea. Antes de escribirla, señala los tres argumentos: la etiqueta, el número guardado en `total` y la palabra `pesos`. Hay dos comas que los separan. Predice cuáles signos sí se verán en pantalla.
 
 ~~~python
 print("Total:", total, "pesos")
@@ -85,6 +87,6 @@ Debe salir `Total de las entradas: 30 pesos`. Si cambias `entradas` a `0`, debe 
 
 </details>
 
-Fuente: [Tutorial oficial de Python: números y texto](https://docs.python.org/3.14/tutorial/introduction.html). Se consultó el índice de *Python Notes for Professionals* (GoalKicker) como referencia editorial. Los ejemplos y diagramas son originales.
+Fuentes: [Tutorial oficial de Python: números y texto](https://docs.python.org/3.14/tutorial/introduction.html) y [referencia de `print()`](https://docs.python.org/3/library/functions.html#print). Se consultó el índice de *Python Notes for Professionals* (GoalKicker) como referencia editorial. Los ejemplos y diagramas son originales.
 
 [← 01 · Ejecuta tu primer programa en Python](01-ejecuta-tu-primer-programa.md) · **Siguiente (pendiente):** Pide un dato y conviértelo.
