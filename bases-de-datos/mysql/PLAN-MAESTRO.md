@@ -14,7 +14,7 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 | 06 | [Resume pedidos sin ocultar clientes](capitulos/06-resume-pedidos-y-clientes.md) (['Clientes y pedidos', 'Agrupa por ID', 'Lee cantidad y total']) | Publicado |
 | 07 | [Limpia texto y convierte una hora](capitulos/07-limpia-texto-y-convierte-una-hora.md) (['Entrada en UTC', 'Cambia de zona', 'Lee fecha local']) | Publicado |
 | 08 | [Consulta un catálogo con vistas e índices](capitulos/08-consulta-un-catalogo-con-vistas-e-indices.md) (24,31–32) | Publicado |
-| 09 | rutinas, JSON y sentencias parametrizadas (30,33–35,37,39) | Pendiente |
+| 09 | [Reutiliza consultas y lee JSON](capitulos/09-reutiliza-consultas-y-lee-json.md) (30,33–35,37,39) | Publicado |
 | 10 | administración local y diagnóstico (28–29,36,38,41,43–44,46,55–56,68–69) | Pendiente |
 | 11 | copia, restauración e importación (47–52,58; alta disponibilidad solo panorama) | Pendiente |
 | 12 | privilegios mínimos, usuarios y TLS en laboratorio (62–67; recuperación administrativa solo conceptual, sin bypass) | Pendiente |
@@ -29,3 +29,5 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 **Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.
 
 **Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.
+
+**Capítulos 08–09:** Revisión documental con el manual de MySQL 8.4. Ejecución pendiente.
