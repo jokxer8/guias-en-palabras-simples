@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 7 capítulos publicados.
+**Estado:** En desarrollo · 9 capítulos publicados.
 
 1. [Distingue la instancia y la base de datos](./01-distingue-instancia-y-base.md)
 2. [Trabaja con tipos, conversiones y texto Unicode](./02-tipos-conversiones-y-texto-unicode.md)
@@ -11,5 +11,7 @@
 5. [Separa el esquema, las claves y la numeración](./05-esquemas-claves-y-numeracion.md)
 6. [Combina filas y resume por área](./06-combina-filas-y-resume-por-area.md)
 7. [Convierte JSON y XML en filas](./07-convierte-json-y-xml-en-filas.md)
+8. [Recibe un lote en un procedimiento](./08-recibe-un-lote-en-un-procedimiento.md)
+9. [Compara lecturas y planes con un índice](./09-compara-lecturas-y-planes-con-un-indice.md)
 
-**Siguiente:** 08 · procedimientos y parámetros de tabla (pendiente).
+**Siguiente:** 10 · transacciones y bloqueos (pendiente).

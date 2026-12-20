@@ -13,8 +13,8 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 | 05 | [Separa el esquema, las claves y la numeración](capitulos/05-esquemas-claves-y-numeracion.md) (15–16, 35, 53–58, 70, 78, 88 y 111) | Publicado |
 | 06 | [Combina filas y resume por área](capitulos/06-combina-filas-y-resume-por-area.md) (['Áreas y tickets', 'Conserva todas las áreas', 'Cuenta tickets reales']) | Publicado |
 | 07 | [Convierte JSON y XML en filas](capitulos/07-convierte-json-y-xml-en-filas.md) (['JSON o XML', 'Extrae campos', 'Compara las filas']) | Publicado |
-| 08 | procedimientos y parámetros de tabla (4,17–18,50,61–62,66,93) | Pendiente |
-| 09 | índices, planes e historia de rendimiento (25 como recuadro de función de texto en 06,49,59–60,81,84–86,98) | Pendiente |
+| 08 | [Recibe un lote en un procedimiento](capitulos/08-recibe-un-lote-en-un-procedimiento.md) (4,17–18,50,61–62,66,93) | Publicado |
+| 09 | [Compara lecturas y planes con un índice](capitulos/09-compara-lecturas-y-planes-con-un-indice.md) (25 como recuadro de función de texto en 06,49,59–60,81,84–86,98) | Publicado |
 | 10 | transacciones y bloqueos (63,72,90,105) | Pendiente |
 | 11 | copias, importación y restauración (11,51,64–65,71,75,77,89,95,99,107) | Pendiente |
 | 12 | roles, privacidad y operación (67–69,74,76,91–92,94,96,100–104,106,108,110 como panorama según edición) | Pendiente |
@@ -29,3 +29,5 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 **Capítulos 04–05:** Revisión documental. Ejecución en el entorno de la guía pendiente.
 
 **Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.
+
+**Capítulos 08–09:** Revisión documental; ejecución en su entorno pendiente.
