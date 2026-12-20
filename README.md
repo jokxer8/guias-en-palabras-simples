@@ -33,7 +33,6 @@ Aprende a resolver problemas y a escribir tus primeros programas. Programación 
 - **[C desde cero](programacion/c/README.md):** Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 - **[C++ desde cero](programacion/cpp/README.md):** Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje.
 - **[C# desde cero](programacion/csharp/README.md):** Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
-
 - **[Python desde cero](programacion/python/README.md):** Usa Python 3 desde tu primer mensaje hasta un verificador de archivos. En desarrollo, 2 capítulos.
 
 ### [Control de versiones](control-de-versiones/README.md)
@@ -45,7 +44,6 @@ Aprende a resolver problemas y a escribir tus primeros programas. Programación 
 
 - **[Linux](sistemas-operativos/linux/README.md)** · Completa, 21 capítulos. Aprende a usar el sistema, revisar servicios y recuperar una copia.
 - **[Bash](sistemas-operativos/bash/README.md)** · Completa, 13 capítulos. Da instrucciones a la terminal y automatiza tareas.
-
 - **[PowerShell](sistemas-operativos/powershell/README.md)** · En desarrollo, 7 capítulos. Automatiza tareas trabajando con objetos.
 
 ### [Bases de datos](bases-de-datos/README.md)
