@@ -13,7 +13,7 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 | 05 | [Da de alta, corrige y retira filas con control](capitulos/05-cambia-filas-y-verifica.md) (8, 10–12 y 45) | Publicado |
 | 06 | [Resume pedidos sin ocultar clientes](capitulos/06-resume-pedidos-y-clientes.md) (['Clientes y pedidos', 'Agrupa por ID', 'Lee cantidad y total']) | Publicado |
 | 07 | [Limpia texto y convierte una hora](capitulos/07-limpia-texto-y-convierte-una-hora.md) (['Entrada en UTC', 'Cambia de zona', 'Lee fecha local']) | Publicado |
-| 08 | vistas, claves, índices y búsqueda (24,31–32) | Pendiente |
+| 08 | [Consulta un catálogo con vistas e índices](capitulos/08-consulta-un-catalogo-con-vistas-e-indices.md) (24,31–32) | Publicado |
 | 09 | rutinas, JSON y sentencias parametrizadas (30,33–35,37,39) | Pendiente |
 | 10 | administración local y diagnóstico (28–29,36,38,41,43–44,46,55–56,68–69) | Pendiente |
 | 11 | copia, restauración e importación (47–52,58; alta disponibilidad solo panorama) | Pendiente |

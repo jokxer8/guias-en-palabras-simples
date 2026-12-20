@@ -45,4 +45,4 @@ Obtén el día local de `2026-12-19 05:00:00` UTC. Prueba también `TRIM(NULL)`.
 
 [Referencia técnica](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/), capítulos 19–23 y 57.
 
-[← Anterior](06-resume-pedidos-y-clientes.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](06-resume-pedidos-y-clientes.md) · [Consulta un catálogo con vistas e índices →](08-consulta-un-catalogo-con-vistas-e-indices.md)
