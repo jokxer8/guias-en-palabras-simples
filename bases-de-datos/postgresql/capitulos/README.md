@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 10 capítulos publicados.
+**Estado:** En desarrollo · 11 capítulos publicados.
 
 1. [Ubícate en una sesión de psql](./01-ubicate-en-una-sesion-de-psql.md)
 2. [Elige tipos exactos y booleanos](./02-elige-tipos-exactos-y-booleanos.md)
@@ -16,4 +16,6 @@
 
 10. [Limita un rol a los datos que necesita](./10-limita-un-rol-a-los-datos-que-necesita.md)
 
-**Siguiente:** 11 · Restaura una copia en una base aislada (pendiente).
+11. [Restaura una copia en una base aislada](./11-restaura-una-copia-en-una-base-aislada.md)
+
+**Siguiente:** 12 · Consulta el Plan Maestro (pendiente).

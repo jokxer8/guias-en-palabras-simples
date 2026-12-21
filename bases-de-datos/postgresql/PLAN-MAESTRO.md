@@ -16,7 +16,7 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 | 08 | [Calcula el estado con un disparador](capitulos/08-calcula-el-estado-con-un-disparador.md) (15–16,18–19,22) | Publicado |
 | 09 | [Exporta un CSV y separa la entrada de la consulta](capitulos/09-exporta-un-csv-y-separa-la-entrada-de-la-consulta.md) (17,25–26) | Publicado |
 | 10 | [Limita un rol a los datos que necesita](capitulos/10-limita-un-rol-a-los-datos-que-necesita.md) (20–21) | Publicado |
-| 11 | respaldos y restauración aislada (23–24) | Pendiente |
+| 11 | [Restaura una copia en una base aislada](capitulos/11-restaura-una-copia-en-una-base-aislada.md) (23–24) | Publicado |
 | 12 | disponibilidad y acceso federado como panorama (27–29) | Pendiente |
 | 13 | Práctica fácil: estación simple | Pendiente |
 | 14 | Práctica intermedia: demanda por horario y mantenimiento | Pendiente |
@@ -30,4 +30,4 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 
 **Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.
 
-**Capítulos 08–10:** Revisión documental; ejecución en su entorno pendiente.
+**Capítulos 08–11:** Revisión documental; ejecución en su entorno pendiente.
