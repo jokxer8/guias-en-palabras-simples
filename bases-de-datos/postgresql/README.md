@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 9 capítulos publicados.
+**Estado:** En desarrollo · 10 capítulos publicados.
 
 Usa PostgreSQL desde psql.
 
@@ -16,7 +16,7 @@ El cliente psql y una base de práctica a la que ya tengas acceso. El primer cap
 
 [Abre el primer capítulo](capitulos/01-ubicate-en-una-sesion-de-psql.md).
 
-**Último capítulo:** [09 · Exporta un CSV y separa la entrada de la consulta](capitulos/09-exporta-un-csv-y-separa-la-entrada-de-la-consulta.md).
+**Último capítulo:** [10 · Limita un rol a los datos que necesita](capitulos/10-limita-un-rol-a-los-datos-que-necesita.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Puedes tener una tabla `estaciones` en dos bases. Antes de contar bicicletas, co
 
 ## Qué viene después
 
-**10 · roles y privacidad** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+**11 · Restaura una copia en una base aislada** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://www.postgresql.org/docs/18/app-psql.html)
