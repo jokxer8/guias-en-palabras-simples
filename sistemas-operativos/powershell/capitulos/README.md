@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 10 capítulos publicados.
+**Estado:** En desarrollo · 11 capítulos publicados.
 
 1. [Reconoce la consola y sus objetos](./01-reconoce-la-consola-y-sus-objetos.md)
 2. [Guarda datos en variables tipadas](./02-guarda-datos-en-variables-tipadas.md)
@@ -16,4 +16,6 @@
 
 10. [Previsualiza cambios y cuida credenciales](./10-previsualiza-cambios-y-cuida-credenciales.md)
 
-**Siguiente:** 11 · Comprueba versión y comandos disponibles (pendiente).
+11. [Comprueba versión y comandos disponibles](./11-comprueba-version-y-comandos-disponibles.md)
+
+**Siguiente:** [Consulta el Plan Maestro](../PLAN-MAESTRO.md).
