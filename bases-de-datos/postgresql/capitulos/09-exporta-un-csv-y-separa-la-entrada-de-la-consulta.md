@@ -56,4 +56,4 @@ Sin copiar el archivo anterior, predice qué filas sobrevivirían con mínimo 3.
 
 [psql y \copy](https://www.postgresql.org/docs/current/app-psql.html) · [PREPARE](https://www.postgresql.org/docs/current/sql-prepare.html) · [Parámetros en libpq](https://www.postgresql.org/docs/current/libpq-exec.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/), 17 (exportación), 25 (acceso desde código) y 26 (puente a un cliente Java, sin instalar ni conectar uno).
 
-[← Anterior](08-calcula-el-estado-con-un-disparador.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](08-calcula-el-estado-con-un-disparador.md) · [Siguiente →](10-limita-un-rol-a-los-datos-que-necesita.md)
