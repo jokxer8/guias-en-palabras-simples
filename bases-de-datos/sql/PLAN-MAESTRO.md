@@ -15,8 +15,8 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 | 07 | [Pregunta si existe una fila relacionada](capitulos/07-pregunta-si-existe-una-fila.md) (['Recorre un equipo', 'Busca coincidencias', 'Conserva sí o no']) | Publicado |
 | 08 | [Crea y puebla tablas de práctica](capitulos/08-crea-y-puebla-tablas-de-practica.md) (20–21,25–26,49) | Publicado |
 | 09 | [Edita y revierte en una transacción](capitulos/09-edita-y-revierte-en-una-transaccion.md) (19,29–33,56) | Publicado |
-| 10 | CTE, ventanas y duplicados (38,40,44–46) | Pendiente |
-| 11 | vistas, índices y lectura de planes (16,37,47–48) | Pendiente |
+| 10 | [Ordena y detecta duplicados](capitulos/10-ordena-y-detecta-duplicados.md) (https://www.sqlite.org/windowfunctions.html) | Publicado |
+| 11 | [Consulta vistas e inspecciona planes](capitulos/11-consulta-vistas-e-inspecciona-planes.md) (https://www.sqlite.org/eqp.html) | Publicado |
 | 12 | portabilidad, permisos mínimos y parámetros defensivos (14,22–23,27–28,34–35,51,53–55,58–62) | Pendiente |
 | 13 | Práctica fácil: consulta/listado fácil | Pendiente |
 | 14 | Práctica intermedia: informes multi-tabla | Pendiente |
@@ -31,3 +31,5 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 **Capítulos 06–07:** Seis comprobaciones ejecutadas en SQLite 3.55.0.
 
 **Capítulos 08–09:** Siete resultados comprobados en SQLite 3.55.0. No se probaron otros motores.
+
+**Capítulos 10–11:** Ejemplo y práctica ejecutados con SQLite 3.55.0 en memoria. No se probaron otros motores.
