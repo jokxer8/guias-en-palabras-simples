@@ -4,7 +4,7 @@
 
 [← Catálogo](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
-**4 guías en desarrollo · 36 capítulos publicados.**
+**4 guías en desarrollo · 44 capítulos publicados.**
 
 ## SQL no es lo mismo que un motor
 
