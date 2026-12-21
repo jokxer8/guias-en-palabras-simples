@@ -63,4 +63,4 @@ Para una rifa, necesitas comprar **al menos una boleta**. Cada boleta vale 8 pes
 
 Fuentes: [Condiciones en el tutorial oficial de Python](https://docs.python.org/3/tutorial/controlflow.html#if-statements) y [sangría en la referencia del lenguaje](https://docs.python.org/3/reference/lexical_analysis.html#indentation). Referencia de recorrido: *Python Notes for Professionals*, secciones 1.3 y 1.7, y capítulo 3.
 
-[← Capítulo 03](03-pide-un-dato-y-conviertelo.md) · **Siguiente (pendiente):** 05 · Repite instrucciones.
+[← Capítulo 03](03-pide-un-dato-y-conviertelo.md) · [Capítulo 05 →](05-repite-instrucciones-con-for.md)
