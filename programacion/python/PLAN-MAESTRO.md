@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**4 publicados · 14 pendientes.** No necesitas conocimientos previos.
+**6 publicados · 12 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado |
 |---:|---|---|---|
@@ -10,8 +10,8 @@
 | 02 | [Guarda datos y calcula un resultado](capitulos/02-guarda-datos-y-calcula-un-resultado.md) | Predecir un total y distinguir el número `3` del texto `"3"`. | Publicado |
 | 03 | [Pide un dato y conviértelo](capitulos/03-pide-un-dato-y-conviertelo.md) | Leer una cantidad escrita por otra persona y usarla como número con una entrada válida. | Publicado |
 | 04 | [Toma decisiones con `if`](capitulos/04-toma-decisiones-con-if.md) | Distinguir cantidades válidas de una cantidad negativa y reconocer cómo funciona la sangría. | Publicado |
-| 05 | Repite instrucciones | Recorrer una lista pequeña y comprobar el resultado para una lista vacía. | Pendiente |
-| 06 | Divide el trabajo en funciones | Llamar la misma función con dos datos distintos y comprobar lo que devuelve. | Pendiente |
+| 05 | [Repite instrucciones con for](capitulos/05-repite-instrucciones-con-for.md) | Recorrer una lista pequeña y comprobar el resultado para una lista vacía. | Publicado |
+| 06 | [Divide el trabajo en funciones](capitulos/06-divide-el-trabajo-en-funciones.md) | Llamar la misma función con dos datos distintos y comprobar lo que devuelve. | Publicado |
 | 07 | Organiza datos con listas y diccionarios | Representar productos y consultar sus cantidades sin confundir su nombre con su número. | Pendiente |
 | 08 | Lee y escribe archivos de texto | Abrir un archivo UTF-8 en una carpeta de práctica, escribir y recuperar el contenido. | Pendiente |
 | 09 | Entiende los errores y valida entradas | Distinguir un valor inválido de un archivo ausente y mostrar un mensaje útil en vez de ocultar el error. | Pendiente |
