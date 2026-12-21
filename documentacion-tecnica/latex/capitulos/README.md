@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 9 capítulos publicados.
+**Estado:** En desarrollo · 11 capítulos publicados.
 
 1. [Compila tu primer PDF](./01-compila-tu-primer-pdf.md)
 2. [Prepara la portada de tu primer informe](./02-prepara-la-portada-de-tu-primer-informe.md)
@@ -14,4 +14,8 @@
 8. [Reutiliza formato y numera fichas](./08-reutiliza-formato-y-numera-fichas.md)
 9. [Dibuja una gráfica con tus datos](./09-dibuja-una-grafica-con-tus-datos.md)
 
-**Siguiente:** 10 · presentaciones y póster (pendiente).
+10. [Crea una diapositiva y planea un póster](./10-crea-una-diapositiva-y-planea-un-poster.md)
+
+11. [Compila y documenta una herramienta](./11-compila-y-documenta-una-herramienta.md)
+
+**Siguiente:** [Consulta el Plan Maestro](../PLAN-MAESTRO.md).

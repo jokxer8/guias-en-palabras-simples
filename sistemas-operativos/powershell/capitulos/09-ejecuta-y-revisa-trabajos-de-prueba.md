@@ -48,4 +48,4 @@ Crea un trabajo que cuente cuatro salas ficticias y redacta en una nota la hora 
 
 [Referencia técnica](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.core/about/about_jobs) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/), capítulos 24,26,45,48,55,57,59,61–65.
 
-[← Anterior](08-lee-respuestas-json-de-prueba.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](08-lee-respuestas-json-de-prueba.md) · [Siguiente →](10-previsualiza-cambios-y-cuida-credenciales.md)

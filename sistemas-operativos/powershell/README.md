@@ -4,7 +4,7 @@
 
 [← Sistemas operativos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 9 capítulos publicados.
+**Estado:** En desarrollo · 11 capítulos publicados.
 
 Automatiza trabajando con objetos.
 
@@ -16,7 +16,7 @@ PowerShell moderno y una carpeta de prueba con archivos inventados. Las diferenc
 
 [Abre el primer capítulo](capitulos/01-reconoce-la-consola-y-sus-objetos.md).
 
-**Último capítulo:** [09 · Ejecuta y revisa un trabajo de prueba](capitulos/09-ejecuta-y-revisa-trabajos-de-prueba.md).
+**Último capítulo:** [11 · Comprueba versión y comandos disponibles](capitulos/11-comprueba-version-y-comandos-disponibles.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Revisa dos archivos de prueba: uno vacío y otro con datos. El vacío debe mostr
 
 ## Qué viene después
 
-**10 · cambios seguros y credenciales** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+Consulta los temas pendientes en el [Plan Maestro](PLAN-MAESTRO.md). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.management/get-childitem)
