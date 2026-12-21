@@ -16,7 +16,7 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 | 08 | [Recibe un lote en un procedimiento](capitulos/08-recibe-un-lote-en-un-procedimiento.md) (4,17–18,50,61–62,66,93) | Publicado |
 | 09 | [Compara lecturas y planes con un índice](capitulos/09-compara-lecturas-y-planes-con-un-indice.md) (25 como recuadro de función de texto en 06,49,59–60,81,84–86,98) | Publicado |
 | 10 | [Agrupa cambios con una transacción](capitulos/10-agrupa-cambios-con-una-transaccion.md) (63,72,90,105) | Publicado |
-| 11 | copias, importación y restauración (11,51,64–65,71,75,77,89,95,99,107) | Pendiente |
+| 11 | [Comprueba una copia antes de restaurar](capitulos/11-comprueba-una-copia-antes-de-restaurar.md) (11,51,64–65,71,75,77,89,95,99,107) | Publicado |
 | 12 | roles, privacidad y operación (67–69,74,76,91–92,94,96,100–104,106,108,110 como panorama según edición) | Pendiente |
 | 13 | Práctica fácil: catálogo | Pendiente |
 | 14 | Práctica intermedia: reporte de movimientos | Pendiente |
@@ -30,4 +30,4 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 
 **Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.
 
-**Capítulos 08–10:** Revisión documental; ejecución en su entorno pendiente.
+**Capítulos 08–11:** Revisión documental; ejecución en su entorno pendiente.
