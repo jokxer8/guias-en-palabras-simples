@@ -15,7 +15,7 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 | 07 | [Distingue una salida de un error](capitulos/07-distingue-una-salida-de-un-error.md) (['Intenta leer', 'Distingue éxito y fallo', 'Comprueba ambos casos']) | Publicado |
 | 08 | [Lee archivos y respuestas JSON de prueba](capitulos/08-lee-respuestas-json-de-prueba.md) (30–31,46,54) | Publicado |
 | 09 | [Ejecuta y revisa un trabajo de prueba](capitulos/09-ejecuta-y-revisa-trabajos-de-prueba.md) (24,26,45,48,55,57,59,61–65) | Publicado |
-| 10 | cambios seguros y credenciales (38,58,67–69; sin secretos reales) | Pendiente |
+| 10 | [Previsualiza cambios y cuida credenciales](capitulos/10-previsualiza-cambios-y-cuida-credenciales.md) (38, 58, 67–69) | Publicado |
 | 11 | apéndice de compatibilidad y panorama (23,49–52,60,70–72; sin publicar correo, exponer puertos o contratar servicios) | Pendiente |
 | 12 | Práctica fácil: inventario | Pendiente |
 | 13 | Práctica intermedia: informe de duplicados sin borrado | Pendiente |
