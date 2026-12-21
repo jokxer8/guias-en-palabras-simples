@@ -53,4 +53,4 @@ Elabora una gráfica de cuatro días que se mantenga igual en los dos primeros, 
 
 [Referencia técnica](https://mirrors.ctan.org/graphics/pgf/contrib/pgfplots/doc/pgfplots.pdf) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 11.
 
-[← Anterior](08-reutiliza-formato-y-numera-fichas.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](08-reutiliza-formato-y-numera-fichas.md) · [Siguiente →](10-crea-una-diapositiva-y-planea-un-poster.md)
