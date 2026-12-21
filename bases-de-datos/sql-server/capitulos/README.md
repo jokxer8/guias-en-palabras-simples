@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 9 capítulos publicados.
+**Estado:** En desarrollo · 10 capítulos publicados.
 
 1. [Distingue la instancia y la base de datos](./01-distingue-instancia-y-base.md)
 2. [Trabaja con tipos, conversiones y texto Unicode](./02-tipos-conversiones-y-texto-unicode.md)
@@ -14,4 +14,6 @@
 8. [Recibe un lote en un procedimiento](./08-recibe-un-lote-en-un-procedimiento.md)
 9. [Compara lecturas y planes con un índice](./09-compara-lecturas-y-planes-con-un-indice.md)
 
-**Siguiente:** 10 · transacciones y bloqueos (pendiente).
+10. [Agrupa cambios con una transacción](./10-agrupa-cambios-con-una-transaccion.md)
+
+**Siguiente:** 11 · Comprueba una copia antes de restaurar (pendiente).

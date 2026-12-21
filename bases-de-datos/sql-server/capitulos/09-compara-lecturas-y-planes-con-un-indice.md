@@ -75,4 +75,4 @@ Predice el total para Tinta y repite la lectura cambiando solo el material. Comp
 
 [SET STATISTICS IO](https://learn.microsoft.com/en-us/sql/t-sql/statements/set-statistics-io-transact-sql) · [Query Store](https://learn.microsoft.com/en-us/sql/relational-databases/performance/monitoring-performance-by-using-the-query-store) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/), 59 y 84–86 para medir y distinguir plan e historia. Particiones (49), texto completo (60), columnstore (81) y DBCC (98) son herramientas distintas; no se usan ni configuran en este caso.
 
-[← Anterior](08-recibe-un-lote-en-un-procedimiento.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](08-recibe-un-lote-en-un-procedimiento.md) · [Siguiente →](10-agrupa-cambios-con-una-transaccion.md)
