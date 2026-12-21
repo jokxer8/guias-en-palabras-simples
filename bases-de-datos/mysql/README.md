@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 9 capítulos publicados.
+**Estado:** En desarrollo · 11 capítulos publicados.
 
 Trabaja con el motor MySQL.
 
@@ -16,7 +16,7 @@ Un cliente mysql y acceso autorizado a un servidor de práctica. Usa solo regist
 
 [Abre el primer capítulo](capitulos/01-identifica-tu-servidor-y-tu-base.md).
 
-**Último capítulo:** [09 · Reutiliza consultas y lee JSON](capitulos/09-reutiliza-consultas-y-lee-json.md).
+**Último capítulo:** [11 · Respalda y restaura una copia](capitulos/11-respalda-y-restaura-una-copia.md).
 
 ## Tu ruta de aprendizaje
 
