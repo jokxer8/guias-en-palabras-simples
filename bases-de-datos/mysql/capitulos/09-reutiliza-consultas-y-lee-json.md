@@ -70,4 +70,4 @@ Recupera la ficha 1 y luego la 2 con una sola consulta preparada. Antes de ejecu
 
 [Tipo JSON (MySQL 8.4)](https://dev.mysql.com/doc/refman/8.4/en/json.html) · [Procedimientos (MySQL 8.4)](https://dev.mysql.com/doc/refman/8.4/en/create-procedure.html) · [Consultas preparadas (MySQL 8.4)](https://dev.mysql.com/doc/refman/8.4/en/sql-prepared-statements.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/), capítulos 30,33–35,37,39.
 
-[← Anterior](08-consulta-un-catalogo-con-vistas-e-indices.md) · [Administración local y diagnóstico (pendiente) →](../PLAN-MAESTRO.md)
+[← Anterior](08-consulta-un-catalogo-con-vistas-e-indices.md) · [Diagnostica una base local →](10-diagnostica-una-base-local.md)
