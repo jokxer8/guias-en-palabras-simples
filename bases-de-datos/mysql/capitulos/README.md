@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 9 capítulos publicados.
+**Estado:** En desarrollo · 11 capítulos publicados.
 
 1. [Identifica tu servidor y la base seleccionada](./01-identifica-tu-servidor-y-tu-base.md)
 2. [Elige tipos para precios, texto y datos ausentes](./02-elige-tipos-para-precios-texto-y-datos-ausentes.md)
@@ -13,5 +13,7 @@
 7. [Limpia texto y convierte una hora](./07-limpia-texto-y-convierte-una-hora.md)
 8. [Consulta un catálogo con vistas e índices](./08-consulta-un-catalogo-con-vistas-e-indices.md)
 9. [Reutiliza consultas y lee JSON](./09-reutiliza-consultas-y-lee-json.md)
+10. [Diagnostica una base local](./10-diagnostica-una-base-local.md)
+11. [Respalda y restaura una copia](./11-respalda-y-restaura-una-copia.md)
 
 **Siguiente:** 10 · Administración local y diagnóstico (pendiente).

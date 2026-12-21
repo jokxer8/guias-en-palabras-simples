@@ -64,4 +64,4 @@ Prueba lo contrario: cambia el préstamo 2 a «revisar» sin tocar el 1. Describ
 
 [Transacciones (SQLite)](https://www.sqlite.org/lang_transaction.html) · [UPDATE (SQLite)](https://www.sqlite.org/lang_update.html) · [DELETE (SQLite)](https://www.sqlite.org/lang_delete.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 19,29–33,56.
 
-[← Anterior](08-crea-y-puebla-tablas-de-practica.md) · [CTE, ventanas y duplicados (pendiente) →](../PLAN-MAESTRO.md)
+[← Anterior](08-crea-y-puebla-tablas-de-practica.md) · [Ordena y detecta duplicados →](10-ordena-y-detecta-duplicados.md)
