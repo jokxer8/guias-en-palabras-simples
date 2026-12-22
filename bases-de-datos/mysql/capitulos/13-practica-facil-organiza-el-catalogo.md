@@ -41,6 +41,17 @@ Al mostrar artículos que se pueden ofrecer y al justificar un orden de presenta
 
 Añade 4/Agua/40.00/5 y 5/Chocolate/95.00/1. Elabora un catálogo disponible con precio máximo de 65.00 que utilice el mismo criterio de orden; calcula el número de registros. Explica por qué el ID 5 no entra aunque tenga existencia. Conserva el SQL y la salida, sin credenciales.
 
+### Repaso de toda la ruta
+
+Además del listado, resuelve estos retos breves. Si todavía no dominas alguno, vuelve al bloque indicado. Las tareas administrativas son propuestas de laboratorio, no instrucciones para tocar datos reales.
+
+| Reto | Capítulos | Entrega esperada |
+|---|---|---|
+| M1 | 01–03 | Identifica la base y elige tipos para precio, nombre y existencia ausente. Explica el orden y el límite de un listado. |
+| M2 | 04–06 | Dibuja tablas de clientes y pedidos con una relación; ensaya una corrección de un pedido de práctica y explica cómo conservar un cliente sin pedidos. |
+| M3 | 07–09 | Describe cómo limpiar espacios de un nombre, convertir una hora de forma explícita y extraer un campo JSON; explica la diferencia entre vista e índice. |
+| M4 | 10–12 | Planifica cómo reconocer las tablas, restaurar una copia aislada y limitar una cuenta al catálogo. Especifica cómo comprobar el canal TLS y el permiso de lectura. |
+
 [Pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 
 **Validación:** Revisión documental de MySQL 8.4; la ejecución en servidor de laboratorio y la prueba de acceso quedan pendientes.

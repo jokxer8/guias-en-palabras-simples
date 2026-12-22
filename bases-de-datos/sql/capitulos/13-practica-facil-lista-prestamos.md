@@ -39,6 +39,17 @@ Cuando necesitas un informe simple que otra persona pueda verificar.
 
 Añade 4/abierto/2026-12-01 y 5/cerrado/2026-12-02. Sin copiar el ejemplo literalmente, construye un listado por estado y ordena por fecha e ID. ¿Qué IDs salen para abierto y cerrado? Cuenta cada grupo. Conserva la consulta y sus resultados como evidencia.
 
+### Repaso de toda la ruta
+
+Además del listado, resuelve estos retos breves. Si todavía no dominas alguno, vuelve al bloque indicado. Las tareas administrativas son propuestas de laboratorio, no instrucciones para tocar datos reales.
+
+| Reto | Capítulos | Entrega esperada |
+|---|---|---|
+| S1 | 01–04 | Explica por qué NULL no equivale a cero; conserva solo préstamos abiertos y calcula cuántos hay. |
+| S2 | 05–07 | Una tabla de lectores incluye a Ana sin préstamos. Explica cómo unir dos listas sin repetir y cómo conservar a Ana; elige una comprobación de existencia. |
+| S3 | 08–10 | En una base desechable, añade un préstamo, ensaya un cambio y revierte la transacción. Si aparecen dos filas con el mismo ID, explica cómo ordenar para elegir una sin borrarlas. |
+| S4 | 11–12 | Propón una vista de préstamos abiertos, un índice para el filtro y un parámetro de estado. Indica qué permiso necesita una cuenta de lectura. |
+
 [Pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 
 **Validación:** Ocho resultados comprobados en SQLite 3.55.0 mediante enlace de parámetros y consultas en memoria; revisión documental de la CLI y otros motores.
