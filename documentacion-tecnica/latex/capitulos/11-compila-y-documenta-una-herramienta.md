@@ -49,4 +49,4 @@ Prepara las instrucciones para que otra persona compile una ficha de asistencia 
 
 [Referencia técnica](https://ctan.org/pkg/latexmk) · [Referencia complementaria](https://ctan.org/pkg/doc) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 14–15.
 
-[← Anterior](10-crea-una-diapositiva-y-planea-un-poster.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](10-crea-una-diapositiva-y-planea-un-poster.md) · [Siguiente →](12-explora-la-notacion-musical.md)
