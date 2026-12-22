@@ -42,4 +42,4 @@ Escribe una ficha para alguien que va a usar `Get-Date` y una herramienta hipot�
 
 [Referencia técnica](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command) · [Referencia complementaria](https://learn.microsoft.com/en-us/powershell/scripting/whats-new/differences-from-windows-powershell) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/), capítulos 23, 49–52, 60, 70–72.
 
-[← Anterior](10-previsualiza-cambios-y-cuida-credenciales.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](10-previsualiza-cambios-y-cuida-credenciales.md) · [Siguiente →](12-practica-facil-inventaria-archivos.md)
