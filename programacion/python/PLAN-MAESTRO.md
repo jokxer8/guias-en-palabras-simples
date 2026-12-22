@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**7 publicados · 11 pendientes.** No necesitas conocimientos previos.
+**8 publicados · 10 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado |
 |---:|---|---|---|
@@ -13,7 +13,7 @@
 | 05 | [Repite instrucciones con for](capitulos/05-repite-instrucciones-con-for.md) | Recorrer una lista pequeña y comprobar el resultado para una lista vacía. | Publicado |
 | 06 | [Divide el trabajo en funciones](capitulos/06-divide-el-trabajo-en-funciones.md) | Llamar la misma función con dos datos distintos y comprobar lo que devuelve. | Publicado |
 | 07 | [Organiza datos con listas y diccionarios](capitulos/07-organiza-datos-con-listas-y-diccionarios.md) | Representar productos y consultar sus cantidades sin confundir su nombre con su número. | Publicado |
-| 08 | Lee y escribe archivos de texto | Abrir un archivo UTF-8 en una carpeta de práctica, escribir y recuperar el contenido. | Pendiente |
+| 08 | [Lee y escribe archivos de texto](capitulos/08-lee-y-escribe-archivos-de-texto.md) | Abrir un archivo UTF-8 en una carpeta de práctica, escribir y recuperar el contenido. | Publicado |
 | 09 | Entiende los errores y valida entradas | Distinguir un valor inválido de un archivo ausente y mostrar un mensaje útil en vez de ocultar el error. | Pendiente |
 | 10 | Lee una tabla CSV | Distinguir filas correctas de filas incompletas y contar cada grupo. | Pendiente |
 | 11 | Guarda datos en JSON | Volver a leer datos guardados y distinguir un documento inválido de una lista vacía. | Pendiente |

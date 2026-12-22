@@ -11,4 +11,6 @@
 
 7. [Organiza datos con listas y diccionarios](07-organiza-datos-con-listas-y-diccionarios.md)
 
-**Siguiente (pendiente):** 08 · Lee y escribe archivos de texto.
+8. [Lee y escribe archivos de texto](08-lee-y-escribe-archivos-de-texto.md)
+
+**Siguiente (pendiente):** 09 · Entiende los errores y valida entradas.

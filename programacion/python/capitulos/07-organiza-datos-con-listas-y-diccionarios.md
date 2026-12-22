@@ -1,6 +1,6 @@
 # 07 · Organiza datos con listas y diccionarios
 
-[← Capítulo 06](06-divide-el-trabajo-en-funciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Lee y escribe archivos de texto.
+[← Capítulo 06](06-divide-el-trabajo-en-funciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-lee-y-escribe-archivos-de-texto.md)
 
 En el [capítulo 05](05-repite-instrucciones-con-for.md) recorriste pedidos en orden. Hoy quieres saber qué queda en el almacén buscando un producto por su nombre. Una lista guarda la secuencia de las consultas; un diccionario relaciona un nombre con una cantidad. Saber que hay cero unidades no es lo mismo que no tener ese producto registrado.
 
@@ -64,4 +64,4 @@ Una biblioteca consulta revistas, novelas y mapas, en ese orden. Tiene cuatro no
 
 Fuente: [Tutorial oficial de Python: diccionarios](https://docs.python.org/3/tutorial/datastructures.html#dictionaries).
 
-[← Capítulo 06](06-divide-el-trabajo-en-funciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Lee y escribe archivos de texto.
+[← Capítulo 06](06-divide-el-trabajo-en-funciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-lee-y-escribe-archivos-de-texto.md)

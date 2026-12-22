@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 7 de 18 capítulos publicados.
+**Estado:** En desarrollo · 8 de 18 capítulos publicados.
 
 No necesitas saber programar ni usar la terminal. Empiezas con un mensaje y una cuenta simple. La meta es leer un archivo de ejemplo, separar sus filas válidas de las inválidas y explicar el resultado con pruebas.
 
@@ -22,6 +22,8 @@ Necesitas una computadora y permiso para instalar Python 3 si no está disponibl
 6. [Divide el trabajo en funciones](capitulos/06-divide-el-trabajo-en-funciones.md).
 
 7. [Organiza datos con listas y diccionarios](capitulos/07-organiza-datos-con-listas-y-diccionarios.md).
+
+8. [Lee y escribe archivos de texto](capitulos/08-lee-y-escribe-archivos-de-texto.md).
 
 Más adelante: organiza archivos y comprueba el resultado.
 
