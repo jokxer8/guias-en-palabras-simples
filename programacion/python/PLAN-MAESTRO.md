@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**6 publicados · 12 pendientes.** No necesitas conocimientos previos.
+**7 publicados · 11 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado |
 |---:|---|---|---|
@@ -12,7 +12,7 @@
 | 04 | [Toma decisiones con `if`](capitulos/04-toma-decisiones-con-if.md) | Distinguir cantidades válidas de una cantidad negativa y reconocer cómo funciona la sangría. | Publicado |
 | 05 | [Repite instrucciones con for](capitulos/05-repite-instrucciones-con-for.md) | Recorrer una lista pequeña y comprobar el resultado para una lista vacía. | Publicado |
 | 06 | [Divide el trabajo en funciones](capitulos/06-divide-el-trabajo-en-funciones.md) | Llamar la misma función con dos datos distintos y comprobar lo que devuelve. | Publicado |
-| 07 | Organiza datos con listas y diccionarios | Representar productos y consultar sus cantidades sin confundir su nombre con su número. | Pendiente |
+| 07 | [Organiza datos con listas y diccionarios](capitulos/07-organiza-datos-con-listas-y-diccionarios.md) | Representar productos y consultar sus cantidades sin confundir su nombre con su número. | Publicado |
 | 08 | Lee y escribe archivos de texto | Abrir un archivo UTF-8 en una carpeta de práctica, escribir y recuperar el contenido. | Pendiente |
 | 09 | Entiende los errores y valida entradas | Distinguir un valor inválido de un archivo ausente y mostrar un mensaje útil en vez de ocultar el error. | Pendiente |
 | 10 | Lee una tabla CSV | Distinguir filas correctas de filas incompletas y contar cada grupo. | Pendiente |
