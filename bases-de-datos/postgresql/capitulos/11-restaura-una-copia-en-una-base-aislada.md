@@ -1,6 +1,6 @@
 # 11 · Restaura una copia en una base aislada
 
-[Inicio](../README.md) · [← Anterior](10-limita-un-rol-a-los-datos-que-necesita.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[Inicio](../README.md) · [← Anterior](10-limita-un-rol-a-los-datos-que-necesita.md) · [Índice](README.md) · [Siguiente →](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md)
 
 Una copia no demuestra recuperación por sí sola. En un servidor de laboratorio haremos una copia lógica de un inventario ficticio y la abriremos en otra base, sin tocar la original.
 
@@ -47,4 +47,4 @@ Agrega una tercera fila ficticia antes de la copia. Predice qué verá una resta
 
 [Referencia oficial](https://www.postgresql.org/docs/current/app-pgrestore.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/): 23–24.
 
-[← Anterior](10-limita-un-rol-a-los-datos-que-necesita.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[← Anterior](10-limita-un-rol-a-los-datos-que-necesita.md) · [Índice](README.md) · [Siguiente →](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md)
