@@ -1,6 +1,6 @@
 # 12 · Distingue disponibilidad, respaldo y acceso remoto
 
-[Inicio](../README.md) · [← Anterior](11-restaura-una-copia-en-una-base-aislada.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[Inicio](../README.md) · [← Anterior](11-restaura-una-copia-en-una-base-aislada.md) · [Índice](README.md) · [Siguiente →](13-practica-facil-consulta-una-estacion.md)
 
 Imagina dos estaciones de préstamos. Necesitas que el catálogo vuelva a estar disponible si un servidor se apaga, recuperar una versión anterior si borras datos por error y consultar información de otra sede. Son tres problemas distintos y no se resuelven con una sola herramienta.
 
@@ -40,4 +40,4 @@ Una biblioteca tiene un catálogo activo. Decide qué mecanismo estudiar si (A) 
 
 [Servidor de reserva](https://www.postgresql.org/docs/18/warm-standby.html) · [Acceso a servidores PostgreSQL externos](https://www.postgresql.org/docs/18/postgres-fdw.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/) (27–29).
 
-[← Anterior](11-restaura-una-copia-en-una-base-aislada.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[← Anterior](11-restaura-una-copia-en-una-base-aislada.md) · [Índice](README.md) · [Siguiente →](13-practica-facil-consulta-una-estacion.md)

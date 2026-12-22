@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 12 capítulos publicados.
+**Estado:** En desarrollo · 13 capítulos publicados.
 
 Usa PostgreSQL desde psql.
 
@@ -16,7 +16,7 @@ El cliente psql y una base de práctica a la que ya tengas acceso. El primer cap
 
 [Abre el primer capítulo](capitulos/01-ubicate-en-una-sesion-de-psql.md).
 
-**Último capítulo:** [12 · Distingue disponibilidad, respaldo y acceso remoto](capitulos/12-distingue-disponibilidad-respaldo-y-acceso-remoto.md).
+**Último capítulo:** [13 · Práctica fácil: consulta una estación](capitulos/13-practica-facil-consulta-una-estacion.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Puedes tener una tabla `estaciones` en dos bases. Antes de contar bicicletas, co
 
 ## Qué viene después
 
-**13 · Práctica fácil: consulta una estación** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+**14 · Práctica intermedia: demanda por horario y mantenimiento** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://www.postgresql.org/docs/18/app-psql.html)

@@ -18,7 +18,7 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 | 10 | [Limita un rol a los datos que necesita](capitulos/10-limita-un-rol-a-los-datos-que-necesita.md) (20–21) | Publicado |
 | 11 | [Restaura una copia en una base aislada](capitulos/11-restaura-una-copia-en-una-base-aislada.md) (23–24) | Publicado |
 | 12 | [Distingue disponibilidad, respaldo y acceso remoto](capitulos/12-distingue-disponibilidad-respaldo-y-acceso-remoto.md) (27–29) | Publicado |
-| 13 | Práctica fácil: estación simple | Pendiente |
+| 13 | [Práctica fácil: consulta una estación](capitulos/13-practica-facil-consulta-una-estacion.md)  | Publicado |
 | 14 | Práctica intermedia: demanda por horario y mantenimiento | Pendiente |
 | 15 | Práctica avanzada: recuperar el catálogo y verificarlo | Pendiente |
 
@@ -30,4 +30,4 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 
 **Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.
 
-**Capítulos 08–12:** Revisión documental; ejecución en su entorno pendiente.
+**Capítulos 08–13:** Revisión documental; ejecución en su entorno pendiente.
