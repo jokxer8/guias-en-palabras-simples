@@ -56,4 +56,4 @@ Diseña una muestra de cuatro negras que desciendan de f a c. Predice la direcci
 
 [Referencia técnica](https://ctan.org/pkg/musixtex) · [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/).
 
-[← Anterior](11-compila-y-documenta-una-herramienta.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](11-compila-y-documenta-una-herramienta.md) · [Siguiente →](13-practica-facil-prepara-una-ficha.md)

@@ -4,7 +4,7 @@
 
 [← Documentación técnica](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 12 capítulos publicados.
+**Estado:** En desarrollo · 13 capítulos publicados.
 
 De texto fuente a un documento PDF.
 
@@ -16,7 +16,7 @@ Un editor de texto y una distribución de LaTeX que incluya pdfLaTeX. No se nece
 
 [Abre el primer capítulo](capitulos/01-compila-tu-primer-pdf.md).
 
-**Último capítulo:** [12 · Explora la notación musical como extensión](capitulos/12-explora-la-notacion-musical.md).
+**Último capítulo:** [13 · Práctica fácil: prepara una ficha reproducible](capitulos/13-practica-facil-prepara-una-ficha.md).
 
 ## Tu ruta de aprendizaje
 

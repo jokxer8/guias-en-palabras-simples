@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 12 capítulos publicados.
+**Estado:** En desarrollo · 13 capítulos publicados.
 
 1. [Compila tu primer PDF](./01-compila-tu-primer-pdf.md)
 2. [Prepara la portada de tu primer informe](./02-prepara-la-portada-de-tu-primer-informe.md)
@@ -19,5 +19,7 @@
 11. [Compila y documenta una herramienta](./11-compila-y-documenta-una-herramienta.md)
 
 12. [Explora la notación musical como extensión](./12-explora-la-notacion-musical.md)
+
+13. [Práctica fácil: prepara una ficha reproducible](./13-practica-facil-prepara-una-ficha.md)
 
 **Siguiente:** [Consulta el Plan Maestro](../PLAN-MAESTRO.md).
