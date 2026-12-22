@@ -17,7 +17,7 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 | 09 | [Edita y revierte en una transacción](capitulos/09-edita-y-revierte-en-una-transaccion.md) (19,29–33,56) | Publicado |
 | 10 | [Ordena y detecta duplicados](capitulos/10-ordena-y-detecta-duplicados.md) (https://www.sqlite.org/windowfunctions.html) | Publicado |
 | 11 | [Consulta vistas e inspecciona planes](capitulos/11-consulta-vistas-e-inspecciona-planes.md) (https://www.sqlite.org/eqp.html) | Publicado |
-| 12 | portabilidad, permisos mínimos y parámetros defensivos (14,22–23,27–28,34–35,51,53–55,58–62) | Pendiente |
+| 12 | [Consulta con parámetros y permisos mínimos](capitulos/12-consulta-con-parametros-y-permisos-minimos.md) (14,22–23,27–28,34–35,51,53–55,58–62) | Publicado |
 | 13 | Práctica fácil: consulta/listado fácil | Pendiente |
 | 14 | Práctica intermedia: informes multi-tabla | Pendiente |
 | 15 | Práctica avanzada: auditoría reproducible de préstamos | Pendiente |

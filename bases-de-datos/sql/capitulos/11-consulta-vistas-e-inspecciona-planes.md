@@ -50,4 +50,4 @@ Consulta la sala Sur y predice sus dos IDs. Comprueba que el índice no cambia l
 
 [Documentación oficial](https://www.sqlite.org/eqp.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 16,37,47–48.
 
-[← Anterior](10-ordena-y-detecta-duplicados.md) · [Siguiente tema en el Plan Maestro →](../PLAN-MAESTRO.md)
+[← Anterior](10-ordena-y-detecta-duplicados.md) · [Siguiente →](12-consulta-con-parametros-y-permisos-minimos.md)

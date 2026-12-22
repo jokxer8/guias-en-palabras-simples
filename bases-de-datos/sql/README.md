@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 11 capítulos publicados.
+**Estado:** En desarrollo · 12 capítulos publicados.
 
 Consulta datos con el lenguaje SQL.
 
@@ -16,7 +16,7 @@ Una sesión desechable de SQLite para el primer ejemplo. No hace falta un servid
 
 [Abre el primer capítulo](capitulos/01-elige-columnas-de-una-tabla.md).
 
-**Último capítulo:** [11 · Consulta vistas e inspecciona planes](capitulos/11-consulta-vistas-e-inspecciona-planes.md).
+**Último capítulo:** [12 · Consulta con parámetros y permisos mínimos](capitulos/12-consulta-con-parametros-y-permisos-minimos.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Tres libros tienen código, título y disponibilidad. Muestra título y disponib
 
 ## Qué viene después
 
-**10 · CTE, ventanas y duplicados** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+**13 · Práctica fácil: lista préstamos** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://www.sqlite.org/lang_select.html)
