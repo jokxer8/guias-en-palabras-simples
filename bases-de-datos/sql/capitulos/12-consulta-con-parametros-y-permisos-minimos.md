@@ -48,4 +48,4 @@ Consulta un estado llamado `pendiente` sin modificar los datos ni la instrucció
 
 [Documentación oficial](https://sqlite.org/cli.html) · [Referencia complementaria](https://www.sqlite.org/c3ref/bind_blob.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/).
 
-[← Anterior](11-consulta-vistas-e-inspecciona-planes.md) · [Siguiente tema en el Plan Maestro →](../PLAN-MAESTRO.md)
+[← Anterior](11-consulta-vistas-e-inspecciona-planes.md) · [Siguiente →](13-practica-facil-lista-prestamos.md)
