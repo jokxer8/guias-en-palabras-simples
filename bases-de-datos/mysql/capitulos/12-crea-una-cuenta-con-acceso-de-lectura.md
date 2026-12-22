@@ -49,4 +49,4 @@ La cafetería crea una segunda cuenta de informes para otra tabla autorizada del
 
 [Documentación oficial](https://dev.mysql.com/doc/refman/8.4/en/create-user.html) · [Referencia complementaria](https://dev.mysql.com/doc/refman/8.4/en/grant.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/).
 
-[← Anterior](11-respalda-y-restaura-una-copia.md) · [Siguiente tema en el Plan Maestro →](../PLAN-MAESTRO.md)
+[← Anterior](11-respalda-y-restaura-una-copia.md) · [Siguiente →](13-practica-facil-organiza-el-catalogo.md)
