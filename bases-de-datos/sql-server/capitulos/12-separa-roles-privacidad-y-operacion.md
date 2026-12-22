@@ -1,6 +1,6 @@
 # 12 · Separa roles, privacidad y operación
 
-[Inicio](../README.md) · [← Anterior](11-comprueba-una-copia-antes-de-restaurar.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[Inicio](../README.md) · [← Anterior](11-comprueba-una-copia-antes-de-restaurar.md) · [Índice](README.md) · [Siguiente →](13-practica-facil-consulta-el-catalogo.md)
 
 En un taller, Compras necesita el código y precio de una pieza, no las notas internas de contabilidad. No basta con esconder esas notas en una pantalla: el acceso debe limitarse en la base de datos.
 
@@ -50,4 +50,4 @@ Un rol de almacén necesita código y existencias, no precios de compra. Diseña
 
 [Roles de base de datos](https://learn.microsoft.com/en-us/sql/relational-databases/security/authentication-access/database-level-roles) · [Permisos de objeto](https://learn.microsoft.com/en-us/sql/t-sql/statements/grant-object-permissions-transact-sql) · [Enmascaramiento](https://learn.microsoft.com/en-us/sql/relational-databases/security/dynamic-data-masking) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/) (67–69,74,76,91–92,94,96,100–104,106,108,110 como panorama según edición).
 
-[← Anterior](11-comprueba-una-copia-antes-de-restaurar.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[← Anterior](11-comprueba-una-copia-antes-de-restaurar.md) · [Índice](README.md) · [Siguiente →](13-practica-facil-consulta-el-catalogo.md)
