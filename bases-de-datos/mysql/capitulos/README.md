@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 11 capítulos publicados.
+**Estado:** En desarrollo · 12 capítulos publicados.
 
 1. [Identifica tu servidor y la base seleccionada](./01-identifica-tu-servidor-y-tu-base.md)
 2. [Elige tipos para precios, texto y datos ausentes](./02-elige-tipos-para-precios-texto-y-datos-ausentes.md)
@@ -16,4 +16,6 @@
 10. [Diagnostica una base local](./10-diagnostica-una-base-local.md)
 11. [Respalda y restaura una copia](./11-respalda-y-restaura-una-copia.md)
 
-**Siguiente:** 10 · Administración local y diagnóstico (pendiente).
+12. [Crea una cuenta con acceso de lectura](./12-crea-una-cuenta-con-acceso-de-lectura.md)
+
+**Siguiente:** 13 · Práctica fácil: organiza el catálogo (pendiente).

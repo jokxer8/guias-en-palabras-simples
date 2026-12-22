@@ -17,7 +17,7 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 | 09 | [Reutiliza consultas y lee JSON](capitulos/09-reutiliza-consultas-y-lee-json.md) (30,33–35,37,39) | Publicado |
 | 10 | [Diagnostica una base local](capitulos/10-diagnostica-una-base-local.md) (https://dev.mysql.com/doc/refman/8.4/en/show-tables.html) | Publicado |
 | 11 | [Respalda y restaura una copia](capitulos/11-respalda-y-restaura-una-copia.md) (https://dev.mysql.com/doc/refman/8.4/en/mysqldump-sql-format.html) | Publicado |
-| 12 | privilegios mínimos, usuarios y TLS en laboratorio (62–67; recuperación administrativa solo conceptual, sin bypass) | Pendiente |
+| 12 | [Crea una cuenta con acceso de lectura](capitulos/12-crea-una-cuenta-con-acceso-de-lectura.md) (62–67; permisos y TLS sin recuperación administrativa ni bypass) | Publicado |
 | 13 | Práctica fácil: catálogo | Pendiente |
 | 14 | Práctica intermedia: validación de pedidos por zona/fecha | Pendiente |
 | 15 | Práctica avanzada: restauración verificada con InnoDB | Pendiente |
