@@ -52,4 +52,4 @@ Crea el informe y comprueba el número de filas de datos.
 
 [Referencia técnica](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem) · [Export-Csv](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/export-csv) · [Group-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/group-object) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/).
 
-[← Anterior](11-comprueba-version-y-comandos-disponibles.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](11-comprueba-version-y-comandos-disponibles.md) · [Siguiente →](13-practica-intermedia-identifica-duplicados.md)

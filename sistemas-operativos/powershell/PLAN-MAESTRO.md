@@ -18,7 +18,7 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 | 10 | [Previsualiza cambios y cuida credenciales](capitulos/10-previsualiza-cambios-y-cuida-credenciales.md) (38, 58, 67–69) | Publicado |
 | 11 | [Comprueba versión y comandos disponibles](capitulos/11-comprueba-version-y-comandos-disponibles.md) (23, 49–52, 60, 70–72) | Publicado |
 | 12 | [Práctica fácil: inventaría archivos](capitulos/12-practica-facil-inventaria-archivos.md) | Publicado |
-| 13 | Práctica intermedia: informe de duplicados sin borrado | Pendiente |
+| 13 | [Práctica intermedia: identifica duplicados sin borrar](capitulos/13-practica-intermedia-identifica-duplicados.md) | Publicado |
 | 14 | Práctica avanzada: comando de revisión con WhatIf, Pester y salida auditable | Pendiente |
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
@@ -34,3 +34,5 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 **Capítulos 10–11:** Revisión documental. Ejecución pendiente: no se verificaron los ejemplos en PowerShell.
 
 **Capítulo 12:** Revisión documental. Ejecución pendiente: no se ejecutaron estas instrucciones en PowerShell.
+
+**Capítulo 13:** Revisión documental. Ejecución pendiente: no se ejecutaron estas instrucciones en PowerShell.

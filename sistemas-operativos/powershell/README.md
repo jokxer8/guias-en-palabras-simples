@@ -4,7 +4,7 @@
 
 [← Sistemas operativos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 12 capítulos publicados.
+**Estado:** En desarrollo · 13 capítulos publicados.
 
 Automatiza trabajando con objetos.
 
@@ -16,7 +16,7 @@ PowerShell moderno y una carpeta de prueba con archivos inventados. Las diferenc
 
 [Abre el primer capítulo](capitulos/01-reconoce-la-consola-y-sus-objetos.md).
 
-**Último capítulo:** [12 · Práctica fácil: inventaría archivos](capitulos/12-practica-facil-inventaria-archivos.md).
+**Último capítulo:** [13 · Práctica intermedia: identifica duplicados sin borrar](capitulos/13-practica-intermedia-identifica-duplicados.md).
 
 ## Tu ruta de aprendizaje
 
