@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 11 capítulos publicados.
+**Estado:** En desarrollo · 13 capítulos publicados.
 
 1. [Elige columnas de una tabla](./01-elige-columnas-de-una-tabla.md)
 2. [Nombra columnas y entiende los tipos y NULL](./02-nombra-columnas-tipos-y-null.md)
@@ -16,4 +16,8 @@
 10. [Ordena y detecta duplicados](./10-ordena-y-detecta-duplicados.md)
 11. [Consulta vistas e inspecciona planes](./11-consulta-vistas-e-inspecciona-planes.md)
 
-**Siguiente:** 10 · CTE, ventanas y duplicados (pendiente).
+12. [Consulta con parámetros y permisos mínimos](./12-consulta-con-parametros-y-permisos-minimos.md)
+
+13. [Práctica fácil: lista préstamos](./13-practica-facil-lista-prestamos.md)
+
+**Siguiente:** 14 · Práctica intermedia: informes multi-tabla (pendiente).

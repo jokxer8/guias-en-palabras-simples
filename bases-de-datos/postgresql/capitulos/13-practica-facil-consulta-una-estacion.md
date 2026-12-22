@@ -1,0 +1,49 @@
+# 13 · Práctica fácil: consulta una estación
+
+[Inicio](../README.md) · [← Anterior](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+
+Ya sabes consultar, organizar datos y reconocer los límites de un entorno. Vamos a repasar con un pequeño inventario de estaciones, sin operar sobre ningún servicio real.
+
+## Antes de escribir
+
+Entra en psql conectado exclusivamente a una base de práctica, en una sesión nueva. `CREATE TEMP TABLE` crea una tabla temporal que desaparece al cerrar esa sesión; `text` guarda texto e `integer` enteros. Las comas separan columnas o filas, las comillas simples rodean texto y los paréntesis agrupan definiciones o valores. `INSERT INTO … VALUES` agrega filas. `SELECT` elige columnas, `FROM` indica de qué tabla, `WHERE` filtra; `>` significa mayor que (no incluye el valor límite), `ORDER BY` ordena de menor a mayor si no se especifica otra dirección. El punto y coma termina cada sentencia. `COUNT(*)` cuenta filas y `SUM` suma valores.
+
+## ¿Por qué?
+
+Un reporte útil debe distinguir las estaciones vacías de las que pueden prestar bicicletas.
+
+## ¿Para qué?
+
+Para practicar una consulta y verificar cifras sin depender de datos existentes.
+
+## ¿Cómo?
+
+![Prepara tres estaciones → Filtra las disponibles → Compara listado y total](../assets/13-practica-facil-consulta-una-estacion.svg)
+
+Antes de pegar el bloque en psql, predice qué nombres aparecerán y en qué orden. Trabaja en una sesión nueva; si la tabla temporal ya existe, abre otra sesión en lugar de modificarla.
+
+```sql
+CREATE TEMP TABLE estaciones (nombre text, bicicletas integer);
+INSERT INTO estaciones VALUES ('Norte', 0), ('Plaza', 4), ('Río', 2);
+SELECT nombre, bicicletas FROM estaciones
+WHERE bicicletas > 0 ORDER BY bicicletas;
+SELECT COUNT(*), SUM(bicicletas) FROM estaciones;
+```
+
+Las filas visibles serán Río con 2 y Plaza con 4. El total será 3 estaciones y 6 bicicletas. Si obtienes una tabla diferente, revisa los valores insertados, el filtro y el orden; no cambies a una base real para resolver una equivocación.
+
+## ¿Cuándo usarlo?
+
+Cuando necesitas comprobar que entiendes el filtro y los totales antes de preparar consultas mayores.
+
+## Práctica
+
+En otra sesión, prepara tres estaciones ficticias: Museo 1, Parque 0 y Puerto 5. Crea un listado que muestre únicamente estaciones con más de una bicicleta y calcula el total de bicicletas. Además, anota cómo comprobarías (1) la base y el rol, (2) una fecha con zona horaria, (3) la diferencia entre NULL y cero, (4) una alta con RETURNING, (5) un dato JSONB, (6) un resumen por zona, (7) un disparador, (8) exportación CSV, (9) acceso mínimo, (10) una copia recuperada y (11) la disponibilidad de otro servidor. Usa las referencias de los capítulos 01–12: no ejecutes administración ni recuperación en un entorno real.
+
+[Pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
+
+**Validación:** revisión documental. No se ejecutaron las consultas ni se comprobó el entorno del motor; los resultados son esperados.
+
+[SELECT](https://www.postgresql.org/docs/18/sql-select.html) · [CREATE TABLE](https://www.postgresql.org/docs/18/sql-createtable.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/).
+
+[← Anterior](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)

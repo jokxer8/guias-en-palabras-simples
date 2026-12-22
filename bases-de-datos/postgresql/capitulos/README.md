@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 11 capítulos publicados.
+**Estado:** En desarrollo · 13 capítulos publicados.
 
 1. [Ubícate en una sesión de psql](./01-ubicate-en-una-sesion-de-psql.md)
 2. [Elige tipos exactos y booleanos](./02-elige-tipos-exactos-y-booleanos.md)
@@ -18,4 +18,8 @@
 
 11. [Restaura una copia en una base aislada](./11-restaura-una-copia-en-una-base-aislada.md)
 
-**Siguiente:** 12 · Consulta el Plan Maestro (pendiente).
+12. [Distingue disponibilidad, respaldo y acceso remoto](./12-distingue-disponibilidad-respaldo-y-acceso-remoto.md)
+
+13. [Práctica fácil: consulta una estación](./13-practica-facil-consulta-una-estacion.md)
+
+**Siguiente:** 14 · Consulta el Plan Maestro (pendiente).

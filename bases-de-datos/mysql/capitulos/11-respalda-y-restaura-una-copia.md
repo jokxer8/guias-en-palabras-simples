@@ -55,4 +55,4 @@ Añade un tercer equipo al origen tras restaurar. Predice qué cambia y comprueb
 
 [Documentación oficial](https://dev.mysql.com/doc/refman/8.4/en/mysqldump-sql-format.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/), capítulos 47–52,58; alta disponibilidad solo panorama.
 
-[← Anterior](10-diagnostica-una-base-local.md) · [Siguiente tema en el Plan Maestro →](../PLAN-MAESTRO.md)
+[← Anterior](10-diagnostica-una-base-local.md) · [Siguiente →](12-crea-una-cuenta-con-acceso-de-lectura.md)

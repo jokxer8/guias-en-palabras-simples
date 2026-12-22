@@ -9,4 +9,8 @@
 5. [Repite instrucciones con for](05-repite-instrucciones-con-for.md)
 6. [Divide el trabajo en funciones](06-divide-el-trabajo-en-funciones.md)
 
-**Siguiente (pendiente):** 07 · Organiza datos con listas y diccionarios.
+7. [Organiza datos con listas y diccionarios](07-organiza-datos-con-listas-y-diccionarios.md)
+
+8. [Lee y escribe archivos de texto](08-lee-y-escribe-archivos-de-texto.md)
+
+**Siguiente (pendiente):** 09 · Entiende los errores y valida entradas.

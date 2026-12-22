@@ -17,8 +17,8 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 | 09 | [Dibuja una gráfica con tus datos](capitulos/09-dibuja-una-grafica-con-tus-datos.md) (11) | Publicado |
 | 10 | [Crea una diapositiva y planea un póster](capitulos/10-crea-una-diapositiva-y-planea-un-poster.md) (12, 16) | Publicado |
 | 11 | [Compila y documenta una herramienta](capitulos/11-compila-y-documenta-una-herramienta.md) (14–15) | Publicado |
-| 12 | notación musical como extensión opcional (17) | Pendiente |
-| 13 | Práctica fácil: ficha breve | Pendiente |
+| 12 | [Explora la notación musical como extensión](capitulos/12-explora-la-notacion-musical.md) (17) | Publicado |
+| 13 | [Práctica fácil: prepara una ficha reproducible](capitulos/13-practica-facil-prepara-una-ficha.md) | Publicado |
 | 14 | Práctica intermedia: informe con tabla, fórmula y citas | Pendiente |
 | 15 | Práctica avanzada: entrega reproducible más presentación. No publicar archivos fuente de los libros ni usar servicios de pago | Pendiente |
 
@@ -33,3 +33,7 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 **Capítulos 08–09:** Revisión documental. Compilación pendiente: el entorno de revisión no tiene las clases y paquetes necesarios.
 
 **Capítulos 10–11:** Revisión documental. Compilación pendiente: no se ejecutaron los ejemplos en una distribución LaTeX.
+
+**Capítulo 12:** Revisión documental. Compilación pendiente: no se ejecutó el ejemplo en una distribución TeX.
+
+**Capítulo 13:** Revisión documental. Compilación pendiente: no se ejecutó el ejemplo en una distribución TeX.

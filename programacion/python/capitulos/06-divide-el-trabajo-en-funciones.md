@@ -1,6 +1,6 @@
 # 06 · Divide el trabajo en funciones
 
-[← Capítulo 05](05-repite-instrucciones-con-for.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Organiza datos con listas y diccionarios.
+[← Capítulo 05](05-repite-instrucciones-con-for.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 07 →](07-organiza-datos-con-listas-y-diccionarios.md)
 
 Ya sabes repetir la cuenta para todos los pedidos juntos. Ahora imagina que primero quieres mostrar el precio de tres cuadernos y más tarde usar el precio de cinco para otro informe. Una función te permite guardar la regla del precio, pedirle el resultado cuando lo necesites y decidir después si lo muestras.
 
@@ -62,4 +62,4 @@ Una caja lleva 6 lápices. Escribe una función que reciba cuántas cajas hay y 
 
 Fuente: [tutorial oficial de Python](https://docs.python.org/3/tutorial/controlflow.html#defining-functions).
 
-[← Capítulo 05](05-repite-instrucciones-con-for.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Organiza datos con listas y diccionarios.
+[← Capítulo 05](05-repite-instrucciones-con-for.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 07 →](07-organiza-datos-con-listas-y-diccionarios.md)
