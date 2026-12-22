@@ -1,6 +1,6 @@
 # 11 · Comprueba una copia antes de restaurar
 
-[Inicio](../README.md) · [← Anterior](10-agrupa-cambios-con-una-transaccion.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[Inicio](../README.md) · [← Anterior](10-agrupa-cambios-con-una-transaccion.md) · [Índice](README.md) · [Siguiente →](12-separa-roles-privacidad-y-operacion.md)
 
 Una copia de una base de prueba puede parecer correcta aunque no sepamos todavía si se recuperan sus datos. Usaremos dos comprobaciones que no restauran ni reemplazan una base.
 
@@ -49,4 +49,4 @@ Dos copias verificadas guardan versiones diferentes de una lista de turnos. Defi
 
 [Referencia oficial](https://learn.microsoft.com/en-us/sql/t-sql/statements/backup-transact-sql) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/): 11,51,64–65,71,75,77,89,95,99,107.
 
-[← Anterior](10-agrupa-cambios-con-una-transaccion.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[← Anterior](10-agrupa-cambios-con-una-transaccion.md) · [Índice](README.md) · [Siguiente →](12-separa-roles-privacidad-y-operacion.md)

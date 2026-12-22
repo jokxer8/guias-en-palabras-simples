@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 11 capítulos publicados.
+**Estado:** En desarrollo · 12 capítulos publicados.
 
 1. [Distingue la instancia y la base de datos](./01-distingue-instancia-y-base.md)
 2. [Trabaja con tipos, conversiones y texto Unicode](./02-tipos-conversiones-y-texto-unicode.md)
@@ -18,4 +18,6 @@
 
 11. [Comprueba una copia antes de restaurar](./11-comprueba-una-copia-antes-de-restaurar.md)
 
-**Siguiente:** 12 · Consulta el Plan Maestro (pendiente).
+12. [Separa roles, privacidad y operación](./12-separa-roles-privacidad-y-operacion.md)
+
+**Siguiente:** 13 · Consulta el Plan Maestro (pendiente).
