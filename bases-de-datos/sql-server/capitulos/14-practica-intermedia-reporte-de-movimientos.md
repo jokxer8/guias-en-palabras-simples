@@ -1,6 +1,6 @@
 # 14 · Práctica intermedia: reporte de movimientos
 
-[Inicio](../README.md) · [← Anterior](13-practica-facil-consulta-el-catalogo.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[Inicio](../README.md) · [← Anterior](13-practica-facil-consulta-el-catalogo.md) · [Índice](README.md) · [Siguiente →](15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md)
 
 Un taller necesita entender cuántas unidades entraron y salieron de cada pieza. Ver solo el saldo no permite comprobar cómo se obtuvo. Vamos a construir un informe que conserva incluso las piezas sin movimientos y compara el detalle con el total.
 
@@ -52,4 +52,4 @@ En otra ventana registra arandela (id 1), tuerca (2), tornillo (3). Movimientos:
 
 [GROUP BY](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-group-by-transact-sql) · [CASE](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/case-transact-sql).
 
-[← Anterior](13-practica-facil-consulta-el-catalogo.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[← Anterior](13-practica-facil-consulta-el-catalogo.md) · [Índice](README.md) · [Siguiente →](15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md)

@@ -20,7 +20,7 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 | 12 | [Separa roles, privacidad y operación](capitulos/12-separa-roles-privacidad-y-operacion.md) (67–69,74,76,91–92,94,96,100–104,106,108,110 como panorama según edición) | Publicado |
 | 13 | [Práctica fácil: consulta el catálogo](capitulos/13-practica-facil-consulta-el-catalogo.md)  | Publicado |
 | 14 | [Práctica intermedia: reporte de movimientos](capitulos/14-practica-intermedia-reporte-de-movimientos.md) | Publicado |
-| 15 | Práctica avanzada: respaldo restaurado y control de acceso con datos ficticios | Pendiente |
+| 15 | [Práctica avanzada: respaldo restaurado y control de acceso con datos ficticios](capitulos/15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md) | Publicado |
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
@@ -32,4 +32,6 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 
 **Capítulos 08–13:** Revisión documental; ejecución en su entorno pendiente.
 
-**Capítulo 14:** Revisión documental; ejecución en su entorno pendiente.
+**Capítulos 14–15:** Revisión documental; ejecución en su entorno pendiente.
+
+**Estado editorial:** 15 de 15 capítulos publicados. La ejecución de las prácticas sigue pendiente en el motor correspondiente.

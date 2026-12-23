@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 14 capítulos publicados.
+**Estado:** Completa · 15 capítulos publicados.
 
 Conoce el motor y su dialecto T-SQL.
 
@@ -16,7 +16,7 @@ Una instancia de laboratorio accesible desde SSMS u otro cliente compatible. No 
 
 [Abre el primer capítulo](capitulos/01-distingue-instancia-y-base.md).
 
-**Último capítulo:** [14 · Práctica intermedia: reporte de movimientos](capitulos/14-practica-intermedia-reporte-de-movimientos.md).
+**Último capítulo:** [15 · Práctica avanzada: respaldo restaurado y control de acceso con datos ficticios](capitulos/15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md).
 
 ## Tu ruta de aprendizaje
 
@@ -42,8 +42,8 @@ Abre dos ventanas de consulta en la misma instancia de prueba. La versión del m
 
 [Pistas](practicas/01-pistas.md) · [Rectifica tu solución](practicas/01-rectifica-tu-solucion.md)
 
-## Qué viene después
+## Completa tu recorrido
 
-**15 · Práctica avanzada: respaldo restaurado y control de acceso con datos ficticios** (pendiente).
+La ruta editorial está completa. Practica de forma progresiva: [fácil](capitulos/13-practica-facil-consulta-el-catalogo.md), [intermedia](capitulos/14-practica-intermedia-reporte-de-movimientos.md) y [avanzada](capitulos/15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md). Guarda evidencia de cada ejecución real; las pruebas de motor aún están pendientes.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://learn.microsoft.com/en-us/sql/t-sql/functions/serverproperty-transact-sql)

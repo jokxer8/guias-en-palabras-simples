@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 14 capítulos publicados.
+**Estado:** Completa · 15 capítulos publicados.
 
 1. [Distingue la instancia y la base de datos](./01-distingue-instancia-y-base.md)
 2. [Trabaja con tipos, conversiones y texto Unicode](./02-tipos-conversiones-y-texto-unicode.md)
@@ -24,4 +24,6 @@
 
 14. [Práctica intermedia: reporte de movimientos](./14-practica-intermedia-reporte-de-movimientos.md)
 
-**Siguiente:** 15 · Consulta el Plan Maestro (pendiente).
+15. [Práctica avanzada: respaldo restaurado y control de acceso con datos ficticios](./15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md)
+
+**Fin del recorrido:** conserva tus evidencias de práctica. La revisión documental no sustituye la ejecución.
