@@ -50,4 +50,4 @@ Incorpora a Noa (ID 4) y agrega los préstamos 14/1/abierto y 15/4/cerrado. Elab
 
 [Documentación oficial](https://www.sqlite.org/lang_select.html) · [Referencia complementaria](https://www.sqlite.org/lang_aggfunc.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/).
 
-[← Anterior](13-practica-facil-lista-prestamos.md) · [Siguiente tema en el Plan Maestro →](../PLAN-MAESTRO.md)
+[← Anterior](13-practica-facil-lista-prestamos.md) · [Siguiente →](15-practica-avanzada-auditoria-reproducible-de-prestamos.md)

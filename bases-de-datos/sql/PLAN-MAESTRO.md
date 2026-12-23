@@ -20,7 +20,7 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 | 12 | [Consulta con parámetros y permisos mínimos](capitulos/12-consulta-con-parametros-y-permisos-minimos.md) (14,22–23,27–28,34–35,51,53–55,58–62) | Publicado |
 | 13 | [Práctica fácil: lista préstamos](capitulos/13-practica-facil-lista-prestamos.md) (práctica integradora) | Publicado |
 | 14 | [Práctica intermedia: informes multi-tabla](capitulos/14-practica-intermedia-informes-multi-tabla.md) (práctica integradora) | Publicado |
-| 15 | Práctica avanzada: auditoría reproducible de préstamos | Pendiente |
+| 15 | [Práctica avanzada: auditoría reproducible de préstamos](capitulos/15-practica-avanzada-auditoria-reproducible-de-prestamos.md) (práctica integradora) | Publicado |
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
@@ -37,3 +37,5 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 **Capítulos 12–13:** Ocho resultados comprobados en SQLite 3.55.0 mediante enlace de parámetros y consultas en memoria; revisión documental de la CLI y otros motores.
 
 **Capítulo 14:** Ejecutado en SQLite 3.55.0 en memoria: 5 resultados de ejemplo y práctica comprobados. No se probaron otros motores.
+
+**Capítulo 15:** Ejecutado en SQLite 3.55.0 en memoria: 11 resultados de ejemplo y práctica comprobados. No se probaron otros motores.
