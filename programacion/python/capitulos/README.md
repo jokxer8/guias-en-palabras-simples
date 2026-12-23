@@ -13,4 +13,6 @@
 
 8. [Lee y escribe archivos de texto](08-lee-y-escribe-archivos-de-texto.md)
 
-**Siguiente (pendiente):** 09 · Entiende los errores y valida entradas.
+9. [Entiende los errores y valida entradas](09-entiende-los-errores-y-valida-entradas.md)
+
+**Siguiente (pendiente):** 10 · Lee una tabla CSV.

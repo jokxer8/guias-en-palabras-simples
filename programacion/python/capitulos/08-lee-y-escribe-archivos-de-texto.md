@@ -1,6 +1,6 @@
 # 08 · Lee y escribe archivos de texto
 
-[← Capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Entiende los errores y valida entradas.
+[← Capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 09 →](09-entiende-los-errores-y-valida-entradas.md)
 
 Hasta ahora el resultado se mostraba en la terminal. Si cierras la ventana, puedes perderlo. Hoy guardarás una nota con acentos y comprobarás que puedes recuperar su contenido. Crea una carpeta nueva de práctica y conserva allí el programa y su archivo de prueba; no utilices documentos reales.
 
@@ -62,4 +62,4 @@ Guarda y recupera la frase «Préstamos: 7» en un archivo nuevo llamado `presta
 
 Fuente: [Tutorial oficial de Python: lectura y escritura de archivos](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files).
 
-[← Capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Entiende los errores y valida entradas.
+[← Capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 09 →](09-entiende-los-errores-y-valida-entradas.md)
