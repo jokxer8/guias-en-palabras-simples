@@ -58,4 +58,4 @@ Además del listado, resuelve estos retos breves. Si todavía no dominas alguno,
 
 [Documentación oficial](https://dev.mysql.com/doc/refman/8.4/en/select.html) · [Referencia complementaria](https://dev.mysql.com/doc/refman/8.4/en/fixed-point-types.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/).
 
-[← Anterior](12-crea-una-cuenta-con-acceso-de-lectura.md) · [Siguiente tema en el Plan Maestro →](../PLAN-MAESTRO.md)
+[← Anterior](12-crea-una-cuenta-con-acceso-de-lectura.md) · [Siguiente →](14-practica-intermedia-validacion-de-pedidos-por-zona-fecha.md)
