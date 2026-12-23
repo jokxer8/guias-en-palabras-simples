@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 13 capítulos publicados.
+**Estado:** En desarrollo · 14 capítulos publicados.
 
 1. [Ubícate en una sesión de psql](./01-ubicate-en-una-sesion-de-psql.md)
 2. [Elige tipos exactos y booleanos](./02-elige-tipos-exactos-y-booleanos.md)
@@ -22,4 +22,6 @@
 
 13. [Práctica fácil: consulta una estación](./13-practica-facil-consulta-una-estacion.md)
 
-**Siguiente:** 14 · Consulta el Plan Maestro (pendiente).
+14. [Práctica intermedia: demanda por horario y mantenimiento](./14-practica-intermedia-demanda-por-horario-y-mantenimiento.md)
+
+**Siguiente:** 15 · Consulta el Plan Maestro (pendiente).
