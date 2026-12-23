@@ -56,4 +56,4 @@ Además del listado, resuelve estos retos breves. Si todavía no dominas alguno,
 
 [Documentación oficial](https://www.sqlite.org/lang_select.html) · [Referencia complementaria](https://goalkicker.com/SQLBook/) · [Índice GoalKicker](https://goalkicker.com/SQLBook/).
 
-[← Anterior](12-consulta-con-parametros-y-permisos-minimos.md) · [Siguiente tema en el Plan Maestro →](../PLAN-MAESTRO.md)
+[← Anterior](12-consulta-con-parametros-y-permisos-minimos.md) · [Siguiente →](14-practica-intermedia-informes-multi-tabla.md)

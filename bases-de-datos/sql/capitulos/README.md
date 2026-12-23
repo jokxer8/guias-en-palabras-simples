@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 13 capítulos publicados.
+**Estado:** En desarrollo · 14 capítulos publicados.
 
 1. [Elige columnas de una tabla](./01-elige-columnas-de-una-tabla.md)
 2. [Nombra columnas y entiende los tipos y NULL](./02-nombra-columnas-tipos-y-null.md)
@@ -20,4 +20,6 @@
 
 13. [Práctica fácil: lista préstamos](./13-practica-facil-lista-prestamos.md)
 
-**Siguiente:** 14 · Práctica intermedia: informes multi-tabla (pendiente).
+14. [Práctica intermedia: informes multi-tabla](./14-practica-intermedia-informes-multi-tabla.md)
+
+**Siguiente:** 15 · Práctica avanzada: auditoría reproducible de préstamos (pendiente).
