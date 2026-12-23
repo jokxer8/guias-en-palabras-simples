@@ -4,7 +4,7 @@
 
 [← Documentación técnica](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 13 capítulos publicados.
+**Estado:** En desarrollo · 14 capítulos publicados de 15.
 
 De texto fuente a un documento PDF.
 
@@ -16,7 +16,7 @@ Un editor de texto y una distribución de LaTeX que incluya pdfLaTeX. No se nece
 
 [Abre el primer capítulo](capitulos/01-compila-tu-primer-pdf.md).
 
-**Último capítulo:** [13 · Práctica fácil: prepara una ficha reproducible](capitulos/13-practica-facil-prepara-una-ficha.md).
+**Último capítulo:** [14 · Práctica intermedia: informe con tabla, fórmula y citas](capitulos/14-practica-intermedia-informe-con-tabla-formula-y-citas.md).
 
 ## Tu ruta de aprendizaje
 

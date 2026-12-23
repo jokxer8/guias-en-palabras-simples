@@ -63,4 +63,4 @@ Entrega el .tex y el PDF si puedes compilar, más tu README y bocetos. La gráfi
 
 [Referencia técnica](https://www.latex-project.org/help/documentation/) · [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/).
 
-[← Anterior](12-explora-la-notacion-musical.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](12-explora-la-notacion-musical.md) · [Siguiente →](14-practica-intermedia-informe-con-tabla-formula-y-citas.md)
