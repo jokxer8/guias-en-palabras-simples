@@ -4,7 +4,7 @@
 
 [← Sistemas operativos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 13 capítulos publicados.
+**Estado:** Ruta editorial completada · 14 capítulos publicados de 14.
 
 Automatiza trabajando con objetos.
 
@@ -16,7 +16,7 @@ PowerShell moderno y una carpeta de prueba con archivos inventados. Las diferenc
 
 [Abre el primer capítulo](capitulos/01-reconoce-la-consola-y-sus-objetos.md).
 
-**Último capítulo:** [13 · Práctica intermedia: identifica duplicados sin borrar](capitulos/13-practica-intermedia-identifica-duplicados.md).
+**Último capítulo:** [14 · Práctica avanzada: comando de revisión con WhatIf, Pester y salida auditable](capitulos/14-practica-avanzada-comando-de-revision-auditable.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Revisa dos archivos de prueba: uno vacío y otro con datos. El vacío debe mostr
 
 ## Qué viene después
 
-Consulta los temas pendientes en el [Plan Maestro](PLAN-MAESTRO.md). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+La ruta editorial tiene todos sus capítulos publicados. Completa las prácticas fácil, intermedia y avanzada, y consulta las comprobaciones pendientes en el [Plan Maestro](PLAN-MAESTRO.md). Publicación no equivale a ejecución de todos los ejemplos.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.management/get-childitem)
