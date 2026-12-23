@@ -1,6 +1,6 @@
 # 09 · Entiende los errores y valida entradas
 
-[← Capítulo 08](08-lee-y-escribe-archivos-de-texto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 10 · Lee una tabla CSV.
+[← Capítulo 08](08-lee-y-escribe-archivos-de-texto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 10 →](10-lee-una-tabla-csv.md)
 
 Imagina que tu programa de cuadernos pregunta cuántos vas a comprar. Si escribes «tres» en lugar de 3, no puede convertir ese texto en un entero. Si intentas recuperar una nota que todavía no existe, tampoco puede abrirla. Son problemas distintos y necesitan mensajes distintos. Hoy aprenderás a reconocerlos y a comunicar qué puede hacer la persona que usa el programa.
 
@@ -81,4 +81,4 @@ Una caja contiene 12 lápices. A diferencia de los cuadernos, se exige pedir al 
 
 Fuente: [Tutorial oficial de Python: errores y excepciones](https://docs.python.org/3/tutorial/errors.html#handling-exceptions).
 
-[← Capítulo 08](08-lee-y-escribe-archivos-de-texto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 10 · Lee una tabla CSV.
+[← Capítulo 08](08-lee-y-escribe-archivos-de-texto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 10 →](10-lee-una-tabla-csv.md)

@@ -15,4 +15,6 @@
 
 9. [Entiende los errores y valida entradas](09-entiende-los-errores-y-valida-entradas.md)
 
-**Siguiente (pendiente):** 10 · Lee una tabla CSV.
+10. [Lee una tabla CSV](10-lee-una-tabla-csv.md)
+
+**Siguiente (pendiente):** 11 · Guarda datos en JSON.
