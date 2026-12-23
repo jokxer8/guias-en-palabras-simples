@@ -1,6 +1,6 @@
 # 13 · Práctica fácil: consulta el catálogo
 
-[Inicio](../README.md) · [← Anterior](12-separa-roles-privacidad-y-operacion.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[Inicio](../README.md) · [← Anterior](12-separa-roles-privacidad-y-operacion.md) · [Índice](README.md) · [Siguiente →](14-practica-intermedia-reporte-de-movimientos.md)
 
 Un taller ficticio necesita identificar qué piezas están por agotarse. Pondrás a prueba tus consultas sin tocar inventarios de verdad. También repasarás decisiones de almacenamiento, mantenimiento y protección.
 
@@ -46,4 +46,4 @@ En otra sesión crea arandela 3, tuerca 5 y tornillo 1. Muestra las piezas con m
 
 [SELECT T-SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql) · [CREATE TABLE](https://learn.microsoft.com/en-us/sql/t-sql/statements/create-table-transact-sql) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/).
 
-[← Anterior](12-separa-roles-privacidad-y-operacion.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[← Anterior](12-separa-roles-privacidad-y-operacion.md) · [Índice](README.md) · [Siguiente →](14-practica-intermedia-reporte-de-movimientos.md)

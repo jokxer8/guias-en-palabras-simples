@@ -19,8 +19,8 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 | 11 | [Restaura una copia en una base aislada](capitulos/11-restaura-una-copia-en-una-base-aislada.md) (23–24) | Publicado |
 | 12 | [Distingue disponibilidad, respaldo y acceso remoto](capitulos/12-distingue-disponibilidad-respaldo-y-acceso-remoto.md) (27–29) | Publicado |
 | 13 | [Práctica fácil: consulta una estación](capitulos/13-practica-facil-consulta-una-estacion.md)  | Publicado |
-| 14 | Práctica intermedia: demanda por horario y mantenimiento | Pendiente |
-| 15 | Práctica avanzada: recuperar el catálogo y verificarlo | Pendiente |
+| 14 | [Práctica intermedia: demanda por horario y mantenimiento](capitulos/14-practica-intermedia-demanda-por-horario-y-mantenimiento.md) | Publicado |
+| 15 | [Práctica avanzada: recuperar el catálogo y verificarlo](capitulos/15-practica-avanzada-recupera-el-catalogo-y-verificalo.md) | Publicado |
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
@@ -31,3 +31,7 @@ El [índice del libro de referencia](https://goalkicker.com/PostgreSQLBook/) ori
 **Capítulos 06–07:** Revisión documental; ejecución en su entorno pendiente.
 
 **Capítulos 08–13:** Revisión documental; ejecución en su entorno pendiente.
+
+**Capítulos 14–15:** Revisión documental; ejecución en su entorno pendiente.
+
+**Estado editorial:** 15 de 15 capítulos publicados. La ejecución de las prácticas sigue pendiente en el motor correspondiente.

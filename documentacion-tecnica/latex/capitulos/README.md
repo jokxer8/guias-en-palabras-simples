@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 13 capítulos publicados.
+**Estado:** Ruta editorial completada · 15 capítulos publicados de 15.
 
 1. [Compila tu primer PDF](./01-compila-tu-primer-pdf.md)
 2. [Prepara la portada de tu primer informe](./02-prepara-la-portada-de-tu-primer-informe.md)
@@ -22,4 +22,8 @@
 
 13. [Práctica fácil: prepara una ficha reproducible](./13-practica-facil-prepara-una-ficha.md)
 
-**Siguiente:** [Consulta el Plan Maestro](../PLAN-MAESTRO.md).
+14. [Práctica intermedia: informe con tabla, fórmula y citas](./14-practica-intermedia-informe-con-tabla-formula-y-citas.md)
+
+15. [Práctica avanzada: entrega reproducible más presentación](./15-practica-avanzada-entrega-reproducible-y-presentacion.md)
+
+**Resumen:** [Consulta el Plan Maestro](../PLAN-MAESTRO.md).

@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**8 publicados · 10 pendientes.** No necesitas conocimientos previos.
+**10 publicados · 8 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado |
 |---:|---|---|---|
@@ -14,8 +14,8 @@
 | 06 | [Divide el trabajo en funciones](capitulos/06-divide-el-trabajo-en-funciones.md) | Llamar la misma función con dos datos distintos y comprobar lo que devuelve. | Publicado |
 | 07 | [Organiza datos con listas y diccionarios](capitulos/07-organiza-datos-con-listas-y-diccionarios.md) | Representar productos y consultar sus cantidades sin confundir su nombre con su número. | Publicado |
 | 08 | [Lee y escribe archivos de texto](capitulos/08-lee-y-escribe-archivos-de-texto.md) | Abrir un archivo UTF-8 en una carpeta de práctica, escribir y recuperar el contenido. | Publicado |
-| 09 | Entiende los errores y valida entradas | Distinguir un valor inválido de un archivo ausente y mostrar un mensaje útil en vez de ocultar el error. | Pendiente |
-| 10 | Lee una tabla CSV | Distinguir filas correctas de filas incompletas y contar cada grupo. | Pendiente |
+| 09 | [Entiende los errores y valida entradas](capitulos/09-entiende-los-errores-y-valida-entradas.md) | Distinguir un valor inválido de un archivo ausente y mostrar un mensaje útil en vez de ocultar el error. | Publicado |
+| 10 | [Lee una tabla CSV](capitulos/10-lee-una-tabla-csv.md) | Distinguir filas correctas de filas incompletas y contar cada grupo. | Publicado |
 | 11 | Guarda datos en JSON | Volver a leer datos guardados y distinguir un documento inválido de una lista vacía. | Pendiente |
 | 12 | Separa un programa en módulos | Importar una función propia sin ejecutar accidentalmente el programa entero. | Pendiente |
 | 13 | Crea un entorno de práctica aislado | Crear y reconocer un entorno virtual sin cambiar la instalación del sistema. | Pendiente |

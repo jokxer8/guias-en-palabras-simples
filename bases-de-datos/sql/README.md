@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 13 capítulos publicados.
+**Estado:** Recorrido editorial completo · 15 capítulos publicados.
 
 Consulta datos con el lenguaje SQL.
 
@@ -16,7 +16,7 @@ Una sesión desechable de SQLite para el primer ejemplo. No hace falta un servid
 
 [Abre el primer capítulo](capitulos/01-elige-columnas-de-una-tabla.md).
 
-**Último capítulo:** [13 · Práctica fácil: lista préstamos](capitulos/13-practica-facil-lista-prestamos.md).
+**Último capítulo:** [15 · Práctica avanzada: auditoría reproducible de préstamos](capitulos/15-practica-avanzada-auditoria-reproducible-de-prestamos.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Tres libros tienen código, título y disponibilidad. Muestra título y disponib
 
 ## Qué viene después
 
-**14 · Práctica intermedia: informes multi-tabla** (pendiente). El Plan Maestro pone los temas en orden y reserva las prácticas fácil, intermedia y avanzada para el final.
+El recorrido de 15 capítulos está publicado. Completa las tres prácticas integradoras, conserva tus evidencias y vuelve a los capítulos que necesites reforzar. Las prácticas de cierre se verificaron en SQLite; otros motores requieren su propia prueba.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://www.sqlite.org/lang_select.html)

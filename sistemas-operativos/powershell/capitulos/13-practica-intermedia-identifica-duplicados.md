@@ -47,4 +47,4 @@ Prepara otros cuatro nombres: `original.txt`, `respaldo.txt` y `copia2.txt` como
 
 [Referencia técnica](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash) · [Export-Csv](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/export-csv) · [Group-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/group-object) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/).
 
-[← Anterior](12-practica-facil-inventaria-archivos.md) · [Lo que sigue →](../PLAN-MAESTRO.md)
+[← Anterior](12-practica-facil-inventaria-archivos.md) · [Siguiente →](14-practica-avanzada-comando-de-revision-auditable.md)

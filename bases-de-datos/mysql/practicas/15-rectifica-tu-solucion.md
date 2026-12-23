@@ -1,0 +1,19 @@
+# 15 · Rectifica tu solución
+
+[← Capítulo](../capitulos/15-practica-avanzada-restauracion-verificada-con-innodb.md) · [Pistas](15-pistas.md)
+
+Después de preparar el caso de práctica como indica el capítulo, compara tus consultas con esta propuesta:
+
+```sql
+INSERT INTO productos VALUES (3,'Jugo');
+INSERT INTO movimientos VALUES (4,3,4),(5,3,6);
+SELECT id,nombre FROM productos ORDER BY id;
+SELECT id,producto_id,cantidad FROM movimientos ORDER BY id;
+SELECT p.id,COUNT(*) AS filas,SUM(m.cantidad) AS unidades
+FROM productos AS p JOIN movimientos AS m ON p.id=m.producto_id GROUP BY p.id ORDER BY p.id;
+SELECT COUNT(*),SUM(cantidad) FROM movimientos;
+```
+
+En origen y destino: productos 1/Agua, 2/Té, 3/Jugo; movimientos 1/1/5, 2/1/2, 3/2/3, 4/3/4, 5/3/6. Resumen 1/2/7, 2/1/3, 3/2/10, total 5/20. Tras repetir los comandos del capítulo con los nombres y archivo nuevos, ejecuta en el destino `INSERT INTO movimientos VALUES (99,999,1);`: debe producir un error de clave externa, y los cinco movimientos deben permanecer. Si acepta la fila, el control de integridad falló. Contrasta SHOW CREATE TABLE de ambos orígenes (los nombres automáticos de restricciones pueden variar); revisa motor y relación, no solo el tamaño del archivo. El volcado de una base no recupera automáticamente usuarios, permisos, configuraciones ni archivos externos.
+
+Explica el resultado con tus palabras y guarda la evidencia. Los resultados son esperados; no se certificó ejecución en servidor.

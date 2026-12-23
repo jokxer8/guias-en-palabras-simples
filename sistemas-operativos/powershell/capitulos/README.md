@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 13 capítulos publicados.
+**Estado:** Ruta editorial completada · 14 capítulos publicados de 14.
 
 1. [Reconoce la consola y sus objetos](./01-reconoce-la-consola-y-sus-objetos.md)
 2. [Guarda datos en variables tipadas](./02-guarda-datos-en-variables-tipadas.md)
@@ -22,4 +22,6 @@
 
 13. [Práctica intermedia: identifica duplicados sin borrar](./13-practica-intermedia-identifica-duplicados.md)
 
-**Siguiente:** [Consulta el Plan Maestro](../PLAN-MAESTRO.md).
+14. [Práctica avanzada: comando de revisión con WhatIf, Pester y salida auditable](./14-practica-avanzada-comando-de-revision-auditable.md)
+
+**Resumen:** [Consulta el Plan Maestro](../PLAN-MAESTRO.md).

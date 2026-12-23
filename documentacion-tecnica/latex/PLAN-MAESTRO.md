@@ -19,10 +19,10 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 | 11 | [Compila y documenta una herramienta](capitulos/11-compila-y-documenta-una-herramienta.md) (14–15) | Publicado |
 | 12 | [Explora la notación musical como extensión](capitulos/12-explora-la-notacion-musical.md) (17) | Publicado |
 | 13 | [Práctica fácil: prepara una ficha reproducible](capitulos/13-practica-facil-prepara-una-ficha.md) | Publicado |
-| 14 | Práctica intermedia: informe con tabla, fórmula y citas | Pendiente |
-| 15 | Práctica avanzada: entrega reproducible más presentación. No publicar archivos fuente de los libros ni usar servicios de pago | Pendiente |
+| 14 | [Práctica intermedia: informe con tabla, fórmula y citas](capitulos/14-practica-intermedia-informe-con-tabla-formula-y-citas.md) | Publicado |
+| 15 | [Práctica avanzada: entrega reproducible más presentación](capitulos/15-practica-avanzada-entrega-reproducible-y-presentacion.md) | Publicado |
 
-**Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
+**Ruta editorial completada:** todos los capítulos publicados; las pruebas pendientes se registran abajo. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
 **Capítulo 01:** Revisión documental; el entorno de prueba no tiene los formatos de LaTeX necesarios para compilar.
 
@@ -37,3 +37,7 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 **Capítulo 12:** Revisión documental. Compilación pendiente: no se ejecutó el ejemplo en una distribución TeX.
 
 **Capítulo 13:** Revisión documental. Compilación pendiente: no se ejecutó el ejemplo en una distribución TeX.
+
+**Capítulo 14:** Revisión documental. Compilación pendiente en una distribución TeX.
+
+**Capítulo 15:** Revisión documental. Compilación pendiente en una distribución TeX.

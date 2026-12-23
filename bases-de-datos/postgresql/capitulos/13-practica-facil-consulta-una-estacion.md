@@ -1,6 +1,6 @@
 # 13 · Práctica fácil: consulta una estación
 
-[Inicio](../README.md) · [← Anterior](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[Inicio](../README.md) · [← Anterior](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md) · [Índice](README.md) · [Siguiente →](14-practica-intermedia-demanda-por-horario-y-mantenimiento.md)
 
 Ya sabes consultar, organizar datos y reconocer los límites de un entorno. Vamos a repasar con un pequeño inventario de estaciones, sin operar sobre ningún servicio real.
 
@@ -46,4 +46,4 @@ En otra sesión, prepara tres estaciones ficticias: Museo 1, Parque 0 y Puerto 5
 
 [SELECT](https://www.postgresql.org/docs/18/sql-select.html) · [CREATE TABLE](https://www.postgresql.org/docs/18/sql-createtable.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/).
 
-[← Anterior](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[← Anterior](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md) · [Índice](README.md) · [Siguiente →](14-practica-intermedia-demanda-por-horario-y-mantenimiento.md)

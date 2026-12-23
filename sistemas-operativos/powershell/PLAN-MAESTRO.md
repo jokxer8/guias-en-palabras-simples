@@ -19,9 +19,9 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 | 11 | [Comprueba versión y comandos disponibles](capitulos/11-comprueba-version-y-comandos-disponibles.md) (23, 49–52, 60, 70–72) | Publicado |
 | 12 | [Práctica fácil: inventaría archivos](capitulos/12-practica-facil-inventaria-archivos.md) | Publicado |
 | 13 | [Práctica intermedia: identifica duplicados sin borrar](capitulos/13-practica-intermedia-identifica-duplicados.md) | Publicado |
-| 14 | Práctica avanzada: comando de revisión con WhatIf, Pester y salida auditable | Pendiente |
+| 14 | [Práctica avanzada: comando de revisión con WhatIf, Pester y salida auditable](capitulos/14-practica-avanzada-comando-de-revision-auditable.md) | Publicado |
 
-**Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
+**Ruta editorial completada:** todos los capítulos publicados; las pruebas pendientes se registran abajo. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
 **Capítulo 01:** Revisión documental con la referencia oficial. Ejecución en el motor o consola correspondiente pendiente.
 
@@ -36,3 +36,5 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 **Capítulo 12:** Revisión documental. Ejecución pendiente: no se ejecutaron estas instrucciones en PowerShell.
 
 **Capítulo 13:** Revisión documental. Ejecución pendiente: no se ejecutaron estas instrucciones en PowerShell.
+
+**Capítulo 14:** Revisión documental. Ejecución en PowerShell y Pester pendiente.
