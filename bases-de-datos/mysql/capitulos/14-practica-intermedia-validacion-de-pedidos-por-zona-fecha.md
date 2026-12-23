@@ -48,4 +48,4 @@ Añade 4/2026-12-02 03:59:00/10.00 y 5/2026-12-02 04:00:00/15.00. Construye un i
 
 [Documentación oficial](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html) · [Referencia complementaria](https://dev.mysql.com/doc/refman/8.4/en/datetime.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/).
 
-[← Anterior](13-practica-facil-organiza-el-catalogo.md) · [Siguiente tema en el Plan Maestro →](../PLAN-MAESTRO.md)
+[← Anterior](13-practica-facil-organiza-el-catalogo.md) · [Siguiente →](15-practica-avanzada-restauracion-verificada-con-innodb.md)

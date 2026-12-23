@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 14 capítulos publicados.
+**Estado:** Recorrido editorial completo · 15 capítulos publicados.
 
 1. [Identifica tu servidor y la base seleccionada](./01-identifica-tu-servidor-y-tu-base.md)
 2. [Elige tipos para precios, texto y datos ausentes](./02-elige-tipos-para-precios-texto-y-datos-ausentes.md)
@@ -22,4 +22,6 @@
 
 14. [Práctica intermedia: validación de pedidos por zona/fecha](./14-practica-intermedia-validacion-de-pedidos-por-zona-fecha.md)
 
-**Siguiente:** 15 · Práctica avanzada: restauración verificada con InnoDB (pendiente).
+15. [Práctica avanzada: restauración verificada con InnoDB](./15-practica-avanzada-restauracion-verificada-con-innodb.md)
+
+**Cierre:** recorrido publicado. Revisa las evidencias y las limitaciones de cada práctica.

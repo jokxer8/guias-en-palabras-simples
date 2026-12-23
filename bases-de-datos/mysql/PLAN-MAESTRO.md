@@ -20,7 +20,7 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 | 12 | [Crea una cuenta con acceso de lectura](capitulos/12-crea-una-cuenta-con-acceso-de-lectura.md) (62–67; permisos y TLS sin recuperación administrativa ni bypass) | Publicado |
 | 13 | [Práctica fácil: organiza el catálogo](capitulos/13-practica-facil-organiza-el-catalogo.md) (práctica integradora) | Publicado |
 | 14 | [Práctica intermedia: validación de pedidos por zona/fecha](capitulos/14-practica-intermedia-validacion-de-pedidos-por-zona-fecha.md) (práctica integradora) | Publicado |
-| 15 | Práctica avanzada: restauración verificada con InnoDB | Pendiente |
+| 15 | [Práctica avanzada: restauración verificada con InnoDB](capitulos/15-practica-avanzada-restauracion-verificada-con-innodb.md) (práctica integradora) | Publicado |
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
@@ -37,3 +37,5 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 **Capítulos 12–13:** Revisión documental de MySQL 8.4; la ejecución en servidor de laboratorio y la prueba de acceso quedan pendientes.
 
 **Capítulo 14:** Revisión documental con el manual oficial de MySQL 8.4. Ejecución y restauración de laboratorio pendientes; los resultados indicados son esperados.
+
+**Capítulo 15:** Revisión documental con el manual oficial de MySQL 8.4. Ejecución y restauración de laboratorio pendientes; los resultados indicados son esperados.
