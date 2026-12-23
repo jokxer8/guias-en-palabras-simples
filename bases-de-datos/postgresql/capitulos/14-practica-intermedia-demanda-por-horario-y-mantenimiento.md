@@ -1,6 +1,6 @@
 # 14 · Práctica intermedia: demanda por horario y mantenimiento
 
-[Inicio](../README.md) · [← Anterior](13-practica-facil-consulta-una-estacion.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[Inicio](../README.md) · [← Anterior](13-practica-facil-consulta-una-estacion.md) · [Índice](README.md) · [Siguiente →](15-practica-avanzada-recupera-el-catalogo-y-verificalo.md)
 
 Una estación de bicicletas recibe solicitudes en distintos horarios. Queremos saber cuándo concentra la demanda y si coincide con una ventana de mantenimiento. Un total diario puede ocultar una hora crítica. Hoy conectaremos fechas, agrupaciones y decisiones de mantenimiento en un informe reproducible.
 
@@ -53,4 +53,4 @@ En otra sesión, prepara una tabla temporal con solicitudes de la estación Muse
 
 [Funciones de fecha y hora de PostgreSQL 18](https://www.postgresql.org/docs/18/functions-datetime.html) · [SELECT](https://www.postgresql.org/docs/18/sql-select.html).
 
-[← Anterior](13-practica-facil-consulta-una-estacion.md) · [Índice](README.md) · [Siguiente →](../PLAN-MAESTRO.md)
+[← Anterior](13-practica-facil-consulta-una-estacion.md) · [Índice](README.md) · [Siguiente →](15-practica-avanzada-recupera-el-catalogo-y-verificalo.md)

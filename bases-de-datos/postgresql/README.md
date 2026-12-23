@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 14 capítulos publicados.
+**Estado:** Completa · 15 capítulos publicados.
 
 Usa PostgreSQL desde psql.
 
@@ -16,7 +16,7 @@ El cliente psql y una base de práctica a la que ya tengas acceso. El primer cap
 
 [Abre el primer capítulo](capitulos/01-ubicate-en-una-sesion-de-psql.md).
 
-**Último capítulo:** [14 · Práctica intermedia: demanda por horario y mantenimiento](capitulos/14-practica-intermedia-demanda-por-horario-y-mantenimiento.md).
+**Último capítulo:** [15 · Práctica avanzada: recuperar el catálogo y verificarlo](capitulos/15-practica-avanzada-recupera-el-catalogo-y-verificalo.md).
 
 ## Tu ruta de aprendizaje
 
@@ -42,8 +42,8 @@ Puedes tener una tabla `estaciones` en dos bases. Antes de contar bicicletas, co
 
 [Pistas](practicas/01-pistas.md) · [Rectifica tu solución](practicas/01-rectifica-tu-solucion.md)
 
-## Qué viene después
+## Completa tu recorrido
 
-**15 · Práctica avanzada: recuperar el catálogo y verificarlo** (pendiente).
+La ruta editorial está completa. Practica de forma progresiva: [fácil](capitulos/13-practica-facil-consulta-una-estacion.md), [intermedia](capitulos/14-practica-intermedia-demanda-por-horario-y-mantenimiento.md) y [avanzada](capitulos/15-practica-avanzada-recupera-el-catalogo-y-verificalo.md). Guarda evidencia de cada ejecución real; las pruebas de motor aún están pendientes.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://www.postgresql.org/docs/18/app-psql.html)
