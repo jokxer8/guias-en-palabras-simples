@@ -1,6 +1,6 @@
 # 10 · Lee una tabla CSV
 
-[← Capítulo 09](09-entiende-los-errores-y-valida-entradas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Guarda datos en JSON.
+[← Capítulo 09](09-entiende-los-errores-y-valida-entradas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 11 →](11-guarda-datos-en-json.md)
 
 Una lista de pedidos puede guardarse en una hoja de cálculo y exportarse a un archivo CSV. A veces faltan datos: una fila tiene el producto, pero no la cantidad. Antes de calcular o importar los pedidos conviene saber cuántas filas contienen los campos previstos. Hoy leerás ese archivo como tabla y separarás las filas completas de las incompletas sin cambiar la información original.
 
@@ -83,4 +83,4 @@ Ahora revisa préstamos de una biblioteca. Crea `prestamos.csv` con tres filas: 
 
 Fuente: [Biblioteca estándar de Python: lector CSV](https://docs.python.org/3/library/csv.html#csv.reader).
 
-[← Capítulo 09](09-entiende-los-errores-y-valida-entradas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Guarda datos en JSON.
+[← Capítulo 09](09-entiende-los-errores-y-valida-entradas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 11 →](11-guarda-datos-en-json.md)

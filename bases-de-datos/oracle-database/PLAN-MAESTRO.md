@@ -1,0 +1,31 @@
+# Plan Maestro · Oracle Database desde cero
+
+[Portada](README.md) · [Capítulos](capitulos/README.md)
+
+El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/) orienta este recorrido. Los números entre paréntesis corresponden a capítulos del libro; las explicaciones, diagramas y ejercicios son propios. Las tecnologías históricas se revisarán como panorama, no como recomendaciones actuales. Contrasta siempre con la [documentación oficial](https://docs.oracle.com/en/database/).
+
+| N.º | Capítulo y referencia | Estado |
+|---|---|---|
+| 01 | [Instancia, servicio, esquema y conexión](capitulos/01-instancia-servicio-esquema-y-conexion.md) (1, 5) | Publicado |
+| 02 | [Primera consulta: DUAL y tipos](capitulos/02-consulta-inicial-dual-y-tipos.md) (1, 8) | Publicado |
+| 03 | Fechas, texto y NULL (6–7, 10–11, 21) | Pendiente |
+| 04 | Tablas, claves, restricciones y secuencias (26, 35) | Pendiente |
+| 05 | Combinaciones, paginación y CTE (9, 13–14) | Pendiente |
+| 06 | Funciones, estadísticas y ventanas (17–19) | Pendiente |
+| 07 | Operaciones de filas y transacciones (15–16, 36 (panorama)) | Pendiente |
+| 08 | Bloques PL/SQL y variables (2–3, 43) | Pendiente |
+| 09 | Decisiones, bucles y colecciones (12, 22, 24) | Pendiente |
+| 10 | Procedimientos y funciones (4, 17) | Pendiente |
+| 11 | Cursores y procesamiento por lotes (25, 41) | Pendiente |
+| 12 | Excepciones, registros de error y paquetes (29–31) | Pendiente |
+| 13 | Objetos, jerarquías y disparadores (23, 38–39, 44) | Pendiente |
+| 14 | Diccionario, índices, planes y particiones (5, 27–28, 33 (panorama de particiones)) | Pendiente |
+| 15 | Contexto, SQL dinámico parametrizado, enlaces y permisos (20, 32, 42, 45) | Pendiente |
+| 16 | Data Pump y recuperación; colas y tecnologías antiguas: panorama (34, 37, 40) | Pendiente |
+| 17 | Práctica fácil: catálogo y consultas (integradora) | Pendiente |
+| 18 | Práctica intermedia: reglas y PL/SQL (integradora) | Pendiente |
+| 19 | Práctica avanzada: recuperación y permisos (integradora) | Pendiente |
+
+**Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
+
+**Capítulos 01–02:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.

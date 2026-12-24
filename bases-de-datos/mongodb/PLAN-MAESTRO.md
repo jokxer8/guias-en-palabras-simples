@@ -1,0 +1,29 @@
+# Plan Maestro · MongoDB desde cero
+
+[Portada](README.md) · [Capítulos](capitulos/README.md)
+
+El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orienta este recorrido. Los números entre paréntesis corresponden a capítulos del libro; las explicaciones, diagramas y ejercicios son propios. Las tecnologías históricas se revisarán como panorama, no como recomendaciones actuales. Contrasta siempre con la [documentación oficial](https://www.mongodb.com/docs/manual/).
+
+| N.º | Capítulo y referencia | Estado |
+|---|---|---|
+| 01 | [Documentos, colecciones y conexión local](capitulos/01-documentos-colecciones-y-conexion-local.md) (1, 3) | Publicado |
+| 02 | [Inserta y consulta documentos](capitulos/02-inserta-y-consulta-documentos.md) (2, 4, 6) | Publicado |
+| 03 | Filtra documentos y proyecta campos (4) | Pendiente |
+| 04 | Actualiza documentos con operadores (2, 5) | Pendiente |
+| 05 | Crea condicionalmente con upsert y elimina datos desechables (2, 6) | Pendiente |
+| 06 | Modela colecciones e inspecciona metadatos (3, 7) | Pendiente |
+| 07 | Agrupa mediante etapas (8) | Pendiente |
+| 08 | Índices y planes de consulta (9) | Pendiente |
+| 09 | Operaciones por lotes (10) | Pendiente |
+| 10 | Datos geográficos y motores de almacenamiento: panorama (11–12) | Pendiente |
+| 11 | Conexión de aplicación: controladores y compatibilidad (13–14; Java panorámico, Python solo con base previa) | Pendiente |
+| 12 | Réplica, partición y disponibilidad (15–17) | Pendiente |
+| 13 | Autenticación, autorización y TLS (18–21) | Pendiente |
+| 14 | Copia, restauración y actualización (22–23) | Pendiente |
+| 15 | Práctica fácil: consulta un catálogo (integradora) | Pendiente |
+| 16 | Práctica intermedia: agrupación y modelo (integradora) | Pendiente |
+| 17 | Práctica avanzada: recuperación y permisos (integradora) | Pendiente |
+
+**Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
+
+**Capítulos 01–02:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.

@@ -1,16 +1,16 @@
 # Programación
 
-![Separar datos y pasos → Compilar y organizar → Probar el resultado](assets/mapa-de-la-categoria.svg)
+![Separa datos y pasos → Escribe y ejecuta → Comprueba la salida](assets/mapa-de-la-categoria.svg)
 
 [← Catálogo de guías](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
 Aprende a resolver un problema pequeño antes de escribir un programa grande. Las guías parten de cero y cada capítulo termina con una prueba corta para que puedas comprobar si entendiste lo que hiciste.
 
-**4 guías completas y 1 en desarrollo · 63 capítulos publicados · Cada guía tiene su propio recorrido.**
+**4 guías completas y 4 en desarrollo · 71 capítulos publicados · Cada guía tiene su propio recorrido.**
 
-## Una misma pregunta, cinco herramientas
+## Una misma pregunta, ocho herramientas
 
-Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C te obliga a validar números y archivos; C++ da herramientas para organizar colecciones; C# permite modelar tareas y comprobar cambios en JSON; Python permite empezar con un cálculo y luego revisar archivos de datos.
+Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C te obliga a validar números y archivos; C++ da herramientas para organizar colecciones; C# permite modelar tareas y comprobar cambios en JSON; Python permite empezar con un cálculo y luego revisar archivos de datos. MATLAB añade cálculos por matrices; TypeScript describe los tipos antes de ejecutar JavaScript; Visual Basic .NET ofrece otra manera de escribir aplicaciones de .NET.
 
 ## Elige la guía por lo que quieres hacer
 
@@ -21,6 +21,9 @@ Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C
 | [C++](cpp/README.md) | buscar y modificar entradas por identificador. |
 | [C#](csharp/README.md) | guardar tareas y probar sus reglas. |
 | [Python](python/README.md) | hacer cálculos en un archivo y luego revisar datos. |
+| [MATLAB](matlab/README.md) | calcular con matrices y visualizar datos. |
+| [TypeScript](typescript/README.md) | detectar errores de tipos antes de ejecutar JavaScript. |
+| [Visual Basic .NET](visual-basic-net/README.md) | escribir aplicaciones .NET con una sintaxis textual clara. |
 
 ## ¿Cuál se ajusta a lo que quieres hacer?
 
@@ -29,6 +32,10 @@ Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C
 - **[C++ desde cero](cpp/README.md).** Si te interesa crear programas que organicen datos, como un catálogo de lecturas, comienza con textos y números. No necesitas haber estudiado C. [Empezar](cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) · [Plan Maestro](cpp/PLAN-MAESTRO.md).
 - **[C# desde cero](csharp/README.md).** Si quieres crear aplicaciones de consola con .NET, el primer paso es abrir un proyecto pequeño y comprobar su salida. [Empezar](csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) · [Plan Maestro](csharp/PLAN-MAESTRO.md).
 - **[Python desde cero](python/README.md).** Si nunca programaste, empieza por distinguir el editor de la terminal y hacer aparecer tu primer mensaje. [Empezar](python/capitulos/01-ejecuta-tu-primer-programa.md) · [Plan Maestro](python/PLAN-MAESTRO.md).
+
+- **[MATLAB desde cero](matlab/README.md).** Si quieres calcular con matrices y visualizar datos, empieza por esta ruta. [Empezar](matlab/capitulos/01-entorno-y-primer-calculo.md) · [Plan Maestro](matlab/PLAN-MAESTRO.md).
+- **[TypeScript desde cero](typescript/README.md).** Si quieres detectar errores de tipos antes de ejecutar JavaScript, empieza por esta ruta. [Empezar](typescript/capitulos/01-entorno-y-primer-programa.md) · [Plan Maestro](typescript/PLAN-MAESTRO.md).
+- **[Visual Basic .NET desde cero](visual-basic-net/README.md).** Si quieres escribir aplicaciones .NET con una sintaxis textual clara, empieza por esta ruta. [Empezar](visual-basic-net/capitulos/01-crea-tu-primer-programa.md) · [Plan Maestro](visual-basic-net/PLAN-MAESTRO.md).
 
 ## Pruébalo antes de elegir un lenguaje
 

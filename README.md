@@ -4,7 +4,7 @@
 
 Guías gratuitas en español para aprender tecnología desde cero. Aquí aprendes con ejemplos, haces una práctica y compruebas si funcionó.
 
-**254 capítulos en 16 guías.** Catorce rutas completas, una en desarrollo y el recorrido independiente de PlayStation Vita.
+**272 capítulos en 24 guías.** Catorce rutas completas, nueve en desarrollo y el recorrido independiente de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -12,7 +12,7 @@ Guías gratuitas en español para aprender tecnología desde cero. Aquí aprende
 
 ## Elige tu guía
 
-![Mapa del catálogo: seis categorías y qué puedes aprender en cada una](assets/diagramas/mapa-biblioteca-guias.svg)
+![Mapa del catálogo: ocho categorías y qué puedes aprender en cada una](assets/diagramas/mapa-biblioteca-guias.svg)
 
 | Si hoy quieres… | Prueba este primer paso |
 |---|---|
@@ -21,19 +21,24 @@ Guías gratuitas en español para aprender tecnología desde cero. Aquí aprende
 | Consultar datos sin aprender cuatro motores a la vez | [SQL: elige las columnas de una tabla](bases-de-datos/sql/capitulos/01-elige-columnas-de-una-tabla.md). Primero el lenguaje, después el motor que necesites. |
 | Automatizar una revisión de archivos | [PowerShell: reconoce la consola y sus objetos](sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md), o [Bash: tu primer comando](sistemas-operativos/bash/capitulos/01-que-es-bash.md). |
 | Entregar un informe con formato consistente | [LaTeX: del archivo de texto al PDF](documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md). |
+| Automatizar una hoja de cálculo | [Excel VBA: primer recorrido](automatizacion-de-oficina/excel-vba/README.md). Excel de escritorio, en una copia de prueba. |
+| Entender cómo se construye una aplicación de Windows o se conecta a sus datos | [Plataformas y frameworks](plataformas-y-frameworks/README.md). Distingue plataforma y acceso a datos. |
 | Revisar una consola sin tocar todavía sus datos | [PS Vita: identifica el punto de partida](videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md). |
 
 Busca por tema. Si no sabes nada de programación, [empieza con lápiz y papel](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md).
 
 ### [Programación](programacion/README.md)
 
-Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **63 capítulos** en cinco guías: Algoritmia 13, C 14, C++ 13, C# 13 y Python 10.
+Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **71 capítulos** en ocho guías: Algoritmia 13, C 14, C++ 13, C# 13, Python 12, MATLAB 2, TypeScript 2 y Visual Basic .NET 2.
 
 - **[Algoritmia desde cero](programacion/algoritmia/README.md):** Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 - **[C desde cero](programacion/c/README.md):** Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 - **[C++ desde cero](programacion/cpp/README.md):** Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje.
 - **[C# desde cero](programacion/csharp/README.md):** Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
-- **[Python desde cero](programacion/python/README.md):** Usa Python 3 desde tu primer mensaje hasta un verificador de archivos. En desarrollo, 10 capítulos.
+- **[Python desde cero](programacion/python/README.md):** Usa Python 3 desde tu primer mensaje hasta un verificador de archivos. En desarrollo, 12 capítulos.
+- **[MATLAB desde cero](programacion/matlab/README.md):** Aprende a calcular con matrices y visualizar datos. En desarrollo, 2 capítulos.
+- **[TypeScript desde cero](programacion/typescript/README.md):** Aprende a detectar errores de tipos antes de ejecutar JavaScript. En desarrollo, 2 capítulos.
+- **[Visual Basic .NET desde cero](programacion/visual-basic-net/README.md):** Aprende a escribir aplicaciones .NET con una sintaxis textual clara. En desarrollo, 2 capítulos.
 
 ### [Control de versiones](control-de-versiones/README.md)
 
@@ -48,7 +53,7 @@ Aprende a resolver problemas y a escribir tus primeros programas. Programación 
 
 ### [Bases de datos](bases-de-datos/README.md)
 
-Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Las cuatro rutas están completas, con 15 capítulos cada una y sus prácticas finales publicadas. La ejecución de cada motor se registra por separado.
+Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Las cuatro rutas anteriores están completas, con 15 capítulos cada una. También puedes comenzar [MongoDB](bases-de-datos/mongodb/README.md) para trabajar con documentos u [Oracle Database](bases-de-datos/oracle-database/README.md) para trabajar con SQL y PL/SQL en su entorno. Las dos nuevas rutas tienen 2 capítulos publicados cada una. La ejecución de cada motor se registra por separado.
 
 ### [Documentación técnica](documentacion-tecnica/README.md)
 
@@ -57,6 +62,15 @@ Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por
 ### [Videojuegos y consolas](videojuegos-y-consolas/README.md)
 
 - **[PlayStation Vita](videojuegos-y-consolas/ps-vita-sd2vita/README.md)** · 26 capítulos publicados. Configura la consola y protege tus partidas.
+
+### [Automatización de oficina](automatizacion-de-oficina/README.md)
+
+- **[Excel VBA](automatizacion-de-oficina/excel-vba/README.md)** · En desarrollo, 2 capítulos. Automatiza tareas repetitivas de Excel de escritorio con un libro de prueba.
+
+### [Plataformas y frameworks](plataformas-y-frameworks/README.md)
+
+- **[.NET Framework](plataformas-y-frameworks/dotnet-framework/README.md)** · En desarrollo, 2 capítulos. Distingue el Framework clásico de Windows de .NET moderno y aprende a ejecutar aplicaciones en su entorno.
+- **[Entity Framework 6](plataformas-y-frameworks/entity-framework/README.md)** · En desarrollo, 2 capítulos. Aprende a representar datos con objetos, consultas y un contexto EF6, sin confundirlo con EF Core.
 
 ## Cómo estudiar aquí
 

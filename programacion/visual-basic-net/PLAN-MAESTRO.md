@@ -1,0 +1,28 @@
+# Plan Maestro · Visual Basic .NET desde cero
+
+[← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
+
+**2 publicados · 16 pendientes.** No necesitas conocimientos previos.
+
+| Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
+|---:|---|---|---|---|
+| 01 | [Crea tu primer programa](capitulos/01-crea-tu-primer-programa.md) | Mostrar un mensaje y cambiarlo. | Publicado | 1, 3, 19 |
+| 02 | [Guarda datos y protege sus tipos](capitulos/02-guarda-datos-y-protege-sus-tipos.md) | Declarar datos y localizar conversiones no permitidas. | Publicado | 2, 28–30 |
+| 03 | Opera y convierte valores | Calcular y convertir sin perder información. | Pendiente | 4, 17, 22 |
+| 04 | Decisiones y cortocircuito | Separar decisiones y evitar evaluar cuando no corresponde. | Pendiente | 5–6 |
+| 05 | Fechas, listas, arreglos y enumeraciones | Representar datos de un calendario. | Pendiente | 7–10 |
+| 06 | Bucles y diccionarios | Recorrer elementos y consultar valores. | Pendiente | 11–12 |
+| 07 | Funciones, ByVal, ByRef y recursión | Dividir una tarea y comprobar su resultado. | Pendiente | 18, 20–21 |
+| 08 | Clases y encapsulación | Proteger las reglas de un objeto. | Pendiente | 23, 32 |
+| 09 | Genéricos y LINQ | Filtrar colecciones con tipos claros. | Pendiente | 24, 36 |
+| 10 | Archivos, compresión y Using | Guardar y recuperar datos de práctica. | Pendiente | 13–14, 25, 27, 44 |
+| 11 | Errores y depuración | Localizar el origen de una excepción. | Pendiente | 26, 31, 50 |
+| 12 | Acceso seguro a datos | Leer filas con parámetros. | Pendiente | 15–16, 37 (panorama de conexiones) |
+| 13 | Windows Forms y WPF | Conectar una interfaz a sus datos. | Pendiente | 38–43 (panorama de medios y mapas) |
+| 14 | Hilos, tareas y progreso | Separar trabajo de fondo de la interfaz. | Pendiente | 45–49 |
+| 15 | Pruebas, mantenimiento y extensiones | Comprobar reglas y reconocer extensibilidad. | Pendiente | 33–35, 50–51 |
+| 16 | Prácticas fáciles | Resolver texto, números y decisiones. | Pendiente | 1–6, 19 |
+| 17 | Prácticas intermedias | Combinar funciones, colecciones y archivos. | Pendiente | 7–27, 36 |
+| 18 | Prácticas avanzadas | Entregar programa con datos y pruebas. | Pendiente | 38–51 |
+
+La numeración de la última columna corresponde a los capítulos del [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/). Es una correspondencia temática, no una reproducción del libro. Los temas históricos se revisarán a la luz de la [documentación oficial](https://learn.microsoft.com/en-us/dotnet/visual-basic/), y los contenidos de panorama no implican instalar servicios. Las tres prácticas finales tendrán enunciados, pistas y soluciones por separado. Los estados no certifican la ejecución cuando la evidencia sigue pendiente.

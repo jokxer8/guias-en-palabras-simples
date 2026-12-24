@@ -1,0 +1,30 @@
+# MATLAB desde cero
+
+![En palabras simples · MATLAB desde cero](assets/portada-en-palabras-simples.svg)
+
+[← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** En desarrollo · 2 de 18 capítulos publicados.
+
+Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder elaborar y comprobar un pequeño informe numérico a partir de matrices.
+
+## Antes de empezar
+
+Usa MATLAB de escritorio si ya tienes licencia o MATLAB Online. El acceso institucional no está confirmado; no necesitas comprar nada para leer y planificar las prácticas.
+
+## Tu recorrido inicial
+
+![Primer recorrido: prepara el entorno, escribe y verifica el resultado](assets/mapa-01.svg)
+
+**Evidencia para guardar:** tu archivo de práctica, la salida esperada que anotaste antes de ejecutar y el resultado que obtuviste; si solo pudiste leer, registra esa limitación.
+
+## Empieza aquí
+
+1. [Entorno y primer cálculo](capitulos/01-entorno-y-primer-calculo.md)
+2. [Variables, matrices e índices](capitulos/02-variables-matrices-e-indices.md)
+
+**Siguiente:** Operadores y dimensiones (pendiente).
+
+**Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
+
+**Comprobación:** Revisión documental; ejecución en MATLAB pendiente.

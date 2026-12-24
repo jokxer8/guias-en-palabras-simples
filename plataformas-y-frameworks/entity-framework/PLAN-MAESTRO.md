@@ -1,0 +1,26 @@
+# Plan Maestro · Entity Framework 6 desde cero
+
+[← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
+
+**2 publicados · 14 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
+
+| Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
+|---:|---|---|---|---|
+| 01 | [Distingue entidad, contexto y ORM](capitulos/01-distingue-entidad-contexto-y-orm.md) | Distinguir entidad, conjunto, contexto y motor. | 1 | Publicado |
+| 02 | [Crea tu primer modelo y consulta local](capitulos/02-crea-tu-primer-modelo-y-consulta.md) | Crear una base de laboratorio única y recuperar la fila guardada. | 1, 4, 12 | Publicado |
+| 03 | Comprende convenciones y anotaciones | Predecir la clave y contrastar cómo se mapea una propiedad. | 2, 3 | Pendiente |
+| 04 | Define reglas con Fluent API | Definir una restricción y comprobar su efecto. | 7, 17 | Pendiente |
+| 05 | Relaciona entidades uno a muchos y uno a uno | Representar relaciones y detectar un dato huérfano. | 8, 9 | Pendiente |
+| 06 | Modela muchos a muchos y herencia | Explicar una relación múltiple y sus tablas de unión. | 6, 9 | Pendiente |
+| 07 | Aplica migraciones con respaldo | Inspeccionar una migración antes de aplicarla a una copia. | 5 | Pendiente |
+| 08 | Consulta, proyecta y distingue seguimiento | Consultar solo los campos requeridos y distinguir seguimiento. | 13 | Pendiente |
+| 09 | Gestiona cambios, estados y transacciones | Verificar una transacción en datos desechables. | 14, 15 | Pendiente |
+| 10 | Carga relaciones y evita consultas repetidas | Comparar consultas y detectar repetición evitables. | 16 | Pendiente |
+| 11 | Genera modelos desde una base y usa tipos complejos | Inspeccionar un modelo generado sin cambiar una base real. | 10–12 | Pendiente |
+| 12 | Distingue proveedores y mapeos avanzados | Verificar compatibilidad de proveedor y explicar mapeos. | 18–21 (según proveedor y compatibilidad) | Pendiente |
+| 13 | Mide rendimiento y prueba reglas | Medir una consulta de laboratorio y documentar pruebas. | 22, 23 | Pendiente |
+| 14 | Prácticas fáciles | Resolver casos de entidad y consulta con pistas separadas. | Síntesis 1–4 | Pendiente |
+| 15 | Prácticas intermedias | Combinar relaciones y cambios controlados. | Síntesis 5–10 | Pendiente |
+| 16 | Prácticas avanzadas | Entregar un modelo verificable, consultas, pruebas y documentación. | Síntesis 11–13 | Pendiente |
+
+El recorrido se inspira en el [índice público de GoalKicker](https://goalkicker.com/EntityFrameworkBook/), con temas reorganizados por prerrequisitos y ejemplos propios. Se consulta la [documentación oficial](https://learn.microsoft.com/en-us/ef/ef6/) por capítulo; los apartados históricos se marcan como panorama y no se enseñan como recomendaciones actuales. Las tres prácticas finales tendrán enunciados, pistas y soluciones en archivos separados. Las pendientes indican el orden del aprendizaje, no una fecha. La validación documental es distinta de la ejecución.
