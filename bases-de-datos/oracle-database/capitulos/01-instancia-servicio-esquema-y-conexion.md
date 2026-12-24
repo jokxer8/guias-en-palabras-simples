@@ -1,6 +1,6 @@
 # 01 · Instancia, servicio, esquema y conexión
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Primera consulta: DUAL y tipos
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-consulta-inicial-dual-y-tipos.md)
 
 ## Empieza por la idea
 
@@ -58,4 +58,4 @@ En una sesión autorizada, solicita el esquema y el servicio, sin la columna usu
 
 [Instancia Oracle](https://docs.oracle.com/en/database/oracle/oracle-database/26/cncpt/oracle-database-instance.html) · [SYS_CONTEXT](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/SYS_CONTEXT.html) · [DUAL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Selecting-from-the-DUAL-Table.html) · [FreeSQL](https://www.oracle.com/database/technologies/oracle-free-sql/)
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Primera consulta: DUAL y tipos
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-consulta-inicial-dual-y-tipos.md)
