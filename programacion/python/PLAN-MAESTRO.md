@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**11 publicados · 7 pendientes.** No necesitas conocimientos previos.
+**12 publicados · 6 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado |
 |---:|---|---|---|
@@ -17,7 +17,7 @@
 | 09 | [Entiende los errores y valida entradas](capitulos/09-entiende-los-errores-y-valida-entradas.md) | Distinguir un valor inválido de un archivo ausente y mostrar un mensaje útil en vez de ocultar el error. | Publicado |
 | 10 | [Lee una tabla CSV](capitulos/10-lee-una-tabla-csv.md) | Distinguir filas correctas de filas incompletas y contar cada grupo. | Publicado |
 | 11 | [Guarda datos en JSON](capitulos/11-guarda-datos-en-json.md) | Volver a leer datos guardados y distinguir un documento inválido de una lista vacía. | Publicado |
-| 12 | Separa un programa en módulos | Importar una función propia sin ejecutar accidentalmente el programa entero. | Pendiente |
+| 12 | [Separa un programa en módulos](capitulos/12-separa-un-programa-en-modulos.md) | Importar una función propia sin ejecutar accidentalmente el programa entero. | Publicado |
 | 13 | Crea un entorno de práctica aislado | Crear y reconocer un entorno virtual sin cambiar la instalación del sistema. | Pendiente |
 | 14 | Comprueba las reglas con pruebas | Ver pasar un caso válido y fallar de forma explicable un caso incorrecto. | Pendiente |
 | 15 | Construye un verificador de archivos sencillo | Presentar totales y devolver un estado útil para saber si la revisión terminó bien. | Pendiente |

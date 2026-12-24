@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 11 de 18 capítulos publicados.
+**Estado:** En desarrollo · 12 de 18 capítulos publicados.
 
 No necesitas saber programar ni usar la terminal. Empiezas con un mensaje y una cuenta simple. La meta es leer un archivo de ejemplo, separar sus filas válidas de las inválidas y explicar el resultado con pruebas.
 
@@ -30,6 +30,8 @@ Necesitas una computadora y permiso para instalar Python 3 si no está disponibl
 10. [Lee una tabla CSV](capitulos/10-lee-una-tabla-csv.md).
 
 11. [Guarda datos en JSON](capitulos/11-guarda-datos-en-json.md).
+
+12. [Separa un programa en módulos](capitulos/12-separa-un-programa-en-modulos.md).
 
 Más adelante: organiza archivos y comprueba el resultado.
 

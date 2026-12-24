@@ -1,6 +1,6 @@
 # 11 · Guarda datos en JSON
 
-[← Capítulo 10](10-lee-una-tabla-csv.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 12 · Separa un programa en módulos.
+[← Capítulo 10](10-lee-una-tabla-csv.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 12 →](12-separa-un-programa-en-modulos.md)
 
 En el capítulo anterior leíste una tabla. Pero no todos los datos encajan cómodamente en filas: un pedido contiene un producto, su cantidad y quizás más adelante una lista de artículos. Si quieres guardar esos datos y recuperarlos en otro momento, JSON permite representar listas y campos con nombre en un archivo de texto. Hoy crearás un archivo de pedidos de una papelería ficticia, lo leerás y distinguirás una lista sin pedidos de un documento que no se puede leer.
 
@@ -97,4 +97,4 @@ Una biblioteca desea guardar sus estantes. Cada registro tendrá un nombre y una
 
 Fuente: [Biblioteca estándar de Python: módulo JSON](https://docs.python.org/3/library/json.html).
 
-[← Capítulo 10](10-lee-una-tabla-csv.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 12 · Separa un programa en módulos.
+[← Capítulo 10](10-lee-una-tabla-csv.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 12 →](12-separa-un-programa-en-modulos.md)
