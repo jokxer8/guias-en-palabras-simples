@@ -1,6 +1,6 @@
 # 01 · Crea tu primer programa
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Guarda datos y protege sus tipos
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-guarda-datos-y-protege-sus-tipos.md)
 
 **Meta:** Crear un proyecto de consola, mostrar un saludo y corregir un error de escritura.
 
@@ -75,4 +75,4 @@ En el mismo proyecto cambia el saludo para que diga `Revisión de inventario`. P
 
 Fuentes: [Visual Basic](https://learn.microsoft.com/en-us/dotnet/visual-basic/) · [dotnet new](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-new) · [proyecto de consola](https://learn.microsoft.com/en-us/dotnet/core/tutorials/create-console-app?pivots=vs). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Guarda datos y protege sus tipos
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-guarda-datos-y-protege-sus-tipos.md)
