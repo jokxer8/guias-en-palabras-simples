@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 218" role="img" aria-labelledby="titulo">
+<title id="titulo">TypeScript desde cero · En palabras simples</title>
+<rect width="900" height="218" rx="20" fill="#101A2B"/>
+<path d="M28 32v153" stroke="#7AD4B0" stroke-width="4" stroke-linecap="round"/>
+<g font-family="sans-serif"><text x="51" y="55" font-size="18" letter-spacing="2" fill="#7AD4B0">EN PALABRAS SIMPLES · PROGRAMACIÓN</text>
+<text x="49" y="107" font-weight="700" font-size="38" fill="#F4F6F7">TypeScript desde cero</text>
+<text x="51" y="148" font-size="22" fill="#CBD6E1">De tu primer mensaje a programas con tipos</text>
+<text x="51" y="183" font-size="15" fill="#7AD4B0">LEE · PRACTICA · COMPRUEBA</text></g>
+</svg>

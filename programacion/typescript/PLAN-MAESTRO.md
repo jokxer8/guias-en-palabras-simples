@@ -1,0 +1,30 @@
+# Plan Maestro · TypeScript desde cero
+
+[← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
+
+**1 publicados · 17 pendientes.** No necesitas conocimientos previos.
+
+Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https://goalkicker.com/TypeScriptBook2/) de 2018; números de referencia en la última columna. Se contrasta con la [documentación oficial](https://www.typescriptlang.org/docs/handbook/intro.html). Los ejemplos y diagramas son originales; las tecnologías históricas se distinguen de las prácticas actuales.
+
+| Capítulo | Tema | Comprueba que puedes… | Estado | Capítulos del libro |
+|---:|---|---|---|---|
+| 01 | [JavaScript, TypeScript y primer programa](capitulos/01-entorno-y-primer-programa.md) | Distinguir editor, comprobación, JavaScript generado y salida. | Publicado | 1–2, 20 |
+| 02 | Variables y tipos básicos | Detectar asignaciones incompatibles y calcular un total. | Pendiente | 3, 13 |
+| 03 | Arrays, tuplas y literales | Distinguir listas y posiciones con tipos. | Pendiente | 4, 3 |
+| 04 | Condiciones, uniones, null y estrechamiento | Tratar casos de tipos alternativos y datos ausentes. | Pendiente | 11–12 |
+| 05 | Funciones y retorno | Definir parámetros y resultado comprobable. | Pendiente | 6 |
+| 06 | Objetos e interfaces | Describir una estructura de datos. | Pendiente | 9 |
+| 07 | Clases y composición | Crear objetos que colaboren. | Pendiente | 7 |
+| 08 | Genéricos | Conservar el tipo al reutilizar una función. | Pendiente | 10 |
+| 09 | Enumeraciones y guardas | Limitar estados y refinar tipos. | Pendiente | 5, 12 |
+| 10 | Módulos | Separar y reutilizar una función importada. | Pendiente | 15 |
+| 11 | Configuración tsc y tsconfig estricto | Compilar un proyecto con comprobación estricta. | Pendiente | 20–21, 28 |
+| 12 | Dependencias y tipos declarados | Leer una declaración y verificar compatibilidad. | Pendiente | 14, 16, 19 |
+| 13 | Compilación y panorama web | Reconocer herramientas y rutas web; RequireJS, AngularJS y SystemJS como históricos. | Pendiente | 17, 22–26 |
+| 14 | Decoradores y mixins | Distinguir sintaxis histórica y moderna de decoradores y composición. | Pendiente | 8, 18 |
+| 15 | Depuración y pruebas | Distinguir fallo de tipo y de comportamiento; TSLint histórico. | Pendiente | 27, 29–30 |
+| 16 | Prácticas fáciles | Resolver operaciones, variables y listas tipadas. | Pendiente | Síntesis 01–05 |
+| 17 | Prácticas intermedias | Combinar objetos, clases y funciones genéricas. | Pendiente | Síntesis 06–12 |
+| 18 | Prácticas avanzadas | Organizar proyecto, comprobar tipos y probar comportamiento. | Pendiente | Síntesis 13–15 |
+
+Las prácticas finales serán distintas entre sí y tendrán pistas y soluciones en archivos separados. Las pendientes indican el orden de aprendizaje, no una fecha.
