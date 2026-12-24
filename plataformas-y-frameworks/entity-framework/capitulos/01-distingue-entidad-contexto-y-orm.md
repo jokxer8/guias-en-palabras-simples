@@ -1,6 +1,6 @@
 # 01 · Distingue entidad, contexto y ORM
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Crea tu primer modelo y consulta local
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-crea-tu-primer-modelo-y-consulta.md)
 
 Imagina que una biblioteca pequeña registra libros. En su aplicación, cada libro tiene un identificador y un título; en la base existen filas con esos datos. ¿Cómo pasa la información de una clase escrita en C# a una fila? EF6 es una biblioteca que nos ayuda a relacionar esas dos formas sin eliminar la necesidad de entender la base de datos.
 
@@ -55,4 +55,4 @@ Una sala de herramientas lleva un inventario ficticio. Define en papel una entid
 
 Fuentes: [Documentación EF6](https://learn.microsoft.com/en-us/ef/ef6/) · [Code First con una base nueva](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/workflows/new-database).
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Crea tu primer modelo y consulta local
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-crea-tu-primer-modelo-y-consulta.md)

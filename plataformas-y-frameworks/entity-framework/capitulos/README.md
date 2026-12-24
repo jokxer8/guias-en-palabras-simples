@@ -3,5 +3,6 @@
 [← Portada](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
 1. [Distingue entidad, contexto y ORM](01-distingue-entidad-contexto-y-orm.md)
+2. [Crea tu primer modelo y consulta local](02-crea-tu-primer-modelo-y-consulta.md)
 
-**Siguiente (pendiente):** 02 · Crea tu primer modelo y consulta local.
+**Siguiente (pendiente):** 03 · Comprende convenciones y anotaciones.

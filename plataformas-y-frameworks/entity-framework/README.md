@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 1 de 16 capítulos publicados.
+**Estado:** En desarrollo · 2 de 16 capítulos publicados.
 
 Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
@@ -21,6 +21,7 @@ Para leer no necesitas instalaciones. Para ejecutar el capítulo 02 necesitas Wi
 ## Empieza aquí
 
 1. [Distingue entidad, contexto y ORM](capitulos/01-distingue-entidad-contexto-y-orm.md).
+2. [Crea tu primer modelo y consulta local](capitulos/02-crea-tu-primer-modelo-y-consulta.md).
 
 Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
 
