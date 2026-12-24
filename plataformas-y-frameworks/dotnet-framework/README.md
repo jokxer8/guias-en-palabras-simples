@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 1 de 19 capítulos publicados.
+**Estado:** En desarrollo · 2 de 19 capítulos publicados.
 
 Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
@@ -21,6 +21,7 @@ Windows compatible, Visual Studio con herramientas de desarrollo .NET Framework 
 ## Empieza aquí
 
 1. [Distingue el lenguaje, la biblioteca y el CLR](capitulos/01-distingue-lenguaje-biblioteca-y-clr.md).
+2. [Crea y ejecuta un proyecto C# Framework](capitulos/02-crea-y-ejecuta-un-proyecto-framework.md).
 
 Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
 

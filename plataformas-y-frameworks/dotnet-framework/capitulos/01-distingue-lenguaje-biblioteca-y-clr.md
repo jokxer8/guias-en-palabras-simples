@@ -1,6 +1,6 @@
 # 01 · Distingue el lenguaje, la biblioteca y el CLR
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Crea y ejecuta un proyecto C# Framework
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-crea-y-ejecuta-un-proyecto-framework.md)
 
 Imagina que recibes una aplicación de escritorio que un compañero dejó funcionando en Windows. Te dicen que está hecha en C#, pero eso no te explica todavía qué necesita para arrancar. C# es el idioma de sus instrucciones; .NET Framework aporta el entorno donde se ejecutan. Vamos a reconocer estas piezas antes de abrir un proyecto.
 
@@ -52,4 +52,4 @@ Una biblioteca te entrega un gestor de préstamos escrito en C#, cuyo destino di
 
 Fuentes: [Visión general de Framework](https://learn.microsoft.com/en-us/dotnet/framework/get-started/overview) · [Paquetes de desarrollo](https://learn.microsoft.com/en-us/dotnet/framework/install/guide-for-developers).
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Crea y ejecuta un proyecto C# Framework
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-crea-y-ejecuta-un-proyecto-framework.md)
