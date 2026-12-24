@@ -1,0 +1,31 @@
+# Excel VBA desde cero
+
+![En palabras simples · Excel VBA desde cero](assets/portada-en-palabras-simples.svg)
+
+[← Automatización de oficina](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** En desarrollo · 1 de 17 capítulos publicados.
+
+Aprende a automatizar acciones repetitivas dentro de Excel con Visual Basic para Aplicaciones (VBA). No es Visual Basic .NET: la macro vive en un libro de Excel y trabaja con su modelo de objetos.
+
+## Antes de empezar
+
+Excel de escritorio con VBA y permiso para crear un libro de práctica .xlsm. Excel para la web no ejecuta, crea ni edita macros. PUCMM ofrece Microsoft 365 a estudiantes; comprueba el acceso individual y si incluye Excel de escritorio. No compres ni cambies políticas de seguridad para esta guía.
+
+## Tu recorrido inicial
+
+![Primer recorrido: prepara el entorno, escribe y verifica el resultado](assets/mapa-01.svg)
+
+**Evidencia para guardar:** tu archivo de práctica, la salida esperada que anotaste antes de ejecutar y el resultado que obtuviste; si solo pudiste leer, registra esa limitación.
+
+## Empieza aquí
+
+1. [Crea una macro de práctica segura](capitulos/01-crea-una-macro-de-practica-segura.md)
+
+Más adelante: celdas, rangos y nombres, decisiones y arreglos, recorre filas y detecta la última fila.
+
+**Prueba:** Cambia el saludo de una macro propia, sin modificar hojas.
+
+**Comprobación:** capítulos revisados con documentación oficial. Ejecución en el entorno indicado pendiente.
+
+Referencia principal: [documentación oficial](https://learn.microsoft.com/en-us/office/vba/api/overview/excel).
