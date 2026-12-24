@@ -1,6 +1,6 @@
 # 01 · Documentos, colecciones y conexión local
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Inserta y consulta documentos
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-inserta-y-consulta-documentos.md)
 
 ## Empieza por la idea
 
@@ -66,4 +66,4 @@ En el mismo servidor, selecciona una base desechable distinta llamada museo_lab.
 
 [Conexión oficial](https://www.mongodb.com/docs/mongodb-shell/connect/) · [Documentos](https://www.mongodb.com/docs/manual/core/document/) · [Nombre de base](https://www.mongodb.com/docs/manual/reference/method/db.getName/) · [Versión](https://www.mongodb.com/docs/manual/reference/method/db.version/)
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Inserta y consulta documentos
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-inserta-y-consulta-documentos.md)

@@ -7,7 +7,7 @@ El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orient
 | N.º | Capítulo y referencia | Estado |
 |---|---|---|
 | 01 | [Documentos, colecciones y conexión local](capitulos/01-documentos-colecciones-y-conexion-local.md) (1, 3) | Publicado |
-| 02 | Inserta y consulta documentos (2, 4, 6) | Pendiente |
+| 02 | [Inserta y consulta documentos](capitulos/02-inserta-y-consulta-documentos.md) (2, 4, 6) | Publicado |
 | 03 | Filtra documentos y proyecta campos (4) | Pendiente |
 | 04 | Actualiza documentos con operadores (2, 5) | Pendiente |
 | 05 | Crea condicionalmente con upsert y elimina datos desechables (2, 6) | Pendiente |
@@ -26,4 +26,4 @@ El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orient
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–02:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
