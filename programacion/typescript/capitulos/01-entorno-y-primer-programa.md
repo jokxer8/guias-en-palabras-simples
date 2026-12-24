@@ -1,6 +1,6 @@
 # 01 · JavaScript, TypeScript y primer programa
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** Variables y tipos básicos
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-y-tipos-basicos.md)
 
 **Meta:** Distinguir editor, comprobación, JavaScript generado y salida.
 
@@ -57,4 +57,4 @@ Escribe un mensaje que diga `Listo para practicar`. Antes de ejecutar, indica qu
 
 Fuentes: [TypeScript para principiantes](https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html) · [Primeros pasos con TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-tooling-in-5-minutes.html) · [Playground](https://www.typescriptlang.org/play).
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** Variables y tipos básicos
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-y-tipos-basicos.md)

@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 1 de 18 capítulos publicados.
+**Estado:** En desarrollo · 2 de 18 capítulos publicados.
 
 Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder construir un programa organizado y comprobar sus reglas de tipos y comportamiento.
 
@@ -21,8 +21,9 @@ Un navegador con conexión permite usar el Playground oficial sin instalación. 
 ## Empieza aquí
 
 1. [JavaScript, TypeScript y primer programa](capitulos/01-entorno-y-primer-programa.md)
+2. [Variables y tipos básicos](capitulos/02-variables-y-tipos-basicos.md)
 
-**Siguiente:** Variables y tipos básicos (pendiente).
+**Siguiente:** Arrays, tuplas y literales (pendiente).
 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
