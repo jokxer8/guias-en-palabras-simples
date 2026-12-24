@@ -1,6 +1,6 @@
 # 01 · Crea una macro de práctica segura
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Variables y funciones sencillas
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-y-funciones-sencillas.md)
 
 **Meta:** Guardar un libro de prueba que admite macros, reconocer el editor VBA y mostrar un aviso.
 
@@ -62,4 +62,4 @@ Cambia el mensaje de Saludo a `Inicia la revisión de tareas`. Antes de ejecutar
 
 Fuentes: [Excel VBA](https://learn.microsoft.com/en-us/office/vba/api/overview/excel) · [MsgBox](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/msgbox-function) · [Excel web y macros](https://support.microsoft.com/en-us/excel/work-with-vba-macros-in-excel-for-the-web) · [Mostrar pestaña Programador](https://support.microsoft.com/en-us/office/show-the-developer-tab-e1192344-5e56-4d45-931b-e5fd9bea2d45). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 02 · Variables y funciones sencillas
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-y-funciones-sencillas.md)

@@ -2,12 +2,12 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**1 publicados · 16 pendientes.** No necesitas conocimientos previos.
+**2 publicados · 15 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
 | 01 | [Crea una macro de práctica segura](capitulos/01-crea-una-macro-de-practica-segura.md) | Ejecutar un mensaje en un libro propio. | Publicado | 1, 24, 27 |
-| 02 | Variables y funciones sencillas | Reconocer variables y usar una función de texto. | Pendiente | 1, 28, 30–31 |
+| 02 | [Variables y funciones sencillas](capitulos/02-variables-y-funciones-sencillas.md) | Reconocer variables y usar una función de texto. | Publicado | 1, 28, 30–31 |
 | 03 | Celdas, rangos y nombres | Leer dos celdas de una hoja propia. | Pendiente | 4–5 |
 | 04 | Decisiones y arreglos | Separar registros según una condición. | Pendiente | 2–3 |
 | 05 | Recorre filas y detecta la última fila | Contar datos sin asumir un tamaño fijo. | Pendiente | 14 |
