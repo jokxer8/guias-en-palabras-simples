@@ -1,6 +1,6 @@
 # 01 · Entorno y primer cálculo
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** Variables, matrices e índices
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-matrices-e-indices.md)
 
 **Meta:** Obtener 24 y ejecutar un archivo .m.
 
@@ -63,4 +63,4 @@ Tienes tres cajas de nueve marcadores. Predice el total, crea `marcadores.m` y m
 
 Fuentes: [Inicio en MATLAB](https://www.mathworks.com/help/matlab/getting-started-with-matlab.html) · [Scripts](https://www.mathworks.com/help/matlab/matlab_prog/create-scripts.html) · [disp](https://www.mathworks.com/help/matlab/ref/disp.html).
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** Variables, matrices e índices
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-matrices-e-indices.md)

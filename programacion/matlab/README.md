@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 1 de 18 capítulos publicados.
+**Estado:** En desarrollo · 2 de 18 capítulos publicados.
 
 Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder elaborar y comprobar un pequeño informe numérico a partir de matrices.
 
@@ -21,8 +21,9 @@ Usa MATLAB de escritorio si ya tienes licencia o MATLAB Online. El acceso instit
 ## Empieza aquí
 
 1. [Entorno y primer cálculo](capitulos/01-entorno-y-primer-calculo.md)
+2. [Variables, matrices e índices](capitulos/02-variables-matrices-e-indices.md)
 
-**Siguiente:** Variables, matrices e índices (pendiente).
+**Siguiente:** Operadores y dimensiones (pendiente).
 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
