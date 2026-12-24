@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 218" role="img" aria-labelledby="titulo">
-<title id="titulo">MATLAB desde cero · En palabras simples</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 218" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">MATLAB desde cero · En palabras simples</title><desc id="descripcion">EN PALABRAS SIMPLES · PROGRAMACIÓN. MATLAB desde cero. De un cálculo a analizar datos numéricos. LEE · PRACTICA · COMPRUEBA</desc>
 <rect width="900" height="218" rx="20" fill="#101A2B"/>
 <path d="M28 32v153" stroke="#7AD4B0" stroke-width="4" stroke-linecap="round"/>
 <g font-family="sans-serif"><text x="51" y="55" font-size="18" letter-spacing="2" fill="#7AD4B0">EN PALABRAS SIMPLES · PROGRAMACIÓN</text>

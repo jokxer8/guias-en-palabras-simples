@@ -12,7 +12,15 @@ La colección está pensada para quien empieza de cero, incluso si nunca escribi
 | C desde cero | 14 | 0 | [Compila y ejecuta tu primer programa en C](programacion/c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/c/PLAN-MAESTRO.md) |
 | C++ desde cero | 13 | 0 | [Compila y ejecuta tu primer programa en C++](programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/cpp/PLAN-MAESTRO.md) |
 | C# desde cero | 13 | 0 | [Crea y ejecuta tu primera aplicación en C#](programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) | [Plan Maestro](programacion/csharp/PLAN-MAESTRO.md) |
-| Python desde cero | 10 | 8 | [Ejecuta tu primer programa en Python](programacion/python/capitulos/01-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/python/PLAN-MAESTRO.md) |
+| Python desde cero | 12 | 6 | [Ejecuta tu primer programa en Python](programacion/python/capitulos/01-ejecuta-tu-primer-programa.md) | [Plan Maestro](programacion/python/PLAN-MAESTRO.md) |
+| MATLAB desde cero | 2 | 16 | [Entorno y primer cálculo](programacion/matlab/capitulos/01-entorno-y-primer-calculo.md) | [Plan Maestro](programacion/matlab/PLAN-MAESTRO.md) |
+| TypeScript desde cero | 2 | 16 | [JavaScript, TypeScript y primer programa](programacion/typescript/capitulos/01-entorno-y-primer-programa.md) | [Plan Maestro](programacion/typescript/PLAN-MAESTRO.md) |
+| Visual Basic .NET desde cero | 2 | 16 | [Crea tu primer programa](programacion/visual-basic-net/capitulos/01-crea-tu-primer-programa.md) | [Plan Maestro](programacion/visual-basic-net/PLAN-MAESTRO.md) |
+| MongoDB desde cero | 2 | 15 | [Documentos, colecciones y conexión local](bases-de-datos/mongodb/capitulos/01-documentos-colecciones-y-conexion-local.md) | [Plan Maestro](bases-de-datos/mongodb/PLAN-MAESTRO.md) |
+| Oracle Database desde cero | 2 | 17 | [Instancia, servicio, esquema y conexión](bases-de-datos/oracle-database/capitulos/01-instancia-servicio-esquema-y-conexion.md) | [Plan Maestro](bases-de-datos/oracle-database/PLAN-MAESTRO.md) |
+| Excel VBA desde cero | 2 | 15 | [Crea una macro de práctica segura](automatizacion-de-oficina/excel-vba/capitulos/01-crea-una-macro-de-practica-segura.md) | [Plan Maestro](automatizacion-de-oficina/excel-vba/PLAN-MAESTRO.md) |
+| .NET Framework desde cero | 2 | 17 | [Distingue el lenguaje, la biblioteca y el CLR](plataformas-y-frameworks/dotnet-framework/capitulos/01-distingue-lenguaje-biblioteca-y-clr.md) | [Plan Maestro](plataformas-y-frameworks/dotnet-framework/PLAN-MAESTRO.md) |
+| Entity Framework 6 desde cero | 2 | 14 | [Distingue entidad, contexto y ORM](plataformas-y-frameworks/entity-framework/capitulos/01-distingue-entidad-contexto-y-orm.md) | [Plan Maestro](plataformas-y-frameworks/entity-framework/PLAN-MAESTRO.md) |
 | Git desde cero | 13 | 0 | [Guarda tu primer cambio](control-de-versiones/git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](control-de-versiones/git/PLAN-MAESTRO.md) |
 | GitHub desde cero | 29 | 0 | [Crea tu repositorio con un README](control-de-versiones/github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](control-de-versiones/github/PLAN-MAESTRO.md) |
 | Linux de 0 a profesional | 21 | 0 | [Distingue núcleo, distribución y escritorio](sistemas-operativos/linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](sistemas-operativos/linux/PLAN-MAESTRO.md) |
@@ -51,7 +59,15 @@ Después conserva las cuatro preguntas: **¿Por qué?**, **¿Para qué?**, **¿C
 | [C desde cero](programacion/c/PLAN-MAESTRO.md) | Ruta publicada | [14 · Prácticas difíciles: construye y comprueba un inventario](programacion/c/capitulos/14-practicas-dificiles-construye-y-comprueba-un-inventario.md) |
 | [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | Ruta publicada | [13 · Prácticas difíciles: construye un catálogo de lecturas](programacion/cpp/capitulos/13-practicas-dificiles-construye-un-catalogo-de-lecturas.md) |
 | [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | Ruta publicada | [13 · Prácticas difíciles: construye y prueba un gestor de tareas](programacion/csharp/capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md) |
-| [Python desde cero](programacion/python/PLAN-MAESTRO.md) | Publicados 01–10 · [último capítulo](programacion/python/capitulos/10-lee-una-tabla-csv.md) | 11 · Guarda datos en JSON (pendiente) |
+| [Python desde cero](programacion/python/PLAN-MAESTRO.md) | Publicados 01–12 · [último capítulo](programacion/python/capitulos/12-separa-un-programa-en-modulos.md) | 13 · Crea un entorno de práctica aislado (pendiente) |
+| [MATLAB desde cero](programacion/matlab/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](programacion/matlab/capitulos/02-variables-matrices-e-indices.md) | 03 · Operadores y dimensiones (pendiente) |
+| [TypeScript desde cero](programacion/typescript/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](programacion/typescript/capitulos/02-variables-y-tipos-basicos.md) | 03 · Arrays, tuplas y literales (pendiente) |
+| [Visual Basic .NET desde cero](programacion/visual-basic-net/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](programacion/visual-basic-net/capitulos/02-guarda-datos-y-protege-sus-tipos.md) | 03 · Opera y convierte valores (pendiente) |
+| [MongoDB desde cero](bases-de-datos/mongodb/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](bases-de-datos/mongodb/capitulos/02-inserta-y-consulta-documentos.md) | 03 · Filtra documentos y proyecta campos (4) (pendiente) |
+| [Oracle Database desde cero](bases-de-datos/oracle-database/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](bases-de-datos/oracle-database/capitulos/02-consulta-inicial-dual-y-tipos.md) | 03 · Fechas, texto y NULL (6–7, 10–11, 21) (pendiente) |
+| [Excel VBA desde cero](automatizacion-de-oficina/excel-vba/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](automatizacion-de-oficina/excel-vba/capitulos/02-variables-y-funciones-sencillas.md) | 03 · Celdas, rangos y nombres (pendiente) |
+| [.NET Framework desde cero](plataformas-y-frameworks/dotnet-framework/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](plataformas-y-frameworks/dotnet-framework/capitulos/02-crea-y-ejecuta-un-proyecto-framework.md) | 03 · Trabaja con texto, fechas y cultura (pendiente) |
+| [Entity Framework 6 desde cero](plataformas-y-frameworks/entity-framework/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](plataformas-y-frameworks/entity-framework/capitulos/02-crea-tu-primer-modelo-y-consulta.md) | 03 · Comprende convenciones y anotaciones (pendiente) |
 | [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md) |
 | [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md) |
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) |
@@ -64,7 +80,7 @@ Después conserva las cuatro preguntas: **¿Por qué?**, **¿Para qué?**, **¿C
 | [LaTeX desde cero](documentacion-tecnica/latex/PLAN-MAESTRO.md) | Ruta publicada | [15 · Práctica avanzada: entrega reproducible más presentación](documentacion-tecnica/latex/capitulos/15-practica-avanzada-entrega-reproducible-y-presentacion.md) |
 | [PowerShell desde cero](sistemas-operativos/powershell/PLAN-MAESTRO.md) | Ruta publicada | [14 · Práctica avanzada: comando de revisión con WhatIf, Pester y salida auditable](sistemas-operativos/powershell/capitulos/14-practica-avanzada-comando-de-revision-auditable.md) |
 
-Git, GitHub, Linux, Bash y las cuatro rutas de Programación están publicados hasta su práctica final. SQL, MySQL, PostgreSQL, SQL Server, LaTeX y PowerShell ya tienen publicada su práctica final. Python tiene diez capítulos publicados y continúa en desarrollo. Las prácticas de cierre progresan según cada ruta. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
+Git, GitHub, Linux, Bash y las cuatro rutas de Programación están publicados hasta su práctica final. SQL, MySQL, PostgreSQL, SQL Server, LaTeX y PowerShell ya tienen publicada su práctica final. Python tiene doce capítulos publicados y continúa en desarrollo. MATLAB, TypeScript, Visual Basic .NET, MongoDB, Oracle Database, Excel VBA, .NET Framework y Entity Framework 6 comienzan su recorrido con dos capítulos por guía. Sus planes distinguen las tecnologías y ordenan los requisitos antes de las prácticas finales. Las prácticas de cierre progresan según cada ruta. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
 
 ## Cierre práctico de cada guía
 
@@ -81,6 +97,14 @@ Cada guía termina con tres capítulos de práctica que van **después de la rut
 | [C++ desde cero](programacion/cpp/PLAN-MAESTRO.md) | 11 | 12 | 13 |
 | [C# desde cero](programacion/csharp/PLAN-MAESTRO.md) | 11 | 12 | 13 |
 | [Python desde cero](programacion/python/PLAN-MAESTRO.md) | 16 | 17 | 18 |
+| [MATLAB desde cero](programacion/matlab/PLAN-MAESTRO.md) | 16 | 17 | 18 |
+| [TypeScript desde cero](programacion/typescript/PLAN-MAESTRO.md) | 16 | 17 | 18 |
+| [Visual Basic .NET desde cero](programacion/visual-basic-net/PLAN-MAESTRO.md) | 16 | 17 | 18 |
+| [MongoDB desde cero](bases-de-datos/mongodb/PLAN-MAESTRO.md) | 15 | 16 | 17 |
+| [Oracle Database desde cero](bases-de-datos/oracle-database/PLAN-MAESTRO.md) | 17 | 18 | 19 |
+| [Excel VBA desde cero](automatizacion-de-oficina/excel-vba/PLAN-MAESTRO.md) | 15 | 16 | 17 |
+| [.NET Framework desde cero](plataformas-y-frameworks/dotnet-framework/PLAN-MAESTRO.md) | 17 | 18 | 19 |
+| [Entity Framework 6 desde cero](plataformas-y-frameworks/entity-framework/PLAN-MAESTRO.md) | 14 | 15 | 16 |
 | [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | 11 | 12 | 13 |
 | [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | 27 | 28 | 29 |
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | 19 | 20 | 21 |
@@ -165,3 +189,5 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 **22 de diciembre:** Python 07–08 y capítulos 12–13 de SQL, MySQL, PostgreSQL, SQL Server, LaTeX y PowerShell. Se comprobaron ocho casos de Python 3.12.16 y ocho resultados de consultas SQLite 3.55.0 en memoria; las órdenes de la consola SQLite y los otros cinco entornos siguen con revisión documental, no ejecución. LaTeX: se intentó compilar la ficha en un entorno aislado, pero faltaba el formato pdflatex; no se generó PDF. Compilación de las dos prácticas y ejecución de los demás motores pendientes. Catálogo: 241 capítulos en 16 guías.
 
 **23 de diciembre, tanda matutina:** Python 09–10 y cierre editorial de SQL, MySQL, PostgreSQL, SQL Server y LaTeX (14–15) y PowerShell (14). Catálogo: 254 capítulos en 16 guías. Python: 14 comprobaciones con Python 3.12.16 en Linux (entradas y archivos simulados en memoria). SQL: 16 resultados en SQLite 3.55.0 en memoria. MySQL, PostgreSQL, SQL Server, LaTeX y PowerShell: revisión documental, ejecución o compilación pendiente. El cierre de la ruta indica que sus capítulos están publicados, no que se haya ejecutado toda práctica en cada entorno.
+
+**24 de diciembre, tanda matutina:** Python 11–12 y estreno de ocho guías (01–02 por cada una). Catálogo: 272 capítulos en 24 guías, ocho categorías. Python: 26 comprobaciones con Python 3.12.16 en Linux, archivos y módulos simulados en memoria; no certifican acceso físico ni Windows/macOS. TypeScript: siete comprobaciones de salida en Node.js 24.24.0, tres JavaScript equivalentes y cuatro evaluaciones de TypeScript sin comprobación estática; tsc y Playground pendientes. MATLAB, MongoDB, Oracle Database, Visual Basic .NET, Excel VBA, .NET Framework y EF6: revisión documental, ejecución pendiente de sus entornos específicos. Los ocho planes conservan tres prácticas finales, con pistas y soluciones separadas. No se instalaron herramientas ni se activaron cuentas para esta tanda.

@@ -1,6 +1,6 @@
 # 02 · Variables y tipos básicos
 
-[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** Arrays, tuplas y literales
+[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Arrays, tuplas y literales
 
 **Meta:** Detectar asignaciones incompatibles y calcular un total.
 
@@ -61,4 +61,4 @@ Crea un programa nuevo para cinco carpetas de ocho pesos, con un nombre de produ
 
 Fuentes: [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) · [Conceptos básicos](https://www.typescriptlang.org/docs/handbook/2/basic-types.html) · [noEmitOnError](https://www.typescriptlang.org/tsconfig/noEmitOnError.html).
 
-[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** Arrays, tuplas y literales
+[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Arrays, tuplas y literales
