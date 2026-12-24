@@ -1,0 +1,33 @@
+# .NET Framework desde cero
+
+![En palabras simples · .NET Framework desde cero](assets/portada-en-palabras-simples.svg)
+
+[← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
+
+**Estado:** En desarrollo · 1 de 19 capítulos publicados.
+
+Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
+
+## Antes de empezar
+
+Windows compatible, Visual Studio con herramientas de desarrollo .NET Framework y el paquete de destino 4.8, si ya están disponibles. No necesitas instalar nada para leer el capítulo 01. En capítulo 02, podrás ejecutar si el entorno está preparado. Si no lo está, consulta las fuentes oficiales y solicita autorización para instalar.
+
+## Tu recorrido inicial
+
+![Primer recorrido: reconoce las piezas y comprueba el resultado](assets/mapa-01.svg)
+
+**Evidencia para guardar:** la ficha de decisión, el destino y el resultado, distinguiendo la lectura de una ejecución real.
+
+## Empieza aquí
+
+1. [Distingue el lenguaje, la biblioteca y el CLR](capitulos/01-distingue-lenguaje-biblioteca-y-clr.md).
+
+Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
+
+**Prueba:** Antes de ejecutar un programa, identifica su destino. Comprueba que diga .NET Framework 4.8 y no .NET 8; son plataformas diferentes.
+
+**Comprobación:** los primeros temas se han revisado documentalmente; la ejecución real en Windows queda pendiente.
+
+## Referencias
+
+[Documentación oficial](https://learn.microsoft.com/en-us/dotnet/framework/get-started/overview) · [Índice de referencia consultado](https://goalkicker.com/DotNETFrameworkBook/)
