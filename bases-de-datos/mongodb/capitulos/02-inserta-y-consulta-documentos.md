@@ -1,6 +1,6 @@
 # 02 · Inserta y consulta documentos
 
-[← Capítulo 01](01-documentos-colecciones-y-conexion-local.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Filtra documentos y proyecta campos
+[← Capítulo 01](01-documentos-colecciones-y-conexion-local.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Filtra documentos y proyecta campos](03-filtra-documentos-y-proyecta-campos.md)
 
 ## Empieza por la idea
 
@@ -72,4 +72,4 @@ En otra colección nueva de la base de práctica, llamada materiales, registra t
 
 [insertMany](https://www.mongodb.com/docs/manual/reference/method/db.collection.insertMany/) · [find](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/)
 
-[← Capítulo 01](01-documentos-colecciones-y-conexion-local.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Filtra documentos y proyecta campos
+[← Capítulo 01](01-documentos-colecciones-y-conexion-local.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Filtra documentos y proyecta campos](03-filtra-documentos-y-proyecta-campos.md)
