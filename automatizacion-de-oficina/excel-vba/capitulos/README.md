@@ -7,4 +7,6 @@
 
 3. [Celdas, rangos y nombres](03-celdas-rangos-y-nombres.md)
 
-**Siguiente (pendiente):** 04 · Decisiones y arreglos.
+4. [Decisiones y arreglos](04-decisiones-y-arreglos.md)
+
+**Siguiente (pendiente):** 05 · Recorre filas y detecta la última fila.

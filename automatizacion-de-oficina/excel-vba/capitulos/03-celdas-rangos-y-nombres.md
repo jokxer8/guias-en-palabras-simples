@@ -1,6 +1,6 @@
 # 03 · Celdas, rangos y nombres
 
-[← Capítulo 02](02-variables-y-funciones-sencillas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Decisiones y arreglos
+[← Capítulo 02](02-variables-y-funciones-sencillas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 04](04-decisiones-y-arreglos.md)
 
 **Meta:** Leer dos celdas de una hoja propia, acceder por posición o dirección y reconocer un rango con nombre.
 
@@ -71,4 +71,4 @@ En tu hoja propia coloca 4 en B1 y 8 en B2, llama SegundaLista al rango B1 y cre
 
 Fuentes: [Worksheet.Range](https://learn.microsoft.com/en-us/office/vba/api/excel.worksheet.range) · [Worksheet.Cells](https://learn.microsoft.com/en-us/office/vba/api/excel.worksheet.cells) · [ThisWorkbook](https://learn.microsoft.com/en-us/office/vba/api/excel.application.thisworkbook) · [Set](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/set-statement). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Capítulo 02](02-variables-y-funciones-sencillas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Decisiones y arreglos
+[← Capítulo 02](02-variables-y-funciones-sencillas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 04](04-decisiones-y-arreglos.md)
