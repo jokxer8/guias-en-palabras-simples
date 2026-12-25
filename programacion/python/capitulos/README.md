@@ -21,4 +21,6 @@
 
 12. [Separa un programa en módulos](12-separa-un-programa-en-modulos.md)
 
-**Siguiente (pendiente):** 13 · Crea un entorno de práctica aislado.
+13. [Crea un entorno de práctica aislado](13-crea-un-entorno-de-practica-aislado.md)
+
+**Siguiente (pendiente):** 14 · Comprueba las reglas con pruebas.

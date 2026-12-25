@@ -1,6 +1,6 @@
 # 12 · Separa un programa en módulos
 
-[← Capítulo 11](11-guarda-datos-en-json.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Crea un entorno de práctica aislado.
+[← Capítulo 11](11-guarda-datos-en-json.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-crea-un-entorno-de-practica-aislado.md)
 
 Imagina que el programa de pedidos y el de inventario necesitan calcular etiquetas. Si ambos repiten la misma fórmula y mañana cambia, deberías corregir dos archivos. Puedes poner la fórmula en un archivo propio y utilizarla desde distintos programas. Hoy aprenderás a separar una función reutilizable de las instrucciones que muestran resultados, y a decidir cuándo se ejecutan estas últimas.
 
@@ -79,4 +79,4 @@ Para una actividad escolar, cada participante necesita dos hojas. Escribe el mó
 
 Fuente: [Tutorial de Python: módulos y ejecución como programa](https://docs.python.org/3/tutorial/modules.html#executing-modules-as-scripts).
 
-[← Capítulo 11](11-guarda-datos-en-json.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Crea un entorno de práctica aislado.
+[← Capítulo 11](11-guarda-datos-en-json.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-crea-un-entorno-de-practica-aislado.md)
