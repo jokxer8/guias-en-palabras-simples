@@ -1,6 +1,6 @@
 # 02 · Variables y funciones sencillas
 
-[← Capítulo 01](01-crea-una-macro-de-practica-segura.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Celdas, rangos y nombres
+[← Capítulo 01](01-crea-una-macro-de-practica-segura.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 03](03-celdas-rangos-y-nombres.md)
 
 **Meta:** Guardar un texto en una variable y comprobar cuántos caracteres tiene con una función incorporada.
 
@@ -63,4 +63,4 @@ Crea un procedimiento llamado ContarCodigo. Declara un texto y una longitud. Usa
 
 Fuentes: [Dim](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/dim-statement) · [Len](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/len-function) · [Option Explicit](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/option-explicit-statement) · [Conversiones de tipo](https://learn.microsoft.com/en-us/office/vba/language/concepts/getting-started/type-conversion-functions). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Capítulo 01](01-crea-una-macro-de-practica-segura.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Celdas, rangos y nombres
+[← Capítulo 01](01-crea-una-macro-de-practica-segura.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 03](03-celdas-rangos-y-nombres.md)
