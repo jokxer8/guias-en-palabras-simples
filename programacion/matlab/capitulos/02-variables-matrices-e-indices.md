@@ -1,6 +1,6 @@
 # 02 · Variables, matrices e índices
 
-[← Capítulo 01](01-entorno-y-primer-calculo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Operadores y dimensiones
+[← Capítulo 01](01-entorno-y-primer-calculo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 03 · Operadores y dimensiones](03-operadores-y-dimensiones.md)
 
 **Meta:** Seleccionar una celda por fila y columna.
 
@@ -53,4 +53,4 @@ En una tabla distinta, fila 1 representa lunes y fila 2 martes. La primera colum
 
 Fuentes: [Matrices y arreglos](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html) · [Indexación](https://www.mathworks.com/help/matlab/math/array-indexing.html).
 
-[← Capítulo 01](01-entorno-y-primer-calculo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Operadores y dimensiones
+[← Capítulo 01](01-entorno-y-primer-calculo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 03 · Operadores y dimensiones](03-operadores-y-dimensiones.md)

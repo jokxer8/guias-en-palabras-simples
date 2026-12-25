@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 2 de 18 capítulos publicados.
+**Estado:** En desarrollo · 4 de 18 capítulos publicados.
 
 Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder construir un programa organizado y comprobar sus reglas de tipos y comportamiento.
 
@@ -23,8 +23,12 @@ Un navegador con conexión permite usar el Playground oficial sin instalación. 
 1. [JavaScript, TypeScript y primer programa](capitulos/01-entorno-y-primer-programa.md)
 2. [Variables y tipos básicos](capitulos/02-variables-y-tipos-basicos.md)
 
-**Siguiente:** Arrays, tuplas y literales (pendiente).
+3. [Arrays, tuplas y literales](capitulos/03-arrays-tuplas-y-literales.md)
+
+4. [Condiciones, uniones, null y estrechamiento](capitulos/04-condiciones-uniones-null-y-estrechamiento.md)
+
+**Siguiente:** Funciones y retorno (pendiente).
 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
-**Comprobación:** Comprobaciones de salida en Node.js; compilación y verificación estática con tsc y Playground pendientes.
+**Comprobación:** 01–02: comprobaciones de salida en Node.js. 03–04: Se cotejó la sintaxis con la documentación oficial de TypeScript. Se ejecutaron comprobaciones equivalentes del comportamiento JavaScript (14 verificaciones de longitudes, sumas y ramas entre ambos capítulos) en un entorno aislado V8. Compilación TypeScript, diagnósticos estáticos y Playground pendientes.

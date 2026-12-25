@@ -2,14 +2,14 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**2 publicados · 16 pendientes.** No necesitas conocimientos previos.
+**4 publicados · 14 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
 | 01 | [Crea tu primer programa](capitulos/01-crea-tu-primer-programa.md) | Mostrar un mensaje y cambiarlo. | Publicado | 1, 3, 19 |
 | 02 | [Guarda datos y protege sus tipos](capitulos/02-guarda-datos-y-protege-sus-tipos.md) | Declarar datos y localizar conversiones no permitidas. | Publicado | 2, 28–30 |
-| 03 | Opera y convierte valores | Calcular y convertir sin perder información. | Pendiente | 4, 17, 22 |
-| 04 | Decisiones y cortocircuito | Separar decisiones y evitar evaluar cuando no corresponde. | Pendiente | 5–6 |
+| 03 | [Opera y convierte valores](capitulos/03-opera-y-convierte-valores.md) | Calcular y convertir sin perder información. | Publicado | 4, 17, 22 |
+| 04 | [Decisiones y cortocircuito](capitulos/04-decisiones-y-cortocircuito.md) | Separar decisiones y evitar evaluar cuando no corresponde. | Publicado | 5–6 |
 | 05 | Fechas, listas, arreglos y enumeraciones | Representar datos de un calendario. | Pendiente | 7–10 |
 | 06 | Bucles y diccionarios | Recorrer elementos y consultar valores. | Pendiente | 11–12 |
 | 07 | Funciones, ByVal, ByRef y recursión | Dividir una tarea y comprobar su resultado. | Pendiente | 18, 20–21 |

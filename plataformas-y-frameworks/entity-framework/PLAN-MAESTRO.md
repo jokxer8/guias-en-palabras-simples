@@ -2,14 +2,14 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**2 publicados · 14 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
+**4 publicados · 12 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
 | 01 | [Distingue entidad, contexto y ORM](capitulos/01-distingue-entidad-contexto-y-orm.md) | Distinguir entidad, conjunto, contexto y motor. | 1 | Publicado |
 | 02 | [Crea tu primer modelo y consulta local](capitulos/02-crea-tu-primer-modelo-y-consulta.md) | Crear una base de laboratorio única y recuperar la fila guardada. | 1, 4, 12 | Publicado |
-| 03 | Comprende convenciones y anotaciones | Predecir la clave y contrastar cómo se mapea una propiedad. | 2, 3 | Pendiente |
-| 04 | Define reglas con Fluent API | Definir una restricción y comprobar su efecto. | 7, 17 | Pendiente |
+| 03 | [Comprende convenciones y anotaciones](capitulos/03-comprende-convenciones-y-anotaciones.md) | Predecir la clave y contrastar cómo se mapea una propiedad. | 2, 3 | Publicado |
+| 04 | [Define reglas con Fluent API](capitulos/04-define-reglas-con-fluent-api.md) | Definir una restricción y comprobar su efecto. | 7, 17 | Publicado |
 | 05 | Relaciona entidades uno a muchos y uno a uno | Representar relaciones y detectar un dato huérfano. | 8, 9 | Pendiente |
 | 06 | Modela muchos a muchos y herencia | Explicar una relación múltiple y sus tablas de unión. | 6, 9 | Pendiente |
 | 07 | Aplica migraciones con respaldo | Inspeccionar una migración antes de aplicarla a una copia. | 5 | Pendiente |

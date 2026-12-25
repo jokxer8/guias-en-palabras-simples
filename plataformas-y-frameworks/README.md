@@ -4,7 +4,7 @@
 
 [← Catálogo de guías](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
-**2 guías en desarrollo · 4 capítulos publicados.**
+**2 guías en desarrollo · 8 capítulos publicados.**
 
 ## El lenguaje no es toda la aplicación
 

@@ -4,7 +4,7 @@
 
 [← Automatización de oficina](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 2 de 17 capítulos publicados.
+**Estado:** En desarrollo · 4 de 17 capítulos publicados.
 
 Aprende a automatizar acciones repetitivas dentro de Excel con Visual Basic para Aplicaciones (VBA). No es Visual Basic .NET: la macro vive en un libro de Excel y trabaja con su modelo de objetos.
 
@@ -23,7 +23,11 @@ Excel de escritorio con VBA y permiso para crear un libro de práctica .xlsm. Ex
 1. [Crea una macro de práctica segura](capitulos/01-crea-una-macro-de-practica-segura.md)
 2. [Variables y funciones sencillas](capitulos/02-variables-y-funciones-sencillas.md)
 
-Más adelante: celdas, rangos y nombres, decisiones y arreglos, recorre filas y detecta la última fila.
+3. [Celdas, rangos y nombres](capitulos/03-celdas-rangos-y-nombres.md)
+
+4. [Decisiones y arreglos](capitulos/04-decisiones-y-arreglos.md)
+
+Más adelante: recorre filas y detecta la última fila.
 
 **Prueba:** Cambia el saludo de una macro propia, sin modificar hojas.
 

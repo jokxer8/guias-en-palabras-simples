@@ -5,4 +5,8 @@
 1. [Entorno y primer cálculo](01-entorno-y-primer-calculo.md)
 2. [Variables, matrices e índices](02-variables-matrices-e-indices.md)
 
-**Siguiente (pendiente):** 03 · Operadores y dimensiones.
+3. [Operadores y dimensiones](03-operadores-y-dimensiones.md)
+
+4. [Decisiones y ciclos](04-decisiones-y-ciclos.md)
+
+**Siguiente (pendiente):** 05 · Funciones y ayuda.

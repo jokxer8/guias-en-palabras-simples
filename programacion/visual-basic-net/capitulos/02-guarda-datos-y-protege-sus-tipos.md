@@ -1,6 +1,6 @@
 # 02 · Guarda datos y protege sus tipos
 
-[← Capítulo 01](01-crea-tu-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Opera y convierte valores
+[← Capítulo 01](01-crea-tu-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 03](03-opera-y-convierte-valores.md)
 
 **Meta:** Representar cantidades con variables y hacer que el compilador avise sobre tipos incompatibles.
 
@@ -69,4 +69,4 @@ Crea una variante para contar etiquetas: 6 hojas con 8 etiquetas en cada una. El
 
 Fuentes: [Option Strict](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/option-strict-statement) · [Option Explicit](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/option-explicit-statement) · [Option Infer](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/option-infer-statement). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Capítulo 01](01-crea-tu-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Opera y convierte valores
+[← Capítulo 01](01-crea-tu-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 03](03-opera-y-convierte-valores.md)
