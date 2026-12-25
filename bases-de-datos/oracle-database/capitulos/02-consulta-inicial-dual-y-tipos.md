@@ -1,6 +1,6 @@
 # 02 · Primera consulta: DUAL y tipos
 
-[← Capítulo 01](01-instancia-servicio-esquema-y-conexion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Fechas, texto y NULL
+[← Capítulo 01](01-instancia-servicio-esquema-y-conexion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Fechas, texto y NULL](03-fechas-texto-y-null.md)
 
 ## Empieza por la idea
 
@@ -58,4 +58,4 @@ Una sala de lectura cobra 75 pesos por cada una de cinco visitas. Diseña una co
 
 [CAST](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/CAST.html) · [Tipos de datos](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Data-Types.html) · [DUAL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Selecting-from-the-DUAL-Table.html)
 
-[← Capítulo 01](01-instancia-servicio-esquema-y-conexion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Fechas, texto y NULL
+[← Capítulo 01](01-instancia-servicio-esquema-y-conexion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Fechas, texto y NULL](03-fechas-texto-y-null.md)
