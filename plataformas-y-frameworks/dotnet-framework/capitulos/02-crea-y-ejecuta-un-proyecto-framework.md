@@ -1,6 +1,6 @@
 # 02 · Crea y ejecuta un proyecto C# Framework
 
-[← Capítulo 01](01-distingue-lenguaje-biblioteca-y-clr.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Trabaja con texto, fechas y cultura
+[← Capítulo 01](01-distingue-lenguaje-biblioteca-y-clr.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 03 →](03-trabaja-con-texto-fechas-y-cultura.md)
 
 Hoy vamos a transformar una idea en un ejecutable: una librería quiere mostrar cuántos libros hay en dos estantes. No utilizaremos una base de datos ni archivos reales. Vas a comprobar que se construye para .NET Framework 4.8, que calcula correctamente y que puedes reconocer un error antes de ejecutar.
 
@@ -68,4 +68,4 @@ Un almacén de práctica contiene dos cajas de lápices: una con 16 y otra con 8
 
 Fuentes: [Paquetes de destino](https://learn.microsoft.com/en-us/dotnet/framework/install/guide-for-developers) · [Visión general de Framework](https://learn.microsoft.com/en-us/dotnet/framework/get-started/overview).
 
-[← Capítulo 01](01-distingue-lenguaje-biblioteca-y-clr.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Trabaja con texto, fechas y cultura
+[← Capítulo 01](01-distingue-lenguaje-biblioteca-y-clr.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 03 →](03-trabaja-con-texto-fechas-y-cultura.md)
