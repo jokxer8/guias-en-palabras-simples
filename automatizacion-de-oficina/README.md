@@ -4,7 +4,7 @@
 
 [← Catálogo de guías](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
-**1 guía en desarrollo · 2 capítulos publicados.**
+**1 guía en desarrollo · 4 capítulos publicados.**
 
 ## Una tarea repetitiva que puedes comprobar
 

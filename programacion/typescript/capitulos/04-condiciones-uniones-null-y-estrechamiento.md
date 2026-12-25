@@ -45,7 +45,7 @@ Ejecuta Run o, tras compilar correctamente, `node pedido.js`. Esperas 15.
 
 **3.** Cambia únicamente el valor inicial de dato por `null`, comprueba "Sin dato". Cambia por `"Pendiente"` y comprueba ese texto. Finalmente con 0 esperas 0, no "Sin dato". No necesitas convertir el valor nulo.
 
-**4.** Prueba temporalmente el siguiente ejemplo por separado. El compilador estricto debe señalar que el valor puede ser nulo y que la operación no admite todas las alternativas. No lo ejecutes con errores; corrige con las comprobaciones anteriores.
+**4.** Prueba temporalmente el siguiente ejemplo por separado. El compilador estricto debe señalar que no se puede multiplicar el valor nulo. No lo ejecutes con errores; corrige con las comprobaciones anteriores.
 
 ~~~typescript
 let dato: number | string | null = null;

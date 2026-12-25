@@ -24,6 +24,7 @@ Representar una fecha de forma inequívoca, unir dos textos y distinguir un dato
 - El signo `+` aplicado a una fecha y un entero añade días; no está uniendo textos.
 - `||` son dos barras verticales seguidas: une textos. El espacio que quieras mostrar se incluye dentro de las comillas. `TO_CHAR(fecha, 'YYYY-MM-DD')` convierte la fecha en texto con el formato indicado: YYYY es año de cuatro cifras, MM mes de dos y DD día de dos. La coma separa la fecha del formato y los paréntesis delimitan los argumentos.
 - `NULL`, sin comillas, expresa ausencia de valor. `IS NULL` comprueba esa ausencia; `IS NOT NULL` comprueba que hay valor. No uses `= NULL`: la igualdad con un valor desconocido no produce una condición verdadera. Oracle trata actualmente una cadena de longitud cero como NULL, por lo que no es prudente depender de una diferencia entre ambas.
+- `CAST(NULL AS VARCHAR2(20))` recupera CAST del capítulo 02: le da a la ausencia un tipo textual de longitud variable, sin convertirla en un dato conocido.
 - `NVL(expresion, alternativa)` devuelve el primer argumento si no es NULL o el segundo si lo es. Usaremos dos textos para evitar una conversión de tipos inesperada.
 - Recuerda SELECT para obtener valores, FROM DUAL para trabajar con una fila, AS para nombrar columnas, las comas para separarlas y el punto y coma para terminar la instrucción. WHERE conserva las filas que cumplen la condición.
 
@@ -47,7 +48,7 @@ FROM DUAL
 WHERE NULL IS NULL;
 ```
 
-CAST es el del capítulo 02: aquí tipifica la ausencia como texto de longitud variable, sin transformarla en un dato conocido. Se espera una fila con Pendiente. Eso es una etiqueta de presentación, no una hora inventada. Si cambias WHERE por `WHERE NULL IS NOT NULL`, esperas cero filas. No hay cambios en tablas.
+Se espera una fila con Pendiente. Eso es una etiqueta de presentación, no una hora inventada. Si cambias WHERE por `WHERE NULL IS NOT NULL`, esperas cero filas. No hay cambios en tablas.
 
 ### Paso 3: rectifica una predicción
 
