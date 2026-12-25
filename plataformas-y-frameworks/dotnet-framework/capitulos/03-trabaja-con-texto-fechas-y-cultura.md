@@ -1,6 +1,6 @@
 # 03 · Trabaja con texto, fechas y cultura
 
-[← Capítulo 02](02-crea-y-ejecuta-un-proyecto-framework.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Organiza datos con colecciones, tipos y LINQ
+[← Capítulo 02](02-crea-y-ejecuta-un-proyecto-framework.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 04 →](04-organiza-datos-con-colecciones-tipos-y-linq.md)
 
 En una librería, un precio debe conservar su valor aunque cambie el separador decimal que usamos al mostrarlo. También queremos limpiar espacios de un título y representar la fecha de una entrega sin ambigüedad. Hoy aprenderás a separar el dato de su presentación.
 
@@ -76,4 +76,4 @@ Una papelería de prueba tiene la descripción «  Papel blanco  », una entrega
 
 Fuentes: [Formato de fechas](https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings) · [Formatos personalizados de números](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-numeric-format-strings).
 
-[← Capítulo 02](02-crea-y-ejecuta-un-proyecto-framework.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Organiza datos con colecciones, tipos y LINQ
+[← Capítulo 02](02-crea-y-ejecuta-un-proyecto-framework.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 04 →](04-organiza-datos-con-colecciones-tipos-y-linq.md)
