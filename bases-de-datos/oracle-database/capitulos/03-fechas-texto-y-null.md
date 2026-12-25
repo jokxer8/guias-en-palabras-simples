@@ -1,6 +1,6 @@
 # 03 · Fechas, texto y NULL
 
-[← Capítulo 02](02-consulta-inicial-dual-y-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Tablas, claves, restricciones y secuencias
+[← Capítulo 02](02-consulta-inicial-dual-y-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Tablas, claves, restricciones y secuencias](04-tablas-claves-restricciones-y-secuencias.md)
 
 ## Empieza por la idea
 
@@ -67,4 +67,4 @@ La actividad "Taller" se realizará tres días después del 28 de enero de 2027.
 
 [Literales](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Literals.html) · [NULL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Nulls.html) · [TO_CHAR de fecha](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/TO_CHAR-datetime.html) · [NVL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/NVL.html)
 
-[← Capítulo 02](02-consulta-inicial-dual-y-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Tablas, claves, restricciones y secuencias
+[← Capítulo 02](02-consulta-inicial-dual-y-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Tablas, claves, restricciones y secuencias](04-tablas-claves-restricciones-y-secuencias.md)
