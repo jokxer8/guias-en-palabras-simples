@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**2 publicados · 16 pendientes.** No necesitas conocimientos previos.
+**3 publicados · 15 pendientes.** No necesitas conocimientos previos.
 
 Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https://goalkicker.com/MATLABBook/) de 2018; números de referencia en la última columna. Se contrasta con la [documentación oficial](https://www.mathworks.com/help/matlab/). Los ejemplos y diagramas son originales; las tecnologías históricas se distinguen de las prácticas actuales.
 
@@ -10,7 +10,7 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 |---:|---|---|---|---|
 | 01 | [Entorno y primer cálculo](capitulos/01-entorno-y-primer-calculo.md) | Obtener 24 y ejecutar un archivo .m. | Publicado | 1 |
 | 02 | [Variables, matrices e índices](capitulos/02-variables-matrices-e-indices.md) | Seleccionar una celda por fila y columna. | Publicado | 2 |
-| 03 | Operadores y dimensiones | Distinguir multiplicación matricial de elemento a elemento. | Pendiente | 1–2, 33 |
+| 03 | [Operadores y dimensiones](capitulos/03-operadores-y-dimensiones.md) | Distinguir multiplicación matricial de elemento a elemento. | Publicado | 1–2, 33 |
 | 04 | Decisiones y ciclos | Clasificar números y recorrer datos. | Pendiente | 3, 8 |
 | 05 | Funciones y ayuda | Separar un cálculo y documentar su uso. | Pendiente | 4, 6 |
 | 06 | Conjuntos y lógica | Identificar coincidencias y condiciones. | Pendiente | 5, 7 |
