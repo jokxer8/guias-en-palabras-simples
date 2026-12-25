@@ -1,6 +1,6 @@
 # 03 · Operadores y dimensiones
 
-[← Capítulo 02](02-variables-matrices-e-indices.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Decisiones y ciclos
+[← Capítulo 02](02-variables-matrices-e-indices.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 04 · Decisiones y ciclos](04-decisiones-y-ciclos.md)
 
 **Meta:** Distinguir multiplicación matricial de elemento a elemento.
 
@@ -61,4 +61,4 @@ Representa dos almacenes con cantidades `[3 2; 1 4]` y precios `[4 5; 6 2]`. Pre
 
 Fuentes: [Operaciones de arreglos y matrices](https://www.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html) · [size](https://www.mathworks.com/help/matlab/ref/size.html).
 
-[← Capítulo 02](02-variables-matrices-e-indices.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Decisiones y ciclos
+[← Capítulo 02](02-variables-matrices-e-indices.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 04 · Decisiones y ciclos](04-decisiones-y-ciclos.md)

@@ -7,4 +7,6 @@
 
 3. [Operadores y dimensiones](03-operadores-y-dimensiones.md)
 
-**Siguiente (pendiente):** 04 · Decisiones y ciclos.
+4. [Decisiones y ciclos](04-decisiones-y-ciclos.md)
+
+**Siguiente (pendiente):** 05 · Funciones y ayuda.
