@@ -1,6 +1,6 @@
 # 02 · Crea tu primer modelo y consulta local
 
-[← Capítulo 01](01-distingue-entidad-contexto-y-orm.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Comprende convenciones y anotaciones
+[← Capítulo 01](01-distingue-entidad-contexto-y-orm.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 03 →](03-comprende-convenciones-y-anotaciones.md)
 
 Una sala de lectura quiere registrar una ficha sencilla y recuperarla al instante. Hoy crearemos una base de laboratorio única, guardaremos una obra ficticia y abriremos otro contexto para comprobar que no estamos leyendo únicamente el objeto que quedó en memoria.
 
@@ -94,4 +94,4 @@ Crea otra base desechable con una entidad `Herramienta` (Id entero y Nombre text
 
 Fuentes: [Code First](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/workflows/new-database) · [Conexión de modelos](https://learn.microsoft.com/en-us/ef/ef6/fundamentals/configuring/connection-strings) · [Paquete EntityFramework](https://learn.microsoft.com/en-us/ef/ef6/fundamentals/install) · [LocalDB](https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/sql-server-express-localdb).
 
-[← Capítulo 01](01-distingue-entidad-contexto-y-orm.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Comprende convenciones y anotaciones
+[← Capítulo 01](01-distingue-entidad-contexto-y-orm.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 03 →](03-comprende-convenciones-y-anotaciones.md)
