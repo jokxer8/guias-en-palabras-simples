@@ -1,6 +1,6 @@
 # 03 · Opera y convierte valores
 
-[← Capítulo 02](02-guarda-datos-y-protege-sus-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Decisiones y cortocircuito
+[← Capítulo 02](02-guarda-datos-y-protege-sus-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 04](04-decisiones-y-cortocircuito.md)
 
 **Meta:** Distinguir una división con fracciones de un reparto de unidades enteras y elegir una conversión explícita.
 
@@ -69,4 +69,4 @@ Una tienda prepara 26 sobres en paquetes de 4 y quiere saber el promedio entre d
 
 Fuentes: [Operadores aritméticos](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operators/arithmetic-operators) · [Conversiones](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/functions/type-conversion-functions). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Capítulo 02](02-guarda-datos-y-protege-sus-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Decisiones y cortocircuito
+[← Capítulo 02](02-guarda-datos-y-protege-sus-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 04](04-decisiones-y-cortocircuito.md)

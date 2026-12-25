@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 3 de 18 capítulos publicados.
+**Estado:** En desarrollo · 4 de 18 capítulos publicados.
 
 Aprende a escribir programas en Visual Basic .NET desde tu primer mensaje hasta aplicaciones con datos, archivos y pruebas. El lenguaje de esta guía no es VBA: trabaja sobre .NET, no dentro de Excel.
 
@@ -25,7 +25,9 @@ Una computadora con .NET SDK y un editor de texto, o Visual Studio con la carga 
 
 3. [Opera y convierte valores](capitulos/03-opera-y-convierte-valores.md)
 
-Más adelante: decisiones y cortocircuito.
+4. [Decisiones y cortocircuito](capitulos/04-decisiones-y-cortocircuito.md)
+
+Más adelante: fechas, listas, arreglos y enumeraciones.
 
 **Prueba:** Cambia el mensaje de bienvenida; predice qué se verá.
 

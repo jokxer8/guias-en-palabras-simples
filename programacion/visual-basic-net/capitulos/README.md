@@ -7,4 +7,6 @@
 
 3. [Opera y convierte valores](03-opera-y-convierte-valores.md)
 
-**Siguiente (pendiente):** 04 · Decisiones y cortocircuito.
+4. [Decisiones y cortocircuito](04-decisiones-y-cortocircuito.md)
+
+**Siguiente (pendiente):** 05 · Fechas, listas, arreglos y enumeraciones.
