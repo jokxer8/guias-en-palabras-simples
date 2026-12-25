@@ -1,6 +1,6 @@
 # 03 · Filtra documentos y proyecta campos
 
-[← Capítulo 02](02-inserta-y-consulta-documentos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Actualiza documentos con operadores
+[← Capítulo 02](02-inserta-y-consulta-documentos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Actualiza documentos con operadores](04-actualiza-documentos-con-operadores.md)
 
 ## Empieza por la idea
 
@@ -82,4 +82,4 @@ Con ranking_lab sin modificar, selecciona fichas con menos de 150 páginas y al 
 
 [find](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/) · [Operadores de consulta](https://www.mongodb.com/docs/manual/reference/operator/query/)
 
-[← Capítulo 02](02-inserta-y-consulta-documentos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Actualiza documentos con operadores
+[← Capítulo 02](02-inserta-y-consulta-documentos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Actualiza documentos con operadores](04-actualiza-documentos-con-operadores.md)
