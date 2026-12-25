@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 13 de 18 capítulos publicados.
+**Estado:** En desarrollo · 14 de 18 capítulos publicados.
 
 No necesitas saber programar ni usar la terminal. Empiezas con un mensaje y una cuenta simple. La meta es leer un archivo de ejemplo, separar sus filas válidas de las inválidas y explicar el resultado con pruebas.
 
@@ -35,7 +35,9 @@ Necesitas una computadora y permiso para instalar Python 3 si no está disponibl
 
 13. [Crea un entorno de práctica aislado](capitulos/13-crea-un-entorno-de-practica-aislado.md).
 
-Más adelante: organiza archivos y comprueba el resultado.
+14. [Comprueba las reglas con pruebas](capitulos/14-comprueba-las-reglas-con-pruebas.md).
+
+Más adelante: construye un verificador de archivos y completa las tres prácticas finales.
 
 **Prueba:** cambia de 3 a 5 cuadernos. Antes de ejecutar, anota el total esperado. Guarda el programa y la salida para comparar.
 

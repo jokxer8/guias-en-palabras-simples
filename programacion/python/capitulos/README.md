@@ -23,4 +23,6 @@
 
 13. [Crea un entorno de práctica aislado](13-crea-un-entorno-de-practica-aislado.md)
 
-**Siguiente (pendiente):** 14 · Comprueba las reglas con pruebas.
+14. [Comprueba las reglas con pruebas](14-comprueba-las-reglas-con-pruebas.md)
+
+**Siguiente (pendiente):** 15 · Construye un verificador de archivos sencillo.

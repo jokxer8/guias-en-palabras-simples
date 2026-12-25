@@ -1,6 +1,6 @@
 # 13 · Crea un entorno de práctica aislado
 
-[← Capítulo 12](12-separa-un-programa-en-modulos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 14 · Comprueba las reglas con pruebas.
+[← Capítulo 12](12-separa-un-programa-en-modulos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 14 →](14-comprueba-las-reglas-con-pruebas.md)
 
 Imagina que tienes dos proyectos de Python: uno funciona con una biblioteca antigua y el otro necesita una versión nueva. Si ambos usan las mismas bibliotecas instaladas para toda la computadora, un cambio puede romper el proyecto anterior. Hoy prepararás un espacio independiente para ejecutar programas de práctica sin cambiar la instalación habitual de Python.
 
@@ -91,4 +91,4 @@ Una compañera quiere practicar con un programa de conversión de horas a minuto
 
 Fuente: [Documentación oficial del módulo venv](https://docs.python.org/3/library/venv.html) · [Entornos virtuales de Python](https://docs.python.org/3/tutorial/venv.html).
 
-[← Capítulo 12](12-separa-un-programa-en-modulos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 14 · Comprueba las reglas con pruebas.
+[← Capítulo 12](12-separa-un-programa-en-modulos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 14 →](14-comprueba-las-reglas-con-pruebas.md)

@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**13 publicados · 5 pendientes.** No necesitas conocimientos previos.
+**14 publicados · 4 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado |
 |---:|---|---|---|
@@ -19,7 +19,7 @@
 | 11 | [Guarda datos en JSON](capitulos/11-guarda-datos-en-json.md) | Volver a leer datos guardados y distinguir un documento inválido de una lista vacía. | Publicado |
 | 12 | [Separa un programa en módulos](capitulos/12-separa-un-programa-en-modulos.md) | Importar una función propia sin ejecutar accidentalmente el programa entero. | Publicado |
 | 13 | [Crea un entorno de práctica aislado](capitulos/13-crea-un-entorno-de-practica-aislado.md) | Crear y reconocer un entorno virtual sin cambiar la instalación del sistema. | Publicado |
-| 14 | Comprueba las reglas con pruebas | Ver pasar un caso válido y fallar de forma explicable un caso incorrecto. | Pendiente |
+| 14 | [Comprueba las reglas con pruebas](capitulos/14-comprueba-las-reglas-con-pruebas.md) | Ver pasar un caso válido y fallar de forma explicable un caso incorrecto. | Publicado |
 | 15 | Construye un verificador de archivos sencillo | Presentar totales y devolver un estado útil para saber si la revisión terminó bien. | Pendiente |
 | 16 | Prácticas fáciles | Resolver ejercicios de texto, números y decisiones, con pistas y soluciones separadas. | Pendiente |
 | 17 | Prácticas intermedias | Combinar listas, funciones y errores en problemas distintos de la práctica fácil. | Pendiente |
