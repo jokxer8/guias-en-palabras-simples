@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 3 de 18 capítulos publicados.
+**Estado:** En desarrollo · 4 de 18 capítulos publicados.
 
 Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder construir un programa organizado y comprobar sus reglas de tipos y comportamiento.
 
@@ -25,7 +25,9 @@ Un navegador con conexión permite usar el Playground oficial sin instalación. 
 
 3. [Arrays, tuplas y literales](capitulos/03-arrays-tuplas-y-literales.md)
 
-**Siguiente:** Condiciones, uniones, null y estrechamiento (pendiente).
+4. [Condiciones, uniones, null y estrechamiento](capitulos/04-condiciones-uniones-null-y-estrechamiento.md)
+
+**Siguiente:** Funciones y retorno (pendiente).
 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 

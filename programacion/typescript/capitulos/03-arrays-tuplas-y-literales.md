@@ -1,6 +1,6 @@
 # 03 · Arrays, tuplas y literales
 
-[← Capítulo 02](02-variables-y-tipos-basicos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Condiciones, uniones, null y estrechamiento
+[← Capítulo 02](02-variables-y-tipos-basicos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 04 · Condiciones, uniones, null y estrechamiento](04-condiciones-uniones-null-y-estrechamiento.md)
 
 **Meta:** Distinguir listas y posiciones con tipos.
 
@@ -63,4 +63,4 @@ Crea una lista de tres cantidades de carpetas (3, 2 y 7), una ficha de nombre y 
 
 Fuentes: [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) · [Tuplas](https://www.typescriptlang.org/docs/handbook/2/objects.html#tuple-types).
 
-[← Capítulo 02](02-variables-y-tipos-basicos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Condiciones, uniones, null y estrechamiento
+[← Capítulo 02](02-variables-y-tipos-basicos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 04 · Condiciones, uniones, null y estrechamiento](04-condiciones-uniones-null-y-estrechamiento.md)

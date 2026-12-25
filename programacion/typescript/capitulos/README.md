@@ -7,4 +7,6 @@
 
 3. [Arrays, tuplas y literales](03-arrays-tuplas-y-literales.md)
 
-**Siguiente (pendiente):** 04 · Condiciones, uniones, null y estrechamiento.
+4. [Condiciones, uniones, null y estrechamiento](04-condiciones-uniones-null-y-estrechamiento.md)
+
+**Siguiente (pendiente):** 05 · Funciones y retorno.
