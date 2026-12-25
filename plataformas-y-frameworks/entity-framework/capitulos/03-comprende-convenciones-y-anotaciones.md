@@ -1,6 +1,6 @@
 # 03 · Comprende convenciones y anotaciones
 
-[← Capítulo 02](02-crea-tu-primer-modelo-y-consulta.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Define reglas con Fluent API
+[← Capítulo 02](02-crea-tu-primer-modelo-y-consulta.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 04 →](04-define-reglas-con-fluent-api.md)
 
 Queremos guardar fichas de inventario. La clase contiene una propiedad llamada Codigo en vez de Id y una descripción llamada Nombre. EF6 no sabe que Codigo debe distinguir cada ficha solo por su nombre. Ahora le explicaremos el modelo con anotaciones, sin modificar una base existente.
 
@@ -96,4 +96,4 @@ Diseña una entidad de material de laboratorio con una clave entera Numero, una 
 
 Fuentes: [Convenciones Code First](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/conventions/built-in) · [Anotaciones Code First](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/data-annotations).
 
-[← Capítulo 02](02-crea-tu-primer-modelo-y-consulta.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 04 · Define reglas con Fluent API
+[← Capítulo 02](02-crea-tu-primer-modelo-y-consulta.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 04 →](04-define-reglas-con-fluent-api.md)
