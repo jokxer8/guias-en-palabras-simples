@@ -1,6 +1,6 @@
 # 05 · Combinaciones, paginación y CTE
 
-[← Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Funciones, estadísticas y ventanas
+[← Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-funciones-estadisticas-y-ventanas.md)
 
 ## Empieza por la idea
 
@@ -79,4 +79,4 @@ Agrega una tercera actividad, Debate, identificador 3, y una inscripción 53 par
 
 [SELECT, combinaciones, WITH y limitación de filas](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/SELECT.html)
 
-[← Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Funciones, estadísticas y ventanas
+[← Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-funciones-estadisticas-y-ventanas.md)
