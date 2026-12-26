@@ -1,6 +1,6 @@
 # 05 · Crea condicionalmente con upsert y elimina datos desechables
 
-[← Capítulo 04](04-actualiza-documentos-con-operadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Modela colecciones e inspecciona metadatos
+[← Capítulo 04](04-actualiza-documentos-con-operadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-modela-colecciones-e-inspecciona-metadatos.md)
 
 ## Empieza por la idea
 
@@ -90,4 +90,4 @@ Crea una ficha 502 que represente un puesto de la sala Este reservado inicialmen
 
 [updateOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateOne/) · [deleteOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.deleteOne/)
 
-[← Capítulo 04](04-actualiza-documentos-con-operadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Modela colecciones e inspecciona metadatos
+[← Capítulo 04](04-actualiza-documentos-con-operadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-modela-colecciones-e-inspecciona-metadatos.md)
