@@ -11,4 +11,6 @@
 
 5. [Funciones y ayuda](05-funciones-y-ayuda.md)
 
-**Siguiente (pendiente):** 06 · Conjuntos y lógica.
+6. [Conjuntos y lógica](06-conjuntos-y-logica.md)
+
+**Siguiente (pendiente):** 07 · Vectorización.

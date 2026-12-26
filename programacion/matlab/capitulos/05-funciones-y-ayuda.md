@@ -1,6 +1,6 @@
 # 05 · Funciones y ayuda
 
-[← Capítulo 04](04-decisiones-y-ciclos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Conjuntos y lógica
+[← Capítulo 04](04-decisiones-y-ciclos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-conjuntos-y-logica.md)
 
 **Meta:** Separar un cálculo reutilizable y consultar sus instrucciones.
 
@@ -64,4 +64,4 @@ Diseña una función llamada `areaRectangulo` que reciba base y altura y devuelv
 
 Fuentes: [function](https://www.mathworks.com/help/matlab/ref/function.html) · [help](https://www.mathworks.com/help/matlab/ref/help.html).
 
-[← Capítulo 04](04-decisiones-y-ciclos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Conjuntos y lógica
+[← Capítulo 04](04-decisiones-y-ciclos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-conjuntos-y-logica.md)
