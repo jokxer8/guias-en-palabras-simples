@@ -1,6 +1,6 @@
 # 05 · Fechas, listas, arreglos y enumeraciones
 
-[← Capítulo 04](04-decisiones-y-cortocircuito.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Bucles y diccionarios
+[← Capítulo 04](04-decisiones-y-cortocircuito.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-bucles-y-diccionarios.md)
 
 **Meta:** Representar días, cupos fijos, citas variables y estados con tipos claros.
 
@@ -78,4 +78,4 @@ Una sala de ensayo abre el 12 de febrero de 2027 con dos turnos de 25 y 45 minut
 
 Fuentes: [Arrays](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/arrays/index) · [Collections](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/concepts/collections) · [Enum](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/constants-enums/how-to-declare-enumerations) · [DateTime](https://learn.microsoft.com/en-us/dotnet/api/system.datetime). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 04](04-decisiones-y-cortocircuito.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Bucles y diccionarios
+[← Capítulo 04](04-decisiones-y-cortocircuito.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-bucles-y-diccionarios.md)
