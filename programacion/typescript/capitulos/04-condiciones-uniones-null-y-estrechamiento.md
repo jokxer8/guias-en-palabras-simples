@@ -1,6 +1,6 @@
 # 04 · Condiciones, uniones, null y estrechamiento
 
-[← Capítulo 03](03-arrays-tuplas-y-literales.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Funciones y retorno
+[← Capítulo 03](03-arrays-tuplas-y-literales.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-funciones-y-retorno.md)
 
 **Meta:** Tratar casos de tipos alternativos y datos ausentes.
 
@@ -68,4 +68,4 @@ Registra una distancia en kilómetros como número, "No recorrida" o null. Si es
 
 Fuentes: [Estrechamiento](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) · [strictNullChecks](https://www.typescriptlang.org/tsconfig/strictNullChecks.html).
 
-[← Capítulo 03](03-arrays-tuplas-y-literales.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Funciones y retorno
+[← Capítulo 03](03-arrays-tuplas-y-literales.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-funciones-y-retorno.md)
