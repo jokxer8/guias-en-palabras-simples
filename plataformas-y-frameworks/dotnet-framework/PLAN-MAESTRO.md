@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**5 publicados · 14 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
+**6 publicados · 13 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -11,7 +11,7 @@
 | 03 | [Trabaja con texto, fechas y cultura](capitulos/03-trabaja-con-texto-fechas-y-cultura.md) | Predecir tratamiento de texto y fecha con cultura explícita. | 2, 3, 29 | Publicado |
 | 04 | [Organiza datos con colecciones, tipos y LINQ](capitulos/04-organiza-datos-con-colecciones-tipos-y-linq.md) | Consultar y recorrer una colección ficticia. | 4–6, 8, 9, 12 | Publicado |
 | 05 | [Entiende la memoria, GC y JIT](capitulos/05-entiende-memoria-gc-y-jit.md) | Explicar qué conserva una referencia y cuándo interviene GC. | 7, 36, 45, 46 | Publicado |
-| 06 | Lee archivos, rutas y ZIP | Leer y escribir una copia de práctica, sin afectar originales. | 16–19 | Pendiente |
+| 06 | [Lee archivos, rutas y ZIP](capitulos/06-lee-archivos-rutas-y-zip.md) | Leer y escribir una copia de práctica, sin afectar originales. | 16–19 | Publicado |
 | 07 | Gestiona ajustes, expresiones regulares y caché | Validar ajustes y reconocer patrones sin ocultar fallos. | 14, 15, 22 | Pendiente |
 | 08 | Intercambia datos JSON y XML | Recuperar una estructura de datos de ejemplo. | 32–34 | Pendiente |
 | 09 | Gestiona dependencias con NuGet | Identificar versión y procedencia de un paquete. | 28 | Pendiente |

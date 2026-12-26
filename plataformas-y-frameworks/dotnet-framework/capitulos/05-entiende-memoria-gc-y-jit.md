@@ -1,6 +1,6 @@
 # 05 · Entiende la memoria, GC y JIT
 
-[← Capítulo 04](04-organiza-datos-con-colecciones-tipos-y-linq.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Lee archivos, rutas y ZIP
+[← Capítulo 04](04-organiza-datos-con-colecciones-tipos-y-linq.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-lee-archivos-rutas-y-zip.md)
 
 Imagina dos notas que indican la misma caja de materiales. Si tiras una nota, todavía puedes abrir la caja con la otra. En un programa, las referencias se comportan de forma parecida. Aprenderás cómo una lista puede seguir accesible aunque deje de estar asociada a una variable y qué funciones cumplen CLR, JIT y GC.
 
@@ -67,4 +67,4 @@ Una lista contiene «Rojo». Crea una segunda referencia a esa lista y después 
 
 Fuentes: [Recolección de memoria](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamentals) · [Proceso de ejecución administrada](https://learn.microsoft.com/en-us/dotnet/standard/managed-execution-process).
 
-[← Capítulo 04](04-organiza-datos-con-colecciones-tipos-y-linq.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Lee archivos, rutas y ZIP
+[← Capítulo 04](04-organiza-datos-con-colecciones-tipos-y-linq.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-lee-archivos-rutas-y-zip.md)
