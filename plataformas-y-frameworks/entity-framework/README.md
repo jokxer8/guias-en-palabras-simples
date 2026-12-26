@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 4 de 16 capítulos publicados.
+**Estado:** En desarrollo · 5 de 16 capítulos publicados.
 
 Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
@@ -24,12 +24,13 @@ Para leer no necesitas instalaciones. Para ejecutar el capítulo 02 necesitas Wi
 2. [Crea tu primer modelo y consulta local](capitulos/02-crea-tu-primer-modelo-y-consulta.md).
 3. [Comprende convenciones y anotaciones](capitulos/03-comprende-convenciones-y-anotaciones.md).
 4. [Define reglas con Fluent API](capitulos/04-define-reglas-con-fluent-api.md).
+5. [Relaciona entidades uno a muchos y uno a uno](capitulos/05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md).
 
 Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
 
 **Prueba:** Predice el nombre de la pieza que conecta las clases con la base y qué ocurrirá al volver a consultar desde otra sesión.
 
-**Comprobación:** los capítulos 01–04 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
+**Comprobación:** los capítulos 01–05 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
 
 ## Referencias
 

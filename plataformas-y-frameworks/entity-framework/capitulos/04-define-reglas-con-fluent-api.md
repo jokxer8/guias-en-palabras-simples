@@ -1,6 +1,6 @@
 # 04 · Define reglas con Fluent API
 
-[← Capítulo 03](03-comprende-convenciones-y-anotaciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Relaciona entidades uno a muchos y uno a uno
+[← Capítulo 03](03-comprende-convenciones-y-anotaciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md)
 
 Una mesa de préstamo necesita una etiqueta obligatoria que no supere doce caracteres. Queremos que la configuración esté separada de la clase para ver todas las reglas del modelo juntas. Usaremos Fluent API de EF6 y comprobaremos un caso válido y dos inválidos, antes de guardar.
 
@@ -119,4 +119,4 @@ Crea una entidad Equipo con Id y un Código textual llamado Codigo. La regla ind
 
 Fuentes: [Fluent API tipos y propiedades](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/types-and-properties) · [Validación de datos EF6](https://learn.microsoft.com/en-us/ef/ef6/saving/validation).
 
-[← Capítulo 03](03-comprende-convenciones-y-anotaciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Relaciona entidades uno a muchos y uno a uno
+[← Capítulo 03](03-comprende-convenciones-y-anotaciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md)
