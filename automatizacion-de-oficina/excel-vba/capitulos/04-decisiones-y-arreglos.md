@@ -1,6 +1,6 @@
 # 04 · Decisiones y arreglos
 
-[← Capítulo 03](03-celdas-rangos-y-nombres.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Recorre filas y detecta la última fila
+[← Capítulo 03](03-celdas-rangos-y-nombres.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-recorre-filas-y-detecta-la-ultima-fila.md)
 
 **Meta:** Guardar varias cantidades en una sola estructura y clasificar registros según una condición.
 
@@ -81,4 +81,4 @@ Imagina tres existencias de lápices: 6, 1 y 3, con mínimo 3. Guarda los datos 
 
 Fuentes: [Arreglos en VBA](https://learn.microsoft.com/en-us/office/vba/language/concepts/getting-started/using-arrays) · [If...Then...Else](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/ifthenelse-statement) · [LBound](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/lbound-function) · [UBound](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/ubound-function). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Capítulo 03](03-celdas-rangos-y-nombres.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Recorre filas y detecta la última fila
+[← Capítulo 03](03-celdas-rangos-y-nombres.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-recorre-filas-y-detecta-la-ultima-fila.md)

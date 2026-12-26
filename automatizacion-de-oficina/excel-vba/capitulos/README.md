@@ -9,4 +9,6 @@
 
 4. [Decisiones y arreglos](04-decisiones-y-arreglos.md)
 
-**Siguiente (pendiente):** 05 · Recorre filas y detecta la última fila.
+5. [Recorre filas y detecta la última fila](05-recorre-filas-y-detecta-la-ultima-fila.md)
+
+**Siguiente (pendiente):** 06 · Hojas, libros y referencias explícitas.
