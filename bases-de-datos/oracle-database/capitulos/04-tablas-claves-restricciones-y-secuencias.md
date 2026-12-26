@@ -1,6 +1,6 @@
 # 04 · Tablas, claves, restricciones y secuencias
 
-[← Capítulo 03](03-fechas-texto-y-null.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Combinaciones, paginación y CTE
+[← Capítulo 03](03-fechas-texto-y-null.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-combinaciones-paginacion-y-cte.md)
 
 ## Empieza por la idea
 
@@ -93,4 +93,4 @@ En reservas_lab tal como quedó, inserta una nueva reserva de "Debate" para el 9
 
 [CREATE TABLE](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/CREATE-TABLE.html) · [Restricciones](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/constraint.html) · [CREATE SEQUENCE](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/CREATE-SEQUENCE.html)
 
-[← Capítulo 03](03-fechas-texto-y-null.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Combinaciones, paginación y CTE
+[← Capítulo 03](03-fechas-texto-y-null.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-combinaciones-paginacion-y-cte.md)

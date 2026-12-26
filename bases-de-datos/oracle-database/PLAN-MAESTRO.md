@@ -10,7 +10,7 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 | 02 | [Primera consulta: DUAL y tipos](capitulos/02-consulta-inicial-dual-y-tipos.md) (1, 8) | Publicado |
 | 03 | [Fechas, texto y NULL](capitulos/03-fechas-texto-y-null.md) (6–7, 10–11, 21) | Publicado |
 | 04 | [Tablas, claves, restricciones y secuencias](capitulos/04-tablas-claves-restricciones-y-secuencias.md) (26, 35) | Publicado |
-| 05 | Combinaciones, paginación y CTE (9, 13–14) | Pendiente |
+| 05 | [Combinaciones, paginación y CTE](capitulos/05-combinaciones-paginacion-y-cte.md) (9, 13–14) | Publicado |
 | 06 | Funciones, estadísticas y ventanas (17–19) | Pendiente |
 | 07 | Operaciones de filas y transacciones (15–16, 36 (panorama)) | Pendiente |
 | 08 | Bloques PL/SQL y variables (2–3, 43) | Pendiente |
@@ -28,4 +28,4 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–04:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–05:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
