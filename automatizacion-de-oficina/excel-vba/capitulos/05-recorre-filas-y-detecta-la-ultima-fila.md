@@ -1,6 +1,6 @@
 # 05 · Recorre filas y detecta la última fila
 
-[← Capítulo 04](04-decisiones-y-arreglos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Hojas, libros y referencias explícitas
+[← Capítulo 04](04-decisiones-y-arreglos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-hojas-libros-y-referencias-explicitas.md)
 
 **Meta:** Contar registros de una columna aunque existan espacios vacíos.
 
@@ -74,4 +74,4 @@ Crea la hoja Entregas con A1 Código, A2 E01, A3 E02, A4 y A5 vacías, A6 E03. E
 
 Fuentes: [Range.End](https://learn.microsoft.com/en-us/office/vba/api/excel.range.end) · [Worksheet.Cells](https://learn.microsoft.com/en-us/office/vba/api/excel.worksheet.cells) · [IsEmpty](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/isempty-function) · [For...Next](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/fornext-statement). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 04](04-decisiones-y-arreglos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Hojas, libros y referencias explícitas
+[← Capítulo 04](04-decisiones-y-arreglos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-hojas-libros-y-referencias-explicitas.md)

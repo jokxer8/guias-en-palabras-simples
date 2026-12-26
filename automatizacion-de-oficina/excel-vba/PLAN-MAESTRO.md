@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**5 publicados · 12 pendientes.** No necesitas conocimientos previos.
+**6 publicados · 11 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
@@ -11,7 +11,7 @@
 | 03 | [Celdas, rangos y nombres](capitulos/03-celdas-rangos-y-nombres.md) | Leer dos celdas de una hoja propia. | Publicado | 4–5 |
 | 04 | [Decisiones y arreglos](capitulos/04-decisiones-y-arreglos.md) | Separar registros según una condición. | Publicado | 2–3 |
 | 05 | [Recorre filas y detecta la última fila](capitulos/05-recorre-filas-y-detecta-la-ultima-fila.md) | Contar datos sin asumir un tamaño fijo. | Publicado | 14 |
-| 06 | Hojas, libros y referencias explícitas | Identificar el libro y hoja correctos. | Pendiente | 10, 12–13, 20 |
+| 06 | [Hojas, libros y referencias explícitas](capitulos/06-hojas-libros-y-referencias-explicitas.md) | Identificar el libro y hoja correctos. | Publicado | 10, 12–13, 20 |
 | 07 | Tablas, filtros y validación | Filtrar una tabla y comprobar filas. | Pendiente | 11, 15, 19 |
 | 08 | Detecta duplicados sin eliminar | Marcar coincidencias conservando los datos. | Pendiente | 7 |
 | 09 | Formato condicional y rangos combinados | Aplicar formato sin perder registros. | Pendiente | 6, 9 |

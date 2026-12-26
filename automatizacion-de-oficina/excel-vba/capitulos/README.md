@@ -11,4 +11,6 @@
 
 5. [Recorre filas y detecta la última fila](05-recorre-filas-y-detecta-la-ultima-fila.md)
 
-**Siguiente (pendiente):** 06 · Hojas, libros y referencias explícitas.
+6. [Hojas, libros y referencias explícitas](06-hojas-libros-y-referencias-explicitas.md)
+
+**Siguiente (pendiente):** 07 · Tablas, filtros y validación.
