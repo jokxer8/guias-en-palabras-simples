@@ -106,7 +106,7 @@ class Program
 
 Esperamos 2, 1 y False después del nombre variable. EF6 conserva las referencias al guardar y traduce las consultas sobre las tablas al abrir un contexto nuevo. La clave compartida identifica la ficha. La última consulta comprueba que 0 no identifica un estante en este catálogo recién creado: no insertamos ningún huérfano ni demostramos rechazo directo del motor. Si el modelo no se crea, revisa HasRequired/WithMany y HasOptional/WithRequired; no quites restricciones para forzar éxito. En el explorador de la base nueva puedes inspeccionar las claves de ambas tablas y anotar su presencia por separado.
 
-![Estante (1) → Libros (N) → Ficha (0 o 1)](../assets/mapa-05.svg)
+![Un estante tiene cero o muchos libros y cero o una ficha, como dos relaciones separadas.](../assets/mapa-05.svg)
 
 ### ¿Cuándo usarlo?
 

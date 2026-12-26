@@ -9,4 +9,8 @@
 
 4. [Decisiones y cortocircuito](04-decisiones-y-cortocircuito.md)
 
-**Siguiente (pendiente):** 05 · Fechas, listas, arreglos y enumeraciones.
+5. [Fechas, listas, arreglos y enumeraciones](05-fechas-listas-arreglos-y-enumeraciones.md)
+
+6. [Bucles y diccionarios](06-bucles-y-diccionarios.md)
+
+**Siguiente (pendiente):** 07 · Funciones, ByVal, ByRef y recursión.
