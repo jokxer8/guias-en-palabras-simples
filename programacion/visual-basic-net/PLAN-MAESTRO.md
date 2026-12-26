@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**4 publicados · 14 pendientes.** No necesitas conocimientos previos.
+**5 publicados · 13 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
@@ -10,7 +10,7 @@
 | 02 | [Guarda datos y protege sus tipos](capitulos/02-guarda-datos-y-protege-sus-tipos.md) | Declarar datos y localizar conversiones no permitidas. | Publicado | 2, 28–30 |
 | 03 | [Opera y convierte valores](capitulos/03-opera-y-convierte-valores.md) | Calcular y convertir sin perder información. | Publicado | 4, 17, 22 |
 | 04 | [Decisiones y cortocircuito](capitulos/04-decisiones-y-cortocircuito.md) | Separar decisiones y evitar evaluar cuando no corresponde. | Publicado | 5–6 |
-| 05 | Fechas, listas, arreglos y enumeraciones | Representar datos de un calendario. | Pendiente | 7–10 |
+| 05 | [Fechas, listas, arreglos y enumeraciones](capitulos/05-fechas-listas-arreglos-y-enumeraciones.md) | Representar datos de un calendario. | Publicado | 7–10 |
 | 06 | Bucles y diccionarios | Recorrer elementos y consultar valores. | Pendiente | 11–12 |
 | 07 | Funciones, ByVal, ByRef y recursión | Dividir una tarea y comprobar su resultado. | Pendiente | 18, 20–21 |
 | 08 | Clases y encapsulación | Proteger las reglas de un objeto. | Pendiente | 23, 32 |

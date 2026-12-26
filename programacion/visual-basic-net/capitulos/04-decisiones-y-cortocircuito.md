@@ -1,6 +1,6 @@
 # 04 · Decisiones y cortocircuito
 
-[← Capítulo 03](03-opera-y-convierte-valores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Fechas, listas, arreglos y enumeraciones
+[← Capítulo 03](03-opera-y-convierte-valores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-fechas-listas-arreglos-y-enumeraciones.md)
 
 **Meta:** Elegir una rama y evitar una operación inválida mediante el cortocircuito.
 
@@ -79,4 +79,4 @@ Un taller tiene tornillos para cajas de 6. Diseña tres mensajes: entrada invál
 
 Fuentes: [If...Then...Else](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/if-then-else-statement) · [AndAlso](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operators/andalso-operator) · [OrElse](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operators/orelse-operator). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Capítulo 03](03-opera-y-convierte-valores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Fechas, listas, arreglos y enumeraciones
+[← Capítulo 03](03-opera-y-convierte-valores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-fechas-listas-arreglos-y-enumeraciones.md)
