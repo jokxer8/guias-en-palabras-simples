@@ -9,4 +9,6 @@
 
 4. [Decisiones y ciclos](04-decisiones-y-ciclos.md)
 
-**Siguiente (pendiente):** 05 · Funciones y ayuda.
+5. [Funciones y ayuda](05-funciones-y-ayuda.md)
+
+**Siguiente (pendiente):** 06 · Conjuntos y lógica.

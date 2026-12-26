@@ -1,6 +1,6 @@
 # 04 · Decisiones y ciclos
 
-[← Capítulo 03](03-operadores-y-dimensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Funciones y ayuda
+[← Capítulo 03](03-operadores-y-dimensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-funciones-y-ayuda.md)
 
 **Meta:** Clasificar números y recorrer datos.
 
@@ -72,4 +72,4 @@ Registra cuatro temperaturas ficticias `[19 22 25 20]`. Cuenta cuántas son igua
 
 Fuentes: [if](https://www.mathworks.com/help/matlab/ref/if.html) · [for](https://www.mathworks.com/help/matlab/ref/for.html) · [while](https://www.mathworks.com/help/matlab/ref/while.html).
 
-[← Capítulo 03](03-operadores-y-dimensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Funciones y ayuda
+[← Capítulo 03](03-operadores-y-dimensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-funciones-y-ayuda.md)

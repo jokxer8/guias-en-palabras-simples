@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 4 de 18 capítulos publicados.
+**Estado:** En desarrollo · 5 de 18 capítulos publicados.
 
 Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder elaborar y comprobar un pequeño informe numérico a partir de matrices.
 
@@ -27,7 +27,9 @@ Usa MATLAB de escritorio si ya tienes licencia o MATLAB Online. El acceso instit
 
 4. [Decisiones y ciclos](capitulos/04-decisiones-y-ciclos.md)
 
-**Siguiente:** Funciones y ayuda (pendiente).
+5. [Funciones y ayuda](capitulos/05-funciones-y-ayuda.md)
+
+**Siguiente:** Conjuntos y lógica (pendiente).
 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
