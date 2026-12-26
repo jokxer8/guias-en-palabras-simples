@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**15 publicados · 3 pendientes.** No necesitas conocimientos previos.
+**16 publicados · 2 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado |
 |---:|---|---|---|
@@ -21,7 +21,7 @@
 | 13 | [Crea un entorno de práctica aislado](capitulos/13-crea-un-entorno-de-practica-aislado.md) | Crear y reconocer un entorno virtual sin cambiar la instalación del sistema. | Publicado |
 | 14 | [Comprueba las reglas con pruebas](capitulos/14-comprueba-las-reglas-con-pruebas.md) | Ver pasar un caso válido y fallar de forma explicable un caso incorrecto. | Publicado |
 | 15 | [Construye un verificador de archivos sencillo](capitulos/15-construye-un-verificador-de-archivos-sencillo.md) | Presentar totales y devolver un estado útil para saber si la revisión terminó bien. | Publicado |
-| 16 | Prácticas fáciles | Resolver ejercicios de texto, números y decisiones, con pistas y soluciones separadas. | Pendiente |
+| 16 | [Prácticas fáciles](capitulos/16-practicas-faciles.md) | Resolver ejercicios de texto, números y decisiones, con pistas y soluciones separadas. | Publicado |
 | 17 | Prácticas intermedias | Combinar listas, funciones y errores en problemas distintos de la práctica fácil. | Pendiente |
 | 18 | Prácticas avanzadas | Entregar un verificador reproducible de CSV con datos ficticios, informes y pruebas; comparar con pistas y soluciones separadas. | Pendiente |
 

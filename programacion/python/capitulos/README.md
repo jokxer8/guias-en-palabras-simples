@@ -27,4 +27,6 @@
 
 15. [Construye un verificador de archivos sencillo](15-construye-un-verificador-de-archivos-sencillo.md)
 
-**Siguiente (pendiente):** 16 · Prácticas fáciles.
+16. [Prácticas fáciles](16-practicas-faciles.md)
+
+**Siguiente (pendiente):** 17 · Prácticas intermedias.

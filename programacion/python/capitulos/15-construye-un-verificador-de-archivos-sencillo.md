@@ -1,6 +1,6 @@
 # 15 · Construye un verificador de archivos sencillo
 
-[← Capítulo 14](14-comprueba-las-reglas-con-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 16 · Prácticas fáciles.
+[← Capítulo 14](14-comprueba-las-reglas-con-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 16 →](16-practicas-faciles.md)
 
 Imagina que una persona registra asistentes a una actividad en un archivo de texto. Antes de entregar la lista, necesitas saber cuántas líneas contienen un nombre y cuántas están vacías. Si el archivo no se puede leer, no quieres confundir ese error con una lista sin nombres. Hoy construirás una herramienta pequeña que resume la revisión y comunica si terminó correctamente, sin modificar el archivo original.
 
@@ -99,4 +99,4 @@ Crea otra carpeta de ejemplo y verifica una lista de etiquetas de inventario. Es
 
 Fuentes: [Archivos y lectura](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files) · [Excepciones](https://docs.python.org/3/library/exceptions.html) · [Estado de salida](https://docs.python.org/3/library/sys.html#sys.exit).
 
-[← Capítulo 14](14-comprueba-las-reglas-con-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 16 · Prácticas fáciles.
+[← Capítulo 14](14-comprueba-las-reglas-con-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 16 →](16-practicas-faciles.md)
