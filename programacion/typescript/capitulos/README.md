@@ -11,4 +11,6 @@
 
 5. [Funciones y retorno](05-funciones-y-retorno.md)
 
-**Siguiente (pendiente):** 06 · Objetos e interfaces.
+6. [Objetos e interfaces](06-objetos-e-interfaces.md)
+
+**Siguiente (pendiente):** 07 · Clases y composición.

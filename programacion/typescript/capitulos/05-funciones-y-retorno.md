@@ -1,6 +1,6 @@
 # 05 · Funciones y retorno
 
-[← Capítulo 04](04-condiciones-uniones-null-y-estrechamiento.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Objetos e interfaces
+[← Capítulo 04](04-condiciones-uniones-null-y-estrechamiento.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-objetos-e-interfaces.md)
 
 **Meta:** Definir parámetros y resultados que puedan reutilizarse.
 
@@ -57,4 +57,4 @@ Define una función `tiempoTotal` que calcule minutos diarios por cantidad de d�
 
 Fuentes: [Funciones](https://www.typescriptlang.org/docs/handbook/2/functions.html) · [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html).
 
-[← Capítulo 04](04-condiciones-uniones-null-y-estrechamiento.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Objetos e interfaces
+[← Capítulo 04](04-condiciones-uniones-null-y-estrechamiento.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-objetos-e-interfaces.md)
