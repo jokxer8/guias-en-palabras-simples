@@ -7,4 +7,7 @@
 3. [Comprende convenciones y anotaciones](03-comprende-convenciones-y-anotaciones.md)
 4. [Define reglas con Fluent API](04-define-reglas-con-fluent-api.md)
 
-**Siguiente (pendiente):** 05 · Relaciona entidades uno a muchos y uno a uno.
+5. [Relaciona entidades uno a muchos y uno a uno](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md)
+6. [Modela muchos a muchos y herencia](06-modela-muchos-a-muchos-y-herencia.md)
+
+**Siguiente (pendiente):** 07 · Aplica migraciones con respaldo.

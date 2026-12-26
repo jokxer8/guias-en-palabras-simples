@@ -7,4 +7,8 @@
 3. [Trabaja con texto, fechas y cultura](03-trabaja-con-texto-fechas-y-cultura.md)
 4. [Organiza datos con colecciones, tipos y LINQ](04-organiza-datos-con-colecciones-tipos-y-linq.md)
 
-**Siguiente (pendiente):** 05 · Entiende la memoria, GC y JIT.
+5. [Entiende la memoria, GC y JIT](05-entiende-memoria-gc-y-jit.md)
+
+6. [Lee archivos, rutas y ZIP](06-lee-archivos-rutas-y-zip.md)
+
+**Siguiente (pendiente):** 07 · Gestiona ajustes, expresiones regulares y caché.

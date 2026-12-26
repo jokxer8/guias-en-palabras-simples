@@ -4,7 +4,7 @@
 
 Guías gratuitas en español para aprender tecnología desde cero. Aquí aprendes con ejemplos, haces una práctica y compruebas si funcionó.
 
-**290 capítulos en 24 guías.** Catorce rutas completas, nueve en desarrollo y el recorrido independiente de PlayStation Vita.
+**308 capítulos en 24 guías.** Catorce rutas completas, nueve en desarrollo y el recorrido independiente de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -29,16 +29,16 @@ Busca por tema. Si no sabes nada de programación, [empieza con lápiz y papel](
 
 ### [Programación](programacion/README.md)
 
-Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **79 capítulos** en ocho guías: Algoritmia 13, C 14, C++ 13, C# 13, Python 14, MATLAB 4, TypeScript 4 y Visual Basic .NET 4.
+Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **87 capítulos** en ocho guías: Algoritmia 13, C 14, C++ 13, C# 13, Python 16, MATLAB 6, TypeScript 6 y Visual Basic .NET 6.
 
 - **[Algoritmia desde cero](programacion/algoritmia/README.md):** Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 - **[C desde cero](programacion/c/README.md):** Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 - **[C++ desde cero](programacion/cpp/README.md):** Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje.
 - **[C# desde cero](programacion/csharp/README.md):** Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
-- **[Python desde cero](programacion/python/README.md):** Usa Python 3 desde tu primer mensaje hasta un verificador de archivos. En desarrollo, 14 capítulos.
-- **[MATLAB desde cero](programacion/matlab/README.md):** Aprende a calcular con matrices y visualizar datos. En desarrollo, 4 capítulos.
-- **[TypeScript desde cero](programacion/typescript/README.md):** Aprende a detectar errores de tipos antes de ejecutar JavaScript. En desarrollo, 4 capítulos.
-- **[Visual Basic .NET desde cero](programacion/visual-basic-net/README.md):** Aprende a escribir aplicaciones .NET con una sintaxis textual clara. En desarrollo, 4 capítulos.
+- **[Python desde cero](programacion/python/README.md):** Usa Python 3 desde tu primer mensaje hasta un verificador de archivos. En desarrollo, 16 capítulos.
+- **[MATLAB desde cero](programacion/matlab/README.md):** Aprende a calcular con matrices y visualizar datos. En desarrollo, 6 capítulos.
+- **[TypeScript desde cero](programacion/typescript/README.md):** Aprende a detectar errores de tipos antes de ejecutar JavaScript. En desarrollo, 6 capítulos.
+- **[Visual Basic .NET desde cero](programacion/visual-basic-net/README.md):** Aprende a escribir aplicaciones .NET con una sintaxis textual clara. En desarrollo, 6 capítulos.
 
 ### [Control de versiones](control-de-versiones/README.md)
 
@@ -53,7 +53,7 @@ Aprende a resolver problemas y a escribir tus primeros programas. Programación 
 
 ### [Bases de datos](bases-de-datos/README.md)
 
-Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Las cuatro rutas anteriores están completas, con 15 capítulos cada una. También puedes comenzar [MongoDB](bases-de-datos/mongodb/README.md) para trabajar con documentos u [Oracle Database](bases-de-datos/oracle-database/README.md) para trabajar con SQL y PL/SQL en su entorno. Las dos nuevas rutas tienen 4 capítulos publicados cada una. La ejecución de cada motor se registra por separado.
+Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Las cuatro rutas anteriores están completas, con 15 capítulos cada una. También puedes comenzar [MongoDB](bases-de-datos/mongodb/README.md) para trabajar con documentos u [Oracle Database](bases-de-datos/oracle-database/README.md) para trabajar con SQL y PL/SQL en su entorno. Las dos nuevas rutas tienen 6 capítulos publicados cada una. La ejecución de cada motor se registra por separado.
 
 ### [Documentación técnica](documentacion-tecnica/README.md)
 
@@ -65,12 +65,12 @@ Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por
 
 ### [Automatización de oficina](automatizacion-de-oficina/README.md)
 
-- **[Excel VBA](automatizacion-de-oficina/excel-vba/README.md)** · En desarrollo, 4 capítulos. Automatiza tareas repetitivas de Excel de escritorio con un libro de prueba.
+- **[Excel VBA](automatizacion-de-oficina/excel-vba/README.md)** · En desarrollo, 6 capítulos. Automatiza tareas repetitivas de Excel de escritorio con un libro de prueba.
 
 ### [Plataformas y frameworks](plataformas-y-frameworks/README.md)
 
-- **[.NET Framework](plataformas-y-frameworks/dotnet-framework/README.md)** · En desarrollo, 4 capítulos. Distingue el Framework clásico de Windows de .NET moderno y aprende a ejecutar aplicaciones en su entorno.
-- **[Entity Framework 6](plataformas-y-frameworks/entity-framework/README.md)** · En desarrollo, 4 capítulos. Aprende a representar datos con objetos, consultas y un contexto EF6, sin confundirlo con EF Core.
+- **[.NET Framework](plataformas-y-frameworks/dotnet-framework/README.md)** · En desarrollo, 6 capítulos. Distingue el Framework clásico de Windows de .NET moderno y aprende a ejecutar aplicaciones en su entorno.
+- **[Entity Framework 6](plataformas-y-frameworks/entity-framework/README.md)** · En desarrollo, 6 capítulos. Aprende a representar datos con objetos, consultas y un contexto EF6, sin confundirlo con EF Core.
 
 ## Cómo estudiar aquí
 

@@ -9,4 +9,8 @@
 
 4. [Decisiones y ciclos](04-decisiones-y-ciclos.md)
 
-**Siguiente (pendiente):** 05 · Funciones y ayuda.
+5. [Funciones y ayuda](05-funciones-y-ayuda.md)
+
+6. [Conjuntos y lógica](06-conjuntos-y-logica.md)
+
+**Siguiente (pendiente):** 07 · Vectorización.

@@ -9,4 +9,8 @@
 
 4. [Condiciones, uniones, null y estrechamiento](04-condiciones-uniones-null-y-estrechamiento.md)
 
-**Siguiente (pendiente):** 05 · Funciones y retorno.
+5. [Funciones y retorno](05-funciones-y-retorno.md)
+
+6. [Objetos e interfaces](06-objetos-e-interfaces.md)
+
+**Siguiente (pendiente):** 07 · Clases y composición.

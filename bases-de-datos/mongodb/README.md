@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 4 de 17 capítulos publicados.
+**Estado:** En desarrollo · 6 de 17 capítulos publicados.
 
 Organiza información en documentos.
 
@@ -16,7 +16,7 @@ Una instancia Community de laboratorio ya disponible en tu equipo, cliente mongo
 
 [Abre el primer capítulo](capitulos/01-documentos-colecciones-y-conexion-local.md).
 
-**Último capítulo:** [04 · Actualiza documentos con operadores](capitulos/04-actualiza-documentos-con-operadores.md).
+**Último capítulo:** [06 · Modela colecciones e inspecciona metadatos](capitulos/06-modela-colecciones-e-inspecciona-metadatos.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Distinguir motor, cliente, base, colección y documento. Identificar versión y 
 
 ## Qué viene después
 
-Crea condicionalmente con upsert y elimina datos desechables. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
+Agrupa mediante etapas. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
 
 [Libro y recorrido](PLAN-MAESTRO.md) · [Documentación oficial](https://www.mongodb.com/docs/manual/)

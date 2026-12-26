@@ -25,4 +25,8 @@
 
 14. [Comprueba las reglas con pruebas](14-comprueba-las-reglas-con-pruebas.md)
 
-**Siguiente (pendiente):** 15 · Construye un verificador de archivos sencillo.
+15. [Construye un verificador de archivos sencillo](15-construye-un-verificador-de-archivos-sencillo.md)
+
+16. [Prácticas fáciles](16-practicas-faciles.md)
+
+**Siguiente (pendiente):** 17 · Prácticas intermedias.

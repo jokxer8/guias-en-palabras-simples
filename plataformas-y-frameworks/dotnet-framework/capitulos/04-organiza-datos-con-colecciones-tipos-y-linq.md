@@ -1,6 +1,6 @@
 # 04 · Organiza datos con colecciones, tipos y LINQ
 
-[← Capítulo 03](03-trabaja-con-texto-fechas-y-cultura.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Entiende la memoria, GC y JIT
+[← Capítulo 03](03-trabaja-con-texto-fechas-y-cultura.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-entiende-memoria-gc-y-jit.md)
 
 Una biblioteca quiere identificar las estanterías que necesitan reposición. Las cantidades ya están en memoria. En vez de imprimir todos los números, construiremos una consulta que seleccione solo las cantidades pequeñas y las recorra.
 
@@ -74,4 +74,4 @@ Una despensa contiene cantidades 12, 3, 8, 1 y 5. Escribe una consulta que muest
 
 Fuentes: [Introducción a LINQ](https://learn.microsoft.com/en-us/dotnet/csharp/linq/) · [List<T>](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=netframework-4.8) · [Where](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.where?view=netframework-4.8).
 
-[← Capítulo 03](03-trabaja-con-texto-fechas-y-cultura.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Entiende la memoria, GC y JIT
+[← Capítulo 03](03-trabaja-con-texto-fechas-y-cultura.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-entiende-memoria-gc-y-jit.md)

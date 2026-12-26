@@ -1,6 +1,6 @@
 # 14 · Comprueba las reglas con pruebas
 
-[← Capítulo 13](13-crea-un-entorno-de-practica-aislado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Construye un verificador de archivos sencillo.
+[← Capítulo 13](13-crea-un-entorno-de-practica-aislado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-construye-un-verificador-de-archivos-sencillo.md)
 
 Si un programa calcula cuántas etiquetas hacen falta para preparar paquetes, un número correcto en pantalla no garantiza que todas las cantidades funcionen. Hoy vas a escribir una prueba automática que compara lo que esperas con lo que devuelve tu función. Verás también una prueba fallida a propósito para aprender a localizar el error. No instalaremos ninguna biblioteca adicional.
 
@@ -87,4 +87,4 @@ Cada caja contiene seis botellas. Escribe una función que devuelva el número d
 
 Fuente: [unittest: documentación oficial de Python](https://docs.python.org/3/library/unittest.html).
 
-[← Capítulo 13](13-crea-un-entorno-de-practica-aislado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Construye un verificador de archivos sencillo.
+[← Capítulo 13](13-crea-un-entorno-de-practica-aislado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-construye-un-verificador-de-archivos-sencillo.md)

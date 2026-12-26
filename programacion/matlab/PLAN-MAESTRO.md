@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**4 publicados · 14 pendientes.** No necesitas conocimientos previos.
+**6 publicados · 12 pendientes.** No necesitas conocimientos previos.
 
 Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https://goalkicker.com/MATLABBook/) de 2018; números de referencia en la última columna. Se contrasta con la [documentación oficial](https://www.mathworks.com/help/matlab/). Los ejemplos y diagramas son originales; las tecnologías históricas se distinguen de las prácticas actuales.
 
@@ -12,8 +12,8 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 | 02 | [Variables, matrices e índices](capitulos/02-variables-matrices-e-indices.md) | Seleccionar una celda por fila y columna. | Publicado | 2 |
 | 03 | [Operadores y dimensiones](capitulos/03-operadores-y-dimensiones.md) | Distinguir multiplicación matricial de elemento a elemento. | Publicado | 1–2, 33 |
 | 04 | [Decisiones y ciclos](capitulos/04-decisiones-y-ciclos.md) | Clasificar números y recorrer datos. | Publicado | 3, 8 |
-| 05 | Funciones y ayuda | Separar un cálculo y documentar su uso. | Pendiente | 4, 6 |
-| 06 | Conjuntos y lógica | Identificar coincidencias y condiciones. | Pendiente | 5, 7 |
+| 05 | [Funciones y ayuda](capitulos/05-funciones-y-ayuda.md) | Separar un cálculo y documentar su uso. | Publicado | 4, 6 |
+| 06 | [Conjuntos y lógica](capitulos/06-conjuntos-y-logica.md) | Identificar coincidencias y condiciones. | Publicado | 5, 7 |
 | 07 | Vectorización | Comparar solución vectorizada y bucle. | Pendiente | 10 |
 | 08 | Gráficas 2D y subgráficas | Comparar dos series con etiquetas. | Pendiente | 12, 14, 16 |
 | 09 | Transformaciones, imágenes y gráficos 3D | Transformar puntos y visualizar una matriz de imagen. | Pendiente | 13, 15, 16 |
