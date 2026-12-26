@@ -1,6 +1,6 @@
 # 04 · Actualiza documentos con operadores
 
-[← Capítulo 03](03-filtra-documentos-y-proyecta-campos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Crea condicionalmente con upsert y elimina datos desechables
+[← Capítulo 03](03-filtra-documentos-y-proyecta-campos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md)
 
 ## Empieza por la idea
 
@@ -84,4 +84,4 @@ Con la colección del ejemplo tal como quedó al terminar, marca la ficha 402 co
 
 [updateOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateOne/) · [$set](https://www.mongodb.com/docs/manual/reference/operator/update/set/) · [$inc](https://www.mongodb.com/docs/manual/reference/operator/update/inc/)
 
-[← Capítulo 03](03-filtra-documentos-y-proyecta-campos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Crea condicionalmente con upsert y elimina datos desechables
+[← Capítulo 03](03-filtra-documentos-y-proyecta-campos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md)

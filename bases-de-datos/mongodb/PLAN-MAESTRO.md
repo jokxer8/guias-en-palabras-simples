@@ -10,7 +10,7 @@ El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orient
 | 02 | [Inserta y consulta documentos](capitulos/02-inserta-y-consulta-documentos.md) (2, 4, 6) | Publicado |
 | 03 | [Filtra documentos y proyecta campos](capitulos/03-filtra-documentos-y-proyecta-campos.md) (4) | Publicado |
 | 04 | [Actualiza documentos con operadores](capitulos/04-actualiza-documentos-con-operadores.md) (2, 5) | Publicado |
-| 05 | Crea condicionalmente con upsert y elimina datos desechables (2, 6) | Pendiente |
+| 05 | [Crea condicionalmente con upsert y elimina datos desechables](capitulos/05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) (2, 6) | Publicado |
 | 06 | Modela colecciones e inspecciona metadatos (3, 7) | Pendiente |
 | 07 | Agrupa mediante etapas (8) | Pendiente |
 | 08 | Índices y planes de consulta (9) | Pendiente |
@@ -26,4 +26,4 @@ El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orient
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–04:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–05:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
