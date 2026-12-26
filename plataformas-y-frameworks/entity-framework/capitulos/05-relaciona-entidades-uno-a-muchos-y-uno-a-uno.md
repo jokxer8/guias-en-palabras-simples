@@ -1,6 +1,6 @@
 # 05 · Relaciona entidades uno a muchos y uno a uno
 
-[← Capítulo 04](04-define-reglas-con-fluent-api.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Modela muchos a muchos y herencia
+[← Capítulo 04](04-define-reglas-con-fluent-api.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-modela-muchos-a-muchos-y-herencia.md)
 
 Una biblioteca guarda los libros por estante. Cada libro debe pertenecer a uno; un estante puede tener varios libros. Además, cada estante admite como máximo una ficha de identificación. Representaremos estas dos relaciones con EF6, sin confundirlas con EF Core.
 
@@ -122,4 +122,4 @@ La biblioteca necesita otro escenario: dos estantes, A y B; A contiene tres libr
 
 Fuentes: [Relaciones y propiedades de navegación](https://learn.microsoft.com/en-us/ef/ef6/fundamentals/relationships) · [Fluent API: relaciones EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/relationships).
 
-[← Capítulo 04](04-define-reglas-con-fluent-api.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 06 · Modela muchos a muchos y herencia
+[← Capítulo 04](04-define-reglas-con-fluent-api.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-modela-muchos-a-muchos-y-herencia.md)
