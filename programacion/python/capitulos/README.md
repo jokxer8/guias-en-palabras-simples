@@ -34,3 +34,5 @@
 18. [Prácticas avanzadas](18-practicas-avanzadas.md)
 
 **Ruta editorial completa.** Regresa a las prácticas cuando necesites comprobar tus conocimientos.
+
+[Evaluaciones acumulativas del piloto 3.0](../EVALUACIONES-ACUMULATIVAS.md) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md)

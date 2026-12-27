@@ -26,3 +26,9 @@
 | 18 | [Prácticas avanzadas](capitulos/18-practicas-avanzadas.md) | Entregar un verificador reproducible de CSV con datos ficticios, informes y pruebas; comparar con pistas y soluciones separadas. | Publicado |
 
 Las tres prácticas finales tienen enunciados, pistas y soluciones en archivos separados. Ruta editorial completa; la verificación indicada en cada capítulo conserva su alcance por entorno.
+
+## Piloto educativo 3.0
+
+Los 18 capítulos se revisaron con el nuevo estándar; las prácticas de cada lección tienen tres actividades diferenciadas, ayuda gradual, rectificación y repaso. Consulta las [cuatro evaluaciones acumulativas](EVALUACIONES-ACUMULATIVAS.md); el nivel 2 es una meta acotada, no una competencia demostrada automáticamente. [Continuación profesional planificada](../../docs/educacion/RUTAS-DE-APRENDIZAJE.md).
+
+Verificación de esta revisión: en Linux con Python 3.12.16, 88 procesos de soluciones 01–12, más 27 procesos y tres unitarias de las evaluaciones acumulativas. Los ejemplos y soluciones de 13–18 conservan las comprobaciones de las ediciones anteriores; otras variantes están pendientes. No se observó a estudiantes.
