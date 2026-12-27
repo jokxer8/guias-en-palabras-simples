@@ -51,3 +51,7 @@ Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 13. [Prácticas difíciles: construye y prueba un gestor de tareas](capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md)
 
 Los ejemplos son propios. Para ampliar: [C# Notes for Professionals (GoalKicker)](https://goalkicker.com/CSharpBook/) y [Microsoft Learn: crear un proyecto con dotnet new](https://learn.microsoft.com/es-es/dotnet/core/tools/dotnet-new).
+
+## Evaluaciones acumulativas 3.0
+
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–05, 06–10, 11–13. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.

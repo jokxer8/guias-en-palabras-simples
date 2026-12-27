@@ -25,3 +25,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.
 
 **Validación del capítulo 13:** revisión documental; ejecución en .NET pendiente.
+
+## Evaluaciones acumulativas 3.0
+
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–05, 06–10, 11–13. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
