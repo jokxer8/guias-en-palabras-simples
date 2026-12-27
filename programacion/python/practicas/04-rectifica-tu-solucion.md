@@ -48,3 +48,29 @@ Con −1 y 0 no hay total; con 1 y 3 hay 9 y 27. El código inicial compara con 
 
 
 **Comprobación para repetir sin ayuda:** Para la rifa cobrar con cero revela una comparación mal situada; para la sala rechazar 6 revela un límite exclusivo incorrecto. Prueba un almacén con capacidad 3 y solicitudes 2,3,4 antes de añadir otras reglas.
+
+## Repaso 30 días · Estacionamiento
+
+El error es que `>=` incluye la igualdad: al escribir 4, el programa entra en la rama de rechazo. El límite máximo permite cuatro; solo debe rechazar cantidades mayores. Cambia `>=` por `>` y deja intacta la comprobación inferior.
+
+~~~python
+cantidad = int(input("Vehículos: "))
+if cantidad < 1:
+    print("Debe entrar al menos un vehículo")
+elif cantidad > 4:
+    print("No se aceptan más de cuatro vehículos")
+else:
+    total = cantidad * 10
+    print("Total:", total, "pesos")
+~~~
+
+| Entrada | Original | Corregido |
+|---:|---|---|
+| 0 | Debe entrar al menos un vehículo | Debe entrar al menos un vehículo |
+| 1 | Total: 10 pesos | Total: 10 pesos |
+| 4 | No se aceptan más de cuatro vehículos | Total: 40 pesos |
+| 5 | No se aceptan más de cuatro vehículos | No se aceptan más de cuatro vehículos |
+
+En los rechazos no aparece ningún total. La prueba con cuatro es discriminante: los otros tres casos no revelan el defecto. Si tu solución rechaza cero o calcula fuera de los límites, revisa las condiciones y la sangría de `else`. Otras estructuras pueden resolver el problema, pero aquí la intención es practicar el cambio de un único operador.
+
+**Reintento sin ayuda:** un taller admite de 2 a 6 bicicletas por solicitud y cobra 12 pesos por bicicleta admitida. Adapta los límites y el precio, y prueba 1, 2, 6 y 7; conserva un aviso distinto para cada rechazo. Registra si pudiste explicar ambos límites sin consultar la rectificación.

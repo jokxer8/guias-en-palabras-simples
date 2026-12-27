@@ -137,9 +137,26 @@ Conserva el precio de nueve pesos. Comprueba −1, 0, 1 y 3.
 - Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
 - **24 h:** Un teatro acepta 2–5 reservas. Predice y prueba 1,2,5,6; usa un aviso distinto a cada lado.
 - **7 días:** Pide las fichas para 3–9 estudiantes y calcula a 6 pesos cuando el dato sea válido; verifica 2,3,9,10.
-- **30 días:** Una regla de estacionamiento acepta 1–4 vehículos, pero el programa con `cantidad >= 4` como condición de rechazo impide entrar a cuatro. Corrige y comprueba 0,1,4,5 sin cambiar el precio ficticio de 10.
+- **30 días · Estacionamiento:** Un estacionamiento ficticio admite de 1 a 4 vehículos por solicitud, incluidos los dos límites. Cobra 10 pesos por cada vehículo admitido y, si la cantidad no es válida, muestra solo un aviso. Supón que se escribe un entero.
+
+Guarda el siguiente programa como `estacionamiento.py` en tu carpeta de práctica. Tiene un error intencional en una comparación. Predice qué debería ocurrir y qué hará el programa con 0, 1, 4 y 5; luego ejecútalo una vez por cada entrada.
+
+~~~python
+cantidad = int(input("Vehículos: "))
+if cantidad < 1:
+    print("Debe entrar al menos un vehículo")
+elif cantidad >= 4:
+    print("No se aceptan más de cuatro vehículos")
+else:
+    total = cantidad * 10
+    print("Total:", total, "pesos")
+~~~
+
+Cambia **un solo operador de comparación** para que cumpla la regla. Conserva el precio y los avisos. Entrega el archivo corregido y tu tabla de predicción, salida original y salida corregida para las cuatro entradas; explica por qué el caso del límite permite detectar el error. Si necesitas ayuda, abre las [pistas del repaso](../practicas/04-pistas.md#repaso-30-días--estacionamiento); solo después de intentarlo consulta la [rectificación](../practicas/04-rectifica-tu-solucion.md#repaso-30-días--estacionamiento).
 
 Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
+
+**Comprobación del repaso de 30 días (27/12/2026):** [ocho ejecuciones desde los dos bloques publicados](../practicas/verificar_repaso_04.py) con Python 3.12.16/Linux, cuatro entradas en cada versión. Se confirmó que el original falla únicamente en el límite de cuatro de los casos comprobados; la corrección cumple los cuatro, sin errores de ejecución. No se certifican otros sistemas ni aprendizaje real.
 
 **Validación 3.0 (27/12/2026):** 10 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente.
 

@@ -81,3 +81,29 @@ Prueba la condición con −1, 0 y 1 a mano.
 Ajusta el número de comparación al primer valor permitido, sin cambiar el cálculo.
 
 </details>
+
+## Repaso 30 días · Estacionamiento
+
+<details><summary>Pista 1 · Recuerda</summary>
+
+Una cantidad válida puede coincidir con el límite: la capacidad máxima es cuatro, no tres.
+
+</details>
+
+<details><summary>Pista 2 · Pregunta</summary>
+
+Con cuatro vehículos, cuál de las dos comparaciones del programa original se cumple primero? Esa rama coincide con lo que exige el estacionamiento?
+
+</details>
+
+<details><summary>Pista 3 · Organiza</summary>
+
+Conserva la comprobación inferior, el cálculo y los mensajes. Compara el significado de «mayor» y «mayor o igual» en el límite superior.
+
+</details>
+
+<details><summary>Pista 4 · Estructura</summary>
+
+Completa mentalmente `elif cantidad ___ 4:`: la condición solo debe ser verdadera **después de superar** la capacidad. Vuelve a probar los dos extremos.
+
+</details>
