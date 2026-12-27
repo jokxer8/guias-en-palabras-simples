@@ -24,7 +24,7 @@ La valoración se basa en objetivos y prácticas **planificadas**, no en resulta
 | C | 2 | Inventario de consola con archivos y casos límite. |
 | C++ | 2 | Catálogo de lecturas con búsqueda y orden. |
 | C# | 2 | Gestor de tareas, persistencia y reglas probadas. |
-| Python | 2 · piloto | Verificador de CSV reproducible y explicaciones de decisiones. |
+| Python | 2 · recorrido base completo | Verificador de CSV reproducible y explicaciones de decisiones. |
 | MATLAB | 2 · en desarrollo | Informe numérico reproducible. |
 | TypeScript | 2 · en desarrollo | Proyecto con tipos comprobados y comportamiento probado. |
 | Visual Basic .NET | 2 · en desarrollo | Aplicación de datos y pruebas. |
@@ -43,7 +43,7 @@ La valoración se basa en objetivos y prácticas **planificadas**, no en resulta
 | Excel VBA | 2 · en desarrollo | Reporte de libro de práctica con comprobaciones. |
 | .NET Framework | 2 · en desarrollo | Aplicación Windows con evidencia y errores. |
 | Entity Framework 6 | 2 · en desarrollo | Modelo y consultas comprobables. |
-| PS Vita | 1–2 · recorrido independiente, no certificación profesional | Identificar estado, proteger datos y verificar recuperación; prácticas específicas pendientes de revisar. |
+| PS Vita | 1–2 · recorrido independiente, no certificación profesional | Identificar estado, proteger datos y verificar recuperación; prácticas específicas revisadas documentalmente; ejecución y evaluación individual pendientes. |
 | Angular / AngularJS | 2 · planificadas, no publicadas en este corte | Una aplicación ficticia moderna / evaluación de legado y migración, respectivamente. |
 
 Las tecnologías sin soporte se estudian en laboratorio o lectura, nunca se recomienda exponerlas a usuarios reales. No equivale a un nivel profesional general. 

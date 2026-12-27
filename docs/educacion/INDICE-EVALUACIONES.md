@@ -1,0 +1,32 @@
+# Evaluaciones acumulativas por guía · 3.0
+
+[Catálogo](../../README.md) · [Metodología](METODOLOGIA-EDUCATIVA.md) · [Rúbrica](RUBRICAS-DE-EVALUACION.md)
+
+Resuelve los encargos al finalizar cada tramo. Registra predicción, solución propia, pruebas, límites y ayuda recibida. Usa datos ficticios y entorno autorizado. No abras las respuestas hasta intentar resolver. Una evaluación publicada no demuestra competencia ni ejecución.
+
+| Ruta | Capítulos publicados | Acceso a las evaluaciones |
+|---|---:|---|
+| [Excel VBA desde cero](../../automatizacion-de-oficina/excel-vba/README.md) | 8 | [Encargos](../../automatizacion-de-oficina/excel-vba/evaluaciones/EVALUACIONES.md) |
+| [MongoDB desde cero](../../bases-de-datos/mongodb/README.md) | 8 | [Encargos](../../bases-de-datos/mongodb/evaluaciones/EVALUACIONES.md) |
+| [MySQL desde cero](../../bases-de-datos/mysql/README.md) | 15 | [Encargos](../../bases-de-datos/mysql/EVALUACIONES-POR-MODULOS.md) |
+| [Oracle Database desde cero](../../bases-de-datos/oracle-database/README.md) | 8 | [Encargos](../../bases-de-datos/oracle-database/evaluaciones/EVALUACIONES.md) |
+| [PostgreSQL desde cero](../../bases-de-datos/postgresql/README.md) | 15 | [Encargos](../../bases-de-datos/postgresql/EVALUACIONES-POR-MODULOS.md) |
+| [SQL desde cero](../../bases-de-datos/sql/README.md) | 15 | [Encargos](../../bases-de-datos/sql/EVALUACIONES-POR-MODULOS.md) |
+| [SQL Server desde cero](../../bases-de-datos/sql-server/README.md) | 15 | [Encargos](../../bases-de-datos/sql-server/EVALUACIONES-POR-MODULOS.md) |
+| [Git desde cero](../../control-de-versiones/git/README.md) | 13 | [Encargos](../../control-de-versiones/git/EVALUACION-ACUMULATIVA.md) |
+| [GitHub desde cero](../../control-de-versiones/github/README.md) | 29 | [Encargos](../../control-de-versiones/github/EVALUACION-ACUMULATIVA.md) |
+| [LaTeX desde cero](../../documentacion-tecnica/latex/README.md) | 15 | [Encargos](../../documentacion-tecnica/latex/EVALUACIONES-ACUMULATIVAS.md) |
+| [.NET Framework desde cero](../../plataformas-y-frameworks/dotnet-framework/README.md) | 8 | [Encargos](../../plataformas-y-frameworks/dotnet-framework/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [Entity Framework 6 desde cero](../../plataformas-y-frameworks/entity-framework/README.md) | 8 | [Encargos](../../plataformas-y-frameworks/entity-framework/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [Algoritmia desde cero](../../programacion/algoritmia/README.md) | 13 | [Encargos](../../programacion/algoritmia/EVALUACION-ACUMULATIVA.md) |
+| [C desde cero](../../programacion/c/README.md) | 14 | [Encargos](../../programacion/c/EVALUACIONES-ACUMULATIVAS.md) |
+| [C++ desde cero](../../programacion/cpp/README.md) | 13 | [Encargos](../../programacion/cpp/EVALUACIONES-ACUMULATIVAS.md) |
+| [C# desde cero](../../programacion/csharp/README.md) | 13 | [Encargos](../../programacion/csharp/evaluaciones/EVALUACIONES.md) |
+| [MATLAB desde cero](../../programacion/matlab/README.md) | 8 | [Encargos](../../programacion/matlab/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [Python desde cero](../../programacion/python/README.md) | 18 | [Encargos](../../programacion/python/EVALUACIONES-ACUMULATIVAS.md) |
+| [TypeScript desde cero](../../programacion/typescript/README.md) | 8 | [Encargos](../../programacion/typescript/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [Visual Basic .NET desde cero](../../programacion/visual-basic-net/README.md) | 8 | [Encargos](../../programacion/visual-basic-net/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [Bash desde cero](../../sistemas-operativos/bash/README.md) | 13 | [Encargos](../../sistemas-operativos/bash/EVALUACIONES-ACUMULATIVAS.md) |
+| [Linux de 0 a profesional](../../sistemas-operativos/linux/README.md) | 21 | [Encargos](../../sistemas-operativos/linux/EVALUACIONES-ACUMULATIVAS.md) |
+| [PowerShell desde cero](../../sistemas-operativos/powershell/README.md) | 14 | [Encargos](../../sistemas-operativos/powershell/evaluaciones/EVALUACIONES.md) |
+| [PlayStation Vita de cero a multiconsola](../../videojuegos-y-consolas/ps-vita-sd2vita/README.md) | 26 | [Encargos](../../videojuegos-y-consolas/ps-vita-sd2vita/EVALUACIONES-ACUMULATIVAS.md) |

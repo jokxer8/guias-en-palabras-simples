@@ -51,3 +51,29 @@
 | 5 | Rutas integradoras, proyectos y competencia aplicada | [Planificado](RUTAS-DE-APRENDIZAJE.md); implementación y evaluación pendientes. |
 
 Mantén la matriz con estados y evidencias posteriores, no borres hallazgos históricos. Cada lote futuro documentará cuántos capítulos se inspeccionaron realmente, cambios, prácticas, pruebas, limitaciones y próximo paso. Cero avisos automáticos no demuestra aprendizaje.
+## Segundo corte · Revisión integral del catálogo (27 de diciembre de 2026)
+
+Por decisión del autor, la fase de adaptación editorial de las guías existentes se ejecuta en este corte, no mediante publicaciones parciales futuras. La base de trabajo es [main después del piloto 3.0, 16abf6d](https://github.com/jokxer8/guias-en-palabras-simples/tree/16abf6ded49c2322a59bdfb3d8c79a1f86e1a08e). El respaldo de la versión anterior y el primer inventario se mantienen inalterados.
+
+- **326 capítulos y 24 guías revisados individualmente**, incluido el recorrido documental de PS Vita. No se añadieron capítulos numerados ni se modificaron los objetivos de las rutas. Los ejemplos originales se preservaron, salvo las aclaraciones o reparaciones documentadas.
+- Se revisaron objetivos, requisitos, piezas de sintaxis antes de la acción, predicción, ejemplos, prácticas diferenciadas, criterios específicos, pistas, rectificaciones, repaso y continuidad. Las guías tienen una evaluación acumulativa accesible: [24 rutas y 76 encargos por módulos](INDICE-EVALUACIONES.md). Se mantienen las prácticas de cierre previstas.
+- Correcciones destacadas: expresiones regulares de .NET Framework 07 (texto duplicado y sintaxis dañada reconstruida); Oracle 03 (NVL, no COALESCE en el ejemplo); VBA 08 (CountIf no distingue mayúsculas/minúsculas, Trim solo detecta vacío); PowerShell 07 (Get-Content y Test-Path tienen funciones diferentes); referencias del plan LaTeX 06–07; navegación PS Vita 11–12; criterios diferenciados para las prácticas.
+- 77 SVG incorporaron título o descripción derivados de su contenido original, con píxeles idénticos antes y después al renderizar con Inkscape a 360 px. Se añadieron 16 diagramas Mermaid simples con texto equivalente para los temas sin diagrama detectado anteriormente; la sintaxis y referencias se revisaron, no se certificó el renderizado en navegador.
+- [Inventario integral](INVENTARIO-INTEGRAL-2026-12-27.csv) con estado editorial de cada capítulo y [matriz por categoría](revision-integral-2026-12-27/README.md) con las limitaciones específicas. Se conserva la matriz inicial de 41 hallazgos como evidencia histórica.
+
+### Comprobaciones nuevas en entorno aislado
+
+| Alcance | Resultado verificable | Límites |
+|---|---|---|
+| Python, capítulos 01–12 | [88 procesos](../../herramientas/verificar_piloto_python.py) correctos en Linux con Python 3.12.16. | No todas las variaciones ni Windows/macOS. |
+| Python, capítulos 13–18 | [64 comprobaciones](../../herramientas/verificar_python_13_18.py): entornos virtuales, pruebas de reglas, casos físicos de texto/CSV y 5 pruebas unitarias. | Casos definidos, no un certificado de aprendizaje. |
+| C y C++ | 11 ejemplos C y 10 C++ recompilados y ejecutados con GCC/G++ 14.2.0, C17/C++17, -Werror -Wall -Wextra -Wpedantic, 21/21. | No comprende las nuevas prácticas ni otros compiladores. |
+| SQL (SQLite) | [57 comprobaciones en memoria](../../herramientas/verificar_retos_sqlite_3.py), SQLite 3.55.0, incluyendo cambio SCAN a SEARCH con índice. | Reproduce datos de los retos; no extrae Markdown automáticamente, no valida permisos, rendimiento o comandos CLI, ni otros motores. |
+| Bash | 43 bloques superaron bash -n. | Sintaxis, no comportamiento ni ejecución en VM. |
+| Catálogo | 9 pruebas unitarias, 326 capítulos y 24 rutas, 0 errores estructurales; [señales del corte](SENALES-INTEGRAL-2026-12-27.csv). | Se mejoró la detección de Mermaid y nombres reales de rectificación; no implica auditoría de disponibilidad de cada enlace externo ni eficacia educativa. |
+
+### Estado y continuidad
+
+Fases 3 y 4: adaptación editorial de las rutas publicadas completa en este corte, con limitaciones técnicas declaradas por ruta. El estado **pedagógico** continúa pendiente en todas: no se ha realizado un estudio con participantes, y no se acredita competencia profesional. Los nuevos retos de MySQL, PostgreSQL, SQL Server, MongoDB, Oracle, MATLAB, TypeScript (tsc), VBA, .NET, EF6, PowerShell, LaTeX, entornos systemd y otras plataformas requieren sus respectivos entornos; no se instalaron herramientas ni se manipuló una consola real. La fase 5 (rutas profesionales integradoras) sigue planificada, no publicada ni aprobada como nuevo alcance.
+
+A partir de la siguiente tanda diaria, todo capítulo nuevo se redacta y verifica directamente con el estándar 3.0; las correcciones posteriores serán mejoras basadas en pruebas o feedback, no una repetición del proceso anterior. Evita duplicar guías, prácticas o registros.
