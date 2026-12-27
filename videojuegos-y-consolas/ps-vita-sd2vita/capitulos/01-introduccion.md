@@ -60,8 +60,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Una ficha dice «tarjeta en adaptador» y otra «medio identificado por el sistema»: qué diferencia de evidencia existe?
-- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Compara tres fichas: A tarjeta de memoria oficial en la ranura de memoria reconocida; B microSD dentro del adaptador sin dato del sistema; C adaptador vacío. Dibuja qué pieza corresponde a cada función y marca qué medio se reconoció.
+- **30 días:** Diagnostica y transfiere. Una nota de entrega dice «Hay adaptador y tarjeta, por tanto el sistema ya usa la microSD». Redacta una corrección que separe presencia física, función del controlador y evidencia de reconocimiento. Propón una pregunta de lectura documental antes de declarar disponible el medio.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-01). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

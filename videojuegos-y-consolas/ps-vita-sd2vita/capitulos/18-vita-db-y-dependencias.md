@@ -58,8 +58,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Un aviso dice «actualización disponible» pero no versión. Qué información debes verificar para distinguir opción de requisito?
-- **7 días:** resuelve [el caso de recuperación del módulo 03](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-03) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Tres avisos ficticios: A «componente obligatorio para v2» con autor/licencia registrada; B «tema opcional» con origen registrado; C «requisito» sin versión ni origen. Clasifica necesidad declarada, procedencia y estado pendiente; no selecciones ni obtengas componente.
+- **30 días:** Diagnostica y transfiere. Una lista automática dice «actualizar todo» pero la aplicación actual abre y solo se ha declarado obligatorio A para una versión no confirmada en el equipo. Diseña una decisión documental por aviso, identifica qué versión y permiso faltan y conserva el estado funcional sin actuar.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-18). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

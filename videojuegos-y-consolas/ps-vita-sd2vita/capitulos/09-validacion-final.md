@@ -66,8 +66,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Una ficha nueva arranca y muestra biblioteca, pero capacidad distinta. Explica qué se acepta provisionalmente y qué queda pendiente.
-- **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Ficha A: arranque sí, 64 GB esperados y observados, muestra propia abre, guardado no comprobado. B: arranque sí, 32 GB observados frente a 64 esperados, icono visible sin prueba de muestra. Completa una tabla arranque/capacidad/apertura/persistencia por ficha.
+- **30 días:** Diagnostica y transfiere. Un reporte declara «tarjeta nueva totalmente validada» al ver el menú y dos iconos. Sus propias fichas indican un arranque, capacidad sin anotar, una muestra que abre y ninguna reapertura. Escribe un informe de aceptación acotado y tres comprobaciones que faltan; deja explícito qué se hará con la original.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-09). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

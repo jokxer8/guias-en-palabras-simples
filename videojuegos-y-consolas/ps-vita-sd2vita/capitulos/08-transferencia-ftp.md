@@ -74,8 +74,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** En maqueta, un archivo del PC y destino comparten nombre pero difieren de tamaño. Qué condición de parada se activa?
-- **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Maqueta sin conexión: PC contiene ejemplo.txt de 6 KB, la ruta de prueba en consola muestra el mismo nombre de 4 KB. Dibuja las flechas que significarían subida y descarga; indica qué discrepancia obliga detener ambas decisiones de reemplazo.
+- **30 días:** Diagnostica y transfiere. Una ficha de soporte mezcla «descarga al PC» y «envío a consola» en la misma flecha, y afirma que el destino es seguro aunque la ruta no corresponde con el inventario. Corrige las dos flechas, añade criterio de verificación de destino y tratamiento del conflicto, sin conectar ni compartir identificadores de red.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-08). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

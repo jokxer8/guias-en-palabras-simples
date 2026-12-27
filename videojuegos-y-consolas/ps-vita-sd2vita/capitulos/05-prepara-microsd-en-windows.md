@@ -82,8 +82,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Dos fichas nuevas de 64 GB y copia sin conteo: decide qué falta antes de cualquier operación.
-- **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Maqueta A primera tarjeta 64 GB/etiqueta «Original»; B 64 GB/«Nueva»; respaldo externo informado con cantidad de archivos desconocida. Compara lo que aportan tamaño y etiqueta y decide qué controles faltan antes de considerar preparado el destino.
+- **30 días:** Diagnostica y transfiere. Un nuevo inventario asigna D: a la original y E: a otra tarjeta, pero al reabrirlo D: y E: intercambiaron sus letras. El respaldo se declara completo sin comprobación. Redacta una orden de trabajo corregida que deje registrada identificación independiente, respaldo esperado, parada y qué se conserva.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-05). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

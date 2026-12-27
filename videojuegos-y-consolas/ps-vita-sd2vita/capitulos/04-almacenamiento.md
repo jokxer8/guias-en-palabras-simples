@@ -69,8 +69,7 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Dos fichas ux0: declaran 32 GB pero medios distintos. Explica por qué la capacidad no autoriza identificarlos como el mismo.
-- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+**Recuperación acumulativa:** una vez completado y evaluado el módulo 01, inicia el intervalo del módulo. A los 7 días, [recuperación 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01); a los 30, [transferencia 01](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01). Intervalos orientativos; ambas son actividades documentales y no exigen intervención.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

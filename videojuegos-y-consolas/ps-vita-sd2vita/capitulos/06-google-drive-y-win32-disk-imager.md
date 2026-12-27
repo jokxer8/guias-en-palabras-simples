@@ -75,8 +75,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Programa abre pero lector no figura en inventario ficticio. Clasifica los síntomas y explica qué no puedes concluir.
-- **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Registro ficticio de programa A: antes no abre, después de retirar de la ecuación una aplicación auxiliar sí abre; lector sigue ausente. Programa B abre desde el principio y muestra «dispositivo no listo». Clasifica qué variable cambió, qué síntoma persiste y qué no se puede concluir.
+- **30 días:** Diagnostica y transfiere. Una bitácora declara «se arregló el lector» solo porque ahora abre la ventana. El inventario posterior sigue sin lector identificado. Revisa la bitácora: separa resultado de interfaz, resultado de acceso al medio e hipótesis pendiente; propone la siguiente comprobación documental de una variable.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-06). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 
