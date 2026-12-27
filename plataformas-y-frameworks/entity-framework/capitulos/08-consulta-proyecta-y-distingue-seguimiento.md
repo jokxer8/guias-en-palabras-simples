@@ -4,6 +4,15 @@
 
 Para consultar existencias de materiales no siempre necesitas la ficha completa. Diferenciaremos tres operaciones: seleccionar campos, leer entidades sin seguimiento y leerlas con seguimiento para una posible edición.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto aislado de .NET Framework 4.8, EF6 y LocalDB según 02, exclusivamente un catálogo nuevo de prueba. Para ejercicios en papel no hace falta instalar nada.
+
+**Recupera sin mirar:** Recuerda contexto, entidad, relaciones y consulta LINQ. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Where filtra, Select proyecta, ToList materializa, AsNoTracking no registra esas entidades.
+
 ## Las piezas que vas a usar
 
 - Where filtra una consulta LINQ y Select proyecta los campos elegidos. => separa el parámetro de la regla. new { f.Titulo, f.Cantidad } construye un objeto anónimo de dos propiedades; la coma separa miembros. OrderBy ordena; ToList() materializa (ejecuta y recupera) la consulta.
@@ -18,7 +27,13 @@ Un reporte no necesita mantener todas las entidades ni cargar datos innecesarios
 
 Para comparar tres consultas y comprobar el seguimiento sin guardar cambios accidentales.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Predice qué ficha aparece en reporte si otra tiene cero unidades y qué seguimiento registrará cada consulta. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 En otro proyecto .NET Framework 4.8 con EF6 y LocalDB ya disponibles, crea un catálogo ficticio con identificador irrepetible como en el capítulo 06. Predice el reporte si una ficha tiene cero unidades.
 
@@ -85,17 +100,56 @@ Después del nombre variable, esperamos Papel: 4, 0, 2, 0, 2 y 2. Proyectamos va
 
 ![Consulta filtrada → Proyecta o carga → Revisa seguimiento](../assets/mapa-08.svg)
 
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Proyecta valores para un informe; AsNoTracking es adecuado para leer entidades que no necesitas editar en ese contexto. Usa seguimiento al gestionar cambios.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Con fichas A=2,B=0, proyecta título de positivas y explica qué cuenta rastreador nuevo.
+
+**Aceptación:** Entrega proyección de títulos positivos y conteo de rastreador desde contexto limpio; distingue predicción de ejecución.
+
+#### 2 · Intermedia — transferencia
 
 En otra base de prueba crea Mesa (5 unidades), Silla (3) y Lámpara (0). Proyecta solo Titulo de fichas con al menos tres unidades, ordena y cuenta filas. Comprueba que la proyección no registra entidades y que una consulta normal de todas las fichas registra tres.
+
+**Aceptación:** Comprueba selección y orden, seguimiento de la proyección y recuento de entidades tras consulta normal en otro contexto.
+
+#### 3 · Difícil — creación y diagnóstico
+
+En catálogo aislado con tres fichas 0,2,6 unidades, consulta cantidad >=2 ordenada y solo título; compara consulta normal y AsNoTracking desde contextos separados.
+
+**Incidencia sin causa revelada:** AsNoTracking devuelve entidades pero se cree que impide escrituras. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Coteja resultados de filtro, proyección y los tres estados de rastreo desde contextos independientes; explica que AsNoTracking no concede ni revoca permisos y no guardes cambios.
+
+### Evaluación acumulativa
+
+Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental; compilación y ejecución en Windows/LocalDB pendientes. Salidas esperadas, no prueba de rendimiento.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Consultas EF6](https://learn.microsoft.com/en-us/ef/ef6/querying/) · [No-Tracking EF6](https://learn.microsoft.com/en-us/ef/ef6/querying/no-tracking).
 

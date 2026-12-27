@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **medios y controlador** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Un respaldo se guarda fuera del origen y destino; requisito es lo imprescindible, opción es lo prescindible.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 Imagina que tienes una tarjeta que ya funciona y otra vacía. Una es el **origen**: conserva el contenido que no quieres perder. La otra es el **destino**: solo se usará cuando puedas distinguirla sin duda. Un **respaldo** es una copia aparte que seguirá disponible aunque las dos tarjetas no estén conectadas. Antes de pensar en herramientas, clasifica qué tienes en esos tres grupos.
@@ -40,3 +50,23 @@ Aparta cualquier disco externo no necesario. Trabaja con el equipo con alimentac
 En papel, imagina que ambas tarjetas tienen la misma capacidad y solo hay un lector. ¿Qué señal usarías para no confundirlas? Si todavía no puedes distinguirlas, la decisión correcta es planear el respaldo y no escribir en ninguna.
 
 [← Anterior: 01](01-introduccion.md) · [Siguiente: 03 →](03-consola-y-firmware.md)
+
+**Referencia oficial:** [Guía del usuario de Sony](https://manuals.playstation.net/document/en/psvita/basic/media.html) para el sistema original. No certifica configuraciones de terceros ni autoriza contenido comercial.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Marca original, nueva y copia local en una ficha ficticia. | Tres ubicaciones distintas marcadas: original, nueva y copia externa, indicando cuál debe conservarse. |
+| Intermedia · transfiere | Selecciona requisitos para un lector disponible y otro sin acceso a la original. | Lista de requisitos por escenario y un requisito ausente para lector que no accede al original. |
+| Difícil · decide | Decide qué aplazar si falta espacio para el respaldo o no se reconoce la tarjeta. | Decisión escrita con condición de parada por falta de espacio o reconocimiento; indica qué evidencia falta antes de continuar. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-02) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-02).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre medios y controlador sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

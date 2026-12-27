@@ -1,3 +1,29 @@
+# 14 · Rectifica tus prácticas independientes
+
+[Capítulo](../capitulos/14-practicas-dificiles-construye-y-comprueba-un-inventario.md) · [Pistas](14-pistas.md)
+
+Compara tu entrega solo después de intentar el problema. No copies: identifica el primer punto de diferencia, corrige y repite cada caso. Las propuestas son referencias de revisión, no ejecuciones certificadas.
+
+## Fácil
+
+Original 5,2; temporal 3,3. No escribir original.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Intermedia
+
+Primer movimiento temporal posible, segundo inválido; resultado rechazado, original 4,2 intacto y sin candidato.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Difícil
+
+Candidato 6,5 solo si no existe; con TEST la creación falla y conserva contenido. Comprueba original 8,3 y registra estado; no hay garantía de corte eléctrico.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Rectificación del ejercicio anterior (archivo conservado)
+
 # Rectifica tu solución · Movimientos de inventario
 
 [Volver al enunciado](../capitulos/14-practicas-dificiles-construye-y-comprueba-un-inventario.md) · [Volver a las pistas](./14-pistas.md)

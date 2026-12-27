@@ -4,6 +4,12 @@
 
 En el capítulo 05 pusiste cifras en una tabla. Aquí usarás tres pares de datos para ver de un vistazo si cambiaron las plantas observadas durante la semana.
 
+## Recupera y prepara
+
+Recuerda tabla. Predice la posición de un punto con sus dos valores. Responde antes de consultar el ejemplo.
+
+PGFPlots dibuja valores proporcionados, no los verifica por ti. Si el paquete falta, un fallo de entorno no equivale a una tendencia incorrecta.
+
 ## Las piezas antes de escribir
 
 - `\usepackage{pgfplots}` carga el paquete de gráficas. `\pgfplotsset{compat=1.18}` elige un comportamiento de compatibilidad y requiere PGFPlots 1.18 o posterior. El signo `=` une el nombre de una opción con su valor.
@@ -37,19 +43,49 @@ Guarda el archivo como `plantas.tex` y compílalo como en el capítulo 01. Antes
 \end{document}
 ```
 
-**Resultado esperado:** El PDF debe tener tres puntos unidos: sube de 3 a 5 y baja a 4. El punto más alto es el día 2. Si falta `pgfplots.sty` o tu versión no admite el nivel indicado, no es un error en los datos: verifica qué versión trae tu distribución.
+<details><summary>Resultado del ejemplo guiado (abre después de predecir)</summary>
+
+El PDF debe tener tres puntos unidos: sube de 3 a 5 y baja a 4. El punto más alto es el día 2. Si falta `pgfplots.sty` o tu versión no admite el nivel indicado, no es un error en los datos: verifica qué versión trae tu distribución.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Para comparar valores ordenados, como días o ensayos. Si solo importa leer valores exactos, conserva también una tabla.
 
-## Practica y comprueba
+## Ensayo guiado: modifica y comprueba
 
 Elabora una gráfica de cuatro días que se mantenga igual en los dos primeros, suba el tercero y baje el cuarto, sin repetir el ejemplo. Dibújala a mano primero y nombra los dos ejes.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Tres días
+
+Representa mediciones 1→2, 2→4, 3→4; rotula ejes Día y Visitas. Entrega pares y boceto; primer incremento y después tramo constante.
+
+### Intermedia · Cuatro jornadas
+
+Datos 5,3,3,6 por día. Prepara tabla, gráfica y explicación; si cambias día 4 a 2, actualiza ambos.
+
+### Difícil · Ejes intercambiados
+
+El gráfico de días 1,2,3 y visitas 8,4,7 usa (8,1),(4,2),(7,3). Identifica discordancia, corrige y comprueba los rótulos.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Primera coordenada horizontal. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar cuatro jornadas con otro tema y compara dos resultados.
+- 30 días: practica ejes intercambiados con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/09-pistas.md) · [Rectifica tu solución](../practicas/09-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental. Compilación pendiente: el entorno de revisión no tiene las clases y paquetes necesarios.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisión documental. Compilación pendiente: el entorno de revisión no tiene las clases y paquetes necesarios.
 
 [Referencia técnica](https://mirrors.ctan.org/graphics/pgf/contrib/pgfplots/doc/pgfplots.pdf) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 11.
 

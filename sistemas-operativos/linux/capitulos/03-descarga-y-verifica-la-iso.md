@@ -2,6 +2,16 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](02-elige-y-prueba-linux.md) · [Siguiente →](04-instala-linux-en-una-maquina-virtual.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **arquitectura y elección de edición** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Una huella SHA-256 es un resumen de los bytes; la firma se comprueba con la clave oficial, no basta comparar dos archivos de una misma fuente desconocida.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Comprobar nombre completo, firma y huella; no confundir la integridad con autenticidad.
+
 ## Antes de seguir
 
 Piensa en la ISO como un disco de instalación guardado en un archivo. Antes de arrancarlo necesitas contestar dos preguntas distintas: de quién viene la lista de huellas y si tu archivo coincide con la huella de esa lista. La **firma** autentica la lista si confías en la clave de Ubuntu; la **huella** permite comprobar los bytes de tu copia. Si la firma es correcta pero la huella no coincide, todavía no puedes usar el archivo.
@@ -54,3 +64,21 @@ Compara los 64 caracteres hexadecimales con la línea de ese archivo exacto en e
 - **Quieres probar el Wi-Fi, el sonido u otro periférico del equipo físico:** vuelve a la [prueba opcional del capítulo 02](02-elige-y-prueba-linux.md#2-haz-una-prueba-desde-un-usb-sin-abrir-el-instalador). Usa solo un USB propio que puedas borrar; no selecciones instalar Ubuntu.
 
 Si la firma no se pudo verificar o la huella no coincide, no uses la ISO en ninguna de las dos rutas.
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Clasifica tres fichas: amd64, ARM y servidor; selecciona la adecuada para un equipo x86-64 de escritorio. | Tres fichas clasificadas por arquitectura y edición con selección justificada para el caso x86-64. |
+| Intermedia · transfiere | En una tabla ficticia, compara firma válida/huella igual frente a firma válida/huella distinta y decide qué hacer. | Tabla que contrasta firma y huella por separado y registra la decisión de uso en ambos casos. |
+| Difícil · decide | Diseña un registro para una ISO con firma ausente, sin arrancarla; expón cómo conseguir una referencia fiable. | Registro del nombre exacto, procedencia y controles pendientes, con criterio de no arranque mientras falte una comprobación. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-03) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-03).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre arquitectura y elección de edición sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

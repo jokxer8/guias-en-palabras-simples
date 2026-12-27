@@ -2,6 +2,16 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-cuenta-operaciones.md) · [Siguiente →](11-practicas-faciles-comprueba-pasos-y-resultados.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras coste de preparación y búsqueda.
+
+`sorted` crea copia; `in` comprueba existencia; `bisect_left` halla una posición de inserción, no confirma igualdad. El `and` corto evita consultar índice fuera de rango. Python opcional: consulta su guía si necesitas ejecutar.
+
+El ejemplo opcional `from bisect import bisect_left` incorpora una función de biblioteca estándar; `for consulta in (...)` recorre cada consulta, `len` cuenta posiciones; `and` solo lee el segundo operando si el primero es cierto, evitando índice fuera del límite; `==` compara igualdad, no asigna; `print` muestra los tres valores. Puedes resolverlo todo con papel.
+
+**Predice antes de comprobar:** Predice consulta mayor al último valor y cambia la lista original sin actualizar copia.
+
 ## Antes de seguir
 
 En la búsqueda lineal del capítulo 06 no había preparación; la binaria del 08 necesitaba orden. Aquí `in` pregunta si el valor existe y `sorted` devuelve otra lista ordenada sin cambiar la original. `bisect_left` devuelve una posición de inserción, no una confirmación. Predice qué ocurre si el número entraría justo después de la última ficha.
@@ -59,6 +69,40 @@ Usa búsqueda lineal para consultas puntuales o datos que cambian constantemente
 
 Agrega el dato 9 al final de `original`, conserva las consultas y vuelve a ordenar. Comprueba que los métodos coinciden, aunque no hagan el mismo número de visitas. Para comprobar el costo con números, reutiliza los contadores del capítulo 09 y registra cuántas consultas harías antes de tener que ordenar otra vez.
 
+<details>
+<summary>Compara con el resultado guiado</summary>
+
 **Comprueba tu resultado:** Las dos columnas de resultados deben dar `False, True, True, True` en ese orden. Si ordenas solo al inicio y luego cambias la lista original, la copia queda desactualizada.
 
+</details>
+
 [Para profundizar: Python: búsqueda por bisección](https://docs.python.org/3/library/bisect.html).
+
+## Tres retos independientes
+
+Trabaja en papel; no necesitas programar. Usa datos indicados y registra entradas, pasos y salida. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Busca 7 en [4,7,1] sin ordenar y explica la decisión. **Aceptación:** Elige una estrategia para la consulta e indica qué elementos se inspeccionarían y por qué no necesitas preparación adicional.
+
+### Intermedia · transfiere
+
+Compara 30 consultas en catálogo estable y desordenado frente a una sola. **Aceptación:** Indica los costos de preparación y de consulta para ambos escenarios, sin afirmar un punto de equilibrio no medido.
+
+### Difícil · decide
+
+Lista ordenada [2,5,8], consulta 9. Diagnostica acceso directo a índice de inserción. **Aceptación:** Traza el índice que resulta de buscar fuera del conjunto, identifica el límite válido y diseña una condición que evite el acceso incorrecto.
+
+**Diagnóstico:** Si difieren las consultas, comprueba si la copia representa los datos vigentes.
+
+[Pistas graduales](../practicas/10-pistas-3-0.md) · [Rectifica tu solución](../practicas/10-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con coste de preparación y búsqueda.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

@@ -2,6 +2,16 @@
 
 [← Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Anterior: primer historial](01-primer-historial-local.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras archivo editado, preparado y registrado.
+
+`git diff` contrasta trabajo con selección; `--staged` compara selección con último commit; los signos + y − identifican líneas añadidas y retiradas.
+
+`--` separa las opciones de los nombres de archivos; `printf '%s\n'` imprime cada texto seguido de salto, y `>>` añade a un archivo. Si no usas una terminal compatible, abre tareas.txt con el editor y agrega la línea al final; no la sobrescribas. `-m` añade el mensaje, `log -2 --oneline` limita el historial a dos registros resumidos.
+
+**Predice antes de comprobar:** Predice dos comparaciones antes de preparar una edición, modifícala después.
+
 **Meta:** ver qué línea cambió y distinguir una edición pendiente de un cambio listo para guardar.
 
 ## Antes de empezar
@@ -18,8 +28,9 @@ La comparación tiene dos puntos de partida. `git diff` compara el archivo que e
 
 **¿Cómo?** Vuelve a la carpeta del capítulo 01 y confirma que `git status --short` no muestra nada. Si ves cambios, no los borres: comprueba si estás en la carpeta de práctica correcta. Agrega una línea a tu lista y compárala:
 
+Abre `tareas.txt` en el editor, agrega `- Comprobar los enlaces` al final y guarda.
+
 ~~~bash
-printf '%s\n' '- Comprobar los enlaces' >> tareas.txt
 git diff -- tareas.txt
 ~~~
 
@@ -61,8 +72,42 @@ flowchart LR
 
 **Ponlo a prueba:** Como variante en tu carpeta de práctica, prepara una tarea y después añade otra distinta sin volver a ejecutar `git add`. Antes de mirar las dos comparaciones, señala cuál tarea esperas ver en cada una y cuál entraría en el próximo registro. No registres ambas por accidente.
 
+<details>
+<summary>Compara con el resultado guiado</summary>
+
 **Comprueba:** antes de registrar, solo la comparación de cambios preparados debe mostrar la nueva tarea, siempre que no hayas vuelto a editar el archivo. Al final, el historial debe mostrar dos registros y el estado debe estar limpio.
+
+</details>
 
 **Fuente:** [Manual de git diff](https://git-scm.com/docs/git-diff).
 
 [Siguiente: capítulo 03](03-ignora-archivos-generados.md)
+
+## Tres retos independientes
+
+Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+En lista registrada, añade «Papel» sin preparar; guarda ambas salidas. **Aceptación:** Conserva ambas comparaciones antes de preparar el archivo y señala en cuál aparece la edición.
+
+### Intermedia · transfiere
+
+Prepara Papel y después añade «Lápiz» sin otro add; documenta qué compara cada consulta. **Aceptación:** Muestra las dos comparaciones tras editar por segunda vez, distinguiendo el contenido seleccionado del cambio que sigue fuera.
+
+### Difícil · decide
+
+Decide qué registrar si solo Papel está aprobado; comprueba el historial y el estado después. **Aceptación:** Muestra el contenido del registro nuevo y el estado posterior; justifica que solo se registró la tarea autorizada.
+
+**Diagnóstico:** Si una comparación sale vacía, mira el estado y revisa la otra antes de concluir que perdiste el cambio.
+
+[Pistas graduales](../practicas/02-pistas-3-0.md) · [Rectifica tu solución](../practicas/02-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con archivo editado, preparado y registrado.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

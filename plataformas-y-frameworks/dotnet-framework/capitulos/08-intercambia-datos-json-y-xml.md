@@ -4,6 +4,15 @@
 
 Una aplicación de compras y otra de reportes necesitan compartir la misma ficha: nombre de un material y cantidad. Aprenderás a transformar un objeto de C# en JSON y XML, y a recuperar sus valores desde ambos formatos.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto aislado en Windows con .NET Framework 4.8, referencias de desarrollo y el editor indicado en 01–02; un SDK .NET moderno no sustituye esta prueba.
+
+**Recupera sin mirar:** Recuerda clase, propiedad y archivo temporal; distingue texto de objeto. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Serializar escribe representación; deserializar reconstruye objeto; DataMember selecciona campos.
+
 ## Las piezas que vas a usar
 
 - Serializar es convertir el objeto en texto o bytes; deserializar reconstruye sus datos en un objeto. JSON organiza pares de nombre y valor con llaves, comillas, dos puntos y comas. XML usa etiquetas de apertura y cierre, por ejemplo `<Nombre>Papel</Nombre>`.
@@ -21,7 +30,13 @@ Los formatos de intercambio desacoplan la representación de una clase en memori
 
 Para comprobar que una ficha conserva sus valores en una ida y vuelta JSON y XML con bibliotecas incluidas en .NET Framework 4.8.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Predice qué propiedades se conservan al escribir y leer una ficha con JSON/XML. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 Crea un proyecto de consola .NET Framework 4.8 y agrega referencias existentes a System.Runtime.Serialization y System.Xml. No instales paquetes. En Program.cs:
 
@@ -86,17 +101,56 @@ Esperamos una línea JSON con los dos valores, seguida de Papel, 4, Papel y 4. U
 
 ![Objeto original → JSON o XML → Objeto recuperado](../assets/mapa-08.svg)
 
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando necesitas interoperar con un sistema que exige uno de estos formatos. DataContractJsonSerializer y XmlSerializer son alternativas disponibles sin nuevos paquetes en el Framework clásico; no se afirma que sean las únicas ni que exista equivalencia exacta entre todos los formatos.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Serializa ficha con nombre «Papel» y cantidad 8, reabre ambas copias JSON/XML y coteja campos.
+
+**Aceptación:** Coteja nombre y cantidad recuperados desde JSON y XML en carpetas ficticias; registra si se ejecutó.
+
+#### 2 · Intermedia — transferencia
 
 En el mismo programa ficticio agrega una propiedad pública Unidad a Ficha y su atributo DataMember. Crea una ficha Marcadores de cantidad 3 y unidad caja. Imprime los tres valores recuperados de ambas copias. Explica qué pasa con Unidad en JSON cuando omites su DataMember, pero mantienes la propiedad pública.
+
+**Aceptación:** Entrega dos copias y los tres valores recuperados; compara efecto de omitir DataMember sin quitar propiedad pública.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Agrega propiedad Unidad y otra ficha con 0, serializa en carpeta única y prueba quitar DataMember de Unidad solo en copia de código.
+
+**Incidencia sin causa revelada:** Una propiedad desaparece en JSON. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Coteja propiedad agregada y cantidad cero; compara ambos formatos con y sin atributo, respaldando diagnóstico de campo ausente en JSON.
+
+### Evaluación acumulativa
+
+Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental con documentación oficial; compilación y ejecución en Windows de laboratorio pendientes. Las salidas son esperadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [DataContractJsonSerializer](https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/how-to-serialize-and-deserialize-json-data) · [Serialización XML](https://learn.microsoft.com/en-us/dotnet/standard/serialization/introducing-xml-serialization).
 

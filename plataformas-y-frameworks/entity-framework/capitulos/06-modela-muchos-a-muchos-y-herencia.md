@@ -4,6 +4,15 @@
 
 Un centro comunitario ofrece talleres y material didáctico. Una persona puede participar en varios talleres y cada taller admite varias personas. Además, algunos recursos son manuales, con número de páginas, y otros son recursos generales. Veremos cómo EF6 representa vínculos e herencia sin mezclar ambos conceptos.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto aislado de .NET Framework 4.8, EF6 y LocalDB según 02, exclusivamente un catálogo nuevo de prueba. Para ejercicios en papel no hace falta instalar nada.
+
+**Recupera sin mirar:** Recuerda relación 1:N, clave externa y propiedad de navegación. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Muchos a muchos usa unión; TPH distingue subclases en tabla compartida.
+
 ## Las piezas que vas a usar
 
 - Una relación muchos a muchos no cabe en una sola clave externa por persona. Su **tabla de unión** almacena pares de claves, uno por vínculo.
@@ -21,7 +30,13 @@ Si repites participantes o recursos completos en cada registro, complicas la act
 
 Para observar una relación mediante una tabla intermedia y consultar tipos de una jerarquía.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Dibuja los vínculos de una persona con varios talleres y qué parte de recursos es Manual. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 En otro proyecto de consola .NET Framework 4.8 con EF6 y LocalDB ya disponibles, escribe Program.cs y usa un catálogo nuevo. Antes de ejecutar, dibuja qué talleres tendrá Alicia. Predice los participantes por taller y qué parte de los recursos son manuales.
 
@@ -116,17 +131,52 @@ Esperamos 1, 1, 1, 2 y 1, después del nombre de la base. Una identidad particip
 
 ![Talleres y personas → Tabla de unión → Recurso y subtipo](../assets/mapa-06.svg)
 
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando ambas entidades permiten asociaciones múltiples sin atributos propios del vínculo. Si una inscripción tiene fecha o estado, suele convenir representarla como entidad de unión explícita; no fuerces una asociación implícita. Usa herencia si las clases comparten una identidad y representan tipos de un mismo concepto, no para cualquier dato parecido.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Dibuja dos talleres y un participante inscrito en ambos.
+
+**Aceptación:** Dibuja entidades y vínculos de unión sin duplicar participantes.
+
+#### 2 · Intermedia — transferencia
 
 En una base nueva crea dos participantes y dos talleres. El primero entra a ambos talleres y el segundo solo al taller B. Registra dos manuales y un recurso general. Predice los tamaños de los dos grupos y cuántos recursos tienen tipo Manual. No necesitas agregar nuevas clases.
+
+**Aceptación:** Coteja recuentos por taller y por tipo de recurso usando claves y relaciones existentes.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Crea dos usuarios, dos cursos: A ambos, B solo primero; añade un Manual y dos recursos base; consulta recuento de inscritos por curso y por tipo.
+
+**Incidencia sin causa revelada:** Dos inscripciones crean dos entidades duplicadas. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Comprueba los dos grupos y el subtipo Manual; muestra cómo evitar duplicar objeto al crear múltiples vínculos.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental con documentación oficial; compilación y ejecución en Windows de laboratorio pendientes. Las salidas son esperadas, no pruebas ejecutadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Fluent API: relaciones EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/relationships) · [Mapeo de tipos y herencia EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/types-and-properties) · [Cargar entidades relacionadas](https://learn.microsoft.com/en-us/ef/ef6/querying/related-data).
 

@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **modelo y controlador** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Punto de montaje es nombre lógico de un almacenamiento; puede apuntar a medios distintos.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 Una dirección en pantalla y una tarjeta en la mano no son la misma cosa. El **punto de montaje** es el nombre bajo el que el sistema te muestra el contenido de un medio. Piensa en una caja con una etiqueta: si alguien coloca la etiqueta en otra caja, cambia lo que encuentras al abrirla, no lo que hay en la caja anterior. Hoy vas a observar esa diferencia sin cambiar ajustes.
@@ -37,3 +47,25 @@ En papel, imagina que la etiqueta de almacenamiento principal ayer correspondía
 **Siguiente paso de práctica:** con el origen identificado, [respalda la original](07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar). Todavía no formatees.
 
 **Lectura por número:** [← Anterior: 03](03-consola-y-firmware.md) · [Siguiente: 05 →](05-prepara-microsd-en-windows.md)
+
+**Referencia documental:** consulta los enlaces del fabricante o proyecto indicados arriba, según el equipo y la versión.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Dibuja dos posibles asignaciones y señala lo que debe confirmarse. | Dos esquemas de medio físico y punto de montaje, cada uno marcado como hipotético. |
+| Intermedia · transfiere | Con dos capacidades ficticias, explica por qué el nombre `ux0:` solo no identifica la tarjeta. | Dos fichas que contrastan nombre y capacidad, con limitación explícita de cada dato como identificador. |
+| Difícil · decide | Decide qué evidencia pedir antes de copiar si hay discrepancia entre asignación y capacidad. | Lista de comprobaciones previas a copiar y decisión si asignación y capacidad no coinciden. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-04) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-04).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre modelo y controlador sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **aplicación autorizada y conservación** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Núcleo es motor de emulación; contenido es dato que abre; estado guardado no equivale al guardado propio de la app.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 RetroArch ofrece el menú; el **núcleo** es la pieza que reproduce el funcionamiento de una plataforma. Abrir el menú no es lo mismo que abrir el contenido. Y guardar con el menú de un juego no es lo mismo que congelar un instante con un **estado guardado** del emulador. Vas a comparar las dos acciones con una sola muestra propia o de distribución autorizada.
@@ -34,3 +44,23 @@ RetroArch ofrece el menú; el **núcleo** es la pieza que reproduce el funcionam
 Ves el menú de RetroArch y una partida guardada dentro del juego. Tras volver a abrirlo, esa partida carga, pero un estado instantáneo no. ¿Qué funciona realmente y qué falta revisar? No cuentes como perdido el progreso del juego si hay evidencia separada de que se conserva.
 
 [← Capítulo 13](13-apps-y-carpetas.md) · [Capítulo 15 →](15-nes-y-super-nintendo.md)
+
+**Referencia documental:** consulta los enlaces del fabricante o proyecto indicados arriba, según el equipo y la versión.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Dibuja interfaz, núcleo y muestra autorizada. | Esquema de tres capas (interfaz, núcleo y contenido) con flecha entre ellas. |
+| Intermedia · transfiere | Diseña ficha para controles y audio, dejando ejecución pendiente si no hay muestra. | Ficha de controles y audio con estado observado o no probado, e identifica muestra autorizada. |
+| Difícil · decide | Compara dos registros ficticios, uno de menú visible y otro de guardado probado. | Dos registros diferenciados por nivel de prueba y justificación de qué evidencia faltaría para acreditar persistencia. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-14) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-14).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre aplicación autorizada y conservación sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

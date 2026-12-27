@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Anterior](03-anade-encabezado-y-pie.md) · [Siguiente](05-presenta-datos-en-tablas.md)
 
+## Recupera y prepara
+
+Recuerda sección y encabezado. Explica qué diferencia hay entre estructura del texto y decoración. Responde antes de consultar el ejemplo.
+
+El asterisco de `\section*{...}` pide la versión sin numeración. `\tableofcontents` usa los datos auxiliares de una compilación anterior; la segunda actualiza el índice.
+
 ## De qué trata este capítulo
 
 La siembra y el riego son partes de un mismo tema; los agradecimientos no son otro resultado. `\section` crea un título principal, `\subsection` crea uno dentro de ese título y `\section*` crea un título sin número que no entra automáticamente en el índice. `\tableofcontents` coloca el índice. `\textbf` y `\emph` solo destacan palabras dentro de un párrafo.
@@ -37,20 +43,50 @@ Gracias al equipo de aula.
 \end{document}
 ```
 
-**Resultado esperado:** El PDF muestra `1 Huerta escolar`, `1.1 Siembra` y `1.2 Riego` en el índice y en el cuerpo; «Agradecimientos» no se numera ni aparece en el índice. «seis lechugas» se ve en negrita y el énfasis aparece en cursiva en este párrafo.
+<details><summary>Resultado del ejemplo guiado (abre después de predecir)</summary>
+
+El PDF muestra `1 Huerta escolar`, `1.1 Siembra` y `1.2 Riego` en el índice y en el cuerpo; «Agradecimientos» no se numera ni aparece en el índice. «seis lechugas» se ve en negrita y el énfasis aparece en cursiva en este párrafo.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Al ampliar un informe, manual o trabajo universitario; emplea `\emph` para expresar importancia y reserva la negrita para indicar un dato que se debe localizar rápidamente.
 
-### Practica y comprueba
+### Ensayo guiado: modifica y comprueba
 
 Añade una sección principal `Resultados`, una subsección `Medición` debajo y una nota final sin numeración. Compila dos veces y compara cuerpo e índice.
 
 Decide qué partes nuevas deben figurar en el índice y justifica por qué la nota final no va ahí. Compara la numeración del PDF con tu esquema.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Manual de actividad
+
+Crea secciones Preparación y Registro; debajo de Registro coloca Materiales. Entrega el árbol e índice previsto; no numeres manualmente.
+
+### Intermedia · Nota de agradecimiento
+
+Añade nota final no numerada a un informe y destaca solamente fecha con negrita y una palabra con énfasis. Entrega fuente y comprobación visual.
+
+### Difícil · Índice anterior
+
+Una sección agregada existe en el cuerpo, pero no aparece en el índice del PDF. Otra sección con estrella falta siempre. Distingue causas y registra prueba sin escribir TOC manual.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Jerarquía. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar nota de agradecimiento con otro tema y compara dos resultados.
+- 30 días: practica índice anterior con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental. Compilación pendiente: `pdflatex` está presente en el entorno de revisión, pero no se encontró la clase `article` ni un formato utilizable.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisión documental. Compilación pendiente: `pdflatex` está presente en el entorno de revisión, pero no se encontró la clase `article` ni un formato utilizable.
 
 [Documentación del Proyecto LaTeX](https://www.latex-project.org/help/documentation/) · [GoalKicker: capítulo 4](https://goalkicker.com/LaTeXBook/)

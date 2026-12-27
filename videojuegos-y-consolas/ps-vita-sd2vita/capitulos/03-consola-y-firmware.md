@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **requisitos y respaldo** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Firmware es software del sistema; modelo PCH identifica familia de consola; origen funcional no se altera.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 **Antes de empezar:** Si tienes una instalación funcional, empieza con la original puesta. No la restablezcas. Consulta: [02](02-requisitos.md).
 
 ![Modelo → Versión → Estado actual](../assets/03-consola-y-firmware.svg)
@@ -27,3 +37,23 @@ En equipos de fábrica, el cambio físico de tarjeta no habilita SD2Vita. HENkak
 Anota modelo, versión del sistema, tarjeta original y controlador. Si algo no coincide, anota el punto exacto antes de pasar al siguiente paso.
 
 [← Anterior: 02](02-requisitos.md) · [Siguiente: 04 →](04-almacenamiento.md)
+
+**Referencia documental:** consulta los enlaces del fabricante o proyecto indicados arriba, según el equipo y la versión.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Clasifica una ficha ficticia con modelo y versión conocidos. | Ficha con campos modelo, versión y estado de preparación, sin deducir datos ausentes. |
+| Intermedia · transfiere | Distingue un icono ausente en tarjeta nueva de cambio de firmware confirmado. | Dos situaciones comparadas e identificación de qué observación confirma o no cambios en software del sistema. |
+| Difícil · decide | Redacta qué datos faltan antes de elegir ruta para consola sin historial. | Lista de datos mínimos pendientes y condición de parada para una consola sin historial confirmado. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-03) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-03).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre requisitos y respaldo sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

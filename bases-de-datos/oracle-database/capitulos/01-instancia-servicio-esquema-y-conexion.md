@@ -2,6 +2,22 @@
 
 [← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-consulta-inicial-dual-y-tipos.md)
 
+## Antes de empezar: recupera y anticipa
+
+Necesitas cliente SQL y una sesión autorizada de Oracle Database de prueba. Usa un esquema desechable y verifica conexión antes de escribir. Para DML desactiva autocommit; no experimentes en producción.
+
+Sin consultar el capítulo anterior: Qué diferencia hay entre programa cliente y base? Qué identifica una sesión? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** SELECT elige columnas; FROM DUAL proporciona una fila auxiliar; SYS_CONTEXT consulta contexto y argumentos entre comillas simples; AS da alias.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Piensa en un edificio con varias bibliotecas. No basta con llegar al edificio: debes saber a cuál sala entraste y con qué permiso. En Oracle Database sucede algo semejante. Hoy identificarás tu sesión y comprobarás el contexto sin crear ni modificar tablas.
@@ -16,7 +32,12 @@ Diferenciar instancia, base, servicio y esquema; aprender dónde introducir una 
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![El cliente usa un servicio para acceder a la base mediante procesos de la instancia; el esquema organiza objetos.](../assets/01-recorrido.svg)
+
+</details>
 
 ### Conoce el entorno antes de escribir
 
@@ -42,11 +63,32 @@ SELECT SYS_CONTEXT('USERENV', 'SESSION_USER') AS usuario,
 FROM DUAL;
 ```
 
+<details>
+<summary>Comprueba después de predecir</summary>
+
 **Resultado esperado:** una fila con tres columnas. Los encabezados suelen mostrarse en mayúsculas. Los valores son específicos de la sesión real; no esperes un usuario determinado. No hubo cambio de esquema ni escritura de tablas. Si tu cliente indica error de conexión, verifica los datos de práctica con quien los proporcionó. Si la base está equivocada, cierra la sesión y abre la conexión aprobada; no ajustes configuración del servidor.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Al abrir cualquier sesión Oracle y antes de trabajar con objetos de un esquema.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Consulta esquema actual con alias. | Devuelve una sola fila con esquema y alias, sin mostrar credenciales. |
+| Intermedio | Consulta usuario y servicio; registra número de filas/columnas, no datos sensibles. | Registra una fila con ambas columnas y explica qué representa cada una. |
+| Difícil | En dos sesiones de laboratorio autorizadas compara esquema y servicio, sin afirmar diferencias no verificadas; explica instancia vs servicio vs esquema. | Compara valores reales observados o indica falta de segunda sesión sin deducir diferencias no verificadas. |
+
+[Pistas progresivas](../practicas/01-pistas.md) · [Rectifica tus resultados](../practicas/01-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. SELECT elige columnas. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Practica y comprueba
 
@@ -59,3 +101,16 @@ En una sesión autorizada, solicita el esquema y el servicio, sin la columna usu
 [Instancia Oracle](https://docs.oracle.com/en/database/oracle/oracle-database/26/cncpt/oracle-database-instance.html) · [SYS_CONTEXT](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/SYS_CONTEXT.html) · [DUAL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Selecting-from-the-DUAL-Table.html) · [FreeSQL](https://www.oracle.com/database/technologies/oracle-free-sql/)
 
 [← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-consulta-inicial-dual-y-tipos.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

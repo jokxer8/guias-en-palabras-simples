@@ -4,6 +4,22 @@
 
 **Meta:** Guardar un libro de prueba que admite macros, reconocer el editor VBA y mostrar un aviso.
 
+## Antes de empezar: recupera y anticipa
+
+Usa Excel de escritorio para Windows y una copia propia .xlsm sin información real. No habilites macros ajenas ni modifiques configuración de seguridad; Excel web no ejecuta VBA.
+
+Sin consultar el capítulo anterior: Qué es hoja, libro y editor? Qué esperas que cambie una macro? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** Sub abre procedimiento y End Sub lo cierra; MsgBox muestra mensaje, comillas delimitan texto; F5 ejecuta desde editor. .xlsm conserva macro; solo libro propio y nunca habilites macros desconocidas.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Antes de escribir
 
 Imagina que revisas una lista de asistencia en Excel y quieres mostrar un aviso antes de comenzar una tarea. En vez de repetir acciones a mano, una **macro** agrupa instrucciones que Excel puede ejecutar. Aquí no vamos a cambiar ninguna celda, ni leer documentos reales.
@@ -25,7 +41,12 @@ Una macro puede ahorrar trabajo, pero también cambiar archivos o datos. Una que
 
 Para distinguir el libro, el editor en el que escribes el código y el mensaje que confirma que el procedimiento se ejecutó.
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Libro propio .xlsm → Editor VBA → Macro → Mensaje](../assets/mapa-01.svg)
+
+</details>
 
 ### ¿Cómo?
 
@@ -51,6 +72,22 @@ En el editor, coloca el cursor dentro de Saludo y usa Ejecutar → Ejecutar Sub/
 
 Cuando quieras ensayar una automatización en un libro propio antes de permitir que trabaje con datos. Más adelante aprenderás a identificar explícitamente hojas, rangos y libros.
 
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | En libro propio ficticio, muestra «Biblioteca lista». | El procedimiento propio muestra el mensaje y no cambia ninguna celda. |
+| Intermedio | Crea dos procedimientos con mensajes distintos; ejecuta uno y luego otro sin modificar celdas. | Cada llamada muestra su mensaje correspondiente sin modificar hojas. |
+| Difícil | Cierra y reabre copia .xlsm de tres mensajes, registra origen y qué aparece en cada procedimiento, confirma celdas intactas. | El módulo permanece tras reabrir la copia y se comprueban los tres mensajes con celdas intactas. |
+
+[Pistas progresivas](../practicas/01-pistas.md) · [Rectifica tus resultados](../practicas/01-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. Sub abre procedimiento y End Sub lo cierra. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
+
 ### Práctica
 
 Cambia el mensaje de Saludo a `Inicia la revisión de tareas`. Antes de ejecutar, predice si cambia alguna celda. Guarda y verifica. Si puedes, cierra y vuelve a abrir tu propio libro y comprueba que el módulo sigue presente (solo si la política de macros lo permite).
@@ -63,3 +100,16 @@ Cambia el mensaje de Saludo a `Inicia la revisión de tareas`. Antes de ejecutar
 Fuentes: [Excel VBA](https://learn.microsoft.com/en-us/office/vba/api/overview/excel) · [MsgBox](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/msgbox-function) · [Excel web y macros](https://support.microsoft.com/en-us/excel/work-with-vba-macros-in-excel-for-the-web) · [Mostrar pestaña Programador](https://support.microsoft.com/en-us/office/show-the-developer-tab-e1192344-5e56-4d45-931b-e5fd9bea2d45). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; los ejemplos y diagramas son originales.
 
 [← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-y-funciones-sencillas.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

@@ -51,12 +51,16 @@ except ValueError:
 
 Antes de ejecutar, anota tu predicción para 3, 0, -1 y «tres». Después escribe cada entrada en una ejecución diferente y pulsa Entrar. Consulta la tabla de rectificación del ejemplo guiado solo al terminar:
 
+<details><summary>Contrasta después de registrar tu predicción</summary>
+
 | Entrada | Resultado después de la pregunta | Razón |
 |---|---|---|
 | 3 | Total: 75 | La conversión funciona y el número no es negativo. |
 | 0 | Total: 0 | Cero es válido en esta compra. |
 | -1 | La cantidad no puede ser negativa. | Es entero, pero incumple la regla del negocio. |
 | tres | Escribe un número entero. | La conversión produce ValueError. |
+
+</details>
 
 No confundas la validación de una regla con una excepción. Un valor negativo se convierte correctamente en entero; somos nosotros quienes decidimos rechazarlo.
 
@@ -71,7 +75,13 @@ except FileNotFoundError:
     print("No encontré la nota en esta carpeta.")
 ~~~
 
-Primero debe imprimir «No encontré la nota en esta carpeta.». Luego crea con el editor el archivo `nota-practica.txt`, escribe únicamente `Lápices: 4` y guárdalo como UTF-8. Repite el programa. Debes ver `Lápices: 4`.
+Predice qué ocurre si el archivo falta y ejecuta. Luego crea con el editor el archivo `nota-practica.txt`, escribe únicamente `Lápices: 4` y guárdalo como UTF-8. Predice de nuevo y repite el programa.
+
+<details><summary>Contrasta ambos casos</summary>
+
+Primero debe imprimir «No encontré la nota en esta carpeta.»; después, `Lápices: 4`.
+
+</details>
 
 Si aparece otro error, no cambies cualquier nombre por `except` sin especificar el tipo. Lee la última línea del diagnóstico y revisa la línea indicada. Si falta un paréntesis o los dos puntos, corrige la sintaxis. Si el sistema niega acceso al archivo, es un problema distinto de un archivo ausente; no lo conviertas en un mensaje falso ni cambies los permisos por improvisación.
 

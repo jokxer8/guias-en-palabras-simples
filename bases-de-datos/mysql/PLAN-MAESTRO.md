@@ -39,3 +39,7 @@ El [índice del libro de referencia](https://goalkicker.com/MySQLBook/) orienta 
 **Capítulo 14:** Revisión documental con el manual oficial de MySQL 8.4. Ejecución y restauración de laboratorio pendientes; los resultados indicados son esperados.
 
 **Capítulo 15:** Revisión documental con el manual oficial de MySQL 8.4. Ejecución y restauración de laboratorio pendientes; los resultados indicados son esperados.
+
+## Evaluación acumulativa por módulos
+
+[Abre los tres retos de evaluación (01–04, 05–09 y 10–15)](EVALUACIONES-POR-MODULOS.md) · [Rectifica después de tu intento](practicas/rectifica-evaluaciones-modulos.md). Son controles de aprendizaje separados de los capítulos y no cambian su numeración.

@@ -10,6 +10,12 @@ Un tablero de talleres repite la misma consulta por sala. Puedes darle nombre y 
 
 ![Lee la vista → Inspecciona el plan → Compara con índice](../assets/11-recorrido.svg)
 
+## Recupera y prepara
+
+Recuerda selección y filtros. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. Una VIEW guarda una consulta; EXPLAIN QUERY PLAN describe estrategia; INDEX ofrece una estructura auxiliar sin alterar registros.
+
+**Predice antes de ejecutar:** El índice determina el resultado o la forma de buscar? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## ¿Por qué?
 
 Evita copiar la misma consulta y permite inspeccionar el trabajo del motor.
@@ -40,13 +46,41 @@ La consulta trae 2. En SQLite de práctica, el plan normalmente cambia de `SCAN`
 
 Cuando una consulta se repite o debes justificar un índice; en tablas pequeñas el motor puede preferir un recorrido.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Consulta la sala Sur y predice sus dos IDs. Comprueba que el índice no cambia las filas.
 
+### Investiga y modifica
+
+Compara EXPLAIN antes y después sin asegurar que elegirá siempre el índice. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Usa talleres y agrega (4,'Este'),(5,'Sur') antes de crear agenda.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Lista IDs de Este mediante la vista. |
+| Intermedia | Compara dos consultas, vista frente a tabla filtradas por Sur, y verifica igualdad de filas. |
+| Difícil | Registra planes con y sin índice en copias separadas; explica rendimiento frente a corrección sin prometer que mejoró el tiempo. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/11-pistas.md) · [Rectifica tu solución](../practicas/11-rectifica-tu-solucion.md)
 
-**Validación:** Ejemplo y práctica ejecutados con SQLite 3.55.0 en memoria. No se probaron otros motores.
+**Revisión 3.0:** 57 comprobaciones nuevas para los capítulos 02–15, con Python 3 y SQLite 3.55.0 en Linux, conexiones :memory: y datos reproducidos; no cubre todas las acciones manuales ni otros motores. La prueba usó enlace API para los parámetros del capítulo 12, no la consola. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Ejemplo y práctica ejecutados con SQLite 3.55.0 en memoria. No se probaron otros motores.
 
 [Documentación oficial](https://www.sqlite.org/eqp.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 16,37,47–48.
 

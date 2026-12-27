@@ -76,10 +76,14 @@ if __name__ == "__main__":
 
 **Paso 4.** En la terminal de esa carpeta, ejecuta `python3 -B verificador.py` en Linux/macOS o `py -B verificador.py` en Windows con el iniciador configurado. La opción `-B` del capítulo 14 evita crear archivos de código compilado de Python. Si usas el entorno virtual del capítulo 13, sustituye el comando del intérprete por su ruta. Verás:
 
+<details><summary>Contrasta después de registrar tu predicción</summary>
+
 ~~~text
 Válidas: 2
 Inválidas: 1
 ~~~
+
+</details>
 
 Consulta el estado en la misma terminal, inmediatamente después de la ejecución: `echo $?` en Bash (1) o `$LASTEXITCODE` en PowerShell (1).
 
@@ -111,7 +115,9 @@ Entrega archivo fuente, casos sintéticos y estados. Se acepta si compruebas lon
 
 **Verificación de ejemplos y práctica original:** Python 3.12.16 en Linux: ocho escenarios de la lógica del ejemplo mediante archivos en memoria y errores de lectura simulados; ocho aprobados. Además, siete ejecuciones como procesos independientes con lectura simulada comprobaron estados y mensajes del ejemplo y de la práctica. Se verificaron además nueve procesos desde archivos físicos en carpetas temporales (cinco del ejemplo, cuatro de la práctica), con los estados 0, 1 y 2 y la salida esperada, incluyendo UTF-8 inválido y archivo ausente. Windows/macOS pendientes.
 
-Las nuevas actividades se revisaron documentalmente; ejecución y validación con estudiantes pendientes.
+**Comprobación adicional 3.0:** ocho procesos físicos (asistencia, etiquetas, espacios, vacío, archivo ausente y UTF-8 inválido); estados, mensajes y bytes de entrada comprobados. Validación pedagógica pendiente.
+
+**Reproduce:** [Verificador de las prácticas 13–18](../../../herramientas/verificar_python_13_18.py).
 
 Fuentes: [Archivos y lectura](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files) · [Excepciones](https://docs.python.org/3/library/exceptions.html) · [Estado de salida](https://docs.python.org/3/library/sys.html#sys.exit).
 

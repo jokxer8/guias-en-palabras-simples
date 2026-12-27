@@ -4,6 +4,12 @@
 
 Ya sabes consultar, organizar datos y reconocer los límites de un entorno. Vamos a repasar con un pequeño inventario de estaciones, sin operar sobre ningún servicio real.
 
+## Recupera y prepara
+
+Recuerda SELECT, comparación, orden y agregados. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. COUNT(*) cuenta filas; SUM(bicicletas) suma disponibilidad, son métricas distintas.
+
+**Predice antes de ejecutar:** Una estación vacía cuenta como fila? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Antes de escribir
 
 Entra en psql conectado exclusivamente a una base de práctica, en una sesión nueva. `CREATE TEMP TABLE` crea una tabla temporal que desaparece al cerrar esa sesión; `text` guarda texto e `integer` enteros. Las comas separan columnas o filas, las comillas simples rodean texto y los paréntesis agrupan definiciones o valores. `INSERT INTO … VALUES` agrega filas. `SELECT` elige columnas, `FROM` indica de qué tabla, `WHERE` filtra; `>` significa mayor que (no incluye el valor límite), `ORDER BY` ordena de menor a mayor si no se especifica otra dirección. El punto y coma termina cada sentencia. `COUNT(*)` cuenta filas y `SUM` suma valores.
@@ -36,13 +42,41 @@ Las filas visibles serán Río con 2 y Plaza con 4. El total será 3 estaciones 
 
 Cuando necesitas comprobar que entiendes el filtro y los totales antes de preparar consultas mayores.
 
-## Práctica
+## Ensayo guiado
 
 En otra sesión, prepara tres estaciones ficticias: Museo 1, Parque 0 y Puerto 5. Crea un listado que muestre únicamente estaciones con más de una bicicleta y calcula el total de bicicletas. Además, anota cómo comprobarías (1) la base y el rol, (2) una fecha con zona horaria, (3) la diferencia entre NULL y cero, (4) una alta con RETURNING, (5) un dato JSONB, (6) un resumen por zona, (7) un disparador, (8) exportación CSV, (9) acceso mínimo, (10) una copia recuperada y (11) la disponibilidad de otro servidor. Usa las referencias de los capítulos 01–12: no ejecutes administración ni recuperación en un entorno real.
 
+### Investiga y modifica
+
+Cambia solo el umbral de bicicletas y compara conteo. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Estaciones nuevas Norte 1, Plaza 5, Río 0, Este 2.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Lista estaciones con disponibilidad positiva ordenadas por cantidad. |
+| Intermedia | Lista las de al menos dos bicicletas y calcula total global. |
+| Difícil | Compara el número de estaciones incluidas y excluidas con conteo global; explica por qué total de bicicletas no es conteo de estaciones. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 
-**Validación:** revisión documental. No se ejecutaron las consultas ni se comprobó el entorno del motor; los resultados son esperados.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** revisión documental. No se ejecutaron las consultas ni se comprobó el entorno del motor; los resultados son esperados.
 
 [SELECT](https://www.postgresql.org/docs/18/sql-select.html) · [CREATE TABLE](https://www.postgresql.org/docs/18/sql-createtable.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/).
 

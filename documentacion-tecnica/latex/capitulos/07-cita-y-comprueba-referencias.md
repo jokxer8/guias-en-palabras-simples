@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda la referencia interna a una tabla. Distingue clave de título en una referencia. Responde antes de consultar el ejemplo.
+
+Las claves distinguen letras; el contenido entre llaves en cite y bibitem debe coincidir. Una recompilación no corrige una clave mal escrita.
+
 ## De qué trata este capítulo
 
 Imagina que alguien te pide encontrar la ficha que citaste. El número junto a tu frase le indica qué entrada buscar al final del documento. `\cite{registro}` pide una cita usando una clave interna; `\bibitem{registro}` asocia esa clave con la descripción escrita dentro de `thebibliography`. El 9 de `{9}` indica un ancho de referencia para la etiqueta, no cuántas obras debes incluir.
@@ -33,21 +39,51 @@ La ficha de ensayo se describe en \cite{registro}.
 \end{document}
 ```
 
-**Resultado esperado:** Una llamada [1] en el cuerpo y una entrada numerada [1] al final. Si ves `[?]`, confirma que coincidan las claves y vuelve a compilar.
+<details><summary>Resultado del ejemplo guiado (abre después de predecir)</summary>
+
+Una llamada [1] en el cuerpo y una entrada numerada [1] al final. Si ves `[?]`, confirma que coincidan las claves y vuelve a compilar.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Este método sirve para documentos cortos con pocas fuentes. En uno grande, conviene un archivo `.bib` y un flujo bibliográfico coherente en lugar de mantener las entradas manualmente.
 
-## Practica y comprueba
+## Ensayo guiado: modifica y comprueba
 
 Añade una segunda obra ficticia con clave `guia` y cítala en otra oración.
 
 Decide la clave de la segunda obra antes de escribirla y señala los dos lugares donde debe aparecer. Explica por qué puedes corregir el título de la obra sin cambiar su clave.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Cita de ensayo
+
+Crea una fuente ficticia con clave taller y una frase que la cita. Entrega fuente e identifica dónde aparece el número.
+
+### Intermedia · Dos referencias
+
+Dos manuales ficticios: preparación y medición. Usa claves separadas, cita ambas en frases distintas y cambia título de la segunda sin tocar la clave.
+
+### Difícil · Referencia sin resolver
+
+Una cita apunta a registro y la entrada se llama registros. Otra tiene clave correcta pero se compiló una única vez. Aísla causas.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Clave interna. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar dos referencias con otro tema y compara dos resultados.
+- 30 días: practica referencia sin resolver con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 
-**Validación:** Revisado con la referencia técnica. Ejecución de este ejemplo en LaTeX pendiente.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisado con la referencia técnica. Ejecución de este ejemplo en LaTeX pendiente.
 
 [Referencia técnica](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 7–8.
 

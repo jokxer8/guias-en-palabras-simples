@@ -2,6 +2,14 @@
 
 [Anterior](24-comprueba-documentacion-al-abrir-una-propuesta.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](26-manten-una-entrega-despues-de-publicarla.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras etiqueta, hito y pruebas.
+
+Notas de versión enumeran cambios reales, limitaciones y evidencia; borrador permite revisión; etiqueta debe apuntar commit correcto.
+
+**Predice antes de comprobar:** Predice qué se puede afirmar con una prueba de escritorio únicamente.
+
 Alguien te pregunta qué cambió en la última entrega. Un título como «Mejoras generales» no le permite saber si debe actualizar ni cómo reconocer el cambio.
 
 En el capítulo 15 comparaste etiquetas para saber qué cambió. Ahora usarás esa evidencia para escribir una nota útil para quien recibe la entrega: qué notará, qué pudo verificarse y qué falta confirmar. La etiqueta fija el alcance de lo que cuentas.
@@ -45,3 +53,32 @@ Pídele a otra persona, o relee tú mismo en una segunda pasada: ¿se sabe qué 
 Las notas automáticas son un punto de partida, no una comprobación. Ordénalas por lo que una persona necesita saber y separa lo verificado de lo esperado.
 
 **Fuente:** [GitHub Docs: gestionar publicaciones](https://docs.github.com/es/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Redacta nota de cambio de un enlace. **Aceptación:** Redacta una nota que nombre el cambio preciso, su alcance y su evidencia.
+
+### Intermedia · transfiere
+
+Incluye dos arreglos, un pendiente y referencia de versión ficticia. **Aceptación:** Separa dos cambios de una limitación pendiente y asócialos con una revisión identificable.
+
+### Difícil · decide
+
+Notas anuncian rendimiento 50% sin datos; corrige. **Aceptación:** Distingue la afirmación de rendimiento sin medición de los resultados que sí tienen evidencia; deja explícita la prueba pendiente.
+
+**Diagnóstico:** Si nota contradice diff, verifica comparación y corrige borrador.
+
+[Pistas graduales](../practicas/25-pistas-3-0.md) · [Rectifica tu solución](../practicas/25-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con etiqueta, hito y pruebas.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

@@ -2,6 +2,22 @@
 
 [← Capítulo 04](04-actualiza-documentos-con-operadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-modela-colecciones-e-inspecciona-metadatos.md)
 
+## Antes de empezar: recupera y anticipa
+
+Usa mongosh conectado a un motor desechable autorizado. Confirma el nombre de base y una colección nueva antes de escribir; si no puedes confirmar, detente. Nunca emplees credenciales ni datos reales.
+
+Sin consultar el capítulo anterior: Qué diferencia hay entre coincidencia y modificación? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** upsert true permite insertar si no coincide; $setOnInsert solo se aplica al insertar; deleteOne borra una coincidencia; usa exclusivamente ID confirmado en colección nueva.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Imagina que registras la disponibilidad de un puesto de lectura. Si la ficha existe, deseas actualizarla; si todavía no existe, deseas crearla. Más tarde retirarás una ficha ficticia que ya no necesitas.
@@ -16,7 +32,12 @@ Crear o modificar una ficha mediante su identificador y eliminar únicamente un 
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Busca el identificador, actualiza o crea una ficha y comprueba antes de eliminar.](../assets/05-recorrido.svg)
+
+</details>
 
 ### Las piezas antes de escribir
 
@@ -49,7 +70,12 @@ db.puestos_lab.updateOne(
 db.puestos_lab.find({ _id: 501 })
 ```
 
+<details>
+<summary>Comprueba después de predecir</summary>
+
 Predice qué ocurrirá si no hay una ficha 501. Espera una inserción (upsertedCount 1), cero coincidencias previas y una ficha con sala Norte y disponible verdadero.
+
+</details>
 
 ### Paso 3: modifica sin recrear
 
@@ -74,11 +100,32 @@ db.puestos_lab.deleteOne({ _id: 501, disponible: false })
 db.puestos_lab.find({ _id: 501 })
 ```
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 Se espera deletedCount 1 y ninguna ficha 501. Si repites la eliminación, espera cero. Si el filtro no coincide, detente y revisa la ficha, no amplíes la condición para forzar el resultado.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando el registro de un estado debe existir aunque no se haya creado antes. Para eliminación usa identificadores inequívocos, revisión previa, autorización y una política de conservación; fuera del laboratorio no copies el borrado como receta general.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Crea ficha 51 con upsert, consulta sala. | El upsert crea la ficha identificada y permite consultar sala y estado. |
+| Intermedio | Repite para 51 con otra sala en setOnInsert y un nuevo estado; compara. | Al repetir, verifica que el dato de inserción queda intacto y cambia solo el estado. |
+| Difícil | Crea fichas 52 y 53, confirma IDs, elimina solo 52 y comprueba 53; intenta 99 sin coincidencia. | Confirma los dos IDs antes de eliminar, verifica que el otro permanece y que 99 no se borra ni borra otros. |
+
+[Pistas progresivas](../practicas/05-pistas.md) · [Rectifica tus resultados](../practicas/05-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. upsert true permite insertar si no coincide. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Practica y comprueba
 
@@ -91,3 +138,16 @@ Crea una ficha 502 que represente un puesto de la sala Este reservado inicialmen
 [updateOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateOne/) · [deleteOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.deleteOne/)
 
 [← Capítulo 04](04-actualiza-documentos-con-operadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-modela-colecciones-e-inspecciona-metadatos.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

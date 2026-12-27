@@ -38,3 +38,7 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 **Capítulo 13:** Revisión documental. Ejecución pendiente: no se ejecutaron estas instrucciones en PowerShell.
 
 **Capítulo 14:** Revisión documental. Ejecución en PowerShell y Pester pendiente.
+
+## Evaluaciones acumulativas 3.0
+
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–05, 06–11, 12–14. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.

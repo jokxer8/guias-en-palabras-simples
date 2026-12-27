@@ -4,6 +4,15 @@
 
 Una biblioteca quiere identificar las estanterías que necesitan reposición. Las cantidades ya están en memoria. En vez de imprimir todos los números, construiremos una consulta que seleccione solo las cantidades pequeñas y las recorra.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto aislado en Windows con .NET Framework 4.8, referencias de desarrollo y el editor indicado en 01–02; un SDK .NET moderno no sustituye esta prueba.
+
+**Recupera sin mirar:** Recuerda tipo numérico, método y formato. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** LINQ produce consultas; materializar en lista separada permite contar resultados.
+
 ## Las piezas que vas a usar
 
 - Una **colección** reúne elementos. `List<int>` es una lista que contiene enteros; los signos `< >` indican qué tipo de dato admite, no comparaciones en ese lugar. `using System.Collections.Generic;` permite emplear List.
@@ -23,7 +32,13 @@ Una colección evita declarar una variable separada por cada estante. Una consul
 
 Para recuperar datos de una lista local sin borrar sus elementos.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Predice cuáles datos menores que 5 permanecerán al filtrar y si la lista original cambia. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 Crea otro proyecto de consola .NET Framework 4.8. Escribe en Program.cs. Antes de ejecutar, identifica qué valores cumplen estrictamente la condición menor que 5. No se utiliza base de datos ni EF.
 
@@ -60,17 +75,56 @@ El cinco no cumple la condición y el ocho tampoco. El recuento deriva de la con
 
 ![Recorrido: Lista de cantidades, Filtro LINQ, Recorrido.](../assets/mapa-04.svg)
 
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Para filtrar, ordenar y examinar resultados de colecciones de memoria. Consultar a una base de datos usa otro proveedor LINQ, que veremos en la guía EF6; no todos los métodos locales se traducen a SQL.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Filtra [4,1,7] con regla >3 y orden ascendente; cuenta.
+
+**Aceptación:** Entrega consulta ordenada, recuento y comparación con lista original.
+
+#### 2 · Intermedia — transferencia
 
 Una despensa contiene cantidades 12, 3, 8, 1 y 5. Escribe una consulta que muestre en orden ascendente las cantidades menores que 6 y su recuento. Modifica el límite a 1 para verificar que el resultado queda vacío. Explica cómo distinguir lista original y consulta.
+
+**Aceptación:** Coteja consulta y recuento con ambos límites, explicando por qué la lista original no cambia.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Un lote [8,2,8,0,1] pide menores o iguales a 2 ordenados; luego límite -1; justifica lista original.
+
+**Incidencia sin causa revelada:** Se imprime lista original en vez de consulta. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Verifica conjunto y recuento para los dos umbrales, incluido resultado vacío; explica el error de recorrer la lista original.
+
+### Evaluación acumulativa
+
+Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental con documentación oficial; compilación y ejecución en Windows de laboratorio pendientes. Los resultados son esperados, no pruebas ejecutadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Introducción a LINQ](https://learn.microsoft.com/en-us/dotnet/csharp/linq/) · [List<T>](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=netframework-4.8) · [Where](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.where?view=netframework-4.8).
 

@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](14-revertir-un-cambio.md) · [Siguiente →](16-plantilla-para-reportar-errores.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras etiqueta y enlace permanente.
+
+Comparar base y compare muestra diferencias entre dos revisiones; invertirlas invierte sentido; revisión identifica punto.
+
+**Predice antes de comprobar:** Predice cuál archivo aparece añadido al comparar v1→v2.
+
 **Antes de empezar:** Conserva `v0.1.0`. Si no tienes la primera etiqueta, vuelve al 06 antes de preparar la segunda. Consulta: [06](06-tu-primera-release.md), [13](13-enlace-permanente.md).
 
 **Meta:** Usar la etiqueta `v0.1.0` del capítulo 06 y un cambio de documentación en tu repositorio privado. **Tiempo estimado:** 12 minutos.
@@ -34,6 +42,40 @@ En esta comparación, **base** es el punto de partida y **compare** el punto al 
 
 **Ponlo a prueba:** Antes de abrir la comparación, decide qué signo esperas para `notas-version.md`. Explica cómo cambiaría tu lectura si intercambiaras las etiquetas por error.
 
+<details>
+<summary>Compara con el resultado guiado</summary>
+
 **Comprueba:** Escribe una nota de una línea basada en lo que ves: «Se añadió notas-version.md entre v0.1.0 y v0.1.1». Guarda la URL y comprueba que asignaste cada etiqueta al lado correcto.
 
+</details>
+
 [GitHub Docs: comparar commits y etiquetas](https://docs.github.com/en/pull-requests/how-tos/commit-changes/comparing-commits)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Compara maqueta v1 con A y v2 con A,B. **Aceptación:** Identifica los términos base y compare, y clasifica los archivos por añadido, modificado o retirado.
+
+### Intermedia · transfiere
+
+Compara dos entregas con nota corregida y nuevo fichero. **Aceptación:** Enumera las dos diferencias por tipo y las relaciona con versiones bien identificadas.
+
+### Difícil · decide
+
+Las notas dicen «nuevo manual» pero diff no tiene archivo; decide. **Aceptación:** Localiza la discrepancia entre notas y archivos e indica la referencia que debes comprobar antes de afirmar la entrega.
+
+**Diagnóstico:** Si lista de archivos parece inversa, verifica orden base/compare.
+
+[Pistas graduales](../practicas/15-pistas-3-0.md) · [Rectifica tu solución](../practicas/15-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con etiqueta y enlace permanente.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

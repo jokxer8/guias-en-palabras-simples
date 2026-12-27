@@ -35,3 +35,19 @@ La composición sigue la documentación de \LaTeX{} \cite{guia}.
 ```
 
 Luego modifica la fila del viernes a 10, escribe 27/3=9 en la explicación y ajusta la fracción. Una gráfica de barras puede representar los tres días; una diapositiva debe mostrar el indicador 9 y la base de tres observaciones. Comprueba que el título, tabla, cálculo y cita se leen bien, y que la referencia a la tabla no es un signo de interrogación. Compilación pendiente de ejecutar; son resultados esperados, no una certificación de PDF generado.
+
+## Rectificación de los tres retos
+
+### Fácil · Informe breve
+
+Total 18, promedio 6; tabla y expresión coherentes.
+
+### Intermedia · Revisión de valor
+
+Total 27, promedio 9; referencias resueltas tras pasadas.
+
+### Difícil · Auditoría de informe
+
+24/3=8; tras cambio 27/3=9. Limita conclusión a visitas, no personas únicas.
+
+Contrasta el criterio, no una coincidencia literal de código. Comprueba otra variante antes de marcar resuelta la práctica; registro y compilación reales siguen pendientes.

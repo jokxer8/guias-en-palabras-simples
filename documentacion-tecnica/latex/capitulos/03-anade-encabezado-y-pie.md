@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Anterior](02-prepara-la-portada-de-tu-primer-informe.md) · [Siguiente tema: secciones y tipografía](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda portada y document. Dibuja dos páginas y predice qué texto se repite. Responde antes de consultar el ejemplo.
+
+`\setlength{\headheight}{15pt}` fija espacio vertical del encabezado (pt es punto tipográfico). `\newpage` inicia otra página. Las posiciones se escriben entre corchetes.
+
 ## De qué trata este capítulo
 
 Para que alguien encuentre una observación en tu informe de huerta, quieres que todas las páginas se identifiquen arriba y se numeren abajo. Un paquete añade herramientas: `\usepackage{fancyhdr}` las carga y `\pagestyle{fancy}` activa su estilo. `\fancyhead` escribe arriba, `\fancyfoot` abajo y `\thepage` da el número de la página actual. `[L]`, `[C]` y `[R]` indican izquierda, centro y derecha.
@@ -40,19 +46,49 @@ Medimos su crecimiento.
 \end{document}
 ```
 
-**Resultado esperado:** Dos páginas con Huerta escolar a la izquierda y Seguimiento a la derecha del encabezado. El pie centrado muestra 1 y 2 respectivamente.
+<details><summary>Resultado del ejemplo guiado (abre después de predecir)</summary>
+
+Dos páginas con Huerta escolar a la izquierda y Seguimiento a la derecha del encabezado. El pie centrado muestra 1 y 2 respectivamente.
+
+</details>
 
 ## ¿Cuándo usarlo?
 Cuando debas revisar o citar páginas de un informe. Un estilo de página afecta encabezados y pies, no el formato interno de las secciones. La portada puede tener otro estilo.
 
-### Practica y comprueba
+### Ensayo guiado: modifica y comprueba
 Conserva el nombre del proyecto a la izquierda, quita Seguimiento y mueve el número de página a la derecha. Comprueba que el número cambie de 1 a 2.
 
 Dibuja el nuevo encabezado y el pie antes de programar. Decide qué instrucción borrar y qué letra cambiar para mover el número.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Informe de club
+
+En dos páginas coloca Club de lectura arriba a la izquierda y número abajo al centro. Entrega boceto/fuente; números consecutivos.
+
+### Intermedia · Bitácora de tres días
+
+Con nombre Estación arriba a la derecha, tres páginas y número a la izquierda abajo. Añade una tercera página sin modificar números manualmente; entrega conteo.
+
+### Difícil · Encabezados inconsistentes
+
+Dos páginas de práctica muestran número 1 fijo y nombre repetido a ambos lados. Sin cambiar contenido, diagnostica si los campos se limpiaron y si el número es literal; entrega dos comprobaciones.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Distingue cabeza y pie. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar bitácora de tres días con otro tema y compara dos resultados.
+- 30 días: practica encabezados inconsistentes con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental; compilación de los ejemplos pendiente.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisión documental; compilación de los ejemplos pendiente.
 
 [fancyhdr: ficha y manual del autor](https://ctan.org/pkg/fancyhdr) · [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [GoalKicker: temario, capítulo 3](https://goalkicker.com/LaTeXBook/)
 

@@ -42,3 +42,7 @@ Más adelante: Formato condicional y rangos combinados.
 **Comprobación:** capítulos revisados con documentación oficial. Ejecución en el entorno indicado pendiente.
 
 Referencia principal: [documentación oficial](https://learn.microsoft.com/en-us/office/vba/api/overview/excel).
+
+## Evaluaciones acumulativas 3.0
+
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.

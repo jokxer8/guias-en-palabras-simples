@@ -4,6 +4,15 @@
 
 **Meta:** Obtener 24 y ejecutar un archivo .m.
 
+
+### Antes de continuar
+
+**Requisitos:** Una sesión MATLAB disponible o una hoja para predecir sin ejecutar. No requiere conceptos anteriores ni comprar una licencia.
+
+**Recupera sin mirar:** Distingue un valor, un archivo y una instrucción; no necesitas programación anterior. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** `=` asigna; `*` multiplica escalares y `disp` muestra.
+
 ## Antes de escribir: una calculadora que puede guardar instrucciones
 
 Cuatro paquetes contienen seis lápices cada uno. Puedes contar 24 a mano, pero si mañana cambia la cantidad, conviene guardar la cuenta para repetirla. MATLAB es un entorno de cálculo y un lenguaje especialmente útil para trabajar con números organizados. No es una hoja de cálculo: escribes instrucciones que pueden volver a ejecutarse.
@@ -24,9 +33,13 @@ La cuenta a mano es una referencia independiente. Si el programa devuelve otro v
 
 Para distinguir una instrucción inmediata de un archivo que puedes guardar, abrir y ejecutar otra vez.
 
-![Cuenta a mano: 24; Editor: lapices.m; Ejecutar y comprobar: 24.](../assets/mapa-01.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Predice el total de cuatro grupos de seis. Qué parte de la instrucción realiza la cuenta? Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 **1. Elige un entorno.** Si ya tienes MATLAB de escritorio, ábrelo. Si dispones de cuenta institucional, verifica tu acceso en el [portal PUCMM de MathWorks](https://es.mathworks.com/academia/tah-portal/pontificia-universidad-catolica-madre-y-maestra-40638449.html). No se confirma aquí tu licencia personal. [MATLAB Online Basic](https://www.mathworks.com/products/matlab-online/matlab-online-versions.html) ofrece hasta 20 horas al mes sin costo bajo sus condiciones; consulta disponibilidad. No es necesario contratar nada. Usa solo datos ficticios.
 
@@ -49,17 +62,56 @@ Los nombres de botones pueden variar entre versiones. El número aparece porque 
 
 **4. Reconoce un error.** Quita temporalmente el paréntesis de cierre de `disp(total)`. Guarda y ejecuta; MATLAB debe señalar un problema de sintaxis. Revisa el archivo y línea que indica el mensaje. Repón el paréntesis, guarda y compara con el resultado anterior. Si la salida está vacía, revisa que hayas incluido `disp(total)`. No cambies configuraciones ni reinstales por este error.
 
+
+![Cuenta a mano: 24; Editor: lapices.m; Ejecutar y comprobar: 24.](../assets/mapa-01.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Usa la ventana de comandos para experimentar con una cuenta breve; utiliza el script para conservar los pasos y repetirlos.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Guarda en un `.m` el cálculo de 4 bandejas de 6 unidades, muestra resultado y repite con cero.
+
+**Aceptación:** Entrega el archivo .m con los datos y cálculo; prueba cantidad positiva y cero, no una salida codificada a mano.
+
+#### 2 · Intermedia — transferencia
 
 Tienes tres cajas de nueve marcadores. Predice el total, crea `marcadores.m` y muestra el resultado. Cambia luego a cero cajas y explica por qué no aparece un error.
+
+**Aceptación:** Coteja tu predicción de los marcadores y repite con cero cajas; distingue valor normal de error.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Un taller tiene 2 paquetes de 8 y 3 de 5. Calcula y muestra total; cambia solo el primer número de paquetes a 0.
+
+**Incidencia sin causa revelada:** El editor contiene el archivo pero la ventana muestra resultado viejo. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Mantén dos productos y suma reproducibles; cambia solo un dato y documenta la comprobación de que se ejecutó el archivo correcto.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea de esta introducción; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 
 **Comprobación editorial:** se cotejó la sintaxis con las fuentes oficiales. No hay MATLAB disponible en el entorno de revisión: ejecución pendiente. Las salidas son resultados esperados, no un registro de pruebas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Inicio en MATLAB](https://www.mathworks.com/help/matlab/getting-started-with-matlab.html) · [Scripts](https://www.mathworks.com/help/matlab/matlab_prog/create-scripts.html) · [disp](https://www.mathworks.com/help/matlab/ref/disp.html).
 

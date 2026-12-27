@@ -2,6 +2,16 @@
 
 [Anterior](19-practicas-faciles-reconoce-y-revisa-tu-entorno.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **grupos, temporizadores y recuperación** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Una copia programada no es prueba de restauración; acceso efectivo depende de cuenta y ruta.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Evaluación acumulativa 07–16; solo VM descartable.
+
 ## Antes de seguir
 
 Traza tres columnas: **quién puede entrar**, **qué se guardó** y **qué se recuperó**. Los permisos son reglas de acceso; el temporizador solo programa la tarea; restaurar implica poder leer un contenido recuperado en otro lugar. Decide qué mostrarías en cada columna antes de ir a la VM.
@@ -53,3 +63,23 @@ Intenta primero las tres actividades. Luego consulta [Pistas](20-practicas-inter
 No marques «automático» si solo ejecutaste el servicio a mano. Si la VM no tiene systemd de usuario, prueba la copia manual y marca el temporizador como no ejecutado.
 
 [Referencia técnica oficial](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html).
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Predice permisos de ambos roles antes de probarlos. | Matriz de ambos roles con predicción de lectura y escritura, separando ruta y cuenta. |
+| Intermedia · transfiere | Compara diario de copia y resultado restaurado en otra carpeta. | Dos observaciones separadas: registro de copia y comparación del recuperado en destino distinto. |
+| Difícil · decide | Entrega matriz de roles y evidencia de recuperación, incluyendo caso de entrada negada o prueba pendiente. | Entrega matriz, evidencia de recuperación y estado de denegación o pendiente; conserva original y justifica límites. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-20) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-20).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre grupos, temporizadores y recuperación sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

@@ -2,6 +2,14 @@
 
 [← Capítulo 19](19-prepara-instrucciones-para-colaborar.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras issue, PR y permalink.
+
+Trazabilidad enlaza problema, cambio y revisión exacta; cierre es distinto de entrega; evidencia de prueba incluye resultado observado.
+
+**Predice antes de comprobar:** Predice qué enlace sigue válido al cambiar main.
+
 Alguien ve que corregiste un enlace, pero el archivo actual no le dice cuál fue el cambio ni cómo se verificó.
 
 **Meta:** Relaciona el reporte, la propuesta y la revisión que entregaste.  
@@ -42,3 +50,32 @@ Una versión referencia una revisión; no prueba por sí sola que el enlace func
 **Fuente de consulta:** [Documentación de GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
 
 [Siguiente: 21 · Agrupa trabajo para una entrega con hitos](21-agrupa-trabajo-para-una-entrega-con-hitos.md)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Relaciona issue ficticio 1, PR2 y commit A. **Aceptación:** Identifica problema, propuesta y revisión mediante tres referencias y explica la función de cada una.
+
+### Intermedia · transfiere
+
+Redacta informe con prueba de ruta y revisión exacta. **Aceptación:** Incluye un resultado de comprobación reproducible, revisión concreta y diferencia entre observado y esperado.
+
+### Difícil · decide
+
+PR fusionado pero Release anterior; decide estado. **Aceptación:** Clasifica por separado estado de integración y estado de entrega; indica qué referencia falta comprobar.
+
+**Diagnóstico:** Si informe refiere etiqueta antigua, verifica commit de entrega.
+
+[Pistas graduales](../practicas/20-pistas-3-0.md) · [Rectifica tu solución](../practicas/20-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con issue, PR y permalink.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

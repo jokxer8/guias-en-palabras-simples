@@ -53,9 +53,13 @@ print("Entorno aislado:", sys.prefix != sys.base_prefix)
 
 **Paso 3.** Predice qué resultado mostraría si utilizaras Python base, fuera de otro entorno virtual. Ejecuta `py comprueba_entorno.py` en Windows con iniciador o `python3 comprueba_entorno.py` en Linux/macOS, desde una terminal que no tenga ningún entorno activo. El resultado esperado es:
 
+<details><summary>Contrasta después de registrar tu predicción</summary>
+
 ~~~text
 Entorno aislado: False
 ~~~
+
+</details>
 
 Si aparece `True`, ya estabas usando otro entorno; no lo desactives ni alteres si pertenece a otro proyecto. Abre una terminal en condiciones normales para comparar. 
 
@@ -71,11 +75,13 @@ Linux/macOS:
 ./.venv/bin/python comprueba_entorno.py
 ~~~
 
-Salida esperada:
+<details><summary>Contrasta el resultado después de predecir</summary>
 
 ~~~text
 Entorno aislado: True
 ~~~
+
+</details>
 
 Un mismo archivo produjo dos respuestas porque fue ejecutado con intérpretes de entornos distintos. Si aparece un error de ruta, revisa la carpeta actual y si la creación del entorno terminó correctamente. No guardes tus programas ni subas `.venv` a Git: conserva el código por separado, pues el entorno se puede volver a crear.
 
@@ -103,7 +109,9 @@ Entrega el archivo fuente y la comparación de ambos intérpretes. Se acepta si 
 
 **Verificación de ejemplos y práctica original:** Python 3.12.16 en Linux: se crearon dos entornos físicos desechables sin pip; el ejemplo y la práctica mostraron `False` con el intérprete base y `True` con el del entorno (cuatro ejecuciones). Se comprobó el archivo `pyvenv.cfg` y que la práctica mantiene 120 minutos. Windows y macOS siguen pendientes. Sintaxis contrastada con documentación oficial.
 
-Las nuevas actividades se revisaron documentalmente; ejecución y validación con estudiantes pendientes.
+**Comprobación adicional 3.0:** tres entornos sin pip en carpetas nuevas y cuatro ejecuciones del programa de conversión con intérpretes base/virtual. Siete comprobaciones correctas; validación pedagógica pendiente.
+
+**Reproduce:** [Verificador de las prácticas 13–18](../../../herramientas/verificar_python_13_18.py).
 
 Fuente: [Documentación oficial del módulo venv](https://docs.python.org/3/library/venv.html) · [Entornos virtuales de Python](https://docs.python.org/3/tutorial/venv.html).
 

@@ -2,6 +2,12 @@
 
 Una organización ficticia presenta cifras de un taller y necesita dos entregables: un informe detallado y diapositivas coherentes. Si alguien cambia una cifra, no debería tener que buscarla manualmente en dos documentos. Aprenderás a compartir datos fuente y comprobar la entrega desde una carpeta nueva.
 
+## Recupera y prepara
+
+Recuerda comandos reutilizables, gráficas, Beamer y reconstrucción. Identifica el dato que comparten dos salidas. Responde antes de consultar el ejemplo.
+
+Una fuente común evita copiar el valor, pero la fórmula con texto constante puede quedar desactualizada. Comprueba el contrato y las salidas en carpeta desechable.
+
 ## Antes de empezar
 
 Recupera [portadas](02-prepara-la-portada-de-tu-primer-informe.md), [formatos reutilizables](08-reutiliza-formato-y-numera-fichas.md), [gráficas](09-dibuja-una-grafica-con-tus-datos.md), [Beamer](10-crea-una-diapositiva-y-planea-un-poster.md) y [compilación](11-compila-y-documenta-una-herramienta.md). `\newcommand{\Nombre}{valor}` define un comando cuyo texto puede reutilizarse. Cada llave delimita un argumento y la barra invertida empieza el nombre. `\input{datos.tex}` incorpora el contenido de otro archivo; no se compila ese archivo por separado. `\documentclass{beamer}` selecciona el formato de presentación. `\begin{frame}{Título}` inicia una diapositiva y `\end{frame}` la cierra. `\textbf` destaca texto. `{}` después de un comando separa el nombre y permite conservar el espacio. `\usepackage{pgfplots}` carga el paquete de gráficas y `\pgfplotsset{compat=1.18}` selecciona reglas de compatibilidad. No lo confundas con una instalación; el paquete debe estar disponible. El entorno `tikzpicture` contiene el dibujo y `axis` configura sus ejes. En `axis`, las opciones entre corchetes se separan por comas: `ybar` dibuja barras y `symbolic x coords={A,B}` define etiquetas. `xtick=data` muestra los puntos del eje horizontal. `\addplot coordinates {(A,6) (B,9)};` indica pares etiqueta-valor entre paréntesis; el punto y coma termina la orden. Para compartir las cifras también en la gráfica, `\addplot` puede recibir los valores desde comandos, aunque el caso mínimo siguiente no necesita gráfica. `article`, secciones, fórmulas y bibliografía ya se explicaron en capítulos anteriores.
@@ -63,13 +69,39 @@ Desde la terminal ejecuta `latexmk -pdf informe.tex` y `latexmk -pdf presentacio
 
 Al entregar trabajos académicos, materiales docentes o informes que acompañan una presentación y deben poder actualizarse.
 
-## Practica y comprueba
+## Ensayo guiado: modifica y comprueba
 
 Una biblioteca organiza dos jornadas: 14 préstamos en la primera y 16 en la segunda. Diseña desde cero una entrega que incluya una portada, tabla, cálculo del promedio, gráfica de barras y una cita técnica en el informe; añade una presentación de dos diapositivas (contexto y resultados). Guarda las cantidades como fuente común. Cambia la segunda jornada a 20, actualiza la fórmula, gráfica y presentación, y documenta las diferencias. Usa el mismo valor de forma explícita en la gráfica si no consigues reutilizarlo mediante comandos; registra el control para evitar discrepancias. Decide si la extensión musical del capítulo 12 aporta algo; no la instales para este caso. Entrega README con estructura, comandos, entorno y resultados, verifica reconstrucción desde otra carpeta sin archivos auxiliares. Si no tienes distribución, entrega fuentes y lista de pruebas pendientes, no PDFs inexistentes. No publiques fuentes del libro ni datos reales.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Dos salidas simples
+
+Datos A=4 B=7 en datos.tex. Crea informe y una lámina que los reutilicen; entrega tres fuentes y prueba de cambio A=5.
+
+### Intermedia · Informe coherente
+
+Datos de dos jornadas 10 y 14. Diseña tabla, promedio, gráfica en informe y dos frames de resumen; cambia 14 a 16. Entrega README, salida o estado pendiente.
+
+### Difícil · Reconstrucción independiente
+
+Una copia trae PDFs antiguos con 9 y 13, pero fuentes dicen 9 y 15. Define pruebas de reconstrucción limpia, referencias y gráfico; conserva originales.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Un archivo de datos no es principal. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar informe coherente con otro tema y compara dos resultados.
+- 30 días: practica reconstrucción independiente con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/15-pistas.md) · [Rectifica tu solución](../practicas/15-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental. Compilación pendiente: no se ejecutaron los ejemplos en una distribución TeX.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisión documental. Compilación pendiente: no se ejecutaron los ejemplos en una distribución TeX.
 
 [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [Beamer](https://ctan.org/pkg/beamer) · [latexmk](https://ctan.org/pkg/latexmk) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/).
 

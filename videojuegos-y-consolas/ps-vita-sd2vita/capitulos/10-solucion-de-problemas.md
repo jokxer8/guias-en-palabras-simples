@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **montaje y validación** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Síntoma es dato observado; hipótesis se comprueba mediante una consulta, no repitiendo formato.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 Si Windows muestra una letra de unidad pero el contenido no abre, ya tienes dos datos distintos. El **síntoma** describe lo que observaste; una **causa posible** es una explicación que todavía debes poner a prueba. Una comprobación reversible te ayuda a separar ambas cosas sin borrar datos.
@@ -42,3 +52,23 @@ Si Windows muestra una letra de unidad pero el contenido no abre, ya tienes dos 
 En papel: el lector pierde la conexión y la recupera al mover el cable. Elige una sola comprobación que no escriba en la tarjeta. Explica qué podrías aprender de su resultado y por qué aceptar un aviso de formato no ayudaría a comprobar la conexión.
 
 [← Anterior: 09](09-validacion-final.md) · [Siguiente: 11 →](11-preguntas-frecuentes.md)
+
+**Referencia oficial:** [Guía del usuario de Sony](https://manuals.playstation.net/document/gb/psvita/settings/system.html) para el sistema original. No certifica configuraciones de terceros ni autoriza contenido comercial.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Separa síntoma tarjeta no visible y archivo que falta. | Dos síntomas separados con la información mínima para observarlos. |
+| Intermedia · transfiere | Propón una consulta de identificación por caso sin hacer cambios. | Consulta de identificación documental por caso; no propone reinstalar, formatear ni ajustar. |
+| Difícil · decide | Un icono desaparece solo en la nueva: escribe dos hipótesis, evidencia y condición de detención. | Dos hipótesis para icono ausente en la nueva, evidencia para diferenciarlas y motivo de parada. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-10) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-10).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre montaje y validación sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

@@ -2,6 +2,16 @@
 
 [Anterior](04-conecta-comandos-con-tuberias.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](06-escribe-tu-primer-guion-con-una-decision.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **tubería y texto visible** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`-F` literal, `-q` silencio; `<<<` entrega dato; `$?` cambia después de cualquier orden.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Solo datos ficticios en Bash de práctica; no utilices permisos elevados ni archivos ajenos.
+
 Dos órdenes no muestran nada. Una encontró el texto esperado y la otra no. ¿Cómo distinguirlas?
 
 El capítulo 04 usaba `grep` para mostrar líneas. Aquí `-F` busca texto literal y `-q` calla la salida visible; `<<<` entrega la frase de la derecha al programa. Bash deja en `$?` el estado de la última orden, así que debes guardarlo antes de ejecutar otra. Predice si los dos `grep` pueden verse iguales en la terminal y aun así dejar estados distintos.
@@ -49,3 +59,30 @@ Para GNU grep, `2` indica un error. En una tubería Bash suele devolver el estad
 **Referencia:** [documentación oficial](https://www.gnu.org/software/bash/manual/html_node/Exit-Status.html).
 
 **Verificación editorial:** práctica reproducida con datos desechables.
+
+### Mapa de la idea · Estado de salida
+
+Lee el recorrido sin asumir un resultado: Orden ejecutada → Código de salida → Interpretación → Decisión siguiente.
+
+~~~mermaid
+flowchart LR
+ A["Orden ejecutada"] --> B["Código de salida"] --> C["Interpretación"] --> D["Decisión siguiente"]
+~~~
+
+## Comprueba tu autonomía
+
+Usa únicamente textos y archivos ficticios, en una carpeta desechable si hay escritura. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Predice el estado de una búsqueda que coincide, aunque no imprima. | Estado anotado inmediatamente después de la búsqueda y salida visible registrada por separado. |
+| Intermedia · transfiere | Cambia solo la frase buscada y captura el estado inmediatamente. | Dos frases de búsqueda comparadas por texto y código, cambiando solo el patrón. |
+| Difícil · decide | En dos consultas sin salida, diseña una evidencia que distinga coincidencia, ausencia y error de herramienta. | Demuestra tres condiciones diferentes con datos ficticios o casos documentados, distinguiendo estado de salida visible. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-05) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-05).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre tubería y texto visible sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

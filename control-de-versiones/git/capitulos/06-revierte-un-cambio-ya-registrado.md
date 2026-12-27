@@ -2,6 +2,14 @@
 
 [Anterior](05-integra-una-rama-y-comprueba-que-llego.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](07-conecta-tu-repositorio-con-un-remoto-privado.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras historial y selección de cambio.
+
+`git revert` genera nuevo commit inverso; `--no-edit` conserva mensaje propuesto; `HEAD` refiere a registro actual; identificador permite elegir otro.
+
+**Predice antes de comprobar:** Predice contenido e historial después de revertir el último; distingue revertir de borrar.
+
 Agregaste un cuaderno por error y ese cambio ya tiene su registro. Quieres quitarlo de la lista, pero dejar constancia de lo ocurrido.
 
 En el capítulo 05 quedó guardado el cuaderno. `git log` permite identificar ese registro y `HEAD` señala el registro actual. `git revert` prepara el cambio contrario; con `--no-edit`, Git guarda el mensaje que genera. La diferencia con borrar es que el primer registro seguirá siendo visible.
@@ -55,3 +63,41 @@ Si después de aquel registro hubo otros, busca su identificador con `git log` y
 **Referencia:** [documentación oficial](https://git-scm.com/docs/git-revert).
 
 **Verificación editorial:** práctica reproducida con datos desechables.
+
+### Mapa de la idea · Recuperación conservando historial
+
+Lee el recorrido sin asumir un resultado: Cambio registrado → Reversión registrada → Historial conservado → Comprueba estado y contenido.
+
+~~~mermaid
+flowchart LR
+ A["Cambio registrado"] --> B["Reversión registrada"] --> C["Historial conservado"] --> D["Comprueba estado y contenido"]
+~~~
+
+## Tres retos independientes
+
+Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Registra una línea errónea y revierte HEAD. **Aceptación:** Compara el texto de los dos registros y recupera su historial para demostrar que ambos existen.
+
+### Intermedia · transfiere
+
+Registra dos cambios no relacionados; revierte solo primero por identificador. **Aceptación:** Identifica por hash el registro que debes deshacer; comprueba ambos cambios por separado y el historial posterior.
+
+### Difícil · decide
+
+Si dos cambios dependen del mismo texto, explica por qué no asegurar una reversión limpia; diseña comprobación. **Aceptación:** Describe una condición concreta de conflicto, qué estado revisarías y la evidencia necesaria antes de completar la reversión.
+
+**Diagnóstico:** Si la reversión no cambia lo esperado, revisa hash objetivo y estado; si aparece conflicto, deténte.
+
+[Pistas graduales](../practicas/06-pistas-3-0.md) · [Rectifica tu solución](../practicas/06-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con historial y selección de cambio.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

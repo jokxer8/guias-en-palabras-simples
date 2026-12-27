@@ -4,6 +4,15 @@
 
 Una biblioteca guarda los libros por estante. Cada libro debe pertenecer a uno; un estante puede tener varios libros. Además, cada estante admite como máximo una ficha de identificación. Representaremos estas dos relaciones con EF6, sin confundirlas con EF Core.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto aislado de .NET Framework 4.8, EF6 y LocalDB según 02, exclusivamente un catálogo nuevo de prueba. Para ejercicios en papel no hace falta instalar nada.
+
+**Recupera sin mirar:** Recuerda clave y regla de entidad; distingue un dato de colección. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Uno a muchos usa FK de padre; uno a cero/uno usa relación opcional y clave compartida del ejemplo.
+
 ## Las piezas que vas a usar
 
 - **Cardinalidad** significa cuántos registros pueden asociarse. En uno a muchos, un estante admite muchos libros y cada libro tiene uno solo. La relación de ficha es uno a cero o uno: cada ficha tiene un estante y cada estante puede tener hasta una ficha.
@@ -22,7 +31,13 @@ Guardar el nombre del estante repetidamente en cada libro no garantiza una relac
 
 Para guardar filas relacionadas, reabrir el contexto y verificar cardinalidad y una clave inexistente antes de intentar guardarla.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Predice cuántos vínculos hay entre estante, libros y ficha, y cómo tratar Id 0. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 En un nuevo proyecto .NET Framework 4.8 con EF6 y LocalDB de laboratorio previamente disponibles, usa Program.cs. No reutilices una base previa. Predice cuántos libros pertenecen al estante, cuántas fichas comparten su clave, y si existe un estante con clave 0.
 
@@ -108,17 +123,52 @@ Esperamos 2, 1 y False después del nombre variable. EF6 conserva las referencia
 
 ![Un estante tiene cero o muchos libros y cero o una ficha, como dos relaciones separadas.](../assets/mapa-05.svg)
 
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando una entidad tiene registros dependientes. Define primero la cantidad permitida en cada dirección; una clave compartida es una forma de representar una relación singular en EF6. No asumas que un estante debe tener ficha: este modelo permite que todavía no exista.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Dibuja dos estantes con 0 y 2 libros; anota FK del segundo.
+
+**Aceptación:** Entrega diagrama con claves y recuento por estante, incluida ausencia de hijos.
+
+#### 2 · Intermedia — transferencia
 
 La biblioteca necesita otro escenario: dos estantes, A y B; A contiene tres libros y tiene ficha; B contiene uno y aún no tiene ficha. En otro catálogo único reutiliza clases y configuración, crea esas filas y verifica los recuentos de libros de A y B, el total de fichas y si existe una ficha para B. Dibuja ambos vínculos antes de guardar.
+
+**Aceptación:** Coteja recuentos de libros y fichas; comprueba ausencia esperada y conserva claves correctas.
+
+#### 3 · Difícil — creación y diagnóstico
+
+En otra base crea dos estantes, uno con ficha y dos libros, otro sin ficha y un libro; prueba identificar una referencia inexistente antes de guardar.
+
+**Incidencia sin causa revelada:** Aparecen libros duplicados al consultar. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Crea caso aislado con relaciones y ficha opcional; verifica recuentos y diagnostica referencia inexistente antes de guardarla, sin insertar huérfanos.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental con documentación oficial; compilación y ejecución en Windows de laboratorio pendientes. Las salidas son esperadas, no pruebas ejecutadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Relaciones y propiedades de navegación](https://learn.microsoft.com/en-us/ef/ef6/fundamentals/relationships) · [Fluent API: relaciones EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/relationships).
 

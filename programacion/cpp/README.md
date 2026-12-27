@@ -51,3 +51,5 @@ Escribe programas en C++ moderno y organiza datos con las herramientas del propi
 13. [Prácticas difíciles: construye un catálogo de lecturas](capitulos/13-practicas-dificiles-construye-un-catalogo-de-lecturas.md)
 
 Los ejemplos son propios. Para ampliar: [C++ Notes for Professionals (GoalKicker)](https://goalkicker.com/CPlusPlusBook/) y [Manual de GCC para C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html).
+
+[Evaluaciones acumulativas por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](practicas/evaluaciones-acumulativas-rectificacion.md)

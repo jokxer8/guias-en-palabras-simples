@@ -5,3 +5,14 @@
 La versión debe coincidir si ambas ventanas apuntan a la misma instancia. DB_NAME() cambia con la base activa. Si no tienes una segunda base, anota el nombre observado sin crear una en el servidor real.
 
 Si no coincide, vuelve al ejemplo inicial y verifica el contexto antes de repetir el cambio.
+
+
+## Rectificación de los tres retos independientes
+
+Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir el SQL. Una consulta distinta es válida si respeta las restricciones, devuelve lo mismo y conserva los datos cuando corresponde. Los resultados nuevos son esperados por análisis, no nuevas ejecuciones.
+
+- **Fácil:** SELECT SERVERPROPERTY('ProductVersion'), DB_NAME(); son datos del motor, no de SSMS.
+- **Intermedia:** Mantiene versión y cambia base A/B si misma instancia; lectura si no hay entorno.
+- **Difícil:** No ejecutar DDL ni DML; confirma entorno autorizado, selector y contexto.
+
+Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.

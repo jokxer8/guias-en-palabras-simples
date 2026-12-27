@@ -41,3 +41,7 @@ Aprende a guardar, comparar y recuperar cambios en tu computadora. Empieza con u
 | Guardas un cambio en el historial de tu equipo. | Compartes y revisas ese mismo cambio en línea. |
 
 Puedes empezar por cualquiera de las dos guías. Para practicar desde el navegador, sigue [GitHub desde cero](../github/README.md). Aquí empezarás con Git instalado y una carpeta de práctica nueva.
+
+## Comprueba lo aprendido
+
+Resuelve la [evaluación acumulativa por tramos](EVALUACION-ACUMULATIVA.md). Abre las pistas enlazadas desde cada capítulo solo si te bloqueas. Los nuevos casos están revisados editorialmente; ejecución y validación pedagógica pendientes.

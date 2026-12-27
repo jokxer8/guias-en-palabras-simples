@@ -4,6 +4,15 @@
 
 **Meta:** Detectar asignaciones incompatibles y calcular un total.
 
+
+### Antes de continuar
+
+**Requisitos:** Editor/Playground oficial con comprobación estricta o `tsc --strict --noEmitOnError` y Node para ejecutar el JavaScript nuevo. Node por sí solo no certifica tipos.
+
+**Recupera sin mirar:** Qué diferencia existe entre el texto mostrado y el valor almacenado? Recuerda `const` y `console.log`. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Usa `number` para cuentas, `string` para etiquetas; `boolean` para decisiones.
+
 ## Antes de escribir: un precio no es un nombre
 
 Una tienda desea mostrar un marcador, calcular cuánto cuestan cuatro unidades de seis pesos y saber si el artículo está disponible. Cada dato tiene una función distinta. Un número admite operaciones; un nombre describe el artículo; un dato de disponibilidad responde verdadero o falso.
@@ -21,11 +30,15 @@ Si escribes la cantidad como texto por equivocación, es posible que JavaScript 
 
 Para describir datos básicos, calcular un total y comprobar por separado los tipos y el resultado.
 
-![4 unidades × 6 pesos; number · string · boolean; Marcador · 24 · true.](../assets/mapa-02.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Hay cuatro unidades a seis pesos y disponibilidad true. Predice qué valor y tipo tendrá el total. Guarda tu hipótesis antes de abrir el ejemplo.
 
-**1.** Abre el Playground del capítulo 01. Antes de escribir el programa, calcula cuatro veces seis: 24. La disponibilidad será verdadera. El precio, la cantidad y el total deben ser números.
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
+
+**1.** Abre el Playground del capítulo 01. Antes de escribir el programa, calcula cuatro veces seis. La disponibilidad será verdadera. El precio, la cantidad y el total deben ser números.
 
 **2.** Escribe primero los cuatro datos iniciales. Con esas líneas aún no hay salida; están definiendo valores.
 
@@ -47,17 +60,56 @@ Ejecuta Run. Esperas los tres valores `Marcador 24 true` (el formato de presenta
 
 **4.** Cambia temporalmente `cantidad: number = 4` por `cantidad: number = "4"`. El texto entre comillas no satisface el tipo declarado: el editor debe señalar una incompatibilidad (TS2322). No ejecutes mientras haya errores. Devuelve el valor a 4. Luego edita el valor inicial a 0, predice y comprueba que el total sea 0. No es un error de tipo.
 
+
+![4 unidades × 6 pesos; number · string · boolean; Marcador · 24 · true.](../assets/mapa-02.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando un dato tiene una clase conocida y quieres que el editor avise de usos incoherentes. Un tipo numérico no impide cantidades negativas ni comprueba precios reales: las reglas de negocio necesitan otras comprobaciones que veremos después.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Declara un precio de 7, cantidad de 4, nombre «cinta» y disponible true; muestra el importe.
+
+**Aceptación:** Declara los cuatro datos con tipos adecuados; calcula el importe desde las variables y coteja la salida.
+
+#### 2 · Intermedia — transferencia
 
 Crea un programa nuevo para cinco carpetas de ocho pesos, con un nombre de producto y disponibilidad falsa. Predice el total. Luego cambia a dos carpetas y comprueba la diferencia. Intenta asignar texto al precio, observa el diagnóstico y corrígelo antes de ejecutar.
+
+**Aceptación:** Recalcula al cambiar la cantidad y registra el diagnóstico de precio textual con compilador, no con Node solo.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Un puesto registra 3 vasos a 6 y 2 platos a 5; calcula total y cambia solo los vasos a cero, sin duplicar fórmulas.
+
+**Incidencia sin causa revelada:** Una suma da «36» en lugar de 9. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Entrega dos subtotales y un total calculados con datos de origen; al cambiar una cantidad a cero, comprueba qué subtotal permanece intacto y qué tipo debe conservarse.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 
 **Comprobación:** Node.js 24.24.0 con evaluación TypeScript en memoria, sin comprobación de tipos, produjo los cuatro totales esperados (24, 0, 40 y 16). Verificación estática del diagnóstico TS2322, compilación con tsc y Playground pendientes. La eliminación de tipos al ejecutar no equivale a comprobarlos.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) · [Conceptos básicos](https://www.typescriptlang.org/docs/handbook/2/basic-types.html) · [noEmitOnError](https://www.typescriptlang.org/tsconfig/noEmitOnError.html).
 

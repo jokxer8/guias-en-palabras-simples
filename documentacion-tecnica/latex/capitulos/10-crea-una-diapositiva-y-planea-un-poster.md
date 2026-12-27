@@ -2,6 +2,12 @@
 
 Presentarás el resultado de una feria escolar. Una diapositiva acompaña lo que dices; un póster debe entenderse sin que estés al lado.
 
+## Recupera y prepara
+
+Recuerda article y clases. Explica por qué un informe y una lámina tienen finalidades distintas. Responde antes de consultar el ejemplo.
+
+Beamer es una clase de documento. Un frame representa una diapositiva en este ejemplo sin superposiciones. Un póster requiere su propio formato; el bosquejo no equivale a PDF.
+
 ## Antes de empezar
 
 En el editor guarda un archivo con extensión `.tex`. `\documentclass{beamer}` elige la clase que regula diapositivas. La barra `\` inicia un comando y las llaves `{}` encierran su argumento. `\begin` y `\end` abren y cierran ambientes con el mismo nombre. `document` encierra el contenido que aparecerá en el PDF y `frame` encierra una diapositiva. `\frametitle` define el título de esa diapositiva; el texto normal de abajo aparece como su contenido.
@@ -36,13 +42,39 @@ Busca una página titulada «Feria escolar». Si falta `beamer.cls`, tu instalac
 
 Cuando la audiencia necesita seguir una exposición o consultar las conclusiones en un espacio de exhibición.
 
-## Practica y comprueba
+## Ensayo guiado: modifica y comprueba
 
 Crea una diapositiva de una campaña de lectura y bosqueja el mismo resultado como póster que se entienda sin narrador. Anota el resultado esperado antes de empezar y compáralo con lo que obtengas.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Una lámina
+
+Una jornada recibió seis equipos. Diseña título Comprueba participación y una frase. Entrega fuente y boceto de una lámina.
+
+### Intermedia · Dos públicos
+
+Presenta resultado 12 libros prestados en dos frames: contexto y resultado. Bosqueja póster independiente con título, dato, evidencia.
+
+### Difícil · Lámina ilegible
+
+Un frame combina 6 frases y el título no indica hallazgo. Reestructura en dos frames y comprueba que el dato «8 equipos» no cambie.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Clase beamer. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar dos públicos con otro tema y compara dos resultados.
+- 30 días: practica lámina ilegible con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/10-pistas.md) · [Rectifica tu solución](../practicas/10-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental. Compilación pendiente: no se ejecutaron los ejemplos en una distribución LaTeX.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisión documental. Compilación pendiente: no se ejecutaron los ejemplos en una distribución LaTeX.
 
 [Referencia técnica](https://ctan.org/pkg/beamer) · [Referencia complementaria](https://ctan.org/pkg/beamerposter) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 12, 16.
 

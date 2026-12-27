@@ -29,3 +29,7 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
 **Capítulos 01–08:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+
+## Evaluaciones acumulativas 3.0
+
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.

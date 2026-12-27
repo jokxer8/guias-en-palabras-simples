@@ -2,6 +2,16 @@
 
 [Anterior](14-configura-y-comprueba-un-servicio-de-laboratorio.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](16-opera-y-recupera-tu-laboratorio.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **archivo restaurado y unidad** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Un temporizador solicita ejecución, pero no certifica que ocurrió; `AccuracySec` ajusta ventana, no garantiza exactitud.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** No usar reloj del sistema, cuentas reales ni respaldo de producción.
+
 ## Antes de seguir
 
 En el capítulo 14 tú iniciabas una tarea. Ahora `systemd-run` prepara una ejecución programada, `journalctl` recupera la hora registrada y `cmp` compara los bytes de lo restaurado. No son tres maneras de medir lo mismo: antes del disparo puedes ver el temporizador en espera sin que exista la copia. Decide qué observación necesitarías para afirmar después «se ejecutó y la copia se puede usar».
@@ -64,3 +74,30 @@ Conserva la carpeta para el capítulo 16. Distingue `copia/` (de donde recuperas
 **Fuentes:** [systemd-run](https://www.freedesktop.org/software/systemd/man/latest/systemd-run.html) y [systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html).
 
 **Verificación editorial:** Probado el 7 de diciembre de 2026 en una VM desechable de Ubuntu 24.04 LTS con systemd 255. La copia no existía antes del disparo. El temporizador de usuario inició la tarea por sí solo aproximadamente 45 segundos después; el diario registró la ejecución y la copia restaurada coincidió byte por byte con el original.
+
+### Mapa de la idea · Respaldo comprobable
+
+Lee el recorrido sin asumir un resultado: Datos de práctica → Copia separada → Restauración aislada → Compara contenido.
+
+~~~mermaid
+flowchart LR
+ A["Datos de práctica"] --> B["Copia separada"] --> C["Restauración aislada"] --> D["Compara contenido"]
+~~~
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | En una línea de tiempo ficticia separa programación, ejecución y restauración. | Línea de tiempo con tres hitos distintos: programa, ejecuta, recupera; identifica la prueba que corresponde a cada uno. |
+| Intermedia · transfiere | Con carpeta nueva, comprueba si se produjo una copia y extrae el resultado del diario. | Ficha de ruta nueva, resultado de diario y presencia de archivo; si una prueba falta, consigna el motivo. |
+| Difícil · decide | Caso: temporizador aparece, archivo no existe. Formula dos hipótesis y decide qué observar antes de reprogramar. | Dos hipótesis distinguibles para archivo ausente y prueba de lectura para cada una; evita reprogramar a ciegas. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-15) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-15).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre archivo restaurado y unidad sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

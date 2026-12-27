@@ -22,3 +22,14 @@ END;
 ```
 
 Salida esperada: Grupos: 24 y Total: 27. Con grupos NUMBER := 2, espera 12 y 15. Las variables son locales y no se crean objetos persistentes.
+
+
+## Rectificación de los tres retos 3.0
+
+8; 21/23; 0/3 y 20/23. := modifica solo variable a la que asignas; si no se ve salida comprueba cliente y DBMS_OUTPUT.
+
+La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+
+Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+
+[Regresa al enunciado](../capitulos/08-bloques-plsql-y-variables.md)

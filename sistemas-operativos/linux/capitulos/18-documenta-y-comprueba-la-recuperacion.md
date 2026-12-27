@@ -2,6 +2,16 @@
 
 [Anterior](17-aisla-la-causa-de-un-servicio-local.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](19-practicas-faciles-reconoce-y-revisa-tu-entorno.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **causa conocida, unidad y verificación** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`WorkingDirectory` fija carpeta de inicio; `enable` prepara inicio posterior de sesión; el ID de arranque distingue reinicios.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Reinicio permitido solo en VM aislada, nunca anfitrión.
+
 ## Antes de seguir
 
 Del capítulo 17 ya traes una causa concreta: la unidad apunta a una carpeta inexistente. `WorkingDirectory` fija dónde empieza el programa; `daemon-reload` hace que el gestor lea la corrección y `enable` deja configurado el inicio con la sesión de usuario. Antes de reiniciar, explica por qué ver el mensaje en este momento no basta para probar que aparecerá al volver a entrar.
@@ -57,3 +67,23 @@ El identificador de arranque cambió, la unidad aparece `enabled` y `active` y s
 Una vez registrada la evidencia, `systemctl --user disable --now eps-guia-http-aula.service` detiene y deshabilita únicamente el servicio de práctica. Conserva tu bitácora; no necesitas cambios de administrador ni de red.
 
 **Fuente:** [systemctl: manual oficial](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html).
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Redacta un antes/después de una causa conocida sin afirmar que el servicio persiste. | Registro de una causa conocida con evidencia anterior y posterior, dejando persistencia sin confirmar hasta probar. |
+| Intermedia · transfiere | Predice qué comprobar en sesión nueva si la anterior respondía, guarda dos IDs de arranque privados. | Dos identificadores de arranque en registro privado o pendiente justificado; decisión previa sobre qué consultar después de reiniciar. |
+| Difícil · decide | Completa una bitácora con causa, evidencia anterior/posterior y límite si no pudiste reiniciar. | Bitácora con causa, cambio mínimo, comparación de respuesta, prueba de nuevo arranque y alcance no comprobado. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-18) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-18).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre causa conocida, unidad y verificación sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

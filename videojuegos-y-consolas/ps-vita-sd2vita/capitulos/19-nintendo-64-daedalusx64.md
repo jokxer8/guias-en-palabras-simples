@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **dependencias y muestra autorizada** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Un compilador gráfico es componente de renderización; contar archivos no mide jugabilidad.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 **Antes de empezar:** Consola preparada, administrador de archivos y una muestra N64 autorizada. Lee el [capítulo 18](18-vita-db-y-dependencias.md) si falta una dependencia.
 
 ![Dependencia → Arranque → Compatibilidad](../assets/19-nintendo-64-daedalusx64.svg)
@@ -26,3 +36,23 @@
 **Tu comprobación:** confirma que el mensaje de dependencia desapareció y que un juego responde a los controles; son dos resultados diferentes.
 
 [← Capítulo 18](18-vita-db-y-dependencias.md) · [Capítulo 20 →](20-psp-adrenaline.md)
+
+**Referencia documental:** consulta los enlaces del fabricante o proyecto indicados arriba, según el equipo y la versión.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Distingue aplicación que abre, archivo detectado y muestra comprobada. | Tres estados diferenciados y la evidencia que respalda cada uno; no generaliza jugabilidad. |
+| Intermedia · transfiere | Haz ficha de mensaje de dependencia, sin descargar o instalar componentes. | Ficha con mensaje, versión y referencia oficial a revisar; no ejecuta ni descarga dependencia. |
+| Difícil · decide | Con 20 entradas detectadas y una prueba funcional, redacta un resultado limitado y otra prueba pendiente. | Informe que separa 20 entradas contadas, una muestra probada y comprobaciones que continúan pendientes. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-19) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-19).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre dependencias y muestra autorizada sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

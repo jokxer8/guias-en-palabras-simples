@@ -35,3 +35,7 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 **Cierre práctico · 11–13.** Estos son los últimos capítulos de la ruta. Cada nivel presenta problemas distintos y trae dos documentos separados: **Pistas** y **Rectifica tu solución**. Los enunciados incluyen el resultado que se espera, pero no los pasos de la solución. Intenta resolver primero el ejercicio, consulta las pistas solo si te hacen falta y luego compara tu evidencia con la solución explicada. [Formato de las prácticas](../../PLAN-MAESTRO.md#cierre-práctico-de-cada-guía).
 
 **Fuentes:** [tutorial oficial de Git](https://git-scm.com/docs/gittutorial) y, como apoyo complementario, [Git Notes for Professionals](https://goalkicker.com/GitBook/) (GoalKicker y colaboradores de Stack Overflow Documentation).
+
+## Evaluación acumulativa 3.0
+
+Al terminar cada tramo utiliza la [evaluación acumulativa](EVALUACION-ACUMULATIVA.md). Los nuevos retos de cada capítulo incluyen ayuda gradual y rectificación separadas. La secuencia y total de capítulos se mantienen; publicación, ejecución técnica y validación pedagógica son estados distintos.

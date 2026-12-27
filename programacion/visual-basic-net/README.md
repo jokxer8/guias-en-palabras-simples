@@ -42,3 +42,8 @@ Más adelante: Genéricos y LINQ.
 **Comprobación:** capítulos revisados con documentación oficial. Ejecución en el entorno indicado pendiente.
 
 Referencia principal: [documentación oficial](https://learn.microsoft.com/en-us/dotnet/visual-basic/).
+
+
+## Aprendizaje acumulativo 3.0
+
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.

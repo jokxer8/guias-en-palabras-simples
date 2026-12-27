@@ -9,3 +9,14 @@ SELECT nombre FROM menu_tipos WHERE precio = 0;
 ~~~
 
 Resultado esperado: **Agua de cortesía**.
+
+
+## Rectificación de los tres retos independientes
+
+Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir el SQL. Una consulta distinta es válida si respeta las restricciones, devuelve lo mismo y conserva los datos cuando corresponde. Los resultados nuevos son esperados por análisis, no nuevas ejecuciones.
+
+- **Fácil:** WHERE precio IS NULL devuelve 3,5.
+- **Intermedia:** WHERE precio IS NOT NULL devuelve 1,2,4; las fechas conservan .125,.250,.125.
+- **Difícil:** DECIMAL preserva escala exacta; WHERE precio=0 devuelve 2,4, distinto de 3,5; no convertir NULL en cero.
+
+Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.

@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **origen, destino y red local** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+FTP simple no cifra; IP y puerto identifican conexión, no son evidencia de destino correcto.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 Enviar y recibir son direcciones opuestas. En esta prueba, primero la consola es **origen** y la computadora recibe una copia; al copiar de vuelta, esos papeles cambian. **FTP** es una forma de trasladar archivos por la red: no prepara la tarjeta ni corrige un volumen que no se reconoce. Una muestra propia pequeña basta para comprobar la dirección de la copia.
@@ -44,3 +54,21 @@ FTP transfiere archivos. No escribe una imagen de disco, no crea una tabla MBR y
 Antes de tocar el equipo, dibuja dos flechas: respaldo y copia de vuelta. Anota cuál es el origen y el destino de cada flecha. Si pudiste descargar la muestra, pero no sabes dónde llegaría una subida, explica por qué solo una dirección quedó comprobada.
 
 [← Anterior: 07](07-migra-tu-instalacion.md) · [Siguiente: 09 →](09-validacion-final.md)
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Clasifica descarga y subida desde una ficha ficticia, sin conectar. | Dos flechas de transferencia con origen y destino escritos; no establece conexión real. |
+| Intermedia · transfiere | Dibuja una prueba de archivo pequeño, origen/destino y control posterior. | Esquema de archivo de prueba con identificación previa del destino, comprobación posterior y red privada. |
+| Difícil · decide | Redacta decisión si la ruta no coincide o aparece conflicto de archivos. | Decisión motivada para destino distinto o conflicto, incluyendo qué se detiene y qué dato falta. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-08) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-08).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre origen, destino y red local sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

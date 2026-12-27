@@ -2,6 +2,14 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-elige-una-estrategia.md) · [Siguiente →](12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras acumulador, límite y posiciones.
+
+Una tabla de trazas registra estado tras cada paso; cada criterio prueba una regla, no solo una salida.
+
+**Predice antes de comprobar:** Predice qué traza distingue un error de límite de uno de posición.
+
 ![Lee los datos → predice el resultado → recorre los pasos](../assets/11-recorrido.svg)
 
 ## Antes de seguir
@@ -35,3 +43,32 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 [Pistas](../practicas/11-pistas.md) · [Rectifica tu solución](../practicas/11-rectifica-tu-solucion.md) · [Índice](README.md)
 
 [Python: búsqueda por bisección](https://docs.python.org/es/3/library/bisect.html)
+
+## Tres retos independientes
+
+Trabaja en papel; no necesitas programar. Usa datos indicados y registra entradas, pasos y salida. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Suma [3,9,4] desde 0. **Aceptación:** Escribe el acumulador después de cada precio y su salida final.
+
+### Intermedia · transfiere
+
+Busca «A» en [B,A,A] desde cero, y «C». **Aceptación:** Traza posiciones y comparaciones para ambas consultas y distingue el contrato de ausencia.
+
+### Difícil · decide
+
+Ordena [6,1,6,2] y busca 2 lineal/binaria; justifica preservación del duplicado. **Aceptación:** Conserva los duplicados en la lista ordenada y documenta el número de visitas de cada búsqueda con el mismo objetivo.
+
+**Diagnóstico:** Si resultado difiere, localiza primer estado divergente antes de reescribir.
+
+[Pistas graduales](../practicas/11-pistas-3-0.md) · [Rectifica tu solución](../practicas/11-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con acumulador, límite y posiciones.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

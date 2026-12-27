@@ -25,3 +25,7 @@
 | 17 | Prácticas avanzadas | Generar y comprobar un reporte reproducible. | Pendiente | 16–23, 25–31 |
 
 La numeración de la última columna corresponde a los capítulos del [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/). Es una correspondencia temática, no una reproducción del libro. Los temas históricos se revisarán a la luz de la [documentación oficial](https://learn.microsoft.com/en-us/office/vba/api/overview/excel), y los contenidos de panorama no implican instalar servicios. Las tres prácticas finales tendrán enunciados, pistas y soluciones por separado. Los estados no certifican la ejecución cuando la evidencia sigue pendiente.
+
+## Evaluaciones acumulativas 3.0
+
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.

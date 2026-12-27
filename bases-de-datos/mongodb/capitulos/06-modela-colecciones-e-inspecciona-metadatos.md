@@ -2,6 +2,22 @@
 
 [← Capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-agrupa-mediante-etapas.md)
 
+## Antes de empezar: recupera y anticipa
+
+Usa mongosh conectado a un motor desechable autorizado. Confirma el nombre de base y una colección nueva antes de escribir; si no puedes confirmar, detente. Nunca emplees credenciales ni datos reales.
+
+Sin consultar el capítulo anterior: Qué distingue colecciones y fichas? Cómo se consulta por campo? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** Documento incrustado vive dentro de otro; referencia conserva ID de otra ficha pero no garantiza integridad automática; getCollectionInfos devuelve metadatos, no contenido.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Una biblioteca necesita mostrar el título de cada libro junto a su ubicación, pero también consulta los datos de sus autores, que pueden participar en varios libros. No todo debe guardarse de la misma manera.
@@ -16,7 +32,12 @@ Distinguir un documento incrustado de una referencia mediante identificador y re
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Datos juntos, referencias para datos compartidos e inspección de colecciones.](../assets/06-recorrido.svg)
+
+</details>
 
 ### Entiende las piezas antes de modelar
 
@@ -70,6 +91,22 @@ Evita documentos que crecen sin límite: por ejemplo, cientos de miles de prést
 
 Incrusta información pequeña que pertenece a un solo documento y suele leerse con él. Considera referencias cuando una entidad se comparte, cambia independientemente o crece mucho. No hay una regla única: escribe primero cuáles son tus consultas habituales.
 
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Modela libro de una sala con autor por ID ficticio. | El documento representa sala y referencia de autor con el ID ficticio solicitado. |
+| Intermedio | Dos libros del mismo autor, salas distintas: consulta por sala y comprueba fichas. | La consulta por sala corresponde a los libros registrados, no a la lista de autores. |
+| Difícil | Añade tercer libro con referencia a autor inexistente; detecta inconsistencia mediante consulta manual y explica por qué metadatos no certifican relación. | Detecta referencia inexistente manualmente y distingue datos de colección y metadatos sin borrar. |
+
+[Pistas progresivas](../practicas/06-pistas.md) · [Rectifica tus resultados](../practicas/06-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. Documento incrustado vive dentro de otro. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
+
 ### Practica y comprueba
 
 Diseña una ficha 613 de un nuevo libro ficticio del autor 601 en la sala Norte. Incluye un nivel y título propios. Recupera solo los de Norte y compara el número de fichas antes y después. Obtén los metadatos de autores_lab y explica por qué no devuelven el nombre Ada Sol.
@@ -81,3 +118,16 @@ Diseña una ficha 613 de un nuevo libro ficticio del autor 601 en la sala Norte.
 [Modelado](https://www.mongodb.com/docs/manual/data-modeling/best-practices/) · [getCollectionInfos](https://www.mongodb.com/docs/manual/reference/method/db.getCollectionInfos/) · [Límites](https://www.mongodb.com/docs/manual/reference/limits/)
 
 [← Capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-agrupa-mediante-etapas.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

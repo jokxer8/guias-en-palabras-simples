@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda que la sesión y la base seleccionada no son el mismo objeto. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. DECIMAL(7,2) admite siete dígitos totales y dos decimales; DATETIME(3) conserva milisegundos, VARCHAR admite texto variable y NULL significa ausencia.
+
+**Predice antes de ejecutar:** Qué distingue el agua de cortesía del café sin precio? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Cada dato necesita un tipo que respete su significado
 
 El agua de cortesía cuesta cero. El café del día aún no tiene un precio decidido. El catálogo tiene que poder describir ambos casos sin confundirlos.
@@ -43,19 +49,52 @@ SELECT id, nombre, precio, recibido FROM menu_tipos ORDER BY id;
 SELECT id, nombre FROM menu_tipos WHERE precio IS NULL;
 ~~~
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 **Resultado esperado:** el primer resultado incluye los IDs 1, 2 y 3; el segundo solo el 3. El agua sí tiene precio: cero.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando diseñes tablas de precios o inventario. Usa `IS NULL` para buscar lo desconocido y `= 0` para lo gratuito.
 
-### Practica y comprueba
+## Ensayo guiado
 
 Identifica el producto gratuito en una consulta que devuelva solo su nombre.
 
+### Investiga y modifica
+
+Cambia solo un nombre con tilde y comprueba que se conserva. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Usa menú del ejemplo y añade 4/Té limón/0.00/2026-12-17 08:01:00.125 y 5/Jugo/NULL/2026-12-17 08:02:00.250.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Lista los precios ausentes sin confundirlos con cero. |
+| Intermedia | Lista precios confirmados y conserva nombre y milisegundos. |
+| Difícil | Explica qué tipo elegir para dinero y por qué un precio ausente no puede contarse como gratuito; verifica ambos grupos. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental; ejecución en MySQL pendiente.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Revisión documental; ejecución en MySQL pendiente.
 
 [Tipos exactos](https://dev.mysql.com/doc/refman/8.4/en/fixed-point-types.html) · [NULL](https://dev.mysql.com/doc/refman/8.4/en/working-with-null.html) · [Precisión temporal](https://dev.mysql.com/doc/refman/8.4/en/fractional-seconds.html)
 

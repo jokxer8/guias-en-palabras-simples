@@ -2,6 +2,12 @@
 
 [← Anterior](01-ubicate-en-una-sesion-de-psql.md) · [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](03-tiempo-zonas-e-intervalos.md)
 
+## Recupera y prepara
+
+Recuerda sesión, base y rol efectivo. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. numeric(5,2) conserva dos decimales y boolean admite true, false o NULL; :: convierte a un tipo.
+
+**Predice antes de ejecutar:** Qué condición es cierta para una estación sin estado? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Una tarifa se suma; un estado se confirma
 
 Una estación puede estar abierta, cerrada o sin revisar. Además, cada ajuste de tarifa necesita conservar sus decimales. Verás cómo representar ambos datos y hacerles preguntas distintas.
@@ -37,18 +43,51 @@ FROM estaciones
 ORDER BY nombre COLLATE "C";
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 **Resultado esperado:** Centro: 1.30, true, false. Parque: 0.90, false, false. Río: 1.10, false, true. psql puede mostrar t/f para booleanos.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Usa numeric para importes que requieren precisión decimal. Usa boolean para un estado de sí/no; decide si tu regla admite además un estado desconocido.
 
-### Practica y comprueba
+## Ensayo guiado
 
 Devuelve únicamente la estación confirmada como cerrada. Conserva nombre y tarifa original en la salida.
 
+### Investiga y modifica
+
+Cambia solo la tarifa de ajuste y comprueba que el estado no se altera. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: CTE estaciones con Centro/2.00/true, Parque/1.50/false y Río/1.80/NULL.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Calcula tarifa más 0.20 exactos. |
+| Intermedia | Identifica las estaciones confirmadas abiertas y las pendientes por separado. |
+| Difícil | Presenta los tres estados sin confundir falso con desconocido y explica qué evidencia falta para declarar Río cerrada. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 
-**Validación:** contraste documental; ejecución pendiente en un servidor PostgreSQL.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** contraste documental; ejecución pendiente en un servidor PostgreSQL.
 
 [Tipos numéricos](https://www.postgresql.org/docs/18/datatype-numeric.html) · [Booleanos](https://www.postgresql.org/docs/18/datatype-boolean.html) · [Predicados de comparación](https://www.postgresql.org/docs/18/functions-comparison.html) · [Índice de referencia GoalKicker, capítulo 2](https://goalkicker.com/PostgreSQLBook/)

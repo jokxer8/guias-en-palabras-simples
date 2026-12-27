@@ -4,6 +4,22 @@
 
 **Meta:** Guardar varias cantidades en una sola estructura y clasificar registros según una condición.
 
+## Antes de empezar: recupera y anticipa
+
+Usa Excel de escritorio para Windows y una copia propia .xlsm sin información real. No habilites macros ajenas ni modifiques configuración de seguridad; Excel web no ejecuta VBA.
+
+Sin consultar el capítulo anterior: Qué diferencia hay entre índice y dato? Cómo declaras una variable? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** Dim con límites declara arreglo, If/ElseIf/Else decide, And une condiciones, < compara; revisa límites antes de acceder, VBA no garantiza cortocircuito con And.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Antes de escribir
 
 En el archivador hay tres estantes: el primero tiene 7 cajas, el segundo 2 y el tercero 5. Queremos detectar cuáles necesitan atención si el mínimo son 4 cajas. Antes de recorrer cientos de filas vamos a manejar tres cantidades de forma controlada y decidir cómo clasificarlas.
@@ -25,7 +41,12 @@ Una lista fija de datos relacionados se entiende mejor con un arreglo. La condic
 
 Para automatizar avisos de cantidades insuficientes antes de aprender a recorrer filas.
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Tres cantidades → arreglo con índices → comparar con mínimo → clasificar registro](../assets/mapa-04.svg)
+
+</details>
 
 ### ¿Cómo?
 
@@ -55,7 +76,15 @@ Sub RevisarEstante()
 End Sub
 ~~~
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 Prueba desde el editor con indice = 2. Como guarda 2 y es menor que 4, debe aparecer «Reponer estante 2». Antes de volver a ejecutar, predice con estas entradas:
+
+</details>
+
+<details>
+<summary>Abre después de registrar tu predicción</summary>
 
 | Índice | Resultado esperado |
 |---:|---|
@@ -64,11 +93,28 @@ Prueba desde el editor con indice = 2. Como guarda 2 y es menor que 4, debe apar
 | 3 | Estante suficiente: 3 |
 | 4 | Posición inválida |
 
+</details>
 La primera condición comprueba ambos límites sin acceder a una posición inválida. ElseIf no evalúa cajas(indice) si la primera condición fue verdadera. Si ves un error de subíndice en otro código, revisa los límites antes de acceder al arreglo, no inventes una posición. Al cambiar cajas(2) a 4 se cumple el mínimo y no se solicita reposición.
 
 ### ¿Cuándo usarlo?
 
 Usa arreglos pequeños cuando tengas varios valores del mismo tipo y condiciones para establecer una categoría. Para listas de longitud variable o recorridos de hojas aprenderemos otros mecanismos más adelante.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Arreglo de tres valores 4,1,6 mínimo 3; clasifica segundo. | Accede al índice válido y lo clasifica comparando con mínimo. |
+| Intermedio | Arreglo 2,3,5 con posiciones 1–3; prueba posición 0,3,4. | Posiciones 0 y 4 se comprueban antes de consultar el arreglo, sin error fuera de rango. |
+| Difícil | Con arreglo 0,5,2 y mínimo 2, prueba posiciones válidas y -1; muestra estado e inválido sin acceder fuera de límites. | Distingue mínimo inclusivo, cantidad insuficiente e índice negativo sin acceder a posición inválida. |
+
+[Pistas progresivas](../practicas/04-pistas.md) · [Rectifica tus resultados](../practicas/04-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. Dim con límites declara arreglo, If/ElseIf/Else decide, And une condiciones, < compara. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Práctica
 
@@ -82,3 +128,16 @@ Imagina tres existencias de lápices: 6, 1 y 3, con mínimo 3. Guarda los datos 
 Fuentes: [Arreglos en VBA](https://learn.microsoft.com/en-us/office/vba/language/concepts/getting-started/using-arrays) · [If...Then...Else](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/ifthenelse-statement) · [LBound](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/lbound-function) · [UBound](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/ubound-function). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; los ejemplos y diagramas son originales.
 
 [← Capítulo 03](03-celdas-rangos-y-nombres.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-recorre-filas-y-detecta-la-ultima-fila.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

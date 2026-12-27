@@ -2,6 +2,14 @@
 
 [Anterior](20-integra-y-demuestra-tu-entrega.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](22-crea-una-plantilla-para-propuestas-de-cambio.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras Project y Release.
+
+Milestone agrupa issues/PR para objetivo; progreso depende de fichas cerradas; no crea etiqueta ni publicación.
+
+**Predice antes de comprobar:** Predice porcentaje con una de tres fichas cerrada; modifica alcance.
+
 Planeas publicar una versión de práctica, pero entre todas las tarjetas no se ve qué queda por terminar para esa entrega.
 
 En el capítulo 05, el tablero agrupaba tareas por etapa. Ahora seleccionarás qué debe entrar en una entrega. **Hito** es ese grupo de trabajo; **Release** es la entrega ya preparada. Cerrar una de las fichas modifica el avance del hito, no publica nada.
@@ -39,3 +47,41 @@ Si una incidencia se retira del alcance, anota por qué y quítala del hito. No 
 **Referencia:** [documentación oficial](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones).
 
 **Verificación editorial:** flujo revisado con la documentación oficial; no ejecutado en una cuenta.
+
+### Mapa de la idea · Organizar una entrega
+
+Lee el recorrido sin asumir un resultado: Lista de trabajo → Hito → Tareas relacionadas → Criterio de cierre.
+
+~~~mermaid
+flowchart LR
+ A["Lista de trabajo"] --> B["Hito"] --> C["Tareas relacionadas"] --> D["Criterio de cierre"]
+~~~
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Clasifica tres fichas en 0.1 y 0.2. **Aceptación:** Agrupa las tres fichas por entregas y justifica la separación por objetivos.
+
+### Intermedia · transfiere
+
+Hito tiene dos cerradas y una abierta; registra qué queda. **Aceptación:** Indica el número de fichas abiertas y cerradas y qué criterio falta completar, sin atribuir una publicación.
+
+### Difícil · decide
+
+Hito 100% sin entrega etiquetada: redacta estado. **Aceptación:** Describe avance del hito y estado de entrega por separado, identificando la referencia que falta validar.
+
+**Diagnóstico:** Si hito 100% y prueba pendiente, revisar criterio y estado.
+
+[Pistas graduales](../practicas/21-pistas-3-0.md) · [Rectifica tu solución](../practicas/21-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con Project y Release.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

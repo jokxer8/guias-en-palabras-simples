@@ -4,6 +4,15 @@
 
 Una biblioteca ficticia guarda fichas con título y necesita añadir una nota opcional. Aprenderemos a revisar un cambio de esquema sin perder el dato anterior.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto aislado de .NET Framework 4.8, EF6 y LocalDB según 02, exclusivamente un catálogo nuevo de prueba. Para ejercicios en papel no hace falta instalar nada.
+
+**Recupera sin mirar:** Recuerda modelo, mapeo y base desechable. Distingue copia de producción. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Una migración es cambio de esquema; leer Up/Down y recuperar copia precede a aplicar.
+
 ## Las piezas que vas a usar
 
 - Una migración registra cambios de tablas o columnas derivados del modelo Code First. Up describe cómo avanzar y Down cómo revertir el esquema. Down no es un respaldo: puede eliminar datos.
@@ -20,7 +29,13 @@ Cambiar una clase no modifica por sí solo y de forma segura una base existente.
 
 Para comprobar un cambio aditivo, conservar una copia anterior y verificar qué datos permanecen.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Antes de ver comandos, predice qué consecuencias tienen Up y Down sobre una columna nueva. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 Solo en Windows de laboratorio ya equipado con Visual Studio, .NET Framework 4.8, EF6, LocalDB e interfaz SQL. Si falta algo, lee sin ejecutar. Crea un proyecto nuevo de consola y selecciona ese mismo proyecto como inicio y predeterminado de la consola de paquetes. No descargues paquetes. En App.config conserva la configuración generada por EF6 y añade dentro de configuration un elemento connectionStrings (o agrega solo add si ya existe). Las comillas delimitan atributos XML y /> cierra la etiqueta.
 
@@ -110,17 +125,52 @@ Añade Console.WriteLine(db.Fichas.Single().Nota == null); en Main, después de 
 
 ![Modelo inicial → Respaldo y revisión → Cambio comprobado](../assets/mapa-07.svg)
 
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Para evolucionar un esquema existente con cambios explicables y comprobables; producción requiere una revisión y restauración comprobada independientes.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+En papel describe Up y Down al agregar Ubicacion opcional.
+
+**Aceptación:** Describe el efecto de Up/Down y pérdida posible en un diagrama, sin ejecutar cambios.
+
+#### 2 · Intermedia — transferencia
 
 En otro catálogo local nuevo, crea una ficha con Descripcion y valor "Mapa". Genera la primera migración, guarda una fila y haz un respaldo comprobado. Agrega Ubicacion opcional e inspecciona el segundo cambio. Antes de aplicar, explica qué debería hacer Up y qué perderías si Down quita una columna con datos.
+
+**Aceptación:** Registra respaldo comprobado, inspección de cambios y criterio para detenerse si no puede restaurarse.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Sobre un catálogo nuevo sin datos reales, guarda dos filas, registra respaldo verificado y genera migración que agrega propiedad opcional; compara recuento antes/después.
+
+**Incidencia sin causa revelada:** La migración genera una eliminación inesperada. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Documenta dos filas antes/después, propiedad opcional e inspección del cambio; no apliques si respaldo o revisión no se pueden verificar.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental; ejecución, respaldo y restauración en Windows/LocalDB pendientes. No se modificó una base real.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Migraciones Code First EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/migrations/) · [BACKUP](https://learn.microsoft.com/en-us/sql/t-sql/statements/backup-transact-sql) · [RESTORE VERIFYONLY](https://learn.microsoft.com/en-us/sql/t-sql/statements/restore-statements-verifyonly-transact-sql).
 

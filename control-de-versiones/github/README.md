@@ -108,3 +108,7 @@ Al terminar, intenta ubicar sin volver al tutorial el commit que cambió tu arch
 **Dos palabras que conviene separar:** Git guarda versiones de archivos. GitHub aloja esos proyectos y ofrece herramientas para trabajar con otras personas. [El capítulo 01](capitulos/01-repositorio-y-readme.md) es el punto de partida.
 
 **Si quieres trabajar desde tu computadora:** sigue [Git desde cero](../git/README.md). Esta guía de GitHub no requiere terminal.
+
+## Comprueba lo aprendido
+
+Resuelve la [evaluación acumulativa por tramos](EVALUACION-ACUMULATIVA.md). Abre las pistas enlazadas desde cada capítulo solo si te bloqueas. Los nuevos casos están revisados editorialmente; ejecución y validación pedagógica pendientes.

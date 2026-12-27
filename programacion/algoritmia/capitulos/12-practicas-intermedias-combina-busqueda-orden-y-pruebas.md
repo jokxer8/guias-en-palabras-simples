@@ -2,6 +2,14 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](11-practicas-faciles-comprueba-pasos-y-resultados.md) · Siguiente: capítulo 13 en el [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras buscar, ordenar, contar y preservar.
+
+Una copia ordenada no modifica el original; repetir un dato no equivale a identificar una sola ficha.
+
+**Predice antes de comprobar:** Predice duplicados antes y después de ordenar y prueba lista vacía.
+
 ![Datos originales → copia ordenada → busca → comprueba](../assets/12-recorrido.svg)
 
 ## Antes de seguir
@@ -34,3 +42,32 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 [Python: búsqueda por bisección](https://docs.python.org/es/3/library/bisect.html)
 
 [Siguiente: Prácticas difíciles: diseña y defiende una solución completa](13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md)
+
+## Tres retos independientes
+
+Trabaja en papel; no necesitas programar. Usa datos indicados y registra entradas, pasos y salida. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Cuenta 3 en [3,2,3,8]. **Aceptación:** Registra todas las coincidencias y el conteo final sin confundir presencia con cantidad.
+
+### Intermedia · transfiere
+
+Copia [9,4,9,6], ordena sin mover original y cuenta 9,5,6. **Aceptación:** Presenta original y copia por separado, conserva sus elementos y anota el conteo de cada consulta.
+
+### Difícil · decide
+
+Un catálogo cambia tras cada consulta. Diseña política de búsqueda y explica prueba de copia obsoleta. **Aceptación:** Justifica una política ante catálogos cambiantes e incluye un caso que permita detectar una copia que ya no representa los datos.
+
+**Diagnóstico:** Si los métodos no coinciden, verifica contrato: presencia, conteo o posición.
+
+[Pistas graduales](../practicas/12-pistas-3-0.md) · [Rectifica tu solución](../practicas/12-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con buscar, ordenar, contar y preservar.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

@@ -55,3 +55,11 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 **Si no puedes comprobarlo:** vuelve al requisito enlazado. Si hiciste la práctica como lectura, anota «solo lectura» y qué entendiste; no lo cuentes como ejecución. En esta serie, «publicado» indica que el capítulo está disponible, no que alguien haya completado la práctica.
 
 **Rutas aparte:** la instalación física y las reparaciones de hardware dependen del modelo. No son requisitos para seguir la ruta en VM. Se documentarán como prácticas opcionales cuando tengan respaldo y criterios de recuperación.
+
+## Apoyo para cada capítulo
+
+Los ejercicios complementarios de la ruta incluyen [pistas progresivas](PISTAS-3.0.md) y [rectificación](RECTIFICA-TU-SOLUCION-3.0.md). No son nuevos capítulos. Registra la diferencia entre lectura, ejecución y autonomía; los cierres prácticos conservan sus documentos originales.
+
+## Evaluaciones acumulativas
+
+Al cerrar cada módulo, resuelve un caso nuevo que combina los capítulos anteriores. [Evaluaciones por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md). No se agregan capítulos ni se altera el recorrido. Las evaluaciones no certifican dominio profesional ni ejecución real sin evidencia.

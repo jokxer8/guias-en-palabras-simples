@@ -2,6 +2,22 @@
 
 [← Capítulo 02](02-inserta-y-consulta-documentos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Actualiza documentos con operadores](04-actualiza-documentos-con-operadores.md)
 
+## Antes de empezar: recupera y anticipa
+
+Usa mongosh conectado a un motor desechable autorizado. Confirma el nombre de base y una colección nueva antes de escribir; si no puedes confirmar, detente. Nunca emplees credenciales ni datos reales.
+
+Sin consultar el capítulo anterior: Qué es filtro? Cómo se escribe un valor numérico no textual? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** find acepta documento de filtro y proyección; $gte y $lt comparan números; 1 incluye y 0 excluye; _id es excepción a mezcla de inclusión y exclusión.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Imagina que el catálogo del capítulo anterior crece a cientos de libros. Para buscar los que se pueden prestar necesitas elegir cuáles coinciden y, además, mostrar solo los campos que interesan. No tienes que borrar ni cambiar ninguna ficha para obtener una lista breve.
@@ -16,7 +32,12 @@ Combinar criterios y devolver una selección de campos, sin alterar el catálogo
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![El filtro elige documentos y la proyección elige campos; el catálogo permanece intacto.](../assets/03-recorrido.svg)
+
+</details>
 
 ### Primero entiende las piezas
 
@@ -46,7 +67,7 @@ db.ranking_lab.insertMany([
 ])
 ```
 
-Predice: ¿cuál tiene al menos 100 páginas y está disponible? La ficha 303 cumple la cantidad, pero no la disponibilidad.
+Predice: cuál tiene al menos 100 páginas y está disponible? Contrasta ambos criterios por separado.
 
 ### Paso 2: filtra y reduce los campos visibles
 
@@ -57,7 +78,12 @@ db.ranking_lab.find(
 )
 ```
 
+<details>
+<summary>Comprueba después de predecir</summary>
+
 Se espera una ficha con titulo Isla de tinta y paginas 120. La ausencia del identificador y de disponible en esta vista no significa que fueron eliminados.
+
+</details>
 
 ### Paso 3: cambia el criterio sin cambiar los documentos
 
@@ -66,11 +92,32 @@ db.ranking_lab.find({ paginas: { $lt: 100 } }, { titulo: 1 })
 db.ranking_lab.find({})
 ```
 
+<details>
+<summary>Comprueba después de predecir</summary>
+
 La primera búsqueda debe mostrar Rutas de papel con su identificador 301. La segunda debe mostrar las tres fichas completas, sin importar el orden. Si una proyección mezcla 0 y 1 para campos ordinarios recibirás un error; el identificador es la excepción. Si escribes "100" como texto en vez de 100 como número no estás haciendo la misma comparación.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Para construir una lista de catálogo, una búsqueda o un informe que solo necesite algunos campos; no para eliminar información.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Tres fichas 80,100,150 páginas; muestra solo títulos de >=100. | La consulta solo selecciona el límite indicado y presenta los campos solicitados. |
+| Intermedio | Tres fichas 50,100,130 con disponible true,true,false; filtra rango 50–130 sin incluir 130 y proyecta título. | Combina rango con disponibilidad y excluye identificador en la proyección donde corresponda. |
+| Difícil | Combina rango y disponibilidad en cuatro fichas; muestra campos sin _id, consulta completa después y prueba un criterio que no coincide. | Presenta la selección, caso sin coincidencia y consulta íntegra para demostrar que conserva los cuatro documentos. |
+
+[Pistas progresivas](../practicas/03-pistas.md) · [Rectifica tus resultados](../practicas/03-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. find acepta documento de filtro y proyección. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Practica y comprueba
 
@@ -83,3 +130,16 @@ Con ranking_lab sin modificar, selecciona fichas con menos de 150 páginas y al 
 [find](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/) · [Operadores de consulta](https://www.mongodb.com/docs/manual/reference/operator/query/)
 
 [← Capítulo 02](02-inserta-y-consulta-documentos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Actualiza documentos con operadores](04-actualiza-documentos-con-operadores.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **montaje y respaldo previo** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+La ruta de preparación depende de la configuración ya existente; elegir destino incorrecto puede borrar datos. Solo lectura.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 **Antes de empezar:** Haz primero el respaldo del capítulo 07, sección 1. Solo se prepara la tarjeta nueva. Consulta: [04](04-almacenamiento.md) y [07, sección 1](07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar).
 
 ![Identifica la nueva → Prepara el medio → Comprueba exFAT](../assets/05-prepara-microsd-en-windows.svg)
@@ -50,3 +60,23 @@ Verifica letra, tamaño y formato de la nueva sin borrar la original. Si algo no
 **Siguiente paso de práctica:** si la nueva está preparada, [confirma dónde copiar el respaldo](07-migra-tu-instalacion.md#2-elige-la-ruta-para-copiar-a-la-nueva). Si Win32 Disk Imager no abre, revisa primero [el diagnóstico del 06](06-google-drive-y-win32-disk-imager.md).
 
 **Lectura por número:** [← Anterior: 04](04-almacenamiento.md) · [Siguiente: 06 →](06-google-drive-y-win32-disk-imager.md)
+
+**Referencia documental:** consulta los enlaces del fabricante o proyecto indicados arriba, según el equipo y la versión.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Clasifica una ficha con tarjeta original 64 GB y nueva 128 GB sin conectarlas. | Ficha distingue capacidad, función y referencia de copia de ambos medios sin conectar ninguno. |
+| Intermedia · transfiere | Compara dos capturas hipotéticas de discos con igual tamaño y letras distintas; explica qué falta. | Dos capturas hipotéticas comparadas; explica qué dato adicional permitiría distinguir el destino sin escribir. |
+| Difícil · decide | Elabora una lista de controles y condición de cancelación si el respaldo no está comprobado. | Lista de controles previos y condición inequívoca de cancelación; la actividad no realiza formatos. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-05) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-05).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre montaje y respaldo previo sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

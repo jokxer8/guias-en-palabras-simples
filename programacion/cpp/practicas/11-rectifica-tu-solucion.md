@@ -1,3 +1,29 @@
+# 11 · Rectifica tus prácticas independientes
+
+[Capítulo](../capitulos/11-practicas-faciles-explica-y-modifica-un-programa.md) · [Pistas](11-pistas.md)
+
+Compara tu entrega solo después de intentar el problema. No copies: identifica el primer punto de diferencia, corrige y repite cada caso. Las propuestas son referencias de revisión, no ejecuciones certificadas.
+
+## Fácil
+
+2 y 0. No sumes 3+6; la respuesta es número de registros.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Intermedia
+
+Tres títulos contados y error con archivo ausente. Anota estados.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Difícil
+
+Oeste ausente; copia Este,Norte,Sur; original Sur,Norte,Este.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Rectificación del ejercicio anterior (archivo conservado)
+
 # 11 · Rectifica tu solución
 
 [Volver al capítulo](../capitulos/11-practicas-faciles-explica-y-modifica-un-programa.md)

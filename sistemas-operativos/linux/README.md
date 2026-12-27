@@ -84,3 +84,7 @@ Las instrucciones de compatibilidad dependen del equipo y de la edición: un esc
 [Ver la secuencia y las comprobaciones de cada etapa](PLAN-MAESTRO.md)
 
 **Para aprender comandos y automatización paso a paso:** sigue [Bash desde cero](../bash/README.md). Bash es un intérprete; no reemplaza la guía del sistema.
+
+## Evaluaciones acumulativas
+
+Al cerrar cada módulo, resuelve un caso nuevo que combina los capítulos anteriores. [Evaluaciones por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md). No se agregan capítulos ni se altera el recorrido. Las evaluaciones no certifican dominio profesional ni ejecución real sin evidencia.

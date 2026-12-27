@@ -47,9 +47,13 @@ if __name__ == "__main__":
 
 Ejecuta `py calculos.py` desde la terminal de esa carpeta en Windows con iniciador Python, o `python3 calculos.py` en Linux/macOS.
 
+<details><summary>Contrasta después de registrar tu predicción</summary>
+
 ~~~text
 Prueba: 6
 ~~~
+
+</details>
 
 Python ejecutó ese archivo como programa principal. Por eso entró al bloque de prueba una vez que definió la función.
 
@@ -63,9 +67,13 @@ print("Etiquetas:", calculos.etiquetas(4))
 
 Antes de ejecutar, anticipa si aparecerá la línea de prueba del primer archivo. Ejecuta `py prepara_etiquetas.py` o `python3 prepara_etiquetas.py` y compara.
 
+<details><summary>Contrasta después de registrar tu predicción</summary>
+
 ~~~text
 Etiquetas: 12
 ~~~
+
+</details>
 
 Al importar `calculos`, Python prepara la función pero no ejecuta el bloque de prueba porque `__name__` vale `"calculos"`. Luego el programa principal llama la función y muestra 12, sin imprimir `Prueba: 6`. Si ambas líneas aparecen, comprueba que la instrucción de prueba tenga cuatro espacios dentro del bloque `if`, no a su mismo nivel.
 

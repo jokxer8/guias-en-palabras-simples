@@ -2,11 +2,32 @@
 
 Un compañero recibe tu guion y aparece «comando no reconocido». Antes de instalar algo o cambiar el equipo, comparen qué consola y comandos tienen.
 
+## Antes de empezar: recupera y anticipa
+
+Abre PowerShell 7 en una carpeta temporal propia. No uses archivos reales, privilegios adicionales ni cambios de perfil. Si falta un módulo, deja la ejecución pendiente.
+
+Sin consultar el capítulo anterior: Cómo identificaste versión y edición? Diferencia entre cmdlet y salida. Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** Get-Command busca existencia, no ejecuta el comando encontrado; ErrorAction SilentlyContinue omite aviso y no vuelve exitoso el hallazgo; Get-Help consulta ayuda disponible.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Antes de empezar
 
 Escribe en la terminal PowerShell, no en un archivo de texto. `$` identifica una variable; `$PSVersionTable` es la tabla incluida por PowerShell que guarda datos de la sesión. El punto selecciona un dato de la tabla: `PSVersion` es la versión. `Get-Command` consulta qué comandos están disponibles. A continuación va el nombre buscado, sin ejecutarlo; `-ErrorAction` determina cómo tratar errores de esta consulta y `SilentlyContinue` evita mostrar el error de búsqueda en pantalla, sin instalar nada.
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Anota la versión → Busca el comando → Interpreta la ficha](../assets/11-recorrido.svg)
+
+</details>
 
 ## ¿Por qué?
 
@@ -32,6 +53,22 @@ La ficha de `Get-ChildItem` indica que esa sesión lo encuentra; el nombre inven
 
 Al compartir guiones entre equipos o al documentar si un ejemplo funciona en diferentes ediciones.
 
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Busca Get-Date y un nombre ficticio imposible; registra existencia. | La ficha distingue comando reconocido de nombre inventado sin ejecutar los buscados. |
+| Intermedio | Comprueba Get-ChildItem y Get-InformeInventado, versión y fuente; no ejecutes los comandos buscados. | Conserva versión, procedencia y disponibilidad para ambos nombres; no ejecuta los candidatos. |
+| Difícil | Redacta matriz de compatibilidad para Get-Date, Get-Command y ficticio; registra versión, presencia y qué falta comprobar sin instalar nada. | La matriz identifica disponibilidad, entorno y comprobaciones pendientes sin instalar componentes. |
+
+[Pistas progresivas](../practicas/11-pistas.md) · [Rectifica tus resultados](../practicas/11-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. Get-Command busca existencia, no ejecuta el comando encontrado. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
+
 ## Practica y comprueba
 
 Escribe una ficha para alguien que va a usar `Get-Date` y una herramienta hipotética de informes llamada `Get-InformeLocal`; comprueba ambos nombres sin ejecutarlos. Anota el resultado esperado antes de empezar y compáralo con lo que obtengas.
@@ -43,3 +80,16 @@ Escribe una ficha para alguien que va a usar `Get-Date` y una herramienta hipot�
 [Referencia técnica](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command) · [Referencia complementaria](https://learn.microsoft.com/en-us/powershell/scripting/whats-new/differences-from-windows-powershell) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/), capítulos 23, 49–52, 60, 70–72.
 
 [← Anterior](10-previsualiza-cambios-y-cuida-credenciales.md) · [Siguiente →](12-practica-facil-inventaria-archivos.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

@@ -18,3 +18,8 @@
 8. [Gráficas 2D y subgráficas](08-graficas-2d-y-subgraficas.md)
 
 **Siguiente (pendiente):** 09 · Transformaciones, imágenes y gráficos 3D.
+
+
+## Aprendizaje acumulativo 3.0
+
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](../practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.

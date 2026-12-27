@@ -10,6 +10,12 @@ Queremos preparar un listado de bebidas disponibles con precio y existencia. En 
 
 ![Revisa los datos → Filtra disponibles → Ordena y cuenta](../assets/13-recorrido.svg)
 
+## Recupera y prepara
+
+Recuerda filtro y orden de precio con desempate estable. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. WHERE conserva filas que cumplen; ORDER BY precio,id desempata; COUNT(*) cuenta solo las filas filtradas.
+
+**Predice antes de ejecutar:** Un producto sin existencias entra en el listado aunque sea barato? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## ¿Por qué?
 
 Aplicar los filtros en la base permite obtener un catálogo reproducible y comprobar qué registros cumplen la regla.
@@ -31,13 +37,18 @@ SELECT id,nombre,precio FROM productos WHERE existencia>0 ORDER BY precio,id;
 SELECT COUNT(*) FROM productos WHERE existencia>0;
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 El listado esperado es 1/Té/65.00 y 3/Jugo/65.00; contador 2. Café no aparece porque su existencia es cero. Si no coincide, consulta la tabla sin filtro y comprueba tipos y valores.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Al mostrar artículos que se pueden ofrecer y al justificar un orden de presentación.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Añade 4/Agua/40.00/5 y 5/Chocolate/95.00/1. Elabora un catálogo disponible con precio máximo de 65.00 que utilice el mismo criterio de orden; calcula el número de registros. Explica por qué el ID 5 no entra aunque tenga existencia. Conserva el SQL y la salida, sin credenciales.
 
@@ -52,9 +63,37 @@ Además del listado, resuelve estos retos breves. Si todavía no dominas alguno,
 | M3 | 07–09 | Describe cómo limpiar espacios de un nombre, convertir una hora de forma explícita y extraer un campo JSON; explica la diferencia entre vista e índice. |
 | M4 | 10–12 | Planifica cómo reconocer las tablas, restaurar una copia aislada y limitar una cuenta al catálogo. Especifica cómo comprobar el canal TLS y el permiso de lectura. |
 
+### Investiga y modifica
+
+Cambia solo precio máximo y compara los artículos excluidos. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Catálogo de prueba: 1 Pan/20/2, 2 Jugo/40/0, 3 Té/30/4, 4 Agua/20/1.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Lista productos disponibles por precio e ID. |
+| Intermedia | Filtra disponibles con precio máximo 20 y cuenta coincidencias. |
+| Difícil | Presenta dos informes (agotados y disponibles) y contrasta sus conteos con el total global; explica por qué Jugo no aparece disponible. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental de MySQL 8.4; la ejecución en servidor de laboratorio y la prueba de acceso quedan pendientes.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Revisión documental de MySQL 8.4; la ejecución en servidor de laboratorio y la prueba de acceso quedan pendientes.
 
 [Documentación oficial](https://dev.mysql.com/doc/refman/8.4/en/select.html) · [Referencia complementaria](https://dev.mysql.com/doc/refman/8.4/en/fixed-point-types.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/).
 

@@ -1,6 +1,12 @@
 # 05 · Presenta datos en tablas
 
-[Portada](../README.md) · [Capítulos](README.md) · [Anterior](04-organiza-secciones-y-tipografia.md) · [Siguiente tema](../PLAN-MAESTRO.md)
+[Portada](../README.md) · [Capítulos](README.md) · [Anterior](04-organiza-secciones-y-tipografia.md) · [Siguiente](06-escribe-formulas-que-se-puedan-leer.md)
+
+## Recupera y prepara
+
+Recuerda alineación textual y numérica. Cuenta columnas y separadores antes de crear tabla. Responde antes de consultar el ejemplo.
+
+`\renewcommand{\tablename}{Tabla}` redefine el rótulo de la tabla. `~` crea un espacio no separable; `\centering` centra y `\hline` traza una línea. Una tabla con cuatro columnas necesita tres separadores en cada fila.
 
 ## De qué trata este capítulo
 
@@ -44,20 +50,50 @@ Rábano  & 4 & 5 \\
 \end{document}
 ```
 
-**Resultado esperado:** La tabla tiene tres columnas y dos filas de datos. La primera fila muestra Lechuga, 6 y 8; los números quedan alineados a la derecha. El párrafo dice «tabla 1» y el título empieza por «Tabla 1».
+<details><summary>Resultado del ejemplo guiado (abre después de predecir)</summary>
+
+La tabla tiene tres columnas y dos filas de datos. La primera fila muestra Lechuga, 6 y 8; los números quedan alineados a la derecha. El párrafo dice «tabla 1» y el título empieza por «Tabla 1».
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando las columnas son comparables y compactas. Para textos largos, considera una columna de ancho fijo `p{...}`; no reduzcas la letra como primer recurso.
 
-### Practica y comprueba
+### Ensayo guiado: modifica y comprueba
 
 Agrega la fila `Tomate`, 3 y 5. Después añade una columna `Cambio` con la diferencia entre las dos semanas. Mantén números y encabezados alineados.
 
 Calcula en papel el cambio para los cultivos originales y el tomate. Antes de compilar, cuenta cuántas letras de alineación y cuántos separadores por fila necesitas ahora.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Conteo de cajas
+
+Construye tabla Producto/Unidades para lápices 8, gomas 3. Entrega fuente y comprobación de 2 columnas, una separación por fila.
+
+### Intermedia · Comparación de inventario
+
+Tabula cajas: A pasa 4 a 6 y B de 9 a 7; añade Cambio. Entrega cuatro columnas y referencia que se resuelva.
+
+### Difícil · Columna extra y referencia rota
+
+Una tabla tiene tres columnas declaradas y una fila con cuatro celdas. Además el texto cita una clave distinta. Diagnostica por separado y corrige sin perder números.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: l alinea texto y r números. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar comparación de inventario con otro tema y compara dos resultados.
+- 30 días: practica columna extra y referencia rota con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental. Compilación pendiente: `pdflatex` está presente en el entorno de revisión, pero no se encontró la clase `article` ni un formato utilizable.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisión documental. Compilación pendiente: `pdflatex` está presente en el entorno de revisión, pero no se encontró la clase `article` ni un formato utilizable.
 
 [Documentación del Proyecto LaTeX](https://www.latex-project.org/help/documentation/) · [GoalKicker: capítulo 5](https://goalkicker.com/LaTeXBook/)

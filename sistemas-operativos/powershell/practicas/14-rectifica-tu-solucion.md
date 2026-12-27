@@ -46,3 +46,14 @@ Describe 'Inventario de mantenimiento' {
 ```
 
 `[0]` selecciona el primer objeto de la colección (orden por nombre, avisos.txt primero), `-Raw` conserva el contenido completo y su salto final. Ejecuta `Invoke-Pester -Path ./inventario.Tests.ps1` únicamente si Pester 5 está disponible. Esperas cuatro casos aprobados, pero no son resultados ejecutados. Para el acta escribe caso, comando, esperado, observado y estado; cualquier prueba no ejecutada queda pendiente. Mantén la entrada intacta y no extrapoles al almacenamiento de producción.
+
+
+## Rectificación de los tres retos 3.0
+
+WhatIf no escribe; destino existente no cambia; caso válido produce filas de cada archivo (no cuenta su CSV si queda fuera). Comprueba mensajes, número y contenido; Pester pendiente sin instalación.
+
+La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+
+Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+
+[Regresa al enunciado](../capitulos/14-practica-avanzada-comando-de-revision-auditable.md)

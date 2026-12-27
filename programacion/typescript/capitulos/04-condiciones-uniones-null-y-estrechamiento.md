@@ -4,6 +4,15 @@
 
 **Meta:** Tratar casos de tipos alternativos y datos ausentes.
 
+
+### Antes de continuar
+
+**Requisitos:** Editor/Playground oficial con comprobación estricta o `tsc --strict --noEmitOnError` y Node para ejecutar el JavaScript nuevo. Node por sí solo no certifica tipos.
+
+**Recupera sin mirar:** Recupera `boolean`, `number`, texto, cero y el significado de una unión. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Comprueba primero el valor ausente y luego el tipo; no sumes antes de estrechar.
+
 ## Antes de escribir: no todos los datos permiten calcular
 
 En un registro de pedidos una cantidad puede ser un número, el texto "Pendiente" o un valor ausente. No queremos multiplicar un texto ni interpretar la ausencia como cero.
@@ -22,13 +31,17 @@ Así puedes conservar casos distintos sin confundirlos ni desactivar la comproba
 
 Para presentar un resultado que refleje qué información tienes y calcular solo cuando procede.
 
-![Dato, comprobación y decisión](../assets/mapa-04.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Tres unidades valen cinco pesos cada una; compara los casos número, texto y null. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 **1.** En el Playground activa la opción Strict (comprobación estricta) o, como mínimo, strictNullChecks (verifica valores nulos). En local guarda el archivo como `pedido.ts`; `tsc --strict --noEmitOnError pedido.ts` activa comprobaciones estrictas e impide generar un JavaScript nuevo con errores.
 
-**2.** Para 3 unidades a 5 pesos, anticipa 15. Escribe:
+**2.** Para 3 unidades a 5 pesos, anticipa el total. Escribe:
 
 ~~~typescript
 let dato: number | string | null = 3;
@@ -54,17 +67,60 @@ console.log(dato * 5);
 
 El valor específico de una variable puede estrecharse también por su asignación. No uses el mensaje exacto de diagnóstico como única comprobación; puede variar según la versión.
 
+
+![Dato, comprobación y decisión](../assets/mapa-04.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando una entrada admite alternativas conocidas, y cada alternativa requiere una respuesta diferente. Una comprobación de tipo no garantiza que un precio sea válido: después podrás aplicar reglas adicionales.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Una lectura `number` o `null` vale 0 o null; escribe una condición que muestre si existe.
+
+**Aceptación:** Distingue explícitamente cero de null y prueba ambas entradas con los mensajes que correspondan.
+
+#### 2 · Intermedia — transferencia
 
 Registra una distancia en kilómetros como número, "No recorrida" o null. Si es número muestra el doble; si es null muestra "Sin registro"; de lo contrario muestra el texto. Comprueba 6, 0, null y "No recorrida".
+
+**Aceptación:** Prueba los cuatro casos de distancia; muestra qué rama se activa en cada uno sin aplicar aritmética a texto o null.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Un contador acepta número, «cerrado» o null: suma 5 solo a números, deja texto y distingue ausencia. Prueba 0, 8, cerrado, null.
+
+**Incidencia sin causa revelada:** Aparece «Sin registro» para cero. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Entrega cuatro resultados y la condición que selecciona cada uno; demuestra que cero no se confunde con ausencia.
+
+### Evaluación acumulativa
+
+Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
 **Comprobación editorial:** Se cotejó la sintaxis con la documentación oficial de TypeScript. Se ejecutaron comprobaciones equivalentes del comportamiento JavaScript (14 verificaciones de longitudes, sumas y ramas entre ambos capítulos) en un entorno aislado V8. Compilación TypeScript, diagnósticos estáticos y Playground pendientes.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Estrechamiento](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) · [strictNullChecks](https://www.typescriptlang.org/tsconfig/strictNullChecks.html).
 

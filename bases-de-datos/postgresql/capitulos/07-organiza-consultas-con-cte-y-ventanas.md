@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda ORDER BY con desempate y agrupación. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. WITH nombra una expresión de tabla; ROW_NUMBER asigna posición dentro de PARTITION BY; el filtro de posición se aplica en una consulta exterior.
+
+**Predice antes de ejecutar:** Si hay empate de monto qué columna decide el primer puesto? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Numerar ventas sin perder el detalle
 
 Quieres un ranking dentro de cada zona, pero debes conservar cada venta y su importe. En el segundo ejemplo usarás una consulta que construye su siguiente fila a partir de la anterior.
@@ -37,19 +43,52 @@ WITH RECURSIVE niveles(n) AS (
 SELECT n FROM niveles ORDER BY n;
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 **Resultado esperado:** Ventas: 2/norte/50/1, 1/norte/20/2, 3/sur/12/1. Recursión: 1, 2 y 3.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Usa CTE para aclarar pasos; ventana para conservar el detalle; recursión solo si un paso depende del anterior y puedes limitar los casos. En jerarquías reales debes prevenir ciclos.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Muestra únicamente la venta de mayor monto por zona.
 
+### Investiga y modifica
+
+Cambia orden del ranking de DESC a ASC y compara ganadores. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Ventas 1/norte/20,2/norte/50,3/sur/12,4/norte/50,5/sur/30.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Numera todas las ventas por zona y monto descendente. |
+| Intermedia | Selecciona mayor venta por zona con desempate ID. |
+| Difícil | En contraste, obtén la menor venta por zona y explica por qué filtrar antes de ordenar puede cambiar el conjunto. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 
-**Validación:** Revisado con la referencia técnica. Ejecución de este ejemplo en PostgreSQL pendiente.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Revisado con la referencia técnica. Ejecución de este ejemplo en PostgreSQL pendiente.
 
 [Referencia técnica](https://www.postgresql.org/docs/current/queries-with.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/), capítulos 12–14.
 

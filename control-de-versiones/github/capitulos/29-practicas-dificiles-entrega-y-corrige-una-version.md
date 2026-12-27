@@ -2,6 +2,14 @@
 
 [Anterior](28-practicas-intermedias-prepara-una-contribucion-revisable.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras mantenimiento, Actions y borrador.
+
+Código de salida, ejecución y commit son diferentes; resultado verde no certifica otra revisión; borrador no publicado.
+
+**Predice antes de comprobar:** Predice si un cambio de README arregla paso de validación que falla por archivo vacío.
+
 Una propuesta cambia la ruta de la guía del taller. La página sigue existiendo, pero la comprobación busca el nombre anterior. Antes de preparar la entrega tienes que explicar ese fallo y demostrar la corrección.
 
 El capítulo 24 distinguía la regla escrita de una ejecución real. Aquí esa diferencia importa: `guia/` y `guias/` son rutas distintas. La ruta equivocada puede hacer fallar el control aunque la página exista en la carpeta correcta.
@@ -37,3 +45,32 @@ Intenta resolverlo primero. Si te atoras, abre [Pistas](29-practicas-dificiles-e
 En ejecuciones repetidas de una propuesta, compara el identificador de la revisión: un resultado verde anterior no verifica un cambio nuevo.
 
 **Fuentes:** [Registros de GitHub Actions](https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs) · [Gestión de entregas](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) · [Acción checkout](https://github.com/actions/checkout).
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Clasifica log ficticio que falló por archivo vacío. **Aceptación:** Distingue ejecución, paso y causa mediante el registro ficticio, sin atribuir a otros pasos una prueba que no hicieron.
+
+### Intermedia · transfiere
+
+Propón restaurar contenido ficticio y volver a verificar la misma revisión. **Aceptación:** Propón una modificación mínima y detalla cómo vincular la siguiente comprobación al identificador de la revisión corregida.
+
+### Difícil · decide
+
+Redacta informe de entrega con fallo, arreglo, prueba y etiqueta sin simular publicación. **Aceptación:** Entrega una secuencia de reporte, corrección, verificación y versión propuesta, indicando qué estados siguen sin ejecución o publicación.
+
+**Diagnóstico:** Si ejecución verde pertenece a otro commit, no usarla como evidencia.
+
+[Pistas graduales](../practicas/29-pistas-3-0.md) · [Rectifica tu solución](../practicas/29-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con mantenimiento, Actions y borrador.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

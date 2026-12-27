@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **actualización y permisos** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`-s` significa simulación; `mktemp -d` crea carpeta nueva; `touch` crea archivo vacío si no existe; `test -f` comprueba archivo regular.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** No aplicar instalación fuera de VM; nunca autoremove ni retirar herramientas previas.
+
 ## Antes de seguir
 
 En Ubuntu, un **paquete** reúne archivos e información para que el sistema sepa instalarlos y retirarlos. Un **repositorio** es una fuente de paquetes, y la **versión candidata** es la que APT elegiría según la configuración actual. Aquí usarás `command -v` para saber si la terminal encuentra `tree`, `apt-cache policy` para consultar su versión y `apt-get -s` para simular. Si aparece una candidata, predice si eso basta para decir que el programa ya está instalado.
@@ -55,3 +65,23 @@ practica=$(mktemp -d) && touch "$practica/nota.txt" && tree "$practica"
 [← Capítulo 09](09-lee-registros.md) · [Volver al índice](../README.md)
 
 [Siguiente: capítulo 11](11-comprueba-espacio-y-recupera-una-copia.md)
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Distingue salida de `command -v` de versión candidata en una ficha simulada. | Dos columnas separadas de ejecutable localizado y candidata, con explicación de cómo se obtuvo cada dato. |
+| Intermedia · transfiere | Revisa una simulación sin aprobar instalación: lista cambios previstos y detecta dependencias. | Lista de cambios de la simulación y destino; marca dependencias y retiros inesperados sin autorizar cambios. |
+| Difícil · decide | Caso: tree ya estaba presente o simulación propone quitar dos paquetes ajenos. Decide qué no tocar y qué evidencia guardar. | Registro de las dos condiciones de detención, alternativa de inspección y evidencia conservada; no afirma que instaló o retiró nada. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-10) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-10).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre actualización y permisos sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

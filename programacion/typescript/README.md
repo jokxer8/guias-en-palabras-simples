@@ -40,3 +40,8 @@ Un navegador con conexión permite usar el Playground oficial sin instalación. 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
 **Validación técnica parcial:** 01: tres comprobaciones de salida JavaScript en Node.js. 02: cuatro comprobaciones de salida con eliminación de tipos en Node.js, sin comprobar tipos. 03–04: 14 verificaciones equivalentes JavaScript. 05–06: 12 comprobaciones equivalentes de valores y ramas en V8 aislado. 07–08: 16 comprobaciones equivalentes JavaScript en V8 aislado. No sumes de nuevo los casos anotados en ambos capítulos de una pareja. La documentación oficial sustenta los ejemplos; compilación con tsc, diagnósticos estáticos y Playground siguen pendientes. La eliminación de anotaciones no equivale a comprobarlas. [Consulta el registro por tramo](PLAN-MAESTRO.md#registro-de-validación).
+
+
+## Aprendizaje acumulativo 3.0
+
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.

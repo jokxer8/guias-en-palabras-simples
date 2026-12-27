@@ -8,7 +8,20 @@ Vas a escribir un saludo que puedas abrir como programa. `hola.c` es texto que p
 
 **Al terminar:** Distinguir el archivo que editas del ejecutable que crea GCC.
 
+## Prepara el terreno
+
+**Antes de comenzar:** Usa una terminal Bash y un editor de texto; verifica `gcc --version` antes de seguir. Crea una carpeta vacía y abre allí la terminal.
+
+**Recupera sin mirar:** Separa archivo fuente, compilador y ejecutable; explica por qué guardar no actualiza el programa. Escribe tu respuesta antes de avanzar.
+
+**Piezas que debes reconocer:** Las llaves delimitan el cuerpo de main; `void` indica que no recibe argumentos; int indica que devuelve un entero; paréntesis delimitan argumentos; comillas delimitan texto; punto y coma termina una instrucción. En la terminal `-std=c17` selecciona C17; `-Wall`, `-Wextra` y `-pedantic` habilitan avisos; `-o` nombra el ejecutable; `&&` solo ejecuta la segunda orden si la primera funciona.
+
+<details>
+<summary>Recorrido visual: abre después de anticipar el resultado</summary>
+
 ![Escribe hola.c → GCC lo compila → ./hola muestra el texto](../assets/01-recorrido.svg)
+
+</details>
 
 Antes de seguir, distingue dos cosas: `#include <stdio.h>` pone a disposición la declaración de `puts`; `return 0;` indica que el programa terminó bien. Predice qué frase aparecerá si cambias el texto entre comillas y qué pasará si solo guardas el archivo pero no lo compilas de nuevo.
 
@@ -18,7 +31,9 @@ Antes de escribir un programa grande, conviene comprobar con uno pequeño que tu
 ## ¿Para qué?
 Distinguir el archivo que editas del ejecutable que crea GCC.
 
-## ¿Cómo?
+## Ejemplo guiado: predice, ejecuta y analiza
+
+Anota primero qué esperas observar y por qué. Lee las instrucciones como un recorrido, no como un ejercicio de memoria; después contrasta lo observado con tu predicción.
 Crea una carpeta de práctica y guarda este archivo como `hola.c`. `main` es donde empieza el programa. `puts` muestra el texto y baja a la línea siguiente; `stdio.h` permite usar esa función.
 
 Archivo: `hola.c`.
@@ -37,12 +52,17 @@ int main(void)
 gcc -std=c17 -Wall -Wextra -pedantic hola.c -o hola && ./hola
 ```
 
+<details>
+<summary>Comprueba después de probar</summary>
+
 **Comprueba el resultado.** La terminal imprime una línea: `Taller de C listo`. Si la compilación termina sin mensajes, eso es normal.
+
+</details>
 
 ## ¿Cuándo usarlo?
 Cuando estás preparando el entorno por primera vez o quieres confirmar que editaste el archivo correcto.
 
-## Ponlo en práctica
+## Modificación guiada
 Cambia el mensaje a `Hoy aprendo C`. Compila y ejecuta otra vez.
 
 <details>
@@ -53,3 +73,40 @@ Debe salir `Hoy aprendo C`. Si ves el texto inicial, comprueba que guardaste el 
 </details>
 
 [Continúa al capítulo 02 →](02-guarda-numeros-y-muestra-un-total.md)
+
+## Resuelve sin copiar
+
+Registra una predicción para cada caso. Entrega los resultados y la explicación de la decisión; usa solo las herramientas y las piezas ya explicadas. Si no puedes ejecutar, distingue lo que escribiste de lo que queda por comprobar.
+
+### Fácil
+
+**Situación y objetivo:** Saludo de biblioteca.
+
+**Entregable, restricciones y aceptación:** entrega un programa que emita una línea con "Biblioteca abierta"; prueba dos ejecuciones sin cambiar el archivo. Registra predicción y comprobación de cada caso.
+
+### Intermedia
+
+**Situación y objetivo:** Aviso de dos líneas de un taller.
+
+**Entregable, restricciones y aceptación:** entrega código con dos mensajes "Entrada" y "Salida", en ese orden; no uses variables. Registra predicción y comprobación de cada caso.
+
+### Difícil
+
+**Situación y objetivo:** Una persona guarda un aviso nuevo pero ve el anterior.
+
+**Entregable, restricciones y aceptación:** reproduce dos versiones en archivos separados dentro de tu carpeta, entrega una tabla fuente/compilación/ejecutable y demuestra cuál imprime cada frase. Registra predicción y comprobación de cada caso.
+
+[Pistas graduales](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
+
+## Comprueba tu autonomía
+
+**Diagnóstico:** Se imprime un mensaje anterior: registra hora de guardado, comando y estado; compara con una compilación nueva, sin anticipar qué falló. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
+
+- Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
+- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
+- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
+- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+
+**Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
+
+**Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).

@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **copia y evidencia** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Una imagen de dispositivo es una lectura del medio; SHA-256 compara bytes; restauración es otra prueba. No hacer escritura en este ejercicio.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 Imagina dos respaldos: en uno copias carpetas que puedes abrir; en el otro guardas una **imagen**, un archivo que reproduce el medio leído por la herramienta. Para comparar la imagen antes y después de transferirla usas una **huella SHA-256** calculada con `Get-FileHash` en PowerShell. Si coincide, es evidencia de que las dos copias tienen el mismo contenido; comprobar si una tarjeta restaurada arranca es otra prueba.
@@ -43,3 +53,21 @@ Get-FileHash -Algorithm SHA256 -LiteralPath 'C:\Respaldos\vita-maestra.img'
 La imagen local y la del NAS tienen una huella igual. Todavía no has probado recuperar una tarjeta de repuesto. ¿Qué anotarías como verificado y qué dejarías pendiente? Si una de las huellas no coincide, no uses esa copia para restaurar.
 
 [← Capítulo 24](24-retroflow-biblioteca.md) · [Capítulo 26 →](26-verifica-y-manten.md)
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Clasifica una copia completa y otra interrumpida. | Dos copias clasificadas según finalización documentada, sin afirmar recuperación. |
+| Intermedia · transfiere | Compara dos tamaños y huellas ficticias e indica qué no se puede afirmar. | Tabla de tamaños y huellas de ambas fichas, con alcance exacto de cada comparación. |
+| Difícil · decide | Diseña una bitácora de recuperación que preserve la original y marque restauración pendiente. | Bitácora de comprobación de copia y recuperación como fases separadas, estado pendiente y original protegido. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-25) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-25).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre copia y evidencia sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

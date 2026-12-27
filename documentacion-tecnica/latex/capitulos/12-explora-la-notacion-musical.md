@@ -2,6 +2,12 @@
 
 LaTeX sirve para informes, pero algunas publicaciones necesitan símbolos especiales. Una partitura no es una tabla de letras: requiere alturas, duraciones y una distribución horizontal. Hoy conocerás MusiXTeX como extensión opcional de TeX; no hace falta instalarla para continuar la guía.
 
+## Recupera y prepara
+
+Recuerda TeX fuente y salida PDF. Identifica qué hace una extensión frente a una clase. Responde antes de consultar el ejemplo.
+
+Este capítulo es opcional. Solo lectura si faltan herramientas. No uses partituras protegidas ni instales paquetes; la actividad examina símbolos aislados y flujo de verificación.
+
 ## Antes de empezar
 
 La partitura usa un pentagrama (cinco líneas) y una negra (nota de un pulso). MusiXTeX añade instrucciones musicales al motor TeX. Esta muestra usa TeX plano: a diferencia de los documentos LaTeX anteriores, no lleva `\documentclass`. La barra invertida inicia una instrucción; `\input musixtex` carga sus macros; `\startmuflex` y `\endmuflex` delimitan el cálculo de espaciado. `\startpiece` inicia la pieza, `\Notes` abre un grupo de notas, `\qu` escribe una negra de plica hacia arriba y la letra minúscula siguiente representa su altura; `\en` termina ese grupo, `\Endpiece` finaliza la pieza y `\bye` termina el documento. Respeta las mayúsculas. En la terminal, `kpsewhich musixtex.tex` localiza el archivo del paquete sin instalarlo; los espacios separan el comando y el nombre. `musixtex ensayo.tex` pide al programa coordinador ejecutar las pasadas de TeX y el cálculo del espaciado.
@@ -46,13 +52,39 @@ La primera orden debe devolver una ruta. Si no devuelve nada o el coordinador no
 
 Cuando escribas notas musicales en un documento especializado; para una ficha de texto común, sigue usando LaTeX normal.
 
-## Practica y comprueba
+## Ensayo guiado: modifica y comprueba
 
 Diseña una muestra de cuatro negras que desciendan de f a c. Predice la dirección y el número de figuras; identifica qué macro y qué datos cambian. Solo compila si ya tienes el paquete y el coordinador.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Símbolo aislado
+
+En papel, identifica una negra y su duración. Describe la relación entre fuente y pentagrama; no necesitas reproducir música existente.
+
+### Intermedia · Verificación del entorno
+
+Con MusiXTeX ya disponible o lectura, registra el resultado de kpsewhich musixtex.tex sin instalar. Explica qué no prueba una ruta hallada.
+
+### Difícil · Diagnóstico de salida
+
+Un fichero de prueba produjo solo archivos intermedios. Diseña una comprobación de salida final, sin editar instalaciones ni utilizar ninguna pieza existente.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Una negra es un símbolo. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar verificación del entorno con otro tema y compara dos resultados.
+- 30 días: practica diagnóstico de salida con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental. Compilación pendiente: no se ejecutó el ejemplo en una distribución TeX.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisión documental. Compilación pendiente: no se ejecutó el ejemplo en una distribución TeX.
 
 [Referencia técnica](https://ctan.org/pkg/musixtex) · [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/).
 

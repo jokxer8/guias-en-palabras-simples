@@ -4,6 +4,15 @@
 
 **Meta:** Crear clases con datos y comportamiento y relacionar sus objetos mediante composición.
 
+
+### Antes de continuar
+
+**Requisitos:** Editor/Playground oficial con comprobación estricta o `tsc --strict --noEmitOnError` y Node para ejecutar el JavaScript nuevo. Node por sí solo no certifica tipos.
+
+**Recupera sin mirar:** Recuerda objeto, interfaz, función y propiedades. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** El constructor inicializa una instancia; el método accede a sus propiedades.
+
 ## Antes de escribir: objetos que colaboran
 
 Una tienda necesita registrar una tarifa de entrega y calcular el importe total de un pedido. Los datos del pedido y la forma de calcular la entrega son responsabilidades distintas.
@@ -22,9 +31,13 @@ Separar responsabilidades permite reutilizar una tarifa con distintos pedidos si
 
 Entender cómo los objetos conservan datos e incluyen comportamiento organizado.
 
-![Tarifa: Costo: 5: objeto reutilizable; Pedido: 3 × 8: tiene una tarifa; Método total: 24 + 5 = 29: usa ambos objetos.](../assets/mapa-07.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Tres unidades a ocho pesos más tarifa fija de cinco; predice importe. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 **1.** Predice el total de tres unidades de 8 pesos con una tarifa fija de 5. En el Playground con Strict activo, escribe:
 
@@ -59,17 +72,56 @@ Esperas 29. El constructor de Pedido guarda el objeto tarifa; total usa las dos 
 
 **3.** Si pasas texto en lugar del número de unidades, la comprobación estática debe advertir la incompatibilidad. Retíralo. Si olvidas inicializar una propiedad, Strict debe avisar; no silencies el diagnóstico. Las anotaciones no sustituyen comprobar números negativos o datos externos durante la ejecución.
 
+
+![Tarifa: Costo: 5: objeto reutilizable; Pedido: 3 × 8: tiene una tarifa; Método total: 24 + 5 = 29: usa ambos objetos.](../assets/mapa-07.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando cada entidad necesita conservar su estado y realizar operaciones; usa composición cuando una entidad debe colaborar con otra sin ser una variante de ella.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Crea `Tarifa` con precio 4 en constructor y método que devuelve 4 por cada unidad; verifica 3 y 0.
+
+**Aceptación:** Inicializa el precio mediante el constructor; contrasta importe normal y cantidad cero.
+
+#### 2 · Intermedia — transferencia
 
 Un servicio de impresión calcula una factura a partir de una clase TarifaPagina con precio por página y otra clase OrdenImpresion que recibe cantidad y tarifa. Añade un método importe sin parámetros. Prueba 8 páginas a 3 pesos, 0 páginas a 3 y 2 páginas a 7. No copies los campos del pedido: elige los nombres correspondientes al problema.
+
+**Aceptación:** Crea dos clases con responsabilidades separadas; prueba tres órdenes sin duplicar el cálculo del precio.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Una clase `TarifaHora` guarda precio y `Turno` combina duración con tarifa; crea dos turnos con la misma tarifa 8, horas 2 y 0; cambia solo segundo a 3.
+
+**Incidencia sin causa revelada:** Dos turnos dan igual importe aunque tienen horas distintas. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Crea dos instancias que comparten tarifa sin compartir duración; compara ambos importes antes y después del cambio y revisa el acceso a la instancia correcta.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 
 **Comprobación editorial:** Sintaxis cotejada con documentación oficial. Siete comprobaciones equivalentes de resultados JavaScript en V8 aislado, todas correctas; no constituyen compilación TypeScript. Compilación, diagnósticos estáticos y Playground pendientes.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Clases, constructores y métodos](https://www.typescriptlang.org/docs/handbook/2/classes.html).
 

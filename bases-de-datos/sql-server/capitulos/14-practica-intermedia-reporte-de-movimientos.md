@@ -4,6 +4,12 @@
 
 Un taller necesita entender cuántas unidades entraron y salieron de cada pieza. Ver solo el saldo no permite comprobar cómo se obtuvo. Vamos a construir un informe que conserva incluso las piezas sin movimientos y compara el detalle con el total.
 
+## Recupera y prepara
+
+Recuerda LEFT JOIN y SUM con CASE. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. CASE separa entradas positivas y salidas negativas; el signo menos convierte salida en cantidad positiva; COALESCE transforma suma NULL en cero para informe.
+
+**Predice antes de ejecutar:** Una pieza sin movimientos debe desaparecer del informe? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Antes de escribir
 
 En SSMS abre una ventana nueva sobre una base de laboratorio. `#` identifica una tabla temporal local; `int` guarda enteros y `nvarchar(40)` texto Unicode; `N'...'` conserva texto Unicode. `PRIMARY KEY` impide repetir identificadores. Comas separan columnas y valores, paréntesis agrupan argumentos y el punto y coma termina sentencias. `INSERT INTO … VALUES` agrega filas; una cantidad negativa representa salida y una positiva entrada. `AS` asigna alias y el punto separa alias y columna. `LEFT JOIN` conserva todas las piezas de la izquierda aunque no tengan movimientos; `ON` establece la igualdad de identificadores (`=` compara). `CASE WHEN ... THEN ... ELSE ... END` elige un valor según condición. `>` y `<` excluyen cero; `-` cambia el signo cuando precede a la cantidad. `SUM` agrega, `COALESCE` sustituye NULL por cero, `GROUP BY` reúne por pieza y `ORDER BY` ordena el resultado.
@@ -42,13 +48,41 @@ Cable: 8, 3, 5; fusible: 4, 1, 3; soporte: 0, 0, 0. Neto general 8. Si soporte n
 
 Al preparar reportes de movimientos y detectar diferencias antes de emitir indicadores; en datos reales también debes validar claves, movimientos huérfanos y saldo inicial.
 
-## Práctica
+## Ensayo guiado
 
 En otra ventana registra arandela (id 1), tuerca (2), tornillo (3). Movimientos: arandela +10, -4, -2; tuerca +7, -1; tornillo ninguno. Elabora el mismo informe e identifica qué pieza tuvo más salidas. Comprueba que suma de netos del informe coincide con el total de movimientos, y explica qué pasaría si se sustituyera LEFT JOIN por INNER JOIN (solo conserva coincidencias).
 
+### Investiga y modifica
+
+Cambia solo el filtro de signo y compara total de entradas y salidas. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Piezas 1 cable,2 fusible,3 soporte; movimientos 1/+6,1/−4,2/+3,2/−3.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Muestra total neto por pieza conservando las sin movimientos. |
+| Intermedia | Calcula entradas y salidas por separado para cada pieza. |
+| Difícil | Reconcilia netos con suma global y explica por qué neto cero no significa ausencia de actividad en fusible. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
-**Validación:** revisión documental; ejecución en el motor y verificación del entorno pendientes. Los resultados descritos son esperados, no medidos.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** revisión documental; ejecución en el motor y verificación del entorno pendientes. Los resultados descritos son esperados, no medidos.
 
 [GROUP BY](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-group-by-transact-sql) · [CASE](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/case-transact-sql).
 

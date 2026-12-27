@@ -4,6 +4,12 @@
 
 En un taller, Compras necesita el código y precio de una pieza, no las notas internas de contabilidad. No basta con esconder esas notas en una pantalla: el acceso debe limitarse en la base de datos.
 
+## Recupera y prepara
+
+Recuerda base, usuario y esquema. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. VIEW define consulta; rol recibe permisos específicos; cuenta administradora no sirve para demostrar rechazo.
+
+**Predice antes de ejecutar:** Puede una aplicación que oculta columnas proteger datos si la cuenta tiene acceso a la tabla? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Antes de escribir
 
 Un usuario identifica a una persona o aplicación dentro de una base. Un rol agrupa permisos. Una vista almacena una consulta que presenta las columnas y filas elegidas; no es necesariamente una copia de los datos. `CREATE VIEW` define esa consulta; `AS` introduce su definición. `SELECT` elige columnas y `FROM` identifica la tabla. `dbo.` es un esquema, el punto separa el nombre del esquema y el objeto, y las comas separan columnas. Para administrar permisos necesitas autorización y una base de laboratorio. La prueba de acceso debe hacerse con una cuenta de prueba no administradora y sin otros permisos más amplios.
@@ -34,19 +40,52 @@ SELECT codigo, precio FROM dbo.catalogo_compras;
 SELECT codigo, precio, nota_interna FROM dbo.piezas_privacidad;
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 La primera consulta debe mostrar código y precio; la segunda debe ser rechazada. Si ambas funcionan, revisa roles y permisos efectivos con el administrador. No uses una cuenta propietaria o administradora para comprobar la restricción. Los permisos limitan acceso, no sustituyen cifrado, auditoría ni respaldo; ocultar parte de un texto con enmascaramiento tampoco es un control de acceso por sí solo. Registra resultados sin copiar datos sensibles.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando una función necesita solo una parte de los datos y debes demostrar que se mantuvo el mínimo acceso.
 
-## Práctica
+## Ensayo guiado
 
 Un rol de almacén necesita código y existencias, no precios de compra. Diseña qué columnas tendría su vista y las dos pruebas de acceso. No modifiques roles ni esquemas de producción.
 
+### Investiga y modifica
+
+Diseña vista con dos columnas distintas y revisa los permisos efectivos. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Tabla ficticia insumos con codigo,existencias,coste_interno; rol almacén sin otro permiso.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Diseña vista con código y existencias. |
+| Intermedia | Define prueba positiva y prueba negativa contra tabla de origen. |
+| Difícil | Expón qué revisar si ambas consultas funcionan, sin conceder permiso adicional ni cambiar producción. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md)
 
-**Validación:** revisión documental. No se ejecutaron las consultas ni se comprobó el entorno del motor; los resultados son esperados.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** revisión documental. No se ejecutaron las consultas ni se comprobó el entorno del motor; los resultados son esperados.
 
 [Roles de base de datos](https://learn.microsoft.com/en-us/sql/relational-databases/security/authentication-access/database-level-roles) · [Permisos de objeto](https://learn.microsoft.com/en-us/sql/t-sql/statements/grant-object-permissions-transact-sql) · [Enmascaramiento](https://learn.microsoft.com/en-us/sql/relational-databases/security/dynamic-data-masking) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/) (67–69,74,76,91–92,94,96,100–104,106,108,110 como panorama según edición).
 

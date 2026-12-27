@@ -2,6 +2,14 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-ordena-una-lista-pequena-paso-a-paso.md) · [Siguiente →](09-cuenta-operaciones.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras búsqueda lineal y orden.
+
+`piso` baja al entero inferior; `≤` permite mirar intervalo unitario; `centro+1` excluye lo examinado; `-1` indica ausencia al contar desde cero.
+
+**Predice antes de comprobar:** Predice límites al buscar un valor menor que el centro, luego repite para ausente.
+
 Si una lista ya está ordenada, no necesitas leer todos sus números para encontrar uno.
 
 ## Antes de seguir
@@ -56,3 +64,32 @@ Busca 18 y 17 en [4, 9, 12, 18, 25]. Repite con una lista vacía y con [4] busca
 Con repetidos, el índice encontrado puede no ser el primero. No uses este ejemplo para buscar la primera aparición sin adaptarlo.
 
 **Fuente de consulta:** [NIST: búsqueda binaria](https://xlinux.nist.gov/dads/HTML/binarySearch.html).
+
+## Tres retos independientes
+
+Trabaja en papel; no necesitas programar. Usa datos indicados y registra entradas, pasos y salida. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Busca 9 en [2,5,9,12,20] y anota centros. **Aceptación:** Registra límites, centro y comparación de cada vuelta hasta resolver la consulta.
+
+### Intermedia · transfiere
+
+Busca 8 y 20 en la lista anterior; incluye caso vacío. **Aceptación:** Traza las dos consultas y el caso vacío, indicando índice o señal de ausencia conforme al contrato.
+
+### Difícil · decide
+
+Alguien aplica binaria a [12,2,9,5]; detecta requisito incumplido y ofrece método que no altere original. **Aceptación:** Explica el requisito de orden y propone una forma de buscar que preserve la lista original; aclara a qué lista pertenece cualquier posición devuelta.
+
+**Diagnóstico:** Si la búsqueda no termina, comprueba que el intervalo disminuye en cada paso.
+
+[Pistas graduales](../practicas/08-pistas-3-0.md) · [Rectifica tu solución](../practicas/08-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con búsqueda lineal y orden.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

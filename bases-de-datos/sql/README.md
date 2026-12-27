@@ -45,3 +45,7 @@ Tres libros tienen código, título y disponibilidad. Muestra título y disponib
 El recorrido de 15 capítulos está publicado. Completa las tres prácticas integradoras, conserva tus evidencias y vuelve a los capítulos que necesites reforzar. Las prácticas de cierre se verificaron en SQLite; otros motores requieren su propia prueba.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://www.sqlite.org/lang_select.html)
+
+## Evaluación acumulativa por módulos
+
+[Abre los tres retos de evaluación (01–04, 05–09 y 10–15)](EVALUACIONES-POR-MODULOS.md) · [Rectifica después de tu intento](practicas/rectifica-evaluaciones-modulos.md). Son controles de aprendizaje separados de los capítulos y no cambian su numeración.

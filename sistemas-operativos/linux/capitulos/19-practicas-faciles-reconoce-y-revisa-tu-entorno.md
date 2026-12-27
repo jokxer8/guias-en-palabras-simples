@@ -2,6 +2,16 @@
 
 [Anterior](18-documenta-y-comprueba-la-recuperacion.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **distribución, permisos y registros** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Consulta es observación; el resultado sin permisos no implica ausencia.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Evaluación acumulativa 01–18; registra las pistas usadas.
+
 ## Antes de seguir
 
 Piensa en una ficha con tres espacios para cada consulta: **pregunta**, **resultado** y **límite**. Por ejemplo, si no puedes leer el diario, sabes que la consulta no produjo evidencia; no sabes aún si hubo fallos. Usa esa distinción para elegir herramientas conocidas sin mirar las soluciones.
@@ -53,3 +63,23 @@ Intenta primero las tres actividades. Luego consulta [Pistas](19-practicas-facil
 Una instantánea es un registro del estado de la VM; este recorrido no necesita cambios persistentes.
 
 [Referencia técnica oficial](https://www.freedesktop.org/software/systemd/man/latest/os-release.html).
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Elige tres consultas de identificación sin modificar. | Tres consultas seleccionadas con motivo y registro de dato observado o ausencia de acceso. |
+| Intermedia · transfiere | Compara archivo, proceso y espacio de la VM, con una fila por observación. | Comparación de archivo, proceso y espacio en tres filas; cada una identifica herramienta y límite. |
+| Difícil · decide | Entrega ficha del estado de red y registros, con al menos una conclusión que aún no puedas hacer. | Ficha de red y registros que incluye una conclusión explícitamente no sustentada y la prueba que faltaría. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-19) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-19).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre distribución, permisos y registros sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

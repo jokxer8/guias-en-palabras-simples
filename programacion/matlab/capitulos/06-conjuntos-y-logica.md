@@ -4,6 +4,15 @@
 
 **Meta:** Identificar coincidencias, elementos ausentes y condiciones combinadas.
 
+
+### Antes de continuar
+
+**Requisitos:** MATLAB ya disponible, una carpeta de práctica y el editor o ventana de comandos. Si no tienes acceso, realiza la predicción en papel y deja la ejecución pendiente; no contrates acceso.
+
+**Recupera sin mirar:** Recuerda comparación lógica y vectores; diferencia elementos de identificadores repetidos. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** `intersect` trabaja con valores únicos; `ismember` indica posición por posición.
+
 ## Antes de escribir: dos listas que deben coincidir
 
 Una biblioteca registra identificadores de cajas solicitadas y cajas entregadas. Quiere saber cuáles llegaron y cuáles siguen pendientes.
@@ -21,9 +30,13 @@ Comparar listas posición por posición no sirve si las entregas llegaron en otr
 
 Reconocer qué falta, qué coincide y seleccionar valores por más de una regla.
 
-![Solicitadas 4, 7, 4, 9; entregadas 7 y 4; coincidencias 4 y 7, pendiente 9.](../assets/mapa-06.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Una lista contiene un cuatro repetido. Qué diferencia habrá entre coincidencias únicas y posiciones marcadas? Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 **1.** Predice qué pasa con el 4 repetido. Crea `entregas.m` en el editor y ejecuta Run.
 
@@ -55,17 +68,56 @@ Esperas 7 y 9. La negación selecciona las no entregadas. Cambia `&` por `|` en 
 
 **3.** Si usas `&&` con vectores, MATLAB puede indicar que exige valores lógicos escalares. Si usas una máscara de dimensiones distintas, revisa el tamaño y la correspondencia de posiciones antes de seleccionar.
 
+
+![Solicitadas 4, 7, 4, 9; entregadas 7 y 4; coincidencias 4 y 7, pendiente 9.](../assets/mapa-06.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Usa operaciones de conjuntos para comparar identificadores únicos y máscaras cuando necesitas conservar la posición de cada registro.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Identifica coincidencias entre [1 2 2 4] y [2 5].
+
+**Aceptación:** Entrega coincidencias únicas y máscara posicional; explica cómo se representa la repetición.
+
+#### 2 · Intermedia — transferencia
 
 En un taller hay solicitudes [12 13 12 16] y piezas listas [16 12 20]. Calcula las coincidencias únicas, las solicitudes pendientes y las posiciones de las piezas listas. Selecciona solicitudes listas con identificador mayor o igual a 15; después calcula qué piezas listas no se solicitaron.
+
+**Aceptación:** Coteja coincidencias, elementos pendientes, máscara y filtro de umbral; identifica elementos listos no solicitados.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Con solicitudes [3 7 7 9] y listas [7 9 4], extrae pendientes y solicitudes listas mayores que 7; añade 3 a listas.
+
+**Incidencia sin causa revelada:** Devuelve 7 una vez cuando se necesitaban todas sus posiciones. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Compara pendientes y filtro de solicitudes antes y después de añadir una confirmación; explica por qué el conjunto no sustituye la máscara posicional.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
 
 **Comprobación editorial:** Sintaxis cotejada con documentación oficial de MATLAB R2026b; ejecución en MATLAB pendiente. Las salidas son predicciones calculadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [intersect](https://www.mathworks.com/help/matlab/ref/intersect.html) · [ismember](https://www.mathworks.com/help/matlab/ref/ismember.html) · [setdiff](https://www.mathworks.com/help/matlab/ref/setdiff.html) · [union](https://www.mathworks.com/help/matlab/ref/union.html) · [operadores lógicos](https://www.mathworks.com/help/matlab/logical-operations.html).
 

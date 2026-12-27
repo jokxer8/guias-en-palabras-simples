@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-leer-un-error-en-actions.md) · [Siguiente →](11-reportar-un-enlace-roto.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras búsqueda y fuente oficial.
+
+Discussion conversación comunitaria; respuesta marcada indica elección del hilo, no garantía técnica; cita versión y fuente.
+
+**Predice antes de comprobar:** Predice si respuesta más votada siempre está marcada; separa ambos datos.
+
 **Antes de empezar:** Vuelve a los ejemplos de rama y flujo manual si no reconoces esos términos. Solo vas a leer. Consulta: [08](08-github-actions.md), [09](09-leer-un-error-en-actions.md).
 
 Ya encontraste una respuesta en un foro. ¿Resuelve tu pregunta o una parecida? **Meta:** leer una respuesta marcada y contrastar una afirmación concreta con la ayuda oficial. **Tiempo estimado:** 8 minutos. Solo vas a leer: no hace falta responder, votar ni ejecutar el código del hilo.
@@ -39,3 +47,32 @@ Una respuesta marcada destaca lo que ayudó en un hilo. Para verificarla separa 
 Si desaparece el indicador o el hilo cambia, da prioridad a la documentación oficial y no atribuyas a GitHub lo que solo dice un comentario.
 
 [GitHub: cómo se destacan las respuestas](https://docs.github.com/en/discussions/managing-discussions-for-your-community/moderating-discussions#marking-a-comment-as-an-answer)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Clasifica pregunta, comentario y solución en maqueta. **Aceptación:** Identifica la pregunta, el comentario y la indicación de aceptación en la maqueta sin confundir aceptación con verificación.
+
+### Intermedia · transfiere
+
+Compara dos respuestas sobre versión diferente; anota fuente oficial relevante. **Aceptación:** Anota las versiones implicadas y una referencia oficial pertinente, y justifica cuál afirmación necesita comprobarse.
+
+### Difícil · decide
+
+Una respuesta marcada pide publicar token. Decide cómo actuar. **Aceptación:** Explica el riesgo de compartir una credencial y propone una consulta segura que no dependa de publicarla.
+
+**Diagnóstico:** Si respuesta contradice documentación, verifica contexto/versión antes de aplicar.
+
+[Pistas graduales](../practicas/10-pistas-3-0.md) · [Rectifica tu solución](../practicas/10-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con búsqueda y fuente oficial.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

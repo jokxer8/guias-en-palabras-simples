@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda cómo distinguir una fila de un grupo. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. UNION elimina repetidos; UNION ALL conserva repeticiones; INTERSECT coincide y EXCEPT devuelve la diferencia en el sentido escrito.
+
+**Predice antes de ejecutar:** A1 está repetido en mañana: cuántas veces aparece al unir sin ALL? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Dos listados, cuatro preguntas
 
 Dos turnos leyeron códigos. A veces quieres saber cuántos escaneos hubo y otras solo qué códigos aparecieron. Elige la pregunta antes del operador: unir sin repeticiones (`UNION`), unir conservando todas (`UNION ALL`), buscar coincidencias (`INTERSECT`) o buscar lo que está solo en la primera lista (`EXCEPT`).
@@ -36,19 +42,52 @@ SELECT codigo FROM manana INTERSECT SELECT codigo FROM tarde ORDER BY codigo;
 SELECT codigo FROM manana EXCEPT SELECT codigo FROM tarde ORDER BY codigo;
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 **Resultado esperado:** En orden: A1 B2 C3 D4; A1 A1 B2 B2 C3 D4; B2; A1 C3. Comprueba la disponibilidad de operadores para tu motor y versión.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando necesitas unir listados o compararlos. Para añadir columnas relacionadas usa JOIN.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Encuentra lo exclusivo del turno de la tarde.
 
+### Investiga y modifica
+
+Cambia UNION a UNION ALL y conserva ambas salidas para comprobar la diferencia. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Añade D4 a mañana y C3 a tarde.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Obtén los códigos presentes en ambas listas sin repetición. |
+| Intermedia | Obtén cada código exclusivo de mañana y enumera también todas las apariciones combinadas. |
+| Difícil | Construye una comparación de exclusividades en ambos sentidos y demuestra por qué no es igual invertir EXCEPT que invertir INTERSECT. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
 
-**Validación:** SQLite: cinco comprobaciones (cuatro operadores y práctica).
+**Revisión 3.0:** 57 comprobaciones nuevas para los capítulos 02–15, con Python 3 y SQLite 3.55.0 en Linux, conexiones :memory: y datos reproducidos; no cubre todas las acciones manuales ni otros motores. La prueba usó enlace API para los parámetros del capítulo 12, no la consola. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** SQLite: cinco comprobaciones (cuatro operadores y práctica).
 
 [Referencia técnica](https://www.sqlite.org/lang_select.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 15 y 24.
 

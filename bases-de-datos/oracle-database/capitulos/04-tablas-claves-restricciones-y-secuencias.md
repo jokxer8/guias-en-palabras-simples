@@ -2,6 +2,22 @@
 
 [← Capítulo 03](03-fechas-texto-y-null.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-combinaciones-paginacion-y-cte.md)
 
+## Antes de empezar: recupera y anticipa
+
+Necesitas cliente SQL y una sesión autorizada de Oracle Database de prueba. Usa un esquema desechable y verifica conexión antes de escribir. Para DML desactiva autocommit; no experimentes en producción.
+
+Sin consultar el capítulo anterior: Qué diferencia hay entre consulta y dato persistente? Qué identifica una fila? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** CREATE TABLE define estructura; PRIMARY KEY exige identidad única no nula; CHECK limita valores, NOT NULL exige dato; sequence.NEXTVAL obtiene siguiente valor no necesariamente consecutivo; COMMIT confirma.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Ya puedes consultar valores. Ahora una sala de lectura debe guardar varias reservas, identificar cada una de forma única y garantizar que el número de asistentes sea positivo. Oracle ofrece tablas para organizar filas, restricciones para rechazar datos incorrectos y secuencias para producir números.
@@ -16,7 +32,12 @@ Crear una tabla desechable con reglas de integridad, insertar un registro con id
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Una secuencia genera un identificador, la tabla verifica sus reglas y la consulta comprueba la fila.](../assets/04-recorrido.svg)
+
+</details>
 
 ### Antes de crear nada
 
@@ -60,7 +81,12 @@ SELECT id, actividad, asistentes
 FROM reservas_lab;
 ```
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 Ejecuta cada sentencia por separado. En una colección de objetos nuevos y sin otros usos de la secuencia, se espera una fila con identificador 1, actividad Lectura y asistentes 3. Si CREATE informa que el nombre ya existe, detente: no lo borres.
+
+</details>
 
 ### Paso 3: prueba una regla
 
@@ -83,6 +109,22 @@ Lectura con tres asistentes sigue confirmada; nadie borró una fila válida. La 
 
 Al definir formularios, catálogos o registros con reglas que deben cumplirse incluso fuera del programa que usa la base.
 
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | En esquema desechable crea nueva tabla con ID y cantidad no negativa; inserta una fila válida. | Tabla desechable contiene una fila válida con identidades y restricción verificables. |
+| Intermedio | Usa secuencia para dos reservas ficticias, confirma y verifica IDs distintos. | Dos reservas confirmadas tienen IDs distintos; no exige continuidad de secuencia. |
+| Difícil | Intenta ID duplicado, NULL en campo obligatorio y cantidad negativa, en tabla nueva; registra regla y confirma que las válidas siguen. | Identifica motivo de cada rechazo y confirma que las filas válidas siguen intactas. |
+
+[Pistas progresivas](../practicas/04-pistas.md) · [Rectifica tus resultados](../practicas/04-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. CREATE TABLE define estructura. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
+
 ### Practica y comprueba
 
 En reservas_lab tal como quedó, inserta una nueva reserva de "Debate" para el 9 de enero de 2027 con cuatro asistentes usando la secuencia. Comprueba la nueva fila y confirma. Después intenta insertar una fila con identificador 1, actividad válida y un asistente. Predice cuál regla la rechaza. Revierte esa operación no confirmada y demuestra que quedaron dos filas válidas, sin exigir que el segundo identificador sea exactamente 2.
@@ -94,3 +136,16 @@ En reservas_lab tal como quedó, inserta una nueva reserva de "Debate" para el 9
 [CREATE TABLE](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/CREATE-TABLE.html) · [Restricciones](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/constraint.html) · [CREATE SEQUENCE](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/CREATE-SEQUENCE.html)
 
 [← Capítulo 03](03-fechas-texto-y-null.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-combinaciones-paginacion-y-cte.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

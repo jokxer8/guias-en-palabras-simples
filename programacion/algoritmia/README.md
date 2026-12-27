@@ -51,3 +51,7 @@ Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir
 13. [Prácticas difíciles: diseña y defiende una solución completa](capitulos/13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md)
 
 Los ejemplos son propios. Para ampliar: [Algorithms Notes for Professionals (GoalKicker)](https://goalkicker.com/AlgorithmsBook/) y [Diccionario de algoritmos del NIST](https://xlinux.nist.gov/dads/HTML/algorithm.html).
+
+## Comprueba lo aprendido
+
+Resuelve la [evaluación acumulativa por tramos](EVALUACION-ACUMULATIVA.md). Abre las pistas enlazadas desde cada capítulo solo si te bloqueas. Los nuevos casos están revisados editorialmente; ejecución y validación pedagógica pendientes.

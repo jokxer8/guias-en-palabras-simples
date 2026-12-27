@@ -2,6 +2,14 @@
 
 [← Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras Actions, conflicto y revisión.
+
+Comprobación verde confirma solo su prueba; revisión evalúa diff; protección de rama impone reglas; no desactivarlas.
+
+**Predice antes de comprobar:** Predice qué no puede certificar un enlace correcto.
+
 **Antes de empezar:** [08: GitHub Actions](08-github-actions.md), [09: leer un fallo](09-leer-un-error-en-actions.md) y [17: resolver un conflicto](17-resuelve-un-conflicto.md).
 
 **Meta:** Distinguir conflicto, revisión de archivos y resultado automático. **Tiempo estimado:** 10 minutos.
@@ -41,10 +49,44 @@ Son tres preguntas distintas: qué rama recibirá el cambio, si el cambio en el 
 
 **Ponlo a prueba:** Si el enlace abre bien pero el cambio también borró un párrafo ajeno, indica qué evidencia habría pasado, cuál habría fallado y qué decisión tomarías antes de fusionar.
 
+<details>
+<summary>Compara con el resultado guiado</summary>
+
 **Comprueba:** puedes explicar por qué «sin conflicto», «diff esperado» y «check aprobado» no significan lo mismo. No hace falta fusionar el PR de práctica.
+
+</details>
 
 [GitHub Docs: comprobaciones de estado](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/about-status-checks)
 
 [← Capítulo 17](17-resuelve-un-conflicto.md) · [Volver al índice](../README.md)
 
 [Siguiente: capítulo 19](19-prepara-instrucciones-para-colaborar.md)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Clasifica prueba verde de enlace y prueba móvil ausente. **Aceptación:** Clasifica qué comprobación tiene evidencia y cuál no; delimita el alcance del resultado positivo.
+
+### Intermedia · transfiere
+
+Revisa PR con check correcto pero ruta de ejemplo incorrecta. **Aceptación:** Explica cómo reproducir el fallo de ruta aunque otra comprobación sea positiva, y formula una observación accionable.
+
+### Difícil · decide
+
+Merge está bloqueado por regla de revisión. Decide sin desactivar seguridad. **Aceptación:** Identifica el bloqueo de revisión y la forma de conservar las reglas mientras se solicita o espera evidencia válida.
+
+**Diagnóstico:** Si check no aparece, diferencia no ejecutado, omitido y fallo.
+
+[Pistas graduales](../practicas/18-pistas-3-0.md) · [Rectifica tu solución](../practicas/18-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con Actions, conflicto y revisión.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

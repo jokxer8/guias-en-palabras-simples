@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda WHERE y el orden de las filas. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. COUNT(*) cuenta filas; COUNT(columna) omite NULL; HAVING decide qué grupos sobreviven después de agrupar.
+
+**Predice antes de ejecutar:** El registro pendiente de 99 minutos cuenta para el resumen de realizadas? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Una fila por sala, no por revisión
 
 En el capítulo anterior filtraste filas individuales. Aquí vas a reunir las revisiones hechas de cada sala y distinguir cuántas fichas existen de cuántas tienen minutos anotados.
@@ -36,19 +42,52 @@ HAVING COUNT(*) >= 2
 ORDER BY sala;
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 **Resultado esperado:** Este: 2 registros, 2 mediciones, total 30, promedio 15. Norte: 2 registros, 1 medición, total 10, promedio 10. El promedio ignora el NULL y no lo convierte en cero. No selecciones columnas que no estén agrupadas ni agregadas.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 En informes por categoría, sede o turno. No agrupes si necesitas una fila por registro.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Conserva solo las salas con dos mediciones numéricas y no cambies el filtro de estado.
 
+### Investiga y modifica
+
+Cambia solo HAVING para pedir dos mediciones numéricas y observa la sala que desaparece. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Añade ('Sur',15,'hecha') y ('Sur',NULL,'hecha') a revisiones del ejemplo.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Cuenta filas realizadas por sala, incluyendo las sin duración. |
+| Intermedia | Calcula total y conteo de minutos medidos, conservando solo salas con dos mediciones. |
+| Difícil | Explica por qué una sala con tres registros no tiene necesariamente tres minutos medidos; contrasta COUNT(*) con COUNT(minutos). |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
-**Validación:** SQLite: dos comprobaciones (ejemplo y práctica).
+**Revisión 3.0:** 57 comprobaciones nuevas para los capítulos 02–15, con Python 3 y SQLite 3.55.0 en Linux, conexiones :memory: y datos reproducidos; no cubre todas las acciones manuales ni otros motores. La prueba usó enlace API para los parámetros del capítulo 12, no la consola. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** SQLite: dos comprobaciones (ejemplo y práctica).
 
 [Referencia técnica](https://www.sqlite.org/lang_select.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 7, 13, 39–43.
 

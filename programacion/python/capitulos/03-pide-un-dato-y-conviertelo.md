@@ -42,7 +42,9 @@ print("Total:", total, "pesos")
 
 Las llamadas también pueden anidarse: `int(input("Cantidad: "))` ejecuta primero la pregunta interior y entrega el texto a `int`. Ambas formas son válidas; separar variables ayuda a observar cada paso.
 
-Guarda el archivo. En la carpeta de práctica, ejecuta `py compra.py` o `python compra.py` en Windows, según el comando que comprobaste en el capítulo 01. En Linux o macOS, `python3 compra.py`. Al responder 5 se ve:
+Guarda el archivo. En la carpeta de práctica, ejecuta `py compra.py` o `python compra.py` en Windows, según el comando que comprobaste en el capítulo 01. En Linux o macOS, `python3 compra.py`. <details><summary>Contrasta después de registrar tu predicción</summary>
+
+Al responder 5 se ve:
 
 ~~~text
 Cuantos cuadernos llevas? 5
@@ -50,6 +52,8 @@ Total: 20 pesos
 ~~~
 
 Vuelve a ejecutar y responde 0: debe salir `Total: 0 pesos`. Si escribes `cinco` o `2.5`, `int()` no puede interpretar ese texto como entero y aparece `ValueError` en la última línea del error. Eso no se arregla cambiando la multiplicación. Prueba otra vez con un entero. Todavía no estamos validando letras o decimales dentro del programa.
+
+</details>
 
 ### ¿Cuándo usarlo?
 

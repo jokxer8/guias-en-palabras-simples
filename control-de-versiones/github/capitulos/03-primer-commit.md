@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](02-primer-issue.md) · [Siguiente →](04-ramas-y-pull-requests.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras historial y mensaje.
+
+Commit identifica una versión; editor web muestra cambios y vista previa; mensaje explica qué cambió; ruta localiza archivo.
+
+**Predice antes de comprobar:** Predice qué verá historial tras agregar archivo y modifica una línea.
+
 **Antes de empezar:** Usa el repositorio que ya creaste; conserva abierto el issue del 02. Consulta: [01](01-repositorio-y-readme.md).
 
 **Meta:** crear `ejemplo.md` y encontrar el cambio guardado en el historial. **Tiempo estimado:** 5 minutos. Usa tu repositorio privado `mi-primer-proyecto`.
@@ -62,3 +70,32 @@ El archivo `.md` contiene texto con marcas. En la lista de ejemplo, el guion ini
 Deja abierto el issue **Agregar un ejemplo al README** de la guía anterior: ya creaste el archivo de ejemplo, pero todavía no lo explicaste en el README. Ese será el trabajo de la próxima guía.
 
 [GitHub: crear archivos](https://docs.github.com/es/repositories/working-with-files/managing-files/creating-new-files) · [GitHub: historial del archivo y del repositorio](https://docs.github.com/en/pull-requests/how-tos/commit-changes/comparing-commits#differences-between-commit-views)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Escribe nota ficticia con una línea y mensaje preciso. **Aceptación:** Muestra el contenido del archivo y el identificador o representación de su registro con mensaje descriptivo.
+
+### Intermedia · transfiere
+
+Registra dos cambios conceptualmente diferentes en dos versiones. **Aceptación:** Distingue dos entradas de historial por sus cambios y explica por qué cada mensaje refleja su objetivo.
+
+### Difícil · decide
+
+Alguien afirma que editar equivale a guardar; demuestra por qué no con vista previa e historial. **Aceptación:** Contrasta el texto editado con una revisión confirmada; identifica qué evidencia permite afirmar que fue registrada.
+
+**Diagnóstico:** Si archivo no aparece, verifica rama y commit.
+
+[Pistas graduales](../practicas/03-pistas-3-0.md) · [Rectifica tu solución](../practicas/03-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con historial y mensaje.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

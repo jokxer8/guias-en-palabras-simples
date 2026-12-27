@@ -2,6 +2,14 @@
 
 [Anterior](21-agrupa-trabajo-para-una-entrega-con-hitos.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras plantilla, propuesta y revisión.
+
+`.github/pull_request_template.md` es ruta convencional; Markdown agrupa preguntas con encabezados; rellenar no implica ejecutar prueba.
+
+**Predice antes de comprobar:** Predice qué se queda sin evidenciar en plantilla «probado».
+
 Una propuesta dice «arreglado», pero no indica qué cambió ni cómo comprobarlo. Eso obliga a pedir la misma información cada vez.
 
 En el 16 diste una guía a quien informa un fallo. Esta vez el formulario ayudará a quien propone un cambio. El archivo `pull_request_template.md` define texto inicial: los encabezados `##` separan motivo, prueba e incidencia.
@@ -49,3 +57,41 @@ Si el formulario sigue vacío, revisa primero el nombre del archivo y si ya est�
 **Referencia:** [documentación oficial](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository).
 
 **Verificación editorial:** flujo revisado con la documentación oficial; no ejecutado en una cuenta.
+
+### Mapa de la idea · Proponer un cambio
+
+Lee el recorrido sin asumir un resultado: Problema → Alcance y pruebas → Propuesta de cambio → Revisión.
+
+~~~mermaid
+flowchart LR
+ A["Problema"] --> B["Alcance y pruebas"] --> C["Propuesta de cambio"] --> D["Revisión"]
+~~~
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Redacta tres campos de propuesta. **Aceptación:** Define tres campos con información que permita evaluar el propósito, el cambio y la prueba.
+
+### Intermedia · transfiere
+
+Añade pregunta por revisión/issue y rellena con caso ficticio. **Aceptación:** Rellena los campos con un caso ficticio y referencias identificables, diferenciando resultado observado de plan.
+
+### Difícil · decide
+
+Autor marca pruebas como hechas sin ejecutar; corrige plantilla. **Aceptación:** Formula un estado de pruebas que permita registrar explícitamente la no ejecución y su causa sin fingir resultados.
+
+**Diagnóstico:** Si formulario no carga, comprueba ruta y rama predeterminada.
+
+[Pistas graduales](../practicas/22-pistas-3-0.md) · [Rectifica tu solución](../practicas/22-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con plantilla, propuesta y revisión.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

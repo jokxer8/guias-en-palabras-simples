@@ -47,3 +47,7 @@ Una cafetería de práctica tiene precios de 78,50 y 62,25. Al elegir el tipo de
 El recorrido de 15 capítulos está publicado. Completa las tres prácticas integradoras, conserva tus evidencias y vuelve a los capítulos que necesites reforzar. La ejecución en MySQL de laboratorio sigue pendiente de verificación.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html)
+
+## Evaluación acumulativa por módulos
+
+[Abre los tres retos de evaluación (01–04, 05–09 y 10–15)](EVALUACIONES-POR-MODULOS.md) · [Rectifica después de tu intento](practicas/rectifica-evaluaciones-modulos.md). Son controles de aprendizaje separados de los capítulos y no cambian su numeración.

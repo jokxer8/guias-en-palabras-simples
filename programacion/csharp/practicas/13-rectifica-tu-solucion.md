@@ -61,3 +61,14 @@ record Tarea(int Id, string Titulo, bool Lista);
 ```
 
 Usa .NET 8 o posterior en una carpeta de prueba vacía. CreateNew no sobrescribe un candidato previo. El ejemplo no implementa escrituras simultáneas ni sustituye el archivo real.
+
+
+## Rectificación de los tres retos 3.0
+
+ID 2 cambia, 3 se conserva; inexistente 9 no escribe. El caso de 23 solo cambia ese ID. Ningún caso inválido ni candidato previo produce reemplazo. Valida antes de escribir y comprueba candidato leyendo; la solución original es referencia, no certificación de producción.
+
+La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+
+Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+
+[Regresa al enunciado](../capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md)

@@ -2,6 +2,16 @@
 
 [← Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Anterior: tu primer comando](01-que-es-bash.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **formato y argumento** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Un espacio sin comillas separa palabras; comillas simples preservan caracteres literalmente; `[ ]` en la salida del ejemplo son texto, no una condición.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Solo datos ficticios en Bash de práctica; no utilices permisos elevados ni archivos ajenos.
+
 **Meta:** predecir cuántos trozos de texto recibe un comando según uses o no comillas.
 
 ## Antes de empezar
@@ -41,3 +51,23 @@ flowchart LR
 **Fuente:** [Comillas en el manual oficial de GNU Bash](https://www.gnu.org/software/bash/manual/html_node/Quoting.html).
 
 [Siguiente: capítulo 03](03-guarda-un-valor-en-una-variable.md)
+
+## Comprueba tu autonomía
+
+Usa únicamente textos y archivos ficticios, en una carpeta desechable si hay escritura. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Predice número de elementos de «Sala Norte» con y sin comillas. | Registra número de argumentos y líneas en dos invocaciones, antes y después de observar. |
+| Intermedia · transfiere | Cambia el título a «Plan anual» y compara las dos salidas. | Dos ejecuciones con el título nuevo y diferencia comprobada al variar comillas. |
+| Difícil · decide | Escribe una orden que produzca dos líneas: «Aula Sur» y «listo», sin juntar las dos etiquetas. | Orden con dos etiquetas distintas que compara líneas y límites de cada argumento; sin unión accidental. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-02) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-02).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre formato y argumento sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

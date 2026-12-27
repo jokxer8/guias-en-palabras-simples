@@ -4,6 +4,15 @@
 
 **Meta:** Clasificar números y recorrer datos.
 
+
+### Antes de continuar
+
+**Requisitos:** MATLAB ya disponible, una carpeta de práctica y el editor o ventana de comandos. Si no tienes acceso, realiza la predicción en papel y deja la ejecución pendiente; no contrates acceso.
+
+**Recupera sin mirar:** Recuerda índices y comparación de números. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** El contador cambia dentro de `if`; `end` cierra los bloques.
+
 ## Antes de escribir: una regla que se repite
 
 Una tienda revisa tres estantes con 8, 2 y 4 artículos. Quiere saber cuántos estantes necesitan reposición cuando tienen menos de cinco artículos.
@@ -22,11 +31,15 @@ La misma regla aplicada a cada estante evita repetir código y mantiene el crite
 
 Para contar casos que necesitan atención y distinguir decisiones de recorridos.
 
-![Cantidad, condición y contador de faltantes](../assets/mapa-04.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Si solo interesan datos menores que cinco, cómo decidirías si 2, 4 y 5 cuentan? Guarda tu hipótesis antes de abrir el ejemplo.
 
-**1.** Haz la cuenta a mano. Los valores 2 y 4 están por debajo de 5; esperas dos estantes.
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
+
+**1.** Haz la cuenta a mano. Identifica cuáles valores están por debajo de 5 y cuenta cuántos estantes.
 
 **2.** Crea `reposicion.m` en el editor, en tu carpeta de práctica. Inicializa el contador y recorre tres posiciones.
 
@@ -58,17 +71,60 @@ end
 
 Esperas 0. Si omites un `end`, el editor debe señalar un bloque incompleto. Si cambias el rango a `1:4` en el primer programa, el índice 4 no existe: revisa juntos datos y rango.
 
+
+![Cantidad, condición y contador de faltantes](../assets/mapa-04.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando cada dato puede necesitar una decisión. Si conoces de antemano cuántas posiciones recorres, un `for` es adecuado. Si solo conoces la condición de parada, considera `while`.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Cuenta los valores >= 4 de [2 4 6] con bucle.
+
+**Aceptación:** Inicializa y recorre el contador; prueba los tres valores, incluido el umbral exacto.
+
+#### 2 · Intermedia — transferencia
 
 Registra cuatro temperaturas ficticias `[19 22 25 20]`. Cuenta cuántas son iguales o mayores que 22. Cambia el 20 por 22 y comprueba el caso límite.
+
+**Aceptación:** Registra conteo inicial y tras el cambio al límite; justifica qué comparación incluye ese valor.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Un almacén registra [0 3 5 3]; cuenta valores mayores que 3 y los iguales a 3 por separado; prueba [0 0 0 0].
+
+**Incidencia sin causa revelada:** Se cuenta también el 3 cuando el umbral es exclusivo. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Mantén separados conteos estrictos e iguales y comprueba ambos con todos ceros, controlando los límites de cada condición.
+
+### Evaluación acumulativa
+
+Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
 **Comprobación editorial:** Se cotejó la sintaxis con documentación oficial de MATLAB R2026b. Ejecución pendiente: las salidas son resultados esperados, no pruebas ejecutadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [if](https://www.mathworks.com/help/matlab/ref/if.html) · [for](https://www.mathworks.com/help/matlab/ref/for.html) · [while](https://www.mathworks.com/help/matlab/ref/while.html).
 

@@ -4,6 +4,15 @@
 
 **Meta:** Separar un cálculo reutilizable y consultar sus instrucciones.
 
+
+### Antes de continuar
+
+**Requisitos:** MATLAB ya disponible, una carpeta de práctica y el editor o ventana de comandos. Si no tienes acceso, realiza la predicción en papel y deja la ejecución pendiente; no contrates acceso.
+
+**Recupera sin mirar:** Recuerda una regla que se repite y distinguir dato de resultado. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Nombre de archivo y función principal deben coincidir; la ayuda describe entradas/salida.
+
 ## Antes de escribir: la misma cuenta para varios pedidos
 
 Una cooperativa vende bolsas de semillas. Cada bolsa cuesta una cantidad y cada pedido lleva varias bolsas. En lugar de repetir la multiplicación en cada pedido, vamos a dar un nombre a esa operación.
@@ -21,11 +30,15 @@ Evitas que dos pedidos apliquen fórmulas diferentes por copiar una multiplicaci
 
 Puedes cambiar los datos sin modificar la manera de calcularlos.
 
-![Dos entradas: tres bolsas y ocho pesos; función costoPedido multiplica; salida veinticuatro pesos.](../assets/mapa-05.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Tres bolsas valen ocho pesos cada una; predice qué devolverá la función. Guarda tu hipótesis antes de abrir el ejemplo.
 
-**1.** Predice el resultado de tres bolsas a ocho: 24. Abre el editor y guarda el siguiente archivo como `costoPedido.m`.
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
+
+**1.** Predice el resultado de tres bolsas a ocho. Abre el editor y guarda el siguiente archivo como `costoPedido.m`.
 
 ~~~matlab
 function total = costoPedido(cantidad, precio)
@@ -50,17 +63,56 @@ Esperas 24, 40 y el texto descriptivo de ayuda. La segunda llamada no necesita c
 
 **3.** Si escribes mal el nombre de la función o el archivo está en otra carpeta, MATLAB puede indicar que no encuentra la función. Comprueba el nombre exacto y la carpeta actual. Si llamas con un solo dato y la función intenta usar el segundo, faltará una entrada. La fórmula presupone cantidades y precios no negativos; comprobar esas reglas requiere una decisión explícita.
 
+
+![Dos entradas: tres bolsas y ocho pesos; función costoPedido multiplica; salida veinticuatro pesos.](../assets/mapa-05.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando varios cálculos siguen una regla común, separa la regla de los datos que cambian.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Crea `doble.m` con una función que devuelve dos veces una entrada; prueba 3 y 0.
+
+**Aceptación:** Entrega archivo y función con nombre coherente; prueba entrada positiva y cero sin editar la fórmula.
+
+#### 2 · Intermedia — transferencia
 
 Diseña una función llamada `areaRectangulo` que reciba base y altura y devuelva el área. Escribe dos líneas de ayuda; comprueba 7 por 4, 2 por 9 y 0 por 5. Antes de ejecutar, predice cada resultado.
+
+**Aceptación:** Prueba tres parejas base/altura y aporta ayuda que describa entradas y salida.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Diseña una función para convertir unidades por cajas y piezas; documenta ayuda y verifica 2 por 7, 0 por 9 y 1 por 3.
+
+**Incidencia sin causa revelada:** MATLAB dice función no reconocida. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Define los dos parámetros, comprueba tres casos y registra que ayuda y archivo corresponden a la misma función; diagnostica un nombre o carpeta incorrectos.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
 
 **Comprobación editorial:** Sintaxis cotejada con documentación oficial de MATLAB R2026b; ejecución en MATLAB pendiente. Las salidas son predicciones calculadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [function](https://www.mathworks.com/help/matlab/ref/function.html) · [help](https://www.mathworks.com/help/matlab/ref/help.html).
 

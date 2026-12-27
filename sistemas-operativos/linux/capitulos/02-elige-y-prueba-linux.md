@@ -2,6 +2,16 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](01-que-es-linux.md) · [Siguiente →](03-descarga-y-verifica-la-iso.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **distribución y escritorio** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+RAM es memoria de trabajo, no espacio del disco; una VM usa parte de los recursos del equipo anfitrión.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Nada de grabar USB sin identificar su contenido y haber completado el capítulo 03.
+
 **Antes de empezar:** Completa primero la ficha de tu equipo. Para probar con USB, pasa al 03 y vuelve con la ISO verificada. Consulta: [01](01-que-es-linux.md).
 
 **Meta:** elegir una primera distribución con criterio y preparar una prueba que no cambie tu sistema habitual. **Tiempo:** 10 minutos de lectura; la prueba es opcional.
@@ -43,3 +53,25 @@ No elijas una edición sin mantenimiento solo porque pide menos recursos. Verifi
 **Comprueba:** sabes cuál fue tu resultado para cada dispositivo y puedes justificar si sigues, cambias de opción o conservas tu sistema.
 
 [Ubuntu: prueba desde USB](https://ubuntu.com/desktop/docs/en/latest/tutorial/try-ubuntu-desktop/) · [Xubuntu: requisitos](https://xubuntu.org/download/)
+
+**Referencia documental:** los enlaces de consulta anteriores remiten a documentación de los proyectos o manuales técnicos; revisa la edición de tu VM.
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | En una ficha ficticia de 4 GB RAM y 40 GB libres, lista dos necesidades y una limitación. | Ficha que separa memoria RAM, almacenamiento y dos tareas concretas de usuario. |
+| Intermedia · transfiere | Compara dos ediciones con requisitos oficiales y predice si sirven para las mismas tareas. | Dos ediciones comparadas con requisitos oficiales enlazados; incluye fecha, arquitectura, RAM y aplicación imprescindible. |
+| Difícil · decide | Un equipo necesita un programa exclusivo de otro sistema: decide entre VM, USB de prueba o no migrar, justificando el riesgo. | Decisión entre VM, USB opcional o mantener sistema vigente, con justificación de compatibilidad y condición para posponer. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-02) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-02).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre distribución y escritorio sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

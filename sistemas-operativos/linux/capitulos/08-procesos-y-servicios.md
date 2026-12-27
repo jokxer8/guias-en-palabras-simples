@@ -2,6 +2,16 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-permisos-de-un-archivo.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **usuario y permisos** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`-p` selecciona PID; `-o` elige columnas; `--no-pager` no abre visor; `is-active` resume estado de unidad.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** No reiniciar servicios ni publicar datos de registros.
+
 ## Antes de seguir
 
 Abre dos ventanas de un mismo programa: hay un programa instalado, pero puede haber dos **procesos** en ejecución, cada uno con su propio número o **PID**. Un **servicio** es una tarea administrada; puede usar uno o varios procesos. `ps` te ayuda a identificar un proceso concreto y `systemctl` muestra el estado de la unidad del servicio. Piensa qué respondería cada herramienta si ves dos terminales abiertas.
@@ -50,3 +60,23 @@ systemctl is-active systemd-journald.service
 [systemd: manual de systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) · [Manual de ps](https://manpages.debian.org/trixie/procps/ps.1.en.html)
 
 [Siguiente: capítulo 09 →](09-lee-registros.md)
+
+**Referencia documental:** los enlaces de consulta anteriores remiten a documentación de los proyectos o manuales técnicos; revisa la edición de tu VM.
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Con dos sesiones de ejemplo, distingue PID y PPID antes de ejecutar `ps`. | Dos registros PID/PPID de ejemplo, con una frase sobre qué identifica cada columna. |
+| Intermedia · transfiere | Consulta una unidad permitida y compara la lectura extensa con `is-active`, sin cambios. | Ficha de la misma unidad con estado detallado y resumido, o evidencia de que la consulta no está disponible. |
+| Difícil · decide | Una unidad aparece activa pero no sabes si entrega datos: formula dos preguntas separadas y anota qué aún no se sabe. | Dos preguntas distintas sobre estado y funcionalidad, con consulta de solo lectura para cada una y estado final intacto. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-08) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-08).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre usuario y permisos sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

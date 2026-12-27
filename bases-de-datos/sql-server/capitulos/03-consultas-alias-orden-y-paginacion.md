@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](02-tipos-conversiones-y-texto-unicode.md)
 
+## Recupera y prepara
+
+Recuerda tipos y alias. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. VALUES forma filas de ejemplo; AS nombra columnas; OFFSET omite, FETCH NEXT limita, ORDER BY debe desempatar.
+
+**Predice antes de ejecutar:** Dos piezas cuestan lo mismo, cuál aparece primero? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Una página de piezas que respeta el presupuesto
 
 La primera pantalla solo tiene dos lugares. Vas a decidir qué piezas entran, en qué orden se muestran y qué parte de la lista corresponde a cada página.
@@ -41,12 +47,40 @@ OFFSET 0 ROWS FETCH NEXT 2 ROWS ONLY;
 
 En listados que muestran porciones de una consulta. Un orden único resuelve empates en datos fijos; si los registros cambian entre páginas, pueden aparecer saltos o repeticiones incluso con desempate.
 
-### Practica y comprueba
+## Ensayo guiado
 
 Pasa a la página 2 sin tocar el filtro ni el orden. Explica por qué solo aparece una fila, aunque solicitaste hasta dos.
 
+### Investiga y modifica
+
+Cambia solo desplazamiento de 0 a 2 y compara. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Datos del ejemplo más 105/Tapa/12.00.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Lista todas las piezas con precio de hasta 25 ordenadas por precio e ID. |
+| Intermedia | Devuelve dos páginas de dos filas del mismo filtro. |
+| Difícil | Compara primera y segunda página, explica por qué precio sin ID no asegura desempate y verifica que no se pierde ninguna de las cuatro filas. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 
-**Validación:** revisión documental; ejecución pendiente en SQL Server.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** revisión documental; ejecución pendiente en SQL Server.
 
 [ORDER BY, OFFSET y FETCH en T-SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-order-by-clause-transact-sql) · [Orden lógico de SELECT](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql) · [04 · Guarda una fecha y clasifica un plazo →](04-variables-fechas-y-decisiones.md)

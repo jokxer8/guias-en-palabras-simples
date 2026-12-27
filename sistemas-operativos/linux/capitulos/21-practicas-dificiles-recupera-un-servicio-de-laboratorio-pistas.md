@@ -27,3 +27,28 @@ Haz una tabla: hipótesis, prueba de lectura, predicción y observación. Descar
 Consulta `systemctl --user status eps-aula21-eval.service`, `journalctl --user -u eps-aula21-eval.service -n 15 --no-pager` y `systemctl --user cat eps-aula21-eval.service`. Si hay respuesta, guárdala aparte y compárala con la referencia. Solo después de identificar una causa, respalda y cambia la configuración mínima, vuelve a cargarla y repite las pruebas en los dos arranques. No modifiques otros servicios.
 
 </details>
+## A2 · Separa evidencias
+
+<details><summary>Pista 1</summary>
+
+Un estado del gestor de servicios no describe el contenido entregado.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué herramienta puede observar la respuesta sin cambiarla?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Crea una fila para estado, respuesta y comparación de archivos.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Anota unidad, escucha local, respuesta y comparación por separado; una comparación demuestra una propiedad diferente a cada observación anterior.
+
+</details>

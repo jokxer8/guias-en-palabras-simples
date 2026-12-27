@@ -10,6 +10,12 @@ Una cafetería cierra sus ventas por día local, pero guarda el momento de cada 
 
 ![Hora UTC → Convierte primero → Agrupa fecha local](../assets/14-recorrido.svg)
 
+## Recupera y prepara
+
+Recuerda conteo, suma y fecha convertida. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. CONVERT_TZ traduce una hora antes de DATE y GROUP BY reúne los días resultantes.
+
+**Predice antes de ejecutar:** Dos pedidos separados por un minuto UTC pueden pertenecer a distintos días locales? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## ¿Por qué?
 
 El total por día puede quedar asignado al día incorrecto si usamos la fecha UTC como fecha local.
@@ -38,13 +44,41 @@ ID 1 es 30 de noviembre, 23:59; ID 2 es 1 de diciembre, 00:00; ID 3 es 1 de dici
 
 Al cerrar operaciones que se guardan en UTC y se presentan en una zona de negocio definida.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Añade 4/2026-12-02 03:59:00/10.00 y 5/2026-12-02 04:00:00/15.00. Construye un informe con conteo y total por día local; compara con la suma global. Después usa destino UTC+02:00 para una segunda zona fija y explica las diferencias. No cambies la sesión ni el contenido almacenado.
 
+### Investiga y modifica
+
+Compara UTC−04 y UTC+02 sin cambiar los instantes almacenados. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Pedidos nuevos 1/2026-12-03 03:59:00/12,2/2026-12-03 04:00:00/18,3/2026-12-03 18:00:00/10.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Muestra las horas y fechas locales en UTC−04. |
+| Intermedia | Cuenta y suma por día local, compara suma global. |
+| Difícil | Repite para UTC+02 y explica el cambio de grupos y el total conservado; verifica que fuente no cambió. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental con el manual oficial de MySQL 8.4. Ejecución y restauración de laboratorio pendientes; los resultados indicados son esperados.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Revisión documental con el manual oficial de MySQL 8.4. Ejecución y restauración de laboratorio pendientes; los resultados indicados son esperados.
 
 [Documentación oficial](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html) · [Referencia complementaria](https://dev.mysql.com/doc/refman/8.4/en/datetime.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/).
 

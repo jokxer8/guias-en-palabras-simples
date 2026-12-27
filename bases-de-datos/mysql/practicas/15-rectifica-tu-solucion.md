@@ -17,3 +17,14 @@ SELECT COUNT(*),SUM(cantidad) FROM movimientos;
 En origen y destino: productos 1/Agua, 2/Té, 3/Jugo; movimientos 1/1/5, 2/1/2, 3/2/3, 4/3/4, 5/3/6. Resumen 1/2/7, 2/1/3, 3/2/10, total 5/20. Tras repetir los comandos del capítulo con los nombres y archivo nuevos, ejecuta en el destino `INSERT INTO movimientos VALUES (99,999,1);`: debe producir un error de clave externa, y los cinco movimientos deben permanecer. Si acepta la fila, el control de integridad falló. Contrasta SHOW CREATE TABLE de ambos orígenes (los nombres automáticos de restricciones pueden variar); revisa motor y relación, no solo el tamaño del archivo. El volcado de una base no recupera automáticamente usuarios, permisos, configuraciones ni archivos externos.
 
 Explica el resultado con tus palabras y guarda la evidencia. Los resultados son esperados; no se certificó ejecución en servidor.
+
+
+## Rectificación de los tres retos independientes
+
+Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir el SQL. Una consulta distinta es válida si respeta las restricciones, devuelve lo mismo y conserva los datos cuando corresponde. Los resultados nuevos son esperados por análisis, no nuevas ejecuciones.
+
+- **Fácil:** Producto1 2 filas/5 unidades, producto2 1/7; total 3/12. Exporta con mysqldump --single-transaction --no-tablespaces, archivo nuevo.
+- **Intermedia:** Importa con mysql y comprueba SHOW CREATE TABLE y SELECT ordenado; iguales.
+- **Difícil:** INSERT de producto inexistente se rechaza; registro de versión, resultado, cuentas y archivos fuera de alcance.
+
+Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.

@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **núcleo y contenido** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Cada plataforma puede necesitar motor distinto; una extensión no transforma el contenido.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 NES y Super Nintendo pertenecen a la misma marca, pero son máquinas distintas. En RetroArch, el **núcleo** es el motor que interpreta el archivo para una de ellas. La **extensión**, como `.nes`, es el final del nombre y sirve como pista; renombrarla no convierte el contenido. Antes de probar, relaciona la plataforma de tu muestra autorizada con el motor previsto.
@@ -38,3 +48,23 @@ NES y Super Nintendo pertenecen a la misma marca, pero son máquinas distintas. 
 Una muestra autorizada de NES pasó imagen, sonido y controles. La de Super Nintendo todavía no se abrió. Escribe dos filas de registro: una con las tres comprobaciones y otra con «pendiente». Explica por qué los resultados de la primera no se pueden copiar a la segunda.
 
 [← Capítulo 14](14-retroarch-primera-prueba.md) · [Capítulo 16 →](16-game-boy-gbc-gba.md)
+
+**Referencia documental:** consulta los enlaces del fabricante o proyecto indicados arriba, según el equipo y la versión.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Relaciona dos plataformas de ejemplo con fichas de núcleo sin descargar nada. | Dos plataformas relacionadas con fichas de núcleo usando documentación citada, sin obtener archivos. |
+| Intermedia · transfiere | Compara resultado con audio entrecortado y menú funcional, distinguiendo pruebas. | Distingue evidencia de arranque y audio en dos observaciones, sin generalizar funcionamiento. |
+| Difícil · decide | Diseña registro por plataforma y criterio de decisión si falla una sola. | Registro por plataforma y versión, criterio para estudiar fallo aislado y ningún cambio de archivos. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-15) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-15).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre núcleo y contenido sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

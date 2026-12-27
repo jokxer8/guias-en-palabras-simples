@@ -2,6 +2,16 @@
 
 [← Capítulo 02](02-compara-tus-cambios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: capítulo 04](04-crea-una-rama-local.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras diferencia entre trabajo y registro.
+
+`.gitignore` es texto; `/` inicial limita a raíz y final indica carpeta; `git status --ignored` permite observar exclusiones; no desregistra archivos ya seguidos.
+
+`mkdir` crea una carpeta; `&&` sigue solo si la orden anterior tuvo éxito; `>` escribe sustituyendo el contenido, por eso se usa solo con archivos nuevos. `check-ignore -v` muestra la regla que coincide. Puedes crear carpeta y archivos desde el explorador y editor, y ejecutar solo las consultas Git.
+
+**Predice antes de comprobar:** Predice qué pasa con un informe en la carpeta ignorada y otro en raíz.
+
 Los informes temporales se mezclan con tu lista de tareas. No necesitas borrarlos para que Git deje de sugerirlos.
 
 **Meta:** Evita que salidas reproducibles entren al historial.  
@@ -27,11 +37,10 @@ flowchart LR
 
 Crea una carpeta nueva, una salida inventada y la regla; ejecuta estas líneas por orden, deteniéndote si falla la creación.
 
+Crea `salida-practica` desde el explorador, guarda `informe.txt` con «Informe inventado». En la raíz crea `.gitignore` con `/salida-practica/`. No sobrescribas archivos existentes.
+
 ```bash
-mkdir salida-practica &&
-printf '%s\n' 'Informe inventado' > salida-practica/informe.txt &&
-printf '%s\n' '/salida-practica/' > .gitignore &&
-git check-ignore -v -- salida-practica/informe.txt &&
+git check-ignore -v -- salida-practica/informe.txt
 git status --short
 ```
 
@@ -44,3 +53,32 @@ Comprueba que Git muestra la regla y que el estado señala `.gitignore` como nue
 `.gitignore` no retira del historial un archivo ya registrado ni protege secretos. Este ejercicio solo trabaja con archivos nuevos.
 
 **Fuente de consulta:** [Manual oficial de Git](https://git-scm.com/docs/gitignore).
+
+## Tres retos independientes
+
+Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Ignora /temporal/ y crea temporal/a.txt y nota.txt. **Aceptación:** Muestra la regla aplicada al archivo de temporal y evidencia de que ambos archivos siguen en disco; distingue sus estados en Git.
+
+### Intermedia · transfiere
+
+Crea regla /salida/ y archivo informe.txt tanto dentro como fuera. **Aceptación:** Comprueba las dos rutas con el mismo nombre e indica el alcance de la regla de raíz.
+
+### Difícil · decide
+
+Un informe ya registrado se modifica tras crear .gitignore: explica por qué sigue apareciendo y qué no debes hacer sin autorización. **Aceptación:** Contrasta el estado antes y después de añadir la regla y explica si el archivo ya formaba parte del historial; no elimines ni alteres historial.
+
+**Diagnóstico:** Si el archivo sigue apareciendo como modificado, comprueba si ya estaba registrado.
+
+[Pistas graduales](../practicas/03-pistas-3-0.md) · [Rectifica tu solución](../practicas/03-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con diferencia entre trabajo y registro.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

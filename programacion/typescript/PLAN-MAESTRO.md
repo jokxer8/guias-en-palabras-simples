@@ -44,3 +44,8 @@ Revisión documental del 27 de diciembre de 2026 sobre los ocho capítulos publi
 Antes de afirmar validación estática, registra la versión instalada de `tsc`, el archivo exacto probado, los casos válidos y los diagnósticos de los casos inválidos, con su estado de salida. Una ejecución de JavaScript solo demuestra el comportamiento bajo los datos comprobados. Node.js puede eliminar tipos durante su ejecución sin comprobarlos: [documentación oficial de Node.js 24](https://nodejs.org/docs/latest-v24.x/api/typescript.html). Para impedir emitir un archivo nuevo si hay errores, usa [`--noEmitOnError`](https://www.typescriptlang.org/tsconfig/noEmitOnError.html); no ejecutes un archivo antiguo tras un fallo.
 
 **Validación pedagógica:** pendiente. Los ocho capítulos contienen ejemplos, actividades y pistas/rectificación separadas. Todavía no se han establecido tres actividades independientes por capítulo con ayuda graduada, recuperación espaciada y evaluación acumulativa. La publicación y las pruebas registradas no demuestran una competencia profesional.
+
+
+## Aprendizaje acumulativo 3.0
+
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.

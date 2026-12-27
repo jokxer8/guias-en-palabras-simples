@@ -2,6 +2,16 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-instala-linux-en-una-maquina-virtual.md) · [Siguiente →](06-archivos-y-actualizaciones.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **anfitrión y adaptación de red** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`lspci` enumera dispositivos PCI y `lsusb` los USB; que se enumeren no acredita su funcionamiento.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** No instales controladores ni pruebes dispositivos físicos sin entorno autorizado.
+
 ## Antes de seguir
 
 Piensa en dos preguntas: «Linux ve esta pieza» y «puedo usar esta pieza». El **controlador** ayuda al sistema a comunicarse con ella; el **firmware** es código que puede necesitar la propia pieza. Primero mirarás lo que ve Ubuntu. Si ves Ethernet en la ventana de la VM, eso todavía no responde si el Wi-Fi físico funciona.
@@ -39,3 +49,23 @@ Piensa en dos preguntas: «Linux ve esta pieza» y «puedo usar esta pieza». El
 **Comprueba:** Anota el entorno, el dispositivo, si se detecta y si funciona. Ejemplo: «VM: Ethernet virtual detectada; Wi-Fi físico no probado». Si encontraste un ID, apunta solo ese dato y evita incluir direcciones de red o números de serie.
 
 [Ubuntu: comprobar el hardware inalámbrico](https://help.ubuntu.com/stable/ubuntu-help/net-wireless-troubleshooting-hardware-check.html.en) · [Manual de lspci](https://manpages.debian.org/trixie/pciutils/lspci.8.en.html) · [Manual de lsusb](https://manpages.debian.org/bookworm/usbutils/lsusb.8.en.html)
+
+**Referencia documental:** los enlaces de consulta anteriores remiten a documentación de los proyectos o manuales técnicos; revisa la edición de tu VM.
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | En una VM con Ethernet virtual y anfitrión Wi-Fi, anota dos observaciones sin inferir conexión física. | Dos observaciones independientes: origen del adaptador y red usada por cada equipo. |
+| Intermedia · transfiere | Compara dos fichas: un adaptador enumerado sin prueba y otro funcional; marca evidencias diferentes. | Tabla que distingue detección de funcionamiento y escribe una evidencia necesaria en cada ficha. |
+| Difícil · decide | Elabora una nota de diagnóstico para un periférico sin detectar, con siguiente consulta no invasiva. | Nota con dispositivo, entorno físico/virtual, síntoma, consulta de lectura y límite de lo observado, sin instalación. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-05) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-05).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre anfitrión y adaptación de red sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

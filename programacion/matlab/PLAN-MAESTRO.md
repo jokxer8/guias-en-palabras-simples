@@ -28,3 +28,8 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 | 18 | Prácticas avanzadas | Entregar un informe numérico reproducible. | Pendiente | Síntesis 14–15 |
 
 Las prácticas finales serán distintas entre sí y tendrán pistas y soluciones en archivos separados. Las pendientes indican el orden de aprendizaje, no una fecha.
+
+
+## Aprendizaje acumulativo 3.0
+
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.

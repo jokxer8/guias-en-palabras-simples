@@ -4,6 +4,12 @@
 
 Imagina una bitácora de huerta: cada observación comienza con «Ficha» y un número. Si mañana cambias su aspecto, no quieres editar veinte líneas. Vas a pedirle a LaTeX que conserve el formato y lleve la cuenta.
 
+## Recupera y prepara
+
+Recuerda numeración automática de secciones. Identifica qué dato de una ficha cambia y qué se repite. Responde antes de consultar el ejemplo.
+
+Una definición de comando se escribe una sola vez; cada llamada puede aportar contenido diferente. El orden de incremento y lectura determina numeración.
+
 ## Las piezas antes de escribir
 
 - `\documentclass[11pt]{article}` elige la clase `article` y solicita 11 puntos como tamaño base. Los corchetes encierran una opción; las llaves contienen el nombre de la clase.
@@ -36,19 +42,49 @@ Predice qué pasaría si la orden que suma uno apareciera al final de la ficha e
 \end{document}
 ```
 
-**Resultado esperado:** El PDF debe mostrar «Ficha 1: Sembramos tres tomates.» y «Ficha 2: Regamos al atardecer.». Si ves 0 en la primera, revisa si aumentaste el contador antes de leerlo. Cada llamada cuenta una ficha; escribir un párrafo normal no aumenta el contador.
+<details><summary>Resultado del ejemplo guiado (abre después de predecir)</summary>
+
+El PDF debe mostrar «Ficha 1: Sembramos tres tomates.» y «Ficha 2: Regamos al atardecer.». Si ves 0 en la primera, revisa si aumentaste el contador antes de leerlo. Cada llamada cuenta una ficha; escribir un párrafo normal no aumenta el contador.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando el mismo rótulo y formato se repiten en un informe. Para un texto de una sola línea, escribirlo directamente suele bastar.
 
-## Practica y comprueba
+## Ensayo guiado: modifica y comprueba
 
 Inserta entre ambas fichas una observación tuya y decide cómo cambiar todas las etiquetas de «Ficha» a «Registro» con una sola edición. Predice la numeración antes de compilar.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Tres observaciones
+
+Crea tres fichas de biblioteca con texto propio; entrega números y fuente que tenga una definición, tres llamadas.
+
+### Intermedia · Cambio de etiqueta
+
+Crea dos registros y cambia rótulo a Visita sin editar llamadas. Inserta otra visita al inicio; comprueba los tres números.
+
+### Difícil · Numeración desplazada
+
+Una plantilla muestra Registro 0, Registro 1; al añadir un párrafo normal cambia un contador cuando no debería. Diagnostica sin arreglar números a mano.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Contador inicia en cero. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar cambio de etiqueta con otro tema y compara dos resultados.
+- 30 días: practica numeración desplazada con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental. Compilación pendiente: el entorno de revisión no tiene las clases y paquetes necesarios.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisión documental. Compilación pendiente: el entorno de revisión no tiene las clases y paquetes necesarios.
 
 [Referencia técnica](https://www.latex-project.org/help/documentation/source2e.pdf) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 9–10,13.
 

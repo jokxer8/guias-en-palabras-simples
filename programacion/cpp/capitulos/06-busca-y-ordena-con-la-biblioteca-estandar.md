@@ -4,6 +4,14 @@
 
 Organizas un catálogo pequeño y quieres saber si ya hay una entrada llamada Luna antes de ordenar los títulos.
 
+## Prepara el terreno
+
+**Antes de comenzar:** Capítulo 05, vector y orden de inserción.
+
+**Recupera sin mirar:** Distingue búsqueda y modificación de colección. Escribe tu respuesta antes de avanzar.
+
+**Piezas que debes reconocer:** <algorithm> declara find/sort; `begin/end` delimitan intervalo, end no es elemento; `!=` compara; `bool` vale true/false; `?:` escoge según condición; `const auto&` consulta sin copiar ni modificar.
+
 ## Antes de seguir
 
 Sobre el vector del capítulo anterior harás dos trabajos distintos. `std::find` devuelve una posición si hay coincidencia; `end()` representa el punto después de la última y aquí sirve para decir que no encontró el texto. `std::sort` sí cambia el orden del vector. Predice primero si «Luna» existe y después cómo queda el catálogo.
@@ -16,11 +24,18 @@ La biblioteca ya ofrece herramientas de búsqueda y orden: puedes concentrarte e
 
 std::find busca una coincidencia exacta y std::sort reordena la colección.
 
-## ¿Cómo?
+## Ejemplo guiado: predice, ejecuta y analiza
+
+Anota primero qué esperas observar y por qué. Lee las instrucciones como un recorrido, no como un ejercicio de memoria; después contrasta lo observado con tu predicción.
 
 begin marca el comienzo. end marca el punto después del último elemento: si find devuelve end, no hubo coincidencia. sort modifica el vector en el sitio.
 
+<details>
+<summary>Recorrido visual: abre después de anticipar el resultado</summary>
+
 ![Ejemplo: Sol | Luna | Atlas; find: Luna está · sort: reordena; Atlas · Luna · Sol.](../assets/06-recorrido.svg)
+
+</details>
 
 Guarda el ejemplo como `main.cpp`, compílalo con `g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o ejemplo` y ejecuta `./ejemplo` en Bash.
 
@@ -48,7 +63,7 @@ int main() {
 
 Usa find para comprobar presencia sin exigir orden previo. Usa sort cuando necesites presentar los elementos ordenados.
 
-## Práctica: comprueba qué cambió
+## Modificación guiada
 
 Busca «luna» en vez de «Luna». Repite con el vector vacío.
 
@@ -64,3 +79,40 @@ La comparación del ejemplo distingue mayúsculas. La búsqueda con «luna» fal
 Para conservar el orden original, ordena una copia. Este ejemplo usa palabras sin tildes y no aplica reglas de orden alfabético del español.
 
 **Fuente de consulta:** [Microsoft Learn: algoritmos de C++](https://learn.microsoft.com/es-es/cpp/standard-library/algorithm-functions).
+
+## Resuelve sin copiar
+
+Registra una predicción para cada caso. Entrega los resultados y la explicación de la decisión; usa solo las herramientas y las piezas ya explicadas. Si no puedes ejecutar, distingue lo que escribiste de lo que queda por comprobar.
+
+### Fácil
+
+**Situación y objetivo:** Busca "Mar" y "mar" en {"Mar","Sol"}.
+
+**Entregable, restricciones y aceptación:** entrega ambos estados. Registra predicción y comprobación de cada caso.
+
+### Intermedia
+
+**Situación y objetivo:** Ordena {"Zeta","Alfa","Beta"} y un vector vacío.
+
+**Entregable, restricciones y aceptación:** entrega orden final y número de elementos. Registra predicción y comprobación de cada caso.
+
+### Difícil
+
+**Situación y objetivo:** Busca "B" en {"C","B","A","B"}, ordena copia y conserva original.
+
+**Entregable, restricciones y aceptación:** entrega ambos órdenes y estado buscado. Registra predicción y comprobación de cada caso.
+
+[Pistas graduales](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
+
+## Comprueba tu autonomía
+
+**Diagnóstico:** Una búsqueda muestra fallo inesperado, contrasta texto exacto y rango antes de ordenar. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
+
+- Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
+- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
+- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
+- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+
+**Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
+
+**Fuente de consulta:** [Manual oficial GCC, opciones de C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html) · [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).

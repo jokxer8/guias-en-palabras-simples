@@ -2,6 +2,16 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](01-datos-pasos-y-resultado.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras entrada, pasos y salida.
+
+`≥` incluye igualdad; `>` no. La asignación `←` guarda un valor; `si no` solo se toma cuando falla la condición.
+
+No se necesita programa: la sangría agrupa lo que sucede en cada camino; `+` suma los importes a mostrar.
+
+**Predice antes de comprobar:** Compara 499, 500 y 501; cambia el límite a 700 y predice el efecto.
+
 **Al terminar:** Escribir dos caminos y elegir pruebas que detecten si pusiste mal el límite.
 
 ![Lee el subtotal → ¿Alcanza RD$500? → Sí: 0 · No: 75](../assets/02-recorrido.svg)
@@ -46,3 +56,34 @@ Los envíos son 75, 0 y 0. Si 700 paga, revisa si usaste > en vez de ≥. Si 699
 </details>
 
 Siguiente capítulo: [Repite pasos con un contador](03-repite-pasos-con-un-contador.md).
+
+## Tres retos independientes
+
+Trabaja en papel; no necesitas programar. Usa datos indicados y registra entradas, pasos y salida. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Una entrada al museo cuesta 20 si edad < 12 y 50 si no; traza 11,12,13. **Aceptación:** Traza la condición para las tres edades y explica cómo se elige una sola rama por valor.
+
+### Intermedia · transfiere
+
+Una entrega cuesta 40, gratis desde 300; diseña la regla y prueba 299,300,301. **Aceptación:** Escribe los dos caminos de la regla de envío y prueba un importe inferior, uno igual y uno superior al umbral.
+
+### Difícil · decide
+
+Una tarjeta permite préstamo con saldo ≥ 100; detecta error en saldo > 100 sin mirar solución. **Aceptación:** Identifica qué caso permite detectar el error del operador, corrige la condición y verifica las tres entradas de borde.
+
+**Diagnóstico:** Si el borde toma la rama incorrecta, comprueba el operador antes de cambiar números.
+
+[Pistas graduales](../practicas/02-pistas-3-0.md) · [Rectifica tu solución](../practicas/02-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con entrada, pasos y salida.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+[Referencia conceptual: control de flujo y decisiones](https://docs.python.org/3/tutorial/controlflow.html#if-statements) (ejemplo en Python como referencia del concepto; no necesitas ese lenguaje para este capítulo).

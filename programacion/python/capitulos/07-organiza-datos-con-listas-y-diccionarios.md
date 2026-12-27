@@ -48,13 +48,15 @@ for producto in consulta:
         print(producto, "no registrado")
 ~~~
 
-Salida esperada:
+<details><summary>Contrasta el resultado después de predecir</summary>
 
 ~~~text
 cuadernos 12
 lápices 0
 reglas no registrado
 ~~~
+
+</details>
 
 Añade al diccionario el par `"reglas": 0`, separado del anterior por una coma. Predice la línea que cambiará. Si intentas consultar una clave que no existe, Python muestra `KeyError`; verifica que la consulta entre corchetes esté dentro del bloque que confirma que existe.
 
@@ -90,7 +92,7 @@ El encargado necesita una función que reciba una lista de nombres y un dicciona
 
 ¿Puedes explicar la regla, anticipar una salida, modificar un dato, corregir un error y justificar por qué el resultado cumple el encargo? Registra si lo resolviste sin ayuda, con una pista conceptual, varias pistas, solución o después de repetir. Si no coincide, observa el síntoma, formula dos causas posibles, revisa la línea o dato correspondiente, cambia una cosa y prueba de nuevo. Si necesitas copiar el procedimiento, vuelve a practicar con otros datos.
 
-**Repaso acumulativo (propuesta):** Reconstruye de memoria una consulta de tres nombres. En 7 días mezcla una función y un diccionario de existencias. En 30 días recibe un inventario nuevo y demuestra los casos vacío, cero y ausencia.
+**Repaso acumulativo (propuesta):** En 24 horas reconstruye de memoria una consulta de tres nombres. En 7 días mezcla una función y un diccionario de existencias. En 30 días recibe un inventario nuevo y demuestra los casos vacío, cero y ausencia.
 
 **Validación 3.0 (27/12/2026):** 4 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente. Se conserva la comprobación histórica separada.
 

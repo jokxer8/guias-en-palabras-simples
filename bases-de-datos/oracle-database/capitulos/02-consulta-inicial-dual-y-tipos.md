@@ -2,6 +2,22 @@
 
 [← Capítulo 01](01-instancia-servicio-esquema-y-conexion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Fechas, texto y NULL](03-fechas-texto-y-null.md)
 
+## Antes de empezar: recupera y anticipa
+
+Necesitas cliente SQL y una sesión autorizada de Oracle Database de prueba. Usa un esquema desechable y verifica conexión antes de escribir. Para DML desactiva autocommit; no experimentes en producción.
+
+Sin consultar el capítulo anterior: Qué devuelve DUAL? Qué diferencia hay entre etiqueta y valor? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** * multiplica aquí, CAST convierte a tipo solicitado, VARCHAR2 representa texto, NUMBER número; alias AS cambia encabezado no valor.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Una sala de cine ficticia necesita comprobar el valor de tres entradas antes de guardar ventas. Con Oracle puedes calcular directamente sin crear tablas propias. Hoy vas a diferenciar números y textos, a acostumbrarte a los tipos de Oracle y a leer los resultados.
@@ -16,7 +32,12 @@ Calcular una expresión, asignar encabezados y elegir de forma explícita un tip
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![SELECT evalúa expresiones numéricas y de texto sobre la fila única de DUAL.](../assets/02-recorrido.svg)
+
+</details>
 
 ### Las piezas antes de la primera consulta
 
@@ -38,15 +59,41 @@ FROM DUAL;
 
 Primero se multiplica 3 por 120. Después se convierte el resultado a un tipo numérico con dos decimales reservados. El texto Entradas se convierte a VARCHAR2. Finalmente se devuelven dos columnas de una sola fila.
 
+<details>
+<summary>Comprueba después de predecir</summary>
+
 **Resultado esperado:** total numérico de 360 y concepto Entradas. Un cliente puede mostrar 360, 360.0 o 360.00 sin que cambie el valor numérico. No se crean tablas, ni se guardan ventas. Si tecleas el nombre del tipo incorrectamente, Oracle informa un error; revisa que los paréntesis cierren y que CAST reciba la expresión y el tipo. Si se requieren más dígitos de los que permite NUMBER(8,2), revisa el tipo, no escondas el error.
+
+</details>
 
 ### Paso 2: cambia un solo dato
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 Prueba con cuatro entradas de 120 y predice 480. Conserva el mismo tipo y texto; así puedes atribuir el cambio al número de entradas y no a otro detalle.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando quieras comprobar fórmulas o tipos antes de usarlos en consultas con tablas o código PL/SQL.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Calcula 4×30 con alias total en SELECT DUAL. | La consulta devuelve una fila, importe numérico y encabezado solicitado. |
+| Intermedio | Consulta 2 visitas a 75 y etiqueta; cambia a 3 visitas sin modificar texto. | La etiqueta permanece idéntica al modificar cantidad y se compara el resultado numérico. |
+| Difícil | Muestra subtotal 5×20 y actividad en una fila; conserva tipos numérico/textual, cambia factor a 0 y explica por qué no se guardó fila. | Conserva una fila y los tipos, incluso cuando el cálculo da cero; explica ausencia de escritura. |
+
+[Pistas progresivas](../practicas/02-pistas.md) · [Rectifica tus resultados](../practicas/02-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. * multiplica aquí, CAST convierte a tipo solicitado, VARCHAR2 representa texto, NUMBER número. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Practica y comprueba
 
@@ -59,3 +106,16 @@ Una sala de lectura cobra 75 pesos por cada una de cinco visitas. Diseña una co
 [CAST](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/CAST.html) · [Tipos de datos](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Data-Types.html) · [DUAL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Selecting-from-the-DUAL-Table.html)
 
 [← Capítulo 01](01-instancia-servicio-esquema-y-conexion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Fechas, texto y NULL](03-fechas-texto-y-null.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

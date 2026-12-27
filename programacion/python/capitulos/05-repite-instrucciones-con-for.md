@@ -44,7 +44,7 @@ for cantidad in pedidos:
 print("Fin de la lista")
 ~~~
 
-Salida esperada:
+<details><summary>Contrasta el resultado después de predecir</summary>
 
 ~~~text
 Total: 12 pesos
@@ -52,6 +52,8 @@ Total: 0 pesos
 Total: 20 pesos
 Fin de la lista
 ~~~
+
+</details>
 
 Cambia la lista a `[]`: ahora debe aparecer solo `Fin de la lista`. Con `[0]` debe aparecer un total de cero y el cierre. Si el cierre aparece varias veces, quita sus espacios iniciales. Si sale `IndentationError`, comprueba que las dos líneas de la cuenta sí tengan cuatro espacios.
 

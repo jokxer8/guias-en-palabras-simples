@@ -122,3 +122,7 @@ Esta es la guía original, sin mover sus enlaces ni duplicar capítulos.
 - [YAMT](https://vita.hacks.guide/yamt.html) y [preparación Windows para StorageMgr](https://vita.hacks.guide/storage-format-%28windows%29.html), de Vita Hacks Guide, comunidad emiyl y Nintendo Homebrew. Son procedimientos distintos.
 - [Wiki de Win32 Disk Imager](https://sourceforge.net/p/win32diskimager/wiki/Home/) y [ticket #85](https://sourceforge.net/p/win32diskimager/tickets/85/), por el caso de arranque. [Google Drive: transmisión y duplicación](https://support.google.com/drive/answer/13401938), por el comportamiento de la unidad virtual.
 - [StorageMgr](https://github.com/TeamFAPS/PSVita-StorageMgr), [USBMC](https://github.com/yifanlu/usbmc) y [SwitchSD2Vita](https://github.com/Applelo/SwitchSD2Vita), consultados para distinguir sus funciones, no como requisitos de esta migración.
+
+## Evaluaciones acumulativas
+
+Al cerrar cada módulo, resuelve un caso nuevo que combina los capítulos anteriores. [Evaluaciones por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md). No se agregan capítulos ni se altera el recorrido. Las evaluaciones no certifican dominio profesional ni ejecución real sin evidencia.

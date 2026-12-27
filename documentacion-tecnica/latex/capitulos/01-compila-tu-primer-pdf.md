@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Identifica la extensión .tex, qué texto aparece, dónde se escribe cada orden. Responde antes de consultar el ejemplo.
+
+Un documento tiene instrucciones y contenido. La barra invertida inicia un comando. `\usepackage[T1]{fontenc}` selecciona codificación de fuente: los corchetes contienen la opción, las llaves el nombre del paquete. Guarda como texto UTF-8. `-halt-on-error` detiene la compilación ante un error. Comprueba primero `pdflatex --version` y `kpsewhich article.cls`; si faltan, no instales nada para esta práctica.
+
 ## De qué trata este capítulo
 
 Una nota sobre la lluvia ya dice lo que observaste; un PDF necesita distinguir título y párrafo. `\documentclass{article}` elige la presentación base; el bloque entre `\begin{document}` y `\end{document}` contiene lo que se imprime. En `\section{Observación}`, el comando crea un título y las llaves encierran su texto. El archivo `.tex` se escribe en el editor; `pdflatex` es el comando que se escribe en la terminal.
@@ -31,21 +37,51 @@ La estación de prueba registró lluvia por la mañana.
 \end{document}
 ```
 
-**Resultado esperado:** El PDF contiene una sección Observación con su tilde y una frase. El archivo fuente sigue siendo texto editable.
+<details><summary>Resultado del ejemplo guiado (abre después de predecir)</summary>
+
+El PDF contiene una sección Observación con su tilde y una frase. El archivo fuente sigue siendo texto editable.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Para informes, artículos y documentos cuya estructura importa más que arrastrar elementos manualmente.
 
-### Practica y comprueba
+### Ensayo guiado: modifica y comprueba
 
 Cambia «por la mañana» por «por la tarde», recompila y vuelve a abrir el PDF. Si el visor no se actualiza, cierra y vuelve a abrir la copia del directorio correcto.
 
 Antes de editar, predice cuál de las dos líneas del PDF cambiará. Cambia solo la frase y comprueba que el título siga igual.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Aviso de biblioteca
+
+Crea aviso.tex con sección Horario y una frase «Abre a las nueve». Entrega fuente y, si hay motor, PDF; título y frase aparecen sin barras ni llaves.
+
+### Intermedia · Ficha de aula
+
+En una carpeta distinta, crea una ficha con sección Materiales y una frase con tilde; cambia después solo el título a Recursos. Presenta dos resultados o bocetos anotados.
+
+### Difícil · Documento que no se puede abrir
+
+Recibes dos copias ficticias: una fuente que termina justo después de la frase y otra con fuente completa, pero PDF de otra carpeta. Clasifica el problema, corrige la primera en una copia y explica cómo comprobar la segunda.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Identifica texto literal. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar ficha de aula con otro tema y compara dos resultados.
+- 30 días: practica documento que no se puede abrir con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental; el entorno de prueba no tiene los formatos de LaTeX necesarios para compilar.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisión documental; el entorno de prueba no tiene los formatos de LaTeX necesarios para compilar.
 
 [Referencia oficial](https://www.latex-project.org/help/documentation/) · [Ver qué sigue](../PLAN-MAESTRO.md)
 
