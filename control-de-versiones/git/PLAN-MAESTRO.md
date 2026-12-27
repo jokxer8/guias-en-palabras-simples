@@ -8,6 +8,8 @@
 | 04–06 · Cambios en paralelo | Ramas, fusión y corrección sin borrar el historial. | Compruebas en qué rama estás y qué cambio quedó registrado. |
 | 07–10 · De tu equipo a GitHub | Remoto privado, sincronización, resolución de conflictos y entrega. | Identificas el mismo commit en Git local y en GitHub. |
 
+[Preparación auxiliar](PREPARA-TU-ENTORNO.md) antes del capítulo 01, sin sumar capítulos.
+
 Cada tema responde **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**, con un gráfico propio y una práctica comprobable. No practiques con archivos reales, secretos ni repositorios ajenos.
 
 ## Recorrido capítulo a capítulo
