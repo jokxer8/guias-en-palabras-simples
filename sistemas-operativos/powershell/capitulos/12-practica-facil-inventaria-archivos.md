@@ -103,9 +103,10 @@ Crea el informe y comprueba el número de filas de datos.
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Con a.txt=1,b.txt=0,c.txt=2, predice recuento total, no vacíos y tamaño total.
-- **7 días:** resuelve la recuperación de [módulo 3](../evaluaciones/EVALUACIONES.md#recuperacion-3), indicando qué parte aplica a Inventario y CSV reproducible.
-- **30 días:** completa la transferencia de [módulo 3](../evaluaciones/EVALUACIONES.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Con a.txt=1,b.txt=0,c.txt=2, predice recuento total, no vacíos y tamaño total. Explica por qué debe incluirse un archivo vacío en el recuento.
+- **7 días:** Origen ficticio a.txt=ABC,b.txt vacío,c.log=AB. Planifica inventario por nombre/extensión/tamaño y total, distingue directorio de archivo.
+- **30 días:** El inventario excluye vacío y suma solo visibles. Diseña recuento total/no vacío y tamaño con tabla anterior, sin eliminar archivos.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-12).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 Para la evaluación acumulativa, entrega además una tabla de casos nuevos de los capítulos que acabas de combinar, y una explicación de los límites del proyecto. No uses el ejemplo resuelto como prueba de autonomía.

@@ -15,9 +15,13 @@ Resuelve al final de cada tramo, sin copiar ejemplos. Parte de los datos fictici
 ## Módulo 1
 **Capítulos 01–05 · Inventario de archivos de una biblioteca**
 
-En una carpeta de laboratorio copia [los datos preparados](../practicas/datos/modulo-01/README.md): a.txt vacío, b.txt con 2 bytes y c.txt con 6 bytes (ASCII, sin salto). Guarda variable texto de estante 007 y el límite entero 3. Lista propiedades Name/Length, ordena por nombre, clasifica los archivos con tamaño no mayor a 3 y exporta CSV fuera de la carpeta.
+En una carpeta de laboratorio copia [los datos preparados](../practicas/datos/modulo-01/README.md): a.txt vacío, b.txt con 2 bytes, c.txt con 6 y largo.txt con 12 bytes (ASCII, sin salto). Conserva limite.txt para después. Guarda variable texto de estante "007" y el límite entero 3. Lista propiedades Name/Length, ordena por nombre y exporta el **inventario completo** a CSV fuera de la carpeta.
 
-**Criterios de aceptación:** Entrega versión y edición, captura o transcripción de tabla, CSV reimportado y explicación. Los tres archivos deben seguir intactos, el código 007 conservar ceros y el CSV no debe entrar en su propio inventario.
+Reimporta el inventario completo. Comprueba cuántas filas tiene, sus nombres, Length y tipo; utiliza GetType().Name del capítulo 02. Después clasifica el tamaño no mayor a 3 dos veces: primero compara las cantidades de la reimportación directamente como texto con "3"; luego usa conversión a entero con los datos seguros del CSV preparado. Antes de comparar, predice ambas listas y explica si una coincide por azar con la regla del negocio. No conviertas el código de estante.
+
+Como evidencia de conservación, registra nombre, Length y contenido literal de cada archivo ASCII antes y después (puedes abrirlos con un editor de texto sin guardar, sin añadir saltos; el cotejo es auxiliar y no exige comandos nuevos).
+
+**Criterios de aceptación:** Entrega versión y edición, captura o transcripción de tabla, CSV reimportado y explicación. Los cuatro archivos deben seguir intactos (nombre, contenido y tamaño), el código 007 conservar tipo String y ceros, Length debe distinguir texto reimportado y entero convertido, ambas listas y recuentos deben quedar registrados y el CSV no debe entrar en su propio inventario.
 
 | Prueba o caso | Predicción | Resultado observado | Estado y ayuda utilizada |
 |---|---|---|---|
@@ -29,18 +33,20 @@ En una carpeta de laboratorio copia [los datos preparados](../practicas/datos/mo
 
 **Recorrido:** [cierre del módulo](../capitulos/05-filtra-objetos-y-exporta-csv.md) · [refuerzo desde capítulo 01](../capitulos/01-reconoce-la-consola-y-sus-objetos.md) · [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [rectificación](RECTIFICA-EVALUACIONES.md#modulo-1). Continúa con [capítulo 06](../capitulos/06-reutiliza-un-calculo-con-un-modulo.md) cuando puedas resolverlo sin instrucciones completas.
 
-**Segunda prueba discriminante (después del caso original):** Añade d.txt de exactamente 3 bytes ASCII y un subdirectorio vacío llamado carpeta. El inventario debe restringirse a archivos. Reimporta CSV y conserva Length numérico para comparar; registra los cuatro nombres y conteo. Evalúa la respuesta por criterios observables; una operación omitida o un resultado sin evidencia no satisface el requisito correspondiente.
+**Segunda prueba discriminante (después del caso original):** Añade el archivo preparado limite.txt (3 bytes) y un subdirectorio vacío llamado carpeta. No cambies los originales. El inventario debe restringirse a archivos. Exporta a un CSV de destino nuevo, reimporta y convierte Length a entero para comparar; registra los cinco nombres (incluido el límite), tipos, las filas seleccionadas, su conteo y contenido conservado. Evalúa la respuesta por criterios observables; una operación omitida o un resultado sin evidencia no satisface el requisito correspondiente.
 
 <a id="recuperacion-1"></a>
 
 ### Recuperación del módulo 1
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Nombres A=0 y B=12 bytes con límite 3, estante "007". Explica qué tipo tiene Length tras importar CSV y qué conversión necesitas para decidir.
 
 - **7 días:** Nueva carpeta a=1,b=3,c=4 bytes ASCII, estante "003"; exporta al límite 3 fuera de origen, recuenta y comprueba tipos.
 - **30 días:** Carpeta con archivo vacío, archivo 5 bytes, otro 10, límite 5 y subcarpeta. Un informe omite vacío y cuenta CSV de salida; diagnostica y prepara prueba que lo detecte.
 
-[Rectifica luego de intentar ambas](RECTIFICA-EVALUACIONES.md#recuperacion-1).
+[Rectifica luego de intentar las actividades](RECTIFICA-EVALUACIONES.md#recuperacion-1).
 
 <a id="modulo-2"></a>
 
@@ -67,12 +73,14 @@ Crea un módulo de laboratorio para calcular cantidad × precio (cantidad positi
 
 ### Recuperación del módulo 2
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Compara cálculo 3×0 con 0×3 y JSON {"abierta":"false"}; explica por qué cero o texto no bastan para declarar un resultado correcto.
 
 - **7 días:** Función 1×9 y 0×9, JSON {"aula":"B","abierta":false}, trabajo cuenta dos fichas; simula renombrar nota a libro.
 - **30 días:** Función devuelve 0 tanto para cantidad 0 precio 3 como cantidad 3 precio 0: distingue caso inválido de válido. JSON booleano como texto, ruta ausente y trabajo cero; registra estados sin inferir caída externa.
 
-[Rectifica luego de intentar ambas](RECTIFICA-EVALUACIONES.md#recuperacion-2).
+[Rectifica luego de intentar las actividades](RECTIFICA-EVALUACIONES.md#recuperacion-2).
 
 <a id="modulo-3"></a>
 
@@ -100,12 +108,14 @@ En carpeta nueva crea tres archivos: original y copia exactamente iguales, otro 
 
 ### Recuperación del módulo 3
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Dos archivos iguales por tamaño; uno contiene A y otro B. Explica cómo contrastar huellas y qué confirma WhatIf.
 
 - **7 días:** Carpeta con A.txt="A", B.txt="A", C.log="B", vacío.txt vacío. Agrupa huellas, exporta tres columnas y prueba WhatIf fuera de fuente.
 - **30 días:** Una copia de respaldo tiene a.txt AB, b.txt AC, c.txt AB; luego c.txt cambia a AD. Diseña comprobaciones de tamaño/huella y destino ocupado; conserva todo.
 
-[Rectifica luego de intentar ambas](RECTIFICA-EVALUACIONES.md#recuperacion-3).
+[Rectifica luego de intentar las actividades](RECTIFICA-EVALUACIONES.md#recuperacion-3).
 
 
 ## Cómo valorar el resultado

@@ -109,9 +109,10 @@ Clasifica 0, 5, 8 y 9 antes de programar el intervalo. Explica qué comparacione
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** En 2,4,5,9 encuentra mayores de 4; luego cambia a mayores o iguales y compara.
-- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a Colecciones, -gt/-ge/-le e If.
-- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** En 2,4,5,9 encuentra mayores de 4; luego cambia a mayores o iguales y compara. Explica qué cambia al incluir el valor igual al límite.
+- **7 días:** Colección 0,3,4,6: aplica límite antes de decidir e identifica qué valores cumplen -le 4. Contrasta -lt 4 y justifica el caso frontera.
+- **30 días:** Una consulta al máximo 4 omite el valor igual a 4. Explica qué operador se usó probablemente, plantea una prueba que distinga ambos y corrige.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-03).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

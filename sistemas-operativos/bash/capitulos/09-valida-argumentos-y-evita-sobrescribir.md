@@ -86,8 +86,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Con «a.txt» presente y «b.txt» ausente, predice los códigos al invocar sin argumentos, con a.txt y dos veces con b.txt.
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** En una carpeta privada creada con `mktemp -d`, guarda el guion nota.sh de este capítulo; crea una nota existente «acta.txt» que diga «conservar» y deja «libre.txt» ausente. Prueba acta.txt, «dos palabras.txt» y libre.txt; registra por separado código, aviso y contenido, y vuelve a comprobar que acta.txt no cambió.
+- **30 días:** Diseña una prueba de regresión para detectar un guion que escribe antes de validar: crea una nota existente «control.txt» con texto único, en carpeta privada desechable. Ejecuta el guion correcto con control.txt, sin argumento, y con nombre nuevo «salida.txt» dos veces. Verifica los estados y compara el contenido de control.txt antes y después; la segunda llamada al nombre nuevo tampoco debe reemplazarlo. No ejecutes una variante realmente destructiva.
+
+[Contrasta estos dos repasos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#capítulo-09). Los plazos son orientativos y comienzan al estudiar esta lección. La recuperación del módulo tiene su propio calendario a partir del cierre de todo el tramo.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

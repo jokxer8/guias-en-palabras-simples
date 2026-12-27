@@ -120,9 +120,10 @@ Antes de repetir con diagnóstico, escribe qué texto será útil para entender 
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** En a.txt vacío y b.txt inexistente, anota existencia, contenido y estado de error.
-- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a Test-Path, Get-Content y Stop/catch.
-- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** En a.txt vacío y b.txt inexistente, anota existencia, contenido y estado de error. Explica por qué ausencia del archivo no es contenido vacío.
+- **7 días:** En una carpeta de prueba, ficha A presente con contenido vacío y B ausente. Diseña lectura segura que distingue resultado vacío de error y registra si hubo excepción.
+- **30 días:** Un reporte imprime "servicio caído" cuando falta un archivo local. Analiza qué se observó realmente y qué dato falta para afirmar el estado de un servicio.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-07).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

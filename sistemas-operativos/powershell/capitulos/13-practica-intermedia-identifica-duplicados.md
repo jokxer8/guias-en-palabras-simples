@@ -93,9 +93,10 @@ Prepara otros cuatro nombres: `original.txt`, `respaldo.txt` y `copia2.txt` como
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Tres archivos con AA, AA y AB. Predice grupos antes y tras cambiar una copia a AC sin borrar.
-- **7 días:** resuelve la recuperación de [módulo 3](../evaluaciones/EVALUACIONES.md#recuperacion-3), indicando qué parte aplica a Huella SHA256 y grupos.
-- **30 días:** completa la transferencia de [módulo 3](../evaluaciones/EVALUACIONES.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Tres archivos con AA, AA y AB. Predice grupos antes y tras cambiar una copia a AC sin borrar. Explica por qué tamaño igual no demuestra duplicación.
+- **7 días:** Tres textos AA,BB,AA con igual longitud; agrupa por contenido/huella y compara qué pasa si cambias la primera copia a CC. No borres nada.
+- **30 días:** Un script llama duplicados a los tres por tamaño igual. Diseña caso de huellas que lo contradiga y muestra qué registros conservaría sin eliminación.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-13).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 Para la evaluación acumulativa, entrega además una tabla de casos nuevos de los capítulos que acabas de combinar, y una explicación de los límites del proyecto. No uses el ejemplo resuelto como prueba de autonomía.

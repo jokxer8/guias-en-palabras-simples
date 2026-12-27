@@ -65,8 +65,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Sin mirar, predice y escribe una orden que muestre «Llevar dos libros» en una sola línea.
-- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** En Bash de práctica, prepara dos órdenes separadas para mostrar «Entrada A» y «Salida B» con el mismo formato de una línea. Predice ambas salidas sin ejecutar; identifica qué parte del comando cambiaste y cuál permaneció.
+- **30 días:** Un cartel debía mostrar «Registro listo» y alguien escribió `printf '%s' 'Registro listo'`. Predice qué sucede con el cursor y corrige solo el formato para que termine en un salto. Explica por qué la corrección se aplica a cualquier mensaje, sin escribir archivos.
+
+[Contrasta estos dos repasos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#capítulo-01). Los plazos son orientativos y comienzan al estudiar esta lección. La recuperación del módulo tiene su propio calendario a partir del cierre de todo el tramo.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

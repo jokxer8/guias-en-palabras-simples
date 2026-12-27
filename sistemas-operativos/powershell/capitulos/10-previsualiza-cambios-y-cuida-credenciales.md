@@ -88,9 +88,10 @@ Con una nota ficticia `reunion.txt`, demuestra sin aplicar cambios cómo se llam
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Archivo ficticio mapa.txt: previsualiza copia hacia ficha.txt mediante un nombre nuevo; comprueba que no se escribió.
-- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a WhatIf y protección de datos.
-- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Archivo ficticio mapa.txt: previsualiza copia hacia ficha.txt mediante un nombre nuevo; comprueba que no se escribió. Explica qué evidencia prueba solo la previsualización.
+- **7 días:** En carpeta desechable, mapa.txt contiene A y destino ficha.txt no existe. Previsualiza copia con WhatIf y comprueba que el destino sigue ausente y el original intacto.
+- **30 días:** Alguien afirma haber comprobado una copia porque vio WhatIf. Explica por qué es solo previsualización, qué evidencia faltaría y mantén la práctica sin copia real.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-10).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

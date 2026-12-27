@@ -88,9 +88,11 @@ Escribe una ficha para alguien que va a usar `Get-Date` y una herramienta hipot�
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Comprueba Get-Location y Get-FichasInexistente2027 sin ejecutarlos; registra presencia.
-- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a Get-Command, versión y procedencia.
-- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Comprueba Get-Location y Get-FichasInexistente2027 sin ejecutarlos; registra presencia. Explica por qué encontrar un comando no certifica su ejecución.
+- **7 días:** Identifica versión/edición y disponibilidad de Get-Location y Get-ListaInexistente2027 sin ejecutar; registra cuándo una función o cmdlet requiere entorno.
+- **30 días:** Una revisión afirma que el comando funciona solo porque Get-Command encuentra nombre. Explica qué prueba segura y separada faltaría y conserva el comando inventado sin ejecución.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-11).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../evaluaciones/EVALUACIONES.md#recuperacion-2) desde esa fecha. No empiezan al leer una lección previa.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

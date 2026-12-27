@@ -84,8 +84,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Una ISO ficticia tiene hash igual pero clave no confirmada. Explica qué condición falta y qué autorización no puedes dar.
-- **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Fichas ficticias para equipo de escritorio x86-64: A aula-desktop-amd64.iso, firma autenticada y huella coincide; B aula-desktop-arm64.iso, firma autenticada y huella coincide; C aula-server-amd64.iso, huella coincide con lista no autenticada. Clasifica arquitectura, edición y controles y justifica cuál considerarías.
+- **30 días (repaso individual):** Un compañero calcula la huella de SHA256SUMS en vez de la ISO y no verifica la firma, pero quiere arrancar el archivo. Identifica dos comprobaciones diferentes que faltan y diseña el registro que exigirías.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-03).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

@@ -87,8 +87,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Tras corregir una carpeta se restablece respuesta, pero mismo ID de arranque. Explica qué conclusión sería prematura y por qué.
-- **7 días:** resuelve [el caso de recuperación del módulo 07](../EVALUACIONES-ACUMULATIVAS.md#recuperación-07) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-07) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Antes unidad fallida con error de carpeta; después HTTP coincide, pero ID de arranque A1 no cambia. Tras reinicio autorizado en VM aparece B2, enabled/active y respuesta esperada. Clasifica fase y límites de evidencia.
+- **30 días (repaso individual):** Informe muestra HTTP correcto y estado activo sin ID de arranque; se pide acreditar persistencia tras sesión, pero no hay permiso para reiniciar. Diseña entrega honesta: causa/cambio, prueba actual, estado pendiente y condición de cierre posterior.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-18).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

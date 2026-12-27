@@ -65,7 +65,7 @@ $releidos = @(Import-Csv -LiteralPath $csv)
 <details>
 <summary>Comprueba después de predecir</summary>
 
-**Resultado esperado:** El CSV tiene los encabezados `Nombre` y `Cantidad` y un solo registro: Papel, 3. La consola muestra `Filas: 1` y `Resultado: Papel / 3`. Tras `Import-Csv`, los valores vuelven como texto: usa `[int]` al compararlos como cantidades.
+**Resultado esperado:** El CSV tiene los encabezados `Nombre` y `Cantidad` y un solo registro: Papel, 3. La consola muestra `Filas: 1` y `Resultado: Papel / 3`. Tras `Import-Csv`, los valores vuelven como texto: usa `[int]` al compararlos como cantidades. En una comparación textual, "12" precede a "3" por su primer carácter; como números, 12 supera 3. Con `([int]$_.Cantidad) -le 3` la izquierda se convierte en entero antes de comparar. Comprueba primero el tipo con GetType().Name (capítulo 02). Un archivo CSV completo que incluya 12 permite detectar el error; si filtras antes de exportar, no podrás verificar esa diferencia después.
 
 </details>
 
@@ -108,9 +108,11 @@ Para incluir el límite, escribe de memoria qué nombres deberían quedar y veri
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** En A=3,B=4,C=1, exporta mentalmente nombres al tope 3; cuántas filas tendrá la tabla?
-- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a Where-Object, Export-Csv e Import-Csv.
-- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** En A=3,B=4,C=1, exporta mentalmente nombres al tope 3; cuántas filas tendrá la tabla? Explica por qué las cantidades CSV reimportadas requieren conversión.
+- **7 días:** En objetos A=1,B=3,C=12 exporta CSV de hasta 3 en destino nuevo, reimporta y comprueba nombres, filas y tipos esperados; compara números solo tras convertir.
+- **30 días:** CSV importado tiene Cantidad "12" y "3"; una comparación textual puede aceptar 12 bajo un máximo 3. Explica conversión y prueba inclusiva sin modificar datos fuente.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-05).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../evaluaciones/EVALUACIONES.md#recuperacion-1) desde esa fecha. No empiezan al leer una lección previa.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

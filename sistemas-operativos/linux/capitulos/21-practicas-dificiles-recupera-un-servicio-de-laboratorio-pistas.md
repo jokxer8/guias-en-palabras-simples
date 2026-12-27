@@ -55,6 +55,8 @@ Anota unidad, escucha local, respuesta y comparación por separado; una comparac
 
 ## C-D · Expedientes de lectura
 
+### Expediente D1
+
 <details><summary>Pista 1 · D1</summary>
 
 Una unidad fallida puede no haber creado proceso; el puerto ausente es compatible con ese estado, pero no lo explica por sí mismo.
@@ -78,6 +80,8 @@ Contrasta el nombre del ejecutable que el diario intentó iniciar con los dos no
 Completa una tabla: ejecutable configurado / ejecutable disponible / directorio válido / escucha. Propón una sola modificación de la unidad que repare el campo discrepante.
 
 </details>
+
+### Expediente D2
 
 <details><summary>Pista 1 · D2</summary>
 

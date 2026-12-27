@@ -103,8 +103,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Temporizador a 12:00, diario a 12:00 con error y archivo ausente: qué comprobación corresponde a cada etapa?
-- **7 días:** resuelve [el caso de recuperación del módulo 06](../EVALUACIONES-ACUMULATIVAS.md#recuperación-06) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-06) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Cronología: temporizador previsto 14:00; diario «copia creada» 14:01, archivo presente; a las 14:03 restaurado coincide con referencia. Separa programación, ejecución y restauración. Qué prueba faltaría al quitar última fila?
+- **30 días (repaso individual):** Temporizador para carpeta de prueba visible en espera; al vencer plazo no hay copia. Entrada del día anterior dice «copia creada». Separa dos hipótesis (no ejecutó / ejecutó sin copia), consultas de lectura y criterio de recuperación sin sobrescribir.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-15).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

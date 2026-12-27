@@ -83,8 +83,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Lector lee y escribe, gestor también; copia verificada. Qué criterio esencial sigue fallando pese a tener recuperación correcta?
-- **7 días:** resuelve [el caso de recuperación del módulo 07](../EVALUACIONES-ACUMULATIVAS.md#recuperación-07) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-07) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Gestor lee/escribe; lector lee y escribe indebidamente. Diario confirma copia 08:30; restaurado contiene «curso» y original «curso». Matriz de rol previsto/observado y dos filas de evidencia de copia/recuperación. Qué requisito queda incumplido?
+- **30 días (repaso individual):** Restaurado coincide, pero lector y gestor reciben acceso denegado al escribir (gestor debería escribir). Temporizador visible, diario inaccesible. Separa hipótesis para ambos problemas, dato faltante y comprobación de recuperación sin sustituir originales.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-20).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

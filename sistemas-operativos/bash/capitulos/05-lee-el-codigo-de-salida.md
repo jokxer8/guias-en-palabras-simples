@@ -88,8 +88,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Con «azul y gris», predice los estados de búsqueda silenciosa de gris y rojo, y qué sucede al guardar $? después de otra orden.
-- **7 días:** resuelve [el caso de recuperación del módulo 03](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-03) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Busca literalmente «cable» y luego «pantalla» en «cable y monitor» con las opciones silenciosas del capítulo. Guarda cada estado antes de imprimir la explicación. Entrega tabla de coincidencia, texto visible y código; cambia solo el patrón y comprueba que el silencio no distingue los casos.
+- **30 días:** Un registro contiene `grep -Fq 'USB' <<< 'red local'; printf '%s\n' 'consulta terminada'; resultado=$?`. Predice qué estado queda guardado y a qué comando corresponde. Reordena las líneas para conservar el estado de búsqueda y repite con «red»; demuestra que un estado 1 por no coincidir no equivale a una herramienta rota.
+
+[Contrasta estos dos repasos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#capítulo-05). Los plazos son orientativos y comienzan al estudiar esta lección. La recuperación del módulo tiene su propio calendario a partir del cierre de todo el tramo.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

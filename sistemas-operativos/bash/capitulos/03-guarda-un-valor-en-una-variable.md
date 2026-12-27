@@ -70,8 +70,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Con titulo='Acta general', predice las salidas de printf '%s\n' "$titulo" y printf '%s\n' '$titulo'.
-- **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Asigna `aula='Sala  2'` (dos espacios) y `turno='Tarde'`. Diseña dos líneas que reutilicen el aula y una tercera que muestre el turno; cambia solo aula a «Sala Norte» y predice qué líneas cambian. No vuelvas a escribir el título en las llamadas.
+- **30 días:** Un rótulo se muestra con `titulo='Reunión general'; printf 'Rótulo: %s\n' '$titulo'`. Diagnostica por qué aparece el nombre de la variable y repara solo las comillas. Después construye una segunda versión que añade «_copia» sin perder espacios, usando las llaves enseñadas. Contrasta ambas.
+
+[Contrasta estos dos repasos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#capítulo-03). Los plazos son orientativos y comienzan al estudiar esta lección. La recuperación del módulo tiene su propio calendario a partir del cierre de todo el tramo.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

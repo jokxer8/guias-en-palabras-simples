@@ -44,7 +44,7 @@ Los ejercicios complementarios de la ruta incluyen [pistas progresivas](PISTAS-3
 Al cerrar cada módulo, resuelve un caso nuevo que combina los capítulos anteriores. [Evaluaciones por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md). No se agregan capítulos ni se altera el recorrido. Las evaluaciones no certifican dominio profesional ni ejecución real sin evidencia.
 
 
-## Recorrido de evaluación · 3.1
+## Recorrido de evaluación · 3.2
 
 Comienza por la entrada indicada en la guía. Cada cierre conduce a una evaluación acumulativa con datos concretos y una segunda oportunidad de recuperación. La práctica diaria usa autonomía 0–4, y el cierre usa la rúbrica de 100; el nivel de ayuda se registra aparte. Leer no acredita ejecución.
 
@@ -54,3 +54,7 @@ Comienza por la entrada indicada en la guía. Cada cierre conduce a una evaluaci
 - 03–04: [evaluación 02](EVALUACIONES-ACUMULATIVAS.md#módulo-02) · [recuperación](EVALUACIONES-ACUMULATIVAS.md#recuperación-02).
 - 05–06: [evaluación 03](EVALUACIONES-ACUMULATIVAS.md#módulo-03) · [recuperación](EVALUACIONES-ACUMULATIVAS.md#recuperación-03).
 - 07–13: [evaluación 04](EVALUACIONES-ACUMULATIVAS.md#módulo-04) · [recuperación](EVALUACIONES-ACUMULATIVAS.md#recuperación-04).
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.
+
+**Recuperación individual y acumulativa (27/12/2026):** los capítulos previos al cierre incluyen casos concretos propios de 24 h, 7 y 30 días, con los conocimientos disponibles en esa lección; [contrasta los repasos individuales](RECTIFICA-REPASOS-INDIVIDUALES.md) después de resolver. Las actividades de módulo mantienen su calendario separado, posterior al último capítulo del tramo.

@@ -107,8 +107,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Estado inactive y diario sin entrada reciente: qué evidencia distinguiría tarea finalizada de tarea nunca iniciada?
-- **7 días:** resuelve [el caso de recuperación del módulo 06](../EVALUACIONES-ACUMULATIVAS.md#recuperación-06) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-06) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Unidad de usuario A Type=oneshot: inactive, Result=success, diario «tarea registrada». B: inactive, Result=exit-code, sin mensaje esperado. Completa tabla estado, resultado, registro y conclusión; qué falta si no puedes leer diario?
+- **30 días (repaso individual):** Después de editar ExecStart de una unidad de práctica, el gestor conserva definición anterior. Diario muestra texto antiguo y Result=success. Qué harías en una VM descartable para probar nueva definición y mensaje sin afectar otras unidades?
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-14).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

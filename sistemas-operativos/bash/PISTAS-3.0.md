@@ -440,7 +440,7 @@ Distingue mensaje normal y aviso >&2, y anticipa el estado.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`bash saluda.sh ''; printf 'Estado: %s\n' "$?"`
+`bash saluda.sh ___; printf 'Estado: %s\n' "$?"` (representa el argumento vacío).
 
 </details>
 
@@ -448,25 +448,25 @@ Distingue mensaje normal y aviso >&2, y anticipa el estado.
 
 <details><summary>Pista 1 · concepto</summary>
 
-Las comillas conservan «Ana Peña» como un dato.
+Las comillas también protegen el valor al expandir la variable dentro del guion.
 
 </details>
 
 <details><summary>Pista 2 · pregunta</summary>
 
-¿Qué cambia si invocas sin argumentos?
+Qué cambia si el nombre con espacios llega a printf como dos palabras?
 
 </details>
 
 <details><summary>Pista 3 · organiza</summary>
 
-Predice Hola, Ana Peña/0 y el código del aviso, después contrasta ambos canales.
+Compara el número de líneas y el estado para el nombre compuesto, el simple y la ausencia. No confundas estado cero con salida correcta.
 
 </details>
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`bash saluda.sh 'Ana Peña'; ... ; bash saluda.sh`
+`bash saluda_prueba.sh 'Ana Peña'; printf 'Estado: %s\n' "___"` (completa el dato que hay que comprobar).
 
 </details>
 

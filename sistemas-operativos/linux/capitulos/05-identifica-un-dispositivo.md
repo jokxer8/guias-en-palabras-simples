@@ -71,8 +71,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Un USB aparece en anfitrión pero no en invitado. Explica qué observación falta antes de afirmar que el dispositivo está dañado.
-- **7 días:** resuelve [el caso de recuperación del módulo 03](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-03) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Inventario ficticio: anfitrión Wi-Fi conectado; invitado tiene Ethernet virtual PCI detectado y red disponible; impresora USB enumera fabricante/producto solo en anfitrión. Redacta ficha de entorno, detección y funcionamiento, diferenciando lo que falta.
+- **30 días (repaso individual):** Ficha PCI muestra nombre de tarjeta y Kernel driver in use; la USB solo identificadores. No hay pruebas funcionales. Alguien propone instalar firmware por aparecer ambas en lista. Qué demuestra cada ficha y qué consulta autorizada y no invasiva harías después?
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-05).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

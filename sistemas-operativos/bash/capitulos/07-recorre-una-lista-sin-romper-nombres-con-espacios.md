@@ -85,8 +85,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Traza una lista «Oficina 1», «Oficina 2»; indica contador si se agrega «Sala  A» y número de líneas incluyendo total.
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Recorre el arreglo `nombres=('Sector A' '' 'Sector  B')` con un contador, delimitando cada etiqueta entre < y >. Predice las tres vueltas y los saltos de línea. Después ejecuta con `nombres=()`; explica por qué la cadena vacía y la ausencia de elementos producen totales distintos.
+- **30 días:** Un cartel duplicó los nombres porque recorría `for nombre in ${nombres[@]}; do ...; done` sin delimitar la expansión. Usa exactamente «Oficina Norte» y «Sala  B», en una carpeta sin otros datos, y compara vueltas y total con y sin comillas. Repara la expansión y demuestra que ninguna etiqueta se corta; conserva el texto de cada nombre.
+
+[Contrasta estos dos repasos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#capítulo-07). Los plazos son orientativos y comienzan al estudiar esta lección. La recuperación del módulo tiene su propio calendario a partir del cierre de todo el tramo.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

@@ -81,8 +81,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Compara muestra 'A B' '' con muestra A B; cuenta argumentos y explica por qué una cadena vacía puede formar parte de la lista.
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Define la función auxiliar `muestra() { printf 'argumentos=%s\n' "$#"; printf '<%s>\n' "$@"; }` que muestra el número de argumentos y cada uno en su línea (`$@` entre comillas conserva sus límites). Predice las llamadas con `nombre='Turno  A'`, `muestra "$nombre" ''` y `muestra $nombre`; registra cantidad, etiquetas y diferencia de espacios.
+- **30 días:** Dos búsquedas silenciosas en «papel y tiza» (tiza y cable) preceden a un bucle de etiquetas. Construye una hoja de traza que guarde ambos estados antes de llamar a muestra del repaso previo y llame a la función para cada etiqueta de `nombres=('Taller Norte' '' 'Aula 3')`. Compara con una ejecución sin comillas en la expansión del arreglo y explica qué error leerías si guardaras el estado después del bucle.
+
+[Contrasta estos dos repasos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#capítulo-11). Los plazos son orientativos y comienzan al estudiar esta lección. La recuperación del módulo tiene su propio calendario a partir del cierre de todo el tramo.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

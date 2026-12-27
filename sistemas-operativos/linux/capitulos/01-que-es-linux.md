@@ -77,8 +77,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** En una tablet ves una aplicación de notas y un menú distinto. Escribe qué puede observarse y qué datos serían necesarios para afirmar que cambió el núcleo.
-- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** A utiliza Debian con escritorio ligero; B utiliza Ubuntu Desktop. Ambas fichas registran núcleo Linux versión X y aplicación «Notas». Dibuja tres capas para cada una y anota qué dato compartido no garantiza que las aplicaciones sean intercambiables.
+- **30 días (repaso individual):** Un teléfono Android y una laptop Ubuntu dicen «Linux» en su ficha; alguien afirma que pueden instalar exactamente las mismas aplicaciones. Escribe un argumento de tres frases e indica qué dato faltaría para comprobar compatibilidad. No instales nada.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-01).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

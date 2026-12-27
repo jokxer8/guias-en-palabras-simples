@@ -30,7 +30,7 @@ Para usar los argumentos, en lugar de guardar un nombre fijo en el guion.
 Nombre con texto → saludo (0). Sin texto → aviso (2).
 ```
 
-En Bash, la primera línea entra en una carpeta temporal. Ejecútala por separado: si indica un error, detente antes de crear `saluda.sh`. `cat` recibirá el texto entre las dos marcas `BASH`; las comillas de la primera impiden que el intérprete sustituya las variables mientras escribe el archivo.
+En Bash, la primera línea entra en una carpeta temporal creada por `mktemp -d`. Los caracteres `$(...)` toman la ruta que devolvió esa orden; las comillas conservan rutas con espacios. Ejecútala por separado: si falla, detente antes de crear el archivo. `>` escribe en un archivo (puede sobrescribirlo; por eso usamos una carpeta nueva). `<<'BASH'` entrega las líneas hasta encontrar una línea que diga solo BASH: las comillas evitan sustituir variables mientras se escribe. Esta es preparación auxiliar; si prefieres, guarda manualmente en un editor únicamente el contenido entre ambas marcas como `saluda.sh`. `#!` indica el intérprete; aquí también podemos invocarlo explícitamente con `bash saluda.sh`. `printf` muestra texto en la salida normal, `>&2` en la de errores. `$?` guarda el estado de la última orden, consúltalo inmediatamente tras ejecutar el guion.
 
 ```bash
 cd "$(mktemp -d)"
@@ -61,7 +61,7 @@ Con el nombre se conserva el espacio y el estado es `0`; sin argumento se muestr
 
 ## Un paso más
 
-`${1-}` convierte un primer argumento ausente en texto vacío. Si en otro ejercicio necesitas distinguir «ausente» de «vacío», comprueba primero cuántos argumentos llegaron con `$#`.
+`${1-}` convierte un primer argumento ausente en texto vacío. Si en otro ejercicio necesitas distinguir «ausente» de «vacío», comprueba primero cuántos argumentos llegaron con `$#`. Una condición de Bash también puede ejecutar un guion: `if bash saluda.sh ...; then` utiliza su estado de salida (0 = éxito, distinto de 0 = fallo). No es necesario capturar texto para decidir. Esta idea recupera el capítulo 05.
 
 **Referencia:** [documentación oficial](https://www.gnu.org/software/bash/manual/html_node/Conditional-Constructs.html).
 
@@ -78,14 +78,14 @@ flowchart LR
 
 ## Comprueba tu autonomía
 
-**Datos para las actividades:** En saluda.sh, prueba '' y «Ana Peña» y ninguna entrada; en aula.sh, prueba «Sala Norte» y ninguna entrada.
+**Datos para las actividades:** En saluda.sh, prueba '' y «Ana Peña» y ninguna entrada. Para la intermedia, utiliza la copia temporal indicada. En aula.sh, prueba «Sala Norte», ningún argumento y argumento vacío.
 
 Usa únicamente textos y archivos ficticios, en una carpeta desechable si hay escritura. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
 | Nivel | Situación y tarea | Criterio de aceptación |
 |---|---|---|
 | Fácil · reconoce | Predice saludo o aviso con argumento vacío. | Ficha con predicción para argumento vacío y estado observado del guion. |
-| Intermedia · transfiere | Prueba un nombre con espacios y luego sin argumentos; registra ambos estados. | Prueba con nombre compuesto y llamada sin argumentos; registra salida/canal y código de ambas. |
+| Intermedia · transfiere | Guarda una copia del guion como saluda_prueba.sh y quita únicamente las comillas que rodean la variable del argumento de printf; prueba Ana Peña entre comillas, Ana sola y ausencia. Restáuralas. | Compara salida y estado de versión original, defectuosa y restaurada. Explica por qué un estado de éxito no garantiza un saludo correcto. |
 | Difícil · decide | Diseña un guion análogo que reciba una etiqueta de aula y avise si falta, sin introducir comandos nuevos. | Guion con etiqueta nueva, condición de ausencia y dos casos de prueba; conserva espacios y distingue estado de error. |
 
 Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
@@ -95,8 +95,9 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Una etiqueta «Biblioteca» y otra entrada vacía: escribe el estado y canal de salida esperados antes de ejecutar.
-- **7 días:** resuelve [el caso de recuperación del módulo 03](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-03) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** usa el guion saluda.sh con «Sala Norte», un nombre sin espacios y ausencia; después comprueba con `if bash saluda.sh 'Sala Norte'; then printf 'Continúa\n'; else printf 'Detente\n'; fi`. Cambia solo la llamada por `bash saluda.sh` y explica por qué se elige otra rama.
+- **30 días:** prepara el guion `aula.sh` y una segunda orden que solo anuncie «Lista preparada» cuando el guion termine con éxito. Prueba una etiqueta compuesta y ausencia; registra si se imprimió el anuncio y el estado de la llamada original. No llames de nuevo al guion para obtener el estado. [Rectifica tras intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-06). Los intervalos son orientativos.
+- **Recuperación del módulo 03 (después de finalizarlo):** [7 días](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03) y [30 días](../EVALUACIONES-ACUMULATIVAS.md#transferencia-03), con los requisitos de todo el tramo.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 
