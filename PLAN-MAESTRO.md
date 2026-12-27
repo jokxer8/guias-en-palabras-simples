@@ -6,7 +6,7 @@ La colección está pensada para quien empieza de cero, incluso si nunca escribi
 
 ## Metodología 3.0
 
-La nueva etapa prioriza competencias demostradas. Consulta el [marco educativo](docs/educacion/METODOLOGIA-EDUCATIVA.md), el [estándar editorial](docs/educacion/ESTANDAR-EDITORIAL.md), la [rúbrica](docs/educacion/RUBRICAS-DE-EVALUACION.md), la [auditoría](docs/educacion/AUDITORIA-PEDAGOGICA.md) y las [rutas integradoras](docs/educacion/RUTAS-DE-APRENDIZAJE.md). Dos capítulos diarios por guía son un objetivo condicionado a calidad, no cuota. Los estados «Publicado» y «Ruta publicada» describen cobertura editorial, no certificación profesional. Los 18 capítulos base de Python se mantienen; los módulos de continuación están planificados aparte.
+El 27 de diciembre se revisaron editorialmente los 326 capítulos existentes. Las 24 rutas cuentan con [evaluaciones acumulativas](docs/educacion/INDICE-EVALUACIONES.md); consulta el [registro integral](docs/educacion/revision-integral-2026-12-27/README.md). La nueva etapa prioriza competencias demostradas. Consulta el [marco educativo](docs/educacion/METODOLOGIA-EDUCATIVA.md), el [estándar editorial](docs/educacion/ESTANDAR-EDITORIAL.md), la [rúbrica](docs/educacion/RUBRICAS-DE-EVALUACION.md), la [auditoría](docs/educacion/AUDITORIA-PEDAGOGICA.md) y las [rutas integradoras](docs/educacion/RUTAS-DE-APRENDIZAJE.md). Dos capítulos diarios por guía son un objetivo condicionado a calidad, no cuota. Los estados «Publicado» y «Ruta publicada» describen cobertura editorial, no certificación profesional. Los 18 capítulos base de Python se mantienen; los módulos de continuación están planificados aparte.
 
 ## Elige por dónde empezar
 
