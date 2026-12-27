@@ -64,10 +64,14 @@ py -B -m unittest -v prueba_pedidos
 
 Si creaste un entorno para este proyecto, puedes utilizar `./.venv/bin/python -B -m unittest -v prueba_pedidos` o `.\.venv\Scripts\python.exe -B -m unittest -v prueba_pedidos` según tu sistema, siempre que el entorno exista. Verás el nombre de las dos pruebas junto a `ok` y al final una indicación similar a:
 
+<details><summary>Contrasta después de registrar tu predicción</summary>
+
 ~~~text
 Ran 2 tests in ...
 OK
 ~~~
+
+</details>
 
 Los puntos representan un tiempo variable, no forman parte del resultado exacto. `OK` significa que todas las comprobaciones ejecutadas pasaron. Si obtienes `ModuleNotFoundError`, verifica que estés en la carpeta correcta y que los nombres coincidan. Si aparece `Ran 0 tests`, revisa que las funciones de prueba empiecen por `test_` y estén dentro de la clase.
 
@@ -99,7 +103,9 @@ Entrega ambos archivos, los resultados de tres pruebas y la evidencia del fallo 
 
 **Verificación de ejemplos y práctica original:** Python 3.12.16 en Linux: se ejecutaron los seis grupos desde archivos físicos, con `-B` en carpeta nueva. De 15 casos, 12 pasaron y 3 fallaron deliberadamente con los resultados previstos; se repitieron después de corregir. También se comprobó la lógica en memoria. Durante el ensayo rápido inicial, el código compilado almacenado podía ocultar un cambio inmediato; se repitió sin generarlo. Windows/macOS pendientes.
 
-Las nuevas actividades se revisaron documentalmente; ejecución y validación con estudiantes pendientes.
+**Comprobación adicional 3.0:** ocho ejecuciones de grupos de pruebas con factores y expectativas diferenciadas. Los fallos deliberados (dos de fórmula, uno de expectativa) aparecen en los informes y las correcciones pasan. Validación pedagógica pendiente.
+
+**Reproduce:** [Verificador de las prácticas 13–18](../../../herramientas/verificar_python_13_18.py).
 
 Fuente: [unittest: documentación oficial de Python](https://docs.python.org/3/library/unittest.html).
 

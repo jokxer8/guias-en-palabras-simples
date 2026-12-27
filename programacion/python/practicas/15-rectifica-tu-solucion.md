@@ -53,4 +53,4 @@ Verificación: cuatro casos en procesos independientes con lectura simulada en L
 
 Fácil: tres líneas con nombres producen tres válidas, cero inválidas y estado 0; una línea de espacios produce cero válidas, una inválida y estado 1. Difícil: una lista legible con `AB12` y `ZZ99` pasa; con `Q1` sola, se rechaza; una lista vacía da cero y cero con estado 1; falta de archivo da diagnóstico sin totales y estado 2. Compara con el contrato y revisa nombre, ubicación y codificación antes de considerar cambios.
 
-Las actividades nuevas están revisadas documentalmente; aún no se han ejecutado como escenarios independientes ni observado con estudiantes. La evidencia técnica histórica corresponde a los ejemplos y práctica original.
+Las variantes especificadas se comprobaron en Linux mediante el [verificador de prácticas 13–18](../../../herramientas/verificar_python_13_18.py). Consulta el estado y el alcance exacto en el capítulo; la observación pedagógica permanece pendiente.

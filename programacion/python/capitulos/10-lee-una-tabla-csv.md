@@ -66,12 +66,14 @@ print("Correctas:", correctas)
 print("Incompletas:", incompletas)
 ~~~
 
-Salida esperada:
+<details><summary>Contrasta el resultado después de predecir</summary>
 
 ~~~text
 Correctas: 2
 Incompletas: 2
 ~~~
+
+</details>
 
 Añade una fila `"Tinta, azul",2` al archivo de práctica, anota tu predicción y ejecuta otra vez. Compara con tres completas y dos incompletas. La coma dentro de las comillas pertenece al nombre. Después prueba con un CSV vacío: ambos contadores deben permanecer en cero. No necesitas modificar el programa para cada fila.
 

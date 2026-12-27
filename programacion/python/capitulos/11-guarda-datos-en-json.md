@@ -48,6 +48,8 @@ with open("pedidos.json", "x", encoding="utf-8") as archivo:
 
 Desde la terminal situada en esa carpeta ejecuta `py guarda_pedidos.py` en Windows (si tienes el iniciador Python) o `python3 guarda_pedidos.py` en Linux o macOS. No verás texto en pantalla porque no usamos `print`; abre el nuevo archivo `pedidos.json` en el editor. El contenido esperado es:
 
+<details><summary>Contrasta después de registrar tu predicción</summary>
+
 ~~~json
 [
   {
@@ -60,6 +62,8 @@ Desde la terminal situada en esa carpeta ejecuta `py guarda_pedidos.py` en Windo
   }
 ]
 ~~~
+
+</details>
 
 Si ejecutas de nuevo el programa en esa misma carpeta, `FileExistsError` indica que el archivo ya existe; conserva la copia y trabaja en otra carpeta si deseas crearlo de nuevo.
 
@@ -81,11 +85,13 @@ except FileNotFoundError:
     print("No encontré pedidos.json.")
 ~~~
 
-Salida esperada:
+<details><summary>Contrasta el resultado después de predecir</summary>
 
 ~~~text
 Pedidos: 2
 ~~~
+
+</details>
 
 El número 2 cuenta pedidos, no unidades (las cantidades suman 6). Cambia exclusivamente el archivo de práctica: sustitúyelo por una lista vacía `[]`. El resultado es `Pedidos: 0`: no hay pedidos, pero el documento es válido. Ahora escribe solo `[` y vuelve a ejecutar: falta el corchete final, y se mostrará `El documento no es JSON válido.`. Prueba con `{}`: es JSON válido, pero no es la lista que esperamos. El mensaje será `Se esperaba una lista.`. Si renombras temporalmente el documento de práctica, obtendrás el aviso de archivo ausente. Estos casos son distintos; no debemos confundir un error con cero registros.
 

@@ -86,6 +86,8 @@ Los tres retos anteriores son la práctica de este capítulo. Guarda las tres so
 
 **Validación pedagógica:** pendiente de observación con estudiantes. Las comprobaciones técnicas conservadas corresponden al código de la solución, que no fue modificado en esta revisión.
 
+**Nueva comprobación reproducible (27 de diciembre):** 13 casos, incluyendo las pruebas unitarias correspondientes cuando aplican, comprobados en Linux. [Verificador 13–18](../../../herramientas/verificar_python_13_18.py). No se certifica aprendizaje ni otros sistemas.
+
 Fuentes: [Control de flujo](https://docs.python.org/3/tutorial/controlflow.html) · [Funciones incorporadas](https://docs.python.org/3/library/functions.html).
 
 [← Capítulo 15](15-construye-un-verificador-de-archivos-sencillo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practicas-intermedias.md)

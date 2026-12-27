@@ -48,11 +48,13 @@ with open("nota-practica.txt", "r", encoding="utf-8") as archivo:
 print(contenido)
 ~~~
 
-Salida esperada:
+<details><summary>Contrasta el resultado después de predecir</summary>
 
 ~~~text
 Lápices: 4
 ~~~
+
+</details>
 
 Abre la nota también en tu editor y compara el texto. Si aparece `FileNotFoundError`, comprueba el nombre y la carpeta actual. Si aparece `IndentationError`, verifica que cada instrucción del bloque lleve cuatro espacios. La última línea no pertenece al segundo bloque.
 

@@ -45,12 +45,14 @@ print("Primer pedido:", primero, "pesos")
 print("Segundo pedido:", segundo, "pesos")
 ~~~
 
-Salida esperada:
+<details><summary>Contrasta el resultado después de predecir</summary>
 
 ~~~text
 Primer pedido: 12 pesos
 Segundo pedido: 20 pesos
 ~~~
+
+</details>
 
 Cambia 5 por 0: el segundo precio debe ser 0. Sin `print()` no verás nada, aunque las llamadas calculen. Si aparece `None` (la forma en que Python representa la ausencia de un resultado útil aquí), revisa que el cálculo esté detrás de `return` y no solo dentro de un `print()` en la función.
 

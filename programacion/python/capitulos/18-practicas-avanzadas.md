@@ -101,6 +101,8 @@ Entrega el archivo fuente, las entradas de prueba ficticias, el informe observad
 
 **Validación pedagógica:** pendiente de observación con estudiantes. Las comprobaciones técnicas conservadas corresponden al código de la solución, que no fue modificado en esta revisión.
 
+**Nueva comprobación reproducible (27 de diciembre):** 15 casos, incluyendo las pruebas unitarias correspondientes cuando aplican, comprobados en Linux. [Verificador 13–18](../../../herramientas/verificar_python_13_18.py). No se certifica aprendizaje ni otros sistemas.
+
 Fuentes: [Módulo CSV](https://docs.python.org/3/library/csv.html) · [Módulo JSON](https://docs.python.org/3/library/json.html) · [StringIO](https://docs.python.org/3/library/io.html#io.StringIO) · [Unittest](https://docs.python.org/3/library/unittest.html).
 
 Has completado el recorrido editorial; esto no demuestra automáticamente un nivel profesional. Conserva el proyecto y las pruebas; volver a explicar una decisión propia es una forma de comprobar que aprendiste.

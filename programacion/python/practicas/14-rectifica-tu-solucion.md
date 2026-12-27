@@ -33,4 +33,4 @@ Ejecuta desde la carpeta de práctica `python3 -B -m unittest -v prueba_cajas` o
 
 Fácil: calcula 0 × 8 y 3 × 8 en papel. La función puede retornar cajas * 8, con expectativas 0 y 24 en dos métodos separados (mismo esquema del ejemplo). Difícil: contrato de 7 pesos por pase: expectativas 0, 21 y 35. Una función con factor 6 falla en los casos positivos; una expectativa de 20 para tres falla aunque la regla sea correcta. No cambies ambos archivos a la vez: compara primero con el contrato y corrige solo el elemento incoherente. La prueba cero no distingue ambos factores.
 
-Las actividades nuevas están revisadas documentalmente; aún no se han ejecutado como escenarios independientes ni observado con estudiantes. La evidencia técnica histórica corresponde a los ejemplos y práctica original.
+Las variantes especificadas se comprobaron en Linux mediante el [verificador de prácticas 13–18](../../../herramientas/verificar_python_13_18.py). Consulta el estado y el alcance exacto en el capítulo; la observación pedagógica permanece pendiente.

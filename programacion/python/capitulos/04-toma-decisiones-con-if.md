@@ -47,11 +47,15 @@ else:
 
 Ejecuta en la terminal con el comando del capítulo 03, cambiando el nombre del archivo a `compra_validada.py`. Repite la ejecución por cada caso:
 
+<details><summary>Contrasta después de registrar tu predicción</summary>
+
 | Escribe en la terminal | Espera ver después de Enter |
 |---:|---|
 | `-2` | `La cantidad no puede ser negativa.` |
 | `0` | `Total: 0 pesos` |
 | `3` | `Total: 12 pesos` |
+
+</details>
 
 Si ves `IndentationError`, busca la línea que señala Python y revisa los espacios del bloque. Si tu programa muestra **un total y el aviso** con la misma entrada, comprueba que el cálculo y el último `print()` estén dentro de `else`. Con un texto que no represente un entero seguirás viendo `ValueError` al convertir; es un problema distinto.
 
