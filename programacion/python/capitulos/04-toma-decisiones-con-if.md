@@ -63,7 +63,15 @@ Si ves `IndentationError`, busca la línea que señala Python y revisa los espac
 
 Imagina una sala pequeña que admite entre dos y ocho visitantes. No es suficiente decir «válido» o «inválido»: si piden uno, necesitan otra persona; si piden nueve, deben esperar.
 
-Ya conoces `<` (menor que). `>` pregunta lo contrario: «mayor que». `==` comprueba igualdad, mientras que `=` **guarda** un valor. Con 8, `cantidad > 8` es falso y `cantidad == 8` es verdadero. `<=` significa menor o igual a y `>=` mayor o igual a; ambas comparaciones incluyen la igualdad. Por ejemplo, `8 <= 8` y `8 >= 8` son verdaderos; `8 < 8` es falso.
+Ya conoces `<` (menor que). `>` pregunta si el número de la izquierda es mayor que el de la derecha. No son negaciones entre sí: cuando ambos números son iguales, **las dos comparaciones estrictas son falsas**. `==` comprueba igualdad, mientras que `=` guarda un valor. `<=` significa menor o igual a y `>=` mayor o igual a; estas dos comparaciones sí incluyen la igualdad.
+
+| Cantidad | `cantidad < 8` | `cantidad > 8` | `cantidad == 8` | `cantidad <= 8` | `cantidad >= 8` |
+|---:|---|---|---|---|---|
+| 7 | Verdadero | Falso | Falso | Verdadero | Falso |
+| 8 | Falso | Falso | Verdadero | Verdadero | Verdadero |
+| 9 | Falso | Verdadero | Falso | Falso | Verdadero |
+
+Si solo sabes que un número no es menor que ocho, aún puede ser igual a ocho o mayor. Usa la igualdad para comprobar los límites; prueba también un valor situado dentro del intervalo permitido, no solo sus extremos.
 
 Lee `elif` como «si lo anterior no se cumplió, prueba esta otra condición». Una cadena `if / elif / else` comprueba las condiciones en orden y ejecuta **solamente el primer bloque cuya condición es verdadera**; si ninguna lo es, ejecuta `else`. No son tres preguntas independientes.
 
@@ -85,7 +93,7 @@ else:
 
 </details>
 
-Antes de abrir la evaluación A, ensaya una sala de 3 a 5 personas. Qué debe ocurrir con 2, 3, 5 y 6? No copies el resultado de la sala anterior: cambia ambos límites y verifica que las cuatro entradas recorren las ramas correctas.
+Antes de abrir la evaluación A, ensaya una sala de 3 a 5 personas. Qué debe ocurrir con 2, 3, 4, 5 y 6? No copies el resultado de la sala anterior: cambia ambos límites y verifica que las cuatro entradas recorren las ramas correctas.
 
 ### ¿Cuándo usarlo?
 
@@ -152,11 +160,11 @@ else:
     print("Total:", total, "pesos")
 ~~~
 
-Cambia **un solo operador de comparación** para que cumpla la regla. Conserva el precio y los avisos. Entrega el archivo corregido y tu tabla de predicción, salida original y salida corregida para las cuatro entradas; explica por qué el caso del límite permite detectar el error. Si necesitas ayuda, abre las [pistas del repaso](../practicas/04-pistas.md#repaso-30-días--estacionamiento); solo después de intentarlo consulta la [rectificación](../practicas/04-rectifica-tu-solucion.md#repaso-30-días--estacionamiento).
+Cambia **un solo operador de comparación** para que cumpla la regla. Conserva el precio y los avisos. Entrega el archivo corregido y tu tabla de predicción, salida original y salida corregida para las cuatro entradas; explica qué entrada permite detectar el error y por qué. Si necesitas ayuda, abre las [pistas del repaso](../practicas/04-pistas.md#repaso-30-días--estacionamiento); solo después de intentarlo consulta la [rectificación](../practicas/04-rectifica-tu-solucion.md#repaso-30-días--estacionamiento).
 
 Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
 
-**Comprobación del repaso de 30 días (27/12/2026):** [ocho ejecuciones desde los dos bloques publicados](../practicas/verificar_repaso_04.py) con Python 3.12.16/Linux, cuatro entradas en cada versión. Se confirmó que el original falla únicamente en el límite de cuatro de los casos comprobados; la corrección cumple los cuatro, sin errores de ejecución. No se certifican otros sistemas ni aprendizaje real.
+**Comprobación técnica del repaso:** [evidencia y resultados](../practicas/04-rectifica-tu-solucion.md#validacion-del-repaso), consulta solo después de resolver.
 
 **Validación 3.0 (27/12/2026):** 10 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente.
 

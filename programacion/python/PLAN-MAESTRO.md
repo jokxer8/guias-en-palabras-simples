@@ -33,7 +33,7 @@ Los 18 capítulos se revisaron con el nuevo estándar; las prácticas de cada le
 
 Verificación de esta revisión: en Linux con Python 3.12.16, 88 procesos de soluciones 01–12, más 27 procesos y tres unitarias de las evaluaciones acumulativas. Los ejemplos y soluciones de 13–18 conservan las comprobaciones de las ediciones anteriores; otras variantes están pendientes. No se observó a estudiantes.
 
-## Recorrido recomendado 3.1: evalúa antes de avanzar
+## Recorrido recomendado 3.2: evalúa antes de avanzar
 
 | Capítulos | Encargo | Refuerzo |
 |---|---|---|
@@ -47,3 +47,7 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.md) para identific
 **Control de la edición 3.1:** 56 comprobaciones del [verificador directo](practicas/verificar_evaluaciones_3_1.py) en Linux/Python 3.12.16, incluidas cuatro mutaciones detectadas. Las comprobaciones históricas de 88 procesos (01–12) y 64 controles (13–18) se repitieron sin fallos; no se suman como casos distintos automáticamente. Windows/macOS, nuevas variantes de repaso y observación de estudiantes pendientes.
 
 **Contraprueba puntual del repaso 04 (27/12/2026):** [ocho procesos](practicas/verificar_repaso_04.py) desde el programa defectuoso publicado y su rectificación separada, en Python 3.12.16/Linux. El caso de cuatro vehículos distingue ambas versiones; no cambia el recorrido ni certifica otros repasos.
+
+**Tercera auditoría (27/12/2026):** los cuatro módulos mantienen su recorrido. Sus [pistas independientes](practicas/EVALUACIONES-PISTAS.md) ya no muestran las soluciones. El módulo A comprueba valores interiores y sus extremos, el D distingue pruebas unitarias e integración y verifica los estados y la integridad del CSV. Consulta la [evidencia técnica posterior al intento](practicas/EVALUACIONES-RECTIFICACION.md#validacion-tecnica), incluidos casos deliberadamente defectuosos detectados. Se conserva la ruta base completa de 18 capítulos; observación pedagógica y otros entornos pendientes.
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

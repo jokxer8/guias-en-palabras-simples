@@ -74,7 +74,7 @@ def main():
     modulo = capbloque(12, 'def etiquetas(cajas):')
     check("12 importación sin efecto", run(code, files={"calculos.py": modulo})[:2], (0, "6\n"))
     # Evaluations: extract exact Markdown solutions instead of maintaining separate implementation.
-    code_a, code_b, reglas, lector, verificador, unitarias = bloques(EVAL.read_text())
+    code_a, segunda_a, code_b, reglas, lector, verificador, unitarias = bloques(EVAL.read_text())
     for n, expect in [(-1, "Cantidad insuficiente"), (0, "Cantidad insuficiente"),
                       (1, "Total: 7"), (6, "Total: 42"), (7, "Cantidad excedida")]:
         ret, out, _, _ = run(code_a, inputs=f"{n}\n")
@@ -133,8 +133,8 @@ def main():
     # Actual unit tests extracted from the evaluation.
     ret,out,err,_=run("import unittest\nif __name__ == '__main__': unittest.main(module='test_verificador')\n",
                       files={"test_verificador.py":unitarias,"verificador.py":verificador})
-    check("D pruebas unitarias exactas", ret, 0)
-    if "Ran 3 tests" not in err:
+    check("D grupo de pruebas exactas", ret, 0)
+    if "Ran 24 tests" not in err:
         raise AssertionError(err)
     # Deliberate old-style duplicate rejection (mutation) must fail exact published unit test.
     mutant=verificador.replace("    validas = 0","    codigos = []\n    validas = 0",1).replace(
@@ -146,7 +146,7 @@ def main():
         raise AssertionError(err)
     for name in CASOS:
         print("OK", name)
-    print(f"{len(CASOS)} comprobaciones, incluidas detecciones de cuatro reglas deliberadamente defectuosas y un grupo de tres unitarias. {sys.version.split()[0]}.")
+    print(f"{len(CASOS)} comprobaciones, incluidas detecciones de cuatro reglas deliberadamente defectuosas y un grupo de 11 unitarias y 13 pruebas de integración. {sys.version.split()[0]}.")
 
 
 if __name__ == "__main__":
