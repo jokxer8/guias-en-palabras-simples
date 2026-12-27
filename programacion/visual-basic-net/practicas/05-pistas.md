@@ -1,38 +1,95 @@
 # 05 · Pistas graduales
 
-[← Capítulo](../capitulos/05-fechas-listas-arreglos-y-enumeraciones.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/05-fechas-listas-arreglos-y-enumeraciones.md) · [Rectifica tu solución](05-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-Date.AddDays retorna otra fecha; índices empiezan en 0; Enum representa estados.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+AddDays devuelve nueva fecha
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Construye la fecha con año, mes y día.
-2. Segundo elemento significa índice 1.
-3. Cuenta grupos con Count, no con Length.
-4. Compara el estado con el miembro de la enumeración.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Cuál es el día posterior al 10?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Se usa Count en arreglo como si fuera lista: revisa diferencia Length y Count según objeto. No copies la solución; prueba una hipótesis cada vez.
+Distingue índice de turno de fecha
 
 </details>
 
-[Rectifica tu solución](05-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+fecha.AddDays(1) y turnos(...)
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+List crece y Enum fija categorías
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cómo saber cuántos grupos después de agregar tres?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Guarda segundo turno y recuento
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+grupos.Count y EstadoSala.Ocupada
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+Array y lista tienen medidas diferentes
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué colección crece al añadir un nombre?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra turnos.Length y nombres.Count antes/después
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+nombres.Add("...")
+
+</details>

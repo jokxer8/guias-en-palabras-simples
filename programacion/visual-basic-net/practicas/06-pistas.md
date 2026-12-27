@@ -1,37 +1,95 @@
 # 06 · Pistas graduales
 
-[← Capítulo](../capitulos/06-bucles-y-diccionarios.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/06-bucles-y-diccionarios.md) · [Rectifica tu solución](06-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-Recorre pares clave/valor y acumula `Value`.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+TryGetValue devuelve éxito por separado
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-- Usa claves A1, A2, A3.
-- Acumula valores con For Each.
-- Utiliza TryGetValue y dos ramas para distinguir el cero de la ausencia.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+B existe aunque vale cero?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: La consulta de código inexistente falla: comprueba TryGetValue en lugar de indexador directo. No copies la solución; prueba una hipótesis cada vez.
+Declara variable valor y registra Boolean
 
 </details>
 
-[Rectifica tu solución](06-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+If cupos.TryGetValue("B", valor) Then
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+Values contiene cantidades
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué diferencia hay entre aula sin cupo y ausente?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Recorre y acumula cantidades, consulta aparte
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+For Each cantidad As Integer In cupos.Values
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+Una clave desconocida no contiene valor
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué cambia tras añadir W=3?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Calcula antes/después y revisa resultado Boolean
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+cupos.TryGetValue("...", valor)
+
+</details>

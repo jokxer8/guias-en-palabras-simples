@@ -119,16 +119,13 @@ Dos estantes independientes capacidad 5; solicita 0,4,1,2 en primero y 3 en segu
 
 **Aceptación:** Registra estado y Boolean tras cada petición de dos instancias; demuestra que el rechazo conserva estado y no afecta a la otra.
 
-### Evaluación acumulativa
-
-Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba rechazo no muta estado; objetos independientes. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Casillero con capacidad 4, intenta ocupar 3 y 2, verifica estados.
+- En 7 días: Dos cajas de 5; solicita 4,2,0 en primera y 2 en segunda, prueba rechazos.
+- En 30 días: Dos estantes de 6; intenta ocupar 6,1,0 en primero, 3 en segundo y demuestra que rechazo conserva los dos estados.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 - [Pistas](../practicas/08-pistas.md)
@@ -141,3 +138,13 @@ Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#m
 Fuentes: [Objetos y clases](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/objects-and-classes/) · [Propiedades](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/property-statement) · [Índice](https://goalkicker.com/VisualBasic_NETBook/). Se consultó el índice de GoalKicker como orientación editorial; ejemplos y diagramas originales.
 
 [← Capítulo 07](07-funciones-byval-byref-y-recursion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Genéricos y LINQ
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+## Antes de pasar al siguiente módulo
+
+Comprueba estas capacidades: Date.AddDays, índice, recuento y estado Enum; Diferencia cero existente de ausencia; Comprueba ByRef/ByVal y caso base; Rechazo no muta estado; objetos independientes.
+
+[Evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) · [Rúbrica acumulativa (100 puntos)](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo de este módulo](05-fechas-listas-arreglos-y-enumeraciones.md) · [Rectificación después de intentar](../practicas/EVALUACIONES-RECTIFICACION.md#modulo-2). Intenta sin ayuda; anota pistas o solución consultadas. Puedes continuar libremente, pero si faltan requisitos esenciales vuelve al tramo de refuerzo y repite con sus nuevos datos antes de declarar autonomía.
+
+[Volver al índice de la guía](README.md).

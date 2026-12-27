@@ -6,26 +6,45 @@ Consulta estas alternativas cuando tengas una predicción y un intento. No const
 
 <details><summary>Reto fácil · Respuesta y razonamiento</summary>
 
-Dim cajas As Integer = 3 y `Dim total = cajas * piezas`; resultado 21.
+Dentro de Main:
 
+~~~vb
+Dim cajas As Integer = 3
+Dim piezas As Integer = 7
+Dim total = cajas * piezas
+Console.WriteLine(total)
+~~~
+21; el tipo del producto se deduce Integer si Option Infer está activo.
+
+**Si tu intento falla:** No uses texto "3" como dato numérico si quieres comprobar tipos.
 </details>
 
 <details><summary>Reto intermedio · Solución orientativa</summary>
 
 Dentro de Main escribe `Dim hojas As Integer = 6`, `Dim etiquetas As Integer = 8`, `Dim total = hojas * etiquetas` y `System.Console.WriteLine(total)`. Debe verse 48; si hojas vale 0 debe verse 0. Mantén las opciones y el módulo del ejemplo. El tipo de total se deduce como Integer.
 
-Compara tu predicción, tus instrucciones y el resultado observado. Si no coinciden, cambia una sola cosa a la vez y vuelve a comprobar.
-
+**Si tu intento falla:** Un resultado constante 48 no responde a cero hojas.
 </details>
 
 <details><summary>Reto difícil · Contraste, corrección y límites</summary>
 
-24+6=30; `Integer` no acepta ese texto implícitamente con Strict; no uses conversión para ocultarlo.
+Dentro de Main con Option Strict On en primer nivel:
+
+~~~vb
+Dim paquetesA As Integer = 4
+Dim piezasA As Integer = 6
+Dim paquetesB As Integer = 3
+Dim piezasB As Integer = 2
+Dim total = paquetesA * piezasA + paquetesB * piezasB
+Console.WriteLine(total)
+~~~
+24+6=30. Sustituye solo asignación de paquetesA por "cuatro" en una copia: Option Strict On debe rechazarla. No conviertas el texto forzadamente; corrige al entero 4 y recompila.
 
 **Diagnóstico orientativo:** El código acepta demasiadas conversiones: verifica `Option Strict On` y mensaje de compilador.
 
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
+**Si tu intento falla:** El compilador debe advertir texto a Integer: no ocultes el fallo con conversiones forzadas.
 </details>
 
 Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+
+**Un intento nuevo sin consultar:** Declara 4 cajas de 5, calcula total con tipo inferido. Conserva tu predicción y registra qué ocurrió.

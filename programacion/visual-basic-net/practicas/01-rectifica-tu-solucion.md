@@ -6,26 +6,38 @@ Consulta estas alternativas cuando tengas una predicción y un intento. No const
 
 <details><summary>Reto fácil · Respuesta y razonamiento</summary>
 
-`Console.WriteLine("Turno abierto")` produce línea sin comillas.
+Dentro de `Sub Main()` del proyecto de consola del capítulo:
 
+~~~vb
+Console.WriteLine("Turno abierto")
+~~~
+Turno abierto, sin comillas. Guarda y compila antes de ejecutar; confirma que aparece la línea.
+
+**Si tu intento falla:** No escribas el saludo fuera de comillas: el compilador interpretará nombres.
 </details>
 
 <details><summary>Reto intermedio · Solución orientativa</summary>
 
 La instrucción será `System.Console.WriteLine("Revisión de inventario")`. Debe salir una línea sin comillas. Si falta la comilla final, el compilador no reconoce el literal completo; vuelve a ponerla y comprueba el nuevo resultado.
 
-Compara tu predicción, tus instrucciones y el resultado observado. Si no coinciden, cambia una sola cosa a la vez y vuelve a comprobar.
-
+**Si tu intento falla:** Si falta comilla, no hay compilación nueva válida; restaura delimitador y vuelve a construir.
 </details>
 
 <details><summary>Reto difícil · Contraste, corrección y límites</summary>
 
-Dos `Console.WriteLine`, orden de instrucciones controla salida; mensaje del compilador indica el literal incompleto.
+Dentro de Main:
+
+~~~vb
+Console.WriteLine("Recibido")
+Console.WriteLine("Cerrado")
+~~~
+El orden es Recibido, Cerrado. Invierte líneas para que se muestre Cerrado, Recibido. Retira temporalmente la comilla final de "Recibido": registra diagnóstico del compilador, restaura y vuelve a construir; no abras binario anterior tras fallo.
 
 **Diagnóstico orientativo:** El programa viejo sigue apareciendo: verifica proyecto de inicio, compilación y guardado.
 
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
+**Si tu intento falla:** Si el programa viejo sigue apareciendo, confirma guardado y proyecto seleccionado antes de cambiar código.
 </details>
 
 Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+
+**Un intento nuevo sin consultar:** Muestra «Aula abierta» en programa nuevo. Conserva tu predicción y registra qué ocurrió.
