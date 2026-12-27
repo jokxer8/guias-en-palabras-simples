@@ -1,16 +1,32 @@
 # 06 · Rectifica tu solución
 
-[← Capítulo](../capitulos/06-lee-archivos-rutas-y-zip.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/06-lee-archivos-rutas-y-zip.md) · [Pistas](06-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Lectura</summary>
 
-Texto leído Prueba; ruta creada dentro de laboratorio, no máquina ajena.
+Se recupera Prueba. Si leyó otro archivo, comprueba ruta absoluta y nombre; no sobrescribas existente.
 
 </details>
 
-<details><summary>Reto intermedio · Solución orientativa</summary>
+<details>
+<summary>Intermedia · ZIP</summary>
+
+Inventario Mesa: 2 y notas Revisado coinciden. Cambiar copia a «Pendiente» difiere solo de notas original; verifica origen.
+
+</details>
+
+<details>
+<summary>Difícil · Destino</summary>
+
+A y B se recuperan; cambia A extraída y coteja B igual. Si falla por ruta existente, regístrala y usa destino nuevo; no elimines archivo anterior.
+
+</details>
+
+<details>
+<summary>Implementación orientativa del reto intermedio</summary>
 
 Dentro de Main, conserva las líneas de creación de raiz y origen del ejemplo. Sustituye la parte de escritura y compresión por:
 
@@ -38,14 +54,4 @@ Esperamos True, True y False. La comparación de texto verifica contenido lógic
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
-
-Antes dos textos iguales y después una discrepancia; original no cambia; carpeta separada evita sobrescribir.
-
-**Diagnóstico orientativo:** ZIP falla porque destino existe o está dentro del origen: revisa rutas, usa destino único, no borres nada automático.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
-</details>
-
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

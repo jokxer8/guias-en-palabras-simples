@@ -1,6 +1,6 @@
 # 04 · Organiza datos con colecciones, tipos y LINQ
 
-[← Capítulo 03](03-trabaja-con-texto-fechas-y-cultura.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-entiende-memoria-gc-y-jit.md)
+[← Capítulo 03](03-trabaja-con-texto-fechas-y-cultura.md)
 
 Una biblioteca quiere identificar las estanterías que necesitan reposición. Las cantidades ya están en memoria. En vez de imprimir todos los números, construiremos una consulta que seleccione solo las cantidades pequeñas y las recorra.
 
@@ -20,8 +20,8 @@ Una biblioteca quiere identificar las estanterías que necesitan reposición. La
 - `var` deja que el compilador deduzca el tipo de la variable mediante lo asignado. No equivale a cambiar de tipo libremente.
 - LINQ permite expresar consultas con C#. `using System.Linq;` habilita los métodos de consulta.
 - `Where` filtra elementos sin cambiar la lista de origen; `cantidad => cantidad < 5` es una función pequeña llamada expresión lambda. A la izquierda de la flecha `=>` está el nombre del elemento recibido; a la derecha, la condición. El signo menor `<` aquí compara dos valores y responde verdadero o falso. La consulta no se ejecuta inmediatamente: la enumeramos con foreach.
-- `OrderBy(cantidad => cantidad)` prepara el orden ascendente. El punto encadena métodos, los paréntesis guardan la expresión que entregamos. 
-- `foreach (int cantidad in pendientes)` recorre cada entero de la consulta; `in` separa la variable de la colección recorrida. Cada vuelta ejecuta el bloque entre llaves. `Count()` obtiene el número de elementos que devuelve la consulta. 
+- `OrderBy(cantidad => cantidad)` prepara el orden ascendente. El punto encadena métodos, los paréntesis guardan la expresión que entregamos.
+- `foreach (int cantidad in pendientes)` recorre cada entero de la consulta; `in` separa la variable de la colección recorrida. Cada vuelta ejecuta el bloque entre llaves. `Count()` obtiene el número de elementos que devuelve la consulta.
 - Las palabras `using`, `class`, `static`, `void`, `Main()`, `int`, `=`, `;`, comillas, paréntesis y Console.WriteLine ya se explicaron en los capítulos anteriores.
 
 ### ¿Por qué?
@@ -108,16 +108,15 @@ Un lote [8,2,8,0,1] pide menores o iguales a 2 ordenados; luego límite -1; just
 
 **Aceptación:** Verifica conjunto y recuento para los dos umbrales, incluido resultado vacío; explica el error de recorrer la lista original.
 
-### Evaluación acumulativa
-
-Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
-
 ### Comprueba lo aprendido y vuelve a practicar
 
 - Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Filtra [9,2,5,2] por <=5 y ordena; compara duplicados y recuento cuando límite es 1.
+- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a List, Where, OrderBy y Count.
+- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
@@ -128,4 +127,10 @@ Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#m
 
 Fuentes: [Introducción a LINQ](https://learn.microsoft.com/en-us/dotnet/csharp/linq/) · [List<T>](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=netframework-4.8) · [Where](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.where?view=netframework-4.8).
 
-[← Capítulo 03](03-trabaja-con-texto-fechas-y-cultura.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-entiende-memoria-gc-y-jit.md)
+[← Capítulo 03](03-trabaja-con-texto-fechas-y-cultura.md)
+
+## Antes de continuar: evaluación del módulo 1
+
+Acabas de practicar List, Where, OrderBy y Count. Comprueba que puedes explicar y aplicar esa idea y resolver las demás capacidades del módulo sin copiar. [Realiza la evaluación](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) y aplica la [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Las pistas pueden consultarse después del primer intento, registrando el grado de ayuda; la solución se reserva para rectificar. Si no puedes justificar una respuesta, revisa [este capítulo de refuerzo](04-organiza-datos-con-colecciones-tipos-y-linq.md) y repite la [recuperación del módulo](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
+
+**Siguiente:** [Siguiente · capítulo 05](05-entiende-memoria-gc-y-jit.md) cuando hayas terminado las prácticas.

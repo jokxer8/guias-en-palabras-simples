@@ -18,10 +18,10 @@ Un taller necesita conservar una lista pequeña de materiales en un archivo y co
 - `using System.IO;` permite trabajar con archivos y rutas. `Path.GetTempPath()` devuelve la ubicación temporal del usuario; `Path.Combine` une segmentos de ruta con el separador correcto. Sus argumentos se separan por comas.
 - `Guid.NewGuid().ToString("N")` crea un identificador nuevo y lo convierte a texto sin guiones. La suma `+` entre textos los concatena. Así evitamos reutilizar una carpeta anterior.
 - `Directory.CreateDirectory` crea la carpeta indicada y sus padres si faltan. Llama al método con la ruta entre paréntesis.
-- `File.WriteAllText(ruta, texto)` crea o reemplaza un archivo textual; hazlo solo en el directorio nuevo. ReadAllText lee todo su texto y cierra el archivo. 
+- `File.WriteAllText(ruta, texto)` crea o reemplaza un archivo textual; hazlo solo en el directorio nuevo. ReadAllText lee todo su texto y cierra el archivo.
 - `using System.IO.Compression;` aporta ZipFile. Para .NET Framework 4.8, agrega mediante Referencias del proyecto los ensamblados disponibles System.IO.Compression y System.IO.Compression.FileSystem. Una referencia permite compilar con una biblioteca ya disponible; no instales dependencias.
 - CreateFromDirectory empaqueta una carpeta; el ZIP debe estar fuera de ella. ExtractToDirectory recupera archivos en un destino separado que no contiene archivos previos. Aquí solo se extrae nuestro ZIP, no uno desconocido.
-- `==` comprueba igualdad. Cuando compara dos strings, devuelve True si su contenido textual coincide. `=` asigna, no compara. 
+- `==` comprueba igualdad. Cuando compara dos strings, devuelve True si su contenido textual coincide. `=` asigna, no compara.
 
 ### ¿Por qué?
 
@@ -108,9 +108,12 @@ Guarda dos notas originales ficticias, comprime en ZIP fuera de origen y extrae 
 ### Comprueba lo aprendido y vuelve a practicar
 
 - Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Diseña origen con a.txt="Uno", b.txt="Dos"; ZIP externo y extracción nueva. Cambia solo b extraído a "Tres"; establece qué texto difiere.
+- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Path, File, ZIP y extracción.
+- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
@@ -122,3 +125,5 @@ Guarda dos notas originales ficticias, comprime en ZIP fuera de origen y extrae 
 Fuentes: [Path.Combine](https://learn.microsoft.com/en-us/dotnet/api/system.io.path.combine?view=netframework-4.8) · [File.WriteAllText](https://learn.microsoft.com/en-us/dotnet/api/system.io.file.writealltext?view=netframework-4.8) · [ZipFile](https://learn.microsoft.com/en-us/dotnet/api/system.io.compression.zipfile?view=netframework-4.8).
 
 [← Capítulo 05](05-entiende-memoria-gc-y-jit.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-gestiona-ajustes-expresiones-regulares-y-cache.md)
+
+**Siguiente:** [Siguiente · capítulo 07](07-gestiona-ajustes-expresiones-regulares-y-cache.md) cuando hayas terminado las prácticas.

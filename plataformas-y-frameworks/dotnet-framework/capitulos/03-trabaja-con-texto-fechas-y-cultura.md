@@ -1,6 +1,6 @@
 # 03 · Trabaja con texto, fechas y cultura
 
-[← Capítulo 02](02-crea-y-ejecuta-un-proyecto-framework.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 04 →](04-organiza-datos-con-colecciones-tipos-y-linq.md)
+[← Capítulo 02](02-crea-y-ejecuta-un-proyecto-framework.md)
 
 En una librería, un precio debe conservar su valor aunque cambie el separador decimal que usamos al mostrarlo. También queremos limpiar espacios de un título y representar la fecha de una entrega sin ambigüedad. Hoy aprenderás a separar el dato de su presentación.
 
@@ -113,9 +113,12 @@ Un insumo «  Cinta  » vence el 3 de marzo de 2027 y vale 12.30; presenta fecha
 ### Comprueba lo aprendido y vuelve a practicar
 
 - Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Presenta "  Sol  ", fecha 2027-06-01, 2.50 con culturas en-US, es-ES; predice diferencia de separador.
+- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Trim, DateTime y CultureInfo.
+- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
@@ -126,4 +129,6 @@ Un insumo «  Cinta  » vence el 3 de marzo de 2027 y vale 12.30; presenta fecha
 
 Fuentes: [Formato de fechas](https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings) · [Formatos personalizados de números](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-numeric-format-strings).
 
-[← Capítulo 02](02-crea-y-ejecuta-un-proyecto-framework.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 04 →](04-organiza-datos-con-colecciones-tipos-y-linq.md)
+[← Capítulo 02](02-crea-y-ejecuta-un-proyecto-framework.md)
+
+**Siguiente:** [Siguiente · capítulo 04](04-organiza-datos-con-colecciones-tipos-y-linq.md) cuando hayas terminado las prácticas.

@@ -1,31 +1,28 @@
 # 07 · Rectifica tu solución
 
-[← Capítulo](../capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md) · [Pistas](07-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Patrón</summary>
 
-AB válida, A y ab inválidas si patrón `\A[A-Z]{2}\z` sin IgnoreCase.
-
-</details>
-
-<details><summary>Reto intermedio · Solución orientativa</summary>
-
-Usa `value="\A[A-Z][0-9]{4}\z"` en el elemento add de App.config, con una sola barra invertida en cada ancla. C1234 produce True, True, True; CC1234 y c1234 producen False, False, True. Cada ejecución utiliza una caché distinta del proceso anterior.
-
-**Comprobación:** resultado esperado por revisión documental; ejecución pendiente.
+AB válido; A y ab inválidos. Si usas [A-Z]+ sin longitud fija acepta A. Si usas IgnoreCase acepta ab; evita ambas opciones.
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
+<details>
+<summary>Intermedia · Letra y cuatro dígitos</summary>
 
-Con patrón `\A[0-9]{3}\z`, solo 123 cumple; tras quitar caché consulta no recupera; no es persistencia.
-
-**Diagnóstico orientativo:** Código válido no se recupera: comprueba primero patrón y luego clave/caducidad de caché.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
+C1234 válido; CC1234 y c1234 inválidos; retirada de C1234 deja ausencia (null). No es persistencia.
 
 </details>
 
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+<details>
+<summary>Difícil · Tres dígitos</summary>
+
+Solo 123 válido. Si válido pero absent, distingue no agregado, clave distinta y retirada/expiración; inspecciona primero cache.Contains. No confundas ausencia con valor cero.
+
+</details>
+
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

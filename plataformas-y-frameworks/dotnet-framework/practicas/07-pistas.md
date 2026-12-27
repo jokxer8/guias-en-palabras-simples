@@ -1,37 +1,95 @@
-# 07 · Pistas graduales
+# 07 · Pistas progresivas
 
-[← Capítulo](../capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md) · [Rectificación](07-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil · Patrón
 
-Anclas cubren toda entrada, cuantificador indica cantidad; cache es temporal.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Anclas regex restringen toda la cadena.
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Usa [A-Z] una sola vez y [0-9]{4}; conserva las anclas absolutas.
-2. Cambia el valor de codigo, no el nombre de la clave en App.config.
-3. Observa qué línea comprueba validación y cuál comprueba caché.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+AB, A, ab: cuáles tienen dos mayúsculas ASCII?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Código válido no se recupera: comprueba primero patrón y luego clave/caducidad de caché. No copies la solución; prueba una hipótesis cada vez.
+Separa longitud y conjunto permitido.
 
 </details>
 
-[Rectifica tu solución](07-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Patrón \A[A-Z]{2}\z; evalúa cada cadena.
+
+</details>
+
+## Intermedia · Letra y cuatro dígitos
+
+<details>
+<summary>Pista 1</summary>
+
+Las llaves indican número de repeticiones.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+C1234 tiene una letra y cuatro dígitos; C C1234 no.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra cadena, IsMatch, caché antes/después de Remove.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+En copia App.config usa \A[A-Z][0-9]{4}\z; agrega solo válidos.
+
+</details>
+
+## Difícil · Tres dígitos
+
+<details>
+<summary>Pista 1</summary>
+
+El patrón no garantiza que la clave haya sido guardada.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+123,12,A12: qué pasa en cada caso?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra tres resultados y existencia de clave antes/tras retirar.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+\A[0-9]{3}\z; agrega 123; consulta y retira; consulta otra vez.
+
+</details>

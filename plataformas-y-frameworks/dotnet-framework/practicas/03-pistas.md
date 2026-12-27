@@ -1,38 +1,95 @@
-# 03 · Pistas graduales
+# 03 · Pistas progresivas
 
-[← Capítulo](../capitulos/03-trabaja-con-texto-fechas-y-cultura.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/03-trabaja-con-texto-fechas-y-cultura.md) · [Rectificación](03-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil · Culturas
 
-`Trim` elimina extremos; `DateTime` representa fecha; `ToString` representa sin cambiar dato.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Trim quita espacios exteriores.
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Representa la fecha con tres enteros, no con una cadena ambigua.
-2. Usa Trim antes de presentar la descripción.
-3. Recuerda el sufijo m y las dos culturas.
-4. Predice qué se modifica al cambiar solo el precio.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Mesa conserva cuatro letras; 7.5 puede verse con punto o coma.
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: El precio aparece con coma: comprueba cultura de formato antes de concluir que cambió el número. No copies la solución; prueba una hipótesis cada vez.
+Anota valor decimal y dos formas visibles.
 
 </details>
 
-[Rectifica tu solución](03-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Usa .Trim(), valor decimal y ToString con cultura del ejemplo.
+
+</details>
+
+## Intermedia · Fecha fija
+
+<details>
+<summary>Pista 1</summary>
+
+DateTime con año,mes,día conserva el dato.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué fecha corresponde a 2027,2,14?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra papel blanco, fecha y dos salidas de precio 4.25 y 0.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Construye fecha explícita y formato; usa decimal 4.25m y culturas.
+
+</details>
+
+## Difícil · Coma
+
+<details>
+<summary>Pista 1</summary>
+
+Separador depende de cultura, no corrupción.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cinta, fecha 3 de marzo y 12.30 deben conservarse.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Comprueba cultura explícita, usa caso cero además de 12.30.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Trim, DateTime(2027,3,3), decimal y ToString("F2",cultura).
+
+</details>

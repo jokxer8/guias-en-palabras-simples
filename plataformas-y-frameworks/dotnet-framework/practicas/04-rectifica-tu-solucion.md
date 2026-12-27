@@ -1,29 +1,28 @@
 # 04 · Rectifica tu solución
 
-[← Capítulo](../capitulos/04-organiza-datos-con-colecciones-tipos-y-linq.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/04-organiza-datos-con-colecciones-tipos-y-linq.md) · [Pistas](04-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Selección</summary>
 
-[4,7], 2; lista inicial permanece.
-
-</details>
-
-<details><summary>Reto intermedio · Solución orientativa</summary>
-
-Con `new List<int> { 12, 3, 8, 1, 5 }` y `Where(cantidad => cantidad < 6).OrderBy(cantidad => cantidad)`, la consola debe mostrar 1, 3 y 5 en líneas separadas y Pendientes: 3. Al usar cantidad < 1 no habrá líneas de cantidades y Pendientes: 0. No se borró nada: el grupo original conserva los cinco elementos. Anota el resultado o la ejecución pendiente.
+4,7 y 2; original 4,1,7. Si imprimes 1, revisa predicado.
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
+<details>
+<summary>Intermedia · Vacío</summary>
 
-[0,1,2], conteo 3; luego vacío, lista original no se borra; `Where`/`OrderBy`/`ToList`.
-
-**Diagnóstico orientativo:** Se imprime lista original en vez de consulta: revisa variable usada al recorrer.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
+1,3,5 (3); segundo vacío (0). Si con límite 1 sale 1 usaste <=. Si cuentas 5 consultaste original.
 
 </details>
 
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+<details>
+<summary>Difícil · Diagnóstico</summary>
+
+0,1,2 y 3; -1 arroja 0. Si imprimes cinco filas, revisa variable recorrida y conserva lista original.
+
+</details>
+
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.
