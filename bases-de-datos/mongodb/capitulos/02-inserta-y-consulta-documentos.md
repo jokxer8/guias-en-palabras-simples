@@ -51,7 +51,7 @@ Insertar dos fichas ficticias, reconocer sus identificadores y consultar una con
 
 Dentro de mongosh, en un motor desechable autorizado:
 
-```javascript
+```text
 use biblioteca_lab
 db.getName()
 show collections
@@ -99,8 +99,6 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Difícil | En colección desechable crea 1/Mapa/true,2/Regla/false,3/Atlas/"true" (cadena) con campo disponible. Compara filtros, intenta insertar 1/Otro/false y verifica documentos que quedaron. | Compara booleano con texto, captura rechazo de ID repetido y confirma datos previos sin cambios. |
 
 [Pistas progresivas](../practicas/02-pistas.md) · [Rectifica tus resultados](../practicas/02-rectifica-tu-solucion.md)
-
-**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
 
 **Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. { } crean documento, : asocia campo y valor, [] lista fichas. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 

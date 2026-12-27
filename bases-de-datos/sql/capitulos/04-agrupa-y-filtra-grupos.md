@@ -65,7 +65,13 @@ Cambia solo HAVING para pedir dos mediciones numéricas y observa la sala que de
 
 Contexto y datos ficticios: Añade ('Sur',15,'hecha') y ('Sur',NULL,'hecha') a revisiones del ejemplo.
 
-**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+**Datos preparados para los retos (no son una solución):** abre una sesión SQLite nueva en memoria como en [Preparación desde cero](../PREPARA-TU-ENTORNO.md), donde se explican CREATE, tipos, INSERT y sus signos. Copia solo este bloque una vez. Crear e insertar por cuenta propia se aprende en el capítulo 08; aquí debes comprender los datos y escribir las consultas, no memorizar la preparación. En papel, utiliza esas mismas filas sin ejecutar nada.
+
+<!-- datos-contraprueba:sql-04 -->
+~~~sql
+CREATE TEMP TABLE revisiones(sala TEXT,minutos INTEGER,estado TEXT);
+INSERT INTO revisiones VALUES ('Este',12,'hecha'),('Este',18,'hecha'),('Este',99,'pendiente'),('Norte',10,'hecha'),('Norte',NULL,'hecha'),('Sur',25,'hecha'),('Sur',15,'hecha'),('Sur',NULL,'hecha');
+~~~
 
 Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
 

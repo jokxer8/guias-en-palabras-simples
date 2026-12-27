@@ -26,7 +26,7 @@ Distinguir los nombres de columnas, los tipos de datos y un valor que no está r
 
 El dato se escribe como texto (`'007'`) y la columna `TEXT` lo conserva así; por eso no pierde sus ceros. `INTEGER` representa un conteo. `AS` cambia la etiqueta del resultado, no el nombre guardado en la tabla. En SQLite, el tipo declarado orienta el almacenamiento; una tabla ordinaria no hace obligatorio el tipo de todas las entradas.
 
-**Antes de ejecutar:** `WHERE` decide qué filas pasan. `IS NULL` busca la ausencia: no se compara con `=`. Mira las tres filas e identifica el código que pasará y el que quedará fuera por tener un cero registrado.
+**Antes de ejecutar:** `WHERE` decide qué filas pasan. Si escribes `WHERE revisiones = 2`, preguntas si el valor conocido es igual a dos; solo pasa el código 105. `IS NULL` busca la ausencia: no se compara con `=`. Por ejemplo, `WHERE revisiones IS NOT NULL` es la pregunta opuesta, «tiene un valor registrado?», por lo que incluye cero y otros números. En la práctica harás dos listas y contarás sus filas a mano. La función `COUNT(*)` se enseña en el capítulo 04, no es requisito de este capítulo. Mira las tres filas e identifica cuál pasará al buscar ausencias y cuál quedará fuera por tener un cero registrado.
 
 Abre una sesión de práctica nueva en SQLite. Ejecuta el bloque completo; la tabla es temporal y no necesitas datos reales.
 
@@ -62,7 +62,13 @@ Cambia solo el alias y comprueba que el nombre real de la columna no cambia. Com
 
 Contexto y datos ficticios: En inventario de práctica añade ('009',0) y ('011',NULL).
 
-**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+**Datos preparados para los retos (no son una solución):** abre una sesión SQLite nueva en memoria como en [Preparación desde cero](../PREPARA-TU-ENTORNO.md), donde se explican CREATE, tipos, INSERT y sus signos. Copia solo este bloque una vez. Crear e insertar por cuenta propia se aprende en el capítulo 08; aquí debes comprender los datos y escribir las consultas, no memorizar la preparación. En papel, utiliza esas mismas filas sin ejecutar nada.
+
+<!-- datos-contraprueba:sql-02 -->
+~~~sql
+CREATE TEMP TABLE inventario(codigo TEXT,revisiones INTEGER);
+INSERT INTO inventario VALUES ('007',0),('042',NULL),('105',2),('009',0),('011',NULL);
+~~~
 
 Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
 

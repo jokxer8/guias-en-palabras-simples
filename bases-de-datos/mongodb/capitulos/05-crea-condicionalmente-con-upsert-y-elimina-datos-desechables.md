@@ -51,7 +51,7 @@ Crear o modificar una ficha mediante su identificador y eliminar únicamente un 
 
 En mongosh conectado únicamente a tu instancia desechable:
 
-```javascript
+```text
 use puestos_upsert_lab
 db.getName()
 show collections
@@ -122,8 +122,6 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Difícil | Crea fichas 52/Norte/pendiente y 53/Sur/confirmado (_id/sala/estado), confirma IDs, elimina solo 52 y comprueba 53; intenta 99 sin coincidencia. | Confirma los dos IDs antes de eliminar, verifica que el otro permanece y que 99 no se borra ni borra otros. |
 
 [Pistas progresivas](../practicas/05-pistas.md) · [Rectifica tus resultados](../practicas/05-rectifica-tu-solucion.md)
-
-**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
 
 **Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. upsert true permite insertar si no coincide. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 

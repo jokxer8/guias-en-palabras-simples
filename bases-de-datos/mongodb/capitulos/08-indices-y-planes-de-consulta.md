@@ -51,7 +51,7 @@ Crear un índice sencillo y comparar el resultado y el plan antes y después.
 
 Verifica la instancia local autorizada, base desechable y que fichas_indice_lab no exista. Cambia el nombre si existe, sin borrar nada.
 
-```javascript
+```text
 use biblioteca_indices_lab
 db.getName()
 show collections
@@ -102,8 +102,6 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Difícil | En colección nueva carga las mismas fichas e indexa categoria; compara filtro categoria papel y filtro sala Norte no indexado, anota claves/examinados/devueltos; explica si muestra mismo plan sin forzar ni modificar producción. | Distingue métricas de filtros indexados/no indexados y razona limitaciones sin cambiar producción. |
 
 [Pistas progresivas](../practicas/08-pistas.md) · [Rectifica tus resultados](../practicas/08-rectifica-tu-solucion.md)
-
-**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
 
 **Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. createIndex crea estructura de apoyo en colección propia. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 

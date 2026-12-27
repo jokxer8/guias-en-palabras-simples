@@ -30,7 +30,7 @@ Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h d
 
 ## Modelo completo de los tres retos
 
-Ejecuta únicamente en una conexión aislada vacía, o sigue en papel. Los datos de abajo reconstruyen los del enunciado; los resultados y límites se explican después. No sustituyas tablas que ya existan.
+Ejecuta únicamente en una conexión aislada vacía, o sigue en papel. Los datos de abajo reconstruyen los del enunciado; los resultados y límites se explican después. Los dos SELECT COUNT(*) finales son una comprobación opcional del material de respuesta: se enseñarán en el capítulo 04. Para resolver hoy basta contar a mano las filas de los dos listados (2 + 3 = 5). No sustituyas tablas que ya existan.
 
 <!-- prueba-modelo-31 -->
 ~~~sql

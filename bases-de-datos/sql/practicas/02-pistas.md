@@ -78,7 +78,7 @@ Contrasta conteos, confirma que 007 y 009 conservan formato
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): COUNT(*) con IS NULL y con IS NOT NULL
+Cuenta las filas de los dos listados: ___ ausentes + ___ presentes = 5. No necesitas COUNT hasta el capítulo 04.
 
 </details>
 

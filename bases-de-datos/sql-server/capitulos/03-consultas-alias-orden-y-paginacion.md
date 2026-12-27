@@ -87,6 +87,6 @@ Cuando completes los capítulos 01–04, usa también la [evaluación acumulativ
 
 **Validación anterior:** revisión documental; ejecución pendiente en SQL Server.
 
-[ORDER BY, OFFSET y FETCH en T-SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-order-by-clause-transact-sql) · [Orden lógico de SELECT](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql) · [04
+[ORDER BY, OFFSET y FETCH en T-SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-order-by-clause-transact-sql) · [Orden lógico de SELECT](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql)
 
 **Siguiente, después de practicar:** [Capítulo 04](04-variables-fechas-y-decisiones.md).

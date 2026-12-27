@@ -109,6 +109,6 @@ Cuando completes los capítulos 01–04, usa también la [evaluación acumulativ
 
 [SELECT y LIMIT](https://dev.mysql.com/doc/refman/8.4/en/select.html) · [Identificadores](https://dev.mysql.com/doc/refman/8.4/en/identifiers.html) · [Intercalaciones](https://dev.mysql.com/doc/refman/8.4/en/charset-collation-names.html)
 
-[← 02](02-elige-tipos-para-precios-texto-y-datos-ausentes.md) · [04
+[← 02](02-elige-tipos-para-precios-texto-y-datos-ausentes.md)
 
 **Siguiente, después de practicar:** [Capítulo 04](04-disena-y-modifica-una-tabla.md).

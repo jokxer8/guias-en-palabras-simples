@@ -50,7 +50,7 @@ Distinguir un documento incrustado de una referencia mediante identificador y re
 
 Verifica que estás en el motor desechable autorizado:
 
-```javascript
+```text
 use biblioteca_modelo_lab
 db.getName()
 show collections
@@ -102,8 +102,6 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Difícil | Añade L3, título Guía, sala Norte, referencia a autor A99 inexistente; detecta inconsistencia mediante consulta manual y explica por qué metadatos no certifican relación. | Detecta referencia inexistente manualmente y distingue datos de colección y metadatos sin borrar. |
 
 [Pistas progresivas](../practicas/06-pistas.md) · [Rectifica tus resultados](../practicas/06-rectifica-tu-solucion.md)
-
-**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
 
 **Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. Documento incrustado vive dentro de otro. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 

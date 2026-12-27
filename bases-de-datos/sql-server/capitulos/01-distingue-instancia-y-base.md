@@ -18,7 +18,7 @@ En el taller ficticio, abrir SQL Server Management Studio no garantiza que esté
 
 ## ¿Para qué?
 
-Separar ventana de consulta, versión del motor y base activa.
+Separar ventana de consulta, versión del motor y base activa. `ProductVersion` devuelve la versión, no la identidad de una instancia. Dos instancias con la misma versión y la misma base pueden ser equipos distintos. Antes de escribir, comprueba que el servidor seleccionado en la conexión sea el del laboratorio autorizado. Como comprobación adicional de solo lectura, `SERVERPROPERTY('ServerName')` devuelve información del servidor y su instancia (puede depender del contexto y configuración); no sustituye la autorización del entorno. No compartas nombres internos.
 
 ## ¿Cómo?
 
@@ -57,7 +57,7 @@ Compara dos ventanas de laboratorio, sin editar tablas ni usar master. Comprueba
 
 Contexto y datos ficticios: Fichas ficticias: ventana A taller_lab, ventana B inventario_lab, misma instancia.
 
-**Preparación de la práctica:** usa las fichas ficticias del contexto. Si cuentas con laboratorio autorizado, consulta únicamente la identidad y base actual con el comando que acabas de estudiar. No necesitas crear tablas ni escribir datos en este capítulo.
+**Preparación de la práctica:** usa las fichas ficticias del contexto. Si cuentas con laboratorio autorizado, consulta únicamente la versión y base actual con el comando que acabas de estudiar. No necesitas crear tablas ni escribir datos en este capítulo.
 
 Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
 
@@ -65,7 +65,7 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 |---|---|
 | Fácil | Escribe una consulta de solo lectura para identificar versión y base. |
 | Intermedia | Compara las dos fichas; distingue nombre de base y versión. |
-| Difícil | Una tercera ventana muestra master o base desconocida; explica por qué debes detener los cambios y cómo confirmar el laboratorio correcto. |
+| Difícil | Una tercera ventana muestra master; otra muestra taller_lab en la instancia ficticia EXTERNO, con la misma versión que LAB. Explica por qué ambas requieren detenerse y confirmar la conexión autorizada. |
 
 ### Autoevaluación y recuperación
 

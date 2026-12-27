@@ -24,7 +24,16 @@ Una subconsulta es una consulta dentro de otra. `EXISTS` pregunta si devuelve al
 
 ![Recorre un equipo → Busca coincidencias → Conserva sí o no](../assets/07-recorrido.svg)
 
-Sigue en la misma sesión del capítulo 06, o vuelve a crear sus datos en una sesión nueva. La consulta interior usa `e.id` de la consulta exterior. `SELECT 1` basta: aquí importa que exista una fila, no el valor que seleccionas.
+Utiliza solo la preparación del ejemplo guiado del capítulo 06, no los datos ampliados de sus retos. Si ya cerraste esa sesión, abre otra nueva y carga estas filas (datos auxiliares, no lo que debes resolver):
+
+~~~sql
+CREATE TEMP TABLE equipos(id INTEGER PRIMARY KEY,nombre TEXT);
+CREATE TEMP TABLE solicitudes(id INTEGER PRIMARY KEY,equipo_id INTEGER,estado TEXT);
+INSERT INTO equipos VALUES(1,'Aula'),(2,'Biblioteca'),(3,'Lab');
+INSERT INTO solicitudes VALUES(10,1,'abierta'),(11,1,'cerrada'),(12,2,'cerrada');
+~~~
+
+ La consulta interior usa `e.id` de la consulta exterior. `SELECT 1` basta: aquí importa que exista una fila, no el valor que seleccionas.
 
 **Antes de ejecutar:** La consulta exterior recorre los equipos. Para cada uno, la consulta interior comprueba que el ID coincida y que el estado sea `abierta`. `EXISTS` se cumple con una coincidencia; `NOT EXISTS` se cumple con ninguna. Decide de qué lado queda Biblioteca: tiene una solicitud, pero está cerrada.
 
@@ -65,7 +74,15 @@ Compara ausencia de una solicitud abierta con ausencia de cualquier solicitud. C
 
 Contexto y datos ficticios: Usa exclusivamente el bloque guiado inicial de equipos/solicitudes del capítulo 06 (equipos 1 Aula,2 Biblioteca,3 Lab; solicitudes 10/1/abierta,11/1/cerrada,12/2/cerrada) y añade 13/3/cerrada para Lab. No uses la variante independiente que agregó Patio.
 
-**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+**Datos preparados para los retos (no son una solución):** abre una sesión SQLite nueva en memoria como en [Preparación desde cero](../PREPARA-TU-ENTORNO.md), donde se explican CREATE, tipos, INSERT y sus signos. Copia solo este bloque una vez. Crear e insertar por cuenta propia se aprende en el capítulo 08; aquí debes comprender los datos y escribir las consultas, no memorizar la preparación. En papel, utiliza esas mismas filas sin ejecutar nada.
+
+<!-- datos-contraprueba:sql-07 -->
+~~~sql
+CREATE TEMP TABLE equipos(id INTEGER PRIMARY KEY,nombre TEXT);
+CREATE TEMP TABLE solicitudes(id INTEGER PRIMARY KEY,equipo_id INTEGER,estado TEXT);
+INSERT INTO equipos VALUES(1,'Aula'),(2,'Biblioteca'),(3,'Lab');
+INSERT INTO solicitudes VALUES(10,1,'abierta'),(11,1,'cerrada'),(12,2,'cerrada'),(13,3,'cerrada');
+~~~
 
 Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
 
