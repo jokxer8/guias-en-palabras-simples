@@ -98,9 +98,12 @@ Dos ramas cambian la hora a 11 y 12, sin acuerdo. Decide qué hacer. **Aceptaci�
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con dos ramas y diferencias.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Sala A frente a D; acuerdo D. Dibuja el fichero limpio.
+- 7 días: Ramas cambian «08:00, Norte» a «09:00, Norte» y «08:00, Sur»; acuerdo ambos cambios. Escribe salida.
+- 30 días: Dos ramas cambian hora a 10 y 13 sin acuerdo; propone qué evidencia solicitar y no completes integración.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 07–10](../EVALUACION-ACUMULATIVA.md#tramo-07-10). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 10](10-entrega-y-recupera-una-version.md).

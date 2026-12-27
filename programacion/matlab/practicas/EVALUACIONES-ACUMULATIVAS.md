@@ -8,9 +8,12 @@ Resuelve con un archivo o esquema propio, antes de abrir [criterios de rectifica
 
 ## Módulo 1
 
+[Regresar al capítulo 04](../capitulos/04-decisiones-y-ciclos.md) · [Refuerzo desde 01](../capitulos/01-entorno-y-primer-calculo.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-1) · [Continuación recomendada](../capitulos/05-funciones-y-ayuda.md).
+
+
 **Registro de despensa · capítulos 01–04**
 
-Construye matriz de cantidades [3 0;2 4] y precios [5 6;7 2]. Recupera cantidad fila 2 columna 2, calcula importe por celda, cuenta cantidades menores que 3 con ciclo. Cambia solo la fila 1 columna 2 a 2.
+Construye matriz de cantidades [3 0;2 4] y precios [5 6;7 2]. Recupera cantidad fila 2 columna 2, calcula importe por celda, cuenta cantidades menores que 3 con ciclo. Cambia solo la fila 1 columna 2 a 3 (umbral exacto); vuelve a calcular importes y conteo. El conteo debe bajar; si dejas el valor anterior o usas <= en lugar de <, los casos lo detectarán.
 
 **Criterios:** todos los casos del enunciado, distinción de resultado esperado/real, una explicación de los símbolos o decisiones nuevos y una prueba tras modificar una condición. Registra ayuda (0–4 o solución). Si falla algún criterio esencial, repite después de 24 h con datos distintos.
 
@@ -18,10 +21,15 @@ Construye matriz de cantidades [3 0;2 4] y precios [5 6;7 2]. Recupera cantidad 
 
 ## Módulo 2
 
+[Regresar al capítulo 08](../capitulos/08-graficas-2d-y-subgraficas.md) · [Refuerzo desde 05](../capitulos/05-funciones-y-ayuda.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-2) · [Continuación recomendada](../capitulos/README.md).
+
+
 **Asistencia de talleres · capítulos 05–08**
 
-Define una función para importe por cantidad y precio. Con solicitudes [2 3 3 7] y confirmadas [3 7 9] obtén máscara y coincidencias únicas; multiplica duraciones [10 20 5] por costos [2 1 3] con ciclo y vector. Grafica original e importe en dos paneles, con índices y unidades.
+Define una función para importe por cantidad y precio. Con solicitudes [2 3 3 7] y confirmadas [3 7 9] obtén máscara y coincidencias únicas; multiplica duraciones [10 20 5] por costos [2 1 3] con ciclo y vector. Grafica original e importe en dos paneles, con índices y unidades; verifica que la función devuelve 20 para (10,2) y 0 para (0,3). Añade 2 a confirmadas y cambia duración tercera a 0: vuelve a obtener máscara e importes y compara ambos métodos. Conserva la solicitud repetida.
 
 **Criterios:** todos los casos del enunciado, distinción de resultado esperado/real, una explicación de los símbolos o decisiones nuevos y una prueba tras modificar una condición. Registra ayuda (0–4 o solución). Si falla algún criterio esencial, repite después de 24 h con datos distintos.
 
 Vuelve a resolver un caso del módulo en 7 días y uno nuevo en 30 días. No se declara dominio profesional o aprendizaje demostrado hasta evaluación real.
+
+**Evaluación acumulativa:** utiliza la [rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) de 100 puntos; 80 es un umbral orientativo solo si se cumplen los requisitos esenciales. Registra autonomía formativa por separado (0–4) y entorno pendiente; una nota no reemplaza prueba independiente.

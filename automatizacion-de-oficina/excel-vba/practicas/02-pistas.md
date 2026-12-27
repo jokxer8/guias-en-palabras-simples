@@ -1,38 +1,98 @@
-# 02 · Variables y funciones sencillas · Pistas
+# 02 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/02-variables-y-funciones-sencillas.md) · [Rectificación](02-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Libro
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Cómo encontraste el editor? Qué hace MsgBox?
+Len cuenta caracteres, incluidos los espacios.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Dim declara nombre, As tipo; = asigna; Long entero, String texto; & concatena y Len mide caracteres, CStr convierte para mensaje.
+Cuántos caracteres tiene Libro?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Anota L,i,b,r,o en cinco posiciones.
 
 </details>
 
-No consultes la [rectificación](./02-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Declara texto As String y longitud As Long; asigna con = y muestra etiqueta con &.
+
+</details>
+
+## Intermedia · Espacio
+
+<details>
+<summary>Pista 1</summary>
+
+El espacio interno también es carácter.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+AB 42 tiene dos letras, espacio y dos dígitos; cuántos caracteres?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra longitud antes y después de cambiar texto a "".
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Reasigna texto y vuelve a ejecutar Len; no reutilices longitud vieja.
+
+</details>
+
+## Difícil · Comparación
+
+<details>
+<summary>Pista 1</summary>
+
+No se pide eliminar espacios del original; se compara otra cadena.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuántos espacios rodean Ana?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Cuenta por separado caracteres de "  Ana  " y "Ana".
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Declara dos variables de texto y calcula cada Len antes de MsgBox.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

@@ -6,9 +6,11 @@ Cada evaluación combina varios capítulos ya estudiados en un escenario nuevo. 
 
 Antes de leer la solución, entrega una ficha con predicción, consulta o procedimiento, resultado observado, justificación, condición de parada y grado de ayuda. Registra qué conocimientos combinaste. No hay calificación automática: compárala después con la rectificación.
 
+**Evaluación acumulativa:** aplica escala común de 100 puntos y umbral inicial orientativo de 80, siempre con requisitos esenciales de seguridad y conservación. La comprensión, planificación, funcionamiento o solución documental razonada, errores, organización, pruebas y justificación se valoran por separado según la [rúbrica general](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). El nivel de ayuda (0–4) se registra aparte y no es una nota porcentual. Una limitación técnica pendiente no demuestra ejecución.
+
 ## Módulo 01
 
-**Identificación (12 y 01–04)**
+**Identificación (12 primero y 01–04 después)**
 
 **Situación:** Tres fichas ficticias: consola A de fábrica, B con configuración previa funcional pero sin asignación comprobada, C de modelo desconocido y tarjeta original aparentemente vacía. No hay acceso a las consolas.
 
@@ -21,6 +23,20 @@ Antes de leer la solución, entrega una ficha con predicción, consulta o proced
 **Entregable:** ficha del escenario, tres respuestas razonadas y limitaciones de evidencia. Si necesitas ayuda, registra primero la duda concreta.
 
 [Rectifica después de resolver](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#módulo-01)
+
+**Recorrido recomendado:** [Capítulo 12](capitulos/12-antes-de-cambiar-la-consola.md) · [Capítulo 01](capitulos/01-introduccion.md) · [Capítulo 04](capitulos/04-almacenamiento.md) · [rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Resuelve sin consultar rectificación; registra pistas y nivel de autonomía. Si falta un criterio, vuelve a los capítulos de este tramo y usa la recuperación como segunda oportunidad. [Respaldo antes de preparar el destino](capitulos/07-migra-tu-instalacion.md#1-haz-el-respaldo-antes-de-cambiar).
+
+**Prueba que evita aprobar una omisión:** Concluir que misma ruta identifica medio o asumir preparación por firmware invalida respuesta.
+
+### Recuperación 01
+
+**7 días.** Ficha inventada PCH-1000, versión anotada, medio desconocido: distingue hechos y pendientes sin acción.
+
+### Transferencia 01
+
+**30 días.** A PCH-2000, tarjeta oficial funcional según ficha; B modelo sin confirmar y capacidad 32 GB; los dos reportan mismo punto de montaje. Separa estado y decisión de parada.
+
+[Contrasta los dos casos después de intentar](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#módulo-01). [Regresar al cierre de módulo](capitulos/04-almacenamiento.md).
 
 ## Módulo 02
 
@@ -38,6 +54,20 @@ Antes de leer la solución, entrega una ficha con predicción, consulta o proced
 
 [Rectifica después de resolver](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#módulo-02)
 
+**Recorrido recomendado:** [Capítulo 05](capitulos/05-prepara-microsd-en-windows.md) · [Capítulo 11](capitulos/11-preguntas-frecuentes.md) · [rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Resuelve sin consultar rectificación; registra pistas y nivel de autonomía. Si falta un criterio, vuelve a los capítulos de este tramo y usa la recuperación como segunda oportunidad. [Siguiente módulo →](capitulos/13-apps-y-carpetas.md).
+
+**Prueba que evita aprobar una omisión:** Aceptar solo conteo o capacidad falla en contraste de huellas; afirmar causa sin observación invalida.
+
+### Recuperación 02
+
+**7 días.** Origen 16 archivos/4 GB y copia 15/3 GB; dos destinos con misma capacidad. Indica discrepancia y parada.
+
+### Transferencia 02
+
+**30 días.** Dos tarjetas ficticias nombre similar, copia 16/16 y huella distinta; programa abre pero medio no listo. Clasifica integridad y síntoma, sin intervención.
+
+[Contrasta los dos casos después de intentar](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#módulo-02). [Regresar al cierre de módulo](capitulos/11-preguntas-frecuentes.md).
+
 ## Módulo 03
 
 **Inventario de aplicaciones autorizadas (13–24)**
@@ -54,6 +84,20 @@ Antes de leer la solución, entrega una ficha con predicción, consulta o proced
 
 [Rectifica después de resolver](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#módulo-03)
 
+**Recorrido recomendado:** [Capítulo 13](capitulos/13-apps-y-carpetas.md) · [Capítulo 24](capitulos/24-retroflow-biblioteca.md) · [rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Resuelve sin consultar rectificación; registra pistas y nivel de autonomía. Si falta un criterio, vuelve a los capítulos de este tramo y usa la recuperación como segunda oportunidad. [Siguiente módulo →](capitulos/25-imagen-y-respaldo-nas.md).
+
+**Prueba que evita aprobar una omisión:** Equiparar menú/licencia o borrar por dos entradas no pasa; distinguir archivo frente a referencia.
+
+### Recuperación 03
+
+**7 días.** Menu visible en A, muestra propia abierta en B, guardado/reapertura en C; una fuente sin licencia. Separa evidencia y derecho de uso.
+
+### Transferencia 03
+
+**30 días.** Dos entradas del catálogo apuntan a ruta común; una muestra propia abre, guardado no comprobado; componente de origen desconocido. Diseña inventario documental y decisiones.
+
+[Contrasta los dos casos después de intentar](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#módulo-03). [Regresar al cierre de módulo](capitulos/24-retroflow-biblioteca.md).
+
 ## Módulo 04
 
 **Evidencia y mantenimiento (25–26)**
@@ -69,3 +113,17 @@ Antes de leer la solución, entrega una ficha con predicción, consulta o proced
 **Entregable:** ficha del escenario, tres respuestas razonadas y limitaciones de evidencia. Si necesitas ayuda, registra primero la duda concreta.
 
 [Rectifica después de resolver](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#módulo-04)
+
+**Recorrido recomendado:** [Capítulo 25](capitulos/25-imagen-y-respaldo-nas.md) · [Capítulo 26](capitulos/26-verifica-y-manten.md) · [rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Resuelve sin consultar rectificación; registra pistas y nivel de autonomía. Si falta un criterio, vuelve a los capítulos de este tramo y usa la recuperación como segunda oportunidad. [Volver al índice](capitulos/README.md).
+
+**Prueba que evita aprobar una omisión:** Aprobar por tamaño igual o por 100 % sin huella/reapertura deja casos incorrectos sin detectar.
+
+### Recuperación 04
+
+**7 días.** Copia A incompleta 95 % y B 100 % con huella igual; no se ha restaurado ninguna. Clasifica.
+
+### Transferencia 04
+
+**30 días.** Dos copias de 32 GB: una con huella igual; otra distinta; todas sin prueba de reapertura. Redacta plan mensual documental con criterio de parada.
+
+[Contrasta los dos casos después de intentar](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#módulo-04). [Regresar al cierre de módulo](capitulos/26-verifica-y-manten.md).

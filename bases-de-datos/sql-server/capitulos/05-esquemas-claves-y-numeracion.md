@@ -86,11 +86,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** En papel, órdenes Recepción y Taller, ID automático y comprobante único: dibuja estructura de tabla.
+- **7 días:** Secuencia empieza 3000, incremento 1: muestra dos comprobantes distintos.
+- **30 días:** Simula una inserción rechazada tras pedir siguiente valor de secuencia; explica por qué no garantiza correlatividad tras rollback.
+
+Cuando completes los capítulos 05–09, usa también la [evaluación acumulativa del módulo 2](../EVALUACIONES-POR-MODULOS.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
 
@@ -100,4 +104,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia técnica](https://learn.microsoft.com/en-us/sql/t-sql/statements/create-sequence-transact-sql) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/), capítulos 15–16, 35, 53–58, 70, 78, 88 y 111.
 
-[← Anterior](04-variables-fechas-y-decisiones.md) · [Siguiente →](06-combina-filas-y-resume-por-area.md)
+[← Anterior](04-variables-fechas-y-decisiones.md)
+
+**Siguiente, después de practicar:** [Capítulo 06](06-combina-filas-y-resume-por-area.md).

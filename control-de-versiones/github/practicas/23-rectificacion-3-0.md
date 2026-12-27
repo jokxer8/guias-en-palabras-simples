@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 23
+# Rectifica tu solución · Capítulo 23
 
 [Volver al capítulo](../capitulos/23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** línea, motivo y comprobación..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Comentario en línea se vincula a ubicación; propuesta actualiza diff; comentario resuelto no demuestra aceptación técnica. Si tu resultado difiere, localiza la primera decisión distinta. Si línea desaparece tras cambio, revisa diff actual y nuevo resultado.
+«README línea 5 apunta guia.pdf; guia.md existe. Abrir destino y confirmar documento correcto». No exigir renombrar sin criterio. Repite mapa.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** documenta condición y evidencia..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Comentario en línea se vincula a ubicación; propuesta actualiza diff; comentario resuelto no demuestra aceptación técnica. Si tu resultado difiere, localiza la primera decisión distinta. Si línea desaparece tras cambio, revisa diff actual y nuevo resultado.
+Desde raíz docs/guia.md funciona; desde docs esa ruta duplicaría docs; usa guia.md en esa ubicación. Repite assets/mapa.svg. Distingue papel de prueba ejecutada.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** explica límite, propone issue propio, no confunde comentario con aprobación..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Comentario en línea se vincula a ubicación; propuesta actualiza diff; comentario resuelto no demuestra aceptación técnica. Si tu resultado difiere, localiza la primera decisión distinta. Si línea desaparece tras cambio, revisa diff actual y nuevo resultado.
+Respuesta: «Este PR corrige solo enlace; pantalla nueva requiere otra tarea y aprobación». No afirmar que revisor aceptó. Repite traducción nueva.
+
+</details>

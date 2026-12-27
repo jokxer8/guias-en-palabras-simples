@@ -3,12 +3,20 @@
 [Volver al capítulo](../capitulos/05-divide-una-tarea-en-metodos.md)
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-Usa return total-ocupadas: 4, luego 4,0,5. El pedido multiplica y devuelve 14,0,12. La salida debe quedar fuera del método; negativos requieren validación.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+Define `static int Libres(int total,int ocupadas) { return total-ocupadas; }` fuera de Main en la clase Program y llama `Console.WriteLine(Libres(10,6));` dentro. Sale 4. Si el método imprime en vez de devolver, no podrás utilizar el resultado. Variante 10/10.
 
-[Regresa al enunciado](../capitulos/05-divide-una-tarea-en-metodos.md)
+### Intermedio
+
+Llama a Libres(4,0), Libres(4,4), Libres(8,3). Espera 4,0,5. La primera y segunda llamada comparten el aforo pero distinta ocupación; no reescribas la función. Variante 12/8.
+
+### Difícil
+
+Define `static int Importe(int unidades,int precio){ return unidades * precio; }`; llama con (2,7),(0,7),(3,4): 14,0,12. La función aún devolvería negativo si unidades o precio son negativos; documenta la limitación, no uses abs para ocultarla. Variante (3,0).
+
+[Regresa al enunciado](../capitulos/05-divide-una-tarea-en-metodos.md).

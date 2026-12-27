@@ -1,6 +1,6 @@
 # 04 · Decisiones y cortocircuito
 
-[← Capítulo 03](03-opera-y-convierte-valores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-fechas-listas-arreglos-y-enumeraciones.md)
+[← Capítulo 03](03-opera-y-convierte-valores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Elegir una rama y evitar una operación inválida mediante el cortocircuito.
 
@@ -114,16 +114,13 @@ Una sala permite dividir personas en grupos solo si tamaño positivo; prueba (12
 
 **Aceptación:** Verifica las cuatro entradas y registra que ninguna operación divide por cero; explica orden de evaluación y caso insuficiente.
 
-### Evaluación acumulativa
-
-Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba evita división por cero; prueba límite. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Clasifica 3,4,5 para capacidad mínima 4.
+- En 7 días: Tornillos 10 y 4, capacidad 5; prueba capacidad 0 y tornillos -1.
+- En 30 días: Personas y tamaño (8,2),(1,2),(8,0),(-2,2), valida antes de dividir.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 - [Pistas](../practicas/04-pistas.md)
@@ -135,4 +132,14 @@ Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#m
 
 Fuentes: [If...Then...Else](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/if-then-else-statement) · [AndAlso](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operators/andalso-operator) · [OrElse](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operators/orelse-operator). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Capítulo 03](03-opera-y-convierte-valores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-fechas-listas-arreglos-y-enumeraciones.md)
+[← Capítulo 03](03-opera-y-convierte-valores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+## Antes de pasar al siguiente módulo
+
+Comprueba estas capacidades: Distingue guardar/compilar/ejecutar, detecta literal incompleto; Comprueba inferencia y rechazo de texto con Strict On; Reconstruye unidades con cociente y residuo, promedio decimal; Evita división por cero; prueba límite.
+
+[Evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) · [Rúbrica acumulativa (100 puntos)](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo de este módulo](01-crea-tu-primer-programa.md) · [Rectificación después de intentar](../practicas/EVALUACIONES-RECTIFICACION.md#modulo-1). Intenta sin ayuda; anota pistas o solución consultadas. Puedes continuar libremente, pero si faltan requisitos esenciales vuelve al tramo de refuerzo y repite con sus nuevos datos antes de declarar autonomía.
+
+[Continuar al capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md) después de intentar las prácticas.

@@ -1,38 +1,98 @@
-# 02 · Pistas para la ficha del estante
+# 02 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/02-guarda-datos-en-variables-tipadas.md) · [Rectificación](02-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Tipos
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué es propiedad? Para qué sirve Select-Object?
+[string] conserva ceros; [int] sirve para sumar.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. [string] y [int] indican tipo; $true/$false son valores lógicos no cadenas, = asigna, + suma, comillas conservan texto literal.
+003 es código o una cantidad?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Anota tipo y valor de los tres campos.
 
 </details>
 
-No consultes la [rectificación](./02-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Declara [string]$codigo='003'; [int]$unidades=...; [bool]$habilitado=...
+
+</details>
+
+## Intermedia · Suma
+
+<details>
+<summary>Pista 1</summary>
+
+Solo cambia la cantidad.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuánto es 3+2? Qué ocurre con 007?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Dibuja antes/después: texto, plazas, estado.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Asigna $plazas=$plazas+2 y muestra tipos.
+
+</details>
+
+## Difícil · Cero
+
+<details>
+<summary>Pista 1</summary>
+
+false no es lo mismo que la cadena "false".
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+0012 leído como entero sería qué valor?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra texto 0012, número 0→2 y lógico falso.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Declara los tres tipos; cambia solo $unidades; revisa GetType en cada campo.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

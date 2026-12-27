@@ -1,18 +1,37 @@
-# 03 · Celdas, rangos y nombres · Rectifica tu solución
+# 03 · Rectifica tu solución
 
-[← Capítulo](../capitulos/03-celdas-rangos-y-nombres.md) · [Pistas](./03-pistas.md)
+[Capítulo](../capitulos/03-celdas-rangos-y-nombres.md) · [Pistas](03-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Suma</summary>
+
+Si la hoja de prueba es activa, MsgBox Range("A1").Value + Range("A2").Value muestra 8. Si usaste A1 dos veces sale 4; verifica cada referencia y mantiene celdas 2,6.
+
+</details>
+
+<details>
+<summary>Intermedia · Nombre</summary>
+
+La suma es 12; comprueba que Inicio apunte a B1, no a B2. Si el editor lee otra hoja, actívala para esta práctica o usa referencia explícita si ya se explicó. Sin escritura.
+
+</details>
+
+<details>
+<summary>Difícil · Control</summary>
+
+Se esperan A1=1 y B1=4 inicialmente; después A1=1, B1=9. Si ambas lecturas cambian, revisa referencias y evita asignar una celda desde la macro. Coteja manualmente las dos.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
 
 En un Sub nuevo, declara `hoja As Worksheet`, `primera As Long` y `segunda As Long` con Dim. Establece hoja mediante Set como en el capítulo. Escribe `primera = CLng(hoja.Range("SegundaLista").Value)`, `segunda = CLng(hoja.Cells(2, 2).Value)` y muestra `MsgBox "Total: " & CStr(primera + segunda)`. Cierra el Sub. Espera 12 y luego 14. Seleccionar otra hoja no cambia el origen.
 
 Compara tu predicción, tus instrucciones y el resultado observado. Si no coinciden, cambia una sola cosa a la vez y vuelve a comprobar.
 
+</details>
 
-## Rectificación de los tres retos 3.0
-
-Suma 8 o 12. Range Inicio apunta a B1; Cells(2,2) lee B2. A1 permanece 1; cambia solo resultado de B1. Califica las referencias de hoja correctamente.
-
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
-
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
-
-[Regresa al enunciado](../capitulos/03-celdas-rangos-y-nombres.md)
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

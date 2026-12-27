@@ -106,10 +106,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Una etiqueta se clasifica mal: registra contador, valor comparado y resultado de condición. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Marca temperaturas 19,20,21 con umbral 20 incluido.
+- En 7 días: Numera tres sesiones de 4 minutos y marca las que alcanzan 8; prueba 0.
+- En 30 días: Acumula 5 minutos por turno para 0,1,3; clasifica una sola vez si alcanza 10.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html) · [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 04](04-divide-tareas-en-funciones-y-usa-referencias.md) después de intentar las prácticas.

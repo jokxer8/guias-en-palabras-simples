@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 19
+# Rectifica tu solución · Capítulo 19
 
 [Volver al capítulo](../capitulos/19-prepara-instrucciones-para-colaborar.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** pasos, ejemplo y criterio..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** CONTRIBUTING explica contribuciones; requisitos, pasos y pruebas orientan; no concede permisos ni garantiza aceptación. Si tu resultado difiere, localiza la primera decisión distinta. Si no puede probar, documenta alternativa y estado pendiente.
+Reporta revisión A, README→archivo ausente, pasos y esperado abrir; solicita evidencia sanitizada. Repite formato incorrecto.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** instrucciones repetibles, sin datos reales..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** CONTRIBUTING explica contribuciones; requisitos, pasos y pruebas orientan; no concede permisos ni garantiza aceptación. Si tu resultado difiere, localiza la primera decisión distinta. Si no puede probar, documenta alternativa y estado pendiente.
+PR4: abrir README enlace docs/guia.md; verifica contenido esperado, apunta revisión; adjunta resultado real o indica maqueta. No vale «probado» sin datos. Repite docs/mapa.md.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** aceptar revisión documental diferenciada; no afirmar ejecución..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** CONTRIBUTING explica contribuciones; requisitos, pasos y pruebas orientan; no concede permisos ni garantiza aceptación. Si tu resultado difiere, localiza la primera decisión distinta. Si no puede probar, documenta alternativa y estado pendiente.
+No ejecutado porque herramienta solo funciona en otra plataforma. Conserva revisión documental, solicita comprobación en entorno adecuado sin costos. Repite ausencia móvil.
+
+</details>

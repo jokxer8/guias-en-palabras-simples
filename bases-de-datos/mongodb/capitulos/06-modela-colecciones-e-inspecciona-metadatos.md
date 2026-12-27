@@ -1,6 +1,6 @@
 # 06 · Modela colecciones e inspecciona metadatos
 
-[← Capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-agrupa-mediante-etapas.md)
+[← Capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -97,9 +97,9 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
-| Fácil | Modela libro de una sala con autor por ID ficticio. | El documento representa sala y referencia de autor con el ID ficticio solicitado. |
-| Intermedio | Dos libros del mismo autor, salas distintas: consulta por sala y comprueba fichas. | La consulta por sala corresponde a los libros registrados, no a la lista de autores. |
-| Difícil | Añade tercer libro con referencia a autor inexistente; detecta inconsistencia mediante consulta manual y explica por qué metadatos no certifican relación. | Detecta referencia inexistente manualmente y distingue datos de colección y metadatos sin borrar. |
+| Fácil | Modela libro L1, título Mapa, sala Norte y autor por ID A1; documento de autor A1 nombre Ada. | El documento representa sala y referencia de autor con el ID ficticio solicitado. |
+| Intermedio | Añade libro L2, título Atlas, sala Sur, mismo autor A1: consulta por sala y comprueba fichas. | La consulta por sala corresponde a los libros registrados, no a la lista de autores. |
+| Difícil | Añade L3, título Guía, sala Norte, referencia a autor A99 inexistente; detecta inconsistencia mediante consulta manual y explica por qué metadatos no certifican relación. | Detecta referencia inexistente manualmente y distingue datos de colección y metadatos sin borrar. |
 
 [Pistas progresivas](../practicas/06-pistas.md) · [Rectifica tus resultados](../practicas/06-rectifica-tu-solucion.md)
 
@@ -117,7 +117,7 @@ Diseña una ficha 613 de un nuevo libro ficticio del autor 601 en la sala Norte.
 
 [Modelado](https://www.mongodb.com/docs/manual/data-modeling/best-practices/) · [getCollectionInfos](https://www.mongodb.com/docs/manual/reference/method/db.getCollectionInfos/) · [Límites](https://www.mongodb.com/docs/manual/reference/limits/)
 
-[← Capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-agrupa-mediante-etapas.md)
+[← Capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -125,9 +125,15 @@ Diseña una ficha 613 de un nuevo libro ficticio del autor 601 en la sala Norte.
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Autor A1 y libro L1 sala Norte referencia A1: representa documentos.
+- **7 días:** Añade L2 sala Sur mismo A1, consulta libros por Sur.
+- **30 días:** L3 autor A99 no registrado; identifica referencia inconsistente sin alterar catálogo. Metadatos no prueban relación.
+
+Cuando completes los capítulos 05–08, usa también la [evaluación acumulativa del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 07](07-agrupa-mediante-etapas.md).

@@ -1,39 +1,95 @@
 # 06 · Pistas graduales
 
-[← Capítulo](../capitulos/06-objetos-e-interfaces.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/06-objetos-e-interfaces.md) · [Rectifica tu solución](06-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-`interface` describe propiedades; el objeto concreto usa `clave: valor`.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+La interfaz describe propiedades requeridas
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Usa tres tipos: string, number y boolean.
-2. La función recibe una Tarea completa y devuelve un number.
-3. Aplica una condición if a la propiedad realizada.
-
-
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Qué propiedad contiene 3?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: La ficha dice días como texto y el compilador protesta: revisa la declaración y el dato, no suprimas el error. No copies la solución; prueba una hipótesis cada vez.
+Declara objeto compatible con nombres correctos
 
 </details>
 
-[Rectifica tu solución](06-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+m.cantidad
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+El estado Boolean controla la regla
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Una tarea realizada conserva minutos previstos?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Devuelve cero en rama realizada y minutos en otra
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+return t....
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+No confundir días con texto
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué representa un préstamo de 0 días no devuelto?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Prueba tres objetos y asignación incompatible aparte
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+if (p.devuelto) return ...
+
+</details>

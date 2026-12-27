@@ -144,3 +144,6 @@ Informe mixto:
 | Encabezado correcto y comillas sin cerrar | sin informe | | | 2 |
 
 Caso de código inicialmente inválido: si luego aparece con cantidad válida, puede aceptarse; no debe entrar a la lista de códigos aceptados antes de cumplir todas las condiciones. Para verificar igualdad de informes conserva los dos resultados y compara las salidas y estados; compara también la copia del CSV y el original. El código de este archivo conserva la comprobación técnica anterior; los cambios de enunciado no constituyen una prueba pedagógica nueva.
+
+
+**Comprobación para repetir sin ayuda:** Si un código inválido por cantidad se añade a codigos antes de verificar la cantidad, el siguiente registro con el mismo código y cantidad válida quedará erróneamente rechazado. Repite con A01,0 y A01,2; conserva el primer motivo de fallo sin impedir la segunda aceptación.

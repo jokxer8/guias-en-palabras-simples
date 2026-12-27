@@ -1,6 +1,6 @@
 # 16 · Prácticas fáciles
 
-[← Capítulo 15](15-construye-un-verificador-de-archivos-sencillo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practicas-intermedias.md)
+[← Capítulo 15](15-construye-un-verificador-de-archivos-sencillo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Has aprendido a mostrar valores, hacer cálculos, pedir datos y tomar decisiones. Ahora toca construir soluciones sin que te indiquemos todas las líneas. En esta primera práctica final podrás comprobar que entiendes esos fundamentos aunque todavía necesites consultar capítulos anteriores. No tienes que hacer los tres ejercicios de una vez.
 
@@ -78,7 +78,11 @@ Los tres retos anteriores son la práctica de este capítulo. Guarda las tres so
 
 **Autoevaluación:** indica si resolviste sin ayuda, con una pista, con varias, consultando solución o después de repetir. Explica qué regla te costó y a qué aprendizaje volverás.
 
-**Repaso posterior:** 24 h: reproduce el saludo con otro nombre. 7 días: diseña un presupuesto con tres productos, anticipa entradas límite. 30 días: resuelve una regla de plazas disponibles con otros datos, sin mirar el código anterior.
+**Repaso posterior:**
+
+- **24 h:** Muestra «Hola, Marta» a partir de nombre introducido; comprueba espacios solos.
+- **7 días:** Calcula presupuesto de 60 pesos para 2 panes de 10 y 3 jugos de 8; decide si alcanza, y repite con presupuesto de 20.
+- **30 días:** Una sala admite 8 personas, pero recibe 0, 1, 8, 9 y «nueve». Define qué es cantidad válida y comprueba las cinco entradas sin guiarte por el resultado previo.
 
 [Pistas por reto](../practicas/16-pistas.md) · [Rectifica tu solución](../practicas/16-rectifica-tu-solucion.md)
 
@@ -90,4 +94,8 @@ Los tres retos anteriores son la práctica de este capítulo. Guarda las tres so
 
 Fuentes: [Control de flujo](https://docs.python.org/3/tutorial/controlflow.html) · [Funciones incorporadas](https://docs.python.org/3/library/functions.html).
 
-[← Capítulo 15](15-construye-un-verificador-de-archivos-sencillo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practicas-intermedias.md)
+[← Capítulo 15](15-construye-un-verificador-de-archivos-sencillo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 17](17-practicas-intermedias.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-d).

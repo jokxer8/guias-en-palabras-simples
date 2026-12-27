@@ -55,8 +55,6 @@ Los envíos son 75, 0 y 0. Si 700 paga, revisa si usaste > en vez de ≥. Si 699
 
 </details>
 
-Siguiente capítulo: [Repite pasos con un contador](03-repite-pasos-con-un-contador.md).
-
 ## Tres retos independientes
 
 Trabaja en papel; no necesitas programar. Usa datos indicados y registra entradas, pasos y salida. Registra tu predicción y contrástala con el resultado; justifica la decisión.
@@ -79,11 +77,14 @@ Una tarjeta permite préstamo con saldo ≥ 100; detecta error en saldo > 100 si
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con entrada, pasos y salida.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Un museo cobra 30 a menores de 10 y 60 al resto; traza edades 9,10,11.
+- 7 días: Para 18 cuadernos, paquetes de 5; envío gratis si el total de cuadernos es al menos 20, costo 45 si no. Traza ambas reglas para 18 y 20.
+- 30 días: Un pedido desde 400 es gratis; en 400 se cobra 60. Identifica, corrige y comprueba las tres entradas 399,400,401.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
 
 [Referencia conceptual: control de flujo y decisiones](https://docs.python.org/3/tutorial/controlflow.html#if-statements) (ejemplo en Python como referencia del concepto; no necesitas ese lenguaje para este capítulo).
+
+
+**Recorrido de comprobación:** [Evaluación 01–04](../EVALUACION-ACUMULATIVA.md#tramo-01-04). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 03](03-repite-pasos-con-un-contador.md).

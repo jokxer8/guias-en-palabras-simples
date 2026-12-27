@@ -1,38 +1,98 @@
-# 01 · Crea una macro de práctica segura · Pistas
+# 01 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/01-crea-una-macro-de-practica-segura.md) · [Rectificación](01-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Biblioteca lista
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué es hoja, libro y editor? Qué esperas que cambie una macro?
+MsgBox muestra texto y no escribe celdas.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Sub abre procedimiento y End Sub lo cierra; MsgBox muestra mensaje, comillas delimitan texto; F5 ejecuta desde editor. .xlsm conserva macro; solo libro propio y nunca habilites macros desconocidas.
+En qué lugar se escribe el procedimiento, celda o módulo?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Comprueba el contenido de A1 antes del ensayo.
 
 </details>
 
-No consultes la [rectificación](./01-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Empieza Sub Aviso(), deja una línea de mensaje y ciérralo con End Sub.
+
+</details>
+
+## Intermedia · Dos avisos
+
+<details>
+<summary>Pista 1</summary>
+
+Dos procedimientos pueden vivir en un módulo si sus nombres son diferentes.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué mensaje identifica cada acción?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Dibuja dos filas nombre→mensaje; comprueba el orden de ejecución.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Define Sub Entrada() y Sub Salida(); completa cada cuerpo con distinto texto.
+
+</details>
+
+## Difícil · Conservación
+
+<details>
+<summary>Pista 1</summary>
+
+El formato .xlsm admite módulos; .xlsx no.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué evidencia demostraría que el código existe después de reabrir?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Guarda tres nombres y sus mensajes en una ficha antes de cerrar.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Guarda copia .xlsm, reabre la misma ruta, inspecciona módulos y ejecuta los tres.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

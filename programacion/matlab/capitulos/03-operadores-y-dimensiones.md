@@ -1,6 +1,6 @@
 # 03 · Operadores y dimensiones
 
-[← Capítulo 02](02-variables-matrices-e-indices.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 04 · Decisiones y ciclos](04-decisiones-y-ciclos.md)
+[← Capítulo 02](02-variables-matrices-e-indices.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · Decisiones y ciclos](04-decisiones-y-ciclos.md)
 
 **Meta:** Distinguir multiplicación matricial de elemento a elemento.
 
@@ -99,10 +99,10 @@ Una fila de cantidades [2 5] y columna de pesos [3;4] representan una suma ponde
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba contrasta dos productos y sus dimensiones. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Compara [3 4].*[2 5] con sus dos productos manuales.
+- En 7 días: Con A=[1 2;3 4], B=[2 1;3 2], compara .* y *, cambia B(2,2) a 0.
+- En 30 días: Una fila [3 0] se pondera con [5;2], contrasta resultado escalar y versión por posición con [5 2].
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
@@ -113,4 +113,8 @@ Una fila de cantidades [2 5] y columna de pesos [3;4] representan una suma ponde
 
 Fuentes: [Operaciones de arreglos y matrices](https://www.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html) · [size](https://www.mathworks.com/help/matlab/ref/size.html).
 
-[← Capítulo 02](02-variables-matrices-e-indices.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 04 · Decisiones y ciclos](04-decisiones-y-ciclos.md)
+[← Capítulo 02](02-variables-matrices-e-indices.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · Decisiones y ciclos](04-decisiones-y-ciclos.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 04](04-decisiones-y-ciclos.md) después de intentar las prácticas.

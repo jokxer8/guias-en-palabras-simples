@@ -1,6 +1,6 @@
 # 12 · Separa roles, privacidad y operación
 
-[Inicio](../README.md) · [← Anterior](11-comprueba-una-copia-antes-de-restaurar.md) · [Índice](README.md) · [Siguiente →](13-practica-facil-consulta-el-catalogo.md)
+[Inicio](../README.md) · [← Anterior](11-comprueba-una-copia-antes-de-restaurar.md) · [Índice](README.md)
 
 En un taller, Compras necesita el código y precio de una pieza, no las notas internas de contabilidad. No basta con esconder esas notas en una pantalla: el acceso debe limitarse en la base de datos.
 
@@ -75,11 +75,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Insumos(codigo,cantidad,coste): diseña vista código/cantidad.
+- **7 días:** Cuenta limitada de laboratorio: prueba vista positiva y tabla origen negativa.
+- **30 días:** Vista y tabla funcionan para la cuenta limitada: revisa roles/privilegios efectivos, no amplíes acceso. Explica por qué la vista sola no limita.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md)
 
@@ -89,4 +93,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Roles de base de datos](https://learn.microsoft.com/en-us/sql/relational-databases/security/authentication-access/database-level-roles) · [Permisos de objeto](https://learn.microsoft.com/en-us/sql/t-sql/statements/grant-object-permissions-transact-sql) · [Enmascaramiento](https://learn.microsoft.com/en-us/sql/relational-databases/security/dynamic-data-masking) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/) (67–69,74,76,91–92,94,96,100–104,106,108,110 como panorama según edición).
 
-[← Anterior](11-comprueba-una-copia-antes-de-restaurar.md) · [Índice](README.md) · [Siguiente →](13-practica-facil-consulta-el-catalogo.md)
+[← Anterior](11-comprueba-una-copia-antes-de-restaurar.md) · [Índice](README.md)
+
+**Siguiente, después de practicar:** [Capítulo 13](13-practica-facil-consulta-el-catalogo.md).

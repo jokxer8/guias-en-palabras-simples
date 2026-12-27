@@ -1,83 +1,95 @@
-# Pistas del capítulo 05 · revisión 3.0
+# Pistas · Capítulo 05
 
 [Volver al capítulo](../capitulos/05-github-projects.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Project agrupa fichas; vista de tablero muestra columnas de estado; mover tarjeta no demuestra cierre del issue.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Estados de tablero reflejan situación del trabajo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué diferencia hay entre sin empezar y trabajando?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Ficha A sin iniciar, B se está redactando; coloca cada una.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+A: Pendiente; B: ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Project agrupa fichas; vista de tablero muestra columnas de estado; mover tarjeta no demuestra cierre del issue.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Hecho requiere evidencia del criterio, no solo cambio de estado.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuál de tres tareas tiene prueba completa?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos: A sin editar, B redactada sin revisión, C enlace comprobado. Ordena tablero.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+A Pendiente; B En curso; C ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Project agrupa fichas; vista de tablero muestra columnas de estado; mover tarjeta no demuestra cierre del issue.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Una tarjeta no certifica por sí sola prueba o cierre.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué evidencia falta en la ficha Hecho?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si no puedes editar tablero, revisa permiso; usa maqueta privada en papel.
+Compara tablero, issue y registro de prueba.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Hecho en tablero; issue abierto; prueba ...
 
 </details>

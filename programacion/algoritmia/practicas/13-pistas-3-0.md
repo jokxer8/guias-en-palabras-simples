@@ -1,83 +1,95 @@
-# Pistas del capítulo 13 · revisión 3.0
+# Pistas · Capítulo 13
 
 [Volver al capítulo](../capitulos/13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Empate estable conserva el orden de llegada; un código único permite distinguir fichas; O(n) indica almacenamiento proporcional, O(n log n) describe crecimiento de referencia, no tiempo exacto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Ordenar por hora estable conserva llegada entre iguales.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Quién llegó antes a las 10, A o C?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Compara 09:00 y ambas 10:00 registrando etiquetas.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+primero menor hora; entre iguales mantener...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Empate estable conserva el orden de llegada; un código único permite distinguir fichas; O(n) indica almacenamiento proporcional, O(n log n) describe crecimiento de referencia, no tiempo exacto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+El código identifica la cita, no la posición de la hora.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Dónde está B si cuentas desde uno?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Traza B, X y lista vacía con señal de ausencia.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+si código = buscado: devolver posición; si termina...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Empate estable conserva el orden de llegada; un código único permite distinguir fichas; O(n) indica almacenamiento proporcional, O(n log n) describe crecimiento de referencia, no tiempo exacto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Primero detecta códigos repetidos; después ordena copia válida.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Cuál registro se rechaza cuando vuelve D?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si un índice oculta una ficha, prueba duplicado antes de aceptar el mapa.
+Separa original con los cuatro registros, copia de válidos y resultado de orden.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+por cada cita: si código ya aparece en válidos: informar repetido; si no: ...
 
 </details>

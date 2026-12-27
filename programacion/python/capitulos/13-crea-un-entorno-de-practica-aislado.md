@@ -1,6 +1,6 @@
 # 13 · Crea un entorno de práctica aislado
 
-[← Capítulo 12](12-separa-un-programa-en-modulos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 14 →](14-comprueba-las-reglas-con-pruebas.md)
+[← Capítulo 12](12-separa-un-programa-en-modulos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Imagina que tienes dos proyectos de Python: uno funciona con una biblioteca antigua y el otro necesita una versión nueva. Si ambos usan las mismas bibliotecas instaladas para toda la computadora, un cambio puede romper el proyecto anterior. Hoy prepararás un espacio independiente para ejecutar programas de práctica sin cambiar la instalación habitual de Python.
 
@@ -103,7 +103,11 @@ Entrega el archivo fuente y la comparación de ambos intérpretes. Se acepta si 
 
 **Autoevaluación:** indica si resolviste sin ayuda, con una pista, con varias, consultando solución o después de repetir. Explica qué regla te costó y a qué aprendizaje volverás.
 
-**Repaso posterior:** 24 h: explica qué demuestra `pyvenv.cfg`. 7 días: prepara una carpeta nueva y reconoce su intérprete sin copiar la guía. 30 días: documenta una reproducción de un programa usando dos intérpretes y justifica qué guardarías en Git.
+**Repaso posterior:**
+
+- **24 h:** En carpeta de prueba, crea .venv sin pip. Identifica pyvenv.cfg y ejecuta un mensaje comprobando prefijos del intérprete.
+- **7 días:** Guarda minutos.py para 3 horas fuera de .venv y compara los minutos y el aislamiento usando el intérprete base y el de .venv.
+- **30 días:** Un registro ficticio dice «aislado: False; piezas: 18» cuando se esperaba True. Con dos carpetas vacías reproduce usando 3 cajas de 6 piezas: demuestra si falló la ruta o la cuenta sin modificar Python global.
 
 [Pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 
@@ -115,4 +119,8 @@ Entrega el archivo fuente y la comparación de ambos intérpretes. Se acepta si 
 
 Fuente: [Documentación oficial del módulo venv](https://docs.python.org/3/library/venv.html) · [Entornos virtuales de Python](https://docs.python.org/3/tutorial/venv.html).
 
-[← Capítulo 12](12-separa-un-programa-en-modulos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 14 →](14-comprueba-las-reglas-con-pruebas.md)
+[← Capítulo 12](12-separa-un-programa-en-modulos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 14](14-comprueba-las-reglas-con-pruebas.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-d).

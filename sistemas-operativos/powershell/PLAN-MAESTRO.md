@@ -39,6 +39,15 @@ El [índice del libro de referencia](https://goalkicker.com/PowerShellBook/) ori
 
 **Capítulo 14:** Revisión documental. Ejecución en PowerShell y Pester pendiente.
 
-## Evaluaciones acumulativas 3.0
 
-[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–05, 06–11, 12–14. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+## Recorrido acumulativo 3.1
+
+[Preparación inicial: lectura o laboratorio](PREPARA-TU-ENTORNO.md)
+
+Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identificar conceptos centrales, requisitos y evaluación prevista.
+
+- Capítulos 01–05 → [evaluación del módulo 1](evaluaciones/EVALUACIONES.md#modulo-1) → [recuperación](evaluaciones/EVALUACIONES.md#recuperacion-1).
+- Capítulos 06–11 → [evaluación del módulo 2](evaluaciones/EVALUACIONES.md#modulo-2) → [recuperación](evaluaciones/EVALUACIONES.md#recuperacion-2).
+- Capítulos 12–14 → [evaluación del módulo 3](evaluaciones/EVALUACIONES.md#modulo-3) → [recuperación](evaluaciones/EVALUACIONES.md#recuperacion-3).
+
+Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

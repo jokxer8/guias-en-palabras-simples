@@ -1,37 +1,95 @@
-# 06 · Pistas graduales
+# 06 · Pistas progresivas
 
-[← Capítulo](../capitulos/06-modela-muchos-a-muchos-y-herencia.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/06-modela-muchos-a-muchos-y-herencia.md) · [Rectificación](06-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil · Un participante
 
-Muchos a muchos usa unión; TPH distingue subclases en tabla compartida.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Dos inscripciones no implican dos participantes.
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Inicializa la colección de cada taller con una lista de participantes; reutiliza la misma instancia cuando es la misma persona.
-2. Añade dos talleres al contexto, no crees copias de participantes.
-3. Cuenta las asociaciones por nombre y usa OfType para contar manuales.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Un mismo Id puede vincularse a dos talleres?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Dos inscripciones crean dos entidades duplicadas: revisa si reutilizas la misma instancia y claves; no forzar nuevas filas. No copies la solución; prueba una hipótesis cada vez.
+Dibuja una persona y dos pares persona-taller distintos.
 
 </details>
 
-[Rectifica tu solución](06-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Representa tabla unión con Pares (P1,T1),(P1,T2).
+
+</details>
+
+## Intermedia · Dos participantes
+
+<details>
+<summary>Pista 1</summary>
+
+Cuenta vínculos por taller, no número global de entidades.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Si primero está en ambos y segundo solo B, cuánto en A y B?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra dos Manual y un Recurso base, distinguiendo recuento por tipo.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Añade relaciones a objetos existentes y consulta tipo Manual.
+
+</details>
+
+## Difícil · Cursos
+
+<details>
+<summary>Pista 1</summary>
+
+Curso y participante son ejes distintos.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+A tiene ambos usuarios y B solo primero: qué recuento?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza A-U1,A-U2,B-U1 y Manual más dos base.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Reutiliza U1 para ambos cursos; consulta vínculos y subtipo.
+
+</details>

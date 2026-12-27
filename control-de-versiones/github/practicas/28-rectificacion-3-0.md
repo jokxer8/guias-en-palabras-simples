@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 28
+# Rectifica tu solución · Capítulo 28
 
 [Volver al capítulo](../capitulos/28-practicas-intermedias-prepara-una-contribucion-revisable.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** ruta y resultado esperado..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Una contribución revisable tiene alcance pequeño, criterios y evidencia; comentario propio no equivale a revisión externa. Si tu resultado difiere, localiza la primera decisión distinta. Si el enlace abre pero sección no coincide, comprueba ancla y contenido.
+README A sin «Uso»; criterio: sección explica apertura del ejemplo ficticio. Si solo dices «falta info», no se verifica. Repite «Preparación».
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** diff coherente, nueva ruta y revisión propia..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Una contribución revisable tiene alcance pequeño, criterios y evidencia; comentario propio no equivale a revisión externa. Si tu resultado difiere, localiza la primera decisión distinta. Si el enlace abre pero sección no coincide, comprueba ancla y contenido.
+Corrige solo ancla y confirma sección Uso en revisión propuesta. Archivo existente no garantiza ancla. Repite #inicio.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** separar petición y mantener PR acotado..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Una contribución revisable tiene alcance pequeño, criterios y evidencia; comentario propio no equivale a revisión externa. Si tu resultado difiere, localiza la primera decisión distinta. Si el enlace abre pero sección no coincide, comprueba ancla y contenido.
+Responde de forma respetuosa que PR solo corrige enlace; pantallas requieren tarea/acuerdo separado. No prometas ni simules aprobación. Repite petición de nuevo motor.
+
+</details>

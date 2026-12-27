@@ -1,6 +1,6 @@
 # 01 · Compila y ejecuta tu primer programa en C++
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-guarda-texto-y-numeros.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## De qué trata este capítulo
 
@@ -12,7 +12,9 @@ Un aviso en la terminal basta para comprobar que tu programa arranca. Escribirá
 
 **Antes de comenzar:** Abre terminal Bash y editor, ejecuta g++ --version y trabaja en una carpeta nueva.
 
-**Recupera sin mirar:** Explica qué es fuente de texto y qué es ejecutable. Escribe tu respuesta antes de avanzar.
+**Dos formas de avanzar:** Puedes empezar dibujando y prediciendo. Para ejecutar necesitas editor, terminal y G++ autorizado. Si g++ --version no devuelve una versión, marca la práctica como documental; no necesitas instalar software ni aprender C primero.
+
+**Explora antes de empezar:** Imagina una ficha de biblioteca. Qué diferencia habría entre editar el texto del aviso y abrir un programa ya construido? No necesitas conocer C ni compilar antes de esta explicación.
 
 **Piezas que debes reconocer:** `#include` incorpora declaraciones; `std::` identifica nombres de biblioteca; `<<` envía elementos al flujo; '`\n`' representa salto; `int main()` empieza y devuelve estado; llaves delimitan cuerpo y ; termina instrucciones; `-std=c++17` elige versión, `-Wall` `-Wextra` `-pedantic` avisos, `-o` salida y `&&` ejecuta solo si éxito.
 
@@ -72,7 +74,7 @@ La salida nueva es `Mi primer catalogo`. Si `g++` no se encuentra, confirma si l
 
 </details>
 
-[Continúa al capítulo 02 →](02-guarda-texto-y-numeros.md)
+
 
 ## Resuelve sin copiar
 
@@ -92,7 +94,7 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Difícil
 
-**Situación y objetivo:** Prepara dos versiones con mensajes distintos en ejecutables separados.
+**Situación y objetivo:** Prepara versión A con el mensaje "Antes" y versión B con "Después", en ejecutables separados.
 
 **Entregable, restricciones y aceptación:** entrega tabla fuente/salida y muestra efecto de editar sin recompilar. Registra predicción y comprobación de cada caso.
 
@@ -103,10 +105,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Un mensaje antiguo persiste: contrasta archivo guardado, orden de compilación y ejecutable elegido. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Crea un aviso «Lectura iniciada» y ejecútalo dos veces.
+- En 7 días: Muestra primero «Mesa» y después «Cubierta»; usa dos instrucciones y comprueba el orden.
+- En 30 días: Conserva fuente A «Cerrado» y B «Abierto» en binarios separados; modifica A sin recompilar y registra qué versión sale.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html) · [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 02](02-guarda-texto-y-numeros.md) después de intentar las prácticas.

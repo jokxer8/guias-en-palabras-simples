@@ -1,83 +1,95 @@
-# Pistas del capítulo 01 · revisión 3.0
+# Pistas · Capítulo 01
 
 [Volver al capítulo](../capitulos/01-repositorio-y-readme.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Repositorio privado limita acceso; README.md es un archivo Markdown; # y ## son niveles de título; Commit changes registra la edición.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+README explica un proyecto antes de entrar a sus archivos.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué título verá alguien que busca libros?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Escribe un título y una sección que indique qué contiene.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+# Catálogo de libros; ## Qué encontrarás; añade una frase...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Repositorio privado limita acceso; README.md es un archivo Markdown; # y ## son niveles de título; Commit changes registra la edición.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Private limita el acceso; Preview no registra cambios.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué nombre ficticio y pasos de entrada verá el lector?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Ficha: nombre biblioteca-practica, Private, README e historial con mensaje.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+# Biblioteca de práctica; ## Cómo iniciar; abrir lista de notas...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Repositorio privado limita acceso; README.md es un archivo Markdown; # y ## son niveles de título; Commit changes registra la edición.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+La rama seleccionada define qué revisión ves; no cambia privacidad.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Main muestra «Catálogo» y ensayo «Catálogo 2»: dónde quedó edición?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si portada no cambia, revisa rama, archivo y si guardaste.
+Dibuja rama→README→identificador; añade columna visibilidad.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Code: rama ensayo; comprobar commit del README y etiqueta Private.
 
 </details>

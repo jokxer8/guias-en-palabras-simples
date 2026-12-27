@@ -1,83 +1,95 @@
-# Pistas del capítulo 06 · revisión 3.0
+# Pistas · Capítulo 06
 
 [Volver al capítulo](../capitulos/06-revierte-un-cambio-ya-registrado.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`git revert` genera nuevo commit inverso; `--no-edit` conserva mensaje propuesto; `HEAD` refiere a registro actual; identificador permite elegir otro.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+revert crea un registro que invierte el cambio anterior.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué registra HEAD tras introducir la línea errónea?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Consulta log antes y después y lee archivo.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git revert HEAD; git log --oneline; git status --short
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`git revert` genera nuevo commit inverso; `--no-edit` conserva mensaje propuesto; `HEAD` refiere a registro actual; identificador permite elegir otro.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Identificador permite escoger registro sin depender del último.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuál commit introdujo el primer cambio?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Anota hashes de ambos, revisa qué líneas afectan y elige primero.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git log --oneline; git revert identificador-primero; verificar archivo
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`git revert` genera nuevo commit inverso; `--no-edit` conserva mensaje propuesto; `HEAD` refiere a registro actual; identificador permite elegir otro.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Revert intenta invertir un parche en el contenido actual.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué texto cambió el segundo commit sobre el mismo lugar?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si la reversión no cambia lo esperado, revisa hash objetivo y estado; si aparece conflicto, deténte.
+Compara contenido antes de error, tras error y tras nuevo cambio antes de decidir.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+consulta git show del commit; ante conflicto, detente y revisa acuerdo...
 
 </details>

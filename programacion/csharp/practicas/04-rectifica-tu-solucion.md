@@ -3,12 +3,20 @@
 [Volver al capítulo](../capitulos/04-recorre-datos-con-bucles.md)
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-El primer caso da 2/4; pendientes 0/3 y 0/0; turno 3 y 3 sumarizados, con una caja false hay 0 y 1. Suma tras evaluar cada estado y compara ambos conteos con Length.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+Usa `bool[] estados = {true,false,false,true}; int aprobados=0; foreach(bool estado in estados) { if(estado) aprobados++; } Console.WriteLine($"{aprobados}/{estados.Length}");`. Sale 2/4, no 4/4. Si todo incrementa, mueve ++ dentro de if. Variante false,true.
 
-[Regresa al enunciado](../capitulos/04-recorre-datos-con-bucles.md)
+### Intermedio
+
+Con `bool[] estados={true,true,true}; int pendientes=0; foreach(bool estado in estados){ if(!estado) pendientes++; } Console.WriteLine(pendientes);`, espera cero. En una segunda ejecución cambia el inicializador a {} y vuelve a obtener cero, con longitud 0, distinta del caso anterior. Variante true,false,true.
+
+### Difícil
+
+`int abiertas=0, cerradas=0; foreach(bool estado in estados) { if(estado) abiertas++; else cerradas++; } Console.WriteLine($"{abiertas} {cerradas} {estados.Length}");`. Con el arreglo indicado: 3/3/6. Con {false}: 0/1/1. Si suma > Length, revisa si incrementaste ambos contadores. Variante dos true seguidos.
+
+[Regresa al enunciado](../capitulos/04-recorre-datos-con-bucles.md).

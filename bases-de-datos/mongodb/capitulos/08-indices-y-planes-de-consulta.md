@@ -97,9 +97,9 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
-| Fácil | En cuatro fichas, consulta categoría papel y registra IDs antes de índice. | Identifica los IDs y registra métricas de la consulta antes de crear índice. |
+| Fácil | En cuatro fichas _id/categoria/sala (1/papel/Norte,2/tinta/Sur,3/papel/Sur,4/cartón/Norte), consulta categoría papel y registra IDs antes de índice. | Identifica los IDs y registra métricas de la consulta antes de crear índice. |
 | Intermedio | Crea índice categoría en colección ficticia; compara IDs y métricas antes/después. | Compara los mismos resultados y mediciones antes y después, sin asumir plan específico. |
-| Difícil | En colección nueva compara filtro categoría y otro no indexado, anota claves/examinados/devueltos; explica si muestra mismo plan sin forzar ni modificar producción. | Distingue métricas de filtros indexados/no indexados y razona limitaciones sin cambiar producción. |
+| Difícil | En colección nueva carga las mismas fichas e indexa categoria; compara filtro categoria papel y filtro sala Norte no indexado, anota claves/examinados/devueltos; explica si muestra mismo plan sin forzar ni modificar producción. | Distingue métricas de filtros indexados/no indexados y razona limitaciones sin cambiar producción. |
 
 [Pistas progresivas](../practicas/08-pistas.md) · [Rectifica tus resultados](../practicas/08-rectifica-tu-solucion.md)
 
@@ -125,9 +125,19 @@ En una colección nueva de cuatro repuestos, dos de categoría cable y dos disti
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Fichas 1 papel,2 tinta,3 papel,4 cartón; consulta papel y registra IDs.
+- **7 días:** Índice categoría: compara mismo resultado y métricas explain executionStats.
+- **30 días:** Filtro no indexado por campo sala en colección ficticia: compara examined/returned y explica métricas sin forzar plan.
+
+Cuando completes los capítulos 05–08, usa también la [evaluación acumulativa del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+## Comprueba el módulo 2 antes de seguir
+
+Ya exploraste upsert y eliminación puntual; Referencia por ID y metadatos; Pipeline, $match, $group y $sort; Índice y explain. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 05–08](../evaluaciones/EVALUACIONES.md#módulo-2) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)

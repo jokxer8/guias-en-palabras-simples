@@ -19,3 +19,14 @@
 13. [Prácticas difíciles: diseña y defiende una solución completa](13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md)
 
 **Cierre:** la ruta termina con la práctica avanzada.
+
+
+## Recorrido de comprobación 3.1
+
+Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, vuelve al capítulo correspondiente e intenta el caso alternativo. No se bloquea el acceso a capítulos posteriores.
+
+- [01–04 · evaluación](../EVALUACION-ACUMULATIVA.md#tramo-01-04); [inicio del tramo](01-datos-pasos-y-resultado.md).
+- [05–08 · evaluación](../EVALUACION-ACUMULATIVA.md#tramo-05-08); [inicio del tramo](05-divide-un-problema-en-funciones.md).
+- [09–10 · evaluación](../EVALUACION-ACUMULATIVA.md#tramo-09-10); [inicio del tramo](09-cuenta-operaciones.md).
+
+[Matriz de conocimientos](../MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md).

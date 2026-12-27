@@ -1,38 +1,98 @@
-# 08 · Pistas
+# 08 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/08-lee-respuestas-json-de-prueba.md) · [Rectificación](08-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Estado
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Cómo distingues tipo lógico de texto? Qué significa capturar un error?
+false sin comillas es booleano JSON.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. JSON usa llaves para objeto y comas entre campos; sin comillas false es booleano; ConvertFrom-Json interpreta; propiedades por punto, Get-Content -Raw devuelve texto completo.
+Arte es texto y abierta qué tipo?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Registra las dos propiedades y llama GetType en abierta.
 
 </details>
 
-No consultes la [rectificación](./08-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Pasa el JSON literal al conversor, consulta .sala y .abierta.
+
+</details>
+
+## Intermedia · Cambio
+
+<details>
+<summary>Pista 1</summary>
+
+El número 2 sigue siendo número al modificar el booleano.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué propiedad cambia y cuál no?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Usa dos textos con libros=2 y disponibilidad true/false.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Convierte ambos; compara libros y tipo de disponibilidad.
+
+</details>
+
+## Difícil · Sintaxis
+
+<details>
+<summary>Pista 1</summary>
+
+Un booleano entre comillas pasa a texto; falta de coma invalida sintaxis.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Prueba {"ok":false}, {"ok":"false"}, {"ok":false "n":1}.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Prepara tabla conversión, propiedad/tipo, error; procesa por separado.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+ConvertFrom-Json con Stop/catch; no interpretes excepción como respuesta HTTP.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

@@ -1,83 +1,95 @@
-# Pistas del capítulo 02 · revisión 3.0
+# Pistas · Capítulo 02
 
 [Volver al capítulo](../capitulos/02-toma-decisiones-y-prueba-los-limites.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`≥` incluye igualdad; `>` no. La asignación `←` guarda un valor; `si no` solo se toma cuando falla la condición.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+La condición «menor que» excluye el límite.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Edad 12 cumple edad < 12?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Haz una columna condición y otra tarifa; una rama por fila.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+si edad < 12: precio ← ...; si no: precio ← ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`≥` incluye igualdad; `>` no. La asignación `←` guarda un valor; `si no` solo se toma cuando falla la condición.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+«Desde 300» incluye 300.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuánto debe pagar un pedido de exactamente 300?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Compara 299, 300 y 301 para detectar un umbral mal escrito.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+si subtotal ≥ ...: envío ← 0; si no: envío ← ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`≥` incluye igualdad; `>` no. La asignación `←` guarda un valor; `si no` solo se toma cuando falla la condición.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Un requisito ≥ admite igualdad.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué saldo acepta ≥100 pero rechaza >100?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si el borde toma la rama incorrecta, comprueba el operador antes de cambiar números.
+Registra resultado permitido para 99,100,101 con ambos operadores.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+si saldo ... 100: permitir; si no: rechazar
 
 </details>

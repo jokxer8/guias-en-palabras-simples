@@ -1,38 +1,98 @@
-# 08 · Pistas
+# 08 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/08-detecta-duplicados-sin-eliminar.md) · [Rectificación](08-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Coincidencias
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Cómo recorres filas y manejas celdas vacías? Qué es igualdad de códigos?
+CountIf sobre toda fuente encuentra ambas apariciones.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Trim comprueba si el código está vacío; CountIf cuenta coincidencias de códigos alfanuméricos sin distinguir mayúsculas y minúsculas; cuenta coincidencias antes de marcar, no borres filas; una celda vacía no representa código duplicado válido.
+A1 aparece cuántas veces? B2? y la celda vacía?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Comprueba primero Trim(texto)="" y después CountIf.
 
 </details>
 
-No consultes la [rectificación](./08-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Si vacío marca Vacío; si CountIf>1 marca Repetido; si no Único.
+
+</details>
+
+## Intermedia · Dos grupos
+
+<details>
+<summary>Pista 1</summary>
+
+Comparar contra toda la columna detecta primer y último miembro.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Agrupa M1 y M2 por separado.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Cuenta seis filas: M1 dos, M2 dos, M3 uno, un vacío.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Aplica la misma condición por fila, preserva nombres y casos.
+
+</details>
+
+## Difícil · Caso
+
+<details>
+<summary>Pista 1</summary>
+
+CountIf no distingue mayúscula/minúscula; Trim sirve aquí solo para vacío.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Comparar A7 y a7 devuelve coincidencia en CountIf?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Construye tabla código original, marcas esperadas y resultado.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Conserva código original; calcula coincidencias con CountIf y vacío antes.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

@@ -1,16 +1,32 @@
 # 02 · Rectifica tu solución
 
-[← Capítulo](../capitulos/02-crea-y-ejecuta-un-proyecto-framework.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/02-crea-y-ejecuta-un-proyecto-framework.md) · [Pistas](02-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Suma</summary>
 
-11 y evidencia Framework 4.8 del proyecto; no es prueba con .NET moderno.
+11, destino Framework 4.8. Si no compila revisa punto y coma; no presentes ejecución .NET moderno como Framework.
 
 </details>
 
-<details><summary>Reto intermedio · Solución orientativa</summary>
+<details>
+<summary>Intermedia · Dos cajas</summary>
+
+24 y 8. Quitar ; genera error de sintaxis; restaura y recompila, verifica salida nueva; registra entorno real.
+
+</details>
+
+<details>
+<summary>Difícil · Cajas</summary>
+
+26 y 12. Si falta ; no se genera nuevo ejecutable; si sale valor anterior no lo cuentes como prueba. Restaura, build correcto y ejecuta ese proyecto.
+
+</details>
+
+<details>
+<summary>Implementación orientativa del reto intermedio</summary>
 
 ~~~csharp
 using System;
@@ -30,14 +46,4 @@ Resultado esperado: `Lápices: 24`; cambia cajaA a 0 y espera `Lápices: 8`. Com
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
-
-26 y 12; diagnóstico de compilación precede ejecución, restaurar y recompilar.
-
-**Diagnóstico orientativo:** No sale el resultado actualizado: revisa errores de compilación y proyecto de inicio antes de usar un binario anterior.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
-</details>
-
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

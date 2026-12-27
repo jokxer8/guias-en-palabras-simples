@@ -16,7 +16,7 @@ Una lista agrupa registros.
 <details>
 <summary>Pista 2</summary>
 
-¿Qué tipo representa cada sala?
+El catálogo contiene dos registros con nombre y dato asociado: cada registro puede representarse por un diccionario.
 
 </details>
 
@@ -46,7 +46,7 @@ Validez sintáctica y tipo son distintos.
 <details>
 <summary>Pista 2</summary>
 
-¿Qué error produce un JSON cortado?
+Una lista [] es válida, pero qué debe suceder si el archivo solo tiene una llave de apertura?
 
 </details>
 
@@ -76,7 +76,7 @@ Una lista válida puede contener distintos tipos.
 <details>
 <summary>Pista 2</summary>
 
-¿Antes de buscar una clave qué tipo necesitas?
+Si el elemento es texto «Lápiz» y no diccionario, por qué buscar la clave producto no demostraría la estructura correcta?
 
 </details>
 

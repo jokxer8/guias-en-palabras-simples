@@ -1,39 +1,95 @@
 # 04 · Pistas graduales
 
-[← Capítulo](../capitulos/04-decisiones-y-cortocircuito.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/04-decisiones-y-cortocircuito.md) · [Rectifica tu solución](04-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-`AndAlso` evita evaluar derecha si izquierda falsa; valida antes de dividir.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+>= incluye el límite
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-Intenta resolverlo antes de mirar la solución.
-
-Valida las dos entradas primero con OrElse. Si ambas son aceptables, comprueba el cociente entero; una condición con AndAlso evita evaluarlo cuando la capacidad es cero.
-
-
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+3 alcanza una capacidad mínima de 3?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: El cero provoca excepción antes del aviso: revisa orden y operador de cortocircuito. No copies la solución; prueba una hipótesis cada vez.
+Define rama normal y otra insuficiente
 
 </details>
 
-[Rectifica tu solución](04-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+If total >= ... Then
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+OrElse evita evaluar condiciones que no hacen falta
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué ocurre si capacidad vale cero?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Valida total y capacidad antes de dividir
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+If tornillos<0 OrElse capacidad<=0 Then
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+AndAlso evalúa segundo operando solo si primero es true
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué pares tienen datos inválidos?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Separa rechazo, reparto y caso insuficiente
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+ElseIf tamano>0 AndAlso ...
+
+</details>

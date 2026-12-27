@@ -1,12 +1,14 @@
 # 01 · Crea y ejecuta tu primera aplicación en C#
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-guarda-datos-y-calcula-un-resultado.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+Imagina que quieres mostrar «Biblioteca abierta» en una pantalla. Antes de desarrollar un sistema entero, vamos a conseguir una cosa pequeña: escribir el mensaje, guardarlo y ver que aparece. No necesitas conocer otro lenguaje. Si no tienes el SDK, empieza por anticipar las salidas y reconocer las instrucciones en papel; deja la ejecución pendiente. Para preparar el ambiente y distinguirlo del runtime, consulta [preparación segura](../PREPARA-TU-ENTORNO.md) desde esta primera lección.
 
 ## Antes de empezar: recupera y anticipa
 
 Necesitas el SDK de .NET (no solo el entorno de ejecución (runtime)), un editor de texto y una carpeta vacía de práctica. Si dotnet no se reconoce, detente y consulta la instalación oficial del SDK para tu sistema; no improvises cambios de permisos.
 
-Sin consultar el capítulo anterior: Distingue terminal y archivo; qué significa guardar? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+Imagina un cartel que escribes en papel y una pantalla que muestra el aviso. Qué diferencia hay entre guardar el texto y mostrarlo? Hoy reconocerás el editor (donde guardas las instrucciones) y la terminal (donde ejecutas el proyecto). No necesitas conocimientos técnicos anteriores.
 
 **Piezas que necesitas reconocer.** El SDK prepara y compila el código; `-o` indica carpeta, `cd` cambia la carpeta actual, `.` representa la actual. El punto de Console.WriteLine selecciona el miembro, los paréntesis reciben el texto, las comillas lo delimitan y ; cierra la instrucción.
 
@@ -76,7 +78,7 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 |---|---|---|
 | Fácil | Saludo para biblioteca: muestra «Biblioteca abierta» en Program.cs; una línea de salida. | La frase indicada aparece una sola vez al ejecutar el proyecto correcto; entrega ubicación de Program.cs. |
 | Intermedio | Dos señales distintas: muestra «Inicio» y «Fin» en dos líneas; guarda y vuelve a ejecutar tras cambiar solo Fin por Listo. | La salida tiene dos líneas en el orden pedido y solo cambia la segunda al repetir. |
-| Difícil | En otro proyecto vacío llamado Taller, crea una ficha de tres líneas (título, aula, cierre); ejecuta dos veces, cambiando solo el aula; localiza la carpeta y registra las líneas. | La ficha presenta tres líneas y la segunda ejecución modifica exclusivamente el aula; identifica su archivo .csproj. |
+| Difícil | En otro proyecto vacío llamado Taller, crea una ficha de tres líneas «Taller», «Aula 3», «Fin»; ejecuta dos veces, cambiando solo el aula a «Aula 4»; localiza la carpeta y registra las líneas. | La ficha presenta tres líneas y la segunda ejecución modifica exclusivamente el aula; identifica su archivo .csproj. |
 
 [Pistas progresivas](../practicas/01-pistas.md) · [Rectifica tus resultados](../practicas/01-rectifica-tu-solucion.md)
 
@@ -94,7 +96,6 @@ Debe aparecer `Mi consola funciona`. Si no se encuentra un proyecto, comprueba q
 
 </details>
 
-[Continúa al capítulo 02 →](02-guarda-datos-y-calcula-un-resultado.md)
 
 
 ## Cierre y seguimiento
@@ -102,11 +103,15 @@ Debe aparecer `Mi consola funciona`. Si no se encuentra un proyecto, comprueba q
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Muestra «Sala cerrada» desde un nuevo Program.cs; registra una línea.
+- **7 días:** En dos proyectos Aula y Biblioteca muestra «Aula 2» y «Biblioteca abierta». Cambia solo el primero a «Aula 3»; comprueba que ejecutas cada proyecto.
+- **30 días:** Un compañero sigue viendo «Hello, World!» tras guardar «Taller». Comprueba Program.cs y la carpeta del .csproj de práctica; justifica el diagnóstico antes de cambiar nada.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
 
 [Fuente técnica: crear una aplicación de consola .NET](https://learn.microsoft.com/es-es/dotnet/core/tutorials/create-console-app).
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 02](02-guarda-datos-y-calcula-un-resultado.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../evaluaciones/EVALUACIONES.md#evaluacion-1).

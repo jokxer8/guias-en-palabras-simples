@@ -54,3 +54,19 @@ Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 Los ejemplos son propios. Para ampliar: [C Notes for Professionals (GoalKicker)](https://goalkicker.com/CBook/) y [Manual de GCC para C](https://gcc.gnu.org/onlinedocs/gcc/C-Dialect-Options.html).
 
 [Evaluaciones acumulativas por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](practicas/evaluaciones-acumulativas-rectificacion.md)
+
+## Recorrido y comprobación 3.1
+
+Puedes empezar en papel prediciendo la salida; para demostrar ejecución necesitas editor, terminal y GCC autorizado. Si gcc --version no devuelve una versión, no instales nada por obligación: marca pendiente la compilación. El capítulo 01 explica cómo construir y comprobar el ejecutable. No es necesario conocer Bash; los comandos se explican allí.
+
+[Matriz de conocimientos y dependencias](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+
+| Tramo | Evaluación inicial | Para continuar |
+|---|---|---|
+| 01–05 · [cierre](capitulos/05-divide-el-programa-en-funciones.md) | [Módulo 1](EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/06-guarda-datos-con-arreglos-y-cadenas.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-compila-y-ejecuta-tu-primer-programa.md). |
+| 06–08 · [cierre](capitulos/08-entiende-direcciones-punteros-y-duracion.md) | [Módulo 2](EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/09-agrupa-datos-y-separa-archivos.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 06](capitulos/06-guarda-datos-con-arreglos-y-cadenas.md). |
+| 09–11 · [cierre](capitulos/11-lee-y-escribe-archivos-y-comprueba-errores.md) | [Módulo 3](EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Siguiente tramo](capitulos/12-practicas-faciles-calcula-decide-y-repite.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 09](capitulos/09-agrupa-datos-y-separa-archivos.md). |
+
+El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
+
+[Resultados de verificación 3.1](VALIDACION-3.1.md).

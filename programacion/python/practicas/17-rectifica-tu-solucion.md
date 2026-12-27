@@ -119,3 +119,6 @@ Comprueba los doce casos de las tablas, incluye tus propios casos y explica las 
 | No existe | No hay totales; muestra «No pude leer pedidos.txt» | | |
 
 Si no coinciden, registra la primera discrepancia, comprueba la regla y repite el caso. La evidencia histórica sigue correspondiendo al código y casos originales, no a una observación de estudiantes.
+
+
+**Comprobación para repetir sin ayuda:** El caso de minutos que contiene tres, -5 y 0 incrementa inválidos tres veces; el archivo de pedidos ausente no incrementa un contador ficticio. Repite con líneas 4, cero, 1 y -2, registra suma y motivos, luego retira únicamente el archivo de prueba.

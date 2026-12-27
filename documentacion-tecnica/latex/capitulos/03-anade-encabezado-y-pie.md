@@ -80,9 +80,12 @@ Dos páginas de práctica muestran número 1 fijo y nombre repetido a ambos lado
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Distingue cabeza y pie. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar bitácora de tres días con otro tema y compara dos resultados.
-- 30 días: practica encabezados inconsistentes con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Dos páginas con Club arriba a la derecha y pie centro: bosqueja campos y número de cada una.
+- **7 días:** resuelve la recuperación de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a fancyhdr, campos y número de página.
+- **30 días:** completa la transferencia de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 
@@ -93,3 +96,5 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 [fancyhdr: ficha y manual del autor](https://ctan.org/pkg/fancyhdr) · [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [GoalKicker: temario, capítulo 3](https://goalkicker.com/LaTeXBook/)
 
 [04 · Organiza secciones y tipografía →](04-organiza-secciones-y-tipografia.md)
+
+**Siguiente:** [Siguiente · capítulo 04](04-organiza-secciones-y-tipografia.md) cuando hayas terminado las prácticas.

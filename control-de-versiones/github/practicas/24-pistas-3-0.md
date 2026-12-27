@@ -1,83 +1,95 @@
-# Pistas del capítulo 24 · revisión 3.0
+# Pistas · Capítulo 24
 
 [Volver al capítulo](../capitulos/24-comprueba-documentacion-al-abrir-una-propuesta.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-YAML usa sangría; `test -s` comprueba existencia con contenido; `$?` lee salida anterior; `permissions` limita acceso.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+test -s verifica existencia y tamaño mayor que cero.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué sucede si fichero existe pero vacío?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Filas: ausente, vacío 0 bytes, con contenido 5 bytes; predice código.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+ausente→...; vacío→...; no vacío→...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-YAML usa sangría; `test -s` comprueba existencia con contenido; `$?` lee salida anterior; `permissions` limita acceso.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Código de salida de prueba 1 indica condición falsa.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+El checkout correcto garantiza que archivo tenga contenido?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos checkout Success; test -s archivo devuelve 1, tamaño no indicado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+checkout: OK; prueba: Failure; verificar ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-YAML usa sangría; `test -s` comprueba existencia con contenido; `$?` lee salida anterior; `permissions` limita acceso.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Si preparación no finaliza, no hay resultado de test.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué registros existen antes de prueba?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si falla checkout, la prueba de archivo no se ejecutó; revisar causa.
+Maqueta checkout Failure permiso, test Skipped.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Prueba remota ...; alternativa local ...»
 
 </details>

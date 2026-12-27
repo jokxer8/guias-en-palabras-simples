@@ -44,3 +44,6 @@ print("Informe terminado")
 Salen 15, 0, 10 y un cierre. Con [] solo el cierre; con [0], 0 y cierre. La sangría anterior hacía que el cierre se repitiera dentro de cada vuelta.
 
 **Rectificación:** conserva resultado observado, explicación de discrepancias y corrección. Si tu respuesta no cumple un requisito, cambia una cosa y vuelve a comprobar. Validación: 6 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.
+
+
+**Comprobación para repetir sin ayuda:** Con [] no se ejecuta ninguna vuelta; solo se muestra el cierre. Si la cantidad 0 produce un rechazo, revisa la condición, no el bucle. Repite control de materiales con [0, 2, -1].

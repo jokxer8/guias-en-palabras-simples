@@ -45,3 +45,14 @@ Puedes empezar por cualquiera de las dos guías. Para practicar desde el navegad
 ## Comprueba lo aprendido
 
 Resuelve la [evaluación acumulativa por tramos](EVALUACION-ACUMULATIVA.md). Abre las pistas enlazadas desde cada capítulo solo si te bloqueas. Los nuevos casos están revisados editorialmente; ejecución y validación pedagógica pendientes.
+
+
+## Recorrido de comprobación 3.1
+
+Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, vuelve al capítulo correspondiente e intenta el caso alternativo. No se bloquea el acceso a capítulos posteriores.
+
+- [01–03 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-01-03); [inicio del tramo](capitulos/01-primer-historial-local.md).
+- [04–06 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-04-06); [inicio del tramo](capitulos/04-crea-una-rama-local.md).
+- [07–10 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-07-10); [inicio del tramo](capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md).
+
+[Matriz de conocimientos](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).

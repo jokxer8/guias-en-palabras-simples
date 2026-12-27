@@ -1,38 +1,98 @@
-# 11 · Pistas
+# 11 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/11-comprueba-version-y-comandos-disponibles.md) · [Rectificación](11-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Existencia
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Cómo identificaste versión y edición? Diferencia entre cmdlet y salida.
+Get-Command busca metadatos.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Get-Command busca existencia, no ejecuta el comando encontrado; ErrorAction SilentlyContinue omite aviso y no vuelve exitoso el hallazgo; Get-Help consulta ayuda disponible.
+Get-Date normalmente existe; nombre imposible no.
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Distingue nombre devuelto de error de búsqueda.
 
 </details>
 
-No consultes la [rectificación](./11-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Consulta ambos nombres mediante Get-Command, manejo seguro de error.
+
+</details>
+
+## Intermedia · Fuente
+
+<details>
+<summary>Pista 1</summary>
+
+PSVersionTable identifica edición y versión; Source identifica procedencia si disponible.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuál dato confirma que Get-ChildItem se reconoció?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Haz tabla nombre, versión, presencia y fuente.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Get-Command -Name y selección de Name,CommandType,Source; registra resultado.
+
+</details>
+
+## Difícil · Compatibilidad
+
+<details>
+<summary>Pista 1</summary>
+
+Un comando presente podría comportarse distinto en otra versión.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué falta además de presencia para afirmar compatibilidad?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Tres filas: Get-Date,Get-Command,nombre inventado.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Captura metadatos y marca ejecución pendiente; incluye entorno exacto.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

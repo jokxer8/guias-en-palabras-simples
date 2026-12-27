@@ -1,83 +1,95 @@
-# Pistas del capítulo 09 · revisión 3.0
+# Pistas · Capítulo 09
 
 [Volver al capítulo](../capitulos/09-resuelve-un-conflicto-de-texto.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Marcadores `<<<<<<<`, `=======`, `>>>>>>>` separan propuestas; no forman parte del archivo final; `git add` señala resolución preparada.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Los marcadores representan alternativas, no el texto final.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuál sala fue acordada, B o C?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Escribe ambas líneas antes de quitar marcas; conserva el acuerdo C.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+versión final: Sala ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Marcadores `<<<<<<<`, `=======`, `>>>>>>>` separan propuestas; no forman parte del archivo final; `git add` señala resolución preparada.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Dos cambios pueden ser compatibles aunque se superpongan en línea.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuál rama cambia hora y cuál sala?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Anota valores acordados para cada campo, no elijas rama entera sin mirar.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+hora ← 11:00; sala ← ...; archivo final ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Marcadores `<<<<<<<`, `=======`, `>>>>>>>` separan propuestas; no forman parte del archivo final; `git add` señala resolución preparada.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Resolver conflicto exige acuerdo sobre contenido, no solo marcas ausentes.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Se ha aprobado hora 11 o 12?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si todavía aparecen marcadores, no registres; revisa diff y criterio de contenido.
+Registra alternativas y criterio pendiente de quien decide.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+mantener pausa; no completar integración hasta acordar hora...
 
 </details>

@@ -56,14 +56,18 @@ Para las tres, trabaja en la misma sesión ficticia. Escribe la consulta, predic
 ### Autoevaluación y repaso
 
 Marca si pudiste predecir los encabezados y el orden, resolver sin copiar y explicar por qué se conserva la tabla. Registra ayuda usada (sin ayuda / una pista / varias / solución / después de repetir).
-- 24 h: escribe una consulta que muestre solo id; predice el orden.
-- 7 días: vuelve a elaborar el cartel con columnas invertidas, sin mirar tu ejercicio; identifica cuál orden modifica qué.
-- 30 días: recibe una tabla distinta con tres columnas; formula una pregunta, decide qué mostrar y explica qué conocimientos posteriores necesitarías si quisieras omitir filas.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Inventario de libros 7/Atlas/sí, 2/Luna/no, 9/Río/sí: muestra únicamente títulos, de ID menor a mayor.
+- **7 días:** Con esos mismos libros, compara SELECT disponible,titulo y SELECT titulo,disponible con ORDER BY id DESC. Cuenta filas sin borrar nada.
+- **30 días:** Una biblioteca entrega dos informes de los mismos libros (solo título y solo disponibilidad). Elige columnas y orden; conserva tres registros y comprueba títulos al invertir el orden.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 **Validación:** ejemplo de la edición anterior ejecutado en SQLite 3.55.0 (filas y ambos órdenes); modificación editorial 3.0 contrastada con documentación oficial, ejecución de consultas documentada al cierre de este capítulo. Validación pedagógica pendiente.
 
 [Referencia oficial](https://www.sqlite.org/lang_select.html) · [Ver qué sigue](../PLAN-MAESTRO.md)
 
-**Siguiente:** [02 · Nombra columnas y entiende los tipos y NULL](02-nombra-columnas-tipos-y-null.md).
-
 **Comprobación 3.0 (27/12/2026):** SQLite 3.55.0 en Linux, cinco consultas de la rectificación ejecutadas sobre la preparación exacta en memoria; cinco resultados correctos y los tres registros originales intactos. Las órdenes de consola no se ejecutaron en esta comprobación. Validación pedagógica pendiente.
+
+**Siguiente, después de practicar:** [Capítulo 02](02-nombra-columnas-tipos-y-null.md).

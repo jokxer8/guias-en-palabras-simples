@@ -1,6 +1,6 @@
 # 08 · Filtra y ordena datos con LINQ
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-representa-tareas-con-clases.md) · [Siguiente →](09-guarda-y-recupera-json.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-representa-tareas-con-clases.md)
 
 Tu lista de tareas creció. Quieres ver solo las pendientes y que la más urgente aparezca primero.
 
@@ -35,6 +35,26 @@ LINQ permite construir una consulta con pasos. Where selecciona; OrderBy ordena.
 ## ¿Cómo?
 
 Usa Where para quedarte con las tareas pendientes. OrderBy compara por prioridad; ThenBy resuelve empates por título usando comparación ordinal. ToList ejecuta la consulta y materializa los resultados en una lista nueva.
+
+La comparación ordinal compara caracteres por su código, no por las reglas alfabéticas de cada idioma. Para los títulos sencillos A, Z y B de este ejercicio, A precede a Z. El motor .NET realiza una ordenación estable: si dos elementos coinciden en **todos** los criterios de la consulta, conserva su orden relativo de entrada. Puedes observarlo con dos tarjetas con título y prioridad iguales, pero ID distinto. El ID identifica una tarjeta; no se usa como tercer criterio salvo que el requisito lo pida. Antes de pasar al ejemplo, predice qué ocurre con tarjetas Z(1), A(1) y otra A(1). Si falta ThenBy, ambas A permanecerán después de Z.
+
+~~~csharp
+using System;
+using System.Linq;
+using System.Collections.Generic;
+
+var tarjetas = new List<Tarjeta> {
+    new("Z1", "Z", 1),
+    new("A2", "A", 1),
+    new("A3", "A", 1)
+};
+var orden = tarjetas.OrderBy(t => t.Prioridad)
+    .ThenBy(t => t.Titulo, StringComparer.Ordinal);
+foreach (var t in orden) Console.WriteLine(t.Id);
+record Tarjeta(string Id, string Titulo, int Prioridad);
+~~~
+
+Verifica en papel primero el criterio secundario y después la estabilidad entre las dos A. [OrderBy](https://learn.microsoft.com/dotnet/api/system.linq.enumerable.orderby) y [ThenBy](https://learn.microsoft.com/dotnet/api/system.linq.enumerable.thenby) describen las garantías del ordenador.
 
 <details>
 <summary>Abre el recorrido visual después de anotar tu predicción</summary>
@@ -81,7 +101,7 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 |---|---|---|
 | Fácil | Consulta pendientes de A1=true y B2=false, conserva lista total. | La vista contiene únicamente los pendientes y la lista fuente mantiene todos los registros. |
 | Intermedio | Pendientes Título Z(1), A(1), B(2) y hecha X(0); filtra y ordena con empate. | Orden ascendente de prioridad, desempate ordinal por título y exclusión de la tarea hecha. |
-| Difícil | Tres fichas pendientes y una hecha, dos con prioridad igual y título distinto; cambia una prioridad, marca todas hechas y registra ambos resultados sin borrar la lista. | La vista cambia con la prioridad y queda vacía al completar todo sin borrar registros de la lista. |
+| Difícil | Cuatro fichas en este orden: P1 Z(1), P2 A(1), P3 B(2), P4 X(0) hecha. Cambia prioridad de P3 a 0, marca todas hechas y registra ambos resultados sin borrar la lista. | La vista cambia con la prioridad y queda vacía al completar todo sin borrar registros de la lista. |
 
 [Pistas progresivas](../practicas/08-pistas.md) · [Rectifica tus resultados](../practicas/08-rectifica-tu-solucion.md)
 
@@ -112,9 +132,13 @@ Si quitas ToList, la consulta se ejecuta al recorrerla; cambios hechos antes del
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Lista (D,pendiente),(E,hecha),(F,pendiente) filtra pendientes; cuenta también fuente.
+- **7 días:** En orden Z(1),B(2),A(1),X(0 hecha), compara vista con y sin ThenBy.
+- **30 días:** Lista de fichas P1 Z(2), P2 C(1), P3 A(1), P4 X(0 hecha). Filtra, ordena y cambia prioridad P1=0; después todas hechas, confirma longitud fuente.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 09](09-guarda-y-recupera-json.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../evaluaciones/EVALUACIONES.md#evaluacion-2).

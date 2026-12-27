@@ -1,31 +1,28 @@
 # 07 · Rectifica tu solución
 
-[← Capítulo](../capitulos/07-aplica-migraciones-con-respaldo.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/07-aplica-migraciones-con-respaldo.md) · [Pistas](07-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Opcional</summary>
 
-Up agrega columna; Down puede eliminarla y perder valores; no ejecutar sin respaldo.
-
-</details>
-
-<details><summary>Reto intermedio · Solución orientativa</summary>
-
-Crea Inicial con Descripcion; guarda Mapa. Después del respaldo comprobado agrega public string Ubicacion { get; set; } y genera AgregaUbicacion. Debe añadir una columna opcional. Inspecciona el SQL entre Inicial y AgregaUbicacion. Tras aplicar solo al catálogo ficticio se espera Mapa y Ubicacion null. Si Down elimina una columna que ya tenga datos, esos valores se perderían. El respaldo se conserva; verificar su lectura no certifica restauración.
-
-**Comprobación:** resultado esperado por revisión documental; ejecución pendiente.
+Filas se conservan al agregar una columna nullable; al retirarla se pierden sus valores. Reversión de esquema no sustituye respaldo.
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
+<details>
+<summary>Intermedia · Respaldo</summary>
 
-Dos filas deben permanecer, nueva propiedad inicialmente null si aplicable; si restauración o revisión no es posible, no aplicar.
-
-**Diagnóstico orientativo:** La migración genera una eliminación inesperada: detente, inspecciona diferencias y verifica respaldo; no apliques por cuota.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
+Up agrega nullable, Descripcion Mapa permanece; Down quita Ubicacion. No apliques si no verificaste restauración y script previsto.
 
 </details>
 
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+<details>
+<summary>Difícil · Eliminación</summary>
+
+Dos filas tras Up correcto y columna opcional; ninguna columna previa eliminada. Si observas DropColumn, no ejecutes; regenera en laboratorio y compara script. Sin restauración, no declarar completado.
+
+</details>
+
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

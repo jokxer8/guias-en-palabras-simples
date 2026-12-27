@@ -4,9 +4,20 @@
 
 La colección está pensada para quien empieza de cero, incluso si nunca escribió un programa, abrió un repositorio o usó Linux. No tienes que completar una serie para empezar otra: cada una explica su punto de partida y cómo saber si estás listo para avanzar.
 
-## Metodología 3.0
+## Metodología educativa 3.1
 
-El 27 de diciembre se revisaron editorialmente los 326 capítulos existentes. Las 24 rutas cuentan con [evaluaciones acumulativas](docs/educacion/INDICE-EVALUACIONES.md); consulta el [registro integral](docs/educacion/revision-integral-2026-12-27/README.md). La nueva etapa prioriza competencias demostradas. Consulta el [marco educativo](docs/educacion/METODOLOGIA-EDUCATIVA.md), el [estándar editorial](docs/educacion/ESTANDAR-EDITORIAL.md), la [rúbrica](docs/educacion/RUBRICAS-DE-EVALUACION.md), la [auditoría](docs/educacion/AUDITORIA-PEDAGOGICA.md) y las [rutas integradoras](docs/educacion/RUTAS-DE-APRENDIZAJE.md). Dos capítulos diarios por guía son un objetivo condicionado a calidad, no cuota. Los estados «Publicado» y «Ruta publicada» describen cobertura editorial, no certificación profesional. Los 18 capítulos base de Python se mantienen; los módulos de continuación están planificados aparte.
+El 27 de diciembre se adaptaron editorialmente los 326 capítulos existentes a 3.0. Una segunda auditoría crítica identificó que una estructura cumplida no garantiza utilidad pedagógica. La fase 3.1 conserva la base y corrige dependencias, datos de evaluaciones, pistas y rectificaciones, recuperación concreta y carga cognitiva. Las 24 rutas cuentan con [evaluaciones acumulativas](docs/educacion/INDICE-EVALUACIONES.md); consulta el [registro integral](docs/educacion/revision-integral-2026-12-27/README.md). La nueva etapa prioriza competencias demostradas. Consulta el [marco educativo](docs/educacion/METODOLOGIA-EDUCATIVA.md), el [estándar editorial](docs/educacion/ESTANDAR-EDITORIAL.md), la [rúbrica](docs/educacion/RUBRICAS-DE-EVALUACION.md), la [auditoría](docs/educacion/AUDITORIA-PEDAGOGICA.md) y las [rutas integradoras](docs/educacion/RUTAS-DE-APRENDIZAJE.md). Dos capítulos diarios por guía son un objetivo condicionado a calidad, no cuota. Los estados «Publicado» y «Ruta publicada» describen cobertura editorial, no certificación profesional. Los 18 capítulos base de Python se mantienen; los módulos de continuación están planificados aparte.
+
+## Prioridades 3.1 y puerta de publicación
+
+| Prioridad | Qué se mejora | Condición para declarar el avance |
+|---|---|---|
+| P0 · Aprender antes de evaluar | Dependencias y casos que detectan omisiones; escenarios completos. | Enunciado resoluble con piezas ya enseñadas; casos normal/límite/incorrecto que comprueben la competencia. |
+| P1 · Practicar con autonomía | Pistas específicas, rectificaciones, repasos con datos, primeros capítulos y navegación de evaluación. | Lectura individual y evidencia de cambios; enlaces exactos, retorno y rúbrica; no basta añadir encabezados. |
+| P2 · Comprender y verificar | Estilo dialogado, carga razonable, pruebas técnicas reales, instrumentos pedagógicos. | Registra únicamente el tipo de prueba realizado; observación con estudiantes pendiente hasta contar con consentimiento y evidencias. |
+| P3 · Aplicación profesional | Rutas integradoras, mantenimiento, diagnóstico y criterio. | Secuencia y alcance aprobados, proyectos reales de práctica y resultados observables; no iniciar módulos nuevos por el mero hecho de planificarlos. |
+
+Cada publicación futura debe pasar la lista 3.1 **antes** de incorporarse a main; el máximo de dos por guía no obliga a publicar material que no esté listo. El flujo es identificar prerrequisitos → resolver la práctica con sus datos → revisar ayudas y soluciones → comprobar casos y variante incompleta → verificar enlaces y registro → publicar. Las señales automáticas son candidatos a revisión, nunca una nota de aprendizaje. Se conserva la planificación de temas de cada ruta.
 
 ## Elige por dónde empezar
 
@@ -49,7 +60,7 @@ flowchart LR
 
 ## Cómo está escrito cada capítulo
 
-El [estándar editorial 3.0](docs/educacion/ESTANDAR-EDITORIAL.md) es la referencia vigente y amplía los principios anteriores con tres prácticas graduadas, repaso, diagnóstico independiente y rúbrica. Los siguientes dos párrafos resumen la continuidad, sin sustituir el estándar.
+El [estándar editorial 3.1](docs/educacion/ESTANDAR-EDITORIAL.md) es la referencia vigente y amplía los principios anteriores con tres prácticas graduadas, repaso, diagnóstico independiente y rúbrica. Los siguientes dos párrafos resumen la continuidad, sin sustituir el estándar.
 
 Primero presenta una situación concreta y el resultado que el lector podrá reconocer. Antes de pedirle que escriba o ejecute algo, explica en palabras simples cada pieza necesaria para entender el primer ejemplo: conceptos, variables, comandos, operadores y también los signos que aportan significado (por ejemplo, la coma que separa argumentos). Define qué hace cada pieza y para qué está ahí, en un ejemplo corto si ayuda. Si ya se enseñó, recuérdala brevemente o enlaza la explicación anterior; no dejes su primera explicación para después del bloque de código. Distingue dónde va cada cosa: archivo, terminal, ventana de consulta, navegador o interfaz del equipo.
 
@@ -206,3 +217,6 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 **27 de diciembre, tanda matutina:** cierre editorial de Python (17–18) y capítulos 07–08 de MATLAB, TypeScript, Visual Basic .NET, MongoDB, Oracle Database, Excel VBA, .NET Framework y EF6. Python 3.12.16 en Linux: 12 procesos desde archivos físicos para las prácticas intermedias y 10 para el verificador CSV avanzado, incluida repetibilidad, un código rechazado que luego se acepta y codificación inválida. Comparados estados, informes y bytes de los archivos; cinco pruebas unittest adicionales pasaron. TypeScript: 16 comprobaciones equivalentes JavaScript en V8, compilación estática y Playground pendientes. Las otras siete guías se revisaron con documentación oficial; sus respectivas ejecuciones siguen pendientes. Catálogo: 326 capítulos en 24 guías, ocho categorías. No se instalaron herramientas ni se utilizaron dispositivos de Kelvin.
 
 **27 de diciembre, mejora metodológica 3.0:** inventario inicial 326 capítulos/24 guías. Se mantiene numeración. Se revisan los 18 de Python como piloto, se corrigen las prioridades de Algoritmia 01, Git 01, SQL 01, Linux 21 y las declaraciones de comprobación de TypeScript. Consulta la [matriz de auditoría y los datos verificables](docs/educacion/AUDITORIA-PEDAGOGICA.md). La cobertura semántica del resto y la validación pedagógica quedan pendientes. No es cierre de todo el catálogo.
+
+
+**27 de diciembre, segunda revisión crítica 3.1:** se conserva como base verificable el [commit auditado 141ff283](https://github.com/jokxer8/guias-en-palabras-simples/tree/141ff28333aaa6d7336b77720fae7c50d3612f45). El [registro 3.1](docs/educacion/revision-3.1-2026-12-27/README.md) identifica capítulos, materiales y matrices de conocimientos; la [auditoría](docs/educacion/AUDITORIA-PEDAGOGICA.md) distingue mejoras implementadas, comprobaciones y pendientes. La próxima tanda sigue los planes aprobados, sin nuevos capítulos de la ruta base de Python; debe pasar el estándar 3.1 desde la primera redacción. No se asignan niveles profesionales o resultados de estudiantes por la sola publicación. Las 24 guías y 326 capítulos del corte mantienen su numeración.

@@ -1,38 +1,98 @@
-# 05 · Pistas
+# 05 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/05-recorre-filas-y-detecta-la-ultima-fila.md) · [Rectificación](05-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Encabezado
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Cómo lees una celda? Qué diferencia hay entre rango y cantidad?
+For empieza en fila 2 si fila 1 es encabezado.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Cells(Rows.Count,1).End(xlUp).Row localiza última fila usada en columna A; For ... Next recorre; Len o condición evita contar vacíos; encabezado no cuenta.
+A2 tiene código y A3 vacío: debe contarse A3?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Determina última ocupada y comprueba el texto de cada fila.
 
 </details>
 
-No consultes la [rectificación](./05-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Inicia contador en cero; recorre 2 hasta última; If Trim(...) <> "" incrementa.
+
+</details>
+
+## Intermedia · Huecos
+
+<details>
+<summary>Pista 1</summary>
+
+Una fila vacía no indica el final si hay celdas después.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+A5 existe aunque A3/A4 estén vacías.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza fila 2,3,4,5; luego 6.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+No salgas del bucle al encontrar vacío; recorre hasta última fila.
+
+</details>
+
+## Difícil · Solo encabezado
+
+<details>
+<summary>Pista 1</summary>
+
+Con encabezado único, última fila 1 y cero datos.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué ocurre cuando aparece el primer código en fila 4?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra posición final y contador en columnas separadas.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Si última<2, omite recorrido; si no, evalúa solo filas no vacías.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

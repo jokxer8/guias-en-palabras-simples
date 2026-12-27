@@ -21,3 +21,26 @@ La respuesta muestra la lógica y resultados esperados, no una medición nueva. 
 Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
 
 [Regresa al enunciado](../capitulos/03-filtra-documentos-y-proyecta-campos.md)
+
+## Diagnóstico de la regla y repetición breve
+
+$gte incluye límite, $lt lo excluye; combinación de filtro por campos; proyección _id:0 es explícita y no elimina campo de origen.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
+
+## Desarrollo de cada reto
+
+Reproduce en una base o esquema de laboratorio nuevo y vacío únicamente si lo tienes autorizado. La siguiente solución es un modelo razonado, no una salida ejecutada; para lectura utiliza los datos ficticios del enunciado.
+
+~~~javascript
+db.librosF.insertMany([{_id:1,titulo:'Mapa',paginas:80},{_id:2,titulo:'Guía',paginas:100},{_id:3,titulo:'Atlas',paginas:150}])
+db.librosF.find({paginas:{$gte:100}},{_id:0,titulo:1})
+db.librosI.insertMany([{_id:1,titulo:'Mapa',paginas:50,disponible:true},{_id:2,titulo:'Guía',paginas:100,disponible:true},{_id:3,titulo:'Atlas',paginas:130,disponible:false}])
+db.librosI.find({paginas:{$gte:50,$lt:130},disponible:true},{_id:0,titulo:1})
+db.librosI.insertMany([{_id:4,titulo:'Revista',paginas:130,disponible:true}])
+db.librosI.find({paginas:{$gte:50,$lt:130},disponible:true},{_id:0,titulo:1})
+db.librosI.find({paginas:{$gte:200}})
+db.librosI.find({})
+~~~
+
+Fácil: Guía y Atlas. Media: Mapa y Guía. Difícil: Revista se excluye por límite superior aunque disponible; Atlas por límite y estado. >=200 no devuelve fichas; lectura completa sigue teniendo cuatro. Con $lte:130 incluirías Revista indebidamente. Es la posición del límite, no la proyección. Si no se requiere orden, compara conjuntos de títulos.

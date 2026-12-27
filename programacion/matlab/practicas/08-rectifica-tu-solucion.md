@@ -6,8 +6,17 @@ Consulta estas alternativas cuando tengas una predicción y un intento. No const
 
 <details><summary>Reto fácil · Respuesta y razonamiento</summary>
 
-Máximo 7 en día 2; `plot(dias,ingresos)`, título/ejes legibles.
+~~~matlab
+dias = [1 2 3];
+ingresos = [5 7 6];
+plot(dias,ingresos)
+title('Ingresos')
+xlabel('Dia')
+ylabel('Unidades monetarias')
+~~~
+El mayor valor es 7, asociado al día 2; la gráfica tiene tres pares y ejes etiquetados.
 
+**Si tu intento falla:** No tomes índice máximo como ingreso; 7 corresponde a día 2.
 </details>
 
 <details><summary>Reto intermedio · Solución orientativa</summary>
@@ -34,16 +43,40 @@ El máximo de entradas es 15 el día 4; el máximo de salidas es 13 ese mismo d�
 
 **Comprobación editorial:** Sintaxis cotejada con documentación oficial de MATLAB R2026b; ejecución en MATLAB y comprobación de gráficas pendientes. Las salidas son predicciones calculadas.
 
+**Si tu intento falla:** Cambiar último 15 a 8 desplaza máximo, no modifica la serie de salidas.
 </details>
 
 <details><summary>Reto difícil · Contraste, corrección y límites</summary>
 
-Dos paneles con mismas etiquetas de tiempo; segundo pasa de [5 1 4] a [5 4 1] y máximo permanece día 1.
+~~~matlab
+dias = [1 2 3];
+equipoA = [2 3 2];
+equipoB = [5 1 4];
+figure
+subplot(1,2,1)
+plot(dias,equipoA)
+title('Equipo A')
+xlabel('Dia')
+ylabel('Medicion')
+subplot(1,2,2)
+plot(dias,equipoB)
+title('Equipo B')
+xlabel('Dia')
+ylabel('Medicion')
+equipoB = [5 4 1];
+subplot(1,2,2)
+plot(dias,equipoB)
+title('Equipo B revisado')
+xlabel('Dia')
+ylabel('Medicion')
+~~~
+B cambia día 2 de 1 a 4 y día 3 de 4 a 1; ambas variantes mantienen máximo 5 en día 1. La serie A no cambia. Si la serie tiene dos valores y X tres, compara numel antes de dibujar; no inventes una medición.
 
 **Diagnóstico orientativo:** Una serie tiene tres puntos y eje X cuatro: revisa longitud antes de graficar.
 
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
+**Si tu intento falla:** Longitudes incompatibles invalidan pares, no rellenes datos inventados.
 </details>
 
 Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+
+**Un intento nuevo sin consultar:** Dibuja días [1 2 3] y personas [4 9 3], señala máximo. Conserva tu predicción y registra qué ocurrió.

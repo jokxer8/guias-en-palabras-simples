@@ -1,6 +1,6 @@
 # 02 · Variables, matrices e índices
 
-[← Capítulo 01](01-entorno-y-primer-calculo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 03 · Operadores y dimensiones](03-operadores-y-dimensiones.md)
+[← Capítulo 01](01-entorno-y-primer-calculo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · Operadores y dimensiones](03-operadores-y-dimensiones.md)
 
 **Meta:** Seleccionar una celda por fila y columna.
 
@@ -83,7 +83,7 @@ En una tabla distinta, fila 1 representa lunes y fila 2 martes. La primera colum
 
 #### 3 · Difícil — creación y diagnóstico
 
-Representa tres días con dos medidas [2 7;5 0;6 4]; extrae segunda columna y cambia el dato de martes sin cambiar el lunes.
+Representa tres días con dos medidas [2 7;5 0;6 4]; extrae segunda columna y cambia el dato de martes de la segunda columna a 8 sin cambiar el lunes.
 
 **Incidencia sin causa revelada:** Una consulta de celda devuelve un mensaje de índice inválido. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
 
@@ -91,10 +91,10 @@ Representa tres días con dos medidas [2 7;5 0;6 4]; extrae segunda columna y ca
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba lee coordenadas sin intercambiar fila/columna. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Con [4 1;8 2], consulta fila 2 columna 1 y luego fila 1 columna 2.
+- En 7 días: Anota lunes/ martes, 6/9 llamadas y 2/5 visitas; cambia solo visitas del martes a 0.
+- En 30 días: Con tres días [3 8;4 0;5 6], extrae columna 2, sustituye dato del segundo día por 9 y demuestra que el resto sigue intacto.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
@@ -105,4 +105,8 @@ Representa tres días con dos medidas [2 7;5 0;6 4]; extrae segunda columna y ca
 
 Fuentes: [Matrices y arreglos](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html) · [Indexación](https://www.mathworks.com/help/matlab/math/array-indexing.html).
 
-[← Capítulo 01](01-entorno-y-primer-calculo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 03 · Operadores y dimensiones](03-operadores-y-dimensiones.md)
+[← Capítulo 01](01-entorno-y-primer-calculo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · Operadores y dimensiones](03-operadores-y-dimensiones.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 03](03-operadores-y-dimensiones.md) después de intentar las prácticas.

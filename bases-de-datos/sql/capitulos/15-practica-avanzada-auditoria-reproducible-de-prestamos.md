@@ -73,15 +73,19 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 |---|---|
 | Fácil | Enumera códigos repetidos y cantidad de apariciones. |
 | Intermedia | Identifica huérfanos y cruza conteos por estado con número total de eventos. |
-| Difícil | Simula corregir fila 6, revierte y entrega bitácora con consultas, evidencia inicial y final; no borres ningún duplicado. |
+| Difícil | Simula corregir el lector de la fila 6 a ID1 (un cambio ficticio únicamente para practicar), revierte y entrega bitácora con consultas, evidencia inicial y final; no borres ningún duplicado. |
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Eventos 1/A/1/abierto,2/A/1/cerrado,3/B/9/abierto; lectores 1,2: cuenta duplicados.
+- **7 días:** Detecta huérfano y comprueba suma por estado igual al número de eventos.
+- **30 días:** Ensaya corregir lector 9 por 2 en evento 3, compara huérfanos y revierte. No borres duplicados.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/15-pistas.md) · [Rectifica tu solución](../practicas/15-rectifica-tu-solucion.md)
 
@@ -92,3 +96,9 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 [Documentación oficial](https://www.sqlite.org/lang_select.html) · [Referencia complementaria](https://www.sqlite.org/lang_transaction.html) · [Referencia complementaria](https://www.sqlite.org/lang_createview.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/).
 
 [← Anterior](14-practica-intermedia-informes-multi-tabla.md) · [Finaliza el recorrido y vuelve al índice →](README.md)
+
+## Comprueba el módulo 3 antes de seguir
+
+Ya exploraste ROW_NUMBER y duplicados; Vista, índice y plan; Parámetros y acceso; Informe, estado y conciliación; Relaciones y agregado con ceros; Auditoría, huérfanos y reversión. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 10–15](../EVALUACIONES-POR-MODULOS.md#módulo-3) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](10-ordena-y-detecta-duplicados.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)

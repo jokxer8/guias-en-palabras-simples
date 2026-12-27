@@ -1,4 +1,88 @@
-# 14 · Pistas
+# Pistas · 14 · Práctica intermedia: reporte de movimientos
+
+[Regresa al enunciado](../capitulos/14-practica-intermedia-reporte-de-movimientos.md) · [Rectifica después del intento](14-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+LEFT JOIN conserva piezas
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Soporte tiene movimientos?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Suma signo por pieza y usa cero para informe sin datos
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): COALESCE(SUM(m.unidades),0)
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+CASE separa signos
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué entradas/salidas tiene fusible?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Agrupa ambas sumas y conserva sin movimientos
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SUM(CASE WHEN unidades>0 THEN unidades ELSE 0 END)
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Neto cero puede tener actividad
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cómo distinguir fusible de soporte?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Cuenta IDs reales y compara netos con suma global
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): COUNT(m.id) además de SUM(unidades)
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [Capítulo](../capitulos/14-practica-intermedia-reporte-de-movimientos.md)
 
@@ -6,33 +90,4 @@ No confundas el neto con la suma de salidas. El CASE de salida transforma -4 en 
 
 Anota las decisiones y la predicción antes de consultar la [solución](14-rectifica-tu-solucion.md).
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-CASE separa entradas positivas y salidas negativas; el signo menos convierte salida en cantidad positiva; COALESCE transforma suma NULL en cero para informe.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Una pieza sin movimientos debe desaparecer del informe? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Muestra total neto por pieza conservando las sin movimientos. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: LEFT JOIN y COALESCE SUM. Completa solo los nombres y valores del caso.
-- Intermedia: CASE de signo en agregación. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Comparar netos y número de movimientos. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

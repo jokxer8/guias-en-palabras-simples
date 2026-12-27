@@ -1,38 +1,86 @@
-# Pistas · 02
+# Pistas por reto · C# 02
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/02-guarda-datos-y-calcula-un-resultado.md) · [Rectificación](./02-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Dónde escribiste el mensaje anterior? Qué diferencia hay entre un texto y un conteo?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+Un entero int permite restar cantidades.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. El signo = asigna, no pregunta si dos valores son iguales. - resta, $ antes de las comillas habilita interpolación; cada llave delimita un valor a insertar. int no valida por sí mismo los límites del problema.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué número representa el total y cuál lo preparado?
 
 </details>
 
-No consultes la [rectificación](./02-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Guarda ambos valores; calcula una tercera variable para el saldo.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+int saldo = total - …; muestra saldo, sin escribir una cifra fija.
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+La interpolación inserta el valor de una variable entre llaves.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué dato de la lectura no cambia cuando alcanzas quince páginas?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Conserva título y total; cambia solo leídas, repite.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Console.WriteLine($"{titulo}: faltan {…}"); el saldo se calcula antes.
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+La resta puede producir un entero negativo aunque el dominio lo prohíba.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué sucede cuando hechos supera pasos?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Calcula 6−2 y 4−5 por separado; conserva el signo y anota la regla.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Declara total y hechos para ambos escenarios; no uses if ni abs todavía.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

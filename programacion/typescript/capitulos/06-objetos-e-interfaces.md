@@ -1,6 +1,6 @@
 # 06 · Objetos e interfaces
 
-[← Capítulo 05](05-funciones-y-retorno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 07 →](07-clases-y-composicion.md)
+[← Capítulo 05](05-funciones-y-retorno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Definir una estructura de datos y usarla como entrada de una función.
 
@@ -99,10 +99,10 @@ Crea una ficha de préstamo con título, días y devuelto; devuelve días pendie
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba no muta ficha al calcular minutos/días pendientes. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Crea Material «Papel»,5 y muestra cantidad.
+- En 7 días: Ficha Revisar de 10 minutos realizada y pendiente; ficha Leer de 15 pendiente, calcula sin mutar.
+- En 30 días: Préstamo con 6 días no devuelto, 6 devuelto y 0 días no devuelto; prueba días de tipo texto y comprueba diagnóstico.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
@@ -113,4 +113,10 @@ Crea una ficha de préstamo con título, días y devuelto; devuelve días pendie
 
 Fuentes: [Tipos de objetos](https://www.typescriptlang.org/docs/handbook/2/objects.html) · [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html).
 
-[← Capítulo 05](05-funciones-y-retorno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 07 →](07-clases-y-composicion.md)
+[← Capítulo 05](05-funciones-y-retorno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 07](07-clases-y-composicion.md) después de intentar las prácticas.
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.

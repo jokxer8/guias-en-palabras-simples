@@ -1,6 +1,6 @@
 # 05 · Combinaciones, paginación y CTE
 
-[← Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-funciones-estadisticas-y-ventanas.md)
+[← Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -106,9 +106,9 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
-| Fácil | Construye CTE de dos actividades y una inscripción; consulta coincidencias. | La consulta devuelve únicamente coincidencias de las dos CTE. |
-| Intermedio | Tres actividades, dos inscripciones de la primera y una de tercera; compara inner y left. | Compara cardinalidad INNER y LEFT y distingue actividad sin inscripción. |
-| Difícil | Agrega otra actividad sin inscripción y pagina LEFT JOIN con orden estable por IDs; comprueba filas y ausencias. | Ordena con claves estables antes de paginar, valida ausencias y que se conservan filas de CTE. |
+| Fácil | Construye CTE actividades 1/Arte,2/Lectura e inscripción 10/1; consulta coincidencias. | La consulta devuelve únicamente coincidencias de las dos CTE. |
+| Intermedio | CTE actividades 1/Arte,2/Lectura,3/Teatro; inscripciones 10/1,11/1,12/3; compara inner y left. | Compara cardinalidad INNER y LEFT y distingue actividad sin inscripción. |
+| Difícil | Agrega actividad 4 Música sin inscripción y pagina LEFT JOIN de dos filas con orden estable por ID actividad e inscripción; comprueba filas y ausencias. | Ordena con claves estables antes de paginar, valida ausencias y que se conservan filas de CTE. |
 
 [Pistas progresivas](../practicas/05-pistas.md) · [Rectifica tus resultados](../practicas/05-rectifica-tu-solucion.md)
 
@@ -126,7 +126,7 @@ Agrega una tercera actividad, Debate, identificador 3, y una inscripción 53 par
 
 [SELECT, combinaciones, WITH y limitación de filas](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/SELECT.html)
 
-[← Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-funciones-estadisticas-y-ventanas.md)
+[← Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -134,9 +134,15 @@ Agrega una tercera actividad, Debate, identificador 3, y una inscripción 53 par
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Actividades 1 Arte,2 Lectura; inscripción 10/1: consulta coincidencias.
+- **7 días:** Añade 3 Teatro y 11/1,12/3; compara INNER y LEFT.
+- **30 días:** Añade 4 Música sin inscripción; pagina LEFT JOIN por actividad ID e inscripción ID para evitar empate inestable.
+
+Cuando completes los capítulos 05–08, usa también la [evaluación acumulativa del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 06](06-funciones-estadisticas-y-ventanas.md).

@@ -1,83 +1,95 @@
-# Pistas del capítulo 13 · revisión 3.0
+# Pistas · Capítulo 13
 
 [Volver al capítulo](../capitulos/13-enlace-permanente.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Permalink fija identificador de commit; URL de rama cambia con nuevos registros; enlace no modifica permisos.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+main es una referencia móvil, hash una versión concreta.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué parte de URL cambiaría al mover rama a nuevo commit?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Maqueta /blob/main/README.md y /blob/abc123/README.md.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+main = ...; abc123 = ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Permalink fija identificador de commit; URL de rama cambia con nuevos registros; enlace no modifica permisos.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Dos enlaces fijos pueden mostrar distintos textos del mismo archivo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuál captura contenido anterior y posterior?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos A: Sala 1 y B: Sala 2; escribe un enlace por revisión.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+/blob/A/... y /blob/B/...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Permalink fija identificador de commit; URL de rama cambia con nuevos registros; enlace no modifica permisos.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Un vínculo a main puede mostrar versión posterior al incidente.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué revisión produjo el error originalmente?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si link permanente falla para otro lector, verifica permisos.
+Consulta historial o reporte original, identifica commit y acceso.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+informe: versión antigua ...; enlace fijo...
 
 </details>

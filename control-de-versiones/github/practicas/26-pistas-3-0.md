@@ -1,83 +1,95 @@
-# Pistas del capítulo 26 · revisión 3.0
+# Pistas · Capítulo 26
 
 [Volver al capítulo](../capitulos/26-manten-una-entrega-despues-de-publicarla.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Versión de mantenimiento corrige una entrega previa; problema, cambio, prueba y etiqueta deben enlazarse; revisión no sustituye ejecución.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Un fix puntual debe tener criterio comprobable.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué texto está mal y cuál es forma correcta?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Datos README dice «gúia»; esperado «guía».
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Reporte errata; corregir palabra ...; comprobar ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Versión de mantenimiento corrige una entrega previa; problema, cambio, prueba y etiqueta deben enlazarse; revisión no sustituye ejecución.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Cada etapa debe referirse al mismo problema.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué identifica revisión del cambio y qué evidencia va a notas?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Ordena issue 1, PR2, prueba revisión B, borrador v0.2.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Issue→...→prueba en ...→borrador ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Versión de mantenimiento corrige una entrega previa; problema, cambio, prueba y etiqueta deben enlazarse; revisión no sustituye ejecución.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Prueba verde de B no demuestra contenido etiquetado A.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué revisión incluye arreglo?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si issue se cerró pero archivo de Release es antiguo, revisa referencia.
+Compara hash de la prueba y destino de etiqueta.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+prueba: B; etiqueta v1: A; estado entrega ...
 
 </details>

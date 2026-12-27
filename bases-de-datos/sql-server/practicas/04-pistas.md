@@ -1,40 +1,91 @@
-# 04 · Pistas
+# Pistas · 04 · Guarda una fecha y clasifica un plazo
 
-[Volver al capítulo](../capitulos/04-variables-fechas-y-decisiones.md)
+[Regresa al enunciado](../capitulos/04-variables-fechas-y-decisiones.md) · [Rectifica después del intento](04-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+DATEADD suma plazo
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué día resulta 20 +2?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Registra recepción y fecha de vencimiento
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): DATEADD(day,2,@recepcion)
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+CASE distingue condiciones
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué etiqueta merece el 22 exacto?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Clasifica control21,22,23 por comparación con fecha
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): CASE WHEN control>vence THEN ... WHEN control=vence THEN ... ELSE ... END
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Igualdad no es mayor
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué caso detectaría usar >= como vencido?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Prueba antes/día exacto/después
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): tabla: 21/22/23, fecha y etiqueta
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 Cambia el control al día exacto y al día anterior, sin cambiar la recepción.
 
 **Pista:** Cambia solo el tercer argumento de DATEFROMPARTS de @control.
 
-[Rectifica tu solución](./04-rectifica-tu-solucion.md)
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-DECLARE @ identifica una variable; DATEFROMPARTS genera fecha, DATEADD suma plazo; CASE elige una expresión según condiciones.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Un control exactamente en el vencimiento produce qué etiqueta? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Calcula fecha de vencimiento. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: DATEADD con día y plazo. Completa solo los nombres y valores del caso.
-- Intermedia: CASE >, =, ELSE. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Probar justo antes, igual y después. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

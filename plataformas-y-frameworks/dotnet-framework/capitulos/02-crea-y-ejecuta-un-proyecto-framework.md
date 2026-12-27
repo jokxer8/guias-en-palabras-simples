@@ -1,6 +1,6 @@
 # 02 · Crea y ejecuta un proyecto C# Framework
 
-[← Capítulo 01](01-distingue-lenguaje-biblioteca-y-clr.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 03 →](03-trabaja-con-texto-fechas-y-cultura.md)
+[← Capítulo 01](01-distingue-lenguaje-biblioteca-y-clr.md)
 
 Hoy vamos a transformar una idea en un ejecutable: una librería quiere mostrar cuántos libros hay en dos estantes. No utilizaremos una base de datos ni archivos reales. Vas a comprobar que se construye para .NET Framework 4.8, que calcula correctamente y que puedes reconocer un error antes de ejecutar.
 
@@ -107,9 +107,12 @@ Escribe un programa que calcule cajas (3×4 + 2×7) y prueba segundo grupo cero;
 ### Comprueba lo aprendido y vuelve a practicar
 
 - Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Predice salida de 2×4+1; elimina mentalmente ; al final y explica qué comprobar antes de ejecutar.
+- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Proyecto, compilación y salida.
+- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
@@ -120,4 +123,6 @@ Escribe un programa que calcule cajas (3×4 + 2×7) y prueba segundo grupo cero;
 
 Fuentes: [Paquetes de destino](https://learn.microsoft.com/en-us/dotnet/framework/install/guide-for-developers) · [Visión general de Framework](https://learn.microsoft.com/en-us/dotnet/framework/get-started/overview).
 
-[← Capítulo 01](01-distingue-lenguaje-biblioteca-y-clr.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 03 →](03-trabaja-con-texto-fechas-y-cultura.md)
+[← Capítulo 01](01-distingue-lenguaje-biblioteca-y-clr.md)
+
+**Siguiente:** [Siguiente · capítulo 03](03-trabaja-con-texto-fechas-y-cultura.md) cuando hayas terminado las prácticas.

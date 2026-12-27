@@ -1,6 +1,32 @@
-# Rectifica tu solución · 14
+# 14 · Rectifica tu solución
 
-[Volver al enunciado](../capitulos/14-practica-intermedia-informe-con-tabla-formula-y-citas.md)
+[Capítulo](../capitulos/14-practica-intermedia-informe-con-tabla-formula-y-citas.md) · [Pistas](14-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Promedio</summary>
+
+Promedio 6 visitas por sesión. Si total 18 se muestra como promedio, revisa denominador.
+
+</details>
+
+<details>
+<summary>Intermedia · Revisión</summary>
+
+Inicial 6, nuevo 9. Si tabla muestra 12 pero promedio continúa 6, detecta dato derivado antiguo; referencias deben resolver.
+
+</details>
+
+<details>
+<summary>Difícil · Auditoría</summary>
+
+Media 8 y después 9; 12 era máximo, no media. No infieras personas únicas sin datos de identidad. Coteja tabla y texto.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
 
 La primera suma es 5+7+12=24 y el promedio 24/3=8. El segundo caso da 5+10+12=27, promedio 9. Una solución original puede ser:
 
@@ -36,18 +62,6 @@ La composición sigue la documentación de \LaTeX{} \cite{guia}.
 
 Luego modifica la fila del viernes a 10, escribe 27/3=9 en la explicación y ajusta la fracción. Una gráfica de barras puede representar los tres días; una diapositiva debe mostrar el indicador 9 y la base de tres observaciones. Comprueba que el título, tabla, cálculo y cita se leen bien, y que la referencia a la tabla no es un signo de interrogación. Compilación pendiente de ejecutar; son resultados esperados, no una certificación de PDF generado.
 
-## Rectificación de los tres retos
+</details>
 
-### Fácil · Informe breve
-
-Total 18, promedio 6; tabla y expresión coherentes.
-
-### Intermedia · Revisión de valor
-
-Total 27, promedio 9; referencias resueltas tras pasadas.
-
-### Difícil · Auditoría de informe
-
-24/3=8; tras cambio 27/3=9. Limita conclusión a visitas, no personas únicas.
-
-Contrasta el criterio, no una coincidencia literal de código. Comprueba otra variante antes de marcar resuelta la práctica; registro y compilación reales siguen pendientes.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

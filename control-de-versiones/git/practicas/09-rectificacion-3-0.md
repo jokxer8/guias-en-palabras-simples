@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 09
+# Rectifica tu solución · Capítulo 09
 
 [Volver al capítulo](../capitulos/09-resuelve-un-conflicto-de-texto.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** solo sala C, sin marcadores..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Marcadores `<<<<<<<`, `=======`, `>>>>>>>` separan propuestas; no forman parte del archivo final; `git add` señala resolución preparada. Si tu resultado difiere, localiza la primera decisión distinta. Si todavía aparecen marcadores, no registres; revisa diff y criterio de contenido.
+Sala C sin marcadores; elegir B contradice acuerdo. Lee archivo, confirma y solo prepara resolución en práctica. Repite salas D/E y acuerdo D.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** 11:00, B; historial incluye los dos aportes..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Marcadores `<<<<<<<`, `=======`, `>>>>>>>` separan propuestas; no forman parte del archivo final; `git add` señala resolución preparada. Si tu resultado difiere, localiza la primera decisión distinta. Si todavía aparecen marcadores, no registres; revisa diff y criterio de contenido.
+«11:00, B» conserva ambos. «11:00,A» pierde sala y «10:00,B» pierde hora. Repite con 09:00,C y 08:00,D y acuerdo ambos.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** no inventar acuerdo ni terminar fusión; registrar duda y preservar versiones..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Marcadores `<<<<<<<`, `=======`, `>>>>>>>` separan propuestas; no forman parte del archivo final; `git add` señala resolución preparada. Si tu resultado difiere, localiza la primera decisión distinta. Si todavía aparecen marcadores, no registres; revisa diff y criterio de contenido.
+No hay salida válida acordada; no mezcles 11 y 12 ni elijas sin autorización. Estado limpio solo tras resolver no prueba acuerdo. Repite dos salas incompatibles.
+
+</details>

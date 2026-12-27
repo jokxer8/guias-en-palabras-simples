@@ -1,36 +1,89 @@
-# 02 · Pistas
+# Pistas · 02 · Elige tipos para precios, texto y datos ausentes
 
-[Volver al capítulo](../capitulos/02-elige-tipos-para-precios-texto-y-datos-ausentes.md)
+[Regresa al enunciado](../capitulos/02-elige-tipos-para-precios-texto-y-datos-ausentes.md) · [Rectifica después del intento](02-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+NULL es ausencia
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué distingue agua gratuita y café sin precio?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Filtra ausentes y conserva los cinco códigos
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WHERE precio IS ___
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+DECIMAL exacto, DATETIME(3) milisegundos
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué fechas conserva té limón?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Presenta solo confirmados con precio/nombre/fecha
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WHERE precio IS NOT NULL
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Cero no es NULL
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Té limón y Jugo pertenecen al mismo grupo?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara IS NULL y =0 sin reemplazar
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT ... WHERE precio ___ 0
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 Distingue el precio desconocido del cero. En el SELECT pide solo la columna nombre.
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-DECIMAL(7,2) admite siete dígitos totales y dos decimales; DATETIME(3) conserva milisegundos, VARCHAR admite texto variable y NULL significa ausencia.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué distingue el agua de cortesía del café sin precio? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Lista los precios ausentes sin confundirlos con cero. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: WHERE precio IS NULL. Completa solo los nombres y valores del caso.
-- Intermedia: IS NOT NULL y columna datetime. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Comparación precio=0 separada. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

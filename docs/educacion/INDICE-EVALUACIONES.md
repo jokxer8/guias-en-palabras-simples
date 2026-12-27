@@ -1,8 +1,8 @@
-# Evaluaciones acumulativas por guía · 3.0
+# Evaluaciones acumulativas por guía · 3.1
 
 [Catálogo](../../README.md) · [Metodología](METODOLOGIA-EDUCATIVA.md) · [Rúbrica](RUBRICAS-DE-EVALUACION.md)
 
-Resuelve los encargos al finalizar cada tramo. Registra predicción, solución propia, pruebas, límites y ayuda recibida. Usa datos ficticios y entorno autorizado. No abras las respuestas hasta intentar resolver. Una evaluación publicada no demuestra competencia ni ejecución.
+Resuelve los encargos al finalizar cada tramo. La ruta recomendada ofrece acceso desde el capítulo de cierre, la portada o el índice de la guía; no se bloquea tu libertad de continuar. Si una actividad te cuesta, vuelve al capítulo de refuerzo y repite con datos nuevos. Registra autonomía formativa 0–4 y aplica la rúbrica de 100 puntos por separado. Registra predicción, solución propia, pruebas, límites y ayuda recibida. Usa datos ficticios y entorno autorizado. No abras las respuestas hasta intentar resolver. Una evaluación publicada no demuestra competencia ni ejecución.
 
 | Ruta | Capítulos publicados | Acceso a las evaluaciones |
 |---|---:|---|

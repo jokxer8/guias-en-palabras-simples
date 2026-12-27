@@ -1,32 +1,28 @@
 # 01 · Rectifica tu solución
 
-[← Capítulo](../capitulos/01-distingue-lenguaje-biblioteca-y-clr.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/01-distingue-lenguaje-biblioteca-y-clr.md) · [Pistas](01-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Mapa</summary>
 
-C# es lenguaje, compilación produce ensamblado IL, CLR ejecuta; biblioteca ofrece API.
-
-</details>
-
-<details><summary>Reto intermedio · Solución orientativa</summary>
-
-- Lenguaje: C#.
-- Destino: .NET Framework 4.8.
-- Falta comprobar el paquete de referencias de desarrollo 4.8 y compatibilidad de Windows.
-- El equipo B no debe cambiar el destino: tener .NET moderno no demuestra compatibilidad con Framework. No se conoce el estado de ejecución de B.
+El compilador genera ensamblado con IL; CLR ejecuta (JIT, etc.) y biblioteca proporciona tipos/funciones. Si mezclas destino con lenguaje, una app C# moderna no se vuelve Framework por estar escrita en C#.
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
+<details>
+<summary>Intermedia · Destino</summary>
 
-Comprobar targeting pack/referencias 4.8 y runtime instalado, no asumir equivalencia ni migrar.
-
-**Diagnóstico orientativo:** Proyecto falla al construir aunque hay runtime: diferencia referencias de desarrollo de runtime.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
+C#, Framework 4.8, paquete de destino/referencias y herramientas apropiadas. Debes confirmar disponibilidad y build; el runtime moderno no sustituye el destino antiguo.
 
 </details>
 
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+<details>
+<summary>Difícil · Diagnóstico</summary>
+
+Para legado comprueba Framework 4.8 y sus referencias; para moderno su propio SDK. Si falla por referencias faltantes, registra mensaje y requisito, no cambies destino. Sin entorno, pendiente.
+
+</details>
+
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

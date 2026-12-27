@@ -1,6 +1,6 @@
 # 07 · Operaciones de filas y transacciones
 
-[← Capítulo 06](06-funciones-estadisticas-y-ventanas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-bloques-plsql-y-variables.md)
+[← Capítulo 06](06-funciones-estadisticas-y-ventanas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -115,9 +115,9 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
-| Fácil | Confirma dos filas ficticias (1,2),(2,3); cambia primera y revierte. | Solo la fila elegida cambia antes de revertir y luego recupera sus valores confirmados. |
-| Intermedio | En tabla nueva, confirma filas (1,5),(2,8), cambia primera, guarda marca y elimina segunda; vuelve a marca. | Registra estado tras cada movimiento y tras volver a la marca sin confirmar parcialmente. |
-| Difícil | Repite con otros dos IDs y simula dos estados tras rollback a marca y total; conserva tabla base sin DDL dentro de transacción. | Muestra estado tras retroceso parcial y total, y conserva las filas base sin DDL ni autocommit. |
+| Fácil | Confirma ID/cantidad (1,2),(2,3); cambia primera a 4 y revierte. | Solo la fila elegida cambia antes de revertir y luego recupera sus valores confirmados. |
+| Intermedio | En tabla nueva, confirma filas (1,5),(2,8), cambia cantidad de primera a 6, guarda marca y elimina segunda; vuelve a marca. | Registra estado tras cada movimiento y tras volver a la marca sin confirmar parcialmente. |
+| Difícil | Repite con IDs/cantidad (7,10),(8,4), cambia 7 a12, marca, elimina 8. Simula dos estados tras rollback a marca y total; conserva tabla base sin DDL dentro de transacción. | Muestra estado tras retroceso parcial y total, y conserva las filas base sin DDL ni autocommit. |
 
 [Pistas progresivas](../practicas/07-pistas.md) · [Rectifica tus resultados](../practicas/07-rectifica-tu-solucion.md)
 
@@ -135,7 +135,7 @@ En una tabla nueva de reservas ficticias, con id y plazas no negativas, confirma
 
 [COMMIT](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/COMMIT.html) · [SAVEPOINT](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/SAVEPOINT.html) · [ROLLBACK](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/ROLLBACK.html)
 
-[← Capítulo 06](06-funciones-estadisticas-y-ventanas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-bloques-plsql-y-variables.md)
+[← Capítulo 06](06-funciones-estadisticas-y-ventanas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -143,9 +143,15 @@ En una tabla nueva de reservas ficticias, con id y plazas no negativas, confirma
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Tabla ficticia filas 1/3,2/7: cambia 1 a 4, lee y revierte.
+- **7 días:** En copia nueva suma 2 a 1, SAVEPOINT, elimina 2, vuelve a marca.
+- **30 días:** Comprueba estados inicial/durante/tras marca/rollback total; no DDL ni commits accidentales.
+
+Cuando completes los capítulos 05–08, usa también la [evaluación acumulativa del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 08](08-bloques-plsql-y-variables.md).

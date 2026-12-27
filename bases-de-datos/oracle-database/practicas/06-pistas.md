@@ -1,41 +1,88 @@
-# 06 · Pistas
+# Pistas · 06 · Funciones, estadísticas y ventanas
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/06-funciones-estadisticas-y-ventanas.md) · [Rectifica después del intento](06-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué diferencia hay entre fila original y resultado agrupado? Qué hace CTE?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+AVG es suma dividida por mediciones
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. COUNT cuenta filas o valores según argumento, SUM agrega, AVG promedia; GROUP BY reduce grupos; OVER conserva detalle con ventana; ROW_NUMBER exige orden para ranking estable.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué total dan10 y20?
 
 </details>
 
-No consultes la [rectificación](./06-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Cuenta filas y calcula ambas funciones
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT COUNT(*),SUM(importe),AVG(importe) ...
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+GROUP BY separa categorías
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+A tiene3,5 y B2,8: cómo distinguir?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Agrupa por nombre y muestra tres métricas
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): GROUP BY grupo
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Ventana conserva detalle
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué criterio decide empate de importe?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Agrega ID distinto y ordena por importe,ID
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): ROW_NUMBER() OVER(PARTITION BY grupo ORDER BY importe DESC,id)
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [← Capítulo 06](../capitulos/06-funciones-estadisticas-y-ventanas.md) · [Capítulos](../capitulos/README.md)
 

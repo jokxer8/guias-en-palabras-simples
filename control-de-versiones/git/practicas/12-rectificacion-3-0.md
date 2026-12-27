@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 12
+# Rectifica tu solución · Capítulo 12
 
 [Volver al capítulo](../capitulos/12-practicas-intermedias-ordena-cambios-que-llegaron-por-separado.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** comparten base inicial y luego tienen commits separados..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Aportes paralelos conservan registros distintos; comparar contenido y referencia responde preguntas diferentes. Si tu resultado difiere, localiza la primera decisión distinta. Si el archivo coincide pero hash remoto no, revisa envío y referencia consultada.
+Ambas apuntan a mismo registro inicial; aún no contienen aportes distintos. Si una parte de otro hash, no comparten origen. Repite ramas notas y agenda.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** ambos datos e historias presentes..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Aportes paralelos conservan registros distintos; comparar contenido y referencia responde preguntas diferentes. Si tu resultado difiere, localiza la primera decisión distinta. Si el archivo coincide pero hash remoto no, revisa envío y referencia consultada.
+Sala B y Hora 14; verificar ambas líneas y estado antes de registrar; perder una invalida el caso. Repite Sala D y Hora 16.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** mismo identificador, contenido acordado; no basta tenerlo local..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Aportes paralelos conservan registros distintos; comparar contenido y referencia responde preguntas diferentes. Si tu resultado difiere, localiza la primera decisión distinta. Si el archivo coincide pero hash remoto no, revisa envío y referencia consultada.
+Si mismos hashes y ambos textos, evidencia de ambos. Hash distinto requiere comparar revisiones aunque parezcan iguales; no fuerces. Repite otro hash simulado.
+
+</details>

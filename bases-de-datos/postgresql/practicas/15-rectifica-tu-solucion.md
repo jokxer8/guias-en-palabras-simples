@@ -16,3 +16,26 @@ Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir
 - **Difícil:** Registra versiones, comandos sin secretos, resultado, filas ordenadas y permisos efectivos por separado; opciones no recuperan propiedad/ACL originales.
 
 Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.
+
+## Diagnóstico de la regla y repetición breve
+
+Conteo más filas ordenadas detectan pérdida de estación cero, no basta suma. Restaurar no prueba permisos u objetos omitidos.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
+
+## Modelo desarrollado de la rectificación
+
+Los resultados del apartado anterior son razonados, no una ejecución registrada. Solo usa un entorno desechable autorizado. Las líneas que empiezan con comentarios describen pasos de papel o terminal; las que tienen SQL se escriben en el cliente del motor. Cuando se indique preparar el ejemplo, conserva su estructura, en sesión nueva, y carga únicamente datos de la práctica. No uses nombres existentes en bases compartidas.
+
+~~~sql
+-- En origen nuevo autorizado:
+CREATE TABLE estaciones(id int PRIMARY KEY,nombre text,bicicletas int);
+INSERT INTO estaciones VALUES(1,'Plaza',2),(2,'Parque',3),(3,'Río',0);
+SELECT id,nombre,bicicletas FROM estaciones ORDER BY id;
+SELECT COUNT(*),SUM(bicicletas) FROM estaciones;
+-- Terminal: pg_dump -Fc -f archivo-nuevo.dump origen_lab
+-- Terminal: pg_restore --list archivo-nuevo.dump
+-- Terminal: pg_restore --exit-on-error --no-owner --no-privileges -d destino_lab archivo-nuevo.dump
+-- En destino, confirma current_database(), repite consultas y compara filas completas, definición y permisos por separado.
+-- La opción --no-owner/--no-privileges deja propiedad/ACL fuera de la restauración.
+~~~

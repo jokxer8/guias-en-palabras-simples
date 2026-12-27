@@ -2,6 +2,34 @@
 
 [Capítulo](../capitulos/02-guarda-datos-en-variables-tipadas.md) · [Pistas](02-pistas.md)
 
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Tipos</summary>
+
+[string]$codigo='003'; [int]$unidades=4; [bool]$habilitado=$true. Comprueba GetType().Name: String, Int32, Boolean. No declares el código como int.
+
+</details>
+
+<details>
+<summary>Intermedia · Suma</summary>
+
+Resultado 007,5,false. Si el código se muestra 7, revisa si se asignó número sin conservar texto; comprueba String.
+
+</details>
+
+<details>
+<summary>Difícil · Cero</summary>
+
+Se espera String 0012, Int32 2, Boolean False. Si se convierte cadena no vacía a bool puede resultar verdadero; usa $false, no 'false'. Coteja tipos reales.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
+
+[Capítulo](../capitulos/02-guarda-datos-en-variables-tipadas.md) · [Pistas](02-pistas.md)
+
 ```powershell
 [string]$codigoEstante = '004'
 [int]$cuposLibres = 4
@@ -14,13 +42,6 @@ La ficha esperada es `Código: 004 | Cupos: 6 | Habilitado: True`. Si aparece `4
 
 **Validación:** revisión documental. Ejecución en PowerShell pendiente: no se encontró `pwsh` en el entorno de revisión.
 
+</details>
 
-## Rectificación de los tres retos 3.0
-
-003 y 007 conservan ceros, plazas 5; 0012 no es idéntico a 12. El estado sigue False. Consulta GetType().Name; la suma solo en el entero.
-
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
-
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
-
-[Regresa al enunciado](../capitulos/02-guarda-datos-en-variables-tipadas.md)
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

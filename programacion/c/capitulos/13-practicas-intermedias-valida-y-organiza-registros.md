@@ -4,11 +4,19 @@
 
 ## Prepara el terreno
 
-**Antes de comenzar:** Capítulos 06,07,10,11; para conversión estricta, consulta la solución histórica y la sección técnica auxiliar antes del ejemplo.
+**Antes de comenzar:** Capítulos 06,07,10,11; para conversión estricta, lee primero el puente de conversión y ordenación que aparece abajo. No es necesario saber el comparador antes de esta lección.
 
 **Recupera sin mirar:** Qué significa entrada inválida y por qué no se debe ordenar primero. Escribe tu respuesta antes de avanzar.
 
 **Piezas que debes reconocer:** `strtol` convierte texto con base 10 y puede dejar caracteres pendientes; `endptr` señala el punto donde se detuvo; `errno`/`ERANGE` detectan rango de long; rechaza texto vacío y caracteres sobrantes, valores fuera de 0–1000; ordena solo los válidos.
+
+## Puente: entender conversión y ordenación sin copiar
+
+`strtol("12x", &fin, 10)` entrega 12 pero deja a `fin` apuntando a la x. En cambio para "12" apunta al carácter nulo final. `fin==texto` indica que no se convirtió ningún dígito. `errno=0` limpia el estado previo; al convertir, `ERANGE` indica desbordamiento de long. Solo después de aceptar rango y ausencia de resto, guarda el dato.
+
+Ordenar no valida: primero reúne los válidos. Puedes intercambiar dos enteros si el de la izquierda es mayor. Para una lista {3,1}, guarda temporalmente 3, copia 1 en primera posición y después el temporal en segunda. Repite con dos bucles de comparación para ordenar listas pequeñas. Antes de seguir, dibuja {4,0,2} después de cada intercambio.
+
+La rectificación histórica contiene una **herramienta auxiliar opcional**: `qsort` de stdlib recibe arreglo, número de elementos, tamaño de cada uno y una función comparadora. Devuelve orden por el signo de esa función, no por un Boolean. No se exige aprender punteros genéricos a funciones en la evaluación; se acepta tu ordenación mediante bucles ya enseñados.
 
 ## Antes de seguir
 
@@ -66,9 +74,9 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Intermedia
 
-**Situación y objetivo:** Con lote 1000,1001,-1,9x,2, entrega lista ordenada y total de rechazos..
+**Situación y objetivo:** Con lote 1000,1001,-1,9x,2, entrega lista ordenada y total de rechazos.
 
-**Entregable, restricciones y aceptación:** . Registra predicción y comprobación de cada caso.
+**Entrega:** Registra los casos solicitados por separado, sus predicciones y resultados.
 
 ### Difícil
 
@@ -83,10 +91,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Un valor rechazado entra en la lista: localiza primera etapa divergente y registra la entrada original. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Con lote «5», «», «0» separa válidos y rechazos.
+- En 7 días: Con «1000», «1002», «3x», «1» entrega lista ordenada manteniendo duplicados.
+- En 30 días: Compara «4», «4», «2» con «4», «4x», «2»; conserva originales y justifica qué desaparece y por qué.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 14](14-practicas-dificiles-construye-y-comprueba-un-inventario.md) después de intentar las prácticas.

@@ -1,34 +1,28 @@
 # 01 · Rectifica tu solución
 
-[← Capítulo](../capitulos/01-distingue-entidad-contexto-y-orm.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/01-distingue-entidad-contexto-y-orm.md) · [Pistas](01-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Clave</summary>
 
-Dos filas con Id distinto pueden compartir título; objeto no equivale a fila persistida.
-
-</details>
-
-<details><summary>Reto intermedio · Solución orientativa</summary>
-
-| Id | Nombre |
-|---:|---|
-| 1 | Martillo |
-| 2 | Martillo |
-
-Cada fila se corresponde con una entidad diferente. Crear un objeto en memoria no crea una fila; el contexto tiene que confirmar el cambio con el motor. Una nueva sesión debe permitir recuperar los datos de la misma base, si se guardaron correctamente.
+Dos entidades, Id 1 y 2, Titulo Atlas. Una clave por entidad. Si usas título como clave, identificas incorrectamente ambos.
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
+<details>
+<summary>Intermedia · Sesiones</summary>
 
-Solo dos persistidos se recuperan si guardado correcto; el tercero en memoria no se prueba persistido.
-
-**Diagnóstico orientativo:** Una ficha visible en pantalla desaparece al reabrir: comprueba si se guardó y si la consulta usa la misma base.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
+Dos filas Martillo si guardado correcto; antes ninguna fila nueva. Para afirmar persistencia se necesita recuperación real de misma base desde contexto nuevo.
 
 </details>
 
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+<details>
+<summary>Difícil · Persistencia</summary>
+
+Se esperan 1 y 2, no 3. Si una ficha desaparece, revisa si SaveChanges se completó y si consulta misma base; refuta consulta equivocada verificando nombre de base. Sin hardware no hay prueba técnica.
+
+</details>
+
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

@@ -1,83 +1,95 @@
-# Pistas del capítulo 10 · revisión 3.0
+# Pistas · Capítulo 10
 
 [Volver al capítulo](../capitulos/10-elige-una-estrategia.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`sorted` crea copia; `in` comprueba existencia; `bisect_left` halla una posición de inserción, no confirma igualdad. El `and` corto evita consultar índice fuera de rango. Python opcional: consulta su guía si necesitas ejecutar.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+La lineal no exige ordenar.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuánto tardarías en llegar a 7 si revisas desde la izquierda?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Traza 4 y 7; detente al encontrar.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+para valor de [4,7,1]: comparar con 7...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`sorted` crea copia; `in` comprueba existencia; `bisect_left` halla una posición de inserción, no confirma igualdad. El `and` corto evita consultar índice fuera de rango. Python opcional: consulta su guía si necesitas ejecutar.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Ordenar cuesta trabajo una vez, consultar repetidamente lo redistribuye.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué preparación harías si hay treinta búsquedas y el orden se conserva?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Compara P+30B frente a 30L, y P+B frente a L para una consulta.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+P=preparación, B=comparaciones binarias, L=lineales; total ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`sorted` crea copia; `in` comprueba existencia; `bisect_left` halla una posición de inserción, no confirma igualdad. El `and` corto evita consultar índice fuera de rango. Python opcional: consulta su guía si necesitas ejecutar.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Índice de inserción puede ser igual a longitud.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+En [2,5,8], dónde entraría 9?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si difieren las consultas, comprueba si la copia representa los datos vigentes.
+Marca índices 0,1,2 y nueva posición 3; verifica antes de leer.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+si posición < longitud y lista[posición] = objetivo: ...
 
 </details>

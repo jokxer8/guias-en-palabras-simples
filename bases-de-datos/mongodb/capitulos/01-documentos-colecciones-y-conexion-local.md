@@ -1,12 +1,12 @@
 # 01 · Documentos, colecciones y conexión local
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-inserta-y-consulta-documentos.md)
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
-Usa mongosh conectado a un motor desechable autorizado. Confirma el nombre de base y una colección nueva antes de escribir; si no puedes confirmar, detente. Nunca emplees credenciales ni datos reales.
+Si dispones de laboratorio práctico, usa mongosh conectado a un motor desechable autorizado. Si no, usa las fichas de papel de esta lección y marca ejecución pendiente. Confirma el nombre de base y una colección nueva antes de escribir; si no puedes confirmar, detente. Nunca emplees credenciales ni datos reales.
 
-Sin consultar el capítulo anterior: Qué es una ficha? Qué diferencia hay entre datos y sistema? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+Fichas ficticias: sala aula_lab sin colecciones y biblioteca_lab con libros; misma versión. Identifica cuál colección corresponde y que seleccionar una base no prueba persistencia. No necesitas recordar una lección precedente. Puedes responder sin equipo. Si quieres ejecutar, sigue la [preparación desde cero](../PREPARA-TU-ENTORNO.md).
 
 **Piezas que necesitas reconocer.** mongosh recibe instrucciones, URI se refiere a conexión; use selecciona base de sesión, db.getName() devuelve nombre y db.version() versión del servidor. No uses credenciales reales.
 
@@ -84,13 +84,13 @@ Antes de practicar cualquier escritura y al retomar una conexión de laboratorio
 
 ## Tres retos independientes
 
-Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+En lectura, usa fichas ficticias A (versión 8.x, biblioteca_lab, sin colecciones), B (8.x, aula_lab, sin colecciones), C (8.x, aula1_lab sin colecciones) y D (8.x, aula2_lab sin colecciones); no son resultados ejecutados. En laboratorio empieza cada caso en sesión nueva autorizada. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
-| Fácil | Selecciona un nombre de laboratorio nuevo y muestra nombre. | Anota base seleccionada y nombre observado, sin insertar documentos. |
+| Fácil | Selecciona biblioteca_lab de práctica (ficha nueva con colecciones vacías) y muestra nombre. | Anota base seleccionada y nombre observado, sin insertar documentos. |
 | Intermedio | Cambia de biblioteca_lab a aula_lab y compara nombre, versión y colecciones visibles. | Compara nombre y versión antes/después, sin afirmar que selección crea colección. |
-| Difícil | En un motor desechable registra dos bases vacías, versión y límites: no insertes ni asumas que una base seleccionada ya existe físicamente. | Documenta ambos contextos, versión del servidor y limitaciones, sin insertar ni exponer credenciales. |
+| Difícil | En un motor desechable registra fichas nuevas aula1_lab y aula2_lab, versión y límites: no insertes ni asumas que una base seleccionada ya existe físicamente. | Documenta ambos contextos, versión del servidor y limitaciones, sin insertar ni exponer credenciales. |
 
 [Pistas progresivas](../practicas/01-pistas.md) · [Rectifica tus resultados](../practicas/01-rectifica-tu-solucion.md)
 
@@ -108,7 +108,7 @@ En el mismo servidor, selecciona una base desechable distinta llamada museo_lab.
 
 [Conexión oficial](https://www.mongodb.com/docs/mongodb-shell/connect/) · [Documentos](https://www.mongodb.com/docs/manual/core/document/) · [Nombre de base](https://www.mongodb.com/docs/manual/reference/method/db.getName/) · [Versión](https://www.mongodb.com/docs/manual/reference/method/db.version/)
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-inserta-y-consulta-documentos.md)
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -116,9 +116,15 @@ En el mismo servidor, selecciona una base desechable distinta llamada museo_lab.
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Ficha motor ficticio versión 8.x, base aula_lab, colecciones vacías; explica qué devuelve getName.
+- **7 días:** Segunda ficha misma versión, base biblioteca_lab, colecciones libros; distingue las selecciones.
+- **30 días:** Una consola muestra ventas_real; formula comprobación y detente sin crear documentos.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../evaluaciones/EVALUACIONES.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 02](02-inserta-y-consulta-documentos.md).

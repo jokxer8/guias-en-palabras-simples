@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 22
+# Rectifica tu solución · Capítulo 22
 
 [Volver al capítulo](../capitulos/22-crea-una-plantilla-para-propuestas-de-cambio.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** motivo, cambio, prueba concreta..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `.github/pull_request_template.md` es ruta convencional; Markdown agrupa preguntas con encabezados; rellenar no implica ejecutar prueba. Si tu resultado difiere, localiza la primera decisión distinta. Si formulario no carga, comprueba ruta y rama predeterminada.
+Campos: problema/issue, archivos/líneas cambiadas, pasos y resultado de prueba. «Listo» no distingue alcance. Repite título incorrecto.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** referencias no inventadas; prueba observada..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `.github/pull_request_template.md` es ruta convencional; Markdown agrupa preguntas con encabezados; rellenar no implica ejecutar prueba. Si tu resultado difiere, localiza la primera decisión distinta. Si formulario no carga, comprueba ruta y rama predeterminada.
+Describe cambio de enlace y cómo probar; estado pendiente si no ejecutaste. No marques resultado como realizado. Repite issue 6 revisión def.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** opciones ejecutada/no ejecutada y motivo; no falsear..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `.github/pull_request_template.md` es ruta convencional; Markdown agrupa preguntas con encabezados; rellenar no implica ejecutar prueba. Si tu resultado difiere, localiza la primera decisión distinta. Si formulario no carga, comprueba ruta y rama predeterminada.
+Plantilla: prueba de ruta, estado no realizada, motivo acceso ausente; conserva espacio resultado y evidencia. No reemplaces con aprobación. Repite móvil no disponible.
+
+</details>

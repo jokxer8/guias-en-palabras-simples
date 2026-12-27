@@ -1,6 +1,6 @@
 # 03 · Opera y convierte valores
 
-[← Capítulo 02](02-guarda-datos-y-protege-sus-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 04](04-decisiones-y-cortocircuito.md)
+[← Capítulo 02](02-guarda-datos-y-protege-sus-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Distinguir una división con fracciones de un reparto de unidades enteras y elegir una conversión explícita.
 
@@ -92,7 +92,7 @@ Divide 17 unidades en paquetes de 5: cociente entero y residuo; calcula promedio
 
 #### 2 · Intermedia — transferencia
 
-Una tienda prepara 26 sobres en paquetes de 4 y quiere saber el promedio entre dos estantes. Escribe variables, cociente entero, residuo y promedio decimal. Predice los tres resultados. Haz una segunda prueba con 28 sobres. No copies la frase de salida: redacta una propia y explica qué dato es un promedio y qué dato no puede tener fracciones.
+Una tienda prepara 26 sobres en paquetes de 4 y quiere repartir todos los sobres entre dos estantes: calcula promedio por estante (total dividido entre 2), además de paquetes completos y sobrantes. Escribe variables, cociente entero, residuo y promedio decimal. Predice los tres resultados. Haz una segunda prueba con 28 sobres. No copies la frase de salida: redacta una propia y explica qué dato es un promedio y qué dato no puede tener fracciones.
 
 **Aceptación:** Coteja cálculos para 26 y 28 sobres y verifica que cociente y residuo reconstruyen la cantidad.
 
@@ -106,10 +106,10 @@ Compara 18 y 21 sobres en cajas de 4; informa paquetes completos y sobrantes; us
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba reconstruye unidades con cociente y residuo, promedio decimal. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Divide 22 unidades en grupos de 5 y calcula promedio de 7 y 8.
+- En 7 días: Con 33 y 36 sobres de 5, verifica cociente, residuo y promedio por dos estantes.
+- En 30 días: Compara repartos de 14 y 21 en cajas de 3 y calcula promedio decimal entre cantidades; prueba que no haya paquetes fraccionarios.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 - [Pistas](../practicas/03-pistas.md)
@@ -121,4 +121,8 @@ Compara 18 y 21 sobres en cajas de 4; informa paquetes completos y sobrantes; us
 
 Fuentes: [Operadores aritméticos](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operators/arithmetic-operators) · [Conversiones](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/functions/type-conversion-functions). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Capítulo 02](02-guarda-datos-y-protege-sus-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 04](04-decisiones-y-cortocircuito.md)
+[← Capítulo 02](02-guarda-datos-y-protege-sus-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 04](04-decisiones-y-cortocircuito.md) después de intentar las prácticas.

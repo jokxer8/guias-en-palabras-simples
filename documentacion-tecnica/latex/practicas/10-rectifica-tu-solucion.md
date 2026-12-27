@@ -1,23 +1,37 @@
 # 10 · Rectifica tu solución
 
+[Capítulo](../capitulos/10-crea-una-diapositiva-y-planea-un-poster.md) · [Pistas](10-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Lámina</summary>
+
+Una lámina, cifra 6 clara. Si salida tiene página de más, revisa frames duplicados.
+
+</details>
+
+<details>
+<summary>Intermedia · Públicos</summary>
+
+Dos frames con mensajes distintos; póster no se añade como tercer frame accidentalmente. Conserva 12 y explica origen.
+
+</details>
+
+<details>
+<summary>Difícil · Claridad</summary>
+
+Dos frames legibles, cifra 8 presente y no alterada. Si en uno aparece 6 u otra cantidad, compara fuente. Comprueba legibilidad si se compila.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
+
 Una diapositiva titulada «Campaña de lectura» puede decir «Se prestaron doce libros». El póster puede usar ese resultado como titular y explicar debajo el período y cómo se contó.
 
 Compara lo obtenido con tu predicción y explica una diferencia, si la hubo.
 
-[Volver al capítulo](../capitulos/10-crea-una-diapositiva-y-planea-un-poster.md)
+</details>
 
-## Rectificación de los tres retos
-
-### Fácil · Una lámina
-
-Un frame, título y seis equipos; una página en ejemplo sin superposiciones.
-
-### Intermedia · Dos públicos
-
-Dos láminas y póster que se entienda por sí solo; no afirmar que bosquejo fue compilado.
-
-### Difícil · Lámina ilegible
-
-Contexto y resultado, conserva 8 equipos; revisa visualmente si hay compilación posible.
-
-Contrasta el criterio, no una coincidencia literal de código. Comprueba otra variante antes de marcar resuelta la práctica; registro y compilación reales siguen pendientes.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

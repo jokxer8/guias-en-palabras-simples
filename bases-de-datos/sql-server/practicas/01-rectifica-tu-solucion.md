@@ -16,3 +16,19 @@ Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir
 - **Difícil:** No ejecutar DDL ni DML; confirma entorno autorizado, selector y contexto.
 
 Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.
+
+## Diagnóstico de la regla y repetición breve
+
+SERVERPROPERTY ProductVersion versión de instancia, DB_NAME base activa; apertura de cliente no garantiza contexto.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
+
+## Modelo desarrollado de la rectificación
+
+Este procedimiento es una resolución documental. Ejecuta solo si dispones de base desechable autorizada, confirma identidad y conserva las restricciones de la lección. Las instrucciones de papel o de preparación se mantienen como comentarios; adapta únicamente nombres y ubicaciones de tu propio laboratorio.
+
+~~~sql
+SELECT SERVERPROPERTY('ProductVersion') AS version_instancia, DB_NAME() AS base_actual;
+-- Ficha A taller_lab y B inventario_lab: misma versión, base distinta.
+-- Si base_actual es master o cualquier base ajena, detente.
+~~~

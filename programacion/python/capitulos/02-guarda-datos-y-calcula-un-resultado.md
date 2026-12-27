@@ -115,9 +115,9 @@ Diagnostica el síntoma y comprueba la corrección con tres artículos y con cer
 
 - Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
 - Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
-- Al día siguiente: Calcula el costo de cuatro cuadernos a cinco pesos sin copiar la fórmula.
-- En siete días: Crea un programa que calcule vasos disponibles después de una retirada.
-- En treinta días: Detecta si un cálculo de cajas y unidades mostrado en pantalla es texto repetido o resultado numérico.
+- **24 h:** Calcula 4 libros a 350 pesos con cantidad y precio como enteros.
+- **7 días:** Un presupuesto de 2,000 pesos paga 3 libros de 350 y 2 cuadernos de 125. Guarda ambos importes y calcula el saldo.
+- **30 días:** Un informe de tres artículos de precio 350 muestra 350350350. En una copia de práctica identifica si el precio es texto; corrige para 3 y 0 artículos, cotejando la multiplicación.
 
 Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
 
@@ -125,4 +125,8 @@ Los plazos son orientativos; cambia de contexto y revisa la solución solo despu
 
 Fuentes: [Tutorial oficial de Python: números y texto](https://docs.python.org/3.14/tutorial/introduction.html) y [referencia de `print()`](https://docs.python.org/3/library/functions.html#print). Se consultó el índice de *Python Notes for Professionals* (GoalKicker) como referencia editorial. Los ejemplos y diagramas son originales.
 
-[← 01 · Ejecuta tu primer programa en Python](01-ejecuta-tu-primer-programa.md) · [Siguiente: 03 · Pide un dato y conviértelo](03-pide-un-dato-y-conviertelo.md).
+[← 01 · Ejecuta tu primer programa en Python](01-ejecuta-tu-primer-programa.md).
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 03](03-pide-un-dato-y-conviertelo.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-a).

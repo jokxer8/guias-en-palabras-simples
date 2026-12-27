@@ -134,16 +134,15 @@ Agrega propiedad Unidad y otra ficha con 0, serializa en carpeta única y prueba
 
 **Aceptación:** Coteja propiedad agregada y cantidad cero; compara ambos formatos con y sin atributo, respaldando diagnóstico de campo ausente en JSON.
 
-### Evaluación acumulativa
-
-Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
-
 ### Comprueba lo aprendido y vuelve a practicar
 
 - Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Ficha Tiza, 0, bolsa: predice qué miembros recupera JSON con DataMember y XML con propiedad pública, y qué faltaría al omitir atributo.
+- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a DataContract, DataMember, serialización JSON/XML.
+- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
@@ -155,3 +154,7 @@ Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#m
 Fuentes: [DataContractJsonSerializer](https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/how-to-serialize-and-deserialize-json-data) · [Serialización XML](https://learn.microsoft.com/en-us/dotnet/standard/serialization/introducing-xml-serialization).
 
 [← Capítulo 07](07-gestiona-ajustes-expresiones-regulares-y-cache.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Gestiona dependencias con NuGet
+
+## Antes de continuar: evaluación del módulo 2
+
+Acabas de practicar DataContract, DataMember, serialización JSON/XML. Comprueba que puedes explicar y aplicar esa idea y resolver las demás capacidades del módulo sin copiar. [Realiza la evaluación](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) y aplica la [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Las pistas pueden consultarse después del primer intento, registrando el grado de ayuda; la solución se reserva para rectificar. Si no puedes justificar una respuesta, revisa [este capítulo de refuerzo](08-intercambia-datos-json-y-xml.md) y repite la [recuperación del módulo](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).

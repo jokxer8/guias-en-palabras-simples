@@ -93,7 +93,11 @@ Entrega el archivo fuente, las entradas de prueba ficticias, el informe observad
 
 **Autoevaluación:** marca sin ayuda, con una pista, con varias, tras consultar solución o tras repetir. Explica una decisión y registra qué reforzar.
 
-**Repaso posterior:** 24 h: predice el estado de un encabezado sin filas. 7 días: crea otro inventario con errores distintos, justifica el primer motivo de rechazo. 30 días: recibe un CSV ficticio y requisitos de validación diferentes, presenta un plan, seis casos y evidencia reproducible sin mirar la solución anterior.
+**Repaso posterior:**
+
+- **24 h:** Predice validación y estado para un CSV con encabezado codigo,cantidad sin filas.
+- **7 días:** En un inventario ficticio de códigos únicos prepara A,3; A,2; B,0; C; D,4 en filas separadas. Decide primer motivo por fila y verifica que no cambia la fuente.
+- **30 días:** Nuevo contrato: los códigos pueden repetirse y sumar unidades. Usa encabezado codigo,cantidad y filas A,1; A,2; B,mal; C; prueba también archivo vacío y ausente. Documenta la regla y compara dos ejecuciones.
 
 [Pistas](../practicas/18-pistas.md) · [Rectifica tu solución](../practicas/18-rectifica-tu-solucion.md)
 
@@ -108,3 +112,12 @@ Fuentes: [Módulo CSV](https://docs.python.org/3/library/csv.html) · [Módulo J
 Has completado el recorrido editorial; esto no demuestra automáticamente un nivel profesional. Conserva el proyecto y las pruebas; volver a explicar una decisión propia es una forma de comprobar que aprendiste.
 
 [← Capítulo 17](17-practicas-intermedias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+
+## Antes del siguiente módulo · evaluación acumulativa
+
+Ya trabajaste reglas, pruebas que detectan omisiones, estados y entrega reproducible. Demuestra estas capacidades sin mirar la rectificación antes de continuar: [resuelve la evaluación de los capítulos 13–18](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-d). Usa la [rúbrica general](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Puedes utilizar apuntes de lecciones, pero anota toda ayuda; consultar la solución no cuenta como intento autónomo. Si no logras resolver, [refuerza el capítulo 18](18-practicas-avanzadas.md) y vuelve a intentar. No necesitas bloquear la navegación.
+
+Este es el cierre del recorrido publicado; puedes volver al [índice](README.md) y elegir un refuerzo.

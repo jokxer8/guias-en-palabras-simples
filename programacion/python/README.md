@@ -10,7 +10,7 @@ No necesitas saber programar ni usar la terminal. Empiezas con un mensaje y una 
 
 ## Antes de empezar
 
-Necesitas una computadora y permiso para instalar Python 3 si no está disponible. El capítulo 01 explica cómo comprobarlo, dónde escribir el código y dónde ejecutarlo.
+No necesitas conocimientos previos. Si dispones de una computadora autorizada con Python 3, el capítulo 01 explica cómo comprobarlo, dónde escribir código y ejecutarlo. Si no hay intérprete, puedes practicar comprensión, predicciones y trazas en papel; marca ejecución pendiente. No se requiere comprar licencias, instalar paquetes externos ni acceder a infraestructura real.
 
 ## Empieza aquí
 
@@ -52,3 +52,14 @@ Las tres prácticas finales incluyen enunciados, pistas y soluciones separados. 
 **Piloto 3.0:** 18 capítulos revisados con tres prácticas por capítulo y [evaluaciones acumulativas](EVALUACIONES-ACUMULATIVAS.md). La ruta aspira a autonomía en scripts pequeños (nivel 2), no a una formación profesional completa. [Niveles de competencia](../../docs/educacion/NIVELES-DE-COMPETENCIA.md).
 
 **Comprobación:** los capítulos indican sus pruebas y el entorno donde se ejecutaron. La finalización editorial no equivale a la validación en todos los sistemas; revisa el estado indicado en cada capítulo.
+
+## Recorrido recomendado 3.1: evalúa antes de avanzar
+
+| Capítulos | Encargo | Refuerzo |
+|---|---|---|
+| 01–04 | [Evaluación acumulativa](EVALUACIONES-ACUMULATIVAS.md#evaluacion-a) | [Capítulo 04](capitulos/04-toma-decisiones-con-if.md) |
+| 05–08 | [Evaluación acumulativa](EVALUACIONES-ACUMULATIVAS.md#evaluacion-b) | [Capítulo 07](capitulos/07-organiza-datos-con-listas-y-diccionarios.md) |
+| 09–12 | [Evaluación acumulativa](EVALUACIONES-ACUMULATIVAS.md#evaluacion-c) | [Capítulo 10](capitulos/10-lee-una-tabla-csv.md) |
+| 13–18 | [Evaluación acumulativa](EVALUACIONES-ACUMULATIVAS.md#evaluacion-d) | [Capítulo 18](capitulos/18-practicas-avanzadas.md) |
+
+Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.md) para identificar requisitos y evidencias. La revisión editorial no certifica ejecución ni competencia de estudiantes.

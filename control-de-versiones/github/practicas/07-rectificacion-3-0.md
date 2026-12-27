@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 07
+# Rectifica tu solución · Capítulo 07
 
 [Volver al capítulo](../capitulos/07-github-packages.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** release describe; paquete distribuye artefacto..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Paquete es artefacto distribuible, versión identifica edición, visibilidad indica quién accede; registro aloja paquete; no requiere instalar. Si tu resultado difiere, localiza la primera decisión distinta. Si nombre similar pertenece a otro autor, verifica propietario y origen antes de instalar.
+Libreta 1.0 describe artefacto; notas v1.0 explican cambio/entrega. No asumas que misma numeración es identidad. Repite paquete guía.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** registro con los tres datos; sin instalación..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Paquete es artefacto distribuible, versión identifica edición, visibilidad indica quién accede; registro aloja paquete; no requiere instalar. Si tu resultado difiere, localiza la primera decisión distinta. Si nombre similar pertenece a otro autor, verifica propietario y origen antes de instalar.
+Ficha identifica fichas 0.2, EquipoA y MIT. Si falta licencia, no inventes; revisa fuente. Repite fichas 0.3, licencia no indicada.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** no instalar ni introducir credenciales; comprobar procedencia y permisos..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Paquete es artefacto distribuible, versión identifica edición, visibilidad indica quién accede; registro aloja paquete; no requiere instalar. Si tu resultado difiere, localiza la primera decisión distinta. Si nombre similar pertenece a otro autor, verifica propietario y origen antes de instalar.
+No instalar ni publicar token; comprueba origen oficial y permisos. Similaridad de nombre no acredita procedencia. Repite propietario desconocido sin token.
+
+</details>

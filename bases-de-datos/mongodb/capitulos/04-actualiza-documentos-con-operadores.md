@@ -1,6 +1,6 @@
 # 04 · Actualiza documentos con operadores
 
-[← Capítulo 03](03-filtra-documentos-y-proyecta-campos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md)
+[← Capítulo 03](03-filtra-documentos-y-proyecta-campos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -107,8 +107,8 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
 | Fácil | Ficha ficticia 4 con 2 copias; resta una y consulta. | Consulta la ficha exacta y comprueba la cantidad tras la reducción. |
-| Intermedio | Ficha 5 con estado pendiente; cambia a revisada dos veces, compara contadores. | La segunda actualización repetida se distingue por contadores de coincidencia y modificación. |
-| Difícil | Dos fichas 6 y 7; cambia cantidad de 6 en +2, intenta modificar 99 y compara ambas; no uses filtro vacío. | Se incrementa exclusivamente el ID elegido; el intento inexistente no cambia ninguno de los dos documentos. |
+| Intermedio | Ficha _id 5 con estado pendiente; cambia a revisada dos veces, compara contadores. | La segunda actualización repetida se distingue por contadores de coincidencia y modificación. |
+| Difícil | Dos fichas (_id 6, cantidad2), (_id 7, cantidad4); cambia cantidad de 6 en +2, intenta modificar 99 y compara ambas; no uses filtro vacío. | Se incrementa exclusivamente el ID elegido; el intento inexistente no cambia ninguno de los dos documentos. |
 
 [Pistas progresivas](../practicas/04-pistas.md) · [Rectifica tus resultados](../practicas/04-rectifica-tu-solucion.md)
 
@@ -126,7 +126,7 @@ Con la colección del ejemplo tal como quedó al terminar, marca la ficha 402 co
 
 [updateOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateOne/) · [$set](https://www.mongodb.com/docs/manual/reference/operator/update/set/) · [$inc](https://www.mongodb.com/docs/manual/reference/operator/update/inc/)
 
-[← Capítulo 03](03-filtra-documentos-y-proyecta-campos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md)
+[← Capítulo 03](03-filtra-documentos-y-proyecta-campos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -134,9 +134,19 @@ Con la colección del ejemplo tal como quedó al terminar, marca la ficha 402 co
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Ficha 4 copias3: resta una.
+- **7 días:** Ficha 5 pendiente: asigna revisada dos veces y compara matchedCount/modifiedCount.
+- **30 días:** Dos fichas 6/2 y 7/4: incrementa 6 en 2 e intenta actualizar 99. Comprueba ambas.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../evaluaciones/EVALUACIONES.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+## Comprueba el módulo 1 antes de seguir
+
+Ya exploraste Servidor, base, colección y documento; InsertMany, _id y filtro de tipo; Comparaciones y proyección; $set, $inc y contadores. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 01–04](../evaluaciones/EVALUACIONES.md#módulo-1) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](01-documentos-colecciones-y-conexion-local.md) · [Continuar después: capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md)

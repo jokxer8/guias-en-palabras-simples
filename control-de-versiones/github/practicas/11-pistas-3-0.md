@@ -1,83 +1,95 @@
-# Pistas del capítulo 11 · revisión 3.0
+# Pistas · Capítulo 11
 
 [Volver al capítulo](../capitulos/11-reportar-un-enlace-roto.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Enlace roto puede ser ruta incorrecta o destino inaccesible; reproducir es repetir mismos pasos; criterio cita ruta y resultado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Reporte útil contiene ruta y revisión.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Desde qué enlace falta guía.zip?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Ficha: README, enlace guía.zip, revisión A, observado no encontrado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Título ...; pasos...; esperado...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Enlace roto puede ser ruta incorrecta o destino inaccesible; reproducir es repetir mismos pasos; criterio cita ruta y resultado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Una ruta que funciona en ensayo no garantiza main.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué archivo se agregó en la rama de trabajo?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos: main README→docs/guia.md ausente; ensayo incluye archivo.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Anota main: ...; ensayo: ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Enlace roto puede ser ruta incorrecta o destino inaccesible; reproducir es repetir mismos pasos; criterio cita ruta y resultado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Acceso denegado no demuestra ruta inexistente.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+La misma revisión abre para dueño?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si enlace abre para autor pero no lector, revisa visibilidad sin hacer público.
+Contrasta dueño e invitado manteniendo URL/revisión; revisa autorización.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+dueño abre; invitado denegado; pedir ...
 
 </details>

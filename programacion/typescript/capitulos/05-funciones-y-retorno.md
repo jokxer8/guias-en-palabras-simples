@@ -1,6 +1,6 @@
 # 05 · Funciones y retorno
 
-[← Capítulo 04](04-condiciones-uniones-null-y-estrechamiento.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-objetos-e-interfaces.md)
+[← Capítulo 04](04-condiciones-uniones-null-y-estrechamiento.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Definir parámetros y resultados que puedan reutilizarse.
 
@@ -95,10 +95,10 @@ Una reserva combina dos sesiones: calcula minutos de una sesión con una funció
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba retorna y combina dos resultados. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Escribe función importe y prueba (3,4),(0,4).
+- En 7 días: Calcula minutos 12×3, 5×6 y 0×2 utilizando una función.
+- En 30 días: Suma sesiones (2,14),(3,10); prueba segunda cero y explica por qué un log en vez de return no permite sumarlas.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
@@ -109,4 +109,10 @@ Una reserva combina dos sesiones: calcula minutos de una sesión con una funció
 
 Fuentes: [Funciones](https://www.typescriptlang.org/docs/handbook/2/functions.html) · [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html).
 
-[← Capítulo 04](04-condiciones-uniones-null-y-estrechamiento.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-objetos-e-interfaces.md)
+[← Capítulo 04](04-condiciones-uniones-null-y-estrechamiento.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 06](06-objetos-e-interfaces.md) después de intentar las prácticas.
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.

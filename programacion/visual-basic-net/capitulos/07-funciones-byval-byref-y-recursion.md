@@ -1,6 +1,6 @@
 # 07 · Funciones, ByVal, ByRef y recursión
 
-[← Capítulo 06](06-bucles-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 08](./08-clases-y-encapsulacion.md)
+[← Capítulo 06](06-bucles-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Distinguir una función que devuelve un resultado de un procedimiento que modifica una variable, y prever cómo termina una llamada recursiva.
 
@@ -104,7 +104,7 @@ Escribe función minutos(dias,diario) y prueba (3,10),(0,8).
 
 #### 2 · Intermedia — transferencia
 
-Simula sobres de invitaciones: hay cinco sobres y dos tarjetas por sobre. Escribe una función para calcular tarjetas, un Sub que reduce los sobres pendientes en uno sin permitir negativos y una función recursiva que suma cantidades pequeñas desde el valor recibido hasta cero. Predice tarjetas totales, sobres pendientes y suma de los pendientes antes de ejecutar. Comprueba también cero.
+Simula sobres de invitaciones: hay cinco sobres y dos tarjetas por sobre. Escribe una función para calcular tarjetas, un Sub que reduce los sobres pendientes en uno sin permitir negativos y una función recursiva que suma cantidades pequeñas desde el valor recibido hasta cero. Predice tarjetas totales, sobres pendientes y suma de los pendientes después de Entregar, antes de ejecutar. Comprueba también cero.
 
 **Aceptación:** Registra tarjetas totales y sobres después de llamada, y suma recursiva; incluye prueba cero que termina.
 
@@ -118,10 +118,10 @@ Define descuento de un pendiente por ByRef sin bajar de cero y una función recu
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba comprueba ByRef/ByVal y caso base. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Define minutos(4,8) y (0,6), comprueba retorno.
+- En 7 días: Con tres sobres de cuatro tarjetas, calcula total, reduce pendiente en uno y suma pendientes hasta cero; prueba cero.
+- En 30 días: Desde contador 6, reduce por referencia pero no bajo cero, compara ByVal; calcula suma recursiva de 3 y 0.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 - [Pistas](../practicas/07-pistas.md)
@@ -133,4 +133,8 @@ Define descuento de un pendiente por ByRef sin bajar de cero y una función recu
 
 Fuentes: [ByVal y ByRef](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/procedures/differences-between-passing-an-argument-by-value-and-by-reference) · [Recursión](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/procedures/recursive-procedures) · [Índice](https://goalkicker.com/VisualBasic_NETBook/). Se consultó el índice de GoalKicker como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 06](06-bucles-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 08](./08-clases-y-encapsulacion.md)
+[← Capítulo 06](06-bucles-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 08](08-clases-y-encapsulacion.md) después de intentar las prácticas.

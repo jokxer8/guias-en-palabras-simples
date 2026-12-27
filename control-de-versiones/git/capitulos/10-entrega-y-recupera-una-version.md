@@ -73,6 +73,8 @@ Un resultado idéntico no significa que estés en el mismo commit. `git rev-pars
 
 ## Tres retos independientes
 
+Archivo de práctica: plazas.txt. Etiqueta inicial inicio; usa v0.1 para la entrega ficticia. No envíes a servicios reales para demostrar esta tarea.
+
 Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -93,9 +95,12 @@ Entrega etiqueta e identifica qué versión llegó al remoto ficticio; documenta
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con etiqueta, historial y reversión.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Etiqueta versión de 5 plazas y registra 6 después; explica cuál muestra cada referencia.
+- 7 días: Identifica revisión etiquetada antes de un error y nueva reversión; compara sus IDs y contenidos.
+- 30 días: Tras enviar rama con nueva corrección, etiqueta local apunta a otro hash no enviado; explica qué comprobar antes de divulgar.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 07–10](../EVALUACION-ACUMULATIVA.md#tramo-07-10). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar etiqueta, lectura de versión histórica y entrega y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](07-conecta-tu-repositorio-con-un-remoto-privado.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 11](11-practicas-faciles-reconoce-que-guardo-git.md).

@@ -1,6 +1,6 @@
 # 03 · Filtra documentos y proyecta campos
 
-[← Capítulo 02](02-inserta-y-consulta-documentos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Actualiza documentos con operadores](04-actualiza-documentos-con-operadores.md)
+[← Capítulo 02](02-inserta-y-consulta-documentos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -109,9 +109,9 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
-| Fácil | Tres fichas 80,100,150 páginas; muestra solo títulos de >=100. | La consulta solo selecciona el límite indicado y presenta los campos solicitados. |
-| Intermedio | Tres fichas 50,100,130 con disponible true,true,false; filtra rango 50–130 sin incluir 130 y proyecta título. | Combina rango con disponibilidad y excluye identificador en la proyección donde corresponda. |
-| Difícil | Combina rango y disponibilidad en cuatro fichas; muestra campos sin _id, consulta completa después y prueba un criterio que no coincide. | Presenta la selección, caso sin coincidencia y consulta íntegra para demostrar que conserva los cuatro documentos. |
+| Fácil | Tres fichas id/titulo/paginas: 1/Mapa/80,2/Guía/100,3/Atlas/150; muestra solo títulos de >=100. | La consulta solo selecciona el límite indicado y presenta los campos solicitados. |
+| Intermedio | Tres fichas id/titulo/paginas/disponible: 1/Mapa/50/true,2/Guía/100/true,3/Atlas/130/false; filtra rango 50–130 sin incluir 130 y proyecta título. | Combina rango con disponibilidad y excluye identificador en la proyección donde corresponda. |
+| Difícil | Usa las tres fichas intermedias más 4/Revista/130/true. Conserva títulos de fichas disponibles con páginas desde 50 inclusive hasta 130 exclusivo; muestra campos sin _id, consulta completa después y prueba páginas >=200. | Presenta la selección, caso sin coincidencia y consulta íntegra para demostrar que conserva los cuatro documentos. |
 
 [Pistas progresivas](../practicas/03-pistas.md) · [Rectifica tus resultados](../practicas/03-rectifica-tu-solucion.md)
 
@@ -129,7 +129,7 @@ Con ranking_lab sin modificar, selecciona fichas con menos de 150 páginas y al 
 
 [find](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/) · [Operadores de consulta](https://www.mongodb.com/docs/manual/reference/operator/query/)
 
-[← Capítulo 02](02-inserta-y-consulta-documentos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Actualiza documentos con operadores](04-actualiza-documentos-con-operadores.md)
+[← Capítulo 02](02-inserta-y-consulta-documentos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -137,9 +137,15 @@ Con ranking_lab sin modificar, selecciona fichas con menos de 150 páginas y al 
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Fichas A 80 páginas, B 100, C 130: selecciona >=100 mostrando título.
+- **7 días:** A disponible true,B true,C false: rango 80–130 sin incluir 130, título sin _id.
+- **30 días:** Añade D 150 true; compara un filtro sin resultado >=200 y confirma cuatro originales completos.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../evaluaciones/EVALUACIONES.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 04](04-actualiza-documentos-con-operadores.md).

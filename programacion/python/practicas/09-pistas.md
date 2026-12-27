@@ -16,7 +16,7 @@ Abre una pista a la vez y vuelve a intentarlo antes de pasar a la siguiente. Reg
 <details>
 <summary>Pista 2</summary>
 
-¿Qué prueba comprueba el límite?
+Con la regla de al menos una caja, qué distingue cantidad 0 del texto dos?
 
 </details>
 
@@ -46,7 +46,7 @@ Leer y convertir pueden fallar por causas distintas.
 <details>
 <summary>Pista 2</summary>
 
-¿Cuándo podrás multiplicar?
+El contenido de pedido.txt puede ser 3, -1 o tres; multiplica solo tras leer y convertir, verificando el signo.
 
 </details>
 
@@ -76,7 +76,7 @@ Una regla puede exigir dos límites a la vez.
 <details>
 <summary>Pista 2</summary>
 
-¿Cuál condición debe cumplirse para aceptar?
+Prueba 1 y 5 como extremos válidos de solicitudes y 0/6 como inferiores/superiores al rango.
 
 </details>
 

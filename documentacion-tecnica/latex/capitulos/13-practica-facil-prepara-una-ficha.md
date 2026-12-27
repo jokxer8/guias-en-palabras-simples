@@ -83,9 +83,12 @@ Cambia jueves a 7 en una copia, actualiza cálculo y gráfica; crea README con c
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Organiza antes de escribir. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar ficha informativa con otro tema y compara dos resultados.
-- 30 días: practica entrega a una compañera con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Ficha lunes 5 y martes 2 préstamos: bosqueja tabla y total; cambia lunes a 6 en copia y predice cambio.
+- **7 días:** resuelve la recuperación de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4), indicando qué parte aplica a Ficha, tabla, cálculo y documentación.
+- **30 días:** completa la transferencia de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 
@@ -95,4 +98,6 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 [Referencia técnica](https://www.latex-project.org/help/documentation/) · [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/).
 
-[← Anterior](12-explora-la-notacion-musical.md) · [Siguiente →](14-practica-intermedia-informe-con-tabla-formula-y-citas.md)
+[← Anterior](12-explora-la-notacion-musical.md)
+
+**Siguiente:** [Siguiente · capítulo 14](14-practica-intermedia-informe-con-tabla-formula-y-citas.md) cuando hayas terminado las prácticas.

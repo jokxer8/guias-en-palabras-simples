@@ -6,8 +6,16 @@ Consulta estas alternativas cuando tengas una predicción y un intento. No const
 
 <details><summary>Reto fácil · Respuesta y razonamiento</summary>
 
-30 y 0, función retorna un Integer.
+En Module Program fuera de Main:
 
+~~~vb
+Function Minutos(ByVal dias As Integer, ByVal diario As Integer) As Integer
+    Return dias * diario
+End Function
+~~~
+Llama desde Main `Console.WriteLine(Minutos(3,10))` y `Console.WriteLine(Minutos(0,8))`: 30 y 0.
+
+**Si tu intento falla:** Si usas Sub no existe el valor de retorno para calcular minutos.
 </details>
 
 <details><summary>Reto intermedio · Solución orientativa</summary>
@@ -44,16 +52,45 @@ Espera 10, 4 y 10. Con sobres = 0 espera 0, 0 y 0. No cambies la condición fina
 
 **Comprobación:** revisión documental con fuentes oficiales; ejecución con .NET SDK pendiente. Las salidas son esperadas, no mediciones.
 
+**Si tu intento falla:** Calcula tarjetas antes de entregar, luego reduce sobres sin negativos y usa nuevo valor en suma.
 </details>
 
 <details><summary>Reto difícil · Contraste, corrección y límites</summary>
 
-Pendiente 1→0→0; sumaHasta(4)=10 y (0)=0; ByVal no cambia el Integer original.
+Define en Module Program fuera de Main:
+
+~~~vb
+Sub Reducir(ByRef pendiente As Integer)
+    If pendiente > 0 Then pendiente = pendiente - 1
+End Sub
+Sub ReducirCopia(ByVal pendiente As Integer)
+    If pendiente > 0 Then pendiente = pendiente - 1
+End Sub
+Function SumaHasta(ByVal n As Integer) As Integer
+    If n <= 0 Then Return 0
+    Return n + SumaHasta(n-1)
+End Function
+~~~
+En Main:
+
+~~~vb
+Dim original As Integer = 1
+ReducirCopia(original)
+Console.WriteLine(original)
+Reducir(original)
+Console.WriteLine(original)
+Reducir(original)
+Console.WriteLine(original)
+Console.WriteLine(SumaHasta(4))
+Console.WriteLine(SumaHasta(0))
+~~~
+1,0,0,10,0. ReducirCopia no altera original; SumaHasta(4)=4+3+2+1+0. Si el caso base falta, 0 sigue descendiendo sin terminar; pon la comprobación antes de llamar recursivamente.
 
 **Diagnóstico orientativo:** La recursión no termina para 0: revisa caso base antes de llamar nuevamente.
 
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
+**Si tu intento falla:** Si recursión no contempla 0, baja indefinidamente; comprueba base antes de llamar a n-1.
 </details>
 
 Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+
+**Un intento nuevo sin consultar:** Define minutos(4,8) y (0,6), comprueba retorno. Conserva tu predicción y registra qué ocurrió.

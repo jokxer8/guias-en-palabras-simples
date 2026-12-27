@@ -49,6 +49,8 @@ En papel: la consola muestra la capacidad esperada y abre una aplicación, pero 
 
 ## Comprueba tu autonomía
 
+**Datos para las actividades:** Maqueta dice arranque sí, capacidad esperada 64 GB y observada 64, muestra A abierta, muestra B abierta sin prueba de guardado; aplicaciones restantes no probadas.
+
 Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
 | Nivel | Situación y tarea | Criterio de aceptación |
@@ -61,8 +63,15 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 [Abre una pista cada vez](../PISTAS-3.0.md#capítulo-09) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-09).
 
-**Recuperación activa:** mañana, vuelve a explicar la diferencia entre migración y respaldo sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+**Recuperación activa:**
 
-**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+- **24 horas:** Una ficha nueva arranca y muestra biblioteca, pero capacidad distinta. Explica qué se acepta provisionalmente y qué queda pendiente.
+- **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
+- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+
+**Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 
 **Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.
+
+
+**Después de tus actividades:** Recorrido documental; mantén sin intervenir los medios reales. [Siguiente lectura →](10-solucion-de-problemas.md).

@@ -1,83 +1,95 @@
-# Pistas del capítulo 05 · revisión 3.0
+# Pistas · Capítulo 05
 
 [Volver al capítulo](../capitulos/05-divide-un-problema-en-funciones.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Una función es una tarea con nombre; paréntesis contienen parámetros y coma los separa; `DEVOLVER` entrega el resultado a quien llama. `×` multiplica.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Los argumentos son los datos que recibe la función.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué dos números determinan el costo de cuatro carpetas?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Multiplica cantidad y precio; distingue cálculo de mensaje.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+costo(cantidad, precio): devolver cantidad × ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Una función es una tarea con nombre; paréntesis contienen parámetros y coma los separa; `DEVOLVER` entrega el resultado a quien llama. `×` multiplica.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+La misma función puede devolver cero sin cambiar el código.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuántos minutos hacen 3 viajes de 12? Y 0 viajes?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Tabla de argumentos (3,12), (0,12) y resultado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+minutosDeViaje(viajes,minutosPorViaje): devolver ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Una función es una tarea con nombre; paréntesis contienen parámetros y coma los separa; `DEVOLVER` entrega el resultado a quien llama. `×` multiplica.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Mostrar un dato no equivale a devolverlo a otra parte del algoritmo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Dónde queda el costo si la función solo lo imprime?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si un resultado no se puede reutilizar, separa mostrar de devolver.
+Traza dos valores devueltos y luego la suma.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+a ← costo(2,6); b ← costo(5,6); total ← ...
 
 </details>

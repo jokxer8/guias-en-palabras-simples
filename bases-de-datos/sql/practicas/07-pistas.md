@@ -1,40 +1,91 @@
-# 07 · Pistas
+# Pistas · 07 · Pregunta si existe una fila relacionada
 
-[Volver al capítulo](../capitulos/07-pregunta-si-existe-una-fila.md)
+[Regresa al enunciado](../capitulos/07-pregunta-si-existe-una-fila.md) · [Rectifica después del intento](07-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+EXISTS pregunta por presencia
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué campo vincula solicitud y equipo?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Comprueba cerradas dentro de subconsulta por cada equipo
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WHERE EXISTS(SELECT 1 FROM solicitudes s WHERE s.equipo_id=e.id AND s.estado=___)
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+NOT EXISTS descarta el caso que coincide
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Un equipo con cerrada y sin abierta debe aparecer?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Revisa biblioteca y Lab aun con cerradas
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WHERE NOT EXISTS (... estado='abierta')
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Dos condiciones por separado
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué equipo satisface abierta y cerrada?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Prueba un EXISTS por estado y contrasta con no abierta
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WHERE EXISTS(...) AND EXISTS(...)
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 Busca solo los equipos que no tienen ninguna solicitud.
 
 **Pista:** Quita el filtro de estado de la subconsulta con NOT EXISTS.
 
-[Rectifica tu solución](./07-rectifica-tu-solucion.md)
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-EXISTS comprueba si la subconsulta devuelve alguna fila; SELECT 1 es una constante, no un ID; NOT invierte la comprobación.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué equipo tiene solicitudes pero ninguna abierta? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Lista equipos con alguna cerrada. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: EXISTS con una condición. Completa solo los nombres y valores del caso.
-- Intermedia: NOT EXISTS con estado abierto. Comprueba que el primer caso sigue siendo válido.
-- Difícil: AND entre dos EXISTS con estados distintos. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

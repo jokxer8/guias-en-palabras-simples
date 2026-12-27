@@ -1,37 +1,95 @@
-# 08 · Pistas graduales
+# 08 · Pistas progresivas
 
-[← Capítulo](../capitulos/08-consulta-proyecta-y-distingue-seguimiento.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/08-consulta-proyecta-y-distingue-seguimiento.md) · [Rectificación](08-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil · Escalar
 
-Where filtra, Select proyecta, ToList materializa, AsNoTracking no registra esas entidades.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Select de Titulo devuelve valor, no entidad rastreada.
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Cambia la siembra por tres fichas.
-2. >= incluye el valor tres; Select(f => f.Titulo) devuelve textos.
-3. Materializa y cuenta filas, luego compara el rastreador.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+A=2,B=0: cuál es positivo?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: AsNoTracking devuelve entidades pero se cree que impide escrituras: distingue seguimiento de permisos; verifica contexto antes de cambiar. No copies la solución; prueba una hipótesis cada vez.
+Lista resultado y número de entradas del contexto limpio.
 
 </details>
 
-[Rectifica tu solución](08-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Where(x=>x.Unidades>0).Select(x=>x.Titulo); materializa.
+
+</details>
+
+## Intermedia · Umbral
+
+<details>
+<summary>Pista 1</summary>
+
+Al menos 3 incluye Silla=3.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Mesa 5, Silla3, Lámpara0: predice orden por título.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra dos títulos ordenados y contextos separados.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Where >=3, OrderBy Titulo, Select Titulo; otro contexto para consulta normal.
+
+</details>
+
+## Difícil · Seguimiento
+
+<details>
+<summary>Pista 1</summary>
+
+AsNoTracking devuelve entidades sin rastreo automático; no quita permisos.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Define A0,B2,C6, qué títulos se seleccionan con >=2?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Compara tres consultas en contextos nuevos: proyección escalar, entidad normal, entidad sin seguimiento.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Materializa cada consulta por separado; registra Count de entradas y no llames SaveChanges.
+
+</details>

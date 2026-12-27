@@ -1,39 +1,95 @@
 # 01 · Pistas graduales
 
-[← Capítulo](../capitulos/01-crea-tu-primer-programa.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/01-crea-tu-primer-programa.md) · [Rectifica tu solución](01-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-`Sub Main` es entrada; `WriteLine` muestra una línea y comillas delimitan texto.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Una línea se produce al invocar WriteLine
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-Intenta resolverlo antes de mirar la solución.
-
-Cambia únicamente el texto entre comillas de WriteLine. No alteres los límites Module/End Module ni Sub/End Sub. Guarda antes de ejecutar.
-
-
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Qué texto queda dentro de comillas?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: El programa viejo sigue apareciendo: verifica proyecto de inicio, compilación y guardado. No copies la solución; prueba una hipótesis cada vez.
+Separa el mensaje de la instrucción
 
 </details>
 
-[Rectifica tu solución](01-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Console.WriteLine("...")
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+El literal necesita dos comillas rectas
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué mensaje cambiará al restaurar la última comilla?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra el mensaje del compilador antes de reparar
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+System.Console.WriteLine("...")
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+El orden de Main controla los mensajes
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué línea debería salir primero tras invertirlas?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Comprueba compilación y proyecto de inicio
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+dos llamadas WriteLine en distinto orden
+
+</details>

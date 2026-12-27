@@ -1,6 +1,6 @@
 # 01 · JavaScript, TypeScript y primer programa
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-y-tipos-basicos.md)
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Distinguir editor, comprobación, JavaScript generado y salida.
 
@@ -9,7 +9,9 @@
 
 **Requisitos:** Un editor y el Playground oficial enlazado en esta lección; si ya tienes tsc y Node, la alternativa local también se explica aquí. No necesitas programar antes.
 
-**Explora antes de empezar:** Distingue una instrucción de un archivo y explica qué muestra una consola. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+**Dos formas de avanzar:** Puedes razonar en papel; para comprobar tipos usa el Playground oficial o tsc ya disponible, y para ejecución observa JavaScript generado. Una salida en Node sin comprobación de tipos no sustituye la compilación. No necesitas JavaScript previo ni instalar nada para la ruta de navegador.
+
+**Explora antes de empezar:** Imagina que escribes un mensaje en un archivo pero todavía no lo ves en pantalla. Qué tendría que ocurrir para mostrarlo? No necesitas conocer JavaScript todavía.
 
 **La regla que vamos a investigar:** Una llamada por mensaje; comillas delimitan el dato, punto accede al método.
 
@@ -95,10 +97,10 @@ Prepara dos instrucciones que muestran la recepción de un pedido y su cierre; i
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea de esta introducción; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba distingue fuente TS, JS y salida; diagnóstico pendiente si no hay tsc. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Muestra «Prueba 6» en un archivo .ts nuevo.
+- En 7 días: Muestra «Entrada confirmada» y luego añade signo de exclamación dentro de comillas; compara mensajes.
+- En 30 días: Un pedido dice «Pendiente» aunque cambiaste a «En curso»; guarda dos variantes y registra dónde ves fuentes, JavaScript y salida.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
@@ -109,4 +111,10 @@ Prepara dos instrucciones que muestran la recepción de un pedido y su cierre; i
 
 Fuentes: [TypeScript para principiantes](https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html) · [Primeros pasos con TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-tooling-in-5-minutes.html) · [Playground](https://www.typescriptlang.org/play) · [noEmitOnError](https://www.typescriptlang.org/tsconfig/noEmitOnError.html).
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-y-tipos-basicos.md)
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 02](02-variables-y-tipos-basicos.md) después de intentar las prácticas.
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.

@@ -1,37 +1,95 @@
-# 08 · Pistas graduales
+# 08 · Pistas progresivas
 
-[← Capítulo](../capitulos/08-intercambia-datos-json-y-xml.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/08-intercambia-datos-json-y-xml.md) · [Rectificación](08-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil · Ficha
 
-Serializar escribe representación; deserializar reconstruye objeto; DataMember selecciona campos.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+JSON y XML usan representaciones diferentes del mismo dato.
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Agrega [DataMember] public string Unidad { get; set; }.
-2. Asigna Unidad en la inicialización del objeto.
-3. Imprime Unidad en ambos bloques. Retira el atributo y compara.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Papel y 8 deben aparecer en ambos?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Una propiedad desaparece en JSON: inspecciona atributos de contrato y deserialización, no edites el archivo a mano. No copies la solución; prueba una hipótesis cada vez.
+Registra nombre/cantidad inicial y recuperada de cada archivo.
 
 </details>
 
-[Rectifica tu solución](08-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Configura contrato/miembros y serializers del ejemplo; guarda rutas nuevas y deserializa.
+
+</details>
+
+## Intermedia · Unidad
+
+<details>
+<summary>Pista 1</summary>
+
+DataContractJsonSerializer usa los miembros indicados con DataMember en una clase DataContract.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Marcadores,3,caja: qué campo deja de serializarse si se quita ese atributo?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Dibuja matriz formato→campo→valor con y sin atributo.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Añade propiedad pública Unidad con DataMember; repite sin atributo solo en copia.
+
+</details>
+
+## Difícil · Cero
+
+<details>
+<summary>Pista 1</summary>
+
+Cantidad 0 es un dato válido, no ausencia.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué campo debe seguir siendo cero y cuál puede omitirse?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Compara dos ejecuciones: contrato completo y contrato sin DataMember en Unidad.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Guarda ficha en carpeta única por ensayo; deserializa ambas salidas y compara miembros.
+
+</details>

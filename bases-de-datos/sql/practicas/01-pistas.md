@@ -1,29 +1,83 @@
-# Pistas · Elige columnas de una tabla
+# Pistas · 01 · Elige columnas de una tabla
 
-[Volver al capítulo](../capitulos/01-elige-columnas-de-una-tabla.md)
+[Regresa al enunciado](../capitulos/01-elige-columnas-de-una-tabla.md) · [Rectifica después del intento](01-rectifica-tu-solucion.md)
 
-Abre solo la pista que necesites. Registra la ayuda usada.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details><summary>1 · Recuerda el concepto</summary>
+## Fácil
 
-La lista detrás de SELECT decide encabezados; ORDER BY decide el recorrido entre filas.
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details><summary>2 · Pregunta orientadora</summary>
-
-¿Qué datos aparecen en cada informe y cuál no? ¿Cuál es el id menor y el mayor?
+SELECT elige columnas
 
 </details>
 
-<details><summary>3 · Organiza</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Haz tres listas: columnas deseadas en orden, nombre de tabla, dirección del orden. En el reto difícil compara el orden de ambos informes y una consulta de control.
+Cuál columna permite ordenar sin mostrarla?
 
 </details>
 
-<details><summary>4 · Estructura parcial</summary>
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-SELECT [columnas en orden] FROM [tabla] ORDER BY [columna] [dirección];. Sustituye los marcadores, sin escribir corchetes. Para el control, solicita los tres atributos.
+Predice tres títulos según id 1,2,3
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT ___ FROM libros ORDER BY ___
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+DESC invierte el orden
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Disponibilidad debe aparecer antes o después del título?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara encabezados y orden 3,2,1
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT ___,___ FROM libros ORDER BY id ___
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Proyección no borra columnas
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cómo comparar los dos informes sin incluir idénticas columnas?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Usa mismo orden por id y coteja tres filas y tabla original
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT id,___ FROM libros ORDER BY id DESC; segunda consulta elige otros dos atributos
 
 </details>

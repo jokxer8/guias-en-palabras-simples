@@ -8,25 +8,25 @@ Abre una pista por vez y vuelve a intentar la actividad antes de abrir la siguie
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Una expectativa se deriva del contrato, no del código.
+Una caja contiene ocho cuadernos; deriva cada expectativa multiplicando en papel, no copiando la función.
 
 </details>
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Un caso cero puede dar el mismo resultado con factores distintos.
+Qué ocurriría con cero cajas si por error el multiplicador fuese 7 en vez de 8?
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Separa archivos de regla y prueba.
+número_cuadernos.py define la regla; prueba_cuadernos.py comprueba solo 0 y 3 cajas, sin repetir la fórmula.
 
 </details>
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Compara cada salida con el cálculo independiente; revisa FAIL frente a errores de importación.
+Escribe un assertEqual por caso usando dos valores esperados obtenidos en papel; FAIL significa discrepancia, ERROR significa que la prueba no llegó a comparar.
 
 </details>
 
@@ -62,24 +62,24 @@ Cuando cambies el multiplicador, ¿qué pasa con una cantidad de cero?
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Una expectativa se deriva del contrato, no del código.
+Para reparto de pases, la tarifa fijada es 7; la expectativa debe venir del encargo, no de la implementación que falló.
 
 </details>
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-¿Qué evidencia permite separar el síntoma de la causa?
+Qué dice la multiplicación manual para tres pases a 7 frente a la salida real? Si coinciden, revisa la expectativa que falló.
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Organiza dos o más casos; compara una sola condición cada vez.
+Mantén una copia con tarifa 7; prepara regla equivocada y expectativa equivocada en pruebas distintas para comparar ambos fallos.
 
 </details>
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Compara cada salida con el cálculo independiente; revisa FAIL frente a errores de importación.
+Construye los tres assertEqual con resultados calculados para 0, 3 y 5 pases; en la copia auxiliar cambia solamente un valor esperado o una tarifa. Comprueba si el informe identifica el caso afectado.
 
 </details>

@@ -30,6 +30,15 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 
 **Capítulos 01–08:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
 
+
+**Empieza aquí:** [preparación desde cero](PREPARA-TU-ENTORNO.md). Distingue la modalidad conceptual de un laboratorio autorizado. No necesitas instalar software para aprender los primeros conceptos; la ejecución sin entorno queda pendiente.
+
 ## Evaluaciones acumulativas 3.0
 
 [Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+
+## Recorrido recomendado de aprendizaje 3.1
+
+[Preparación desde cero](PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](DEPENDENCIAS-APRENDIZAJE.md)
+
+Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](evaluaciones/EVALUACIONES.md#módulo-2). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.

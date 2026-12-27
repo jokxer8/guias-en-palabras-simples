@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 11
+# Rectifica tu solución · Capítulo 11
 
 [Volver al capítulo](../capitulos/11-practicas-faciles-comprueba-pasos-y-resultados.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** 16; estados 3,12,16..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Una tabla de trazas registra estado tras cada paso; cada criterio prueba una regla, no solo una salida. Si tu resultado difiere, localiza la primera decisión distinta. Si resultado difiere, localiza primer estado divergente antes de reescribir.
+0→3→12→16. Reiniciar suma en cada vuelta da solo el último precio. Repite [1,5,9].
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** 1 y ausencia; dos y tres comparaciones..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Una tabla de trazas registra estado tras cada paso; cada criterio prueba una regla, no solo una salida. Si tu resultado difiere, localiza la primera decisión distinta. Si resultado difiere, localiza primer estado divergente antes de reescribir.
+A→1, dos comparaciones; C→−1, tres. Si sale 2 ignoraste primera aparición. Repite B y D.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** [1,2,6,6]; lineal 2 visitas, binaria centro 1 encuentra en una visita..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Una tabla de trazas registra estado tras cada paso; cada criterio prueba una regla, no solo una salida. Si tu resultado difiere, localiza la primera decisión distinta. Si resultado difiere, localiza primer estado divergente antes de reescribir.
+Original [6,1,6,2]; copia [1,2,6,6]; buscar 2 en copia por lineal 2 visitas y binaria 1; si lineal sobre original son 4 visitas, explicita elección. Repite objetivo 6.
+
+</details>

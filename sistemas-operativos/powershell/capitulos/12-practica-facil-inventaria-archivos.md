@@ -94,7 +94,7 @@ Crea el informe y comprueba el número de filas de datos.
 
 [Referencia técnica](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem) · [Export-Csv](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/export-csv) · [Group-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/group-object) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/).
 
-[← Anterior](11-comprueba-version-y-comandos-disponibles.md) · [Siguiente →](13-practica-intermedia-identifica-duplicados.md)
+[← Anterior](11-comprueba-version-y-comandos-disponibles.md)
 
 
 ## Cierre y seguimiento
@@ -102,11 +102,16 @@ Crea el informe y comprueba el número de filas de datos.
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Con a.txt=1,b.txt=0,c.txt=2, predice recuento total, no vacíos y tamaño total.
+- **7 días:** resuelve la recuperación de [módulo 3](../evaluaciones/EVALUACIONES.md#recuperacion-3), indicando qué parte aplica a Inventario y CSV reproducible.
+- **30 días:** completa la transferencia de [módulo 3](../evaluaciones/EVALUACIONES.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 Para la evaluación acumulativa, entrega además una tabla de casos nuevos de los capítulos que acabas de combinar, y una explicación de los límites del proyecto. No uses el ejemplo resuelto como prueba de autonomía.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente:** [Siguiente · capítulo 13](13-practica-intermedia-identifica-duplicados.md) cuando hayas terminado las prácticas.

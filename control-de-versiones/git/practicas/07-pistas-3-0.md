@@ -1,83 +1,95 @@
-# Pistas del capítulo 07 · revisión 3.0
+# Pistas · Capítulo 07
 
 [Volver al capítulo](../capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`remote add origin URL` registra dirección, no transfiere; `ls-remote --heads` consulta referencias; `push -u` envía rama y configura seguimiento. URL sin credenciales.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Remoto es un destino configurado, no la carpeta de trabajo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+La dirección corresponde realmente al proyecto autorizado?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Consulta nombre, dirección y visibilidad antes de enviar; registra alias sin credenciales.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git remote -v; git branch --show-current
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`remote add origin URL` registra dirección, no transfiere; `ls-remote --heads` consulta referencias; `push -u` envía rama y configura seguimiento. URL sin credenciales.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+push de rama transmite commits de esa rama.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué identificador tiene la punta local antes de envío?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Consulta log y luego referencia remota; no incluyas edición sin commit.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git push ... rama; compara git rev-parse HEAD con referencia remota.
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`remote add origin URL` registra dirección, no transfiere; `ls-remote --heads` consulta referencias; `push -u` envía rama y configura seguimiento. URL sin credenciales.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+El remoto puede contener historia que no tienes.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Son L y R la misma línea de historia o independientes?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si aparece rama remota inesperada o error de autenticación, detente; no publiques claves ni fuerces.
+Inspecciona referencia sin sobreescribir; compara orígenes y pide aclaración.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git remote -v; consulta estado remoto; no uses --force.
 
 </details>

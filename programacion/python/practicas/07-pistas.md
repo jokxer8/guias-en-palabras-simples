@@ -9,7 +9,7 @@ Abre una pista a la vez y vuelve a intentarlo antes de pasar a la siguiente. Reg
 <details>
 <summary>Pista 1</summary>
 
-Recuerda qué es un índice.
+El primer elemento Ana ocupa el índice 0; len cuenta todas las consultas.
 
 </details>
 
@@ -46,14 +46,14 @@ Una lista admite repetidos.
 <details>
 <summary>Pista 2</summary>
 
-¿Es suficiente encontrar la clave?
+Encontrar viernes no basta: comprueba si el cupo es 0 o positivo, a diferencia de martes ausente.
 
 </details>
 
 <details>
 <summary>Pista 3</summary>
 
-Organiza tres contadores exclusivos.
+Antes del ciclo define atendibles, agotadas y desconocidas con cero; cada lunes incrementa atendibles aunque ya se consultó.
 
 </details>
 
@@ -76,7 +76,7 @@ Recupera `return` del capítulo 06.
 <details>
 <summary>Pista 2</summary>
 
-¿Qué dos resultados agregas durante las vueltas?
+Cada radio suma cuatro unidades; llave aumenta otro contador. Cable existe aunque valga cero: en qué contador debe influir?
 
 </details>
 

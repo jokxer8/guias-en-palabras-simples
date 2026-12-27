@@ -1,21 +1,35 @@
 # 07 · Rectifica tu solución
 
-[Volver al capítulo](../capitulos/07-cita-y-comprueba-referencias.md) · [Pistas](./07-pistas.md)
+[Capítulo](../capitulos/07-cita-y-comprueba-referencias.md) · [Pistas](07-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Una cita</summary>
+
+Aparece número de referencia y entrada ficticia identificada como tal. Si sale ?? revisa clave y pasadas, no presentes fuente inventada como real.
+
+</details>
+
+<details>
+<summary>Intermedia · Dos manuales</summary>
+
+Dos referencias distintas; el nuevo título de medición aparece en entrada correspondiente. Si ambas citas remiten a la misma, verifica claves.
+
+</details>
+
+<details>
+<summary>Difícil · Diagnóstico</summary>
+
+Primera causa: discrepancia de clave; segunda: referencias no estabilizadas. Si tras pasadas continúa ?? revisa registro y ruta.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
 
 Agrega `Una segunda ficha aparece en \cite{guia}.` en el texto y `\bibitem{guia} Equipo de practica. \emph{Guia de la libreta}. Material ficticio, 2026.` en la bibliografía. Recompila dos veces y comprueba [1] y [2].
 
-## Rectificación de los tres retos
+</details>
 
-### Fácil · Cita de ensayo
-
-cite{taller} y bibitem{taller}. No presentar la fuente ficticia como real.
-
-### Intermedia · Dos referencias
-
-Dos etiquetas únicas; cambio de título no invalida enlace. Comprueba las dos.
-
-### Difícil · Referencia sin resolver
-
-Primera: iguala clave. Segunda: nueva pasada. No agregar entradas duplicadas para ocultar [ ? ].
-
-Contrasta el criterio, no una coincidencia literal de código. Comprueba otra variante antes de marcar resuelta la práctica; registro y compilación reales siguen pendientes.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

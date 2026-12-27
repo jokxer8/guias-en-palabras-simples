@@ -1,83 +1,95 @@
-# Pistas del capítulo 13 · revisión 3.0
+# Pistas · Capítulo 13
 
 [Volver al capítulo](../capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Identificar entrega antigua no equivale a volverla actual; reversión nueva conserva historial; marcador no es solución.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Etiqueta selecciona versión exacta, no necesariamente la última.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuál de los commits identifica el comienzo?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Dibuja A→B con inicio apuntando a A.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+para texto inicial: consultar inicio:archivo...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Identificar entrega antigua no equivale a volverla actual; reversión nueva conserva historial; marcador no es solución.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+El contenido pactado define si conflicto quedó bien resuelto.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué valor concreto acordaron antes de editar?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Anota ambas alternativas, acuerdo y archivo final sin marcas.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+final = valor del acuerdo; comprobar texto y status...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Identificar entrega antigua no equivale a volverla actual; reversión nueva conserva historial; marcador no es solución.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Etiqueta fija la corrección que se entrega; revert posterior añade otro registro.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué commit contiene la versión corregida y cuál fue fallo posterior?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si la etiqueta cambia de contenido, revisa punto elegido, no recrees etiqueta a ciegas.
+Marca historial inicial→corregido (etiqueta)→error→revert; compara referencias por ID.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git show etiqueta:archivo; consultar HEAD y referencias remotas...
 
 </details>

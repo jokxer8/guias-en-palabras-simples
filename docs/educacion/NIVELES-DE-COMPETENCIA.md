@@ -2,7 +2,7 @@
 
 [Metodología](METODOLOGIA-EDUCATIVA.md) · [Rúbricas](RUBRICAS-DE-EVALUACION.md)
 
-El nivel es lo que una persona **demuestra**, no un premio por terminar de leer o una calificación del repositorio. Los objetivos de salida son planeados, no logros certificados.
+El nivel es lo que una persona **demuestra**, no un premio por terminar de leer o una calificación del repositorio. No confundas esta escala de competencia 0–4 con la escala formativa 0–4 de autonomía de una práctica: obtener autonomía 4 en un ejercicio básico no demuestra nivel 4 profesional aplicado. Los objetivos de salida son planeados, no logros certificados.
 
 | Nivel | Entrada | Capacidad observable | Evidencia y criterio de salida |
 |---|---|---|---|

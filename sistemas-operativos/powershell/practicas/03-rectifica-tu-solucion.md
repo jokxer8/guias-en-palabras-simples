@@ -2,6 +2,34 @@
 
 [Capítulo](../capitulos/03-compara-colecciones-y-toma-decisiones.md) · [Pistas](03-pistas.md)
 
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Estrictamente mayor</summary>
+
+Solo 6; recuento 1. Si sale 4 y 6 usaste -ge, contrasta la igualdad.
+
+</details>
+
+<details>
+<summary>Intermedia · Intervalo</summary>
+
+5,7,8; recuento 3. Si hay cinco, quizá usaste -or; 2 y 10 detectan ese error.
+
+</details>
+
+<details>
+<summary>Difícil · Partición</summary>
+
+0,1,4: 3; 5,9: 2. Lista vacía: 0/0; si contadores arrastran 3 y 2 reinícialos por ensayo. Total 5 antes,0 después.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
+
+[Capítulo](../capitulos/03-compara-colecciones-y-toma-decisiones.md) · [Pistas](03-pistas.md)
+
 ```powershell
 [int[]]$tamanosMiB = @(0, 5, 8, 9)
 $coincidencias = 0
@@ -19,13 +47,6 @@ Deben aparecer las líneas `Coincide: 5 MiB`, `Coincide: 8 MiB` y `Total: 2`. Co
 
 **Validación:** revisión documental. Ejecución en PowerShell pendiente: no se encontró `pwsh` en el entorno de revisión.
 
+</details>
 
-## Rectificación de los tres retos 3.0
-
-Mayor que 4 solo 6. Intervalo 5,7,8. Último caso 3 inferiores, 2 desde 5, ambos 0 para lista vacía. El borde se incluye con -ge/-le.
-
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
-
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
-
-[Regresa al enunciado](../capitulos/03-compara-colecciones-y-toma-decisiones.md)
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

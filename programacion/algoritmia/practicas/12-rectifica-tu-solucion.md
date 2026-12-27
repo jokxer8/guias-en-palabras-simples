@@ -4,7 +4,9 @@
 
 ## A4 · Inventario con IDs repetidos
 
-Copia [2,4,7,7,9]. Con `bisect_right` menos `bisect_left`, para 7 sale 4−2=2, para 5 sale 2−2=0, para 2 sale 1−0=1 y en vacío sale 0. La lista original sigue [7,2,7,9,4].
+Copia [2,4,7,7,9]. Recorre esa copia contando coincidencias (no detengas la búsqueda en la primera). Para 7: acumulados 0,0,1,2,2; para 5: 0 en las cinco visitas; para 2: 1,1,1,1,1. En vacío, cero vueltas y cero coincidencias. La lista original sigue [7,2,7,9,4]. Si devuelves solo 1 para 7, confundiste contar con encontrar.
+
+Profundización opcional: la posición de inserción izquierda (capítulo 10) señala el primer lugar donde cabría el valor; un límite derecho, inmediatamente después de sus iguales, permite restar ambos índices. En Python estos límites se obtienen con bisect_left y bisect_right respectivamente, pero no son necesarios en papel.
 
 ## A5 · ¿Preparar o recorrer?
 

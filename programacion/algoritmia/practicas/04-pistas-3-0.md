@@ -1,83 +1,95 @@
-# Pistas del capítulo 04 · revisión 3.0
+# Pistas · Capítulo 04
 
 [Volver al capítulo](../capitulos/04-encuentra-el-mayor-valor-de-una-lista.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`[]` agrupa elementos; coma separa valores; `>` compara; `PARA` recorre cada dato; las comillas delimitan un texto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+El máximo representa un valor leído, no un número elegido.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Después de leer -9, qué se compara con -2?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Registra máximo después de cada lectura -9,-2,-7.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+máximo ← primer valor; si actual > máximo: máximo ← ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`[]` agrupa elementos; coma separa valores; `>` compara; `PARA` recorre cada dato; las comillas delimitan un texto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+No puedes acceder al primer elemento si no existe.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuál es el máximo si los dos primeros valores son 5?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Separa primero lista vacía, luego lista de uno y lista con empate.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+si lista vacía: informar ausencia; si no: máximo ← ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`[]` agrupa elementos; coma separa valores; `>` compara; `PARA` recorre cada dato; las comillas delimitan un texto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Si todos son negativos, cero es mayor, pero no pertenece a la lista.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué significa que el resultado no aparezca en la entrada?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si aparece un máximo ausente, comprueba inicialización y lista vacía.
+Compara comenzar con 0 frente a comenzar con el primer elemento en [-4,-6].
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+si hay elementos: máximo ← lista[primera posición]; recorrer restantes...
 
 </details>

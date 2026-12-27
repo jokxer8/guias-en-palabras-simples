@@ -4,7 +4,7 @@
 
 ## A4 · Inventario con IDs repetidos
 
-Localiza primero dónde empieza el ID y luego dónde termina. El segundo límite va después del último igual.
+Cuenta todas las apariciones del ID recorriendo la copia sin detenerte al hallar la primera. Para 7, identifica las dos posiciones cuyo valor coincide. Si ya conoces posiciones de inserción, comparar el primer lugar y el inmediatamente posterior al último igual es una variante opcional.
 
 ## A5 · ¿Preparar o recorrer?
 

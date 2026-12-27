@@ -1,38 +1,86 @@
-# Pistas · 08
+# Pistas por reto · C# 08
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/08-filtra-y-ordena-datos-con-linq.md) · [Rectificación](./08-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Cómo representa una clase una tarea? Cómo distingues dato pendiente?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+Where forma una vista sin borrar la colección fuente.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. record define aquí un tipo compacto con las propiedades de sus parámetros; => es una expresión lambda, ! niega. Cada llamada encadenada trabaja sobre el resultado de la anterior. StringComparer.Ordinal da desempate por orden ordinal.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué registro tiene Completada=false?
 
 </details>
 
-No consultes la [rectificación](./08-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Separa contador original y vista filtrada.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+var pendientes = lista.Where(t => !t.Completada).ToList(); recorre y consulta ambos tamaños.
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+OrderBy aplica la prioridad; ThenBy desempata.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Con Z y A de prioridad 1, qué criterio decide entre ambos?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Filtra primero X; después compara prioridad y el título ordinal.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Where(…).OrderBy(t => …).ThenBy(t => …, StringComparer.Ordinal).ToList().
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+Recalcula la vista cuando cambian los datos; no reutilices una instantánea antigua.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué ficha debe subir al cambiar P3 a 0?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Conserva cuatro registros; modifica solo la prioridad de P3 y al final los estados.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Vuelve a consultar la lista tras cada modificación; cuando todos estén completos, compara pendientes.Count con lista.Count.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

@@ -1,6 +1,6 @@
 # 02 · Variables y tipos básicos
 
-[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 03 · Arrays, tuplas y literales](03-arrays-tuplas-y-literales.md)
+[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · Arrays, tuplas y literales](03-arrays-tuplas-y-literales.md)
 
 **Meta:** Detectar asignaciones incompatibles y calcular un total.
 
@@ -99,10 +99,10 @@ Un puesto registra 3 vasos a 6 y 2 platos a 5; calcula total y cambia solo los v
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba recalcula y rechaza asignación incompatible. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Declara nombre «pluma», precio 3 y cantidad 6, disponibilidad falsa; calcula total.
+- En 7 días: Prueba 4 carpetas de 6 y 0 carpetas; intenta precio "6" como number y registra diagnóstico.
+- En 30 días: Con 2 mesas de 9 y 3 sillas de 4, cambia sillas a 0, verifica separado cada subtotal.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
@@ -113,4 +113,10 @@ Un puesto registra 3 vasos a 6 y 2 platos a 5; calcula total y cambia solo los v
 
 Fuentes: [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) · [Conceptos básicos](https://www.typescriptlang.org/docs/handbook/2/basic-types.html) · [noEmitOnError](https://www.typescriptlang.org/tsconfig/noEmitOnError.html).
 
-[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 03 · Arrays, tuplas y literales](03-arrays-tuplas-y-literales.md)
+[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · Arrays, tuplas y literales](03-arrays-tuplas-y-literales.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 03](03-arrays-tuplas-y-literales.md) después de intentar las prácticas.
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.

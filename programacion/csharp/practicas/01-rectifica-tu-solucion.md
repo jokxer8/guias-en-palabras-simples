@@ -3,12 +3,20 @@
 [Volver al capítulo](../capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md)
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-Usa Console.WriteLine una vez para el saludo, dos para señales y tres para la ficha. Cada paréntesis recibe una cadena entre comillas y termina en ;. Cambiar el aula solo altera la segunda línea. Si no aparece, verifica el proyecto con su .csproj y que guardaste Program.cs.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+`Console.WriteLine("Biblioteca abierta");` muestra una frase una vez. Si no aparece, verifica que guardaste Program.cs donde se encuentra el proyecto, no en una terminal o archivo distinto. Repite con «Biblioteca cerrada».
 
-[Regresa al enunciado](../capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md)
+### Intermedio
+
+Escribe `Console.WriteLine("Inicio");` y después `Console.WriteLine("Fin");`. En la segunda ejecución cambia Fin por Listo; deben verse Inicio y Listo, cada mensaje en una línea. Si salen unidos, revisa que ambas instrucciones sean WriteLine. Repite con «Abrir» y «Cerrar».
+
+### Difícil
+
+En Taller escribe tres llamadas: `Console.WriteLine("Taller");`, `Console.WriteLine("Aula 3");`, `Console.WriteLine("Fin");`. Guarda, ejecuta y cambia solo Aula 3 por Aula 4. La salida conserva la primera y la tercera línea. Si no ocurre, ubica Taller.csproj y el Program.cs de esa carpeta. Variante: Aula 7.
+
+[Regresa al enunciado](../capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md).

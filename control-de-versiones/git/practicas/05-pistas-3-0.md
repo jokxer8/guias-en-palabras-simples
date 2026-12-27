@@ -1,83 +1,95 @@
-# Pistas del capítulo 05 · revisión 3.0
+# Pistas · Capítulo 05
 
 [Volver al capítulo](../capitulos/05-integra-una-rama-y-comprueba-que-llego.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`merge --ff-only` solo avanza el puntero sin registro de fusión si destino es antecesor; `cat` lee texto en shell compatible.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Antes de fusionar debes situarte en la rama que recibirá el cambio.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuál rama necesita Hora 9?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Consulta nombre de rama y verifica origen antes de integrar.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git switch base; git merge --ff-only ensayo; comprobar archivo...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`merge --ff-only` solo avanza el puntero sin registro de fusión si destino es antecesor; `cat` lee texto en shell compatible.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Un avance directo desplaza base a la punta de ensayo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Los dos commits de ensayo son descendientes de la base intacta?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Compara log antes y después y busca ambos mensajes.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git switch base; git merge --ff-only ensayo; git log --oneline
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`merge --ff-only` solo avanza el puntero sin registro de fusión si destino es antecesor; `cat` lee texto en shell compatible.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+ff-only exige que base sea ancestro de la otra rama.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Base y ensayo avanzaron por separado?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si ff-only rechaza, no fuerces; comprueba rama/historia y cambios propios.
+Dibuja un ancestro con dos hijos; consulta cada identificador sin modificarlo.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git merge --ff-only ensayo; si falla: observar estado e historial...
 
 </details>

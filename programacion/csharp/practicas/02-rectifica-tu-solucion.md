@@ -3,12 +3,20 @@
 [Volver al capítulo](../capitulos/02-guarda-datos-y-calcula-un-resultado.md)
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-Los saldos son 8, 10 y 0; para las dos tareas, 4 y -1. Usa variables independientes y resta; el negativo revela ausencia de validación, no error de cálculo.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+Declara `int total = 12; int preparados = 4; int faltan = total - preparados;` y muestra faltan con WriteLine. Espera 8; si usas suma obtendrás 16. Cambia preparados a 12: el saldo debe ser 0.
 
-[Regresa al enunciado](../capitulos/02-guarda-datos-y-calcula-un-resultado.md)
+### Intermedio
+
+Declara `string titulo = "Lectura"; int total = 15; int leidas = 5; Console.WriteLine($"{titulo}: faltan {total - leidas}");`. El primer saldo es 10, después cambia leidas a 15 y sale 0 sin cambiar el título. Si aparecen llaves literales, revisa el $ antes de las comillas. Variante total 20, leídas 3.
+
+### Difícil
+
+En dos pruebas usa `int total = 6; int hechos = 2; Console.WriteLine(total - hechos);` y cambia ambos a 4 y 5. Resultados 4 y -1. La aritmética no tiene un error: el dato 5 supera lo permitido. Todavía no introduzcas if. Anota la futura regla 0≤hechos≤total. Repite con 8/9 y explica.
+
+[Regresa al enunciado](../capitulos/02-guarda-datos-y-calcula-un-resultado.md).

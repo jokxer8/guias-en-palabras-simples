@@ -1,38 +1,86 @@
-# 11 · Pistas
+# Pistas por reto · C# 11
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/11-practicas-faciles-calcula-valida-y-muestra-resultados.md) · [Rectificación](./11-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Recuerda TryParse, condición, lista y clave única.
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+Distingue conversión, rango y mínimo.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Organiza los casos en entrada, conversión, decisión y evidencia; antes de serializar verifica que cada ID identifique una tarea. No dependas del título como clave.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Once es entero válido pero alcanza doce?
 
 </details>
 
-No consultes la [rectificación](./11-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Clasifica 11,12,13,abc,-2 en tres salidas antes de programar.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+if (!TryParse(…)) …; después n <0, n<12 y el resto.
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+El título repetido no identifica un objeto.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué ID Leer está hecho?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Construye tres registros con IDs distintos y filtra por estado antes de guardar.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Usa record Tarea con ID, título y estado; serializa lista, reabre y compara ID, no solo texto.
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+Cada pedido mantiene su ID incluso si la cantidad no se admite.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Cuál diferencia P1 de P2? Qué caso no se convierte?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Separa admitidos, espera y error en conjuntos; conserva P4 y P5 en el registro de motivos.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Recorre todos los pares ID/texto con TryParse; si cantidad>=12 agrega a admitidos, si no clasifica el motivo.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

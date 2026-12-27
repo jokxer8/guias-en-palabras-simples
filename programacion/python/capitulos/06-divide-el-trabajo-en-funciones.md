@@ -1,6 +1,6 @@
 # 06 · Divide el trabajo en funciones
 
-[← Capítulo 05](05-repite-instrucciones-con-for.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 07 →](07-organiza-datos-con-listas-y-diccionarios.md)
+[← Capítulo 05](05-repite-instrucciones-con-for.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Ya sabes repetir la cuenta para todos los pedidos juntos. Ahora imagina que primero quieres mostrar el precio de tres cuadernos y más tarde usar el precio de cinco para otro informe. Una función te permite guardar la regla del precio, pedirle el resultado cuando lo necesites y decidir después si lo muestras.
 
@@ -56,6 +56,19 @@ Segundo pedido: 20 pesos
 
 Cambia 5 por 0: el segundo precio debe ser 0. Sin `print()` no verás nada, aunque las llamadas calculen. Si aparece `None` (la forma en que Python representa la ausencia de un resultado útil aquí), revisa que el cálculo esté detrás de `return` y no solo dentro de un `print()` en la función.
 
+### Cuando una función necesita más de un dato
+
+Si en lugar de un precio fijo quieres recibir cantidad y precio, separa los parámetros con una coma. Al llamar, los argumentos llegan **por posición**: el primero al primer parámetro, el segundo al siguiente. Los nombres son etiquetas dentro de la función; no se comparten automáticamente con quien llama.
+
+~~~python
+def costo(cantidad, precio):
+    return cantidad * precio
+
+print(costo(3, 7))
+~~~
+
+Predice antes de ejecutar qué aparece al pedir tres productos de siete pesos. Luego llama con 0 y 7. Si mañana cambias a una resta, invertir el orden de los argumentos cambiaría el significado; explica qué representa cada posición. No confundas la coma que separa parámetros con el asterisco que realiza la operación.
+
 ### ¿Cuándo usarlo?
 
 Cuando la misma regla se necesita en distintos lugares o cuando quieres usar el valor que calcula sin mezclarlo con el mensaje en pantalla. Aquí usamos cantidades ya válidas; no añadimos validación nueva.
@@ -104,9 +117,9 @@ Comprueba con cuatro y cero unidades.
 
 - Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
 - Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
-- Al día siguiente: Escribe una función que reciba cajas y devuelva unidades.
-- En siete días: Usa una función de conversión de paquetes dentro de un ciclo sin reescribir su fórmula.
-- En treinta días: Recibe una función existente que solo muestra resultados; modifica su contrato para que pueda utilizarse en otro cálculo.
+- **24 h:** Recibe cajas y precio en una función que multiplique; llama con (2,5) y (0,5).
+- **7 días:** Calcula 4 pesos por entrada para pedidos [3,0,5] en una función; muestra los valores fuera de ella.
+- **30 días:** El método `def costo(n): print(n * 8)` imprime un valor pero el cliente quiere sumar 2 de transporte. Cambia el contrato para devolverlo, prueba 3 y 0.
 
 Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
 
@@ -116,4 +129,10 @@ Los plazos son orientativos; cambia de contexto y revisa la solución solo despu
 
 Fuente: [tutorial oficial de Python](https://docs.python.org/3/tutorial/controlflow.html#defining-functions).
 
-[← Capítulo 05](05-repite-instrucciones-con-for.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 07 →](07-organiza-datos-con-listas-y-diccionarios.md)
+[← Capítulo 05](05-repite-instrucciones-con-for.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-b).
+
+**Comprobación del puente 3.1:** se ejecutó el nuevo ejemplo Python incluido en esta lección en Python 3.12.16/Linux, mediante [verificador de evaluaciones y puentes](../practicas/verificar_evaluaciones_3_1.py); las otras variantes nuevas de repaso no se certifican por este resultado.

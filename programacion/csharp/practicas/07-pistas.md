@@ -1,38 +1,86 @@
-# Pistas · 07
+# Pistas por reto · C# 07
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/07-representa-tareas-con-clases.md) · [Rectificación](./07-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué diferencia hay entre una lista y un objeto con varias propiedades?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+new crea una instancia independiente.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. public permite acceso, get permite lectura, private set restringe asignación a la clase. El constructor lleva el nombre de clase y no declara tipo de retorno. void indica que Completar no devuelve valor.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué tarea recibe Completar?
 
 </details>
 
-No consultes la [rectificación](./07-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Crea dos variables; no asignes una a la otra.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+var abrir = new Tarea(…); var cerrar = new Tarea(…); llama al método sobre una.
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+Dos objetos pueden compartir título sin compartir estado.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Cómo identificas la primera A y la tercera A?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Crea tres instancias con sus posiciones y llama a Completar en la primera y tercera.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Imprime cada propiedad Completada de las tres variables en el orden inicial.
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+Una variable asignada a otra referencia el mismo objeto.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué debería permanecer pendiente al enviar solo la segunda Caja?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Crea las tres instancias por separado y llama al método únicamente en la segunda.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Crea dos new Tarea con título Caja y una Sobre; no hagas segunda = primera.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

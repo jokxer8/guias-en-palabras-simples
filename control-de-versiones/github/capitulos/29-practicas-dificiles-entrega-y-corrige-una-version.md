@@ -48,6 +48,8 @@ En ejecuciones repetidas de una propuesta, compara el identificador de la revisi
 
 ## Tres retos independientes
 
+Maqueta A contiene notas.md 0 bytes, checkout Success, test -s Failure código 1. B recupera «Hora 9»; etiqueta v1 todavía apunta A. No simules ninguna publicación.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -68,9 +70,12 @@ Redacta informe de entrega con fallo, arreglo, prueba y etiqueta sin simular pub
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con mantenimiento, Actions y borrador.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Registro checkout correcto, test -s notas.md falla por archivo 0 bytes; identifica paso y causa.
+- 7 días: Restituye contenido ficticio «Horario: 9» y propone nueva prueba con revisión distinta identificada.
+- 30 días: Informe: fallo revisión A, corrección B, prueba B verde, etiqueta todavía A. Redacta estado sin afirmar publicación.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluaciones por tramos](../EVALUACION-ACUMULATIVA.md). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Volver a la guía](../README.md).

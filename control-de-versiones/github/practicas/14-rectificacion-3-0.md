@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 14
+# Rectifica tu solución · Capítulo 14
 
 [Volver al capítulo](../capitulos/14-revertir-un-cambio.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** desaparece texto, historial conserva ambos..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Revertir crea cambio inverso; revert PR suele abrir nueva propuesta; no equivale a eliminar commit. Si tu resultado difiere, localiza la primera decisión distinta. Si cambio afecta líneas modificadas después, puede haber conflicto; detente.
+C elimina «Fecha errónea», A,B,C permanecen. Borrarla de historial no es reversión. Repite «Hora equivocada».
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** no revertir todo si afecta otro cambio; prueba específica..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Revertir crea cambio inverso; revert PR suele abrir nueva propuesta; no equivale a eliminar commit. Si tu resultado difiere, localiza la primera decisión distinta. Si cambio afecta líneas modificadas después, puede haber conflicto; detente.
+Modifica Hora 99 según requisito aprobado (p. ej., 13) y mantiene Sala D. Verifica ambas, no reviertas todo automáticamente. Repite título correcto y ruta incorrecta.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** revisar diferencias y aprobar resultado; no reescribir historial..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Revertir crea cambio inverso; revert PR suele abrir nueva propuesta; no equivale a eliminar commit. Si tu resultado difiere, localiza la primera decisión distinta. Si cambio afecta líneas modificadas después, puede haber conflicto; detente.
+No reviertas automáticamente a 8 si 10 ya es válida. Consulta cambio de la revisión posterior y el acuerdo; propondrías no cambiar si requisito ya se cumple. Repite sala A→B→C.
+
+</details>

@@ -1,39 +1,95 @@
 # 02 · Pistas graduales
 
-[← Capítulo](../capitulos/02-guarda-datos-y-protege-sus-tipos.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/02-guarda-datos-y-protege-sus-tipos.md) · [Rectifica tu solución](02-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-`Dim` declara, `As` fija tipo y `=` asigna un valor.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Integer almacena enteros
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-Intenta resolverlo antes de mirar la solución.
-
-Distingue datos de entrada y resultado. Usa Dim, As Integer y asignación; deja el resultado sin As para probar Option Infer On. Usa dos WriteLine como en el ejemplo.
-
-
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Qué dos cantidades multiplicamos?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: El código acepta demasiadas conversiones: verifica `Option Strict On` y mensaje de compilador. No copies la solución; prueba una hipótesis cada vez.
+Declara ambas con As Integer
 
 </details>
 
-[Rectifica tu solución](02-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Dim total = cajas * ...
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+El tipo inferido deriva de la expresión
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué resultado da 0 hojas?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Mantén fórmula y cambia solo hojas
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Dim total = hojas * etiquetas
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+Strict On evita conversiones implícitas peligrosas
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué diferencia hay entre cuatro como texto y 4?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Calcula ambos subtotales y prueba una asignación incompatible aparte
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Option Strict On y Dim paquetes As Integer = ...
+
+</details>

@@ -1,38 +1,95 @@
-# 03 · Pistas graduales
+# 03 · Pistas progresivas
 
-[← Capítulo](../capitulos/03-comprende-convenciones-y-anotaciones.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/03-comprende-convenciones-y-anotaciones.md) · [Rectificación](03-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil · Clave
 
-Data annotations expresan mapeo/validación sobre clase; esquema efectivo requiere comprobar motor.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+EF6 puede inferir Id, pero Codigo requiere regla explícita.
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-- Numero no sigue la convención de Id; debe tener Key.
-- Usa Table para fijar la tabla y Column para el nombre de columna.
-- MaxLength indica el límite.
-- Trabaja en otro proyecto y otra base, no en la del ejemplo.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Cómo indicas que Codigo es clave?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: El modelo no detecta la clave personalizada: verifica atributo Key, no inventes una Id duplicada. No copies la solución; prueba una hipótesis cada vez.
+Dibuja entidad y tabla EquipoLab, identifica campo clave.
 
 </details>
 
-[Rectifica tu solución](03-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+[Table("EquipoLab")] sobre clase y [Key] sobre Codigo.
+
+</details>
+
+## Intermedia · Etiqueta
+
+<details>
+<summary>Pista 1</summary>
+
+Table nombra tabla y Column nombra columna.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+La propiedad Etiqueta se guardará bajo qué nombre?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza Numero→clave, Etiqueta→Rotulo, límite 15.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+[Key] Numero, [Column("Rotulo"),MaxLength(15)] Etiqueta, [Table("Materiales")].
+
+</details>
+
+## Difícil · Modelo
+
+<details>
+<summary>Pista 1</summary>
+
+Numero no debe convertirse arbitrariamente en Id si el requisito fija nombre.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cómo demuestras límite 10 y columna Rotulo?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra modelo anotado, dato Aula, inspección del esquema.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+[Key] Numero y [Column("Rotulo"),MaxLength(10)] Texto; nueva base y consulta.
+
+</details>

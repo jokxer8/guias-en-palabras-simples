@@ -1,84 +1,96 @@
 # 07 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/07-cita-y-comprueba-referencias.md) · [Rectifica tu solución](07-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/07-cita-y-comprueba-referencias.md) · [Rectificación](07-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Cita de ensayo
+## Fácil · Una cita
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Clave interna.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Dónde está la entrada?.
+La clave es un identificador interno.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Cita en cuerpo, bibitem al final.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Repite taller y compila dos pasadas.
+Qué texto debe coincidir entre cite y bibitem?
 
 </details>
 
-## Intermedia · Dos referencias
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-Claves únicas.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué cambia si título cambia?.
+Elige clave taller para ambas piezas.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Relaciona cada oración con entrada.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Prepara dos bibitem y citas.
+Usa \cite{taller} y \bibitem{taller} dentro del entorno bibliografía del ejemplo.
 
 </details>
 
-## Difícil · Referencia sin resolver
+## Intermedia · Dos manuales
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Compara cadenas.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué registra la primera pasada?.
+Cambiar título no obliga a cambiar clave.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Examina log y claves antes de cambiar.
+Preparación y medición deben tener identificadores distintos.
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Corrige la discordancia, después recompila.
+Tabla manual→clave, dos citas en frases distintas.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Usa claves prep y med, edita texto de bibitem med sin tocar clave.
+
+</details>
+
+## Difícil · Diagnóstico
+
+<details>
+<summary>Pista 1</summary>
+
+Compilar no corrige una clave que nunca existe.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+registro frente a registros, cuál sobra?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Compara coincidencia literal primero, cantidad de pasadas después.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Unifica a registro o registros en ambas ubicaciones; recompila caso de clave ya correcta.
 
 </details>
 

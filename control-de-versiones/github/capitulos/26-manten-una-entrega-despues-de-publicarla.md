@@ -51,6 +51,8 @@ En un repositorio real, distingue «fusionado» de «entregado». Si las notas e
 
 ## Tres retos independientes
 
+Errata «gúia», esperado «guía». Maqueta issue1, PR2, revisión B, borrador v0.2. Para el difícil v1 apunta A y prueba verde corresponde a B.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -71,9 +73,12 @@ Revisión verde pero etiqueta antigua; decide si publicas. **Aceptación:** Cont
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con reporte, propuesta y mantenimiento.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Corrige maqueta «calendrio» a «calendario»; prueba texto exacto.
+- 7 días: Reporte 1, cambio PR 3, prueba revisión X y borrador v1; ordena evidencias.
+- 30 días: Etiqueta v1 apunta A; revisión B verde contiene arreglo. Decide si el arreglo está entregado.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 21–26](../EVALUACION-ACUMULATIVA.md#tramo-21-26). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar mantenimiento, regresión, revisión nueva y etiqueta y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](21-agrupa-trabajo-para-una-entrega-con-hitos.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 27](27-practicas-faciles-sigue-el-rastro-de-un-cambio.md).

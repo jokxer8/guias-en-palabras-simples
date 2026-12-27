@@ -53,6 +53,8 @@ El nombre `main` señala lo que haya ahora en una rama; un identificador de comm
 
 ## Tres retos independientes
 
+Direcciones ficticias: /blob/main/README.md y /blob/abc123/README.md; revisión A contiene «Sala 1», B contiene «Sala 2». Los rótulos breves A y B solo representan identificadores en papel. Para el informe antiguo main cambió a B y el problema pertenecía a A.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -73,9 +75,12 @@ Informe de error referencia main que ya cambió; reconstruye evidencia sin expon
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con commit y referencia.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Compara /blob/main/README.md y /blob/abc123/README.md en URLs ficticias.
+- 7 días: Revisión A lee «Sala 1», B «Sala 2»; selecciona enlaces fijos para demostrar antes/después.
+- 30 días: Informe antiguo enlaza main y ya muestra arreglo. Explica cómo reconstruir versión defectuosa con autorización.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 11–16](../EVALUACION-ACUMULATIVA.md#tramo-11-16). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 14](14-revertir-un-cambio.md).

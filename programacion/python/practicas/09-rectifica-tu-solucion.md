@@ -59,3 +59,6 @@ print(acepta(input('Solicitudes: ')))
 Si el resultado difiere, revisa qué paso no satisface el criterio y prueba nuevamente con los mismos datos. Una alternativa es válida si respeta los mismos casos, límites y restricciones.
 
 **Verificación (27/12/2026):** 13 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.
+
+
+**Comprobación para repetir sin ayuda:** El caso de pedido.txt inexistente nunca llama int, mientras que tres sí llega a conversión y la excepción es ValueError. Repite con archivo de contenido 0, permitido por la regla intermedia, y compara con -1, rechazado.

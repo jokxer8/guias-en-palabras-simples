@@ -1,6 +1,6 @@
 # 05 · Crea condicionalmente con upsert y elimina datos desechables
 
-[← Capítulo 04](04-actualiza-documentos-con-operadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-modela-colecciones-e-inspecciona-metadatos.md)
+[← Capítulo 04](04-actualiza-documentos-con-operadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -117,9 +117,9 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
-| Fácil | Crea ficha 51 con upsert, consulta sala. | El upsert crea la ficha identificada y permite consultar sala y estado. |
-| Intermedio | Repite para 51 con otra sala en setOnInsert y un nuevo estado; compara. | Al repetir, verifica que el dato de inserción queda intacto y cambia solo el estado. |
-| Difícil | Crea fichas 52 y 53, confirma IDs, elimina solo 52 y comprueba 53; intenta 99 sin coincidencia. | Confirma los dos IDs antes de eliminar, verifica que el otro permanece y que 99 no se borra ni borra otros. |
+| Fácil | Crea ficha 51 inexistente con upsert, sala Norte mediante $setOnInsert, estado pendiente mediante $set; consulta sala. | El upsert crea la ficha identificada y permite consultar sala y estado. |
+| Intermedio | Repite para 51 con sala Sur en $setOnInsert y estado confirmado en $set; compara. | Al repetir, verifica que el dato de inserción queda intacto y cambia solo el estado. |
+| Difícil | Crea fichas 52/Norte/pendiente y 53/Sur/confirmado (_id/sala/estado), confirma IDs, elimina solo 52 y comprueba 53; intenta 99 sin coincidencia. | Confirma los dos IDs antes de eliminar, verifica que el otro permanece y que 99 no se borra ni borra otros. |
 
 [Pistas progresivas](../practicas/05-pistas.md) · [Rectifica tus resultados](../practicas/05-rectifica-tu-solucion.md)
 
@@ -137,7 +137,7 @@ Crea una ficha 502 que represente un puesto de la sala Este reservado inicialmen
 
 [updateOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateOne/) · [deleteOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.deleteOne/)
 
-[← Capítulo 04](04-actualiza-documentos-con-operadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-modela-colecciones-e-inspecciona-metadatos.md)
+[← Capítulo 04](04-actualiza-documentos-con-operadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -145,9 +145,15 @@ Crea una ficha 502 que represente un puesto de la sala Este reservado inicialmen
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Colección nueva, ID51 inexistente: upsert con sala Norte y estado pendiente.
+- **7 días:** Repite con sala Sur en $setOnInsert y estado confirmado.
+- **30 días:** Inserta 52 y 53, elimina solo 52 y consulta 53, intenta borrar 99 sin coincidencias.
+
+Cuando completes los capítulos 05–08, usa también la [evaluación acumulativa del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 06](06-modela-colecciones-e-inspecciona-metadatos.md).

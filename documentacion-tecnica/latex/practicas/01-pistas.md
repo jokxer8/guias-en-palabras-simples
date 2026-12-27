@@ -1,84 +1,96 @@
 # 01 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/01-compila-tu-primer-pdf.md) · [Rectifica tu solución](01-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/01-compila-tu-primer-pdf.md) · [Rectificación](01-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Aviso de biblioteca
+## Fácil · Aviso
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Identifica texto literal.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué instrucción abre el contenido?.
+La sección usa un argumento entre llaves.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Separa clase, contenido y cierre.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Usa section con Horario dentro de document.
+Qué texto debe ser título y cuál párrafo?
 
 </details>
 
-## Intermedia · Ficha de aula
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-Qué línea define la sección?.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-La frase depende del título?.
+Escribe clase, apertura del entorno, contenido y cierre.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Anota versión A y B en tabla.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Edita solo el argumento de section.
+Usa \documentclass{article}, \begin{document}, \section{...}, frase y \end{document}.
 
 </details>
 
-## Difícil · Documento que no se puede abrir
+## Intermedia · Ficha
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Una fuente necesita cierre.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué indica primer error?.
+Modificar el argumento de section no altera la frase.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Distingue fallo del motor de visor desactualizado.
+Cuál línea cambia cuando pasas Materiales a Recursos?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Busca end del ambiente document y ruta de salida.
+Dos bocetos: título distinto, frase «Lápices útiles» igual.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Mantén clase y bloque document; guarda copia y edita solo \section{...}.
+
+</details>
+
+## Difícil · Diagnóstico
+
+<details>
+<summary>Pista 1</summary>
+
+El cierre document es obligatorio; una fuente correcta no prueba qué PDF abriste.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué falta en copia que termina en la frase?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Separa primer caso error de compilación y segundo ruta/fecha.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Agrega \end{document} solo a copia incompleta; recompila en carpeta de prueba y abre salida nueva.
 
 </details>
 

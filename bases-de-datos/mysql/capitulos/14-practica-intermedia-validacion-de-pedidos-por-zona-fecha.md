@@ -68,11 +68,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Pedidos 1/2027-01-04 03:59/5,2/04:00/7,3/18:00/8 UTC: muestra hora local -04.
+- **7 días:** Resume monto por día local y compara total original.
+- **30 días:** Repite +02 y explica cambio de grupos, conservando suma de 20, sin cambiar fuente.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
@@ -82,4 +86,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Documentación oficial](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html) · [Referencia complementaria](https://dev.mysql.com/doc/refman/8.4/en/datetime.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/).
 
-[← Anterior](13-practica-facil-organiza-el-catalogo.md) · [Siguiente →](15-practica-avanzada-restauracion-verificada-con-innodb.md)
+[← Anterior](13-practica-facil-organiza-el-catalogo.md)
+
+**Siguiente, después de practicar:** [Capítulo 15](15-practica-avanzada-restauracion-verificada-con-innodb.md).

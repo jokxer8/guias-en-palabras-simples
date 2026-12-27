@@ -1,84 +1,96 @@
 # 06 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/06-escribe-formulas-que-se-puedan-leer.md) · [Rectifica tu solución](06-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/06-escribe-formulas-que-se-puedan-leer.md) · [Rectificación](06-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Fracción del taller
+## Fácil · Fracción
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Numerador y denominador.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué agrupan las llaves?.
+Frac recibe numerador y denominador.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Escribe fracción como dos argumentos.
+3+9 sobre 2 resulta cuánto?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-frac con suma completa arriba.
+Anota numerador 12, denominador 2 y subíndice elegido.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+En modo de bloque usa \frac{3+9}{2}; en texto matemático x_{1}.
 
 </details>
 
 ## Intermedia · Tres observaciones
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-LaTeX no calcula.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Cuántos datos?.
+Promedio divide suma entre cantidad de observaciones.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Suma y divide manualmente.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Agrupa tres sumandos, denominador 3.
+2+7+9=18: divide por 3.
 
 </details>
 
-## Difícil · Fórmula desactualizada
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-El denominador cuenta casos.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué cambia si solo sustituyes dato?.
+Separa tabla de datos y fórmula; área a² va en modo matemático inline.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Separa sustitución y añadir dato.
+Escribe \frac{2+7+9}{3}=6 y $a^2$ dentro de frase.
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+## Difícil · Dato nuevo
 
-Recalcula numerador, denominador y texto interpretativo.
+<details>
+<summary>Pista 1</summary>
+
+Cambiar dato puede alterar numerador, denominador o ambos.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+4,6 → 4,10 conserva dos observaciones; con 7 son tres.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza suma 10→14→21 y cantidad 2→2→3.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Actualiza \frac{4+10}{2} y después \frac{4+10+7}{3}.
 
 </details>
 

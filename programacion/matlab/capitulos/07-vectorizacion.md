@@ -1,6 +1,6 @@
 # 07 · Vectorización
 
-[← Capítulo 06](06-conjuntos-y-logica.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-graficas-2d-y-subgraficas.md)
+[← Capítulo 06](06-conjuntos-y-logica.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Comparar un ciclo con una operación vectorizada que produce los mismos datos.
 
@@ -91,7 +91,7 @@ Un taller mide tres piezas en centímetros: [12 9 15]. Convierte cada medida a m
 
 #### 3 · Difícil — creación y diagnóstico
 
-Dos vectores [2 4 0] y [5 3 8] producen ingresos por posición; resta 1 a cada resultado vectorizado, comprueba con bucle y cambia último precio.
+Dos vectores [2 4 0] y [5 3 8] producen ingresos por posición; resta 1 a cada resultado vectorizado, comprueba con bucle y cambia último precio de 8 a 12.
 
 **Incidencia sin causa revelada:** Un vector columna contra fila crea tabla cuadrada. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
 
@@ -99,10 +99,10 @@ Dos vectores [2 4 0] y [5 3 8] producen ingresos por posición; resta 1 a cada r
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba igualdad entre cálculo por ciclo y vector, incluido cero. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Convierte [3 0 7] cm a mm con ciclo y vector.
+- En 7 días: Convierte [2 5 0] y [1 3 4] a mm y añade 3 mm; comprueba equivalencia de ambas estrategias.
+- En 30 días: Con cantidades [4 0 3] y precios [2 8 5], resta 2 a ingresos por posición; cambia solo precio de cantidad cero y registra invariancia.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
@@ -113,4 +113,8 @@ Dos vectores [2 4 0] y [5 3 8] producen ingresos por posición; resta 1 a cada r
 
 Fuentes: [Vectorización](https://www.mathworks.com/help/matlab/matlab_prog/vectorization.html).
 
-[← Capítulo 06](06-conjuntos-y-logica.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-graficas-2d-y-subgraficas.md)
+[← Capítulo 06](06-conjuntos-y-logica.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 08](08-graficas-2d-y-subgraficas.md) después de intentar las prácticas.

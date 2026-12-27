@@ -2,9 +2,9 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## Recupera y prepara
+## Antes de comenzar
 
-Recuerda que el cliente y el servidor son distintos. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. El comando de cliente conninfo empieza con barra invertida; current_database() y current_user preguntan al servidor.
+Ficha ficticia LAB: base aula_lab, rol lector_lab; segunda ficha biblioteca_lab, rol alumno_lab. En papel distingue qué dato pedirías a psql y al servidor. Puedes responder en papel, sin saber comandos. Si dispones de laboratorio, sigue la [preparación desde cero](../PREPARA-TU-ENTORNO.md). El comando de cliente conninfo empieza con barra invertida; current_database() y current_user preguntan al servidor.
 
 **Predice antes de ejecutar:** Qué diferencias esperas entre conexión y rol efectivo? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
 
@@ -56,7 +56,7 @@ Abre otra sesión de laboratorio solo si está autorizada y compara el contexto.
 
 Contexto y datos ficticios: Dos fichas ficticias: laboratorio bicicletas_lab de rol lector_lab y taller_lab de rol mantenedor_lab.
 
-**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+**Preparación de la práctica:** usa las fichas ficticias del contexto. Si cuentas con laboratorio autorizado, consulta únicamente la identidad y base actual con el comando que acabas de estudiar. No necesitas crear tablas ni escribir datos en este capítulo.
 
 Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
 
@@ -68,11 +68,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Ficha 1 biblioteca_lab/lector_lab, ficha 2 aula_lab/alumno_lab: escribe consulta de contexto.
+- **7 días:** Compara qué devuelve conninfo y qué current_database/current_user en cada ficha.
+- **30 días:** Ficha 3 apuntando a nomina_real: escribe paso de verificación de lectura y decisión sin cambiar permisos.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 
@@ -82,4 +86,4 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia oficial](https://www.postgresql.org/docs/18/app-psql.html) · [Ver qué sigue](../PLAN-MAESTRO.md)
 
-**Siguiente:** [02 · Elige tipos exactos y booleanos](02-elige-tipos-exactos-y-booleanos.md).
+**Siguiente, después de practicar:** [Capítulo 02](02-elige-tipos-exactos-y-booleanos.md).

@@ -8,9 +8,17 @@
 2. [Inserta y consulta documentos](./02-inserta-y-consulta-documentos.md)
 3. [Filtra documentos y proyecta campos](./03-filtra-documentos-y-proyecta-campos.md)
 4. [Actualiza documentos con operadores](./04-actualiza-documentos-con-operadores.md)
+   - [Pausa de evaluación del módulo 1](../evaluaciones/EVALUACIONES.md#módulo-1)
 5. [Crea condicionalmente con upsert y elimina datos desechables](./05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md)
 6. [Modela colecciones e inspecciona metadatos](./06-modela-colecciones-e-inspecciona-metadatos.md)
 7. [Agrupa mediante etapas](./07-agrupa-mediante-etapas.md)
 8. [Índices y planes de consulta](./08-indices-y-planes-de-consulta.md)
+   - [Pausa de evaluación del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2)
 
 Consulta la [ruta completa pendiente](../PLAN-MAESTRO.md).
+
+## Recorrido recomendado de aprendizaje 3.1
+
+[Preparación desde cero](../PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](../DEPENDENCIAS-APRENDIZAJE.md)
+
+Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](../evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](../evaluaciones/EVALUACIONES.md#módulo-2). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.

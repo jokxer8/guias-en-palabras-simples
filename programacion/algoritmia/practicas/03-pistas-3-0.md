@@ -1,83 +1,95 @@
-# Pistas del capítulo 03 · revisión 3.0
+# Pistas · Capítulo 03
 
 [Volver al capítulo](../capitulos/03-repite-pasos-con-un-contador.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`MIENTRAS` pregunta antes de cada vuelta; `<` excluye igualdad; `+ 1` incrementa el contador. Sangría delimita el cuerpo.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+El contador mide entregas ya realizadas.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué valor debe tener antes de la primera entrega?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Tabla: vueltas 1–5, columnas antes, después; diferencia de una unidad.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+contador ← 0; repetir mientras contador < 5: entregar; contador ← contador + ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`MIENTRAS` pregunta antes de cada vuelta; `<` excluye igualdad; `+ 1` incrementa el contador. Sangría delimita el cuerpo.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Comprueba la condición antes de ejecutar el cuerpo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Para 0 bolsas debe entrar alguna vez?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Traza cantidad 0 y 2 con contador inicial 0 y un incremento por bolsa.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+mientras contador < cantidad: envasar; contador ← ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`MIENTRAS` pregunta antes de cada vuelta; `<` excluye igualdad; `+ 1` incrementa el contador. Sangría delimita el cuerpo.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Un contador de entregas terminadas empieza en cero.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Con cantidad 1, se cumple 1 < 1?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si hay una vuelta de más o no termina, verifica límite e incremento juntos.
+Traza el contador inicial 1 hasta 3 y anota entregas reales separadamente.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+contador ← 0; mientras contador < cantidad: entregar; ...
 
 </details>

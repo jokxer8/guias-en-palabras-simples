@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 04
+# Rectifica tu solución · Capítulo 04
 
 [Volver al capítulo](../capitulos/04-ramas-y-pull-requests.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** base predeterminada, origen rama nueva, título concreto..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Rama separa cambios; pull request propone integrar origen en destino; base es destino; compare origen; fusión incorpora cambios. Si tu resultado difiere, localiza la primera decisión distinta. Si destino no es el previsto, no fusiones: revisa base/compare.
+PR ficticio: horario→main agrega «Lunes 9:00». Todavía no está en main; criterio: ver la línea tras revisión/entrega. Repite propuesta Sala C.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** diff incluye solo cambio previsto, criterio reproducible..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Rama separa cambios; pull request propone integrar origen en destino; base es destino; compare origen; fusión incorpora cambios. Si tu resultado difiere, localiza la primera decisión distinta. Si destino no es el previsto, no fusiones: revisa base/compare.
+Relaciona issue 2 con PR4 que cambia agenda.md→docs/agenda.md; verifica destino en revisión propuesta. Cerrarlo sin comprobar el enlace no demuestra corrección. Repite docs/horario.md.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** ajustar base/origen antes de fusionar; comprobar diff y permisos..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Rama separa cambios; pull request propone integrar origen en destino; base es destino; compare origen; fusión incorpora cambios. Si tu resultado difiere, localiza la primera decisión distinta. Si destino no es el previsto, no fusiones: revisa base/compare.
+Base main, compare ensayo si quieres traer cambio ensayo. Revisa diff antes de abrir y no publiques. Repite rama docs→main.
+
+</details>

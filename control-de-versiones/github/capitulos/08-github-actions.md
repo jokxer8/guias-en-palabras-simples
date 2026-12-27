@@ -74,21 +74,32 @@ Identifica evento, job y paso en maqueta. **Aceptación:** Identifica en el fluj
 
 ### Intermedia · transfiere
 
-Interpreta flujo ficticio con dos pasos correctos y uno omitido. **Aceptación:** Clasifica por separado los tres pasos y distingue qué evidencia respalda los que se ejecutaron frente al omitido.
+Interpreta esta maqueta ficticia, sin ejecutar nada:
+
+| Paso | Estado observado | Registro ficticio |
+|---|---|---|
+| Preparar entorno | Success | Exit 0, carpeta de práctica disponible |
+| Ejecutar comprobación | Success | Exit 0, nota presente |
+| Publicar informe | Skipped | Condición de publicación falsa; no hay salida del paso |
+
+**Aceptación:** Clasifica los tres pasos, explica qué salida respalda los que se ejecutaron y qué no puedes afirmar sobre el informe.
 
 ### Difícil · decide
 
-Una ejecución no inicia por cuota; registra qué puede afirmarse y cómo comprobar localmente. **Aceptación:** Describe la evidencia del impedimento, el estado real de la ejecución y una alternativa local sin cargo; no la equipares a Actions.
+Aviso ficticio de cuota agotada antes del arranque: no se genera identificador de ejecución, ni aparecen logs de trabajos o pasos. Registra qué puede afirmarse y cómo comprobar localmente. **Aceptación:** Describe la evidencia del impedimento, el estado real de la ejecución y una alternativa local sin cargo; no la equipares a Actions.
 
-**Diagnóstico:** Si no aparece ejecución, revisa evento, cuota y permisos, no afirmes prueba.
+**Diagnóstico:** Una receta guardada sin ejecución no ofrece resultado; un aviso de cuota previo al arranque es un impedimento, no una comprobación fallida. Un paso Skipped no intentó ejecutarse; Failure sí se ejecutó y produjo una salida de error (por ejemplo código distinto de cero). Success confirma únicamente el criterio de ese paso. No atribuyas a un paso omitido la evidencia de otro.
 
 [Pistas graduales](../practicas/08-pistas-3-0.md) · [Rectifica tu solución](../practicas/08-rectificacion-3-0.md)
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con propuesta y comprobación.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Maqueta flujo manual con job revisar y paso contar: identifica relaciones.
+- 7 días: Registro: preparar Success, comprobar Failure código 1, informe Skipped; explica alcance de cada estado.
+- 30 días: Aviso cuota agotada antes de iniciar y ningún run observado; diferencia impedimento de resultado de comprobación y propone registro local.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 07–10](../EVALUACION-ACUMULATIVA.md#tramo-07-10). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 09](09-leer-un-error-en-actions.md).

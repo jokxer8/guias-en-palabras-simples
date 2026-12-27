@@ -1,84 +1,96 @@
 # 09 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/09-dibuja-una-grafica-con-tus-datos.md) · [Rectifica tu solución](09-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/09-dibuja-una-grafica-con-tus-datos.md) · [Rectificación](09-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
 ## Fácil · Tres días
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Primera coordenada horizontal.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué valores se repiten?.
+Eje horizontal representa días y vertical visitas.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Dibuja ejes antes de escribir.
+Qué pares corresponden a 1→2,2→4,3→4?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-coordinates con tres pares.
+Lista (día,visitas) sin intercambiar.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Configura etiquetas Día/Visitas y coordenadas (1,2) (2,4) (3,4).
 
 </details>
 
 ## Intermedia · Cuatro jornadas
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-La tabla conserva exactitud.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué par cambia?.
+Tabla y gráfica reciben misma fuente de cifras.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Separa tabla y lista de pares.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Sustituye solo último y compara.
+5,3,3,6: cómo cambia cuarto punto si se reduce a 2?
 
 </details>
 
-## Difícil · Ejes intercambiados
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-x y y son posiciones.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué significa x en el contrato?.
+Escribe tabla y lista original/nueva de pares.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Compara cada par con tabla.
+Actualiza punto (4,6) a (4,2) y valor en tabla.
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+## Difícil · Ejes
 
-Escribe día primero, visitas segundo.
+<details>
+<summary>Pista 1</summary>
+
+Primer componente x representa día, no visitas.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+El par (8,1) significa qué según rótulos?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Construye pares explícitos a partir de columnas originales.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Sustituye (8,1),(4,2),(7,3) por (1,8),(2,4),(3,7).
 
 </details>
 

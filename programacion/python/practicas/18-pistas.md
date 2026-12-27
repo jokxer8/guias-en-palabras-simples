@@ -14,13 +14,13 @@ Recuerda que una fila tiene campos y un encabezado establece sus nombres.
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-¿Qué ocurre si hay menos de dos campos?
+El registro E05 solo tiene un campo; puede consultarse cantidad sin comprobar longitud?
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Haz una columna por condición; aplica el primer motivo que corresponda.
+Para A01 repetido y C03,cero, dibuja columnas forma, código, cantidad y duplicado; no marques dos motivos de la misma fila.
 
 </details>
 
@@ -35,13 +35,13 @@ Recorre los registros sin sumar los rechazados; anota posición y motivo.
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Recupera funciones, listas y excepciones.
+revisar recibe archivo, valida encabezado y retorna el informe, mientras principal distingue lectura fallida.
 
 </details>
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-¿En qué momento debe considerarse aceptado un código?
+Si A01 aparece primero con cantidad inválida y luego con número positivo, cuándo se agrega a los códigos aceptados?
 
 </details>
 

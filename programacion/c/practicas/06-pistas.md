@@ -30,21 +30,7 @@ acumula cada elemento
 <details>
 <summary>Pista 4</summary>
 
-for (size_t i=0
-
-</details>
-
-<details>
-<summary>Pista 5</summary>
-
-i<n
-
-</details>
-
-<details>
-<summary>Pista 6</summary>
-
-++i).
+for (size_t i=0; i<n; ++i).
 
 </details>
 

@@ -1,37 +1,95 @@
-# 07 · Pistas graduales
+# 07 · Pistas progresivas
 
-[← Capítulo](../capitulos/07-aplica-migraciones-con-respaldo.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/07-aplica-migraciones-con-respaldo.md) · [Rectificación](07-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil · Opcional
 
-Una migración es cambio de esquema; leer Up/Down y recuperar copia precede a aplicar.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Up agrega columna; Down revierte forma, no garantiza recuperar datos.
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Usa un catálogo y archivo .bak exclusivos de la práctica.
-2. Crea la primera versión y guarda Mapa antes de cambiar el modelo.
-3. Revisa el segundo script y diferencia esquema de datos.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Qué pasa al eliminar Ubicacion con valor Aula?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: La migración genera una eliminación inesperada: detente, inspecciona diferencias y verifica respaldo; no apliques por cuota. No copies la solución; prueba una hipótesis cada vez.
+Dibuja tabla antes/después y retorno.
 
 </details>
 
-[Rectifica tu solución](07-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Up AddColumn opcional; Down DropColumn, sin ejecutar.
+
+</details>
+
+## Intermedia · Respaldo
+
+<details>
+<summary>Pista 1</summary>
+
+Debe restaurarse copia, no solo existir ZIP.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué conservar del catálogo con Descripcion="Mapa"?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Primera migración y respaldo restaurado antes de inspeccionar segunda.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Genera segunda tras agregar Ubicacion opcional; revisa Up/Down; si hay borrado inesperado detente.
+
+</details>
+
+## Difícil · Eliminación
+
+<details>
+<summary>Pista 1</summary>
+
+Una migración que elimina columnas no cumple encargo de adición.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Registra dos filas y esquema original; qué debería cambiar?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Inspecciona Up en copia, compara con requisito y copia restaurable.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Si DropColumn inesperado, detén; revisa modelo y migración antes de probar localmente.
+
+</details>

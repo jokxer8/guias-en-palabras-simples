@@ -6,8 +6,19 @@ Consulta estas alternativas cuando tengas una predicción y un intento. No const
 
 <details><summary>Reto fácil · Respuesta y razonamiento</summary>
 
-2; empieza contador 0, recorre y aumenta solo si cumple.
+~~~matlab
+datos = [2 4 6];
+contador = 0;
+for i = 1:3
+    if datos(i) >= 4
+        contador = contador + 1;
+    end
+end
+disp(contador)
+~~~
+El 2 no cumple, 4 y 6 sí; contador esperado 2. Si usas >, obtienes 1 y pierdes la frontera.
 
+**Si tu intento falla:** Si usas > en lugar de >= faltará el valor 4.
 </details>
 
 <details><summary>Reto intermedio · Solución orientativa</summary>
@@ -27,16 +38,33 @@ Esperas 2. Al cambiar la cuarta temperatura a 22, esperas 3.
 
 Compara con tu predicción y corrige solo lo necesario.
 
+**Si tu intento falla:** Al cambiar el 20 por 22, debe aumentar una unidad, no 22.
 </details>
 
 <details><summary>Reto difícil · Contraste, corrección y límites</summary>
 
-1 y 2; ambos 0 en el segundo caso. `if` anidado o dos condiciones independientes exclusivas.
+~~~matlab
+datos = [0 3 5 3];
+mayores = 0;
+iguales = 0;
+for i = 1:4
+    if datos(i) > 3
+        mayores = mayores + 1;
+    end
+    if datos(i) == 3
+        iguales = iguales + 1;
+    end
+end
+disp(mayores)
+disp(iguales)
+~~~
+El 5 incrementa mayores una vez; aparecen dos 3, por eso iguales=2. Sustituye datos por [0 0 0 0] y ejecuta de nuevo incluyendo inicializaciones: ambos contadores quedan 0. Si no los reinicias conservas una cuenta del caso anterior.
 
 **Diagnóstico orientativo:** Se cuenta también el 3 cuando el umbral es exclusivo: compara `>` frente a `>=`.
 
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
+**Si tu intento falla:** No cuentes los 3 entre los estrictamente mayores; un solo contador impediría distinguir ambos.
 </details>
 
 Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+
+**Un intento nuevo sin consultar:** Cuenta los valores >=5 en [4 5 7] con contador. Conserva tu predicción y registra qué ocurrió.

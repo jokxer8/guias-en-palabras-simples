@@ -1,6 +1,6 @@
 # 10 · Agrupa cambios con una transacción
 
-[Inicio](../README.md) · [← Anterior](09-compara-lecturas-y-planes-con-un-indice.md) · [Índice](README.md) · [Siguiente →](11-comprueba-una-copia-antes-de-restaurar.md)
+[Inicio](../README.md) · [← Anterior](09-compara-lecturas-y-planes-con-un-indice.md) · [Índice](README.md)
 
 Un taller registra el traslado de una caja entre dos estantes. Si falta registrar el destino, no debe quedar descontada del origen. Una transacción permite decidir si se conservan todos los cambios o ninguno.
 
@@ -75,11 +75,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Estantes A 8,B 2: mueve tres dentro de transacción.
+- **7 días:** ROLLBACK devuelve inicial; compara cada fila y total diez.
+- **30 días:** Una versión defectuosa resta de A y suma a A: total no varía, distribución sí debe cambiar. Diagnostica y revierte.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/10-pistas.md) · [Rectifica tu solución](../practicas/10-rectifica-tu-solucion.md)
 
@@ -89,4 +93,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia oficial](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/begin-transaction-transact-sql) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/): 63,72,90,105.
 
-[← Anterior](09-compara-lecturas-y-planes-con-un-indice.md) · [Índice](README.md) · [Siguiente →](11-comprueba-una-copia-antes-de-restaurar.md)
+[← Anterior](09-compara-lecturas-y-planes-con-un-indice.md) · [Índice](README.md)
+
+**Siguiente, después de practicar:** [Capítulo 11](11-comprueba-una-copia-antes-de-restaurar.md).

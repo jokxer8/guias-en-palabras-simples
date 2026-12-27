@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 04
+# Rectifica tu solución · Capítulo 04
 
 [Volver al capítulo](../capitulos/04-crea-una-rama-local.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** cada nombre concuerda; historial igual..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Rama = referencia a un registro; `git branch --show-current` muestra nombre; `switch -c` crea y abre; `switch nombre` cambia a una existente. Si tu resultado difiere, localiza la primera decisión distinta. Si al volver a base aparece una advertencia, mira cambios pendientes y detente.
+Ensayo y base apuntan inicialmente al mismo historial; dirección vuelve a base sin tocar archivo. Si hay edición pendiente, no uses forzado. Repite rama borrador.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** Agenda aparece solo en ensayo..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Rama = referencia a un registro; `git branch --show-current` muestra nombre; `switch -c` crea y abre; `switch nombre` cambia a una existente. Si tu resultado difiere, localiza la primera decisión distinta. Si al volver a base aparece una advertencia, mira cambios pendientes y detente.
+Ensayo tiene Agenda y nuevo registro; base no incluye esa línea. Si aparece en ambas sin integrar, verifica si registraste en base o solo editaste. Repite «Horario».
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** estado puede llevar cambios pendientes; detente y registra o decide en carpeta de práctica antes de cambiar..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Rama = referencia a un registro; `git branch --show-current` muestra nombre; `switch -c` crea y abre; `switch nombre` cambia a una existente. Si tu resultado difiere, localiza la primera decisión distinta. Si al volver a base aparece una advertencia, mira cambios pendientes y detente.
+Edición sin commit puede viajar si no hay conflicto o impedir cambio; no demuestra que la rama base tenga commit. Guarda evidencia y no fuerces. Repite con edición «Prueba».
+
+</details>

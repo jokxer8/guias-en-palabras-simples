@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 06
+# Rectifica tu solución · Capítulo 06
 
 [Volver al capítulo](../capitulos/06-tu-primera-release.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** describe cambio y prueba..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Tag o etiqueta señala commit; Release presenta esa versión y notas; borrador no publicado; adjuntos no prueban validez. Si tu resultado difiere, localiza la primera decisión distinta. Si etiqueta apunta a revisión previa, detén publicación.
+«Corrige ruta de agenda; se comprobó abrirla en maqueta A». No digas publicación real si es papel. Repite corrección de mapa.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** la etiqueta/destino coincide con revisión comprobada..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Tag o etiqueta señala commit; Release presenta esa versión y notas; borrador no publicado; adjuntos no prueban validez. Si tu resultado difiere, localiza la primera decisión distinta. Si etiqueta apunta a revisión previa, detén publicación.
+Etiqueta de borrador debe apuntar a B si promete manual; A lo omite. Repite archivos guía y apéndice.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** solo reportar escritorio comprobado, móvil pendiente; no publicar afirmación..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Tag o etiqueta señala commit; Release presenta esa versión y notas; borrador no publicado; adjuntos no prueban validez. Si tu resultado difiere, localiza la primera decisión distinta. Si etiqueta apunta a revisión previa, detén publicación.
+Quita «soporte móvil comprobado»; documenta prueba escritorio y pendiente móvil. Repite caso navegador no probado.
+
+</details>

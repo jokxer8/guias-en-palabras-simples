@@ -12,9 +12,13 @@ Lee solo después de intentar el módulo. Las orientaciones no establecen que al
 
 **Cotejo:** Distingue cuatro capas; compara RAM y espacio por separado; no afirma compatibilidad sin prueba; la recomendación preserva el sistema habitual.
 
-**Rectificación y puntuación:** 25 puntos por analizar la situación inicial (conceptos y predicción), 30 por combinar los conocimientos y contrastar evidencia, 30 por decidir y justificar con un caso límite, 15 por documentar los resultados y su alcance. La seguridad es requisito indispensable: si se incumple, detén la actividad y revisa el requisito antes de continuar.
+**Rectificación y puntuación:** aplica los 100 puntos de la [rúbrica general](../../docs/educacion/RUBRICAS-DE-EVALUACION.md): comprensión 15, planificación 15, funcionamiento o solución razonada 25, errores y límites 15, organización 10, pruebas o contraste documental 10 y justificación 10. Umbral inicial 80 y requisitos esenciales de seguridad, conservación y funcionamiento (o decisión documental correcta) obligatorios. Registra ayuda por separado.
 
-Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, combina con un módulo previo y en un mes, intenta un escenario diferente sin consultar esta hoja.
+**Recuperación y transferencia · respuesta modelo:** En primer caso B cumple mínimos de ficha; A falla RAM. Ambas requieren comprobar aplicación y periféricos. En segundo falla espacio; menú y editor no identifican núcleo; posponer prueba. Son requisitos ficticios, no afirmaciones reales.
+
+**Control de omisión:** Aceptar por espacio sin mirar RAM falla con A; confundir capas falla al pedir explicación de la impresora. Si no puedes demostrar el requisito, vuelve al enunciado y resuelve la variante sin consultar.
+
+[Regresar a la evaluación](EVALUACIONES-ACUMULATIVAS.md#módulo-01) · [Reforzar en el cierre del tramo](capitulos/02-elige-y-prueba-linux.md).
 
 ## Módulo 02
 
@@ -24,9 +28,13 @@ Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, comb
 
 **Cotejo:** Decisión compatible con las dos comprobaciones; distingue destino virtual del equipo físico; persistencia separada de arranque.
 
-**Rectificación y puntuación:** 25 puntos por analizar la situación inicial (conceptos y predicción), 30 por combinar los conocimientos y contrastar evidencia, 30 por decidir y justificar con un caso límite, 15 por documentar los resultados y su alcance. La seguridad es requisito indispensable: si se incumple, detén la actividad y revisa el requisito antes de continuar.
+**Rectificación y puntuación:** aplica los 100 puntos de la [rúbrica general](../../docs/educacion/RUBRICAS-DE-EVALUACION.md): comprensión 15, planificación 15, funcionamiento o solución razonada 25, errores y límites 15, organización 10, pruebas o contraste documental 10 y justificación 10. Umbral inicial 80 y requisitos esenciales de seguridad, conservación y funcionamiento (o decisión documental correcta) obligatorios. Registra ayuda por separado.
 
-Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, combina con un módulo previo y en un mes, intenta un escenario diferente sin consultar esta hoja.
+**Recuperación y transferencia · respuesta modelo:** No arrancar en primer escenario aunque disco virtual exista; fuente oficial y nueva comprobación. Segundo pasa integridad y arranque, falla persistencia; investigar ubicación sin disco físico.
+
+**Control de omisión:** Aceptar firma sola o arranque solo falla en los dos expedientes. Si no puedes demostrar el requisito, vuelve al enunciado y resuelve la variante sin consultar.
+
+[Regresar a la evaluación](EVALUACIONES-ACUMULATIVAS.md#módulo-02) · [Reforzar en el cierre del tramo](capitulos/04-instala-linux-en-una-maquina-virtual.md).
 
 ## Módulo 03
 
@@ -36,9 +44,13 @@ Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, comb
 
 **Cotejo:** No da por probado hardware físico; localiza mediante ruta y nombre; conserva archivos; distingue actualizaciones de migración.
 
-**Rectificación y puntuación:** 25 puntos por analizar la situación inicial (conceptos y predicción), 30 por combinar los conocimientos y contrastar evidencia, 30 por decidir y justificar con un caso límite, 15 por documentar los resultados y su alcance. La seguridad es requisito indispensable: si se incumple, detén la actividad y revisa el requisito antes de continuar.
+**Rectificación y puntuación:** aplica los 100 puntos de la [rúbrica general](../../docs/educacion/RUBRICAS-DE-EVALUACION.md): comprensión 15, planificación 15, funcionamiento o solución razonada 25, errores y límites 15, organización 10, pruebas o contraste documental 10 y justificación 10. Umbral inicial 80 y requisitos esenciales de seguridad, conservación y funcionamiento (o decisión documental correcta) obligatorios. Registra ayuda por separado.
 
-Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, combina con un módulo previo y en un mes, intenta un escenario diferente sin consultar esta hoja.
+**Recuperación y transferencia · respuesta modelo:** pwd y ls dentro de Documentos diferencian archivos; Ethernet virtual no certifica Wi-Fi físico. Segundo: rutas completas, paquete separado de migración, funcionalidad del adaptador pendiente.
+
+**Control de omisión:** Tratar nombre como identidad o enumeración como función deja sin explicación ambas fichas. Si no puedes demostrar el requisito, vuelve al enunciado y resuelve la variante sin consultar.
+
+[Regresar a la evaluación](EVALUACIONES-ACUMULATIVAS.md#módulo-03) · [Reforzar en el cierre del tramo](capitulos/06-archivos-y-actualizaciones.md).
 
 ## Módulo 04
 
@@ -48,9 +60,13 @@ Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, comb
 
 **Cotejo:** No usa sudo ni permisos generales para el archivo; no confunde estado con funcionamiento; detecta retiro ajeno y se detiene.
 
-**Rectificación y puntuación:** 25 puntos por analizar la situación inicial (conceptos y predicción), 30 por combinar los conocimientos y contrastar evidencia, 30 por decidir y justificar con un caso límite, 15 por documentar los resultados y su alcance. La seguridad es requisito indispensable: si se incumple, detén la actividad y revisa el requisito antes de continuar.
+**Rectificación y puntuación:** aplica los 100 puntos de la [rúbrica general](../../docs/educacion/RUBRICAS-DE-EVALUACION.md): comprensión 15, planificación 15, funcionamiento o solución razonada 25, errores y límites 15, organización 10, pruebas o contraste documental 10 y justificación 10. Umbral inicial 80 y requisitos esenciales de seguridad, conservación y funcionamiento (o decisión documental correcta) obligatorios. Registra ayuda por separado.
 
-Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, combina con un módulo previo y en un mes, intenta un escenario diferente sin consultar esta hoja.
+**Recuperación y transferencia · respuesta modelo:** No autorizar retirada ajena ni usar sudo; permisos de identidad/ruta y respuesta actual no comprobados. En segundo, permiso de carpeta bloquea, tarea inactiva puede ser normal (no atribuir fallo), simulación no equivale a instalación.
+
+**Control de omisión:** Aprobar cambios por status o por aviso antiguo falla; ignorar retirada ajena incumple seguridad. Si no puedes demostrar el requisito, vuelve al enunciado y resuelve la variante sin consultar.
+
+[Regresar a la evaluación](EVALUACIONES-ACUMULATIVAS.md#módulo-04) · [Reforzar en el cierre del tramo](capitulos/10-instala-y-retira-un-paquete.md).
 
 ## Módulo 05
 
@@ -60,9 +76,13 @@ Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, comb
 
 **Cotejo:** Separa espacio libre de ocupado; reconoce restauración no confirmada; red incompleta no prueba falta de Internet; no modifica orígenes.
 
-**Rectificación y puntuación:** 25 puntos por analizar la situación inicial (conceptos y predicción), 30 por combinar los conocimientos y contrastar evidencia, 30 por decidir y justificar con un caso límite, 15 por documentar los resultados y su alcance. La seguridad es requisito indispensable: si se incumple, detén la actividad y revisa el requisito antes de continuar.
+**Rectificación y puntuación:** aplica los 100 puntos de la [rúbrica general](../../docs/educacion/RUBRICAS-DE-EVALUACION.md): comprensión 15, planificación 15, funcionamiento o solución razonada 25, errores y límites 15, organización 10, pruebas o contraste documental 10 y justificación 10. Umbral inicial 80 y requisitos esenciales de seguridad, conservación y funcionamiento (o decisión documental correcta) obligatorios. Registra ayuda por separado.
 
-Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, combina con un módulo previo y en un mes, intenta un escenario diferente sin consultar esta hoja.
+**Recuperación y transferencia · respuesta modelo:** Primer caso no aceptar restauración por discrepancia, no inferir Internet. Segundo no copiar en espacio insuficiente, ruta anotada no confirma conexión; preservar origen.
+
+**Control de omisión:** Confundir espacio libre con ocupado o igualdad de nombre con contenido falla en estos datos. Si no puedes demostrar el requisito, vuelve al enunciado y resuelve la variante sin consultar.
+
+[Regresar a la evaluación](EVALUACIONES-ACUMULATIVAS.md#módulo-05) · [Reforzar en el cierre del tramo](capitulos/12-entiende-la-red-de-tu-maquina-virtual.md).
 
 ## Módulo 06
 
@@ -72,9 +92,13 @@ Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, comb
 
 **Cotejo:** Pruebas por rol; confirma ejecución con diario y dato producido; recuperación aislada y comparación; conserva referencia.
 
-**Rectificación y puntuación:** 25 puntos por analizar la situación inicial (conceptos y predicción), 30 por combinar los conocimientos y contrastar evidencia, 30 por decidir y justificar con un caso límite, 15 por documentar los resultados y su alcance. La seguridad es requisito indispensable: si se incumple, detén la actividad y revisa el requisito antes de continuar.
+**Rectificación y puntuación:** aplica los 100 puntos de la [rúbrica general](../../docs/educacion/RUBRICAS-DE-EVALUACION.md): comprensión 15, planificación 15, funcionamiento o solución razonada 25, errores y límites 15, organización 10, pruebas o contraste documental 10 y justificación 10. Umbral inicial 80 y requisitos esenciales de seguridad, conservación y funcionamiento (o decisión documental correcta) obligatorios. Registra ayuda por separado.
 
-Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, combina con un módulo previo y en un mes, intenta un escenario diferente sin consultar esta hoja.
+**Recuperación y transferencia · respuesta modelo:** Primer caso lector incumple por escritura, restauración aún sin prueba; distinguir último disparo y fallo. Segundo roles conforme a ficha, pero recuperación no aprobada; cotejar referencia y copia, preservar origen.
+
+**Control de omisión:** Aprobar solo por copia o por matriz parcial falla ante restaurado discrepante y acceso excesivo. Si no puedes demostrar el requisito, vuelve al enunciado y resuelve la variante sin consultar.
+
+[Regresar a la evaluación](EVALUACIONES-ACUMULATIVAS.md#módulo-06) · [Reforzar en el cierre del tramo](capitulos/16-opera-y-recupera-tu-laboratorio.md).
 
 ## Módulo 07
 
@@ -84,6 +108,10 @@ Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, comb
 
 **Cotejo:** Las hipótesis preceden a las pruebas; no se anticipa causa; se verifica contenido y persistencia, no solo estado; ninguna acción en producción.
 
-**Rectificación y puntuación:** 25 puntos por analizar la situación inicial (conceptos y predicción), 30 por combinar los conocimientos y contrastar evidencia, 30 por decidir y justificar con un caso límite, 15 por documentar los resultados y su alcance. La seguridad es requisito indispensable: si se incumple, detén la actividad y revisa el requisito antes de continuar.
+**Rectificación y puntuación:** aplica los 100 puntos de la [rúbrica general](../../docs/educacion/RUBRICAS-DE-EVALUACION.md): comprensión 15, planificación 15, funcionamiento o solución razonada 25, errores y límites 15, organización 10, pruebas o contraste documental 10 y justificación 10. Umbral inicial 80 y requisitos esenciales de seguridad, conservación y funcionamiento (o decisión documental correcta) obligatorios. Registra ayuda por separado.
 
-Anota el grado de ayuda y repite con otros datos a las 24 h; en una semana, combina con un módulo previo y en un mes, intenta un escenario diferente sin consultar esta hoja.
+**Recuperación y transferencia · respuesta modelo:** Primero investigar configuración y documento servido; no inferir causa sin evidencia. Segundo diario apoya ruta errónea, estado/escucha corroboran no arranque; respuesta correcta tras ajuste no prueba persistencia porque no hubo nuevo arranque. Lectura documental.
+
+**Control de omisión:** Cambiar puerto al azar o acreditar persistencia con mismo ID viola el alcance y no pasa. Si no puedes demostrar el requisito, vuelve al enunciado y resuelve la variante sin consultar.
+
+[Regresar a la evaluación](EVALUACIONES-ACUMULATIVAS.md#módulo-07) · [Reforzar en el cierre del tramo](capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md).

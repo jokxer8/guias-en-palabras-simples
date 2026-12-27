@@ -16,3 +16,24 @@ Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir
 - **Difícil:** 3 con bicicletas,1 sin, total 4 estaciones; SUM=8 no COUNT=4.
 
 Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.
+
+## Diagnóstico de la regla y repetición breve
+
+WHERE >0 conserva 3 estaciones. SUM cuenta bicicletas, COUNT(*) estaciones; umbral >= incluye igualdad.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
+
+## Modelo desarrollado de la rectificación
+
+Los resultados del apartado anterior son razonados, no una ejecución registrada. Solo usa un entorno desechable autorizado. Las líneas que empiezan con comentarios describen pasos de papel o terminal; las que tienen SQL se escriben en el cliente del motor. Cuando se indique preparar el ejemplo, conserva su estructura, en sesión nueva, y carga únicamente datos de la práctica. No uses nombres existentes en bases compartidas.
+
+~~~sql
+CREATE TEMP TABLE estaciones(nombre text,bicicletas integer);
+INSERT INTO estaciones VALUES('Norte',1),('Plaza',5),('Río',0),('Este',2);
+SELECT nombre,bicicletas FROM estaciones WHERE bicicletas>0 ORDER BY bicicletas,nombre;
+SELECT nombre,bicicletas FROM estaciones WHERE bicicletas>=2 ORDER BY bicicletas,nombre;
+SELECT SUM(bicicletas) FROM estaciones;
+SELECT COUNT(*) FROM estaciones WHERE bicicletas>0;
+SELECT COUNT(*) FROM estaciones WHERE bicicletas=0;
+SELECT COUNT(*) FROM estaciones;
+~~~

@@ -1,6 +1,6 @@
 # 14 · Práctica intermedia: demanda por horario y mantenimiento
 
-[Inicio](../README.md) · [← Anterior](13-practica-facil-consulta-una-estacion.md) · [Índice](README.md) · [Siguiente →](15-practica-avanzada-recupera-el-catalogo-y-verificalo.md)
+[Inicio](../README.md) · [← Anterior](13-practica-facil-consulta-una-estacion.md) · [Índice](README.md)
 
 Una estación de bicicletas recibe solicitudes en distintos horarios. Queremos saber cuándo concentra la demanda y si coincide con una ventana de mantenimiento. Un total diario puede ocultar una hora crítica. Hoy conectaremos fechas, agrupaciones y decisiones de mantenimiento en un informe reproducible.
 
@@ -69,15 +69,19 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 |---|---|
 | Fácil | Agrupa demanda por hora y ordena. |
 | Intermedia | Cuenta demanda afectada de 09:00 a 10:00, sin incluir extremo final. |
-| Difícil | Compara dos ventanas consecutivas con suma global e identifica fila fuera de ambas. |
+| Difícil | Compara la ventana 09:00–10:00 y la 10:00–11:00 (ambos extremos superiores excluidos) con suma global e identifica fila fuera de ambas. |
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Demandas 08:55/2,09:00/4,09:30/5,10:00/1 el 25/12/26: agrupa por hora.
+- **7 días:** Suma tramo desde 09:00 hasta antes de 10:00.
+- **30 días:** Compara tramos 09–10 y 10–11; identifica dato de 08:55 fuera y concilia con suma 12.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
@@ -87,4 +91,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Funciones de fecha y hora de PostgreSQL 18](https://www.postgresql.org/docs/18/functions-datetime.html) · [SELECT](https://www.postgresql.org/docs/18/sql-select.html).
 
-[← Anterior](13-practica-facil-consulta-una-estacion.md) · [Índice](README.md) · [Siguiente →](15-practica-avanzada-recupera-el-catalogo-y-verificalo.md)
+[← Anterior](13-practica-facil-consulta-una-estacion.md) · [Índice](README.md)
+
+**Siguiente, después de practicar:** [Capítulo 15](15-practica-avanzada-recupera-el-catalogo-y-verificalo.md).

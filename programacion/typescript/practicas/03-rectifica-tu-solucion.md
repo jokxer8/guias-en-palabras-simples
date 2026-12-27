@@ -6,8 +6,13 @@ Consulta estas alternativas cuando tengas una predicción y un intento. No const
 
 <details><summary>Reto fácil · Respuesta y razonamiento</summary>
 
-Índices 0 y 2 devuelven 8 y 3.
+~~~typescript
+const datos: number[] = [8,1,3];
+console.log(datos[0], datos[2]);
+~~~
+8 y 3; no uses índice 3, porque las posiciones comienzan en 0.
 
+**Si tu intento falla:** Índice 3 queda fuera de tres posiciones; último es 2.
 </details>
 
 <details><summary>Reto intermedio · Solución orientativa</summary>
@@ -25,16 +30,27 @@ Esperas 2, 12 y `Carpeta 5 nuevo`. Si cambias 7 por 0 el total será 5.
 
 Compara con tu predicción y corrige solo lo necesario.
 
+**Si tu intento falla:** La ficha no es otra cantidad: suman 3,2,7; 7 a cero da 5.
 </details>
 
 <details><summary>Reto difícil · Contraste, corrección y límites</summary>
 
-La suma inicial 10 pasa a 12, `ficha[0]` es Norte; asignar literal distinto debe diagnosticarse por compilador.
+~~~typescript
+const ficha: [string, number] = ["Norte",4];
+const cantidades: number[] = [4,0,6];
+const estado: "nuevo" = "nuevo";
+console.log(ficha[0], ficha[1], estado);
+console.log(cantidades[1], cantidades[0]+cantidades[1]+cantidades[2]);
+cantidades[1] = 2;
+console.log(cantidades[1], cantidades[0]+cantidades[1]+cantidades[2]);
+~~~
+Ficha Norte 4 nuevo; después 0 y suma 10; tras modificar, 2 y suma 12. Prueba por separado `const invalido: "nuevo" = "viejo";` en tsc o Playground: debe diagnosticarse; elimínalo antes de compilar caso válido. No trates un diagnóstico pendiente como prueba ejecutada.
 
 **Diagnóstico orientativo:** Se pide la segunda cantidad y aparece la tercera: revisa índice y longitud, no el tipo a ciegas.
 
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
+**Si tu intento falla:** No fuerces con una conversión de tipo: estado no permitido debe diagnosticarse en compilador.
 </details>
 
 Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+
+**Un intento nuevo sin consultar:** Con [9,4,2], lee primera y tercera posiciones por índice. Conserva tu predicción y registra qué ocurrió.

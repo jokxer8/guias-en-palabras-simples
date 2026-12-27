@@ -1,83 +1,95 @@
-# Pistas del capítulo 27 · revisión 3.0
+# Pistas · Capítulo 27
 
 [Volver al capítulo](../capitulos/27-practicas-faciles-sigue-el-rastro-de-un-cambio.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Ficha abierta y cambio fusionado son estados diferentes; Release señala versión; paquete puede no existir.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+PR fusionado no garantiza que criterio de issue esté satisfecho.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué debe demostrar la corrección antes de cerrar issue2?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Datos issue2 enlace roto; PR7 fusionado; prueba de ruta no registrada.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Issue 2: abierto; PR7: merged; falta ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Ficha abierta y cambio fusionado son estados diferentes; Release señala versión; paquete puede no existir.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Release corresponde a etiqueta y commit concretos.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué archivos tenía revisión A?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos: A solo README; B agrega manual.md con PR8.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+v1→A; PR8→B; contenido visible ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Ficha abierta y cambio fusionado son estados diferentes; Release señala versión; paquete puede no existir.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Tablero, hito y etiqueta tienen evidencias independientes.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Cuál referencia prueba revisión efectivamente entregada?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si estados parecen contradictorios, verifica revisiones en vez de inferir.
+Datos tablero Hecho, hito cerrado, tag v1→A, main→B.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Gestión cerrada; etiqueta ...; arreglo ...
 
 </details>

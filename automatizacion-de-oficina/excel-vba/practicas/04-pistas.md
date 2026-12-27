@@ -1,38 +1,98 @@
-# 04 · Decisiones y arreglos · Pistas
+# 04 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/04-decisiones-y-arreglos.md) · [Rectificación](04-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Segundo valor
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué diferencia hay entre índice y dato? Cómo declaras una variable?
+El segundo valor es 1 en posiciones de usuario 1–3.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Dim con límites declara arreglo, If/ElseIf/Else decide, And une condiciones, < compara; revisa límites antes de acceder, VBA no garantiza cortocircuito con And.
+Cumple 1 el mínimo 3?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+El arreglo declarado Dim cajas(1 To 3) usa posiciones 1 a 3.
 
 </details>
 
-No consultes la [rectificación](./04-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Comprueba la posición y aplica If valor >= minimo Then ... Else ... End If.
+
+</details>
+
+## Intermedia · Límites
+
+<details>
+<summary>Pista 1</summary>
+
+Dim cajas(1 To 3) declara explícitamente límites inferior y superior.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué ocurre con 0 y 4 si solo hay tres posiciones?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Primero descarta posición fuera de LBound y UBound; solo entonces obtén cajas(indice).
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Coloca el acceso únicamente dentro de la rama válida.
+
+</details>
+
+## Difícil · Inclusión
+
+<details>
+<summary>Pista 1</summary>
+
+Desde 2 incluye 2, no solo mayores.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué estado corresponde a los tres valores 0,5,2?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza posición 1→0, 2→5, 3→2; -1 no se lee.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Dentro de rama válida usa >= 2; otra rama avisa inválida.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

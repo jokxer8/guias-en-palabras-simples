@@ -87,12 +87,15 @@ Usa una carpeta ficticia nueva por reto o realiza el ejercicio en papel. Conserv
 ### Autoevaluación y repaso
 
 Anota si comprendiste los tres estados (editado, preparado, registrado); si puedes comprobar cada transición; si resolviste con ninguna pista / una / varias / solución / repetición.
-- 24 h: dibuja los estados y las dos acciones que los conectan.
-- 7 días: inicia otra carpeta de práctica y registra un archivo con mensaje propio.
-- 30 días: antes de registrar un cambio, explica cómo comprobarías si está preparado; integra el conocimiento del siguiente capítulo.
+- 24 horas: En una maqueta de lista de música, anota estado antes/después de preparar canción.txt y después de registrar.
+- 7 días: Registra lista.txt y luego añade una nueva línea sin preparar; indica dónde está la edición y cómo guardarla.
+- 30 días: En una carpeta con agenda.txt y privado.txt ficticios sin seguimiento, registra solo agenda.txt; demuestra qué quedó fuera.
 
 **Validación 3.0:** revisión documental y comprobación técnica descrita al cierre de este capítulo; validación pedagógica pendiente.
 
 **Fuentes:** [Tutorial oficial](https://git-scm.com/docs/gittutorial) · [Estado](https://git-scm.com/docs/git-status) · [Configuración](https://git-scm.com/docs/git-config) · [Historial](https://git-scm.com/docs/git-log).
 
 **Comprobación 3.0 (27/12/2026):** Git 2.56.1 en Linux, tres casos en carpetas temporales independientes: archivo único, selección de agenda sin incluir borrador y dos registros con estado final limpio. Comprobados estados e historial; Windows/macOS y validación pedagógica pendientes.
+
+
+**Recorrido de comprobación:** [Evaluación 01–03](../EVALUACION-ACUMULATIVA.md#tramo-01-03). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 02](02-compara-tus-cambios.md).

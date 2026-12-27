@@ -54,10 +54,13 @@ Resuelve en papel. Para cada reto, anota entrada, pasos, salida esperada y evide
 ### Autoevaluación y repaso
 
 ¿Puedes identificar entrada, pasos y salida, explicar por qué no redondeaste y comprobar la cantidad inicial? Anota autonomía (sin ayuda / una pista / varias / solución / después de repetir).
-- 24 h: plantea un reparto de 9 objetos entre grupos de 4 y comprueba la salida.
-- 7 días: diseña un reparto con dos tamaños diferentes sin consultar este ejemplo.
-- 30 días: retoma ese reparto e inventa una situación donde necesitas decidir qué hacer con los sobrantes; conecta con las condiciones que aprenderás en el capítulo 02.
+- 24 horas: 9 objetos en grupos de 4: anota paquetes y sobrantes y conserva el total.
+- 7 días: Reparte 23 fichas en grupos de 4 y 6, y justifica cuál deja menos fichas.
+- 30 días: Un almacén declara 4 cajas completas de 6 para 23 piezas. Señala la incompatibilidad y calcula las cajas reales.
 
 **Validación:** ejemplos de razonamiento revisados documentalmente; práctica pedagógica con estudiantes pendiente. [Diccionario de algoritmos del NIST](https://xlinux.nist.gov/dads/HTML/algorithm.html).
 
 [Continúa al capítulo 02 →](02-toma-decisiones-y-prueba-los-limites.md)
+
+
+**Recorrido de comprobación:** [Evaluación 01–04](../EVALUACION-ACUMULATIVA.md#tramo-01-04). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 02](02-toma-decisiones-y-prueba-los-limites.md).

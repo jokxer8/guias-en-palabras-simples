@@ -63,7 +63,7 @@ Compara ausencia de una solicitud abierta con ausencia de cualquier solicitud. C
 
 ## Tres prácticas independientes
 
-Contexto y datos ficticios: Usa equipos/solicitudes del capítulo 06 y añade una solicitud cerrada para Lab.
+Contexto y datos ficticios: Usa exclusivamente el bloque guiado inicial de equipos/solicitudes del capítulo 06 (equipos 1 Aula,2 Biblioteca,3 Lab; solicitudes 10/1/abierta,11/1/cerrada,12/2/cerrada) y añade 13/3/cerrada para Lab. No uses la variante independiente que agregó Patio.
 
 **Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
 
@@ -77,11 +77,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Equipos A,B,C; A tiene una abierta y cerrada, B solo cerrada, C nada: lista los de cerrada.
+- **7 días:** Lista equipos sin abierta y después sin ninguna solicitud.
+- **30 días:** La oficina quiere informar cuáles tienen ambas clases. Distingue B (solo cerrada) y C (ninguna), aunque ambos carecen de abierta.
+
+Cuando completes los capítulos 05–09, usa también la [evaluación acumulativa del módulo 2](../EVALUACIONES-POR-MODULOS.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 
@@ -91,4 +95,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia técnica](https://www.sqlite.org/lang_expr.html#the_exists_operator) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 17 y 52.
 
-[← Anterior](06-relaciona-tablas-sin-perder-filas.md) · [Crea y puebla tablas de práctica →](08-crea-y-puebla-tablas-de-practica.md)
+[← Anterior](06-relaciona-tablas-sin-perder-filas.md)
+
+**Siguiente, después de practicar:** [Capítulo 08](08-crea-y-puebla-tablas-de-practica.md).

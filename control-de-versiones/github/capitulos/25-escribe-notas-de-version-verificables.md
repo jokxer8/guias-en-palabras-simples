@@ -56,6 +56,8 @@ Las notas automáticas son un punto de partida, no una comprobación. Ordénalas
 
 ## Tres retos independientes
 
+Maqueta revisión B: enlace docs/agenda.md corregido, apertura mostrada. En intermedia se corrigen enlace y título, móvil no probado. Notas difíciles prometen «50% más rápido» sin mediciones.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -76,9 +78,12 @@ Notas anuncian rendimiento 50% sin datos; corrige. **Aceptación:** Distingue la
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con etiqueta, hito y pruebas.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Nota v0.3: enlace mapa corregido y revisión R1; cita comprobación de ruta.
+- 7 días: En v0.3 revisión R2: arreglos enlace y título; móvil pendiente. Escribe notas separadas.
+- 30 días: Borrador promete 30% más rápido sin mediciones. Retira afirmación y explica prueba pendiente.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 21–26](../EVALUACION-ACUMULATIVA.md#tramo-21-26). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 26](26-manten-una-entrega-despues-de-publicarla.md).

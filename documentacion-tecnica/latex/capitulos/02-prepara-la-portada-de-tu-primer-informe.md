@@ -74,9 +74,12 @@ Una ficha define tres metadatos pero el PDF solo muestra Resumen. Otra fuente mu
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Identifica metadatos. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar dos diseños con otro tema y compara dos resultados.
-- 30 días: practica portada vacía con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Título Jornada, autor Grupo B, fecha 5 mayo 2027. Indica dónde declarar cada dato y qué comando los imprime.
+- **7 días:** resuelve la recuperación de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Metadatos, maketitle y date.
+- **30 días:** completa la transferencia de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 
@@ -85,3 +88,5 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 **Validación anterior:** Revisión documental; compilación de los ejemplos pendiente.
 
 [Clases estándar de LaTeX](https://ctan.org/pkg/classes) · [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [GoalKicker: temario, capítulo 2](https://goalkicker.com/LaTeXBook/)
+
+**Siguiente:** [Siguiente · capítulo 03](03-anade-encabezado-y-pie.md) cuando hayas terminado las prácticas.

@@ -1,38 +1,86 @@
-# Pistas · 01
+# Pistas por reto · C# 01
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md) · [Rectificación](./01-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Distingue terminal y archivo; qué significa guardar?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+WriteLine muestra texto, no escribe el archivo.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. El SDK prepara y compila el código; `-o` indica carpeta, `cd` cambia la carpeta actual, `.` representa la actual. El punto de Console.WriteLine selecciona el miembro, los paréntesis reciben el texto, las comillas lo delimitan y ; cierra la instrucción.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Cuál es el único mensaje que pide la biblioteca?
 
 </details>
 
-No consultes la [rectificación](./01-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Distingue Program.cs (código) de la terminal (comando).
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Dentro del archivo empieza con Console.WriteLine(…); y reemplaza los puntos por una cadena entre comillas.
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+Cada llamada a WriteLine termina una línea.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué segunda frase cambiarás de Fin a Listo?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Escribe dos llamadas independientes, ejecuta y conserva la primera salida.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+La estructura tiene dos líneas Console.WriteLine(…); modifica solo la segunda cadena.
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+Cada proyecto de consola tiene su propio .csproj.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Si ves Aula 3 después de pedir Aula 4, qué archivo habría que verificar?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Localiza Taller.csproj y Program.cs en una carpeta nueva; compara las tres líneas de ambas ejecuciones.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Usa tres llamadas WriteLine con título, aula y cierre; revisa la misma carpeta en la terminal antes de dotnet run.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

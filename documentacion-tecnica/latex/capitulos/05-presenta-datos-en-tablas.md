@@ -86,9 +86,12 @@ Una tabla tiene tres columnas declaradas y una fila con cuatro celdas. Además e
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: l alinea texto y r números. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar comparación de inventario con otro tema y compara dos resultados.
-- 30 días: practica columna extra y referencia rota con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Diseña tabla dos columnas Producto/Cantidad para Tiza 3, Regla 4. Cuántos & por fila?
+- **7 días:** resuelve la recuperación de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Tabular, alineaciones, & y referencias.
+- **30 días:** completa la transferencia de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
 
@@ -97,3 +100,5 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 **Validación anterior:** Revisión documental. Compilación pendiente: `pdflatex` está presente en el entorno de revisión, pero no se encontró la clase `article` ni un formato utilizable.
 
 [Documentación del Proyecto LaTeX](https://www.latex-project.org/help/documentation/) · [GoalKicker: capítulo 5](https://goalkicker.com/LaTeXBook/)
+
+**Siguiente:** [Siguiente · capítulo 06](06-escribe-formulas-que-se-puedan-leer.md) cuando hayas terminado las prácticas.

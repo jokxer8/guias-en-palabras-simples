@@ -1,6 +1,6 @@
 # 05 · Repite instrucciones con for
 
-[← Capítulo 04](04-toma-decisiones-con-if.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-divide-el-trabajo-en-funciones.md)
+[← Capítulo 04](04-toma-decisiones-con-if.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Ayer calculaste la compra de una persona. Hoy tienes tres pedidos y el precio sigue siendo cuatro pesos por cuaderno. No necesitas escribir tres veces la misma cuenta: puedes guardar las cantidades juntas y pedirle a Python que repita la operación una vez por pedido.
 
@@ -104,9 +104,9 @@ Corrígelo respetando el requisito de una salida por grupo y un solo cierre incl
 
 - Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
 - Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
-- Al día siguiente: Escribe un `for` con una lista de tres números y predice las líneas antes de ejecutar.
-- En siete días: Clasifica cantidades positivas y negativas con una decisión dentro del ciclo.
-- En treinta días: Comprueba el comportamiento de un informe con listas de cero, uno y varios elementos.
+- **24 h:** Recorre [1, 4, 0] y muestra los lápices por caja (3 por caja).
+- **7 días:** Calcula dos etiquetas por cada paquete en [2,-1,0,3], avisa al negativo y muestra un solo cierre. Prueba una lista vacía.
+- **30 días:** El informe de grupos [4,2] imprime dos cierres; la versión sin grupos no imprime ninguno. Corrige la sangría y compara el resultado al probar [4,2] y [].
 
 Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
 
@@ -116,4 +116,8 @@ Los plazos son orientativos; cambia de contexto y revisa la solución solo despu
 
 Fuente: [tutorial oficial de Python](https://docs.python.org/3/tutorial/controlflow.html#for-statements).
 
-[← Capítulo 04](04-toma-decisiones-con-if.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-divide-el-trabajo-en-funciones.md)
+[← Capítulo 04](04-toma-decisiones-con-if.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 06](06-divide-el-trabajo-en-funciones.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-b).

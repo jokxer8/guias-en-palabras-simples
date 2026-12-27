@@ -1,84 +1,96 @@
 # 03 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/03-anade-encabezado-y-pie.md) · [Rectifica tu solución](03-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/03-anade-encabezado-y-pie.md) · [Rectificación](03-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Informe de club
+## Fácil · Club
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Distingue cabeza y pie.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué comando da página actual?.
+fancyhf limpia campos; thepage devuelve contador.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Limpia los campos y elige posiciones.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Usa fancyhead[L] y fancyfoot[C].
+Qué posiciones corresponden a arriba izquierda y abajo centro?
 
 </details>
 
-## Intermedia · Bitácora de tres días
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-El número es dinámico.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Cómo fuerzas página nueva?.
+Dibuja dos hojas con encabezado idéntico y cifras que avanzan.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Coloca texto R y número L.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Añade un newpage y sección.
+Pagestyle fancy; fancyhf{}; lhead{Club de lectura}; cfoot{\thepage}.
 
 </details>
 
-## Difícil · Encabezados inconsistentes
+## Intermedia · Bitácora
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Campos y estilo.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Dónde reside un valor fijo?.
+Agregar página debe avanzar contador automáticamente.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Inspecciona fancyhf y cada posición.
+Qué números tendrán tres páginas?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Sustituye número fijo por thepage.
+Marca rhead y lfoot; añade tercera página mediante newpage como enseñado.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+\rhead{Estación}, \lfoot{\thepage}; evita numerar texto.
+
+</details>
+
+## Difícil · Inconsistencias
+
+<details>
+<summary>Pista 1</summary>
+
+Campos previos pueden permanecer si no se limpian; texto "1" no es contador.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué comando evita repeticiones involuntarias?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza primero limpieza, luego asignaciones, y compara ambas páginas.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Aplica \fancyhf{} antes de configurar cada campo; usa \thepage.
 
 </details>
 

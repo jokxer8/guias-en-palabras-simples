@@ -1,83 +1,95 @@
-# Pistas del capítulo 04 · revisión 3.0
+# Pistas · Capítulo 04
 
 [Volver al capítulo](../capitulos/04-crea-una-rama-local.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Rama = referencia a un registro; `git branch --show-current` muestra nombre; `switch -c` crea y abre; `switch nombre` cambia a una existente.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Una rama es un nombre que apunta a un registro.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+En qué nombre estás antes y después de abrir ensayo?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Consulta rama actual y estado al crear y regresar.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git switch -c ensayo; git branch --show-current; git switch nombre-base
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Rama = referencia a un registro; `git branch --show-current` muestra nombre; `switch -c` crea y abre; `switch nombre` cambia a una existente.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Registrar en una rama avanza esa rama, no todas.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Dónde debería aparecer Agenda?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Registra en rama de ensayo, vuelve con estado seguro a base y lee archivo e historial.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git switch -c ensayo; editar, add, commit; git switch base...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Rama = referencia a un registro; `git branch --show-current` muestra nombre; `switch -c` crea y abre; `switch nombre` cambia a una existente.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Cambiar rama no es guardar cambios pendientes.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+El cambio aparece en log o únicamente en status?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si al volver a base aparece una advertencia, mira cambios pendientes y detente.
+Antes de cambiar, inspecciona status y diff; no descartes. Compara historial por rama.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git status --short; git diff; git log --oneline
 
 </details>

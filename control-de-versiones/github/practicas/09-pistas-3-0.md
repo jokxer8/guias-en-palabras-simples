@@ -1,83 +1,95 @@
-# Pistas del capítulo 09 · revisión 3.0
+# Pistas · Capítulo 09
 
 [Volver al capítulo](../capitulos/09-leer-un-error-en-actions.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Primer error causal no siempre es última línea; código de salida distinto de cero suele indicar fallo; estado omitido no se ejecutó.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Lee primera causa, luego consecuencias.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+En qué paso dice «archivo no existe»?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Ordena: localizar archivo → error → paso siguiente omitido.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Paso localizar: Failure; posterior ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Primer error causal no siempre es última línea; código de salida distinto de cero suele indicar fallo; estado omitido no se ejecutó.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Permiso denegado indica acceso, no resultado incorrecto de la prueba.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+La comprobación llegó a arrancar?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Separa preparación Fallo de prueba no iniciada; consulta permiso autorizado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Preparación: denied; prueba: ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Primer error causal no siempre es última línea; código de salida distinto de cero suele indicar fallo; estado omitido no se ejecutó.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Cada run necesita su propia causa y alcance.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué evidencia tiene el segundo que no tiene el primero?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si aparece código 1 genérico, busca primer mensaje útil del paso.
+Maqueta A: checkout Failure, test Skipped; B: checkout Success, test Failure «dato vacío».
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+A no llegó a validar; B validó regla y ...
 
 </details>

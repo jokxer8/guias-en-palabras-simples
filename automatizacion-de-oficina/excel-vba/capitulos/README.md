@@ -18,3 +18,14 @@
 8. [Detecta duplicados sin eliminar](08-detecta-duplicados-sin-eliminar.md)
 
 **Siguiente (pendiente):** 09 · Formato condicional y rangos combinados.
+
+## Recorrido acumulativo 3.1
+
+[Preparación inicial: lectura o laboratorio](../PREPARA-TU-ENTORNO.md)
+
+Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.csv) para identificar conceptos centrales, requisitos y evaluación prevista.
+
+- Capítulos 01–04 → [evaluación del módulo 1](../evaluaciones/EVALUACIONES.md#modulo-1) → [recuperación](../evaluaciones/EVALUACIONES.md#recuperacion-1).
+- Capítulos 05–08 → [evaluación del módulo 2](../evaluaciones/EVALUACIONES.md#modulo-2) → [recuperación](../evaluaciones/EVALUACIONES.md#recuperacion-2).
+
+Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

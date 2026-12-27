@@ -1,84 +1,96 @@
 # 14 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/14-practica-intermedia-informe-con-tabla-formula-y-citas.md) · [Rectifica tu solución](14-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/14-practica-intermedia-informe-con-tabla-formula-y-citas.md) · [Rectificación](14-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Informe breve
+## Fácil · Promedio
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Cuenta observaciones.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué suma resulta?.
+Suma y divide por número de observaciones.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Tabla de tres filas.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-frac con tres datos y denominador 3.
+3+6+9=18: cuántas observaciones?
 
 </details>
 
-## Intermedia · Revisión de valor
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-Cambia solo un dato.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué depende del total?.
+Tabla de tres filas; escribe fracción con denominador 3.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Corrige tabla, fórmula e interpretación.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-label tras caption, ref y cite.
+Usa \frac{3+6+9}{3} y etiqueta visitas por sesión.
 
 </details>
 
-## Difícil · Auditoría de informe
+## Intermedia · Revisión
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Media no es máximo.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Cuántos días?.
+Cambiar una observación no cambia número de filas.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Recalcula sin copiar texto.
+12+6+9=27; qué media?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Vincula tabla y fórmula a resultado.
+Conserva tabla original y nueva; agrega clave label/ref y cite.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Actualiza primera fila, numerador y resultado; referencia con misma clave.
+
+</details>
+
+## Difícil · Auditoría
+
+<details>
+<summary>Pista 1</summary>
+
+Promedio de visitas no mide número de personas diferentes.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+5+7+12=24 sobre 3; al cambiar 7 a 10?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza ambos cálculos y comprueba unidad.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Corrige texto a 8; registra prueba nueva \frac{5+10+12}{3}.
 
 </details>
 

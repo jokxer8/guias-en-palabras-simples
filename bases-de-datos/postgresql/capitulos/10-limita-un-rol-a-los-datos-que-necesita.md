@@ -1,6 +1,6 @@
 # 10 · Limita un rol a los datos que necesita
 
-[Inicio](../README.md) · [← Anterior](09-exporta-un-csv-y-separa-la-entrada-de-la-consulta.md) · [Índice](README.md) · [Siguiente →](11-restaura-una-copia-en-una-base-aislada.md)
+[Inicio](../README.md) · [← Anterior](09-exporta-un-csv-y-separa-la-entrada-de-la-consulta.md) · [Índice](README.md)
 
 La biblioteca ficticia quiere mostrar el título de los materiales sin mostrar el contacto. Un rol es una identidad a la que PostgreSQL asigna permisos; no es una tabla ni un dato guardado. Aquí crearemos uno sin inicio de sesión para simular a un lector.
 
@@ -70,11 +70,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Materiales(codigo,titulo,contacto): rol sin login lector debe leer título.
+- **7 días:** Añade código expresamente y establece prueba de lectura de contacto separada.
+- **30 días:** Si contacto se lee, comprueba permisos efectivos o membresías antes de ampliar; diseña rollback de laboratorio.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/10-pistas.md) · [Rectifica tu solución](../practicas/10-rectifica-tu-solucion.md)
 
@@ -84,4 +88,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia oficial](https://www.postgresql.org/docs/current/sql-grant.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/): 20–21.
 
-[← Anterior](09-exporta-un-csv-y-separa-la-entrada-de-la-consulta.md) · [Índice](README.md) · [Siguiente →](11-restaura-una-copia-en-una-base-aislada.md)
+[← Anterior](09-exporta-un-csv-y-separa-la-entrada-de-la-consulta.md) · [Índice](README.md)
+
+**Siguiente, después de practicar:** [Capítulo 11](11-restaura-una-copia-en-una-base-aislada.md).

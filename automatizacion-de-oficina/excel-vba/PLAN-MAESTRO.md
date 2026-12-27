@@ -26,6 +26,14 @@
 
 La numeración de la última columna corresponde a los capítulos del [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/). Es una correspondencia temática, no una reproducción del libro. Los temas históricos se revisarán a la luz de la [documentación oficial](https://learn.microsoft.com/en-us/office/vba/api/overview/excel), y los contenidos de panorama no implican instalar servicios. Las tres prácticas finales tendrán enunciados, pistas y soluciones por separado. Los estados no certifican la ejecución cuando la evidencia sigue pendiente.
 
-## Evaluaciones acumulativas 3.0
 
-[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+## Recorrido acumulativo 3.1
+
+[Preparación inicial: lectura o laboratorio](PREPARA-TU-ENTORNO.md)
+
+Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identificar conceptos centrales, requisitos y evaluación prevista.
+
+- Capítulos 01–04 → [evaluación del módulo 1](evaluaciones/EVALUACIONES.md#modulo-1) → [recuperación](evaluaciones/EVALUACIONES.md#recuperacion-1).
+- Capítulos 05–08 → [evaluación del módulo 2](evaluaciones/EVALUACIONES.md#modulo-2) → [recuperación](evaluaciones/EVALUACIONES.md#recuperacion-2).
+
+Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

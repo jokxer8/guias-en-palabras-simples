@@ -6,8 +6,17 @@ Consulta estas alternativas cuando tengas una predicción y un intento. No const
 
 <details><summary>Reto fácil · Respuesta y razonamiento</summary>
 
-`const precio:number=7; const cantidad:number=4;` y `precio*cantidad` producen 28; nombre string, disponibilidad boolean.
+~~~typescript
+const precio: number = 7;
+const cantidad: number = 4;
+const nombre: string = "cinta";
+const disponible: boolean = true;
+const importe = precio * cantidad;
+console.log(nombre, importe, disponible);
+~~~
+El importe es 28; el nombre y disponibilidad no participan en el cálculo. Una cadena no reemplaza número sin diagnóstico estático.
 
+**Si tu intento falla:** El importe debe calcularse con variables, no con literal 28.
 </details>
 
 <details><summary>Reto intermedio · Solución orientativa</summary>
@@ -22,18 +31,32 @@ console.log(producto, total, disponible);
 ~~~
 Sale `Carpeta 40 false`. Al editar cantidad a 2, sale `Carpeta 16 false`. El precio `"8"` es texto: el tipo number no lo acepta. Corrige a `8` antes de ejecutar.
 
-Compara con tu resultado y explica por escrito por qué cambia. Corrige solo lo necesario.
+Compara ambas salidas del caso anterior con las tuyas y fundamenta la primera diferencia observada.
 
+**Si tu intento falla:** La coerción JavaScript puede multiplicar "8", pero el tipo TypeScript debe rechazarlo; valida con tsc/Playground.
 </details>
 
 <details><summary>Reto difícil · Contraste, corrección y límites</summary>
 
-Total 28 y luego 10; multiplicar cada cantidad por su precio y sumar.
+~~~typescript
+let vasos: number = 3;
+const precioVaso: number = 6;
+const platos: number = 2;
+const precioPlato: number = 5;
+let subtotalVasos = vasos * precioVaso;
+const subtotalPlatos = platos * precioPlato;
+console.log(subtotalVasos, subtotalPlatos, subtotalVasos + subtotalPlatos);
+vasos = 0;
+subtotalVasos = vasos * precioVaso;
+console.log(subtotalVasos, subtotalPlatos, subtotalVasos + subtotalPlatos);
+~~~
+Primera línea 18,10,28; segunda 0,10,10. La regla de cada subtotal no cambia. Si al pasar vasos a cero también cambian platos, revisa variables que intervienen.
 
 **Diagnóstico orientativo:** Una suma da «36» en lugar de 9: comprueba tipos y evita convertir por afirmación; prueba números 3 y 6.
 
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
+**Si tu intento falla:** Un solo producto de todos los datos no suma dos pedidos; cero en vasos deja 10 de platos.
 </details>
 
 Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+
+**Un intento nuevo sin consultar:** Declara nombre «pluma», precio 3 y cantidad 6, disponibilidad falsa; calcula total. Conserva tu predicción y registra qué ocurrió.

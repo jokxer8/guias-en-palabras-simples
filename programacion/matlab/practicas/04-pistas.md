@@ -1,37 +1,95 @@
 # 04 · Pistas graduales
 
-[← Capítulo](../capitulos/04-decisiones-y-ciclos.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/04-decisiones-y-ciclos.md) · [Rectifica tu solución](04-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-El contador cambia dentro de `if`; `end` cierra los bloques.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Un contador suma uno por coincidencia
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-Intenta resolver el ejercicio por tu cuenta antes de leer estas pistas.
-
-El rango tiene cuatro índices. Usa >= y un contador inicial de cero. No confundas cantidad de temperaturas con su suma.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+El valor 4 cumple el límite?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Se cuenta también el 3 cuando el umbral es exclusivo: compara `>` frente a `>=`. No copies la solución; prueba una hipótesis cada vez.
+Inicializa contador antes del for
 
 </details>
 
-[Rectifica tu solución](04-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+if datos(i) >= ...
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+La igualdad forma parte de >=
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué ocurre con 20 cuando pasa a 22?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra conteo antes y después de modificar posición 4
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+contador = contador + ...
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+Mayor estricto e igualdad son conjuntos separados
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuántos elementos son exactamente 3?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Usa dos acumuladores independientes
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+if x > 3 ... elseif x == ...
+
+</details>

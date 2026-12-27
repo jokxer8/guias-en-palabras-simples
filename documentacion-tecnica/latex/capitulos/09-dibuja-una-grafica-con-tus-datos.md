@@ -77,9 +77,12 @@ El gráfico de días 1,2,3 y visitas 8,4,7 usa (8,1),(4,2),(7,3). Identifica dis
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Primera coordenada horizontal. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar cuatro jornadas con otro tema y compara dos resultados.
-- 30 días: practica ejes intercambiados con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Días 1–3 visitas 6,2,5; escribe pares y predice los tramos sin invertir ejes.
+- **7 días:** resuelve la recuperación de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3), indicando qué parte aplica a Ejes, coordenadas y gráfica.
+- **30 días:** completa la transferencia de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/09-pistas.md) · [Rectifica tu solución](../practicas/09-rectifica-tu-solucion.md)
 
@@ -89,4 +92,6 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 [Referencia técnica](https://mirrors.ctan.org/graphics/pgf/contrib/pgfplots/doc/pgfplots.pdf) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 11.
 
-[← Anterior](08-reutiliza-formato-y-numera-fichas.md) · [Siguiente →](10-crea-una-diapositiva-y-planea-un-poster.md)
+[← Anterior](08-reutiliza-formato-y-numera-fichas.md)
+
+**Siguiente:** [Siguiente · capítulo 10](10-crea-una-diapositiva-y-planea-un-poster.md) cuando hayas terminado las prácticas.

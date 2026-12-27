@@ -1,4 +1,4 @@
-# Evaluación acumulativa por módulos · 3.0
+# Evaluación acumulativa por módulos · 3.1
 
 [Guía](README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -6,7 +6,13 @@ Realiza cada caso al terminar su tramo, con datos ficticios. Entrega predicción
 
 ## Tramo 01–04
 
-En una maqueta privada de biblioteca, escribe README, issue sobre ancla rota y una propuesta con cambio único. Dibuja base/origen e identifica criterios.
+<a id="tramo-01-04"></a>
+
+[Volver al capítulo 04](capitulos/04-ramas-y-pull-requests.md) · [Refuerzo 01](capitulos/01-repositorio-y-readme.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 05](capitulos/05-github-projects.md)
+
+Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
+
+Maqueta privada biblioteca: README apunta a docs/manual.md#horarios, pero la sección existente se titula «Horario» (#horario). Redacta README breve, issue reproducible y un PR desde rama reparar-armonía a base main que modifica solo ancla. No simules publicación ni aprobación; prueba el nuevo destino en maqueta.
 
 **Criterio:** Entrega README, issue reproducible y una propuesta con cambio único, base/origen y criterio de aceptación; no publiques un ejercicio ficticio.
 
@@ -14,7 +20,13 @@ En una maqueta privada de biblioteca, escribe README, issue sobre ancla rota y u
 
 ## Tramo 05–06
 
-En papel planifica dos fichas de inventario y la entrega v0.2. Deja una pendiente; redacta borrador con revisión exacta.
+<a id="tramo-05-06"></a>
+
+[Volver al capítulo 06](capitulos/06-tu-primera-release.md) · [Refuerzo 05](capitulos/05-github-projects.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 07](capitulos/07-github-packages.md)
+
+Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
+
+En papel, ficha 11 corregir enlace (prueba mostrada en revisión A) y 12 agregar búsqueda (no iniciada). Hito v0.2 contempla las dos, pero el borrador debe describir solo enlace y limitación. Etiqueta propuesta debe apuntar a A, que contiene arreglo; revisión previa Z no lo contiene.
 
 **Criterio:** Presenta dos fichas, una pendiente y borrador de v0.2 que indica revisión exacta y alcance, sin afirmar entrega completada.
 
@@ -22,7 +34,13 @@ En papel planifica dos fichas de inventario y la entrega v0.2. Deja una pendient
 
 ## Tramo 07–10
 
-En maqueta de paquete de notas, separa ficha de registro, etiqueta y Release; analiza un log en que checkout falla y un comentario aceptado que trata una versión anterior.
+<a id="tramo-07-10"></a>
+
+[Volver al capítulo 10](capitulos/10-respuestas-en-discussions.md) · [Refuerzo 07](capitulos/07-github-packages.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 11](capitulos/11-reportar-un-enlace-roto.md)
+
+Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
+
+Maqueta Package notas 0.2, propietario EquipoA; Release v0.2, etiqueta v0.2→B con manual incluido. Run 4: checkout Failure «permiso denegado», test Skipped. Run 5: checkout Success, test Success, resumen escrito. Discussion: respuesta aceptada para 0.1 usa interfaz anterior; todavía no sabes si es aplicable a 0.2.
 
 **Criterio:** Identifica paquete, Release, etiqueta y versión; muestra por qué checkout fallido impide atribuir un resultado y limita la respuesta aceptada a su contexto.
 
@@ -30,7 +48,13 @@ En maqueta de paquete de notas, separa ficha de registro, etiqueta y Release; an
 
 ## Tramo 11–16
 
-Un catálogo ficticio tiene enlace a sección ausente. Describe reporte, propuesta de corrección, permalink, comparación y reversión de un cambio ajeno; crea plantilla que evite reportes vagos.
+<a id="tramo-11-16"></a>
+
+[Volver al capítulo 16](capitulos/16-plantilla-para-reportar-errores.md) · [Refuerzo 11](capitulos/11-reportar-un-enlace-roto.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 17](capitulos/17-resuelve-un-conflicto.md)
+
+Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
+
+Catálogo ficticio: revisión A README→docs/guia.md#antigua, sección presente Uso (#uso). B corrige enlace y agrega línea «Fecha 99» no solicitada; requisito fecha 12. Diseña reporte, propuesta de corrección puntual y permalink ficticio de cada revisión; compara diff, plantea cómo retirar solo Fecha 99 sin perder ancla y crea plantilla de reportes con pasos, revisión y observado/esperado.
 
 **Criterio:** Entrega reporte, cambio acotado, enlace permanente, comparación y plan de reversión que conserva historial, más una plantilla con datos necesarios.
 
@@ -38,7 +62,13 @@ Un catálogo ficticio tiene enlace a sección ausente. Describe reporte, propues
 
 ## Tramo 17–18
 
-Propuesta con conflicto «Sala 1» frente a «Sala 2», sin acuerdo y comprobación de Markdown verde. Decide si fusionar.
+<a id="tramo-17-18"></a>
+
+[Volver al capítulo 18](capitulos/18-comprueba-antes-de-fusionar.md) · [Refuerzo 17](capitulos/17-resuelve-un-conflicto.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 19](capitulos/19-prepara-instrucciones-para-colaborar.md)
+
+Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
+
+Propuesta con conflicto: rama actual «Sala 1», propuesta «Sala 2», no hay acuerdo. Check de Markdown Success; ninguna prueba de acuerdo sobre sala. Regla exige una revisión y todavía no existe. Decide integración y enuncia datos mínimos para permitirla después. Compara también con un segundo caso en que hay acuerdo escrito Sala 2, revisión válida y prueba de contenido.
 
 **Criterio:** Justifica la decisión sin cambiar protecciones; señala qué demuestra el check y qué acuerdo falta para resolver el conflicto.
 
@@ -46,7 +76,13 @@ Propuesta con conflicto «Sala 1» frente a «Sala 2», sin acuerdo y comprobaci
 
 ## Tramo 19–20
 
-Prepara instrucciones para contribuir a un manual ficticio y traza una mejora aprobada desde ficha, diff y prueba hasta enlace exacto.
+<a id="tramo-19-20"></a>
+
+[Volver al capítulo 20](capitulos/20-integra-y-demuestra-tu-entrega.md) · [Refuerzo 19](capitulos/19-prepara-instrucciones-para-colaborar.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 21](capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md)
+
+Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
+
+Manual: issue 21 reporta enlace raíz mapa.md ausente; PR 22 propone docs/mapa.md; revisión B contiene destino y en maqueta abre encabezado Mapa. Revisión A no tiene arreglo. Describe reglas para contribuir sin datos privados, conexión issue/PR/diff/prueba y permalink de B. Supón que Release v1 etiqueta A; determina si entrega incluye corrección.
 
 **Criterio:** Explica requisitos y límites para colaborar; traza la misma mejora desde su ficha al cambio, prueba y enlace exactos.
 
@@ -54,8 +90,16 @@ Prepara instrucciones para contribuir a un manual ficticio y traza una mejora ap
 
 ## Tramo 21–26
 
-En maqueta de calendario público, planifica una entrega de mantenimiento, una plantilla PR, un comentario de línea, un log fallido y notas de versión. Etiqueta inicial no incluye arreglo.
+<a id="tramo-21-26"></a>
+
+[Volver al capítulo 26](capitulos/26-manten-una-entrega-despues-de-publicarla.md) · [Refuerzo 21](capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 27](capitulos/27-practicas-faciles-sigue-el-rastro-de-un-cambio.md)
+
+Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
+
+Calendario ficticio: issue40 «agenda.md vacío» en A. Hito 0.3 contiene este arreglo y otro pendiente (probar móvil). PR41 propone rellenar agenda.md con «Lunes 9» en B. Revisor comenta línea 2 que aún dice «Lunes 8» en C; se corrige en D según requisito 9. Run A checkout Success/test -s Failure código 1, archivo 0 bytes; run D checkout Success/test -s Success, revisión textual muestra Lunes 9. Etiqueta v0.2→A. Prepara plantilla, comentario, informe y notas borrador v0.3 que no afirmen publicación.
 
 **Criterio:** Relaciona hito, propuesta, comentario de línea, log y notas de versión; distingue etiqueta anterior y commit corregido sin afirmar pruebas ajenas.
 
 [Rectifica las evaluaciones](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md), cuando hayas terminado. [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+
+**Evaluación de 100 puntos:** aplica la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md), umbral orientativo 80 y requisitos esenciales. Distingue autonomía 0–4 del puntaje. No marques competencia sin evidencia propia; el incumplimiento de un requisito esencial impide aprobar aunque los otros puntos sumen 80.

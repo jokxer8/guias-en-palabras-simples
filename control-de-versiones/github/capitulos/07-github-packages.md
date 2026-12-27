@@ -54,6 +54,8 @@ Completa esta ficha de lectura con lo que viste, sin crear nada en GitHub:
 
 ## Tres retos independientes
 
+Fichas ficticias: Package libreta 1.0 y Release v1.0 notas; segunda ficha fichas 0.2, EquipoA, MIT. En la difícil el paquete esperado es EquipoA pero la ficha dice EquipoX y pide un token.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -74,9 +76,12 @@ Un paquete no coincide con propietario esperado y pide credenciales: decide. **A
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con revisión y Release.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Clasifica ficha Package notas v1 y Release v1 con notas; explica cuál distribuye artefacto y cuál describe entrega.
+- 7 días: Maqueta paquete fichas v0.2, propietario EquipoA, licencia MIT; verifica campos frente a ficha v0.1.
+- 30 días: Un paquete parece igual pero pertenece a EquipoX y exige token en comentario. Decide qué revisar sin instalar ni compartir.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 07–10](../EVALUACION-ACUMULATIVA.md#tramo-07-10). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 08](08-github-actions.md).

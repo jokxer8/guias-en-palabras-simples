@@ -1,38 +1,86 @@
-# Pistas · 04
+# Pistas por reto · C# 04
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/04-recorre-datos-con-bucles.md) · [Rectificación](./04-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué es un booleano? Qué pasaba al validar un único dato?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+foreach toma cada booleano una vez.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. [] junto al tipo declara arreglo, {} inicializa sus datos; in indica de qué conjunto sale cada elemento; ++ suma uno; .Length obtiene longitud; {} delimita el cuerpo del bucle.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Cuántas vueltas corresponden a false? Deben incrementar aprobados?
 
 </details>
 
-No consultes la [rectificación](./04-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Inicia el contador en cero antes del bucle; sigue cuatro vueltas.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+foreach(bool estado in estados) { if (…) aprobados++; }
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+Un arreglo vacío no produce vueltas.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Cuántos pendientes hay en un arreglo de solo true?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Prueba condición !estado y contador antes de recorrer.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Reutiliza el mismo recorrido para ambos arreglos y muestra Length al terminar.
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+Cada caja pertenece exactamente a un estado.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Con solo false qué contador queda en cero?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Usa dos acumuladores iniciados en cero y verifica su suma contra Length.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Dentro de foreach: if (estado) abiertas++; else …; imprime fuera del bucle.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

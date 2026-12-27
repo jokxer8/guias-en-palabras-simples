@@ -2,7 +2,12 @@
 
 [Volver a los encargos](../EVALUACIONES-ACUMULATIVAS.md). Consulta solo después de intentar. No hay una única solución válida; comprueba el contrato.
 
+<a id="evaluacion-a"></a>
+
 ## A
+
+[Regresa al encargo](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-a).
+
 
 <details><summary>Pista conceptual</summary>Usa el límite inferior y superior antes del cálculo.</details>
 <details><summary>Pregunta</summary>Qué pasa si la cantidad está justo en 1 o 6?</details>
@@ -19,9 +24,14 @@ else:
     print("Total:", cantidad * 7)
 ~~~
 
--1 y 0: insuficiente; 1: 7; 6: 42; 7: excedida. No se manejan entradas no enteras por el alcance del módulo.
+-1 y 0: insuficiente; 1: 7; 6: 42; 7: excedida. No se manejan entradas no enteras por el alcance del módulo. La mutación >=6 debe rechazar 6 aunque sigue siendo válido: el caso de frontera detecta la omisión. Conservar <1 y >6 separa exactamente los tres caminos. Repite con precio 9 y límites 2–4 si necesitaste la solución.
+
+<a id="evaluacion-b"></a>
 
 ## B
+
+[Regresa al encargo](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-b).
+
 
 <details><summary>Pista conceptual</summary>Separa cantidad de salones activos y total de equipos.</details>
 <details><summary>Pregunta</summary>Qué deben devolver los contadores si no hay elementos?</details>
@@ -46,9 +56,14 @@ with open("informe.txt", "r", encoding="utf-8") as archivo:
     print(archivo.read())
 ~~~
 
-Tres salones y diez equipos; vacía o solo ceros: cero y cero. Usa una carpeta desechable propia: el modo w reemplaza el archivo de ejemplo.
+Tres salones y diez equipos; vacía o solo ceros: cero y cero. Al sustituir 5 por 7 son tres activos y doce equipos; con [0,2,0,2] son dos activos y cuatro equipos. Sin la condición >0 se contarán cuatro salones activos en el último caso. Ese fallo muestra por qué no basta comprobar solo una lista sin ceros. Usa una carpeta desechable propia: el modo w reemplaza el archivo de ejemplo.
+
+<a id="evaluacion-c"></a>
 
 ## C
+
+[Regresa al encargo](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-c).
+
 
 <details><summary>Pista conceptual</summary>Valida forma antes de convertir valores.</details>
 <details><summary>Pregunta</summary>Qué diferencia un archivo válido sin registros de uno no legible?</details>
@@ -101,9 +116,14 @@ else:
         print("No se pudo crear el informe")
 ~~~
 
-Caso inicial: 2 aceptados, 3 rechazados, total 6. Vacío: tres ceros y documento válido. Ausente o ilegible: aviso y no informe nuevo. Si ya existe el informe, el modo x impide sobrescribir. Tras una conversión inválida se retorna cero. No comprueba reglas de productos existentes.
+Caso inicial: 2 aceptados, 3 rechazados, total 6. Vacío: tres ceros y documento válido. Ausente o ilegible: aviso y no informe nuevo. La variante con nombre entre comillas y coma interna acepta un pedido de 3 y rechaza la fila que contiene solo espacios en el nombre. Si ya existe el informe, el modo x impide sobrescribir; la cadena «conservar» debe permanecer idéntica. Tras una conversión inválida se retorna cero. El retorno de cero es aquí una señal de rechazo, no una cantidad válida porque solo se admiten positivos. Importar reglas.py no ejecuta el informe: solo define la función. No comprueba reglas de productos existentes. En el modelo, csv.reader informa determinados errores de análisis según su modo; no exige strict=True todavía, que se explica en 18.
+
+<a id="evaluacion-d"></a>
 
 ## D
+
+[Regresa al encargo](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-d).
+
 
 <details><summary>Pista conceptual</summary>No confundas registro repetido con registro inválido: el contrato cambió.</details>
 <details><summary>Pregunta</summary>Qué prueba distingue una implementación que descarta duplicados de una que suma ambos?</details>
@@ -188,6 +208,6 @@ class Pruebas(unittest.TestCase):
         self.assertRaises(ValueError, revisar, StringIO("id,cantidad\n"))
 ~~~
 
-Ejecuta las pruebas como en el capítulo 18. Para `A01,2` y `A01,3`, ambas filas se aceptan: total 5, estado 0. Una fila de dato negativo o no entero se rechaza; sin filas tras encabezado estado 1; lectura imposible o codificación inválida estado 2, sin total parcial. Vuelve a ejecutar los seis casos físicos del contrato. El informe repetido debe coincidir byte a byte y el CSV debe mantenerse idéntico. Si el alumno entregó una solución que aún considera duplicado un rechazo, la nueva prueba lo detecta.
+Ejecuta las pruebas como en el capítulo 18. Para `A01,2` y `A01,3`, ambas filas se aceptan: total 5, estado 0. Una fila de dato negativo o no entero se rechaza; sin filas tras encabezado estado 1; lectura imposible o codificación inválida estado 2, sin total parcial. Vuelve a ejecutar los casos físicos del contrato; un encabezado id,cantidad y una fila con comillas sin cierre dejan estado 2 sin totales, incluso si hubo una fila válida antes. El informe repetido debe coincidir byte a byte y el CSV debe mantenerse idéntico. Si el alumno entregó una solución que aún considera duplicado un rechazo, la nueva prueba lo detecta.
 
 Estas evaluaciones no han sido observadas en estudiantes. El 27/12/2026 se comprobaron 27 procesos en Linux (5 A, 3 B, 7 C, 12 D) y tres pruebas unitarias de D. Incluye repetibilidad, archivos intactos, ausencia y UTF-8 inválido. Quedan pendientes otras variantes, Windows/macOS y observación pedagógica.

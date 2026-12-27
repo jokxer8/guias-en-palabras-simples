@@ -70,11 +70,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Canales ' web ', ' ',NULL: muestra limpio o sin canal.
+- **7 días:** Convierte 2027-01-02 03:45 UTC y 04:15 UTC a -04:00 y calcula día.
+- **30 días:** Compara DATE antes y después de convertir y repite con +02:00; justifica por qué la primera fecha cambia de día.
+
+Cuando completes los capítulos 05–09, usa también la [evaluación acumulativa del módulo 2](../EVALUACIONES-POR-MODULOS.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 
@@ -84,4 +88,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia técnica](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/), capítulos 19–23 y 57.
 
-[← Anterior](06-resume-pedidos-y-clientes.md) · [Consulta un catálogo con vistas e índices →](08-consulta-un-catalogo-con-vistas-e-indices.md)
+[← Anterior](06-resume-pedidos-y-clientes.md)
+
+**Siguiente, después de practicar:** [Capítulo 08](08-consulta-un-catalogo-con-vistas-e-indices.md).

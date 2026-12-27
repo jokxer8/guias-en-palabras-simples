@@ -16,7 +16,7 @@ Una función devuelve el valor al que la llama.
 <details>
 <summary>Pista 2</summary>
 
-¿Cómo distingue Python el archivo ejecutado directamente?
+Al ejecutar materiales.py directamente su __name__ vale __main__; qué valor tiene al importarlo desde prepara_clase.py?
 
 </details>
 
@@ -46,7 +46,7 @@ Compartir reglas evita copias divergentes.
 <details>
 <summary>Pista 2</summary>
 
-¿Qué archivo debe modificarse cuando cambie la regla?
+Dos consumidores llaman capacidad para obtener plazas; si la regla cambia de cuatro a cinco, cuál debe ser el único archivo modificado?
 
 </details>
 
@@ -76,7 +76,7 @@ Combina funciones, archivos y conversión.
 <details>
 <summary>Pista 2</summary>
 
-¿Qué responsabilidad tiene cada archivo?
+reglas_pedidos.py contiene la conversión; informe_pedidos.py abre pedidos.csv. Qué ocurriría si el módulo de reglas intentara abrir al importarse?
 
 </details>
 

@@ -77,9 +77,12 @@ Una ficha cambia un dato de 6 a 10 pero conserva denominador 2 y resultado 5 de 
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Numerador y denominador. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar tres observaciones con otro tema y compara dos resultados.
-- 30 días: practica fórmula desactualizada con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Representa promedio de 4 y 8 como fracción; cambia 8 a 10 y recalcula.
+- **7 días:** resuelve la recuperación de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Modo matemático, frac, subíndice y exponente.
+- **30 días:** completa la transferencia de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
 
@@ -89,4 +92,6 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 [Referencia técnica](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 6.
 
-[← Anterior](05-presenta-datos-en-tablas.md) · [Siguiente →](07-cita-y-comprueba-referencias.md)
+[← Anterior](05-presenta-datos-en-tablas.md)
+
+**Siguiente:** [Siguiente · capítulo 07](07-cita-y-comprueba-referencias.md) cuando hayas terminado las prácticas.

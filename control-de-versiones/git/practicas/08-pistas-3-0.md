@@ -1,83 +1,95 @@
-# Pistas del capítulo 08 · revisión 3.0
+# Pistas · Capítulo 08
 
 [Volver al capítulo](../capitulos/08-trae-cambios-remotos-sin-integrarlos-a-ciegas.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`fetch` actualiza referencia remota; `origin/main` es referencia local de lo visto en remoto; `rev-list --left-right --count A...B` cuenta registros exclusivos de cada lado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+fetch descarga referencias y objetos; no integra en tu rama.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Después de fetch, qué lectura usa la rama local y qué lectura la referencia remota?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Compara texto y log de local y remoto; registra antes/después.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git fetch; consulta log de rama y origin/rama; leer archivo local
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`fetch` actualiza referencia remota; `origin/main` es referencia local de lo visto en remoto; `rev-list --left-right --count A...B` cuenta registros exclusivos de cada lado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+El conteo 0 y 2 indica dos cambios exclusivos del remoto según orden de comparación.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Tienes commits locales exclusivos?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Lee diferencia y mensajes de los dos antes de integrar.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git log HEAD..origin/main; git diff HEAD origin/main; luego avance si válido.
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`fetch` actualiza referencia remota; `origin/main` es referencia local de lo visto en remoto; `rev-list --left-right --count A...B` cuenta registros exclusivos de cada lado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Con 1 y 1 hay cambios exclusivos a ambos lados.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué referencia cambió con fetch y cuál no se movió?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si ambas ramas tienen registros exclusivos, no insistas con avance directo.
+Dibuja dos hijos de un ancestro y conserva sus IDs.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+comparar HEAD...origin/main; probar solo ff-only en maqueta...
 
 </details>

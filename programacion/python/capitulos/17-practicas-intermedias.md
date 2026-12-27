@@ -1,6 +1,6 @@
 # 17 · Prácticas intermedias
 
-[← Capítulo 16](16-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 18 →](18-practicas-avanzadas.md)
+[← Capítulo 16](16-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Ya sabes que un programa puede trabajar con varios datos, no solo con uno. En este capítulo vas a revisar listas de minutos de lectura, agrupar materiales por categoría y revisar un archivo de pedidos de práctica. La diferencia con las prácticas fáciles es que cada solución debe separar una regla del resto del programa mediante una función, y seguir trabajando cuando un dato individual no sea válido.
 
@@ -87,7 +87,11 @@ Los tres retos constituyen la práctica. Guarda tu código y una tabla de casos 
 
 **Autoevaluación:** indica si resolviste sin ayuda, con una pista, con varias, consultando solución o después de repetir. Explica qué regla te costó y a qué aprendizaje volverás.
 
-**Repaso posterior:** 24 h: predice qué sucede con una lista vacía. 7 días: agrupa categorías diferentes y recupera el caso de mayúsculas. 30 días: diseña una revisión de archivo con otra regla y explica por qué registrar errores separados mejora la decisión.
+**Repaso posterior:**
+
+- **24 h:** Suma minutos positivos de ["10","0","-1","5"], contando los inválidos.
+- **7 días:** Agrupa los nombres de categoría [Papel, papel, espacios, Vidrio, papel] tras retirar espacios y pasar a minúsculas.
+- **30 días:** Lee pedidos.txt con 3, mal, 0 y 2 (una cantidad por línea) y exige enteros positivos; genera resumen y comprueba qué hace ante ausencia y archivo vacío.
 
 [Pistas por reto](../practicas/17-pistas.md) · [Rectifica tu solución](../practicas/17-rectifica-tu-solucion.md)
 
@@ -99,4 +103,8 @@ Los tres retos constituyen la práctica. Guarda tu código y una tabla de casos 
 
 Fuentes: [Control de flujo](https://docs.python.org/3/tutorial/controlflow.html) · [Estructuras de datos](https://docs.python.org/3/tutorial/datastructures.html) · [Errores y excepciones](https://docs.python.org/3/tutorial/errors.html).
 
-[← Capítulo 16](16-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 18 →](18-practicas-avanzadas.md)
+[← Capítulo 16](16-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 18](18-practicas-avanzadas.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-d).

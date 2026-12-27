@@ -1,83 +1,95 @@
-# Pistas del capítulo 12 · revisión 3.0
+# Pistas · Capítulo 12
 
 [Volver al capítulo](../capitulos/12-practicas-intermedias-ordena-cambios-que-llegaron-por-separado.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Aportes paralelos conservan registros distintos; comparar contenido y referencia responde preguntas diferentes.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Dos nuevas ramas pueden apuntar al mismo commit.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuál es el registro de origen compartido?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Anota base y dos nombres antes de editar y registro actual.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git branch referencia1; git branch referencia2; consultar IDs
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Aportes paralelos conservan registros distintos; comparar contenido y referencia responde preguntas diferentes.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+El acuerdo combina campos, no obliga a escoger una rama completa.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuáles dos cambios son independientes?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Guarda texto de ambas ramas y redacta contenido acordado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Sala B; Hora ...; compara cada propuesta.
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Aportes paralelos conservan registros distintos; comparar contenido y referencia responde preguntas diferentes.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Igualdad de hashes comprueba identidad de revisión; leer verifica contenido.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué llena el criterio: misma punta y dos aportes?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si el archivo coincide pero hash remoto no, revisa envío y referencia consultada.
+Consulta rama local, referencia remota y archivo en la revisión indicada.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git rev-parse HEAD; consulta rama remota; lee versión identificada
 
 </details>

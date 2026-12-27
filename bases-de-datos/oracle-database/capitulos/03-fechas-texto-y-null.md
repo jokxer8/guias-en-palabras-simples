@@ -1,6 +1,6 @@
 # 03 · Fechas, texto y NULL
 
-[← Capítulo 02](02-consulta-inicial-dual-y-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Tablas, claves, restricciones y secuencias](04-tablas-claves-restricciones-y-secuencias.md)
+[← Capítulo 02](02-consulta-inicial-dual-y-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -96,8 +96,8 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
 | Fácil | Suma 2 días al 2027-01-30, muestra ISO. | La fecha calculada se presenta en formato ISO y respeta cambio de mes. |
-| Intermedio | Suma 3 días al 2027-02-27 y muestra texto de aula no nula. | Muestra fecha que atraviesa fin de febrero y aula no nula sin alterar datos. |
-| Difícil | Muestra actividad con fecha 2027-12-31+1, etiqueta compuesta y aula NULL; sustituye aula y compara únicamente ese campo. | Compara ambas consultas conservando fecha y actividad, y modifica solo presentación de aula. |
+| Intermedio | Suma 3 días al 2027-02-27 y muestra texto de aula B2 no nula. | Muestra fecha que atraviesa fin de febrero y aula no nula sin alterar datos. |
+| Difícil | Muestra actividad con fecha 2027-12-31+1, actividad Danza y etiqueta compuesta “Actividad: Danza”; aula NULL; sustituye aula y compara únicamente ese campo. | Compara ambas consultas conservando fecha y actividad, y modifica solo presentación de aula. |
 
 [Pistas progresivas](../practicas/03-pistas.md) · [Rectifica tus resultados](../practicas/03-rectifica-tu-solucion.md)
 
@@ -115,7 +115,7 @@ La actividad "Taller" se realizará tres días después del 28 de enero de 2027.
 
 [Literales](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Literals.html) · [NULL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Nulls.html) · [TO_CHAR de fecha](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/TO_CHAR-datetime.html) · [NVL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/NVL.html)
 
-[← Capítulo 02](02-consulta-inicial-dual-y-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Tablas, claves, restricciones y secuencias](04-tablas-claves-restricciones-y-secuencias.md)
+[← Capítulo 02](02-consulta-inicial-dual-y-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -123,9 +123,15 @@ La actividad "Taller" se realizará tres días después del 28 de enero de 2027.
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Fecha DATE '2027-02-27' más 2 días, formato ISO.
+- **7 días:** Actividad Cine y aula 'B2', fecha 2027-12-30+2, etiqueta compuesta.
+- **30 días:** Aula NULL en misma ficha: muestra sin aula con NVL, conserva fecha/actividad y distingue presentación de modificación.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../evaluaciones/EVALUACIONES.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md).

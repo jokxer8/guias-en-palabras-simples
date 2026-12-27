@@ -77,11 +77,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Solicitudes 1/' Luz ',2/' ',3/NULL,4/'Nube': recorta sin modificar.
+- **7 días:** Clasifica ausencia textual y NULL original por separado.
+- **30 días:** Una app recortó ambos a «sin nombre»; conserva marca de ausencia original y coteja cuatro filas.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
@@ -91,4 +95,10 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia técnica](https://www.postgresql.org/docs/current/functions-string.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/), capítulos 4–7.
 
-[← Anterior](03-tiempo-zonas-e-intervalos.md) · [Siguiente →](05-altas-y-cambios-con-returning.md)
+[← Anterior](03-tiempo-zonas-e-intervalos.md)
+
+## Comprueba el módulo 1 antes de seguir
+
+Ya exploraste Cliente psql, contexto y rol; numeric y booleano ternario; Instante, zona e intervalo; Tabla, TRIM y NULL. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 01–04](../EVALUACIONES-POR-MODULOS.md#módulo-1) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](01-ubicate-en-una-sesion-de-psql.md) · [Continuar después: capítulo 05](05-altas-y-cambios-con-returning.md)

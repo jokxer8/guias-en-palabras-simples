@@ -77,3 +77,70 @@ Por decisión del autor, la fase de adaptación editorial de las guías existent
 Fases 3 y 4: adaptación editorial de las rutas publicadas completa en este corte, con limitaciones técnicas declaradas por ruta. El estado **pedagógico** continúa pendiente en todas: no se ha realizado un estudio con participantes, y no se acredita competencia profesional. Los nuevos retos de MySQL, PostgreSQL, SQL Server, MongoDB, Oracle, MATLAB, TypeScript (tsc), VBA, .NET, EF6, PowerShell, LaTeX, entornos systemd y otras plataformas requieren sus respectivos entornos; no se instalaron herramientas ni se manipuló una consola real. La fase 5 (rutas profesionales integradoras) sigue planificada, no publicada ni aprobada como nuevo alcance.
 
 A partir de la siguiente tanda diaria, todo capítulo nuevo se redacta y verifica directamente con el estándar 3.0; las correcciones posteriores serán mejoras basadas en pruebas o feedback, no una repetición del proceso anterior. Evita duplicar guías, prácticas o registros.
+
+## Tercer corte · Perfeccionamiento 3.1 (27 de diciembre de 2026)
+
+**Referencia auditada:** [141ff28333aaa6d7336b77720fae7c50d3612f45](https://github.com/jokxer8/guias-en-palabras-simples/tree/141ff28333aaa6d7336b77720fae7c50d3612f45). Se verificó que main coincidía con esta versión al comenzar. Por decisión del autor se conserva la estructura 3.0, pero se corrigen problemas de fondo detectados en una segunda auditoría crítica. No basta con añadir secciones, ni con cumplir un contador de capítulos.
+
+| Hallazgo de la segunda auditoría | Intervención de este corte |
+|---|---|
+| Evaluación de Python 01–04 exige `elif` y `>` antes de enseñarlos. | [Python 04](../../programacion/python/capitulos/04-toma-decisiones-con-if.md): comparación, igualdad, límite, tres rutas, orden, caso guiado y ejercicio antes de evaluar; puentes adicionales de parámetros, desempaquetado, acumulación, archivos, errores y módulos. [Evaluaciones](../../programacion/python/EVALUACIONES-ACUMULATIVAS.md). |
+| Datos de C# no detectan la ausencia de desempate ni el uso de títulos como identificador. | [Evaluación del módulo 2](../../programacion/csharp/evaluaciones/EVALUACIONES.md#evaluacion-2): X4 Agenda después de X3 Lápiz con prioridad 1; X5 Cuaderno repetido; duración 0 frente a ausencia, retención de lista, persistencia y variantes incorrectas. Resultado modelo X4, X3, X1, X5; ejecución .NET pendiente. [C# 09](../../programacion/csharp/capitulos/09-guarda-y-recupera-json.md) presenta una transformación mínima antes del programa completo. |
+| Git 04–06 carecía del dato inválido y de su origen. | [Caso de evaluaciones de Git](../../control-de-versiones/git/EVALUACION-ACUMULATIVA.md): identifica registros, ramas, Domingo inválido, criterio y reversión; probado con repositorios locales temporales. |
+| GitHub 08 pedía interpretar un flujo no suministrado. | [GitHub Actions 08](../../control-de-versiones/github/capitulos/08-github-actions.md): maqueta de ejecución, dos pasos correctos y otro omitido, aviso de cuota sin ejecución y estados diferenciados. Sin consumo de Actions. |
+| TypeScript módulo 2 no definía tarifa. | [Evaluaciones de TypeScript](../../programacion/typescript/practicas/EVALUACIONES-ACUMULATIVAS.md): tarifa definida, caso alternativo, datos de confirmación y comprobaciones para detectar omisiones. |
+| Linux 01 exigía VM aunque era conceptual; Linux 21 no ofrecía alternativa independiente autodidacta. | [Linux 01](../../sistemas-operativos/linux/capitulos/01-que-es-linux.md) comienza sin instalación; respuesta guiada separada. [Linux 21](../../sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) conserva caso operativo con docente y añade D1/D2 ficticios, evidencias por etapas, causas en la rectificación y rúbrica documental distinta de la prueba operativa. |
+| PS Vita 12 no proporcionaba fichas completas. | [PS Vita 12](../../videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md): tres fichas documentales; observación física opcional y autorizada no equivale a intervención; se conserva recorrido de seguridad. |
+| Algoritmia 02 invita a pasar al siguiente capítulo antes de las prácticas. | [Algoritmia 02](../../programacion/algoritmia/capitulos/02-toma-decisiones-y-prueba-los-limites.md) sitúa la continuación al cierre; se alinea la navegación de las rutas y se evita exigir Python para prácticas de papel de Algoritmia. |
+| Primeros capítulos recuerdan una lección inexistente; falta preparación del entorno. | Exploración cotidiana en lugar de requisito previo y recursos de preparación conceptual/laboratorio para los entornos especializados. Ningún gasto, instalación ni equipo del autor utilizado. |
+| Pistas, rectificaciones y recuperación repetitivas; evaluaciones desconectadas. | Se revisan por ruta los retos, ayudas y respuestas; 4 ayudas ocultas por práctica, recuperación con datos o casos de módulo enlazados; las 76 evaluaciones quedan conectadas a su cierre y cuentan con retorno/refuerzo y criterios. Se incorporan 24 matrices de conocimientos protagonistas. Consulta el [registro por categoría y matrices](revision-3.1-2026-12-27/README.md). |
+| Rúbricas con escalas incompatibles. | [Instrumentos separados](RUBRICAS-DE-EVALUACION.md): autonomía formativa 0–4, rúbrica acumulativa de 100 puntos con requisitos esenciales, equivalencia orientativa de escalas diagnósticas y entorno faltante aparte. |
+| Falta evidencia de estudiantes reales. | [Protocolo e instrumento de observación](PILOTO-OBSERVACION.md) preparado, con evaluación inicial, actividad independiente, ayuda, error, retención y transferencia. No se contactó a participantes ni se inventaron observaciones. |
+
+### Indicadores comparables
+
+El [registro 3.1](revision-3.1-2026-12-27/README.md) contiene ocho inventarios de cambios, [indicadores antes/después](revision-3.1-2026-12-27/INDICADORES.csv) y [señales posteriores](revision-3.1-2026-12-27/SENALES-POST-3.1.csv). Los estados anteriores de verificación técnica se conservan como histórico. El nuevo control es diferente del estructural: incluye señales sobre prerrequisitos del primer capítulo, coincidencias de pistas, cobertura de ayudas, rectificaciones repetidas, recuperación, navegación, rúbrica y evaluación. Ningún detector garantiza comprensión semántica; también se amplió la detección de anclas numéricas reales y se comprobó que un ancla inexistente no pase por su aspecto.
+
+| Indicador de detección | Base auditada 3.0 | Corte 3.1 |
+|---|---:|---:|
+| Guías / capítulos | 24 / 326 | 24 / 326 |
+| Capítulos con recurso que contiene al menos 12 ayudas numeradas identificables | 113 | 326 |
+| Evaluaciones con acceso anclado desde capítulo de cierre | 10 de 76 | 76 de 76 |
+| Matrices de conocimientos de ruta identificadas | 0 | 24 |
+| Candidatos por texto de pista idéntico entre al menos cuatro archivos | 566 | 0 |
+| Razón de rectificación repetida al menos tres veces en un archivo | 53 | 0 |
+| Repasos con formulación genérica detectada por los patrones del script | 238 | 0 |
+| Referencias al capítulo anterior en primeras lecciones (candidatos) | 13 | 0 |
+| Señales pedagógicas candidatas (todas las familias) | 1.754 | 101 |
+| Errores / avisos del verificador estructural | 0 / 0 | 0 / 0 |
+
+Estas cifras se obtuvieron con la misma versión del verificador 3.1 sobre el commit de partida y el corte posterior. Pueden diferir de los recuentos de la auditoría anterior porque las reglas de detección no son idénticas. **Se cotejaron las 101 señales restantes:** son repeticiones textuales de enlaces de recuperación acumulativa; conducen a 24 destinos distintos, todos con escenarios y datos concretos. Se mantienen deliberadamente como señales revisables, no como 101 problemas de aprendizaje. La agrupación por módulo se usa para evitar que el estudiante repita decenas de ejercicios innecesarios.
+
+**Alcance del cambio comprobado por archivos:** 326 capítulos modificados, 305 capítulos con cambios en sus materiales de pistas y 326 con cambios en su rectificación (los otros 21 conservan pistas previamente específicas, revisadas sin modificación). Debido a que algunas guías agrupan materiales, son 250 archivos de pistas y 296 de rectificación/soluciones modificados, incluidos los encargos acumulativos. Se verificaron 76 módulos y sus enlaces; actualizadas 24 matrices de conocimientos, portadas, índices y planes individuales. Se preservó la numeración y no se eliminó ningún archivo. Los 18 tests unitarios de ambos verificadores pasaron. Las correcciones de pruebas y puentes específicos están descritas en los archivos de las rutas; no se equipara una modificación con una ejecución.
+
+**El descenso de señales no sustituye el análisis del contenido.** Las referencias repetidas a una actividad de módulo pueden ser correctas si el enlace lleva a un caso concreto. No se cambia el verificador para ocultar esas señales; se conserva el resultado para revisión.
+
+### Evidencia técnica y alcance real
+
+| Tecnología / área | Comprobaciones de 3.1 | Qué queda sin certificar |
+|---|---|---|
+| Python 3.12.16 Linux | [56 comprobaciones nuevas](../../programacion/python/practicas/verificar_evaluaciones_3_1.py) a partir de bloques de Markdown y archivos físicos; cuatro reglas defectuosas detectadas (límite, cero, nombre vacío, duplicado) y grupo de tres unitarias. Repetidos correctamente los verificadores de 88 y 64 comprobaciones históricos, sin sumar como casos nuevos. | Todas las variantes nuevas de repaso y otros sistemas operativos. |
+| Git 2.56.1 Linux | 17 aserciones reales, 13 comprobaciones y cuatro controles negativos; repositorios y remoto bare local de práctica. | No prueba todos los retos individuales ni Windows/macOS. |
+| Algoritmia | 13 comprobaciones de trazas y cuatro variantes erróneas con datos reproducidos en Python. | Es contraste de razonamiento, no evaluación de una persona. |
+| GitHub | Tres casos reales de `test -s` local: ausente, vacío y con texto; estados de Actions revisados documentalmente. | No se ejecutó Actions ni se certificó la interfaz. |
+| Bash 5.2.37 GNU Linux | [26 aserciones](../../sistemas-operativos/bash/verificacion/verificar-3.1.py) satisfactorias, cinco detectan variantes incorrectas, casos reproducidos diferenciados de bloques publicados. | No todas las nuevas actividades ni otros intérpretes. |
+| Linux | Bloques publicados 07 y 11 en directorio temporal: comprobación de permisos y recuperación de bytes originales. | VM completa, systemd operativo y expediente C no ejecutados. |
+| C# | Modelos, datos discriminantes, resultados y errores revisados documentalmente. | SDK .NET no disponible; no se afirma que se ejecutó el programa. |
+| Excel VBA, LaTeX, .NET Framework, EF6, PowerShell | 27 contrastes documentales/reproducidos en Python de resultados y reglas. | No son ejecución de esas tecnologías; no había los entornos específicos. El binario pdfLaTeX no disponía de article.cls. |
+| PS Vita | Fichas y casos documentales, sin modificar hardware. | Pruebas físicas pendientes. |
+| C (GCC 14.2.0/C17) y C++ (G++ 14.2.0/C++17) | [C](../../programacion/c/VALIDACION-3.1.md): 25 comprobaciones agrupadas (16 iniciales más 9 bloques completos); [C++](../../programacion/cpp/VALIDACION-3.1.md): 17 (9 iniciales más 8 bloques completos). Seis mutantes detectados; compilación estricta y ejecución aislada. | Módulos 2/3 completos, otras variantes y compiladores pendientes. |
+| TypeScript | [16 comprobaciones de comportamiento](../../programacion/typescript/VALIDACION-3.1.md), Node 24.24.0 con eliminación de anotaciones; tres mutantes detectados. | No compilación estática con tsc ni Playground. |
+| MATLAB y VB.NET | Modelos de código y evaluaciones revisados y ampliados. | Ejecutables en sus entornos pendientes. |
+| SQL en SQLite 3.55.0 | [115 comprobaciones](../../bases-de-datos/sql/practicas/verificar_modelos_31.py) con modelos extraídos de los Markdown, incluyendo 12 variantes deliberadamente incorrectas detectadas; ejecución Linux en bases desechables. | Casos de comandos/entornos no cubiertos y todos los otros motores. |
+| MySQL, PostgreSQL, SQL Server, MongoDB y Oracle | Revisión de enunciados, datos, ayudas, soluciones y casos discriminantes; comprobación documental. | Ejecución real específica de cada motor no confirmada; SQLite no la reemplaza. |
+
+### Límites y siguiente paso
+
+Las matrices identifican los conceptos **nucleares** de cada capítulo y sus dependencias, no un diccionario exhaustivo de cada operador, carácter o comando auxiliar; deben ampliarse al detectar una dependencia no explicada. Un ejemplo nuevo que aún no se ejecutó conserva estado documental. El control estructural, la lectura editorial y la ejecución de casos definidos no constituyen un estudio de aprendizaje. Los participantes reales, pruebas técnicas aún no disponibles, nuevas variantes individuales no ejecutadas y revisión visual en navegador continúan como deuda explícita. No se afirma el logro del nivel profesional por haber completado una guía.
+
+Desde la próxima tanda se aplica 3.1 antes de publicar: revisión específica del enunciado, datos y prerrequisitos; resolver y comprobar; ayudas progresivas y retroalimentación; evaluación de omisiones; retorno y repaso. Se mantienen los temas, horarios y autorizaciones del Plan Maestro. Las rutas profesionales se implementarán únicamente dentro del alcance que se acuerde; no se crean por cumplir una cuota.

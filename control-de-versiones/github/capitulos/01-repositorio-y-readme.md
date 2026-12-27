@@ -66,6 +66,8 @@ En la pestaña **Code**, debes ver `README.md` en la lista y el título que escr
 
 ## Tres retos independientes
 
+El catálogo ficticio es de libros. Para el reto difícil, los nombres main y ensayo identifican dos líneas de historial (ramas): en main el README dice «Catálogo»; en ensayo, «Catálogo 2». El repositorio es privado. Aquí basta leer esas referencias; crear ramas se enseña en 04.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -86,9 +88,12 @@ Una portada cambió en otra rama; identifica revisión y privacidad antes de com
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con archivos, carpetas y propósito.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Redacta en papel una portada de un catálogo de plantas con # título y ## sección de uso.
+- 7 días: Proyecto ficticio inventario con README guardado en main; propone título y explica cómo verificar que quedó registrado.
+- 30 días: Maqueta: README en main dice «Catálogo», en ensayo «Catálogo 2» y repo privado. Indica qué versión se leerá al abrir main y qué comprobar al compartir.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 01–04](../EVALUACION-ACUMULATIVA.md#tramo-01-04). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 02](02-primer-issue.md).

@@ -1,83 +1,95 @@
-# Pistas del capítulo 11 · revisión 3.0
+# Pistas · Capítulo 11
 
 [Volver al capítulo](../capitulos/11-practicas-faciles-reconoce-que-guardo-git.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`status` muestra trabajo actual; `diff --staged` muestra selección; `show` lee archivo histórico sin cambiar rama.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Cada diferencia compara dos capas distintas.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué línea no se preparó, B o C?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Dibuja historial A, selección A+B, trabajo A+B+C.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+staged: ...; diff normal: ...; status: ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`status` muestra trabajo actual; `diff --staged` muestra selección; `show` lee archivo histórico sin cambiar rama.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Leer etiqueta no cambia de rama.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué texto contiene versión inicial?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Registra rama actual antes y después de leer etiqueta; compara dos textos.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git show inicio:lista.txt; git branch --show-current
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`status` muestra trabajo actual; `diff --staged` muestra selección; `show` lee archivo histórico sin cambiar rama.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Commit y remoto no cambian por editar sin registrar.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué compara el ID local con remoto si no hubo commit?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si dos salidas difieren, busca qué estado representa cada una.
+Consulta ambos hashes y diferencia del archivo.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git rev-parse HEAD; ver referencia remota; git diff
 
 </details>

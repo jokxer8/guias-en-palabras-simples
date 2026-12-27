@@ -16,7 +16,7 @@ CSV distingue campos de comas internas.
 <details>
 <summary>Pista 2</summary>
 
-¿Qué ocurre si falta un campo?
+Una fila que contiene solo el nombre no tiene posición 1; comprueba longitud antes de acceder.
 
 </details>
 
@@ -46,7 +46,7 @@ La estructura y el valor son reglas distintas.
 <details>
 <summary>Pista 2</summary>
 
-¿Qué comprueba antes de convertir?
+Con un nombre y una cantidad, decide si existen exactamente dos campos y si la cantidad representa entero.
 
 </details>
 
@@ -76,7 +76,7 @@ Un resultado puede tener varios contadores.
 <details>
 <summary>Pista 2</summary>
 
-¿Qué pasa si una fila viola más de una regla?
+Con una fila que tiene tres campos y texto inválido en la cantidad, qué regla debes revisar primero para evitar doble conteo?
 
 </details>
 

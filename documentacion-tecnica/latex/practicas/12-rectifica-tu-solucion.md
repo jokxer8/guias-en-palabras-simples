@@ -1,23 +1,37 @@
 # 12 · Rectifica tu solución
 
-[← Capítulo](../capitulos/12-explora-la-notacion-musical.md) · [Pistas](12-pistas.md)
+[Capítulo](../capitulos/12-explora-la-notacion-musical.md) · [Pistas](12-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Símbolo</summary>
+
+Una negra aislada, un pulso; posición determina altura, no duración aquí. No se necesita melodía para identificar figura.
+
+</details>
+
+<details>
+<summary>Intermedia · Disponibilidad</summary>
+
+Ruta hallada confirma localización del paquete, no pasadas ni salida final válida. Sin salida no afirmes instalación incompleta precisa sin más evidencia.
+
+</details>
+
+<details>
+<summary>Difícil · Intermedios</summary>
+
+Solo intermedios = ejecución final pendiente. No instales ni alteres paquete; con entorno autorizado, revisa log y confirma PDF nuevo. No uses repertorio protegido.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
 
 La secuencia interna debe ser `f`, `e`, `d`, `c`, cada letra tras `\qu`. Conserva cuatro grupos `\Notes ... \en`. Si el entorno permite compilar, compara el resultado: cuatro negras de altura descendente. Sin entorno, registra revisión documental sin afirmar ejecución.
 
 **Validación:** Revisión documental. Compilación pendiente: no se ejecutó el ejemplo en una distribución TeX.
 
-## Rectificación de los tres retos
+</details>
 
-### Fácil · Símbolo aislado
-
-Una negra de un pulso en este ejemplo; qu representa figura, letra altura; no se requiere ejecución.
-
-### Intermedia · Verificación del entorno
-
-Ruta indica archivo local resoluble, no compilación completa. Si no está, detente y documenta.
-
-### Difícil · Diagnóstico de salida
-
-No declarar compilado hasta hallar salida final legible y verificar símbolos de ejercicio. Si herramienta falta, estado pendiente.
-
-Contrasta el criterio, no una coincidencia literal de código. Comprueba otra variante antes de marcar resuelta la práctica; registro y compilación reales siguen pendientes.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

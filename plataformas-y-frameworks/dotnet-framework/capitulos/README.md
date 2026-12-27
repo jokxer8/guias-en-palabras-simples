@@ -18,6 +18,13 @@
 **Siguiente (pendiente):** 09 · Gestiona dependencias con NuGet.
 
 
-## Aprendizaje acumulativo 3.0
+## Recorrido acumulativo 3.1
 
-Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](../practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
+[Preparación inicial: lectura o laboratorio](../PREPARA-TU-ENTORNO.md)
+
+Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.csv) para identificar conceptos centrales, requisitos y evaluación prevista.
+
+- Capítulos 01–04 → [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
+- Capítulos 05–08 → [evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
+
+Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

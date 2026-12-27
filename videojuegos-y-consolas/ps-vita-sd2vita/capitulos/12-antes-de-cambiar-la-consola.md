@@ -4,7 +4,7 @@
 
 ## Antes del ejemplo: recuerda y prepara
 
-Sin mirar las respuestas, explica con tus palabras qué relación tienen **modelo y firmware** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+Imagina que te entregan una consola o una foto de su carcasa. ¿Qué datos podrías anotar sin saber aún cómo funciona? No hace falta conocer la tecnología: comienza con lo que ves y lo que no puedes confirmar.
 
 No toda consola tiene misma memoria; homebrew es software independiente, no implica autorización sobre contenido comercial.
 
@@ -14,9 +14,9 @@ Primero escribe una predicción sobre el ejemplo: qué observarás, qué deberí
 
 ## Antes de tocar la consola
 
-Antes de escoger un accesorio, necesitas saber qué consola tienes y qué almacenamiento ya funciona. El **modelo** identifica el equipo; el **firmware** es la versión del software del sistema. Hoy solo vas a mirar la carcasa y la pantalla de información y anotar lo que encuentres. No vas a instalar, formatear ni cambiar la consola.
+Antes de escoger un accesorio, necesitas saber qué consola tienes y qué almacenamiento ya funciona. El **modelo** identifica el equipo; el **firmware** es la versión del software del sistema. Hoy vas a interpretar fichas ficticias de carcasa e información del sistema, sin necesidad de consola. No vas a instalar, formatear ni cambiar la consola.
 
-**Antes de empezar:** Para esta comprobación solo necesitas la consola encendida, papel y, si existe, la tarjeta que ya funcionaba.
+**Antes de empezar:** Para la práctica solo necesitas papel y las tres fichas bajo «Comprueba tu autonomía». La observación de una consola ya accesible es opcional, separada y solo con autorización; no conectes, retires ni modifiques tarjetas.
 
 ![Modelo → Versión → Punto de partida](../assets/12-antes-de-cambiar-la-consola.svg)
 
@@ -34,10 +34,12 @@ Antes de escoger un accesorio, necesitas saber qué consola tienes y qué almace
 
 ### Lo primero no es instalar: es identificar
 
+Las siguientes referencias describen qué información podría observar un responsable autorizado en un equipo ya accesible. Para este recorrido educativo utiliza las fichas; no realices los pasos físicamente.
+
 1. Lee el código **PCH** de la carcasa. La serie PCH-1000 original usa pantalla OLED y conector propietario; la PCH-2000 usa pantalla LCD, micro-USB y dispone de almacenamiento interno para el usuario con las condiciones que describe Sony. No asumas que ambas tienen las mismas opciones sin tarjeta Sony.
 2. En **Ajustes → Sistema → Información del sistema**, anota la versión tal como aparece. *Firmware* es el software del sistema; *homebrew* es software independiente. VitaDeploy reúne herramientas de mantenimiento y VitaShell administra archivos. HENkaku, Ensō y YAMT no son equivalentes: describen, respectivamente, el entorno homebrew, su persistencia al arranque y la gestión de montajes.
 3. Si la tarjeta original funciona y ya existe un entorno homebrew, conserva esa configuración y ve a [la ruta de almacenamiento](../README.md#parte-2--almacenamiento-y-sd2vita). Si nunca fue preparada, el punto de partida es la memoria admitida por Sony y sus herramientas oficiales. Una SD2Vita no sustituye automáticamente a la tarjeta Sony en una consola de fábrica. Esta guía no contiene instrucciones para explotar o modificar el firmware inicial ni para reparticionar la memoria interna.
-4. Apaga del todo antes de retirar cualquier tarjeta. Si la consola pide formatear la original, cancela. Si no puedes confirmar qué entorno tienes, no pruebes métodos de otro firmware.
+4. Si una ficha informa de una solicitud de formato o de un entorno no confirmado, detén cualquier intervención. Durante este capítulo no retires tarjetas ni cambies firmware.
 
 **Ejemplo del proyecto:** PS Vita 1000, versión que se mostró como `3.65 変革-2`, HENkaku/Ensō y YAMT ya presentes en la etapa de migración. Esa pantalla es una observación de ese equipo, no un requisito universal.
 
@@ -53,6 +55,8 @@ Dos personas anotan la misma versión de software. Una puede abrir contenido de 
 
 ## Comprueba tu autonomía
 
+**Datos para las actividades:** A: PCH-1000, firmware 3.73 declarado, responsable confirma de fábrica, memoria oficial reconocida. B: PCH-2000, firmware 3.65 declarado, configuración previa y tarjeta oficial reconocida, asignación no anotada. C: modelo sin identificar, versión no anotada, soporte desconocido, sin información del historial. Tres fichas enteramente ficticias.
+
 Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
 | Nivel | Situación y tarea | Criterio de aceptación |
@@ -65,10 +69,17 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 [Abre una pista cada vez](../PISTAS-3.0.md#capítulo-12) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-12).
 
-**Recuperación activa:** mañana, vuelve a explicar la diferencia entre modelo y firmware sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+**Recuperación activa:**
 
-**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+- **24 horas:** Una cuarta ficha PCH-2000 con versión declarada, pero sin medio identificado: clasifícala y di qué falta antes de continuar.
+- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
+- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+
+**Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 
 **Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.
 
 [Anterior](11-preguntas-frecuentes.md).
+
+
+**Después de tus actividades:** Recorrido documental; mantén sin intervenir los medios reales. [Siguiente lectura →](01-introduccion.md).

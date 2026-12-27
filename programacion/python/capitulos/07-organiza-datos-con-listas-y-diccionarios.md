@@ -1,6 +1,6 @@
 # 07 · Organiza datos con listas y diccionarios
 
-[← Capítulo 06](06-divide-el-trabajo-en-funciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-lee-y-escribe-archivos-de-texto.md)
+[← Capítulo 06](06-divide-el-trabajo-en-funciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 En el [capítulo 05](05-repite-instrucciones-con-for.md) recorriste pedidos en orden. Hoy quieres saber qué queda en el almacén buscando un producto por su nombre. Una lista guarda la secuencia de las consultas; un diccionario relaciona un nombre con una cantidad. Saber que hay cero unidades no es lo mismo que no tener ese producto registrado.
 
@@ -60,6 +60,27 @@ reglas no registrado
 
 Añade al diccionario el par `"reglas": 0`, separado del anterior por una coma. Predice la línea que cambiará. Si intentas consultar una clave que no existe, Python muestra `KeyError`; verifica que la consulta entre corchetes esté dentro del bloque que confirma que existe.
 
+### Devuelve dos resultados sin mezclar sus significados
+
+Quieres saber cuántos paquetes se revisaron y cuántas unidades hay. `return cantidad, total` construye una pareja de valores (tupla). Puedes recibir ambos con **desempaquetado**: dos nombres separados por coma a la izquierda de `=`, en el mismo orden que los valores devueltos. Si pides dos nombres y la función devuelve uno, Python no puede repartirlos correctamente. Cada acumulador empieza en cero dentro de la función para que una llamada anterior no contamine la siguiente.
+
+~~~python
+def contar(paquetes):
+    cantidad = 0
+    total = 0
+    for unidades in paquetes:
+        cantidad += 1
+        total += unidades
+    return cantidad, total
+
+revisados, piezas = contar([4, 0, 2])
+print(revisados, piezas)
+~~~
+
+Antes de ejecutar, sigue los dos contadores vuelta por vuelta. Luego prueba `contar([])`. No confundas tres paquetes revisados con dos paquetes de cantidad positiva: la decisión depende de la regla del encargo.
+
+La abreviatura `total += unidades` equivale aquí a `total = total + unidades`. Si escribieras `total = unidades`, perderías lo acumulado. Compruébalo con la lista del ejemplo.
+
 ### ¿Cuándo usarlo?
 
 Cuando necesitas mantener un orden de trabajo y consultar cada valor asociado a un nombre único.
@@ -82,7 +103,7 @@ Un taller solicita revisar `['lunes','martes','viernes','lunes']`; lunes tiene 5
 
 #### Difícil · Encargo de inventario
 
-El encargado necesita una función que reciba una lista de nombres y un diccionario de cantidades, devuelva cuántos registros faltan y cuántas unidades conocidas hay. Caso: radio: 4, cable: 0; consulta radio, llave, cable, radio. Cuenta cada solicitud, no cambies el inventario y prueba otra consulta sin nombres.
+El encargado necesita una función que reciba una lista de nombres y un diccionario de cantidades, devuelva primero cuántas unidades conocidas hay y después cuántos registros faltan. Caso: radio: 4, cable: 0; consulta radio, llave, cable, radio. Cuenta cada solicitud, no cambies el inventario y prueba otra consulta sin nombres.
 
 **Criterio de aceptación:** Entrega la función, dos llamadas y una explicación del tratamiento de repetidos y de cero; las llamadas deben devolver el mismo resultado al repetirlas.
 
@@ -92,7 +113,11 @@ El encargado necesita una función que reciba una lista de nombres y un dicciona
 
 ¿Puedes explicar la regla, anticipar una salida, modificar un dato, corregir un error y justificar por qué el resultado cumple el encargo? Registra si lo resolviste sin ayuda, con una pista conceptual, varias pistas, solución o después de repetir. Si no coincide, observa el síntoma, formula dos causas posibles, revisa la línea o dato correspondiente, cambia una cosa y prueba de nuevo. Si necesitas copiar el procedimiento, vuelve a practicar con otros datos.
 
-**Repaso acumulativo (propuesta):** En 24 horas reconstruye de memoria una consulta de tres nombres. En 7 días mezcla una función y un diccionario de existencias. En 30 días recibe un inventario nuevo y demuestra los casos vacío, cero y ausencia.
+**Repaso posterior:**
+
+- **24 h:** Consulta [Sol, Luz, Sol] en un diccionario Sol:0, Luz:4; cuenta elementos y consulta el valor.
+- **7 días:** Recibe [rojo,azul,verde,rojo] con rojo:1, verde:0. Devuelve dos valores: faltantes y unidades, e intercambia conscientemente el orden al desempaquetar.
+- **30 días:** Un listado [A,A,B,C] consulta A:2, B:0. Diseña una salida que separe repetidos, cero y ausencia; repite con [] y confirma que el diccionario no cambió.
 
 **Validación 3.0 (27/12/2026):** 4 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente. Se conserva la comprobación histórica separada.
 
@@ -100,4 +125,10 @@ El encargado necesita una función que reciba una lista de nombres y un dicciona
 
 Fuente: [Tutorial oficial de Python: diccionarios](https://docs.python.org/3/tutorial/datastructures.html#dictionaries).
 
-[← Capítulo 06](06-divide-el-trabajo-en-funciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-lee-y-escribe-archivos-de-texto.md)
+[← Capítulo 06](06-divide-el-trabajo-en-funciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 08](08-lee-y-escribe-archivos-de-texto.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-b).
+
+**Comprobación del puente 3.1:** se ejecutó el nuevo ejemplo Python incluido en esta lección en Python 3.12.16/Linux, mediante [verificador de evaluaciones y puentes](../practicas/verificar_evaluaciones_3_1.py); las otras variantes nuevas de repaso no se certifican por este resultado.

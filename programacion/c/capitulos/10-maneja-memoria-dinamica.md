@@ -1,6 +1,6 @@
 # 10 · Maneja memoria dinámica sin perderla
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-agrupa-datos-y-separa-archivos.md) · [Siguiente →](11-lee-y-escribe-archivos-y-comprueba-errores.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-agrupa-datos-y-separa-archivos.md)
 
 ## Prepara el terreno
 
@@ -109,9 +109,9 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Intermedia
 
-**Situación y objetivo:** Con tamaños 1,4,0,101 calcula última cantidad si está en rango y registra si se solicitó memoria..
+**Situación y objetivo:** Con tamaños 1,4,0,101 asigna 10*(i+1) a cada índice i y calcula última cantidad si está en rango y registra si se solicitó memoria.
 
-**Entregable, restricciones y aceptación:** . Registra predicción y comprobación de cada caso.
+**Entrega:** Registra los casos solicitados por separado, sus predicciones y resultados.
 
 ### Difícil
 
@@ -126,10 +126,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Si aparece una cantidad incoherente, revisa inicialización, índice y vida antes de cambiar el código. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Reserva 2 enteros con valores 4 y 9, suma y libera.
+- En 7 días: Prueba tamaños 2,5,0,101 con valores 10*(i+1); registra si reservas.
+- En 30 días: En una lista de 1,4,100 elementos usa valores 3*(i+1); verifica total y rechaza 0 antes de reservar.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 11](11-lee-y-escribe-archivos-y-comprueba-errores.md) después de intentar las prácticas.

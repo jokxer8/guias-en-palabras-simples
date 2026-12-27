@@ -87,9 +87,12 @@ Alguien aplica binaria a [12,2,9,5]; detecta requisito incumplido y ofrece méto
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con búsqueda lineal y orden.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Busca 10 en [1,5,10,14,18] con índices desde cero.
+- 7 días: Busca 4 y 18 en esa lista y [] usando intervalo válido.
+- 30 días: Una lista [14,2,18,5] no está ordenada; elige método para buscar 18 y mantener posiciones del original.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 05–08](../EVALUACION-ACUMULATIVA.md#tramo-05-08). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar búsqueda binaria, intervalo, centro y precondición de orden y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](05-divide-un-problema-en-funciones.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 09](09-cuenta-operaciones.md).

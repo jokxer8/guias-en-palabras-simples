@@ -1,24 +1,95 @@
-# Pistas · Tu primer historial local
+# Pistas · Capítulo 01
 
-[Volver](../capitulos/01-primer-historial-local.md)
+[Volver al capítulo](../capitulos/01-primer-historial-local.md)
 
-<details><summary>1 · Recuerda</summary>
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
-Guardar en el editor, preparar el contenido y registrarlo son tres acciones distintas.
+## Fácil · reconoce
 
-</details>
-<details><summary>2 · Pregunta</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-¿Qué debe aparecer en el historial y qué debe permanecer fuera? ¿Qué acción quedó pendiente tras la última edición?
-
-</details>
-<details><summary>3 · Organiza</summary>
-
-Haz una tabla de archivo, estado inicial, estado preparado y registro. Marca qué archivo se elige en el reto intermedio y diferencia las dos versiones del difícil.
+Guardar el archivo y registrar una versión son actos distintos.
 
 </details>
-<details><summary>4 · Estructura parcial</summary>
 
-Inicia el historial local si la carpeta está vacía; configura la identidad local ficticia; prepara solo el archivo elegido; comprueba estado; registra con mensaje; consulta el historial y comprueba el estado. Repite preparación y registro para cada versión nueva.
+<details>
+<summary>Pista 2 · Pregunta</summary>
+
+Has preparado la lista antes de registrar?
+
+</details>
+
+<details>
+<summary>Pista 3 · Organización</summary>
+
+Consulta status antes y después de add; después consulta log.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git status --short; git add lista.txt; git commit -m '...'; git log -1 --oneline
+
+</details>
+
+## Intermedia · transfiere
+
+<details>
+<summary>Pista 1 · Regla</summary>
+
+Git prepara las rutas que eliges.
+
+</details>
+
+<details>
+<summary>Pista 2 · Pregunta</summary>
+
+Qué archivo debe aparecer en el único commit?
+
+</details>
+
+<details>
+<summary>Pista 3 · Organización</summary>
+
+Consulta estado antes y tras preparar agenda; recuerda que borrador debe quedar sin seguimiento.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git add agenda.txt; git status --short; git commit -m '...'; git status --short
+
+</details>
+
+## Difícil · decide
+
+<details>
+<summary>Pista 1 · Regla</summary>
+
+Editar de nuevo no modifica un commit anterior.
+
+</details>
+
+<details>
+<summary>Pista 2 · Pregunta</summary>
+
+Qué mensaje distingue primer registro de segundo?
+
+</details>
+
+<details>
+<summary>Pista 3 · Organización</summary>
+
+Traza preparación/commit, nueva edición y segunda preparación; mira dos entradas de log.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git log --oneline; git status --short; distingue mensaje inicial y nueva línea.
 
 </details>

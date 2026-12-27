@@ -1,31 +1,28 @@
 # 08 · Rectifica tu solución
 
-[← Capítulo](../capitulos/08-consulta-proyecta-y-distingue-seguimiento.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/08-consulta-proyecta-y-distingue-seguimiento.md) · [Pistas](08-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Escalar</summary>
 
-Solo A; proyección escalar no registra entidades de ese contexto.
-
-</details>
-
-<details><summary>Reto intermedio · Solución orientativa</summary>
-
-Siembra las tres fichas. En el segundo using usa db.Fichas.Where(f => f.Cantidad >= 3).Select(f => f.Titulo).OrderBy(t => t).ToList(); imprime directamente fila y reporte.Count. Esperamos Mesa, Silla y 2, con cero entidades seguidas. En la consulta normal del último contexto esperamos tres filas y tres entidades seguidas; AsNoTracking devuelve tres filas pero registra cero.
-
-**Comprobación:** resultado esperado por revisión documental; ejecución pendiente.
+A únicamente; 0 entidades nuevas rastreadas si se proyectan escalares sobre contexto limpio. No cuenta como permiso de escritura limitado.
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
+<details>
+<summary>Intermedia · Umbral</summary>
 
-Dos títulos; contexto proyección y sin seguimiento tienen 0 entradas Ficha, consulta normal 3; no SaveChanges en lectura.
-
-**Diagnóstico orientativo:** AsNoTracking devuelve entidades pero se cree que impide escrituras: distingue seguimiento de permisos; verifica contexto antes de cambiar.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
+Mesa,Silla, recuento 2 y seguimiento 0 al proyectar; otro contexto consulta normal de tres entidades registra 3. Una consulta normal reutilizada contaminaría el recuento.
 
 </details>
 
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+<details>
+<summary>Difícil · Seguimiento</summary>
+
+B,C; proyección 0, normal filtrada 2, AsNoTracking filtrada 0. Si crees que no permite escribir, refútalo por distinción de permisos/seguimiento, no pruebes escrituras. No uses contexto compartido.
+
+</details>
+
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

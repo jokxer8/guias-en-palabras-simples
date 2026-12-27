@@ -74,11 +74,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Códigos '012'/0, '010'/NULL, '003'/4: obtén códigos de cero confirmado.
+- **7 días:** Con esos datos separados en dos columnas, lista valores ausentes y presentes conservando ceros iniciales del código.
+- **30 días:** Un informe llama gratuitos a '010' y '012'; distingue ausencia y cero, comprueba que tres filas pertenecen exactamente a dos grupos.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 
@@ -88,4 +92,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Documentación de SQLite](https://www.sqlite.org/datatype3.html) · [Libro de consulta SQL](https://goalkicker.com/SQLBook/)
 
-[← Anterior](01-elige-columnas-de-una-tabla.md) · [Siguiente →](03-ordena-y-filtra-resultados.md)
+[← Anterior](01-elige-columnas-de-una-tabla.md)
+
+**Siguiente, después de practicar:** [Capítulo 03](03-ordena-y-filtra-resultados.md).

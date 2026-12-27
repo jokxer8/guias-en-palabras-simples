@@ -1,6 +1,6 @@
 # 06 · Bucles y diccionarios
 
-[← Capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 07](./07-funciones-byval-byref-y-recursion.md)
+[← Capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Recorrer varias entradas y consultar valores por una clave sin asumir que existe.
 
@@ -114,10 +114,10 @@ Registra códigos X=5,Y=2,Z=0; suma cupos con For Each y prueba añadir W=3 y co
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba diferencia cero existente de ausencia. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Diccionario X=4,Y=0; consulta Y y Z y distingue Boolean de valor.
+- En 7 días: Aulas 5,0,7, añade otra de 2, recalcula suma y consulta ausente.
+- En 30 días: Lista códigos P=6,Q=0,R=1; añade S=4, compara sumas y prueba acceso inexistente seguro.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 - [Pistas](../practicas/06-pistas.md)
@@ -129,4 +129,8 @@ Registra códigos X=5,Y=2,Z=0; suma cupos con For Each y prueba añadir W=3 y co
 
 Fuentes: [Collections](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/concepts/collections) · [For Each](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/for-each-next-statement) · [For...Next](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/for-next-statement) · [TryGetValue](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2.trygetvalue). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 07](./07-funciones-byval-byref-y-recursion.md)
+[← Capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 07](07-funciones-byval-byref-y-recursion.md) después de intentar las prácticas.

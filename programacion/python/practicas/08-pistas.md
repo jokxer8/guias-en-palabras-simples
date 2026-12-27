@@ -23,7 +23,7 @@ Un archivo permanece después de cerrar la terminal.
 <details>
 <summary>Pista 3</summary>
 
-Dos bloques, mismo nombre.
+Escribe visita.txt y después ábrelo de nuevo con el mismo nombre; no mires solo lo impreso.
 
 </details>
 
@@ -46,14 +46,14 @@ Recuerda la multiplicación.
 <details>
 <summary>Pista 2</summary>
 
-¿Cómo incorporas números a una cadena?
+Cómo unirías el número de grupos 3 con el texto «Grupos: »? Recuerda str.
 
 </details>
 
 <details>
 <summary>Pista 3</summary>
 
-Construye dos líneas antes de escribir.
+Genera primero Grupos y Total de 4 personas por grupo; separa las líneas con un salto.
 
 </details>
 
@@ -76,7 +76,7 @@ Una función puede devolver el resultado de una comparación.
 <details>
 <summary>Pista 2</summary>
 
-¿Qué debes comparar en lugar de confiar en que escribir funcionó?
+Compara todo el texto recuperado de entrega.txt con «Ruta A: revisión» incluyendo tilde y espacios.
 
 </details>
 

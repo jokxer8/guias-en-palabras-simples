@@ -1,38 +1,98 @@
-# 06 · Pistas
+# 06 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/06-reutiliza-un-calculo-con-un-modulo.md) · [Rectificación](06-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Producto
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué distingue parámetros de propiedades de objeto? Para qué sirve un tipo?
+Cantidad y precio son parámetros separados.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. function da nombre al cálculo; param declara entradas, atributos restringen valores; .psm1 es un archivo de módulo; Import-Module lo carga solo en sesión y Export-ModuleMember limita miembros visibles.
+Cuánto es 2×9?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Escribe entrada y salida prevista; verifica que módulo se importe en sesión de prueba.
 
 </details>
 
-No consultes la [rectificación](./06-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Invoca el nombre del ejemplo con -Cantidad 2 -Precio 9.
+
+</details>
+
+## Intermedia · Límite
+
+<details>
+<summary>Pista 1</summary>
+
+Cantidad debe ser positiva; precio cero permitido.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+4×3 es válido? y cantidad cero?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Compara caso de cálculo con caso de rechazo, no solo valor numérico.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Invoca cantidad 4 precio 3; luego cantidad 0, registra error aparte.
+
+</details>
+
+## Difícil · Nombre
+
+<details>
+<summary>Pista 1</summary>
+
+El módulo exporta su función; Get-Command verifica nombre disponible.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué productos resultan de 1×2,3×4,0×9?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Elige nombre ficticio y separa validación de cálculo.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Copia estructura del ejemplo, renombra función y exportación; importa ruta propia.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

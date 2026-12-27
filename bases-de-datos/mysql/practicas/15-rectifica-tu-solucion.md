@@ -28,3 +28,27 @@ Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir
 - **Difícil:** INSERT de producto inexistente se rechaza; registro de versión, resultado, cuentas y archivos fuera de alcance.
 
 Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.
+
+## Diagnóstico de la regla y repetición breve
+
+SHOW CREATE TABLE conserva FK; dato inválido se prueba con restricción activa, no desactivándola. Conteo igual sin cotejar filas no es suficiente.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
+
+## Modelo desarrollado de la rectificación
+
+Los resultados del apartado anterior son razonados, no una ejecución registrada. Solo usa un entorno desechable autorizado. Las líneas que empiezan con comentarios describen pasos de papel o terminal; las que tienen SQL se escriben en el cliente del motor. Cuando se indique preparar el ejemplo, conserva su estructura, en sesión nueva, y carga únicamente datos de la práctica. No uses nombres existentes en bases compartidas.
+
+~~~sql
+-- Base origen desechable nueva; si hay entorno autorizado.
+CREATE TABLE productos(id INT PRIMARY KEY,nombre VARCHAR(40)) ENGINE=InnoDB;
+CREATE TABLE movimientos(id INT PRIMARY KEY,producto_id INT NOT NULL,cantidad INT NOT NULL,FOREIGN KEY(producto_id) REFERENCES productos(id)) ENGINE=InnoDB;
+INSERT INTO productos VALUES(1,'Pan'),(2,'Jugo');
+INSERT INTO movimientos VALUES(1,1,2),(2,1,3),(3,2,7);
+SELECT producto_id,COUNT(*),SUM(cantidad) FROM movimientos GROUP BY producto_id ORDER BY producto_id;
+SELECT COUNT(*),SUM(cantidad) FROM movimientos;
+-- Terminal: mysqldump --single-transaction --no-tablespaces -u alumno_lab -p origen_lab > copia-nueva.sql
+-- Terminal: mysql -u alumno_lab -p destino_lab < copia-nueva.sql
+-- En destino vacío restaurado, confirmar DATABASE() y cotejar las mismas consultas y SHOW CREATE TABLE movimientos;
+-- Solo en destino ficticio, prueba inválida: INSERT INTO movimientos VALUES(4,99,1); espera rechazo y vuelve a SELECT.
+~~~

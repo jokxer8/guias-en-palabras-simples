@@ -1,10 +1,12 @@
 # 01 · Compila tu primer PDF
 
+[Preparación inicial: lectura o laboratorio](../PREPARA-TU-ENTORNO.md)
+
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## Recupera y prepara
+## Observa y prepara
 
-Identifica la extensión .tex, qué texto aparece, dónde se escribe cada orden. Responde antes de consultar el ejemplo.
+Imagina una nota de texto y su versión impresa. Qué parte usarías como título y cuál como párrafo? No necesitas saber todavía qué es .tex; lo aprenderás aquí.
 
 Un documento tiene instrucciones y contenido. La barra invertida inicia un comando. `\usepackage[T1]{fontenc}` selecciona codificación de fuente: los corchetes contienen la opción, las llaves el nombre del paquete. Guarda como texto UTF-8. `-halt-on-error` detiene la compilación ante un error. Comprueba primero `pdflatex --version` y `kpsewhich article.cls`; si faltan, no instales nada para esta práctica.
 
@@ -73,9 +75,12 @@ Recibes dos copias ficticias: una fuente que termina justo después de la frase 
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Identifica texto literal. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar ficha de aula con otro tema y compara dos resultados.
-- 30 días: practica documento que no se puede abrir con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Bosqueja fuente con sección Aula y frase «Está abierta»; predice qué texto se imprime y qué llaves no.
+- **7 días:** resuelve la recuperación de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Fuente .tex, clase, entorno y compilador.
+- **30 días:** completa la transferencia de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 
@@ -85,4 +90,5 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 [Referencia oficial](https://www.latex-project.org/help/documentation/) · [Ver qué sigue](../PLAN-MAESTRO.md)
 
-**Siguiente:** [02 · Prepara la portada de tu primer informe](02-prepara-la-portada-de-tu-primer-informe.md).
+
+**Siguiente:** [Siguiente · capítulo 02](02-prepara-la-portada-de-tu-primer-informe.md) cuando hayas terminado las prácticas.

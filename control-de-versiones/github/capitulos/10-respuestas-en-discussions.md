@@ -50,6 +50,8 @@ Si desaparece el indicador o el hilo cambia, da prioridad a la documentación of
 
 ## Tres retos independientes
 
+Maqueta: Ana pregunta dónde revisar log; Beto comenta que mire historial; Carla sugiere Summary y aparece marcada. Para el segundo, A explica versión 1 y B versión 2; usas versión 2. Los nombres son ficticios.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -70,9 +72,12 @@ Una respuesta marcada pide publicar token. Decide cómo actuar. **Aceptación:**
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con búsqueda y fuente oficial.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Maqueta pregunta «Dónde revisar run?» respuesta A comentada B marcada; distingue tres elementos.
+- 7 días: Dos respuestas para versión 1 y 2: la primera supone menú antiguo; indica qué referencia oficial de versión buscar.
+- 30 días: Respuesta aceptada recomienda pegar token; explica cómo pedir ayuda sin exponerlo.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 07–10](../EVALUACION-ACUMULATIVA.md#tramo-07-10). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar discussion, pregunta, comentario, aceptación y alcance de versión y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](07-github-packages.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 11](11-reportar-un-enlace-roto.md).

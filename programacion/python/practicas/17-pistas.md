@@ -8,7 +8,7 @@ Abre una pista por vez y vuelve a intentar la actividad antes de abrir la siguie
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Recuerda funciones y excepciones.
+La función recibe textos y devuelve total de minutos positivos y cantidad de inválidos; int puede fallar.
 
 </details>
 
@@ -20,7 +20,7 @@ Recuerda funciones y excepciones.
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Organiza los datos, la regla y los casos antes de programar.
+Sigue los acumuladores con 20 y 15 antes de llegar a tres, -5 y 0; verifica qué datos cuentan como rechazo.
 
 </details>
 
@@ -35,7 +35,7 @@ Inicializa ambos contadores antes de recorrer la lista. Convierte cada texto den
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Recuerda diccionarios y normalización.
+strip quita los espacios extremos; lower unifica mayúsculas y minúsculas; no cambies la lista original.
 
 </details>
 
@@ -47,7 +47,7 @@ Recuerda diccionarios y normalización.
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Organiza los datos, la regla y los casos antes de programar.
+Transforma Papel, papel y TINTA en una variable nueva por vuelta; antes de aumentar, pregunta si la clave normalizada ya existe.
 
 </details>
 
@@ -62,7 +62,7 @@ Guarda la versión limpia de cada categoría en otra variable, no en la lista or
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Recuerda archivos y excepciones.
+Cada línea de pedidos.txt es texto; una lectura que falla no tiene un total confiable.
 
 </details>
 
@@ -74,7 +74,7 @@ Recuerda archivos y excepciones.
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Organiza los datos, la regla y los casos antes de programar.
+Separa archivo con 3, cinco, 2, 0 de archivo vacío y ausente; prepara los tres contadores en la función de revisión.
 
 </details>
 

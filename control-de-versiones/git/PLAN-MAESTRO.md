@@ -36,6 +36,17 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 
 **Fuentes:** [tutorial oficial de Git](https://git-scm.com/docs/gittutorial) y, como apoyo complementario, [Git Notes for Professionals](https://goalkicker.com/GitBook/) (GoalKicker y colaboradores de Stack Overflow Documentation).
 
-## Evaluación acumulativa 3.0
+## Evaluación acumulativa 3.1
 
 Al terminar cada tramo utiliza la [evaluación acumulativa](EVALUACION-ACUMULATIVA.md). Los nuevos retos de cada capítulo incluyen ayuda gradual y rectificación separadas. La secuencia y total de capítulos se mantienen; publicación, ejecución técnica y validación pedagógica son estados distintos.
+
+
+## Recorrido de comprobación 3.1
+
+Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, vuelve al capítulo correspondiente e intenta el caso alternativo. No se bloquea el acceso a capítulos posteriores.
+
+- [01–03 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-01-03); [inicio del tramo](capitulos/01-primer-historial-local.md).
+- [04–06 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-04-06); [inicio del tramo](capitulos/04-crea-una-rama-local.md).
+- [07–10 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-07-10); [inicio del tramo](capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md).
+
+[Matriz de conocimientos](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).

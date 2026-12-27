@@ -102,16 +102,13 @@ Dos equipos miden [2 3 2] y [5 1 4] en tres días. Usa dos subgráficas y justif
 
 **Aceptación:** Representa ambas series con los mismos índices; explica qué cambia al intercambiar dos datos y documenta cómo detectar longitud de ejes incompatible.
 
-### Evaluación acumulativa
-
-Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba dos paneles con pares, unidades y máximo correcto. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Dibuja días [1 2 3] y personas [4 9 3], señala máximo.
+- En 7 días: Grafica dos paneles con [4 7 10 5] y [3 3 6 8]; cambia 10 a 2 y localiza máximo.
+- En 30 días: En dos paneles compara [1 4 2] con [6 3 8], intercambia últimos valores de segunda y explica el cambio; prueba longitudes 3 y 2.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
@@ -123,3 +120,13 @@ Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#m
 Fuentes: [plot](https://www.mathworks.com/help/matlab/ref/plot.html) · [subplot y recomendación de tiledlayout](https://www.mathworks.com/help/matlab/ref/subplot.html).
 
 [← Capítulo 07](07-vectorizacion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Transformaciones, imágenes y gráficos 3D
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+## Antes de pasar al siguiente módulo
+
+Comprueba estas capacidades: Retorno calculado para tres entradas, help y archivo; Coincidencia única no se confunde con máscara; Igualdad entre cálculo por ciclo y vector, incluido cero; Dos paneles con pares, unidades y máximo correcto.
+
+[Evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) · [Rúbrica acumulativa (100 puntos)](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo de este módulo](05-funciones-y-ayuda.md) · [Rectificación después de intentar](../practicas/EVALUACIONES-RECTIFICACION.md#modulo-2). Intenta sin ayuda; anota pistas o solución consultadas. Puedes continuar libremente, pero si faltan requisitos esenciales vuelve al tramo de refuerzo y repite con sus nuevos datos antes de declarar autonomía.
+
+[Volver al índice de la guía](README.md).

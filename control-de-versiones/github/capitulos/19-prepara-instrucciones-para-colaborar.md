@@ -53,6 +53,8 @@ Las instrucciones explican las reglas del proyecto; la plantilla recoge datos pa
 
 ## Tres retos independientes
 
+Ejemplo reporte: revisión A y README con enlace a archivo ausente. Propuesta PR4 corrige docs/guia.md. En difícil, solo revisaste el documento en Linux; la aplicación de ejemplo requiere Windows y no fue ejecutada.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -73,9 +75,12 @@ Contribuidor no puede ejecutar por plataforma: define política honesta. **Acept
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con plantillas y evidencia.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Redacta guía para informar un enlace roto de un repositorio ficticio.
+- 7 días: Incluye cómo probar README→docs/manual.md en revisión propia y registrar salida.
+- 30 días: Una contribución para Windows se leyó en Linux sin ejecutar; pide evidencia sin fingir soporte.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 19–20](../EVALUACION-ACUMULATIVA.md#tramo-19-20). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 20](20-integra-y-demuestra-tu-entrega.md).

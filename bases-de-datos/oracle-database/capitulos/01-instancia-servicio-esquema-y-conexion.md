@@ -1,12 +1,12 @@
 # 01 · Instancia, servicio, esquema y conexión
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-consulta-inicial-dual-y-tipos.md)
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
-Necesitas cliente SQL y una sesión autorizada de Oracle Database de prueba. Usa un esquema desechable y verifica conexión antes de escribir. Para DML desactiva autocommit; no experimentes en producción.
+Para la modalidad práctica necesitas cliente SQL y una sesión autorizada de Oracle Database de prueba. Si no tienes esa sesión, trabaja los ejemplos de papel de la preparación. Usa un esquema desechable y verifica conexión antes de escribir. Para DML desactiva autocommit; no experimentes en producción.
 
-Sin consultar el capítulo anterior: Qué diferencia hay entre programa cliente y base? Qué identifica una sesión? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+Fichas ficticias A usuario ALUMNO, esquema AULA_LAB, servicio PDB_LAB; B usuario LECTOR, esquema LECTURA_LAB mismo servicio. Distingue identidades y objetos. No necesitas recordar una lección precedente. Puedes responder sin equipo. Si quieres ejecutar, sigue la [preparación desde cero](../PREPARA-TU-ENTORNO.md).
 
 **Piezas que necesitas reconocer.** SELECT elige columnas; FROM DUAL proporciona una fila auxiliar; SYS_CONTEXT consulta contexto y argumentos entre comillas simples; AS da alias.
 
@@ -76,7 +76,7 @@ Al abrir cualquier sesión Oracle y antes de trabajar con objetos de un esquema.
 
 ## Tres retos independientes
 
-Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+Si estudias en papel, utiliza fichas (usuario, esquema, servicio) A (ALUMNO,AULA_LAB,PDB_LAB) y B (LECTOR,LECTURA_LAB,PDB_LAB); no son resultados observados. En laboratorio empieza cada caso en sesión autorizada. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
@@ -100,7 +100,7 @@ En una sesión autorizada, solicita el esquema y el servicio, sin la columna usu
 
 [Instancia Oracle](https://docs.oracle.com/en/database/oracle/oracle-database/26/cncpt/oracle-database-instance.html) · [SYS_CONTEXT](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/SYS_CONTEXT.html) · [DUAL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Selecting-from-the-DUAL-Table.html) · [FreeSQL](https://www.oracle.com/database/technologies/oracle-free-sql/)
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-consulta-inicial-dual-y-tipos.md)
+[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -108,9 +108,15 @@ En una sesión autorizada, solicita el esquema y el servicio, sin la columna usu
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Ficha A usuario ALUMNO, esquema AULA_LAB, servicio PDB_LAB, ficha B usuario LECTOR, esquema LECTURA_LAB mismo servicio: distingue campos.
+- **7 días:** Formula consulta SYS_CONTEXT para usuario/esquema/servicio.
+- **30 días:** Ficha C servicio NOMINA: decide no escribir; explica que cambiar esquema no concede permiso.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../evaluaciones/EVALUACIONES.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 02](02-consulta-inicial-dual-y-tipos.md).

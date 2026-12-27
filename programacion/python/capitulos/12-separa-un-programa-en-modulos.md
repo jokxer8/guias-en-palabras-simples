@@ -1,6 +1,6 @@
 # 12 · Separa un programa en módulos
 
-[← Capítulo 11](11-guarda-datos-en-json.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-crea-un-entorno-de-practica-aislado.md)
+[← Capítulo 11](11-guarda-datos-en-json.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Imagina que el programa de pedidos y el de inventario necesitan calcular etiquetas. Si ambos repiten la misma fórmula y mañana cambia, deberías corregir dos archivos. Puedes poner la fórmula en un archivo propio y utilizarla desde distintos programas. Hoy aprenderás a separar una función reutilizable de las instrucciones que muestran resultados, y a decidir cuándo se ejecutan estas últimas.
 
@@ -22,6 +22,15 @@ Intenta responder sin mirar la solución. Si no puedes, vuelve a la referencia y
 - Usa siempre nombres de módulos propios que no coincidan con herramientas de Python (por ejemplo `csv.py`, `json.py`). No importes código desconocido: Python ejecuta instrucciones de nivel superior cuando lo carga. Para estas prácticas `from` no es necesario; mantenemos los nombres completos con `import` y punto. `>=` significa mayor o igual; `except ValueError` atiende la conversión fallida. `+=` actualiza un acumulador con la suma.
 
 ![Ejecutar calculos.py muestra su prueba; importarlo desde prepara_etiquetas.py deja disponible la función sin mostrar esa prueba.](../assets/mapa-12.svg)
+
+También puedes importar una sola función: `from calculos import etiquetas`. A diferencia de `import calculos`, ahora puedes llamar `etiquetas(4)` sin escribir el nombre del módulo ni el punto. Es una forma alternativa; si dos módulos tienen funciones con el mismo nombre, la forma completa evita confundirlas. No ejecutes ambas variantes dentro del ejemplo principal. En otro archivo de práctica, una vez creado `calculos.py`, escribe solo:
+
+~~~python
+from calculos import etiquetas
+print(etiquetas(2))
+~~~
+
+Predice el resultado y comprueba que el mensaje de prueba protegido por `if __name__ == "__main__":` no aparece al importar.
 
 ### ¿Por qué?
 
@@ -121,7 +130,11 @@ Un cliente ficticio quiere sumar cantidades positivas de un CSV de dos campos. C
 
 ¿Puedes explicar la regla, anticipar una salida, modificar un dato, corregir un error y justificar por qué el resultado cumple el encargo? Registra si lo resolviste sin ayuda, con una pista conceptual, varias pistas, solución o después de repetir. Si no coincide, observa el síntoma, formula dos causas posibles, revisa la línea o dato correspondiente, cambia una cosa y prueba de nuevo. Si necesitas copiar el procedimiento, vuelve a practicar con otros datos.
 
-**Repaso acumulativo (propuesta):** En 24 h escribe un módulo y una llamada sin consultar. En 7 días separa entrada/salida de una regla de validación. En 30 días modifica una regla compartida en un pequeño proyecto y prueba ambos consumidores.
+**Repaso posterior:**
+
+- **24 h:** Crea modulo cajas.py con función unidades(cajas) que multiplica por 5 y otro archivo que la llama con 2.
+- **7 días:** Dos consumidores necesitan etiquetas para 2 y 4 cajas, 3 por caja. Cambia la regla compartida a 4 y ejecuta ambos sin editarlos.
+- **30 días:** Un módulo `precios.py` imprime «Prueba» al importarse y dos clientes repiten la antigua tarifa 7. Separa la función y la demostración protegida; prueba ambos clientes con 2 y 0 cajas al cambiar tarifa a 9.
 
 **Validación 3.0 (27/12/2026):** 9 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente. Se conserva la comprobación histórica separada.
 
@@ -129,4 +142,15 @@ Un cliente ficticio quiere sumar cantidades positivas de un CSV de dos campos. C
 
 Fuente: [Tutorial de Python: módulos y ejecución como programa](https://docs.python.org/3/tutorial/modules.html#executing-modules-as-scripts).
 
-[← Capítulo 11](11-guarda-datos-en-json.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-crea-un-entorno-de-practica-aislado.md)
+[← Capítulo 11](11-guarda-datos-en-json.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+
+## Antes del siguiente módulo · evaluación acumulativa
+
+Ya trabajaste lectura segura, campos, conversión, CSV/JSON y módulos sin efectos accidentales. Demuestra estas capacidades sin mirar la rectificación antes de continuar: [resuelve la evaluación de los capítulos 09–12](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-c). Usa la [rúbrica general](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Puedes utilizar apuntes de lecciones, pero anota toda ayuda; consultar la solución no cuenta como intento autónomo. Si no logras resolver, [refuerza el capítulo 10](10-lee-una-tabla-csv.md) y vuelve a intentar. No necesitas bloquear la navegación.
+
+Cuando estés listo, [continúa con el capítulo 13](13-crea-un-entorno-de-practica-aislado.md).
+
+**Comprobación del puente 3.1:** se ejecutó el nuevo ejemplo Python incluido en esta lección en Python 3.12.16/Linux, mediante [verificador de evaluaciones y puentes](../practicas/verificar_evaluaciones_3_1.py); las otras variantes nuevas de repaso no se certifican por este resultado.

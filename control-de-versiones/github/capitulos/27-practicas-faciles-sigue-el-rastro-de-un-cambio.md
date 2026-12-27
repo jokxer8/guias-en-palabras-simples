@@ -64,6 +64,8 @@ Un paquete es algo que se distribuye o instala; puede tener una versión y una p
 
 ## Tres retos independientes
 
+Issue2 enlace roto, PR7 fusionado, prueba no registrada. Release v1 apunta A solo con README; PR8 añade manual en B. Difícil: tablero Hecho, hito cerrado, tag v1→A, main→B.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -84,9 +86,12 @@ Tablero Hecho, hito cerrado y etiqueta vieja: redacta diagnóstico. **Aceptació
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con repositorio, issue, PR, hito y entrega.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Issue 9 abierto y PR10 fusionado; indica prueba necesaria para cierre.
+- 7 días: Release v0.2 apunta A; B agrega manual. Determina contenido visible al descargar v0.2.
+- 30 días: Tablero Hecho, hito cerrado, etiqueta anterior: clasifica evidencia sin anunciar nueva entrega.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluaciones por tramos](../EVALUACION-ACUMULATIVA.md). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 28](28-practicas-intermedias-prepara-una-contribucion-revisable.md).

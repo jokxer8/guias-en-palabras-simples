@@ -1,31 +1,28 @@
 # 08 · Rectifica tu solución
 
-[← Capítulo](../capitulos/08-intercambia-datos-json-y-xml.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/08-intercambia-datos-json-y-xml.md) · [Pistas](08-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Ficha</summary>
 
-Ambas conservan Papel y 8 con la configuración del ejemplo; representa datos, no instancia original.
-
-</details>
-
-<details><summary>Reto intermedio · Solución orientativa</summary>
-
-Declara [DataMember] public string Unidad { get; set; } y cambia el objeto inicial a new Ficha { Nombre = "Marcadores", Cantidad = 3, Unidad = "caja" }. Agrega Console.WriteLine(copia.Unidad); en cada bloque después de Cantidad. Se esperan Marcadores, 3, caja en ambas copias. Si retiras DataMember, la propiedad no forma parte de ese contrato JSON y su valor queda null al recuperar JSON; XML aún la incluye porque es pública y tiene lectura y escritura.
-
-**Comprobación:** resultado esperado por revisión documental; ejecución pendiente.
+Papel/8 en ambos. Si solo inspeccionas fichero sin leerlo, falta cotejo de recuperación.
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
+<details>
+<summary>Intermedia · Unidad</summary>
 
-JSON DataContract omite miembro sin atributo en clase DataContract; XML puede conservar propiedad pública; revisar las dos copias recuperadas.
-
-**Diagnóstico orientativo:** Una propiedad desaparece en JSON: inspecciona atributos de contrato y deserialización, no edites el archivo a mano.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
+Con atributo, ambos Marcadores/3/caja; sin atributo, JSON omite Unidad y al leer puede ser null, XML la conserva si propiedad pública serializable. Si el comportamiento difiere, revisa tipo de serializer.
 
 </details>
 
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+<details>
+<summary>Difícil · Cero</summary>
+
+Cantidad 0 recuperada, Unidad aparece con atributo y se omite en JSON sin él; XML público la conserva según serializer del ejemplo. Registra valores efectivamente recuperados, no inventes pruebas.
+
+</details>
+
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

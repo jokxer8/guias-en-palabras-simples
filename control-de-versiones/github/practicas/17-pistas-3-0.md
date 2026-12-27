@@ -1,83 +1,95 @@
-# Pistas del capítulo 17 · revisión 3.0
+# Pistas · Capítulo 17
 
 [Volver al capítulo](../capitulos/17-resuelve-un-conflicto.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Conflicto surge cuando Git no combina cambios automáticamente; marcadores delimitan versiones; resolución exige acuerdo de contenido.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+El resultado debe expresar el acuerdo, no conservar marcadores.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Si ambos propusieron hora 12 acordada, qué línea final queda?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Dibuja dos versiones y una línea de resultado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Hora: ... sin <<<< ni >>>>.
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Conflicto surge cuando Git no combina cambios automáticamente; marcadores delimitan versiones; resolución exige acuerdo de contenido.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Combinar campos puede requerir elegir partes de cada rama.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué cambia una rama y qué cambia otra?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos: base Sala A Hora 12, propuesta Sala B, propuesta Hora 13.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Sala: ...; Hora: ...; quitar marcas.
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Conflicto surge cuando Git no combina cambios automáticamente; marcadores delimitan versiones; resolución exige acuerdo de contenido.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Verde técnico no es acuerdo editorial.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Hora 11 o 12: cuál fue aprobada?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si quedan marcadores visibles o acuerdo ambiguo, no fusionar.
+Anota ambas y evidencia faltante; evita resolver sin criterio.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Fusión pendiente: falta acuerdo sobre ...»
 
 </details>

@@ -58,9 +58,9 @@ Volver a la base no integra ni borra tu ensayo. No uses opciones de forzado si G
 
 **Fuente de consulta:** [Manual oficial de Git](https://git-scm.com/docs/git-switch).
 
-[Siguiente: 05 · Integra una rama y comprueba qué llegó](05-integra-una-rama-y-comprueba-que-llego.md)
-
 ## Tres retos independientes
+
+Llama base a la rama de partida en esta maqueta; usa el nombre real que muestra Git al ejecutar en una carpeta desechable. Para el difícil, edita una línea «Prueba» sin preparar ni registrar.
 
 Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
@@ -82,9 +82,12 @@ Un colega abre la base pero el cambio sigue sin registrar; explica por qué no b
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con estado limpio y registro.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Dibuja rama base y ensayo nacidas del mismo registro A; abre ensayo y vuelve sin cambios.
+- 7 días: En ensayo registra «Notas» y conserva la versión base intacta; compara los dos historiales.
+- 30 días: Un archivo editado sin registrar aparece al cambiar rama; distingue qué está en historial y conserva edición sin forzar cambio.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 04–06](../EVALUACION-ACUMULATIVA.md#tramo-04-06). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 05](05-integra-una-rama-y-comprueba-que-llego.md).

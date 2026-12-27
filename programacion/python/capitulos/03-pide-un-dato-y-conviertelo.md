@@ -100,9 +100,9 @@ print("Objetos:", total)
 
 - Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
 - Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
-- Al día siguiente: Pide una cantidad entera y muéstrala sin cambiar el archivo.
-- En siete días: Pregunta anchura y largo enteros y calcula un área.
-- En treinta días: Lee el último renglón de un error provocado por una entrada no entera y distingue dónde falló.
+- **24 h:** Pregunta cuántas cajas hay; cada caja contiene 7 lápices. Ensaya 2 y 0.
+- **7 días:** Pregunta el número de mesas y personas por mesa; prueba 4 y 6, luego 2 y 3 sin editar el código. Explica por qué conviertes las dos entradas.
+- **30 días:** Una app que dice «Total: 5555» con 4 entradas de 5 pesos necesita corregirse. Escribe instrucciones de lectura aún sin manejo de letras: prueba 4 y registra qué falla si escribes cuatro.
 
 Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
 
@@ -112,4 +112,8 @@ Los plazos son orientativos; cambia de contexto y revisa la solución solo despu
 
 Fuentes: [Funciones integradas de Python](https://docs.python.org/3/library/functions.html#input) y [referencia de `int()`](https://docs.python.org/3/library/functions.html#int). Referencia de recorrido: *Python Notes for Professionals*, sección 1.7.
 
-[← Capítulo 02](02-guarda-datos-y-calcula-un-resultado.md) · [Siguiente: 04 · Toma decisiones con if](04-toma-decisiones-con-if.md)
+[← Capítulo 02](02-guarda-datos-y-calcula-un-resultado.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 04](04-toma-decisiones-con-if.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-a).

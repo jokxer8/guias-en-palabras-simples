@@ -1,38 +1,98 @@
-# 10 · Pistas
+# 10 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/10-previsualiza-cambios-y-cuida-credenciales.md) · [Rectificación](10-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Renombrado
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Para qué sirve comprobar una ruta? Qué diferencia hay entre acción y previsión?
+WhatIf simula la acción del cmdlet que lo admite.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. WhatIf anuncia acción sin ejecutarla cuando el cmdlet la admite; -NewName indica nuevo nombre; usa únicamente directorio ficticio, nunca claves reales.
+Cuál nombre debe continuar después de simular?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Guarda la lista de nombres antes.
 
 </details>
 
-No consultes la [rectificación](./10-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Rename-Item con -LiteralPath y -NewName, agrega -WhatIf.
+
+</details>
+
+## Intermedia · Dos archivos
+
+<details>
+<summary>Pista 1</summary>
+
+El cambio simulado de uno no altera el otro.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+cita y agenda siguen antes/después?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Guarda ambos nombres y comprueba Test-Path de nota.txt.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Previsualiza cita→nota; lista toda carpeta y compara.
+
+</details>
+
+## Difícil · Dos nombres
+
+<details>
+<summary>Pista 1</summary>
+
+Dos previsualizaciones separadas deben conservar la misma fuente.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Elige ruta a.txt y alternativas b.txt/c.txt.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra lista inicial y final de cada intento, sin datos de credenciales.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Ejecuta ambos Rename-Item -WhatIf sobre a.txt; no hagas el cambio real.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

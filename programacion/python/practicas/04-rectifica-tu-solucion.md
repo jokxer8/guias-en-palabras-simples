@@ -45,3 +45,6 @@ else:
 Con −1 y 0 no hay total; con 1 y 3 hay 9 y 27. El código inicial compara con cero, por lo que admite cero; la regla del negocio exige al menos una.
 
 **Rectificación:** conserva resultado observado, explicación de discrepancias y corrección. Si tu respuesta no cumple un requisito, cambia una cosa y vuelve a comprobar. Validación: 10 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.
+
+
+**Comprobación para repetir sin ayuda:** Para la rifa cobrar con cero revela una comparación mal situada; para la sala rechazar 6 revela un límite exclusivo incorrecto. Prueba un almacén con capacidad 3 y solicitudes 2,3,4 antes de añadir otras reglas.

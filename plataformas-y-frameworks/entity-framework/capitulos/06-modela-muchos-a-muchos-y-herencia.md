@@ -17,7 +17,7 @@ Un centro comunitario ofrece talleres y material didáctico. Una persona puede p
 
 - Una relación muchos a muchos no cabe en una sola clave externa por persona. Su **tabla de unión** almacena pares de claves, uno por vínculo.
 - `HasMany(t => t.Participantes).WithMany(p => p.Talleres)` declara colecciones en los dos sentidos. `Map(m => { ... })` configura la tabla y las claves: ToTable le da nombre, MapLeftKey y MapRightKey nombran las columnas asociadas al primer y segundo tipo. Las llaves agrupan varias instrucciones de configuración de la lambda.
-- `new List<Participante> { persona }` crea una colección con una referencia ya existente. No es otra persona; una misma instancia puede pertenecer a varias colecciones. 
+- `new List<Participante> { persona }` crea una colección con una referencia ya existente. No es otra persona; una misma instancia puede pertenecer a varias colecciones.
 - La **herencia** permite que Manual sea un tipo particular de Recurso. Los dos puntos en `class Manual : Recurso` indican la clase base. Manual recibe Id y Titulo y añade Paginas.
 - EF6 por defecto usa una tabla por jerarquía (TPH): tanto Recurso como Manual se guardan en una tabla, con una columna Discriminator para distinguir tipos. `modelo.Entity<Manual>()` incluye explícitamente la clase derivada.
 - `Include(t => t.Participantes)` pide a EF6 cargar los participantes junto con el taller; no dependemos de carga diferida. Single selecciona una única fila que cumple la condición; si hay cero o varias, lanza una excepción. Usamos nombres únicos en el conjunto ficticio. Count sin paréntesis es la cantidad de elementos de una colección cargada; Count() cuenta resultados de una consulta. OfType<Manual>() filtra por tipo de entidad.
@@ -167,9 +167,12 @@ Crea dos usuarios, dos cursos: A ambos, B solo primero; añade un Manual y dos r
 ### Comprueba lo aprendido y vuelve a practicar
 
 - Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Dibuja usuarios U1/U2, cursos C1/C2, enlaces U1-C1,U1-C2,U2-C2 y Manual R1, recurso R2; recuenta por curso y tipo.
+- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Muchos-a-muchos, tabla de unión y herencia TPH.
+- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
@@ -181,3 +184,5 @@ Crea dos usuarios, dos cursos: A ambos, B solo primero; añade un Manual y dos r
 Fuentes: [Fluent API: relaciones EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/relationships) · [Mapeo de tipos y herencia EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/types-and-properties) · [Cargar entidades relacionadas](https://learn.microsoft.com/en-us/ef/ef6/querying/related-data).
 
 [← Capítulo 05](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-aplica-migraciones-con-respaldo.md)
+
+**Siguiente:** [Siguiente · capítulo 07](07-aplica-migraciones-con-respaldo.md) cuando hayas terminado las prácticas.

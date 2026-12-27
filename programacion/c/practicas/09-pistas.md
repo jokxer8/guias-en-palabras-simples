@@ -60,14 +60,7 @@ crea dos objetos y pasa direcciones
 <details>
 <summary>Pista 4</summary>
 
-mostrar(&a)
-
-</details>
-
-<details>
-<summary>Pista 5</summary>
-
-mostrar(&b).
+mostrar(&a); mostrar(&b).
 
 </details>
 

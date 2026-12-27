@@ -19,3 +19,14 @@
 13. [Prácticas difíciles: construye y prueba un gestor de tareas](13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md)
 
 **Cierre:** la ruta termina con la práctica avanzada.
+
+
+## Recorrido recomendado 3.1: evalúa antes de avanzar
+
+| Capítulos | Encargo | Refuerzo |
+|---|---|---|
+| 01–05 | [Evaluación acumulativa](../evaluaciones/EVALUACIONES.md#evaluacion-1) | [Capítulo 03](03-toma-decisiones-y-valida-texto-con-tryparse.md) |
+| 06–10 | [Evaluación acumulativa](../evaluaciones/EVALUACIONES.md#evaluacion-2) | [Capítulo 08](08-filtra-y-ordena-datos-con-linq.md) |
+| 11–13 | [Evaluación acumulativa](../evaluaciones/EVALUACIONES.md#evaluacion-3) | [Capítulo 12](12-practicas-intermedias-combina-listas-clases-y-archivos.md) |
+
+Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.md) para identificar requisitos y evidencias. La revisión editorial no certifica ejecución ni competencia de estudiantes.

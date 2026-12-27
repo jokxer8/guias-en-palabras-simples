@@ -1,6 +1,6 @@
 # 05 · Fechas, listas, arreglos y enumeraciones
 
-[← Capítulo 04](04-decisiones-y-cortocircuito.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-bucles-y-diccionarios.md)
+[← Capítulo 04](04-decisiones-y-cortocircuito.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Representar días, cupos fijos, citas variables y estados con tipos claros.
 
@@ -115,10 +115,10 @@ Registra 2 turnos [20,40], lista de 2 nombres y enum Disponible/Ocupada; añade 
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba date.AddDays, índice, recuento y estado Enum. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Con fecha 30 abril 2027 y turnos [20,35], imprime día siguiente y segundo turno.
+- En 7 días: Lista tres grupos G1/G2/G3, turnos [10,25] para 31 marzo 2027 y estado Disponible; cambia a Ocupada.
+- En 30 días: Dos turnos [10,50] y nombres A,B; añade C, cambia estado con Enum y compara Length y Count.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 - [Pistas](../practicas/05-pistas.md)
@@ -130,4 +130,8 @@ Registra 2 turnos [20,40], lista de 2 nombres y enum Disponible/Ocupada; añade 
 
 Fuentes: [Arrays](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/arrays/index) · [Collections](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/concepts/collections) · [Enum](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/constants-enums/how-to-declare-enumerations) · [DateTime](https://learn.microsoft.com/en-us/dotnet/api/system.datetime). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 04](04-decisiones-y-cortocircuito.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-bucles-y-diccionarios.md)
+[← Capítulo 04](04-decisiones-y-cortocircuito.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 06](06-bucles-y-diccionarios.md) después de intentar las prácticas.

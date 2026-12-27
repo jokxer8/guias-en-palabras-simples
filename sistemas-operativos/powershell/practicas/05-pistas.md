@@ -1,38 +1,98 @@
-# 05 · Pistas
+# 05 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/05-filtra-objetos-y-exporta-csv.md) · [Rectificación](05-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Tope
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué significa pipeline? Qué diferencia hay entre objetos y texto?
+-le incluye valor exacto.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Where-Object ejecuta el bloque de filtro; $_ representa objeto actual, -le incluye límite; Export-Csv produce archivo y Import-Csv lo reconstruye con propiedades de texto.
+Cuáles de X2,Y6,Z4 no superan 4?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Marca cada ficha y conserva nombre solamente.
 
 </details>
 
-No consultes la [rectificación](./05-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Where-Object con Cantidad -le 4 y luego Select-Object Nombre.
+
+</details>
+
+## Intermedia · Exportación
+
+<details>
+<summary>Pista 1</summary>
+
+La salida CSV debe estar fuera de carpeta de origen.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+A1,B5,C6: qué filas superan criterio?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Conserva tabla de nombres y cantidad, destino nuevo y recuento.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Filtra, exporta con encabezados, reimporta y mide Count.
+
+</details>
+
+## Difícil · Comparación
+
+<details>
+<summary>Pista 1</summary>
+
+Import-Csv devuelve cantidades como texto.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Tope 5 incluye 0,5 y tope 10 incluye todos?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Dibuja dos tablas: A0,B5,C6,D10 y diferencia esperada.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Exporta a dos destinos nuevos; al reimportar convierte cantidad mediante [int] antes de comparar.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

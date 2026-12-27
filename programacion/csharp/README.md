@@ -10,7 +10,7 @@ Un gestor de tareas con .NET.
 
 ## Antes de empezar
 
-Un editor y el SDK de .NET. Puedes usar PowerShell o Bash.
+No necesitas saber programar. Usa un editor, un SDK de .NET 8 o posterior y una carpeta vacía autorizada. Si no dispones del entorno todavía puedes anticipar las salidas y practicar razonamiento; registra ejecución pendiente. [Prepara tu entorno](PREPARA-TU-ENTORNO.md) sin usar infraestructura real.
 
 ## Empieza aquí
 
@@ -55,3 +55,15 @@ Los ejemplos son propios. Para ampliar: [C# Notes for Professionals (GoalKicker)
 ## Evaluaciones acumulativas 3.0
 
 [Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–05, 06–10, 11–13. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+
+[Prepara .NET sin modificar otros proyectos](PREPARA-TU-ENTORNO.md).
+
+## Recorrido recomendado 3.1: evalúa antes de avanzar
+
+| Capítulos | Encargo | Refuerzo |
+|---|---|---|
+| 01–05 | [Evaluación acumulativa](evaluaciones/EVALUACIONES.md#evaluacion-1) | [Capítulo 03](capitulos/03-toma-decisiones-y-valida-texto-con-tryparse.md) |
+| 06–10 | [Evaluación acumulativa](evaluaciones/EVALUACIONES.md#evaluacion-2) | [Capítulo 08](capitulos/08-filtra-y-ordena-datos-con-linq.md) |
+| 11–13 | [Evaluación acumulativa](evaluaciones/EVALUACIONES.md#evaluacion-3) | [Capítulo 12](capitulos/12-practicas-intermedias-combina-listas-clases-y-archivos.md) |
+
+Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.md) para identificar requisitos y evidencias. La revisión editorial no certifica ejecución ni competencia de estudiantes.

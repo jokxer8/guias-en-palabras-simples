@@ -1,4 +1,88 @@
-# 12 · Pistas
+# Pistas · 12 · Separa roles, privacidad y operación
+
+[Regresa al enunciado](../capitulos/12-separa-roles-privacidad-y-operacion.md) · [Rectifica después del intento](12-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Vista proyecta columnas
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué dato no debe salir?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Construye vista sin coste_interno
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): CREATE VIEW dbo.insumos_almacen AS SELECT codigo,existencias FROM dbo.insumos
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Permiso debe probarse con identidad limitada
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué consulta debe denegarse?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara lectura de vista y tabla de origen
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): GRANT SELECT ON OBJECT::dbo.insumos_almacen TO ...
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Admin puede leer de todos modos
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Si ambas funcionan, qué identidad y roles revisas?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Verifica permisos efectivos sin conceder más
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): EXECUTE AS USER=...; consulta positiva, negativa; REVERT
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [Capítulo](../capitulos/12-separa-roles-privacidad-y-operacion.md)
 
@@ -6,33 +90,4 @@ La vista de almacén solo presenta las dos columnas necesarias. La prueba negati
 
 Anota tu predicción antes de consultar la [solución](12-rectifica-tu-solucion.md).
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-VIEW define consulta; rol recibe permisos específicos; cuenta administradora no sirve para demostrar rechazo.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Puede una aplicación que oculta columnas proteger datos si la cuenta tiene acceso a la tabla? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Diseña vista con código y existencias. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: CREATE VIEW solo columnas necesarias. Completa solo los nombres y valores del caso.
-- Intermedia: Permiso SELECT solo vista. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Comprobar rol y propiedad ante permiso inesperado. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

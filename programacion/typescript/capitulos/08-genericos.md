@@ -79,7 +79,7 @@ Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies e
 
 #### 1 · Fácil — comprensión
 
-Define `primero<T>(a:T,b:T):T` que devuelve a y prueba números y textos.
+Define `primero<T>(a:T,b:T):T` que devuelve a y prueba (3,9) y ("azul","verde").
 
 **Aceptación:** Define un único parámetro T y conserva tipos distintos en dos llamadas; confirma el valor elegido.
 
@@ -91,22 +91,19 @@ Diseña una función genérica reemplazarSi que reciba dato original, reemplazo 
 
 #### 3 · Difícil — creación y diagnóstico
 
-Crea `ultimoSi<T>` que devuelve segundo cuando está activo; úsala con objetos que comparten estructura nombre y cantidad y con números; prueba una incompatible con `<number>` por separado.
+Crea `ultimoSi<T>` que devuelve segundo cuando está activo; úsala con { nombre: "A", cantidad: 2 }, { nombre: "B", cantidad: 5 } y con los números 3 y 7; prueba activo y no activo en ambos casos y una llamada incompatible con `<number>` por separado.
 
 **Incidencia sin causa revelada:** Una llamada mezcla valores y no hay diagnóstico en Node. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
 
 **Aceptación:** Usa el mismo selector para una estructura y números, comprueba el tipo que retorna sin conversión forzada y registra un diagnóstico estático real o pendiente.
 
-### Evaluación acumulativa
-
-Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba mismo T se conserva por llamada, diagnóstico real o pendiente. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Define primero<T> y prueba primero<number>(5,2) y primero<string>("A","B").
+- En 7 días: Prueba reemplazarSi 8→9 con true/false, "pendiente"→"hecho" con false y llamada incompatible.
+- En 30 días: Con fichas {nombre:"Caja",cantidad:2} y {nombre:"Papel",cantidad:3}, selector activo/inactivo; prueba los tipos number y string incompatible explícito.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
@@ -118,3 +115,15 @@ Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#m
 Fuentes: [Genéricos e inferencia](https://www.typescriptlang.org/docs/handbook/2/generics.html).
 
 [← Capítulo 07](07-clases-y-composicion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Enumeraciones y guardas
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+## Antes de pasar al siguiente módulo
+
+Comprueba estas capacidades: Retorna y combina dos resultados; No muta ficha al calcular minutos/días pendientes; Dos instancias comparten tarifa, no duración; Mismo T se conserva por llamada, diagnóstico real o pendiente.
+
+[Evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) · [Rúbrica acumulativa (100 puntos)](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo de este módulo](05-funciones-y-retorno.md) · [Rectificación después de intentar](../practicas/EVALUACIONES-RECTIFICACION.md#modulo-2). Intenta sin ayuda; anota pistas o solución consultadas. Puedes continuar libremente, pero si faltan requisitos esenciales vuelve al tramo de refuerzo y repite con sus nuevos datos antes de declarar autonomía.
+
+[Volver al índice de la guía](README.md).
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.

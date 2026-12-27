@@ -1,6 +1,6 @@
 # 08 · Lee y escribe archivos de texto
 
-[← Capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 09 →](09-entiende-los-errores-y-valida-entradas.md)
+[← Capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Hasta ahora el resultado se mostraba en la terminal. Si cierras la ventana, puedes perderlo. Hoy guardarás una nota con acentos y comprobarás que puedes recuperar su contenido. Crea una carpeta nueva de práctica y conserva allí el programa y su archivo de prueba; no utilices documentos reales.
 
@@ -58,6 +58,20 @@ Lápices: 4
 
 Abre la nota también en tu editor y compara el texto. Si aparece `FileNotFoundError`, comprueba el nombre y la carpeta actual. Si aparece `IndentationError`, verifica que cada instrucción del bloque lleve cuatro espacios. La última línea no pertenece al segundo bloque.
 
+### Construye primero el texto y luego guárdalo
+
+`str(3)` devuelve el texto "3"; sumar textos con `+` los une en vez de realizar una suma numérica. `"Grupos: " + str(3) + "\nTotal: " + str(12)` construye exactamente dos líneas. Predice qué guardaría `write()` antes de ejecutarlo en una carpeta vacía.
+
+~~~python
+grupos = 3
+total = grupos * 4
+texto = "Grupos: " + str(grupos) + "\nTotal: " + str(total)
+with open("informe-prueba.txt", "w", encoding="utf-8") as archivo:
+    archivo.write(texto)
+~~~
+
+Abre el archivo en el editor y cambia el número de grupos a 0. El modo `w` reemplaza el contenido, por eso deben mantenerse solo dos líneas. No uses esta prueba con documentos existentes que quieras conservar.
+
 ### ¿Cuándo usarlo?
 
 Para conservar notas o informes pequeños. Nunca uses el modo `w` sobre un archivo original que quieras conservar.
@@ -90,7 +104,11 @@ Un cliente ficticio pide conservar el texto «Ruta A: revisión» en `entrega.tx
 
 ¿Puedes explicar la regla, anticipar una salida, modificar un dato, corregir un error y justificar por qué el resultado cumple el encargo? Registra si lo resolviste sin ayuda, con una pista conceptual, varias pistas, solución o después de repetir. Si no coincide, observa el síntoma, formula dos causas posibles, revisa la línea o dato correspondiente, cambia una cosa y prueba de nuevo. Si necesitas copiar el procedimiento, vuelve a practicar con otros datos.
 
-**Repaso acumulativo (propuesta):** En 24 h guarda una frase diferente sin mirar el ejemplo. En 7 días genera un resumen de una lista de pequeñas cantidades. En 30 días guarda, cierra, abre y compara una nota de otro contexto.
+**Repaso posterior:**
+
+- **24 h:** Guarda «Reunión: sábado» en aviso.txt en carpeta vacía; abre y compara tildes.
+- **7 días:** Guarda dos líneas con el número de cajas (2) y piezas (6 por caja); cambia cajas a 0 y reabre para confirmar que no duplicó líneas.
+- **30 días:** Una nota ficticia «Cita: jueves» termina con dos líneas iguales tras agregarla dos veces. Usa una copia de práctica y decide si necesitas reemplazar o agregar; documenta cómo conservas el original.
 
 **Validación 3.0 (27/12/2026):** 4 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente. Se conserva la comprobación histórica separada.
 
@@ -98,4 +116,15 @@ Un cliente ficticio pide conservar el texto «Ruta A: revisión» en `entrega.tx
 
 Fuente: [Tutorial oficial de Python: lectura y escritura de archivos](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files).
 
-[← Capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 09 →](09-entiende-los-errores-y-valida-entradas.md)
+[← Capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+
+## Antes del siguiente módulo · evaluación acumulativa
+
+Ya trabajaste contadores independientes, retorno de dos valores y texto persistente. Demuestra estas capacidades sin mirar la rectificación antes de continuar: [resuelve la evaluación de los capítulos 05–08](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-b). Usa la [rúbrica general](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Puedes utilizar apuntes de lecciones, pero anota toda ayuda; consultar la solución no cuenta como intento autónomo. Si no logras resolver, [refuerza el capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) y vuelve a intentar. No necesitas bloquear la navegación.
+
+Cuando estés listo, [continúa con el capítulo 09](09-entiende-los-errores-y-valida-entradas.md).
+
+**Comprobación del puente 3.1:** se ejecutó el nuevo ejemplo Python incluido en esta lección en Python 3.12.16/Linux, mediante [verificador de evaluaciones y puentes](../practicas/verificar_evaluaciones_3_1.py); las otras variantes nuevas de repaso no se certifican por este resultado.

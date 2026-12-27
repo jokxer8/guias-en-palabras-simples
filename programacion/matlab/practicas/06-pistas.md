@@ -1,39 +1,95 @@
 # 06 · Pistas graduales
 
-[← Capítulo](../capitulos/06-conjuntos-y-logica.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/06-conjuntos-y-logica.md) · [Rectifica tu solución](06-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-`intersect` trabaja con valores únicos; `ismember` indica posición por posición.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+intersect elimina repetidos
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Intersect identifica valores compartidos; setdiff depende del orden.
-2. La máscara se forma con las solicitudes como primera entrada.
-3. Combina la máscara y la comparación usando el operador elemento a elemento.
-
-
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+El 2 aparece cuántas veces en solicitudes?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Devuelve 7 una vez cuando se necesitaban todas sus posiciones: distingue conjunto único y máscara. No copies la solución; prueba una hipótesis cada vez.
+Distingue lista de IDs de máscara por posición
 
 </details>
 
-[Rectifica tu solución](06-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+ismember(A,...)
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+Setdiff responde qué no está en otro vector
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuál solicitud es 13 sin confirmar?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Construye máscara y combina con >=15
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+solicitudes(mascara & (...))
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+La máscara mantiene posiciones
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué cambia cuando 3 entra en listas?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Compara dos estados sin editar solicitudes
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+mascara = ismember(solicitudes,listas)
+
+</details>

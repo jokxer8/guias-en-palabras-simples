@@ -79,9 +79,12 @@ Una sección agregada existe en el cuerpo, pero no aparece en el índice del PDF
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Jerarquía. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar nota de agradecimiento con otro tema y compara dos resultados.
-- 30 días: practica índice anterior con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Dibuja árbol Registro, debajo Día, y una Nota final estrellada. Predice qué incluirá índice.
+- **7 días:** resuelve la recuperación de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Section, subsection, estrella e índice.
+- **30 días:** completa la transferencia de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
@@ -90,3 +93,9 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 **Validación anterior:** Revisión documental. Compilación pendiente: `pdflatex` está presente en el entorno de revisión, pero no se encontró la clase `article` ni un formato utilizable.
 
 [Documentación del Proyecto LaTeX](https://www.latex-project.org/help/documentation/) · [GoalKicker: capítulo 4](https://goalkicker.com/LaTeXBook/)
+
+## Antes de continuar: evaluación del módulo 1
+
+Acabas de practicar Section, subsection, estrella e índice. Comprueba que puedes explicar y aplicar esa idea y resolver las demás capacidades del módulo sin copiar. [Realiza la evaluación](../EVALUACIONES-ACUMULATIVAS.md#modulo-1) y aplica la [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Las pistas pueden consultarse después del primer intento, registrando el grado de ayuda; la solución se reserva para rectificar. Si no puedes justificar una respuesta, revisa [este capítulo de refuerzo](04-organiza-secciones-y-tipografia.md) y repite la [recuperación del módulo](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
+
+**Siguiente:** [Siguiente · capítulo 05](05-presenta-datos-en-tablas.md) cuando hayas terminado las prácticas.

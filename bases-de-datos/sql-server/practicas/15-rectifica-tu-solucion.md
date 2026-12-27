@@ -16,3 +16,32 @@ Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir
 - **Difícil:** CREATE USER sin login de laboratorio; GRANT SELECT ON OBJECT::dbo.Piezas; EXECUTE AS USER, lectura permitida, HAS_PERMS_BY_NAME SELECT1 UPDATE0, REVERT. No probar en cuenta administradora.
 
 Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.
+
+## Diagnóstico de la regla y repetición breve
+
+Comparar suma sin IDs no detecta fila cero omitida; RESTORE en base distinta y prueba positiva/negativa. Vuelve identidad original.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
+
+## Modelo desarrollado de la rectificación
+
+Este procedimiento es una resolución documental. Ejecuta solo si dispones de base desechable autorizada, confirma identidad y conserva las restricciones de la lección. Las instrucciones de papel o de preparación se mantienen como comentarios; adapta únicamente nombres y ubicaciones de tu propio laboratorio.
+
+~~~sql
+-- Base origen autorizada nueva:
+CREATE TABLE dbo.Piezas(id int PRIMARY KEY,nombre nvarchar(40),unidades int);
+INSERT INTO dbo.Piezas VALUES(1,N'Cable',5),(2,N'Fusible',2),(3,N'Soporte',0);
+SELECT DB_NAME();
+SELECT id,nombre,unidades FROM dbo.Piezas ORDER BY id;
+SELECT COUNT(*) AS filas,SUM(unidades) AS total FROM dbo.Piezas;
+-- Diseño de respaldo con COPY_ONLY/CHECKSUM, VERIFYONLY/FILELISTONLY y RESTORE a base nueva sin REPLACE.
+-- En destino, repetir contexto/filas/conteo/definición.
+-- Solo si cuenta desechable y administrador de laboratorio autorizados:
+CREATE USER lector_piezas_lab WITHOUT LOGIN;
+GRANT SELECT ON OBJECT::dbo.Piezas TO lector_piezas_lab;
+EXECUTE AS USER='lector_piezas_lab';
+SELECT id,nombre,unidades FROM dbo.Piezas ORDER BY id;
+SELECT HAS_PERMS_BY_NAME('dbo.Piezas','OBJECT','SELECT') AS puede_leer,HAS_PERMS_BY_NAME('dbo.Piezas','OBJECT','UPDATE') AS puede_editar;
+REVERT;
+-- SELECT1 y UPDATE0 son esperados; no ejecutes UPDATE para comprobar en producción.
+~~~

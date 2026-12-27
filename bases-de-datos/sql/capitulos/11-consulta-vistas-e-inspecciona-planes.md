@@ -70,11 +70,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Talleres 1/Sur,2/Este,3/Sur,4/Norte: consulta Este desde la vista.
+- **7 días:** Compara tabla y vista para Sur; verifica el mismo conjunto de IDs.
+- **30 días:** Con y sin índice de región, compara resultado Norte y plan. Si aparece SCAN o SEARCH, explica que plan no mide duración real.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/11-pistas.md) · [Rectifica tu solución](../practicas/11-rectifica-tu-solucion.md)
 
@@ -84,4 +88,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Documentación oficial](https://www.sqlite.org/eqp.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 16,37,47–48.
 
-[← Anterior](10-ordena-y-detecta-duplicados.md) · [Siguiente →](12-consulta-con-parametros-y-permisos-minimos.md)
+[← Anterior](10-ordena-y-detecta-duplicados.md)
+
+**Siguiente, después de practicar:** [Capítulo 12](12-consulta-con-parametros-y-permisos-minimos.md).

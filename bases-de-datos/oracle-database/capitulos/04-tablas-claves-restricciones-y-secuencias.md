@@ -1,6 +1,6 @@
 # 04 · Tablas, claves, restricciones y secuencias
 
-[← Capítulo 03](03-fechas-texto-y-null.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-combinaciones-paginacion-y-cte.md)
+[← Capítulo 03](03-fechas-texto-y-null.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -115,9 +115,9 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
-| Fácil | En esquema desechable crea nueva tabla con ID y cantidad no negativa; inserta una fila válida. | Tabla desechable contiene una fila válida con identidades y restricción verificables. |
-| Intermedio | Usa secuencia para dos reservas ficticias, confirma y verifica IDs distintos. | Dos reservas confirmadas tienen IDs distintos; no exige continuidad de secuencia. |
-| Difícil | Intenta ID duplicado, NULL en campo obligatorio y cantidad negativa, en tabla nueva; registra regla y confirma que las válidas siguen. | Identifica motivo de cada rechazo y confirma que las filas válidas siguen intactas. |
+| Fácil | En esquema desechable crea tabla visitas_lab(id PRIMARY KEY, actividad NOT NULL, cantidad no negativa); inserta (1, Lectura, 0). | Tabla desechable contiene una fila válida con identidades y restricción verificables. |
+| Intermedio | Usa secuencia nueva para dos reservas ficticias Museo/4 y Danza/2, confirma y verifica IDs distintos. | Dos reservas confirmadas tienen IDs distintos; no exige continuidad de secuencia. |
+| Difícil | Usa copia desechable con dos válidas (1, Arte, 0), (2, Lectura, 4). Intenta 1/Otra/2 (ID duplicado), 3/NULL/1, 4/Teatro/−1, por separado; registra regla y confirma que las válidas siguen. | Identifica motivo de cada rechazo y confirma que las filas válidas siguen intactas. |
 
 [Pistas progresivas](../practicas/04-pistas.md) · [Rectifica tus resultados](../practicas/04-rectifica-tu-solucion.md)
 
@@ -135,7 +135,7 @@ En reservas_lab tal como quedó, inserta una nueva reserva de "Debate" para el 9
 
 [CREATE TABLE](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/CREATE-TABLE.html) · [Restricciones](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/constraint.html) · [CREATE SEQUENCE](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/CREATE-SEQUENCE.html)
 
-[← Capítulo 03](03-fechas-texto-y-null.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-combinaciones-paginacion-y-cte.md)
+[← Capítulo 03](03-fechas-texto-y-null.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -143,9 +143,19 @@ En reservas_lab tal como quedó, inserta una nueva reserva de "Debate" para el 9
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Diseña visitas(id,cantidad >=0,actividad obligatoria); inserta 1/0/Museo en esquema desechable.
+- **7 días:** Dos filas con secuencia; compara IDs distintos, sin exigir consecutivos.
+- **30 días:** Prueba duplicado ID, cantidad -1 y actividad NULL por separado; verifica dos filas válidas sin DDL en prueba DML.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../evaluaciones/EVALUACIONES.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+## Comprueba el módulo 1 antes de seguir
+
+Ya exploraste Instancia, servicio, esquema y usuario; DUAL, cálculo, CAST y alias; DATE, concatenación y NVL; PK, NOT NULL, CHECK y secuencia. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 01–04](../evaluaciones/EVALUACIONES.md#módulo-1) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](01-instancia-servicio-esquema-y-conexion.md) · [Continuar después: capítulo 05](05-combinaciones-paginacion-y-cte.md)

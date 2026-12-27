@@ -1,6 +1,6 @@
 # 14 · Comprueba las reglas con pruebas
 
-[← Capítulo 13](13-crea-un-entorno-de-practica-aislado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-construye-un-verificador-de-archivos-sencillo.md)
+[← Capítulo 13](13-crea-un-entorno-de-practica-aislado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Si un programa calcula cuántas etiquetas hacen falta para preparar paquetes, un número correcto en pantalla no garantiza que todas las cantidades funcionen. Hoy vas a escribir una prueba automática que compara lo que esperas con lo que devuelve tu función. Verás también una prueba fallida a propósito para aprender a localizar el error. No instalaremos ninguna biblioteca adicional.
 
@@ -97,7 +97,11 @@ Entrega ambos archivos, los resultados de tres pruebas y la evidencia del fallo 
 
 **Autoevaluación:** indica si resolviste sin ayuda, con una pista, con varias, consultando solución o después de repetir. Explica qué regla te costó y a qué aprendizaje volverás.
 
-**Repaso posterior:** 24 h: distingue FAIL, ERROR y cero pruebas. 7 días: crea dos pruebas de otra multiplicación y añade un límite. 30 días: diagnostica una discrepancia de una regla nueva sin consultar la solución.
+**Repaso posterior:**
+
+- **24 h:** Escribe la regla 9 etiquetas por caja y dos pruebas para 0 y 2.
+- **7 días:** Crea una función que multiplica pases por 4 y tres pruebas 0,2,5. Cambia deliberadamente 4 por 3 en una copia y registra los fallos.
+- **30 días:** Una prueba de 3 cajas de 6 esperaba 15; el programa devuelve 18. Revisa primero la expectativa manual, añade 0 y 5 y explica cómo distinguir error de la regla frente al de la prueba.
 
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
@@ -109,4 +113,8 @@ Entrega ambos archivos, los resultados de tres pruebas y la evidencia del fallo 
 
 Fuente: [unittest: documentación oficial de Python](https://docs.python.org/3/library/unittest.html).
 
-[← Capítulo 13](13-crea-un-entorno-de-practica-aislado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-construye-un-verificador-de-archivos-sencillo.md)
+[← Capítulo 13](13-crea-un-entorno-de-practica-aislado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 15](15-construye-un-verificador-de-archivos-sencillo.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-d).

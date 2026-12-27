@@ -1,6 +1,6 @@
 # 11 · Lee y escribe archivos, y comprueba errores
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-maneja-memoria-dinamica.md) · [Siguiente →](12-practicas-faciles-calcula-decide-y-repite.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-maneja-memoria-dinamica.md)
 
 <details>
 <summary>Recorrido visual: abre después de anticipar el resultado</summary>
@@ -112,10 +112,22 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Si no se crea la copia, registra existencia de entrada/salida, primer error y estado; no borres archivos para forzar éxito. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Copia dos líneas «Tiza» y «Pizarra» a archivo nuevo en carpeta ficticia; compara contenido.
+- En 7 días: Prueba un original vacío, uno ausente y una salida con «NO CAMBIAR» en tres carpetas.
+- En 30 días: Copia 70 caracteres ASCII sin salto final con el búfer del ejemplo; verifica longitud, igualdad y que no se sobrescribió otra copia.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+## Antes de pasar al siguiente módulo
+
+Comprueba estas capacidades: Dos fuentes enlazadas y fichas independientes; Valida rango antes de reservar y libera después; Distingue vacío, ausente y copia existente.
+
+[Evaluación del módulo 3](../EVALUACIONES-ACUMULATIVAS.md#modulo-3) · [Rúbrica acumulativa (100 puntos)](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo de este módulo](09-agrupa-datos-y-separa-archivos.md) · [Rectificación después de intentar](../practicas/evaluaciones-acumulativas-rectificacion.md#modulo-3). Intenta sin ayuda; anota pistas o solución consultadas. Puedes continuar libremente, pero si faltan requisitos esenciales vuelve al tramo de refuerzo y repite con sus nuevos datos antes de declarar autonomía.
+
+[Continuar al capítulo 12](12-practicas-faciles-calcula-decide-y-repite.md) después de intentar las prácticas.
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.

@@ -72,16 +72,20 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 | Nivel | Situación, objetivo y criterio de aceptación |
 |---|---|
 | Fácil | Cuenta filas realizadas por sala, incluyendo las sin duración. |
-| Intermedia | Calcula total y conteo de minutos medidos, conservando solo salas con dos mediciones. |
+| Intermedia | Calcula total y conteo de minutos medidos, conservando solo salas con dos o más mediciones. |
 | Difícil | Explica por qué una sala con tres registros no tiene necesariamente tres minutos medidos; contrasta COUNT(*) con COUNT(minutos). |
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Revisiones Norte/0/hecha, Norte/NULL/hecha, Sur/7/hecha: cuenta filas realizadas por sala.
+- **7 días:** Resume mediciones y suma para ambas salas; conserva grupos con al menos una medición.
+- **30 días:** Conserva Norte aunque duración sea cero; añade Sur/NULL/hecha y explica qué cambia en COUNT(*) y qué permanece en COUNT(minutos).
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
@@ -91,4 +95,10 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia técnica](https://www.sqlite.org/lang_select.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 7, 13, 39–43.
 
-[← Anterior](03-ordena-y-filtra-resultados.md) · [Siguiente →](05-combina-conjuntos.md)
+[← Anterior](03-ordena-y-filtra-resultados.md)
+
+## Comprueba el módulo 1 antes de seguir
+
+Ya exploraste Proyección y orden; NULL, texto y cero; Filtro, intervalo y desempate; Agregación, NULL y HAVING. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 01–04](../EVALUACIONES-POR-MODULOS.md#módulo-1) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](01-elige-columnas-de-una-tabla.md) · [Continuar después: capítulo 05](05-combina-conjuntos.md)

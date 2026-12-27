@@ -63,12 +63,20 @@ record Tarea(int Id, string Titulo, bool Lista);
 Usa .NET 8 o posterior en una carpeta de prueba vacía. CreateNew no sobrescribe un candidato previo. El ejemplo no implementa escrituras simultáneas ni sustituye el archivo real.
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-ID 2 cambia, 3 se conserva; inexistente 9 no escribe. El caso de 23 solo cambia ese ID. Ningún caso inválido ni candidato previo produce reemplazo. Valida antes de escribir y comprueba candidato leyendo; la solución original es referencia, no certificación de producción.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+Usa Leer(original) y Completar(lista,id) del modelo inferior con IDs 2 y 3 pendientes. ID2 cambia y 3 no; ID9 devuelve false, no crees candidato. Si título determina cambio, se alteran ambos o el registro equivocado. Variante solicita 3.
 
-[Regresa al enunciado](../capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md)
+### Intermedio
+
+Reconstruye lista 22,23,24 de datos iniciales con Leer; Completar(23) y CreateNew en otro nombre. Relee la copia: 22 false,23 true,24 true y texto fuente intacto. Si la salida de consola coincide pero la copia no, el fallo está al guardar o reabrir. Variante cambia 22.
+
+### Difícil
+
+Prepara cuatro carpetas. Duplicado 22 y { deben detenerse antes de escritura. Con candidato «conservar», CreateNew rechaza apertura; comprueba su texto antes/después. Solo el caso válido del intermedio genera candidato con ID23 marcado. Si tu excepción crea una lista vacía, la fuente queda expuesta a sobrescritura. Variante añade ID 0 como regla de rechazo.
+
+[Regresa al enunciado](../capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md).

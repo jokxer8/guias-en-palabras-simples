@@ -1,83 +1,95 @@
-# Pistas del capítulo 11 · revisión 3.0
+# Pistas · Capítulo 11
 
 [Volver al capítulo](../capitulos/11-practicas-faciles-comprueba-pasos-y-resultados.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Una tabla de trazas registra estado tras cada paso; cada criterio prueba una regla, no solo una salida.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+El acumulador guarda suma de lo leído.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué queda después de añadir 3 a 0?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Anota 0,3,3+9 y luego añade 4.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+suma ← 0; para precio: suma ← suma + ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Una tabla de trazas registra estado tras cada paso; cada criterio prueba una regla, no solo una salida.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Índice desde cero distingue primer elemento y ausencia −1.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué índice ocupa la primera A?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Anota B, A; para C recorre las tres.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+si actual = objetivo: devolver índice; al final ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Una tabla de trazas registra estado tras cada paso; cada criterio prueba una regla, no solo una salida.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Ordenar no elimina valores repetidos.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué dos 6 deben seguir presentes tras ordenar?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si resultado difiere, localiza primer estado divergente antes de reescribir.
+Ordena [1,2,6,6]; compara posición de 2 con centro de intervalo.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+lineal: comparar 1 luego 2; binaria: centro índice ...
 
 </details>

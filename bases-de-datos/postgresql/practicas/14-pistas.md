@@ -1,4 +1,88 @@
-# 14 · Pistas
+# Pistas · 14 · Práctica intermedia: demanda por horario y mantenimiento
+
+[Regresa al enunciado](../capitulos/14-practica-intermedia-demanda-por-horario-y-mantenimiento.md) · [Rectifica después del intento](14-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Agrupa por hora
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Dónde cae solicitud08:59?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Agrupa y ordena a partir de hora truncada
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): GROUP BY date_trunc('hour',momento)
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Intervalo semiabierto excluye extremo final
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+A qué tramo pertenece 10:00?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Usa >=09:00 y <10:00 para evitar duplicado
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WHERE momento >= ... AND momento < ...
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Ventanas consecutivas no solapan
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cuál registro queda fuera de 09–11?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Suma ambos tramos, compara total y fila restante
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SUM(demanda) para 09–10 y 10–11
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [Capítulo](../capitulos/14-practica-intermedia-demanda-por-horario-y-mantenimiento.md)
 
@@ -6,33 +90,4 @@ Agrupa usando date_trunc y suma cantidad. Para una hora completa usa dos límite
 
 Anota las decisiones y la predicción antes de consultar la [solución](14-rectifica-tu-solucion.md).
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-date_trunc('hour', momento) agrupa por hora; >= inicio y < fin forma intervalo semiabierto sin contar dos veces el límite.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Una solicitud exactamente a las 10:00 pertenece al tramo 09:00–10:00? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Agrupa demanda por hora y ordena. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: date_trunc y SUM agrupado. Completa solo los nombres y valores del caso.
-- Intermedia: Inicio incluido y final excluido. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Sumar dos ventanas y comparar global. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

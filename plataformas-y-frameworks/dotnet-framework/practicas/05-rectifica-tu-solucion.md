@@ -1,16 +1,32 @@
 # 05 · Rectifica tu solución
 
-[← Capítulo](../capitulos/05-entiende-memoria-gc-y-jit.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/05-entiende-memoria-gc-y-jit.md) · [Pistas](05-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Alias</summary>
 
-Ambas referencias al mismo objeto observan 2; no hay copia.
+Ambas ven dos elementos en una misma lista. Si construyes new List independiente, recuentos difieren; distingue copia.
 
 </details>
 
-<details><summary>Reto intermedio · Solución orientativa</summary>
+<details>
+<summary>Intermedia · Null</summary>
+
+Segunda tiene Rojo, Azul (2). Si también se pierde acceso, puede ser elegible para GC; no asegures momento de recolección.
+
+</details>
+
+<details>
+<summary>Difícil · Dos listas</summary>
+
+Alias 2, B 1. A=null no fuerza GC; aún hay alias. JIT traduce IL cuando corresponde, no administra referencias por sí solo.
+
+</details>
+
+<details>
+<summary>Implementación orientativa del reto intermedio</summary>
 
 ~~~csharp
 var colores = new List<string> { "Rojo" };
@@ -26,14 +42,4 @@ Resultado esperado: 2. Se asignó una referencia, no otra lista. Si ninguna refe
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
-
-Primera (por alias) aumenta, segunda no cambia; null en una variable no destruye objeto alcanzable.
-
-**Diagnóstico orientativo:** Se afirma que null libera memoria inmediatamente: distingue alcanzabilidad y momento no garantizado de GC.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
-</details>
-
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

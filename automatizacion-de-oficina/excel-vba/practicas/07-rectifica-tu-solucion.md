@@ -1,5 +1,33 @@
 # 07 · Rectifica tu solución
 
+[Capítulo](../capitulos/07-tablas-filtros-y-validacion.md) · [Pistas](07-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Filtro</summary>
+
+A y C visibles, B oculta; total 3. Si desaparecen filas del origen, no usaste solo filtro. Retíralo y comprueba 3 filas.
+
+</details>
+
+<details>
+<summary>Intermedia · Validación</summary>
+
+Dos Confirmado visibles de cuatro; 0 se rechaza, 5 se admite con alerta de detención configurada. Si pegado elude validación, no lo presentes como integridad total. Retira filtro sin borrar filas.
+
+</details>
+
+<details>
+<summary>Difícil · Conservación</summary>
+
+Tres visibles, total cinco; 6 se rechaza según validación manual. Al retirar filtro cinco visibles. Si total cambia, revisa que no hayas eliminado datos. Cierra copia tras comprobar.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
+
 [← Volver al capítulo](../capitulos/07-tablas-filtros-y-validacion.md) · [Pistas](07-pistas.md)
 
 ~~~vb
@@ -26,13 +54,6 @@ Espera 2 de 4. Comprueba 0 y 5 mediante entrada manual, y al borrar el filtro ve
 
 **Comprobación:** revisión documental con fuentes oficiales; ejecución en Excel de escritorio pendiente. Las salidas son esperadas, no mediciones.
 
+</details>
 
-## Rectificación de los tres retos 3.0
-
-Primero 2 visibles, 3 totales; taller 2/4, 0 se rechaza y 5 acepta. Último cuenta visibles según datos, total 5 al limpiar; no garantiza contenido ante pegado.
-
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
-
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
-
-[Regresa al enunciado](../capitulos/07-tablas-filtros-y-validacion.md)
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

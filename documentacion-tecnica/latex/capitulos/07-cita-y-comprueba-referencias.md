@@ -75,9 +75,12 @@ Una cita apunta a registro y la entrada se llama registros. Otra tiene clave cor
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Clave interna. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar dos referencias con otro tema y compara dos resultados.
-- 30 días: practica referencia sin resolver con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Fuente ficticia clave manual1 y cita manual2. Señala causa de ?? y qué cambio mantiene referencia.
+- **7 días:** resuelve la recuperación de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a cite, bibitem y pasadas.
+- **30 días:** completa la transferencia de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 
@@ -87,4 +90,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 [Referencia técnica](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 7–8.
 
-[← Anterior](06-escribe-formulas-que-se-puedan-leer.md) · [Siguiente →](08-reutiliza-formato-y-numera-fichas.md)
+[← Anterior](06-escribe-formulas-que-se-puedan-leer.md)
+
+## Antes de continuar: evaluación del módulo 2
+
+Acabas de practicar cite, bibitem y pasadas. Comprueba que puedes explicar y aplicar esa idea y resolver las demás capacidades del módulo sin copiar. [Realiza la evaluación](../EVALUACIONES-ACUMULATIVAS.md#modulo-2) y aplica la [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Las pistas pueden consultarse después del primer intento, registrando el grado de ayuda; la solución se reserva para rectificar. Si no puedes justificar una respuesta, revisa [este capítulo de refuerzo](07-cita-y-comprueba-referencias.md) y repite la [recuperación del módulo](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
+
+**Siguiente:** [Siguiente · capítulo 08](08-reutiliza-formato-y-numera-fichas.md) cuando hayas terminado las prácticas.

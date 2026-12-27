@@ -1,39 +1,90 @@
-# 10 · Pistas
+# Pistas · 10 · Diagnostica una base local
 
-[Volver al capítulo](../capitulos/10-diagnostica-una-base-local.md)
+[Regresa al enunciado](../capitulos/10-diagnostica-una-base-local.md) · [Rectifica después del intento](10-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+DATABASE identifica contexto
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué base tiene salas y materiales?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Pregunta base y lista tablas sin escritura
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT DATABASE(); SHOW ___
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+SHOW COLUMNS inspecciona estructura
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué columna confirma la tabla salas?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Distingue nombre de esquema, tabla y columna
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SHOW COLUMNS FROM ___
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Ausencia no prueba que falten permisos
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué diferencia hay entre esquema equivocado y correcto sin tabla?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara base antes de inspeccionar lista
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT DATABASE(); SHOW TABLES; decisión detener/confirmar
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. Anota primero lo que esperas observar.
 2. Usa `INT` para una capacidad y vuelve a listar tablas.
 
-[Rectifica tu solución](./10-rectifica-tu-solucion.md)
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-SHOW TABLES enumera tablas de la base elegida, SHOW COLUMNS muestra su estructura; no confundir base vacía con falta de permisos.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué registro de evidencia permite saber si estabas en el esquema adecuado? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Verifica contexto y lista de dos tablas. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: SELECT DATABASE y SHOW TABLES. Completa solo los nombres y valores del caso.
-- Intermedia: SHOW COLUMNS de tabla objetivo. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Contexto y permisos antes de diagnosticar. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

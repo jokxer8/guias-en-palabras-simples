@@ -8,19 +8,19 @@ Compara tu entrega solo después de intentar el problema. No copies: identifica 
 
 11 Sol,12 Mar. Dos títulos iguales eran válidos antes del cambio.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** Buscar por título modificaría ambos Sol; usa ID12 para cambiar exactamente una ficha.
 
 ## Intermedia
 
 Primer lote rechazado sin candidato; segundo aceptado si resto válido.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** IDs repetidos impiden identidad única; no confundas título igual con duplicado, valida toda carga antes de guardar.
 
 ## Difícil
 
 ID ausente no produce candidato; existente modifica exactamente una fila; original intacto. No asegures recuperación ante corte físico.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** Ausencia no crea entrada; solo al modificar existente se genera candidato nuevo; reabre para comprobar ID/título y conserva origen.
 
 ## Rectificación del ejercicio anterior (archivo conservado)
 
@@ -100,3 +100,5 @@ int main() {
 ```
 
 El candidato se escribe en una carpeta de prueba, nunca en el original. El orden de salida es por ID, no por llegada. En un proyecto real, abre explícitamente tu archivo fuente y comprueba ese resultado antes de llamar a cargar.
+
+**Un intento nuevo sin consultar:** Con IDs 6 y 9 llamados «Cielo», cambia ID6 a «Nube», conserva ID9. Conserva tu predicción y registra qué ocurrió.

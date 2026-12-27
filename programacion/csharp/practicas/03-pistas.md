@@ -1,38 +1,86 @@
-# Pistas · 03
+# Pistas por reto · C# 03
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/03-toma-decisiones-y-valida-texto-con-tryparse.md) · [Rectificación](./03-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué problema dejó la resta de pasos negativos? Qué hace WriteLine?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+TryParse separa conversión del contenido numérico.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. string? permite que una lectura no tenga texto; using facilita nombres del espacio System. ; termina una sentencia; == pregunta igualdad y < compara menor; {} agrupan cada rama. else if prueba otra condición solo si la previa no se cumple.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué resultado lógico esperas al convertir x?
 
 </details>
 
-No consultes la [rectificación](./03-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Haz una tabla con columnas texto, conversión y signo.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Si TryParse devuelve true, comprueba el signo; si falla, no uses el valor out.
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+El límite de cinco incluye el propio cinco.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Seis se convierte correctamente? En qué etapa se rechaza?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Separa texto no convertible, inferior al mínimo, superior al máximo y admitido.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+if (!int.TryParse(…, out int n)) … else if (n < 0 || n > …) …
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+No confundas un 0 real con el valor que puede quedar tras una conversión fallida.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Por qué el texto vacío y el 0 incumplen requisitos diferentes?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Prueba los seis textos en orden y escribe primero una columna de conversión.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Conserva el orden if/else if/else; para el intervalo comprueba n < 1 o n > … solo tras una conversión válida.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

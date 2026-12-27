@@ -1,4 +1,88 @@
-# 11 · Pistas
+# Pistas · 11 · Restaura una copia en una base aislada
+
+[Regresa al enunciado](../capitulos/11-restaura-una-copia-en-una-base-aislada.md) · [Rectifica después del intento](11-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+pg_dump es copia de una base
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cuál destino está vacío?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Elige archivo nuevo e identifica origen
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): pg_dump -Fc -f archivo-nuevo origen
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+pg_restore --list inspecciona
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué filas y definición deberían coincidir?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Restaura en base distinta, ordena id y coteja
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): pg_restore -d destino archivo-nuevo
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Copia no incluye cambios futuros
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué pasa al añadir caja4 solo en origen?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara conteos 4/3 y limitaciones de otros objetos
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT id,nombre FROM cajas ORDER BY id
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [Capítulo](../capitulos/11-restaura-una-copia-en-una-base-aislada.md)
 
@@ -6,33 +90,4 @@ No uses el mismo destino ni sobreescribas el archivo anterior.
 
 Anota tu predicción antes de consultar la [solución](11-rectifica-tu-solucion.md).
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-createdb crea base; pg_dump -Fc produce respaldo personalizado; pg_restore restaura a destino; -d selecciona base.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué verifica el destino si el origen tiene tres registros? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Diseña respaldo con nombre de archivo nuevo y destino vacío. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: pg_dump -Fc a archivo nuevo. Completa solo los nombres y valores del caso.
-- Intermedia: pg_restore -d destino y filas. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Cambiar origen luego y cotejar destino. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

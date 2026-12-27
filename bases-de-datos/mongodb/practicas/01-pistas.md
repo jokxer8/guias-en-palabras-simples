@@ -1,43 +1,88 @@
-# Pistas · Documentos, colecciones y conexión local
+# Pistas · 01 · Documentos, colecciones y conexión local
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/01-documentos-colecciones-y-conexion-local.md) · [Rectifica después del intento](01-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué es una ficha? Qué diferencia hay entre datos y sistema?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+use selecciona contexto
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. mongosh recibe instrucciones, URI se refiere a conexión; use selecciona base de sesión, db.getName() devuelve nombre y db.version() versión del servidor. No uses credenciales reales.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Cómo confirmas nombre del laboratorio nuevo?
 
 </details>
 
-No consultes la [rectificación](./01-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Compara nombre anterior y posterior sin insertar
 
-[Volver al capítulo](../capitulos/01-documentos-colecciones-y-conexion-local.md)
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): use aula_lab, después db.getName()
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Versión corresponde al servidor
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué podría cambiar al elegir otra base?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Anota nombre, versión y show collections en ambos contextos
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): db.version(), db.getName(), show collections
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+No se persiste solo por selección
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cómo saber si no hay colecciones?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Registra dos bases vacías y límites sin inferir existencia física
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): use biblioteca_lab; show collections
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. Primero identifica el cliente activo y el servidor.
 2. El nombre depende del contexto seleccionado. La versión depende del servidor.

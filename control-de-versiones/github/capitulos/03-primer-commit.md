@@ -73,6 +73,8 @@ Deja abierto el issue **Agregar un ejemplo al README** de la guía anterior: ya 
 
 ## Tres retos independientes
 
+Usa nota.md, añade «Horario: 8». En la intermedia separa corrección de título y adición de enlace; para la difícil el editor muestra «Hola 2», historial A contiene «Hola 1».
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -93,9 +95,12 @@ Alguien afirma que editar equivale a guardar; demuestra por qué no con vista pr
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con historial y mensaje.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Redacta mensaje preciso para añadir teléfono ficticio de prueba al archivo datos.md.
+- 7 días: Maqueta registro A agrega enlace y B corrige un título: separa mensajes y diferencia.
+- 30 días: Un editor previsualiza «Hola 2» pero historial sigue en «Hola 1». Explica el estado y qué comprobación harías.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 01–04](../EVALUACION-ACUMULATIVA.md#tramo-01-04). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 04](04-ramas-y-pull-requests.md).

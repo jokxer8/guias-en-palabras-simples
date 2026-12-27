@@ -75,6 +75,8 @@ flowchart LR
 
 ## Tres retos independientes
 
+Para el fácil, error «Fecha errónea». En el intermedio primer cambio «Sala B», segundo «Hora 15» en otro archivo. En el difícil, la misma línea pasa de «Hora 8» a «Hora 9» y después a «Hora 10».
+
 Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -95,9 +97,12 @@ Si dos cambios dependen del mismo texto, explica por qué no asegurar una revers
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con historial y selección de cambio.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Registra «Fecha errónea» en práctica; revierte y verifica que sigue visible el commit original.
+- 7 días: Añade «Sala B» y después «Hora 15» en registros separados; revierte solo Sala y comprueba que Hora sigue.
+- 30 días: Si dos cambios tocaron la línea «Hora 10» pasando a 11 y luego a 12, explica el riesgo de revertir el primero.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 04–06](../EVALUACION-ACUMULATIVA.md#tramo-04-06). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar revert, identificador, historial intacto y conflicto y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](04-crea-una-rama-local.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 07](07-conecta-tu-repositorio-con-un-remoto-privado.md).

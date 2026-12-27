@@ -1,83 +1,95 @@
-# Pistas del capítulo 03 · revisión 3.0
+# Pistas · Capítulo 03
 
 [Volver al capítulo](../capitulos/03-ignora-archivos-generados.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`.gitignore` es texto; `/` inicial limita a raíz y final indica carpeta; `git status --ignored` permite observar exclusiones; no desregistra archivos ya seguidos.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Ignorar no es borrar; solo decide si Git sigue un archivo nuevo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué ruta empieza por temporal en la raíz?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Lista ambos archivos en editor y consulta status; contrasta con regla.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+.gitignore: /temporal/; git status --short
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`.gitignore` es texto; `/` inicial limita a raíz y final indica carpeta; `git status --ignored` permite observar exclusiones; no desregistra archivos ya seguidos.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+La barra inicial ancla la regla en la raíz.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuál informe.txt vive dentro de /salida/?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Dibuja rutas salida/informe.txt e informe.txt raíz; compara estado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+.gitignore contiene /salida/; consulta status con ambos archivos.
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`.gitignore` es texto; `/` inicial limita a raíz y final indica carpeta; `git status --ignored` permite observar exclusiones; no desregistra archivos ya seguidos.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+.gitignore no deshace seguimiento previo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+El informe ya aparece en historial antes de añadir regla?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si el archivo sigue apareciendo como modificado, comprueba si ya estaba registrado.
+Registra status antes y después de regla y consulta historial del archivo.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git status --short; git log --oneline -- informe.txt
 
 </details>

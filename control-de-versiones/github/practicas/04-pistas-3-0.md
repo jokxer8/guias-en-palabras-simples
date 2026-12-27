@@ -1,83 +1,95 @@
-# Pistas del capítulo 04 · revisión 3.0
+# Pistas · Capítulo 04
 
 [Volver al capítulo](../capitulos/04-ramas-y-pull-requests.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Rama separa cambios; pull request propone integrar origen en destino; base es destino; compare origen; fusión incorpora cambios.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Base es quien recibe; compare es quien propone.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Dónde debería quedar horario después de integrar?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Dibuja main y rama horario con una línea nueva.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+base: main; compare: horario; diff: ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Rama separa cambios; pull request propone integrar origen en destino; base es destino; compare origen; fusión incorpora cambios.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Issue describe problema; PR propone cambio y prueba.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué vínculo roto se arregla y cómo confirmas?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Ficha issue 2, PR 4 con destino docs/agenda.md y comprobación.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Issue: enlace ausente; PR: corrige ruta; prueba: abrir...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Rama separa cambios; pull request propone integrar origen en destino; base es destino; compare origen; fusión incorpora cambios.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Invertir las ramas cambia quién recibe el contenido.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Si base muestra ensayo y compare main, dónde se integraría?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si destino no es el previsto, no fusiones: revisa base/compare.
+Dibuja flecha compare→base y señala objetivo de entrega.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+base debe ser ...; compare debe ser ...
 
 </details>

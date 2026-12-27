@@ -1,6 +1,6 @@
 # 04 · Recorre datos con bucles
 
-[Anterior](03-toma-decisiones-y-valida-texto-con-tryparse.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](05-divide-una-tarea-en-metodos.md)
+[Anterior](03-toma-decisiones-y-valida-texto-con-tryparse.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Una lista de verificación tiene tres tareas: dos completas y una pendiente. Quieres leerlas sin decidir a mano cuántas revisar cada vez.
 
@@ -103,9 +103,13 @@ Si la pregunta cambia a «¿en qué posición está?», considera `for` con un �
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Cuenta true en [false,true,true,false,false] y muestra total.
+- **7 días:** Arreglo [true,false,true] y vacío: cuenta pendientes, verifica que la longitud no cambia.
+- **30 días:** En [false,true,true,false] un contador sube cuatro veces. Revisa ubicación de ++ y detecta la diferencia con arreglo de solo false.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 05](05-divide-una-tarea-en-metodos.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../evaluaciones/EVALUACIONES.md#evaluacion-1).

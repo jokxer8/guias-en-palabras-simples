@@ -1,38 +1,86 @@
-# 12 · Pistas
+# Pistas por reto · C# 12
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/12-practicas-intermedias-combina-listas-clases-y-archivos.md) · [Rectificación](./12-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué diferencia hay entre JSON mal formado y datos que rompen una regla?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+Identificar por ID evita que títulos repetidos confundan.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. No hagas escritura antes de decidir; usa una copia de entrada y otra de candidato; ID único identifica la fila. Comprueba el resultado leyendo el archivo candidato, no solo la consola.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué pasa con ID 11 cuando marcas 12?
 
 </details>
 
-No consultes la [rectificación](./12-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Dibuja dos filas, conserva la primera y cambia solo el campo Lista del segundo.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Busca t.Id == 12; si no encuentras, no crees candidato.
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+Una copia candidata debe contener la colección completa.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué estados de IDs 11 y 13 nunca deberían cambiar?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Recupera y valida los tres IDs; actualiza solo 12; repite con 999 en otra carpeta.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Escribe solo candidato nuevo después de encontrar el ID; abre de nuevo para comparar los tres estados.
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+JSON legible no equivale a registros válidos.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué caso falla sintaxis y cuál tiene una lista válida pero IDs repetidos?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Prueba [] y { por separado, luego duplicados; conserva cada fuente antes y después.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Deserializa lista, valida unicidad por ID antes de buscar/escribir; si falla termina con aviso.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

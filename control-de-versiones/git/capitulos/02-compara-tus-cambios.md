@@ -75,15 +75,15 @@ flowchart LR
 <details>
 <summary>Compara con el resultado guiado</summary>
 
-**Comprueba:** antes de registrar, solo la comparación de cambios preparados debe mostrar la nueva tarea, siempre que no hayas vuelto a editar el archivo. Al final, el historial debe mostrar dos registros y el estado debe estar limpio.
+**Comprueba:** antes de la segunda edición, diff normal queda vacío y staged muestra la tarea preparada. Tras añadir otra tarea sin preparar, diff normal muestra esa segunda tarea y staged conserva la primera. Si registras ahora, el historial incorpora solo la preparada y la segunda queda pendiente. El estado no está limpio hasta registrar o tratar esa edición según el objetivo; no la borres para lograr una salida vacía.
 
 </details>
 
 **Fuente:** [Manual de git diff](https://git-scm.com/docs/git-diff).
 
-[Siguiente: capítulo 03](03-ignora-archivos-generados.md)
-
 ## Tres retos independientes
+
+Usa tareas.txt inicialmente con «Agenda»; parte de un commit limpio. En cada reto guarda nuevas líneas al final, no reemplaces el texto. Para el difícil reproduce exactamente el estado de la intermedia.
 
 Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
@@ -105,9 +105,12 @@ Decide qué registrar si solo Papel está aprobado; comprueba el historial y el 
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con archivo editado, preparado y registrado.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Agrega «Pegamento» a lista registrada sin preparar, predice diff y staged.
+- 7 días: Prepara «Regla»; añade «Tijera» sin preparar; dibuja las tres versiones y las dos diferencias.
+- 30 días: Solo «Libro» está autorizado y «Goma» sigue en el editor; conserva prueba del próximo registro y la diferencia restante.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 01–03](../EVALUACION-ACUMULATIVA.md#tramo-01-03). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 03](03-ignora-archivos-generados.md).

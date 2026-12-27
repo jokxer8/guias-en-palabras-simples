@@ -1,6 +1,6 @@
 # 06 · Guarda varios datos con arreglos y cadenas
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-el-programa-en-funciones.md) · [Siguiente →](07-lee-y-valida-texto-con-fgets.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-el-programa-en-funciones.md)
 
 Hay tres estantes con cantidades anotadas y quieres imprimir un total con su nombre de zona.
 
@@ -82,15 +82,15 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Fácil
 
-**Situación y objetivo:** Suma tres cantidades 1,5,2 y muestra la zona Este. Entrega salida y recorrido..
+**Situación y objetivo:** Suma tres cantidades 1,5,2 y muestra la zona Este. Entrega salida y recorrido.
 
-**Entregable, restricciones y aceptación:** . Registra predicción y comprobación de cada caso.
+**Entrega:** Registra los casos solicitados por separado, sus predicciones y resultados.
 
 ### Intermedia
 
-**Situación y objetivo:** Cuenta estantes con stock mayor o igual que 4 en {0,4,7,2}. Prueba después todos cero..
+**Situación y objetivo:** Cuenta estantes con stock mayor o igual que 4 en {0,4,7,2}. Prueba después todos cero.
 
-**Entregable, restricciones y aceptación:** . Registra predicción y comprobación de cada caso.
+**Entrega:** Registra los casos solicitados por separado, sus predicciones y resultados.
 
 ### Difícil
 
@@ -105,10 +105,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Una suma no incluye un elemento; registra índice y parcial sin leer fuera del arreglo. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Suma [2,4,0] y etiqueta «Oeste».
+- En 7 días: Cuenta estantes de [4,1,4,0] con cuatro piezas o más; cambia ambos 4 a 0.
+- En 30 días: Compara arreglos [2,6] y [2,6,1,5] en dos ejecuciones; no cambies el límite del bucle, y verifica cada suma.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 07](07-lee-y-valida-texto-con-fgets.md) después de intentar las prácticas.

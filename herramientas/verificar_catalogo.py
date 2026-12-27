@@ -110,9 +110,19 @@ def check(root):
             elif not dest.exists():
                 findings.append(("ERROR", p.relative_to(root).as_posix(), n, "enlace roto: " + target))
             elif frag and dest.is_file() and dest.suffix == ".md":
-                headings = [slug(m.group(1)) for _, l in visible_lines(dest.read_text(encoding="utf-8")) if (m := HEADING.match(l))]
-                manual = re.findall(r'\b(?:id|name)=["\']([^"\']+)["\']', dest.read_text(encoding="utf-8"))
-                if frag not in headings and frag not in manual and not re.search(r"-\d+$",frag):
+                visible = list(visible_lines(dest.read_text(encoding="utf-8")))
+                headings = set()
+                for _, line in visible:
+                    if m := HEADING.match(line):
+                        base = slug(m.group(1))
+                        anchor = base
+                        ordinal = 1
+                        while anchor in headings:
+                            anchor = f"{base}-{ordinal}"
+                            ordinal += 1
+                        headings.add(anchor)
+                manual = re.findall(r'\b(?:id|name)=["\']([^"\']+)["\']', "\n".join(line for _, line in visible))
+                if frag not in headings and frag not in manual:
                     findings.append(("AVISO", p.relative_to(root).as_posix(), n, "ancla no reconocida: " + target))
     for p in sorted(root.rglob("*.svg")):
         if ".git" in p.relative_to(root).parts: continue

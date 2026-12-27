@@ -1,38 +1,93 @@
-# 12 · Pistas
+# Pistas · 12 · Consulta con parámetros y permisos mínimos
+
+[Regresa al enunciado](../capitulos/12-consulta-con-parametros-y-permisos-minimos.md) · [Rectifica después del intento](12-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Parámetro es dato enlazado
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué valor representa pendiente?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Conserva SQL fijo y cambia solo argumento
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WHERE estado = ? ; enlaza ___
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Consulta parametrizada reutilizable
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué pasaría con estado inexistente?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Prueba abierto y ausente con misma plantilla
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WHERE estado = ? ; argumentos 'abierto' y otro no existente
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+SQLite no tiene GRANT por usuario
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Quién puede abrir el archivo con permisos de escritura?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Contrasta lectura permitida y escritura bloqueada de la aplicación
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): Diseño: acceso archivo lectura → conexión → SELECT parametrizado
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [← Capítulo](../capitulos/12-consulta-con-parametros-y-permisos-minimos.md)
 
 Conserva el SELECT. Cambia únicamente el valor asociado al primer parámetro.
 
-Intenta escribir primero tu decisión y el resultado esperado. [Rectifica tu solución](12-rectifica-tu-solucion.md).
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-El parámetro ?1 reserva un valor; la consola usa órdenes con punto y la aplicación usa su API. No concede permisos.
+Intenta escribir primero tu decisión y el resultado esperado.
 
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué cambia al asignar cerrado al mismo parámetro? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Consulta pendiente con parámetro. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: Enlace de pendiente a ?1. Completa solo los nombres y valores del caso.
-- Intermedia: Misma sentencia con dos valores. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Diferenciar permisos de archivo y parámetros. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

@@ -8,9 +8,12 @@ Resuelve con un archivo o esquema propio, antes de abrir [criterios de rectifica
 
 ## Módulo 1
 
+[Regresar al capítulo 04](../capitulos/04-condiciones-uniones-null-y-estrechamiento.md) · [Refuerzo desde 01](../capitulos/01-entorno-y-primer-programa.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-1) · [Continuación recomendada](../capitulos/05-funciones-y-retorno.md).
+
+
 **Control de entregas · capítulos 01–04**
 
-Declara nombre «Guantes», cantidad 3, precio 8 y lista [3,1,0]; muestra el total y segunda posición. Usa una unión para distinguir registro numérico 0, null y «cerrado». Entrega archivo TS y registro de diagnóstico de una asignación de texto a number.
+Declara nombre «Guantes», cantidad 3, precio 8 y lista [3,1,0]; muestra el total y segunda posición. Prueba también cantidad cero. Usa una unión para distinguir registro numérico 0 y 5, null y «cerrado»: muestra doble solo para número, texto tal cual y aviso para null. Entrega archivo TS y registro de diagnóstico de una asignación de texto a number. Si confundes cero con ausencia, el caso 0 debe fallar.
 
 **Criterios:** todos los casos del enunciado, distinción de resultado esperado/real, una explicación de los símbolos o decisiones nuevos y una prueba tras modificar una condición. Registra ayuda (0–4 o solución). Si falla algún criterio esencial, repite después de 24 h con datos distintos.
 
@@ -18,10 +21,15 @@ Declara nombre «Guantes», cantidad 3, precio 8 y lista [3,1,0]; muestra el tot
 
 ## Módulo 2
 
+[Regresar al capítulo 08](../capitulos/08-genericos.md) · [Refuerzo desde 05](../capitulos/05-funciones-y-retorno.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-2) · [Continuación recomendada](../capitulos/README.md).
+
+
 **Reservas de material · capítulos 05–08**
 
-Crea interfaz Reserva con nombre, duración y confirmada. Calcula minutos cobrables con una función; clase Tarifa guarda precio y clase Cobro compone ambas. Añade selector genérico para conservar una reserva o sustituirla. Prueba duración 5 confirmada, 0 confirmada y 8 sin confirmar.
+Crea interfaz Reserva con nombre (texto), duracion (minutos, número entero no negativo) y confirmada (Boolean). Calcula minutos cobrables con una función: una reserva confirmada cobra todos sus minutos; sin confirmar cobra cero. Clase Tarifa guarda precio por minuto de 2 unidades monetarias, clase Cobro compone la reserva y tarifa; método importe() multiplica minutos cobrables por precio. Añade selector genérico para conservar una reserva si recibe false, sustituirla si recibe true. Prueba A,5,true; B,0,true; C,8,false y D,8,true. Usa tarifa alternativa de 3 con A, además del precio 2, para detectar una constante fija. Prueba selector false y true entre A y D, y otro con números 5 y 7. Si omites confirmada, el caso C debe fallar; si omites composición de tarifa, el caso alternativo debe fallar. No se exige todavía validar entradas negativas; están fuera del contrato de esta actividad.
 
 **Criterios:** todos los casos del enunciado, distinción de resultado esperado/real, una explicación de los símbolos o decisiones nuevos y una prueba tras modificar una condición. Registra ayuda (0–4 o solución). Si falla algún criterio esencial, repite después de 24 h con datos distintos.
 
 Vuelve a resolver un caso del módulo en 7 días y uno nuevo en 30 días. No se declara dominio profesional o aprendizaje demostrado hasta evaluación real.
+
+**Evaluación acumulativa:** utiliza la [rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) de 100 puntos; 80 es un umbral orientativo solo si se cumplen los requisitos esenciales. Registra autonomía formativa por separado (0–4) y entorno pendiente; una nota no reemplaza prueba independiente.

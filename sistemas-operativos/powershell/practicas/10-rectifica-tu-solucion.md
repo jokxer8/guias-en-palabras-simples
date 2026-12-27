@@ -1,18 +1,37 @@
 # 10 · Rectifica tu solución
 
+[Capítulo](../capitulos/10-previsualiza-cambios-y-cuida-credenciales.md) · [Pistas](10-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Renombrado</summary>
+
+El aviso propone a.txt→b.txt; sigue a.txt y b.txt no existe. Si ves b.txt, se omitió WhatIf; no lo pruebes en datos reales.
+
+</details>
+
+<details>
+<summary>Intermedia · Dos archivos</summary>
+
+cita.txt,agenda.txt siguen; nota.txt no creada. Un aviso sin inspección de archivos no demuestra ausencia de cambios.
+
+</details>
+
+<details>
+<summary>Difícil · Dos nombres</summary>
+
+Ambos avisos proponen destino distinto; a.txt continúa y b/c no existen. No pegues secretos en notas ni comandos. Si una acción no admite WhatIf, no la reemplaces por ejecución real.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
+
 Usa la misma simulación con los dos nombres nuevos. La lista sigue mostrando `reunion.txt`. El README explica el proceso, pero no contiene credenciales.
 
 Compara lo obtenido con tu predicción y explica una diferencia, si la hubo.
 
-[Volver al capítulo](../capitulos/10-previsualiza-cambios-y-cuida-credenciales.md)
+</details>
 
-
-## Rectificación de los tres retos 3.0
-
-Tras cada WhatIf los nombres permanecen. La previsualización no verifica permisos futuros ni autoriza acción. Guarda solo instrucciones, no secretos.
-
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
-
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
-
-[Regresa al enunciado](../capitulos/10-previsualiza-cambios-y-cuida-credenciales.md)
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

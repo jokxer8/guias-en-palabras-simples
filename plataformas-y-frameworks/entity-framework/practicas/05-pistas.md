@@ -1,37 +1,95 @@
-# 05 · Pistas graduales
+# 05 · Pistas progresivas
 
-[← Capítulo](../capitulos/05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) · [Rectificación](05-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil · Estantes
 
-Uno a muchos usa FK de padre; uno a cero/uno usa relación opcional y clave compartida del ejemplo.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Padre puede tener cero hijos.
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Crea dos instancias Estante con nombres distintos. Guarda ambas mediante Add.
-2. Asocia cada Libro mediante su propiedad Estante. Solo asocia una Ficha con A.
-3. Conserva los Id después de SaveChanges y usa Count con condición y Any para comprobar cada relación.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Qué FK reciben los dos libros del segundo estante?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Aparecen libros duplicados al consultar: revisa vínculo, claves y carga; no agregues duplicados para compensar. No copies la solución; prueba una hipótesis cada vez.
+Tabla Estante Id 1,2 y Libro Id 1,2 ambas FK 2.
 
 </details>
 
-[Rectifica tu solución](05-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Une libros al Id del padre, conserva estante vacío.
+
+</details>
+
+## Intermedia · Ficha opcional
+
+<details>
+<summary>Pista 1</summary>
+
+Uno-a-cero/uno no exige ficha en ambos.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+A 3 libros y ficha, B 1 libro sin ficha: recuento total?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Dibuja FK de cada hijo y clave compartida Ficha para A.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Crea entidades A/B, vincula hijos y ficha solo A; guarda y consulta.
+
+</details>
+
+## Difícil · Huérfano
+
+<details>
+<summary>Pista 1</summary>
+
+Padre inexistente no admite un hijo referenciado.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Si dos estantes 1,2 y FK 99, qué falta?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Cuenta dos libros en A, uno en B; respeta ficha solo A.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Comprueba clave referenciada antes de agregar; consulta cada estante y recuento de claves de libros.
+
+</details>

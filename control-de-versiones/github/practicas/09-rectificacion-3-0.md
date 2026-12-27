@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 09
+# Rectifica tu solución · Capítulo 09
 
 [Volver al capítulo](../capitulos/09-leer-un-error-en-actions.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** archivo ausente; omitido no falló..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Primer error causal no siempre es última línea; código de salida distinto de cero suele indicar fallo; estado omitido no se ejecutó. Si tu resultado difiere, localiza la primera decisión distinta. Si aparece código 1 genérico, busca primer mensaje útil del paso.
+El fallo observado es archivo ausente en localización; posterior no se ejecutó, no otro fallo. Verifica nombre/ruta de revisión. Repite «manual.md no existe».
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** permiso del paso y alcance; prueba no ejecutada..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Primer error causal no siempre es última línea; código de salida distinto de cero suele indicar fallo; estado omitido no se ejecutó. Si tu resultado difiere, localiza la primera decisión distinta. Si aparece código 1 genérico, busca primer mensaje útil del paso.
+Acceso falló en preparación; prueba no aporta evidencia. Revisar ruta y permisos existentes sin elevar ni pedir secretos. Repite checkout denegado.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** distingue causa y alcance por ejecución; sin decir ambas fallaron en prueba..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Primer error causal no siempre es última línea; código de salida distinto de cero suele indicar fallo; estado omitido no se ejecutó. Si tu resultado difiere, localiza la primera decisión distinta. Si aparece código 1 genérico, busca primer mensaje útil del paso.
+A fallo antes de validar; B sí llegó a prueba y detectó dato vacío. No presentes ambos como misma causa. Repite A red no disponible, B formato inválido.
+
+</details>

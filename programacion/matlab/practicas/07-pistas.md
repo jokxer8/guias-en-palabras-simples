@@ -1,39 +1,95 @@
 # 07 · Pistas graduales
 
-[← Capítulo](../capitulos/07-vectorizacion.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/07-vectorizacion.md) · [Rectifica tu solución](07-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-Preasigna con `zeros(size(...))`, multiplica por posición y compara.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Cada cm representa 10 mm
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Una longitud en centímetros equivale a diez veces esa cifra en milímetros.
-2. Prepara un vector de ceros del tamaño de las medidas y recórrelo.
-3. Multiplica el vector por el escalar 10 y suma el escalar 2; compara los resultados completos.
-
-
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Qué produce el cero al multiplicar por 10?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Un vector columna contra fila crea tabla cuadrada: comprueba `size` antes de operar. No copies la solución; prueba una hipótesis cada vez.
+Crea un vector de resultado de igual tamaño
 
 </details>
 
-[Rectifica tu solución](07-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+porVector = medidas .* ...
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+El margen se agrega después de convertir
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuánto se añade incluso a una medida 0?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+En ciclo asigna un resultado por índice
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+porCiclo(i)=medidas(i)*10+...
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+El ingreso por posición es cantidad*precio
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué pasa con el último ingreso si la cantidad es 0?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Calcula primero vector y luego bucle para comparar
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+isequal(vector,ciclo)
+
+</details>

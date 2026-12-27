@@ -1,6 +1,6 @@
 # 03 · Toma decisiones y valida texto con TryParse
 
-[Anterior](02-guarda-datos-y-calcula-un-resultado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](04-recorre-datos-con-bucles.md)
+[Anterior](02-guarda-datos-y-calcula-un-resultado.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 La consola pide cuántas tareas quedan. A veces recibe `0`, otras veces `abc`, un número negativo o una línea vacía.
 
@@ -23,6 +23,20 @@ Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situa
 ## Antes de seguir
 
 `Console.ReadLine` recoge lo que escribes como texto. `int.TryParse` intenta convertir ese texto en un entero; `out` identifica dónde deja el valor convertido. El `if` todavía debe decidir si el número convertido cumple la regla. Predice qué falla primero con `abc` y qué falla con `-1`: no son el mismo problema.
+
+### Los límites también son datos
+
+Con un préstamo de hasta cinco libros, cinco debe admitirse. `>` compara «mayor que», `>=` incluye la igualdad y `<=` significa «menor o igual». `==` pregunta igualdad; `=` asigna. Después de convertir correctamente, comprueba primero si el dato queda fuera del intervalo. `||` une dos alternativas: es suficiente que una sea verdadera.
+
+~~~csharp
+int cantidad = 5;
+if (cantidad < 0 || cantidad > 5)
+    Console.WriteLine("Fuera de rango");
+else
+    Console.WriteLine("Disponible");
+~~~
+
+Prueba 0, 5 y 6. Si cambiaras `>` por `>=`, qué pasaría con exactamente cinco? Una vez comprobado, utiliza la misma regla solo cuando TryParse devolvió true.
 
 ## ¿Por qué?
 
@@ -108,9 +122,13 @@ No confundas `out` con confirmación de éxito. Evalúa el booleano de `TryParse
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Clasifica '0','-2','abc' con TryParse y regla no negativa.
+- **7 días:** Préstamo de hasta 6 libros: prueba '0','6','7','-1','' y diferencia ambos errores.
+- **30 días:** Un kiosco de 2–8 entradas deja pasar 9 y rechaza exactamente 8. Prueba 1,2,8,9 y texto y explica cómo corregir comparación.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 04](04-recorre-datos-con-bucles.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../evaluaciones/EVALUACIONES.md#evaluacion-1).

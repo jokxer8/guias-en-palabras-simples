@@ -1,83 +1,95 @@
-# Pistas del capítulo 25 · revisión 3.0
+# Pistas · Capítulo 25
 
 [Volver al capítulo](../capitulos/25-escribe-notas-de-version-verificables.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Notas de versión enumeran cambios reales, limitaciones y evidencia; borrador permite revisión; etiqueta debe apuntar commit correcto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Nota debe nombrar cambio y prueba, no elogio genérico.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué enlace cambió y cuál es destino?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Maqueta README→docs/agenda.md, revisión B, apertura correcta.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Corrige ...; comprobación ...»
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Notas de versión enumeran cambios reales, limitaciones y evidencia; borrador permite revisión; etiqueta debe apuntar commit correcto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Cambios, limitaciones y versión tienen funciones distintas.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuáles dos cambios tienen evidencia y cuál no?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos: revisión B; enlace fijo, título corregido; móvil no probado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+v0.2 borrador: cambios ...; pendiente ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Notas de versión enumeran cambios reales, limitaciones y evidencia; borrador permite revisión; etiqueta debe apuntar commit correcto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Porcentaje necesita método, base y mediciones comparables.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué dato justifica 50% si no hay resultados?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si nota contradice diff, verifica comparación y corrige borrador.
+Separa afirmaciones comprobadas del rendimiento pendiente.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Retirar «50%»; indicar «medición ... pendiente».
 
 </details>

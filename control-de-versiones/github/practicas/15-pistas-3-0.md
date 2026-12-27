@@ -1,83 +1,95 @@
-# Pistas del capítulo 15 · revisión 3.0
+# Pistas · Capítulo 15
 
 [Volver al capítulo](../capitulos/15-compara-dos-versiones.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Comparar base y compare muestra diferencias entre dos revisiones; invertirlas invierte sentido; revisión identifica punto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Compara el punto de partida con el de llegada.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué archivo aparece solo en v2?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Dibuja v1 A; v2 A,B; diferencia.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+base v1; compare v2; B ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Comparar base y compare muestra diferencias entre dos revisiones; invertirlas invierte sentido; revisión identifica punto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Cambios de contenido no son lo mismo que archivo nuevo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cómo representarías la nota modificada?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Maqueta A nota.md «hora 8»; B nota.md «hora 9» y mapa.md.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+nota.md modificado; mapa.md ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Comparar base y compare muestra diferencias entre dos revisiones; invertirlas invierte sentido; revisión identifica punto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Notas y diff deben referirse a misma revisión.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué revisión inspeccionaste contra qué etiqueta?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si lista de archivos parece inversa, verifica orden base/compare.
+Compara etiqueta v2, lista de archivos en destino y notas.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Manual anunciado; no está en ...; pendiente confirmar ...»
 
 </details>

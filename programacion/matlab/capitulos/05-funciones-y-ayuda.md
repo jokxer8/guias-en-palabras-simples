@@ -1,6 +1,6 @@
 # 05 · Funciones y ayuda
 
-[← Capítulo 04](04-decisiones-y-ciclos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-conjuntos-y-logica.md)
+[← Capítulo 04](04-decisiones-y-ciclos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Separar un cálculo reutilizable y consultar sus instrucciones.
 
@@ -102,10 +102,10 @@ Diseña una función para convertir unidades por cajas y piezas; documenta ayuda
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba retorno calculado para tres entradas, help y archivo. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Guarda triple.m con entrada y salida; prueba 4 y 0.
+- En 7 días: Función areaRectangulo: prueba 6x2, 4x5 y 0x3; verifica ayuda de entradas.
+- En 30 días: Una función unidades calcula cajas de 4, 2 y 0 por 7, 3 y 8; otro archivo mismo nombre está en otra carpeta: registra ruta y verifica la función correcta.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
@@ -116,4 +116,8 @@ Diseña una función para convertir unidades por cajas y piezas; documenta ayuda
 
 Fuentes: [function](https://www.mathworks.com/help/matlab/ref/function.html) · [help](https://www.mathworks.com/help/matlab/ref/help.html).
 
-[← Capítulo 04](04-decisiones-y-ciclos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-conjuntos-y-logica.md)
+[← Capítulo 04](04-decisiones-y-ciclos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 06](06-conjuntos-y-logica.md) después de intentar las prácticas.

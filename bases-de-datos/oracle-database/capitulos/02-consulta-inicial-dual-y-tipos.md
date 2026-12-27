@@ -1,6 +1,6 @@
 # 02 · Primera consulta: DUAL y tipos
 
-[← Capítulo 01](01-instancia-servicio-esquema-y-conexion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Fechas, texto y NULL](03-fechas-texto-y-null.md)
+[← Capítulo 01](01-instancia-servicio-esquema-y-conexion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -86,8 +86,8 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
 | Fácil | Calcula 4×30 con alias total en SELECT DUAL. | La consulta devuelve una fila, importe numérico y encabezado solicitado. |
-| Intermedio | Consulta 2 visitas a 75 y etiqueta; cambia a 3 visitas sin modificar texto. | La etiqueta permanece idéntica al modificar cantidad y se compara el resultado numérico. |
-| Difícil | Muestra subtotal 5×20 y actividad en una fila; conserva tipos numérico/textual, cambia factor a 0 y explica por qué no se guardó fila. | Conserva una fila y los tipos, incluso cuando el cálculo da cero; explica ausencia de escritura. |
+| Intermedio | Consulta 2 visitas a 75 y etiqueta Visitas; cambia a 3 visitas sin modificar texto. | La etiqueta permanece idéntica al modificar cantidad y se compara el resultado numérico. |
+| Difícil | Muestra subtotal 5×20 y actividad Lectura en una fila; conserva tipos numérico/textual, cambia factor a 0 y explica por qué no se guardó fila. | Conserva una fila y los tipos, incluso cuando el cálculo da cero; explica ausencia de escritura. |
 
 [Pistas progresivas](../practicas/02-pistas.md) · [Rectifica tus resultados](../practicas/02-rectifica-tu-solucion.md)
 
@@ -105,7 +105,7 @@ Una sala de lectura cobra 75 pesos por cada una de cinco visitas. Diseña una co
 
 [CAST](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/CAST.html) · [Tipos de datos](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Data-Types.html) · [DUAL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Selecting-from-the-DUAL-Table.html)
 
-[← Capítulo 01](01-instancia-servicio-esquema-y-conexion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Fechas, texto y NULL](03-fechas-texto-y-null.md)
+[← Capítulo 01](01-instancia-servicio-esquema-y-conexion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -113,9 +113,15 @@ Una sala de lectura cobra 75 pesos por cada una de cinco visitas. Diseña una co
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Calcula 3 entradas a 40 desde DUAL, encabezado total.
+- **7 días:** Etiqueta Museo y cambia cantidad de 2 a 5 a 30; conserva texto.
+- **30 días:** Cantidad cero a 45: distingue 0 numérico de texto y explica por qué no se guardó fila.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../evaluaciones/EVALUACIONES.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 03](03-fechas-texto-y-null.md).

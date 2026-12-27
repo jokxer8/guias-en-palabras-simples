@@ -59,9 +59,9 @@ Dos ramas pueden partir del mismo texto, hacer ediciones válidas por separado y
 
 [← Capítulo 16](16-plantilla-para-reportar-errores.md) · [Volver al índice](../README.md)
 
-[Siguiente: capítulo 18 →](18-comprueba-antes-de-fusionar.md)
-
 ## Tres retos independientes
+
+En reto fácil ambas ramas editaron la hora de 10 a 12:00 y ese es el acuerdo. Intermedio: base Sala A Hora 12; propuestas Sala B y Hora 13. Difícil: Hora 11 frente a Hora 12 sin acuerdo.
 
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
@@ -83,9 +83,12 @@ Dos horarios incompatibles sin acuerdo; explica por qué estado no basta. **Acep
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con ramas, diff y acuerdo.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Dos ramas cambian horario a 15:00 acordado; construye línea final sin marcadores.
+- 7 días: Rama A sala Norte, B hora 18:00, acuerdo ambos; conserva dos aportes.
+- 30 días: Ramas A y B proponen salas incompatibles y no hay acuerdo, aunque check verde. Explica por qué detenerte.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 17–18](../EVALUACION-ACUMULATIVA.md#tramo-17-18). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 18](18-comprueba-antes-de-fusionar.md).

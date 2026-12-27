@@ -1,4 +1,88 @@
-# 12 · Pistas
+# Pistas · 12 · Distingue disponibilidad, respaldo y acceso remoto
+
+[Regresa al enunciado](../capitulos/12-distingue-disponibilidad-respaldo-y-acceso-remoto.md) · [Rectifica después del intento](12-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Réplicas favorecen continuidad
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué evento afecta disponibilidad del servidor?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Relaciona apagón con conmutación controlada y verifica límites
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): Caso apagón → mecanismo de reserva → prueba ficticia
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Respaldo permite recuperar cambio pasado
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Factura borrada o conexión remota requieren lo mismo?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Relaciona pérdida y consulta remota con mecanismos distintos
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): Tabla: factura borrada / otra sede / mecanismo
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Réplica puede propagar fallo
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué mediciones de retraso y pérdida faltan?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Diseña tres pruebas de papel para cada evento y marca límites
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): Prueba / estado inicial / fallo / tiempo y evidencia esperada
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [Capítulo](../capitulos/12-distingue-disponibilidad-respaldo-y-acceso-remoto.md)
 
@@ -6,33 +90,4 @@ A requiere continuidad del servicio; B, una versión anterior; C, acceder a los 
 
 Anota tu predicción antes de consultar la [solución](12-rectifica-tu-solucion.md).
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-Replicación transmite cambios; copia conserva otro momento; FDW accede a datos de otra sede y no es una copia.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Si se borra un dato válido, una reserva replicada puede compartir el error? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Relaciona apagón y continuidad con el mecanismo pertinente. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: Reserva para continuidad. Completa solo los nombres y valores del caso.
-- Intermedia: Respaldo frente a FDW. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Pruebas independientes, registrar límites. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

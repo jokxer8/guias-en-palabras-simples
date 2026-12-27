@@ -1,6 +1,6 @@
 # 11 · Guarda datos en JSON
 
-[← Capítulo 10](10-lee-una-tabla-csv.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 12 →](12-separa-un-programa-en-modulos.md)
+[← Capítulo 10](10-lee-una-tabla-csv.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 En el capítulo anterior leíste una tabla. Pero no todos los datos encajan cómodamente en filas: un pedido contiene un producto, su cantidad y quizás más adelante una lista de artículos. Si quieres guardar esos datos y recuperarlos en otro momento, JSON permite representar listas y campos con nombre en un archivo de texto. Hoy crearás un archivo de pedidos de una papelería ficticia, lo leerás y distinguirás una lista sin pedidos de un documento que no se puede leer.
 
@@ -129,7 +129,11 @@ Una tienda recibe un JSON con `[{"producto":"A"},{"cantidad":3},"texto",{"produc
 
 ¿Puedes explicar la regla, anticipar una salida, modificar un dato, corregir un error y justificar por qué el resultado cumple el encargo? Registra si lo resolviste sin ayuda, con una pista conceptual, varias pistas, solución o después de repetir. Si no coincide, observa el síntoma, formula dos causas posibles, revisa la línea o dato correspondiente, cambia una cosa y prueba de nuevo. Si necesitas copiar el procedimiento, vuelve a practicar con otros datos.
 
-**Repaso acumulativo (propuesta):** En 24 h describe dump y load sin ver el código. En 7 días revisa un JSON válido con campos ausentes. En 30 días recibe un formato estructurado distinto, define su contrato y comprueba los límites.
+**Repaso posterior:**
+
+- **24 h:** Guarda una lista de dos diccionarios: P1 cantidad 2 y P2 cantidad 4; reabre con load.
+- **7 días:** Prepara [] y {"producto":"P1"} en dos JSON ficticios; distingue lista válida vacía y tipo incorrecto, además de un archivo roto con {.
+- **30 días:** Un informe de biblioteca exige lista de objetos con campo codigo. Ensaya [{"codigo":"R1"}, {}, "R2"] y []; genera resumen de registros estructuralmente válidos sin alterar las entradas.
 
 **Validación 3.0 (27/12/2026):** 12 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente. Se conserva la comprobación histórica separada.
 
@@ -137,4 +141,8 @@ Una tienda recibe un JSON con `[{"producto":"A"},{"cantidad":3},"texto",{"produc
 
 Fuente: [Biblioteca estándar de Python: módulo JSON](https://docs.python.org/3/library/json.html).
 
-[← Capítulo 10](10-lee-una-tabla-csv.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 12 →](12-separa-un-programa-en-modulos.md)
+[← Capítulo 10](10-lee-una-tabla-csv.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 12](12-separa-un-programa-en-modulos.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-c).

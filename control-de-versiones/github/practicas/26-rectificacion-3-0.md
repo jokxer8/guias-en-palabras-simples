@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 26
+# Rectifica tu solución · Capítulo 26
 
 [Volver al capítulo](../capitulos/26-manten-una-entrega-despues-de-publicarla.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** alcance y resultado observado..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Versión de mantenimiento corrige una entrega previa; problema, cambio, prueba y etiqueta deben enlazarse; revisión no sustituye ejecución. Si tu resultado difiere, localiza la primera decisión distinta. Si issue se cerró pero archivo de Release es antiguo, revisa referencia.
+Cambia «gúia»→«guía», verifica texto exacto y lectura de línea; no modificar otras secciones. Repite «calendrio».
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** trazabilidad de cuatro pasos..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Versión de mantenimiento corrige una entrega previa; problema, cambio, prueba y etiqueta deben enlazarse; revisión no sustituye ejecución. Si tu resultado difiere, localiza la primera decisión distinta. Si issue se cerró pero archivo de Release es antiguo, revisa referencia.
+Issue1 describe, PR2 corrige, B prueba, borrador v0.2 refiere B. No publicar borrador como entrega. Repite issue 5.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** no publicar hasta apuntar a revisión correcta y comprobarla..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Versión de mantenimiento corrige una entrega previa; problema, cambio, prueba y etiqueta deben enlazarse; revisión no sustituye ejecución. Si tu resultado difiere, localiza la primera decisión distinta. Si issue se cerró pero archivo de Release es antiguo, revisa referencia.
+No anunciar arreglo en v1 si apunta A; verifica posible nueva entrega autorizada y pruebas de su revisión. Repite etiqueta v0.4 C, prueba D.
+
+</details>

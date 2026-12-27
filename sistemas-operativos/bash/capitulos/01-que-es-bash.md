@@ -4,7 +4,7 @@
 
 ## Antes del ejemplo: recuerda y prepara
 
-Sin mirar las respuestas, explica con tus palabras qué relación tienen **terminal y programa** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+Imagina que le das una instrucción a alguien para mostrar una frase. ¿Qué le dices y qué esperas ver? No necesitas haber usado una terminal.
 
 `bash --noprofile --norc` abre Bash sin perfiles de inicio; `printf` usa `%s` y `\n`; las comillas delimitan argumentos.
 
@@ -48,6 +48,8 @@ flowchart LR
 
 ## Comprueba tu autonomía
 
+**Datos para las actividades:** Usa las frases «Hola, Bash», «Aula de práctica» y «Revisar acta»; en las tres conserva el formato de una línea.
+
 Usa únicamente textos y archivos ficticios, en una carpeta desechable si hay escritura. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
 | Nivel | Situación y tarea | Criterio de aceptación |
@@ -60,6 +62,13 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 [Abre una pista cada vez](../PISTAS-3.0.md#capítulo-01) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-01).
 
-**Recuperación activa:** mañana, vuelve a explicar la diferencia entre terminal y programa sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+**Recuperación activa:**
 
-**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+- **24 horas:** Sin mirar, predice y escribe una orden que muestre «Llevar dos libros» en una sola línea.
+- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
+- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+
+**Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
+
+
+**Después de tus actividades:** Comprueba tu intento y registra ayuda o entorno pendiente antes de pasar. [Siguiente lectura →](02-argumentos-y-comillas.md).

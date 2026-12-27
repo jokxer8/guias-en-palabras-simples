@@ -1,6 +1,6 @@
 # 03 · Arrays, tuplas y literales
 
-[← Capítulo 02](02-variables-y-tipos-basicos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 04 · Condiciones, uniones, null y estrechamiento](04-condiciones-uniones-null-y-estrechamiento.md)
+[← Capítulo 02](02-variables-y-tipos-basicos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · Condiciones, uniones, null y estrechamiento](04-condiciones-uniones-null-y-estrechamiento.md)
 
 **Meta:** Distinguir listas y posiciones con tipos.
 
@@ -101,10 +101,10 @@ Diseña una ficha tupla de un estante («Norte», 4), lista [4,0,6] y estado lit
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba accede índices, modifica array, literal inválido. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Con [9,4,2], lee primera y tercera posiciones por índice.
+- En 7 días: Registra [4,6,1], ficha ["Regla",7] y estado "nuevo"; cambia último valor a 0.
+- En 30 días: Modela estante ["Oeste",6], array [1,0,6], prueba segundo valor a 4 y estado "antiguo" no permitido.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
@@ -115,4 +115,10 @@ Diseña una ficha tupla de un estante («Norte», 4), lista [4,0,6] y estado lit
 
 Fuentes: [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) · [Tuplas](https://www.typescriptlang.org/docs/handbook/2/objects.html#tuple-types).
 
-[← Capítulo 02](02-variables-y-tipos-basicos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 04 · Condiciones, uniones, null y estrechamiento](04-condiciones-uniones-null-y-estrechamiento.md)
+[← Capítulo 02](02-variables-y-tipos-basicos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · Condiciones, uniones, null y estrechamiento](04-condiciones-uniones-null-y-estrechamiento.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 04](04-condiciones-uniones-null-y-estrechamiento.md) después de intentar las prácticas.
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.
