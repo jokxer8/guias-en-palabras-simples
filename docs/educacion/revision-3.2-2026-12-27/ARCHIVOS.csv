@@ -1,0 +1,340 @@
+archivo,cambio,clasificacion
+AGENTS.md,Modificado,Documentación / material de apoyo / verificador
+CONTRIBUTING.md,Modificado,Documentación / material de apoyo / verificador
+PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+README.md,Modificado,Documentación / material de apoyo / verificador
+automatizacion-de-oficina/excel-vba/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+automatizacion-de-oficina/excel-vba/capitulos/01-crea-una-macro-de-practica-segura.md,Modificado,Capítulo
+automatizacion-de-oficina/excel-vba/capitulos/02-variables-y-funciones-sencillas.md,Modificado,Capítulo
+automatizacion-de-oficina/excel-vba/capitulos/03-celdas-rangos-y-nombres.md,Modificado,Capítulo
+automatizacion-de-oficina/excel-vba/capitulos/04-decisiones-y-arreglos.md,Modificado,Capítulo
+automatizacion-de-oficina/excel-vba/capitulos/05-recorre-filas-y-detecta-la-ultima-fila.md,Modificado,Capítulo
+automatizacion-de-oficina/excel-vba/capitulos/06-hojas-libros-y-referencias-explicitas.md,Modificado,Capítulo
+automatizacion-de-oficina/excel-vba/capitulos/07-tablas-filtros-y-validacion.md,Modificado,Capítulo
+automatizacion-de-oficina/excel-vba/capitulos/08-detecta-duplicados-sin-eliminar.md,Modificado,Capítulo
+automatizacion-de-oficina/excel-vba/evaluaciones/EVALUACIONES.md,Modificado,Documentación / material de apoyo / verificador
+automatizacion-de-oficina/excel-vba/evaluaciones/RECTIFICA-EVALUACIONES.md,Modificado,Documentación / material de apoyo / verificador
+automatizacion-de-oficina/excel-vba/practicas/RECTIFICA-REPASOS-INDIVIDUALES.md,Nuevo,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/capitulos/03-filtra-documentos-y-proyecta-campos.md,Modificado,Capítulo
+bases-de-datos/mongodb/practicas/01-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/practicas/02-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/practicas/03-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/practicas/03-rectifica-tu-solucion.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/practicas/04-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/practicas/05-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/practicas/06-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/practicas/07-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/practicas/08-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mongodb/practicas/verificar_filtros_03.py,Nuevo,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/01-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/02-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/04-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/06-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/07-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/08-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/10-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/11-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/12-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/13-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/14-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/mysql/practicas/15-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/oracle-database/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/oracle-database/practicas/01-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/oracle-database/practicas/02-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/oracle-database/practicas/03-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/oracle-database/practicas/05-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/oracle-database/practicas/06-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/oracle-database/practicas/08-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/01-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/02-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/03-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/04-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/06-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/07-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/08-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/09-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/11-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/12-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/13-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/postgresql/practicas/14-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/practicas/02-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/practicas/04-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/practicas/05-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/practicas/07-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/practicas/08-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/practicas/09-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/practicas/12-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/practicas/13-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/practicas/14-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql-server/practicas/15-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql/EVALUACIONES-POR-MODULOS.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql/capitulos/03-ordena-y-filtra-resultados.md,Modificado,Capítulo
+bases-de-datos/sql/practicas/03-rectifica-tu-solucion.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql/practicas/04-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql/practicas/06-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql/practicas/07-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql/practicas/10-pistas.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql/practicas/rectifica-evaluaciones-modulos.md,Modificado,Documentación / material de apoyo / verificador
+bases-de-datos/sql/practicas/verificar_modelos_31.py,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/EVALUACION-ACUMULATIVA.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/capitulos/02-compara-tus-cambios.md,Modificado,Capítulo
+control-de-versiones/git/practicas/01-pistas.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/02-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/03-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/04-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/05-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/06-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/07-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/08-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/09-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/10-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/12-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/git/practicas/verificar_seleccion_3_2.py,Nuevo,Documentación / material de apoyo / verificador
+control-de-versiones/github/EVALUACION-ACUMULATIVA.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/MATRIZ-CONOCIMIENTOS.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/capitulos/01-repositorio-y-readme.md,Modificado,Capítulo
+control-de-versiones/github/capitulos/02-primer-issue.md,Modificado,Capítulo
+control-de-versiones/github/capitulos/03-primer-commit.md,Modificado,Capítulo
+control-de-versiones/github/capitulos/04-ramas-y-pull-requests.md,Modificado,Capítulo
+control-de-versiones/github/capitulos/11-reportar-un-enlace-roto.md,Modificado,Capítulo
+control-de-versiones/github/practicas/01-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/01-rectificacion-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/02-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/03-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/04-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/04-rectificacion-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/05-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/06-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/09-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/12-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/16-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/18-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/21-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/24-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/25-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md,Modificado,Documentación / material de apoyo / verificador
+control-de-versiones/github/practicas/verificar_navegacion_3_2.py,Nuevo,Documentación / material de apoyo / verificador
+docs/educacion/AUDITORIA-PEDAGOGICA.md,Modificado,Documentación / material de apoyo / verificador
+docs/educacion/BITACORA-DE-ESTUDIO.md,Nuevo,Documentación / material de apoyo / verificador
+docs/educacion/ESTANDAR-EDITORIAL.md,Modificado,Documentación / material de apoyo / verificador
+docs/educacion/LISTA-DE-VERIFICACION-EDITORIAL.md,Modificado,Documentación / material de apoyo / verificador
+docs/educacion/METODOLOGIA-EDUCATIVA.md,Modificado,Documentación / material de apoyo / verificador
+docs/educacion/PILOTO-OBSERVACION.md,Modificado,Documentación / material de apoyo / verificador
+docs/educacion/PILOTO-PYTHON02-PAUTA-OBSERVADOR.md,Nuevo,Documentación / material de apoyo / verificador
+docs/educacion/README.md,Modificado,Documentación / material de apoyo / verificador
+docs/educacion/RUBRICAS-DE-EVALUACION.md,Modificado,Documentación / material de apoyo / verificador
+docs/educacion/RUTAS-DE-APRENDIZAJE.md,Modificado,Documentación / material de apoyo / verificador
+docs/educacion/TERCERA-AUDITORIA-2026-12-27.md,Nuevo,Documentación / material de apoyo / verificador
+docs/educacion/VALIDACION-PEDAGOGICA.md,Modificado,Documentación / material de apoyo / verificador
+docs/educacion/revision-3.2-2026-12-27/ARCHIVOS.csv,Nuevo,Registro de revisión
+docs/educacion/revision-3.2-2026-12-27/GUIAS.csv,Nuevo,Registro de revisión
+docs/educacion/revision-3.2-2026-12-27/INDICADORES.csv,Nuevo,Registro de revisión
+docs/educacion/revision-3.2-2026-12-27/MODULOS.csv,Nuevo,Registro de revisión
+docs/educacion/revision-3.2-2026-12-27/PISTAS-BASES-DE-DATOS.csv,Nuevo,Registro de revisión
+docs/educacion/revision-3.2-2026-12-27/README.md,Nuevo,Registro de revisión
+docs/educacion/revision-3.2-2026-12-27/SENALES-ANTES.csv,Nuevo,Registro de revisión
+docs/educacion/revision-3.2-2026-12-27/SENALES-DESPUES.csv,Nuevo,Registro de revisión
+documentacion-tecnica/latex/EVALUACIONES-ACUMULATIVAS.md,Modificado,Documentación / material de apoyo / verificador
+documentacion-tecnica/latex/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/02-prepara-la-portada-de-tu-primer-informe.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/03-anade-encabezado-y-pie.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/04-organiza-secciones-y-tipografia.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/05-presenta-datos-en-tablas.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/06-escribe-formulas-que-se-puedan-leer.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/07-cita-y-comprueba-referencias.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/08-reutiliza-formato-y-numera-fichas.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/09-dibuja-una-grafica-con-tus-datos.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/10-crea-una-diapositiva-y-planea-un-poster.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/11-compila-y-documenta-una-herramienta.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/12-explora-la-notacion-musical.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/13-practica-facil-prepara-una-ficha.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/14-practica-intermedia-informe-con-tabla-formula-y-citas.md,Modificado,Capítulo
+documentacion-tecnica/latex/capitulos/15-practica-avanzada-entrega-reproducible-y-presentacion.md,Modificado,Capítulo
+documentacion-tecnica/latex/practicas/EVALUACIONES-RECTIFICACION.md,Modificado,Documentación / material de apoyo / verificador
+documentacion-tecnica/latex/practicas/RECTIFICA-REPASOS-INDIVIDUALES.md,Nuevo,Documentación / material de apoyo / verificador
+herramientas/pedagogia_semantica.py,Nuevo,Documentación / material de apoyo / verificador
+herramientas/test_pedagogia_semantica.py,Nuevo,Documentación / material de apoyo / verificador
+herramientas/verificar_interiorizacion_32.py,Nuevo,Documentación / material de apoyo / verificador
+herramientas/verificar_muestra_auditoria_3.py,Nuevo,Documentación / material de apoyo / verificador
+herramientas/verificar_pedagogia.py,Modificado,Documentación / material de apoyo / verificador
+plataformas-y-frameworks/dotnet-framework/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+plataformas-y-frameworks/dotnet-framework/capitulos/01-distingue-lenguaje-biblioteca-y-clr.md,Modificado,Capítulo
+plataformas-y-frameworks/dotnet-framework/capitulos/02-crea-y-ejecuta-un-proyecto-framework.md,Modificado,Capítulo
+plataformas-y-frameworks/dotnet-framework/capitulos/03-trabaja-con-texto-fechas-y-cultura.md,Modificado,Capítulo
+plataformas-y-frameworks/dotnet-framework/capitulos/04-organiza-datos-con-colecciones-tipos-y-linq.md,Modificado,Capítulo
+plataformas-y-frameworks/dotnet-framework/capitulos/05-entiende-memoria-gc-y-jit.md,Modificado,Capítulo
+plataformas-y-frameworks/dotnet-framework/capitulos/06-lee-archivos-rutas-y-zip.md,Modificado,Capítulo
+plataformas-y-frameworks/dotnet-framework/capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md,Modificado,Capítulo
+plataformas-y-frameworks/dotnet-framework/capitulos/08-intercambia-datos-json-y-xml.md,Modificado,Capítulo
+plataformas-y-frameworks/dotnet-framework/practicas/EVALUACIONES-ACUMULATIVAS.md,Modificado,Documentación / material de apoyo / verificador
+plataformas-y-frameworks/dotnet-framework/practicas/EVALUACIONES-RECTIFICACION.md,Modificado,Documentación / material de apoyo / verificador
+plataformas-y-frameworks/dotnet-framework/practicas/RECTIFICA-REPASOS-INDIVIDUALES.md,Nuevo,Documentación / material de apoyo / verificador
+plataformas-y-frameworks/entity-framework/MATRIZ-DE-CONOCIMIENTOS.csv,Modificado,Documentación / material de apoyo / verificador
+plataformas-y-frameworks/entity-framework/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+plataformas-y-frameworks/entity-framework/capitulos/01-distingue-entidad-contexto-y-orm.md,Modificado,Capítulo
+plataformas-y-frameworks/entity-framework/capitulos/02-crea-tu-primer-modelo-y-consulta.md,Modificado,Capítulo
+plataformas-y-frameworks/entity-framework/capitulos/03-comprende-convenciones-y-anotaciones.md,Modificado,Capítulo
+plataformas-y-frameworks/entity-framework/capitulos/04-define-reglas-con-fluent-api.md,Modificado,Capítulo
+plataformas-y-frameworks/entity-framework/capitulos/05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md,Modificado,Capítulo
+plataformas-y-frameworks/entity-framework/capitulos/06-modela-muchos-a-muchos-y-herencia.md,Modificado,Capítulo
+plataformas-y-frameworks/entity-framework/capitulos/07-aplica-migraciones-con-respaldo.md,Modificado,Capítulo
+plataformas-y-frameworks/entity-framework/capitulos/08-consulta-proyecta-y-distingue-seguimiento.md,Modificado,Capítulo
+plataformas-y-frameworks/entity-framework/practicas/02-rectifica-tu-solucion.md,Modificado,Documentación / material de apoyo / verificador
+plataformas-y-frameworks/entity-framework/practicas/EVALUACIONES-ACUMULATIVAS.md,Modificado,Documentación / material de apoyo / verificador
+plataformas-y-frameworks/entity-framework/practicas/EVALUACIONES-RECTIFICACION.md,Modificado,Documentación / material de apoyo / verificador
+plataformas-y-frameworks/entity-framework/practicas/RECTIFICA-REPASOS-INDIVIDUALES.md,Nuevo,Documentación / material de apoyo / verificador
+programacion/algoritmia/EVALUACION-ACUMULATIVA.md,Modificado,Documentación / material de apoyo / verificador
+programacion/algoritmia/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+programacion/algoritmia/capitulos/07-ordena-una-lista-pequena-paso-a-paso.md,Modificado,Capítulo
+programacion/algoritmia/practicas/04-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+programacion/algoritmia/practicas/07-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+programacion/algoritmia/practicas/07-rectificacion-3-0.md,Modificado,Documentación / material de apoyo / verificador
+programacion/algoritmia/practicas/09-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+programacion/algoritmia/practicas/10-pistas-3-0.md,Modificado,Documentación / material de apoyo / verificador
+programacion/algoritmia/practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md,Modificado,Documentación / material de apoyo / verificador
+programacion/algoritmia/practicas/verificar_estabilidad_3_2.py,Nuevo,Documentación / material de apoyo / verificador
+programacion/c/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+programacion/c/capitulos/03-toma-decisiones-con-if-y-else.md,Modificado,Capítulo
+programacion/c/practicas/03-rectifica-tu-solucion.md,Modificado,Documentación / material de apoyo / verificador
+programacion/cpp/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md,Modificado,Capítulo
+programacion/csharp/MATRIZ-DE-CONOCIMIENTOS.md,Modificado,Documentación / material de apoyo / verificador
+programacion/csharp/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+programacion/csharp/capitulos/07-representa-tareas-con-clases.md,Modificado,Capítulo
+programacion/csharp/capitulos/08-filtra-y-ordena-datos-con-linq.md,Modificado,Capítulo
+programacion/csharp/capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md,Modificado,Capítulo
+programacion/csharp/evaluaciones/EVALUACIONES.md,Modificado,Documentación / material de apoyo / verificador
+programacion/csharp/evaluaciones/RECTIFICA-EVALUACIONES.md,Modificado,Documentación / material de apoyo / verificador
+programacion/csharp/evaluaciones/VALIDACION-CONTRAPRUEBA.md,Nuevo,Documentación / material de apoyo / verificador
+programacion/csharp/evaluaciones/verificar_diseno_contraprueba.py,Nuevo,Documentación / material de apoyo / verificador
+programacion/csharp/practicas/07-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/csharp/practicas/07-rectifica-tu-solucion.md,Modificado,Documentación / material de apoyo / verificador
+programacion/matlab/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+programacion/matlab/capitulos/04-decisiones-y-ciclos.md,Modificado,Capítulo
+programacion/matlab/practicas/04-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/matlab/practicas/06-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/EVALUACIONES-ACUMULATIVAS.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/MATRIZ-DE-CONOCIMIENTOS.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/capitulos/04-toma-decisiones-con-if.md,Modificado,Capítulo
+programacion/python/capitulos/10-lee-una-tabla-csv.md,Modificado,Capítulo
+programacion/python/capitulos/14-comprueba-las-reglas-con-pruebas.md,Modificado,Capítulo
+programacion/python/capitulos/16-practicas-faciles.md,Modificado,Capítulo
+programacion/python/practicas/04-rectifica-tu-solucion.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/practicas/08-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/practicas/11-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/practicas/12-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/practicas/13-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/practicas/16-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/practicas/17-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/practicas/EVALUACIONES-PISTAS.md,Nuevo,Documentación / material de apoyo / verificador
+programacion/python/practicas/EVALUACIONES-RECTIFICACION.md,Modificado,Documentación / material de apoyo / verificador
+programacion/python/practicas/verificar_auditoria_4.py,Nuevo,Documentación / material de apoyo / verificador
+programacion/python/practicas/verificar_evaluaciones_3_1.py,Modificado,Documentación / material de apoyo / verificador
+programacion/typescript/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+programacion/typescript/capitulos/02-variables-y-tipos-basicos.md,Modificado,Capítulo
+programacion/typescript/capitulos/04-condiciones-uniones-null-y-estrechamiento.md,Modificado,Capítulo
+programacion/typescript/practicas/02-rectifica-tu-solucion.md,Modificado,Documentación / material de apoyo / verificador
+programacion/typescript/practicas/04-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/typescript/practicas/04-rectifica-tu-solucion.md,Modificado,Documentación / material de apoyo / verificador
+programacion/visual-basic-net/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+programacion/visual-basic-net/capitulos/01-crea-tu-primer-programa.md,Modificado,Capítulo
+programacion/visual-basic-net/practicas/04-pistas.md,Modificado,Documentación / material de apoyo / verificador
+programacion/visual-basic-net/practicas/06-pistas.md,Modificado,Documentación / material de apoyo / verificador
+sistemas-operativos/bash/PISTAS-3.0.md,Modificado,Documentación / material de apoyo / verificador
+sistemas-operativos/bash/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+sistemas-operativos/bash/RECTIFICA-REPASOS-INDIVIDUALES.md,Nuevo,Documentación / material de apoyo / verificador
+sistemas-operativos/bash/RECTIFICA-TU-SOLUCION-3.0.md,Modificado,Documentación / material de apoyo / verificador
+sistemas-operativos/bash/capitulos/01-que-es-bash.md,Modificado,Capítulo
+sistemas-operativos/bash/capitulos/03-guarda-un-valor-en-una-variable.md,Modificado,Capítulo
+sistemas-operativos/bash/capitulos/05-lee-el-codigo-de-salida.md,Modificado,Capítulo
+sistemas-operativos/bash/capitulos/06-escribe-tu-primer-guion-con-una-decision.md,Modificado,Capítulo
+sistemas-operativos/bash/capitulos/07-recorre-una-lista-sin-romper-nombres-con-espacios.md,Modificado,Capítulo
+sistemas-operativos/bash/capitulos/08-reutiliza-una-comprobacion-con-funciones.md,Modificado,Capítulo
+sistemas-operativos/bash/capitulos/09-valida-argumentos-y-evita-sobrescribir.md,Modificado,Capítulo
+sistemas-operativos/bash/capitulos/10-genera-un-informe-repetible.md,Modificado,Capítulo
+sistemas-operativos/bash/capitulos/11-practicas-faciles-predice-que-hara-cada-orden.md,Modificado,Capítulo
+sistemas-operativos/bash/capitulos/12-practicas-intermedias-crea-un-resumen-a-partir-de-una-lista.md,Modificado,Capítulo
+sistemas-operativos/bash/verificacion/verificar_repasos_32.py,Nuevo,Documentación / material de apoyo / verificador
+sistemas-operativos/linux/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+sistemas-operativos/linux/REPASOS-INDIVIDUALES-RECTIFICACION.md,Nuevo,Documentación / material de apoyo / verificador
+sistemas-operativos/linux/capitulos/01-que-es-linux.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/02-elige-y-prueba-linux.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/03-descarga-y-verifica-la-iso.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/04-instala-linux-en-una-maquina-virtual.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/05-identifica-un-dispositivo.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/06-archivos-y-actualizaciones.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/07-permisos-de-un-archivo.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/08-procesos-y-servicios.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/09-lee-registros.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/10-instala-y-retira-un-paquete.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/11-comprueba-espacio-y-recupera-una-copia.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/12-entiende-la-red-de-tu-maquina-virtual.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/13-gestiona-usuarios-y-permisos-compartidos.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/14-configura-y-comprueba-un-servicio-de-laboratorio.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/15-programa-y-verifica-un-respaldo-pequeno.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/16-opera-y-recupera-tu-laboratorio.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/17-aisla-la-causa-de-un-servicio-local.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/18-documenta-y-comprueba-la-recuperacion.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/19-practicas-faciles-reconoce-y-revisa-tu-entorno.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md,Modificado,Capítulo
+sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio-pistas.md,Modificado,Documentación / material de apoyo / verificador
+sistemas-operativos/powershell/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/02-guarda-datos-en-variables-tipadas.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/03-compara-colecciones-y-toma-decisiones.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/04-forma-registros-con-cadenas-y-objetos.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/05-filtra-objetos-y-exporta-csv.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/06-reutiliza-un-calculo-con-un-modulo.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/07-distingue-una-salida-de-un-error.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/08-lee-respuestas-json-de-prueba.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/09-ejecuta-y-revisa-trabajos-de-prueba.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/10-previsualiza-cambios-y-cuida-credenciales.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/11-comprueba-version-y-comandos-disponibles.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/12-practica-facil-inventaria-archivos.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/13-practica-intermedia-identifica-duplicados.md,Modificado,Capítulo
+sistemas-operativos/powershell/capitulos/14-practica-avanzada-comando-de-revision-auditable.md,Modificado,Capítulo
+sistemas-operativos/powershell/evaluaciones/EVALUACIONES.md,Modificado,Documentación / material de apoyo / verificador
+sistemas-operativos/powershell/evaluaciones/RECTIFICA-EVALUACIONES.md,Modificado,Documentación / material de apoyo / verificador
+sistemas-operativos/powershell/practicas/RECTIFICA-REPASOS-INDIVIDUALES.md,Nuevo,Documentación / material de apoyo / verificador
+sistemas-operativos/powershell/practicas/datos/modulo-01/README.md,Modificado,Documentación / material de apoyo / verificador
+sistemas-operativos/powershell/practicas/datos/modulo-01/largo.txt,Nuevo,Documentación / material de apoyo / verificador
+sistemas-operativos/powershell/practicas/datos/modulo-01/limite.txt,Nuevo,Documentación / material de apoyo / verificador
+videojuegos-y-consolas/ps-vita-sd2vita/MATRIZ-DE-CONOCIMIENTOS.md,Modificado,Documentación / material de apoyo / verificador
+videojuegos-y-consolas/ps-vita-sd2vita/PLAN-MAESTRO.md,Modificado,Documentación / material de apoyo / verificador
+videojuegos-y-consolas/ps-vita-sd2vita/RECTIFICA-REPASOS-INDIVIDUALES.md,Nuevo,Documentación / material de apoyo / verificador
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/01-introduccion.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/02-requisitos.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/03-consola-y-firmware.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/04-almacenamiento.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/05-prepara-microsd-en-windows.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/06-google-drive-y-win32-disk-imager.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/07-migra-tu-instalacion.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/08-transferencia-ftp.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/09-validacion-final.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/10-solucion-de-problemas.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/11-preguntas-frecuentes.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/13-apps-y-carpetas.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/14-retroarch-primera-prueba.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/15-nes-y-super-nintendo.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/16-game-boy-gbc-gba.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/17-sega-mega-drive.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/18-vita-db-y-dependencias.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/19-nintendo-64-daedalusx64.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/20-psp-adrenaline.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/21-ps1-eboot.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/22-paquetes-licencias.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/23-neo-geo-finalburn-neo.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/24-retroflow-biblioteca.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/25-imagen-y-respaldo-nas.md,Modificado,Capítulo
+videojuegos-y-consolas/ps-vita-sd2vita/capitulos/26-verifica-y-manten.md,Modificado,Capítulo

@@ -15,7 +15,7 @@ Ejemplo: «La consulta del capítulo 03 no devuelve las filas en el orden espera
 
 ## Propón una corrección
 
-Lee el [estándar 3.1](docs/educacion/ESTANDAR-EDITORIAL.md) y utiliza la [lista de verificación](docs/educacion/LISTA-DE-VERIFICACION-EDITORIAL.md). La propuesta debe resolver una dificultad de aprendizaje real, no únicamente añadir secciones. Si corriges una evaluación, explica cuál competencia comprueba el caso y qué solución incompleta detectaría. Un dato ausente, una pista genérica o una rectificación que repite la pregunta son hallazgos relevantes aunque la sintaxis funcione.
+Lee el [estándar 3.2](docs/educacion/ESTANDAR-EDITORIAL.md) y utiliza la [lista de verificación](docs/educacion/LISTA-DE-VERIFICACION-EDITORIAL.md). La propuesta debe resolver una dificultad de aprendizaje real, no únicamente añadir secciones. Si corriges una evaluación, explica cuál competencia comprueba el caso y qué solución incompleta detectaría. Un dato ausente, una pista genérica o una rectificación que repite la pregunta son hallazgos relevantes aunque la sintaxis funcione.
 
 
 - Limita la propuesta a un problema identificable. Si cambia un enlace o nombre de archivo, revisa la ida y la vuelta desde el índice del capítulo.

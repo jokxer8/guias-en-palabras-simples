@@ -1,0 +1,25 @@
+guia,capitulos,estado_publicacion,modulos,archivos_modificados_ruta,capitulos_modificados,tipo_evidencia_nueva_por_ruta,validacion_pedagogica
+automatizacion-de-oficina/excel-vba,8,En desarrollo,2,12,8,documental; Excel pendiente,Pendiente
+bases-de-datos/mongodb,8,En desarrollo,2,12,1,traza Python; motor pendiente,Pendiente
+bases-de-datos/mysql,15,Completa editorialmente,3,13,0,documental; motor pendiente,Pendiente
+bases-de-datos/oracle-database,8,En desarrollo,2,7,0,documental; motor pendiente,Pendiente
+bases-de-datos/postgresql,15,Completa editorialmente,3,13,0,documental; motor pendiente,Pendiente
+bases-de-datos/sql,15,Completa editorialmente,3,10,1,SQLite literal,Pendiente
+bases-de-datos/sql-server,15,Completa editorialmente,3,11,0,documental; motor pendiente,Pendiente
+control-de-versiones/git,13,Completa editorialmente,3,16,1,Git local real,Pendiente
+control-de-versiones/github,29,Completa editorialmente,7,25,5,enlaces e historial Git local; interfaz no certificada,Pendiente
+documentacion-tecnica/latex,15,Completa editorialmente,4,19,15,documental; compilación pendiente,Pendiente
+plataformas-y-frameworks/dotnet-framework,8,En desarrollo,2,12,8,documental; Windows/.NET Framework pendiente,Pendiente
+plataformas-y-frameworks/entity-framework,8,En desarrollo,2,14,8,documental; EF6/LocalDB pendiente,Pendiente
+programacion/algoritmia,13,Completa editorialmente,3,10,1,trazas de razonamiento reproducidas,Pendiente
+programacion/c,14,Completa editorialmente,3,3,1,GCC/C17 real,Pendiente
+programacion/cpp,13,Completa editorialmente,3,2,1,G++/C++17 real (alcance específico),Pendiente
+programacion/csharp,13,Completa editorialmente,3,11,3,diseño reproducido en Python; .NET pendiente,Pendiente
+programacion/matlab,8,En desarrollo,2,4,1,documental; MATLAB pendiente,Pendiente
+programacion/python,18,Completa editorialmente,4,18,4,Python real,Pendiente
+programacion/typescript,8,En desarrollo,2,6,2,Node eliminación de anotaciones; tsc pendiente,Pendiente
+programacion/visual-basic-net,8,En desarrollo,2,4,1,documental; compilación pendiente,Pendiente
+sistemas-operativos/bash,13,Completa editorialmente,4,15,10,Bash real,Pendiente
+sistemas-operativos/linux,21,Completa editorialmente,7,23,20,revisión documental de nuevos repasos,Pendiente
+sistemas-operativos/powershell,14,Completa editorialmente,3,21,14,bytes de cinco archivos y razonamiento reproducido; pwsh pendiente,Pendiente
+videojuegos-y-consolas/ps-vita-sd2vita,26,Ruta independiente en desarrollo,4,29,26,fichas documentales; dispositivo no intervenido,Pendiente

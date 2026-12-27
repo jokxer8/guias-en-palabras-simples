@@ -1,0 +1,229 @@
+tipo,archivo,linea,senal
+CASOS_INTERIORES,programacion/python/EVALUACIONES-ACUMULATIVAS.md,0,"Módulo A · Capítulos 01–04: entradas, cálculo y decisiones: el intervalo 1–6 tiene extremos pero no interior en una lista de casos; revisar mutación que solo acepta extremos"
+CASOS_INTERIORES,programacion/python/EVALUACIONES-ACUMULATIVAS.md,0,"Módulo A · Capítulos 01–04: entradas, cálculo y decisiones: el intervalo 2–4 tiene extremos pero no interior en una lista de casos; revisar mutación que solo acepta extremos"
+DEPENDENCIAS_EVALUACION_FUTURA,videojuegos-y-consolas/ps-vita-sd2vita/MATRIZ-DE-CONOCIMIENTOS.md,20,primera práctica explícita posterior al cierre de la primera evaluación
+DEPENDENCIAS_EVALUACION_FUTURA,videojuegos-y-consolas/ps-vita-sd2vita/MATRIZ-DE-CONOCIMIENTOS.md,20,se declara aprendizaje en 12 pero el primer cierre identificable es 04
+ESTRUCTURA_MATRIZ,programacion/csharp/MATRIZ-DE-CONOCIMIENTOS.md,14,tabla Markdown: 11 celdas para 9 columnas; comprobar barras escapadas
+PISTA_DISTRIBUCION,sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio-pistas.md,58,"C-D · Expedientes de lectura: se hallan posiciones [1, 2, 3, 4, 1, 2, 3, 4]; revisar grupo de cuatro por reto"
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/mongodb/practicas/04-pistas.md,53,pista 4 coincide textualmente con rectificación 04-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/mongodb/practicas/06-pistas.md,53,pista 4 coincide textualmente con rectificación 06-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/mongodb/practicas/07-pistas.md,27,pista 4 coincide textualmente con rectificación 07-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/mongodb/practicas/08-pistas.md,79,pista 4 coincide textualmente con rectificación 08-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/mysql/practicas/04-pistas.md,79,pista 4 coincide textualmente con rectificación 04-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/mysql/practicas/08-pistas.md,53,pista 4 coincide textualmente con rectificación 08-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/mysql/practicas/11-pistas.md,53,pista 4 coincide textualmente con rectificación 11-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/oracle-database/practicas/01-pistas.md,27,pista 4 coincide textualmente con rectificación 01-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/oracle-database/practicas/02-pistas.md,27,pista 4 coincide textualmente con rectificación 02-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/oracle-database/practicas/02-pistas.md,79,pista 4 coincide textualmente con rectificación 02-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/oracle-database/practicas/03-pistas.md,27,pista 4 coincide textualmente con rectificación 03-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/oracle-database/practicas/03-pistas.md,79,pista 4 coincide textualmente con rectificación 03-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/oracle-database/practicas/05-pistas.md,27,pista 4 coincide textualmente con rectificación 05-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/postgresql/practicas/01-pistas.md,27,pista 4 coincide textualmente con rectificación 01-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/postgresql/practicas/06-pistas.md,79,pista 4 coincide textualmente con rectificación 06-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/postgresql/practicas/07-pistas.md,27,pista 4 coincide textualmente con rectificación 07-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/postgresql/practicas/11-pistas.md,79,pista 4 coincide textualmente con rectificación 11-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/sql-server/practicas/02-pistas.md,27,pista 4 coincide textualmente con rectificación 02-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/sql-server/practicas/05-pistas.md,27,pista 4 coincide textualmente con rectificación 05-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/sql-server/practicas/05-pistas.md,79,pista 4 coincide textualmente con rectificación 05-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,bases-de-datos/sql-server/practicas/12-pistas.md,27,pista 4 coincide textualmente con rectificación 12-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,programacion/matlab/practicas/06-pistas.md,90,pista 4 coincide textualmente con rectificación 06-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,programacion/visual-basic-net/practicas/04-pistas.md,60,pista 4 coincide textualmente con rectificación 04-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+PISTA_POSIBLE_RESPUESTA,programacion/visual-basic-net/practicas/06-pistas.md,60,pista 4 coincide textualmente con rectificación 06-rectifica-tu-solucion.md; revisar si todavía exige una decisión
+RECTIFICACION_MODULO,control-de-versiones/git/EVALUACION-ACUMULATIVA.md,0,Tramo 01–03: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,control-de-versiones/git/EVALUACION-ACUMULATIVA.md,0,Tramo 04–06: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,control-de-versiones/git/EVALUACION-ACUMULATIVA.md,0,Tramo 07–10: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,control-de-versiones/github/EVALUACION-ACUMULATIVA.md,0,Tramo 01–04: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,control-de-versiones/github/EVALUACION-ACUMULATIVA.md,0,Tramo 05–06: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,control-de-versiones/github/EVALUACION-ACUMULATIVA.md,0,Tramo 07–10: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,control-de-versiones/github/EVALUACION-ACUMULATIVA.md,0,Tramo 11–16: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,control-de-versiones/github/EVALUACION-ACUMULATIVA.md,0,Tramo 17–18: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,control-de-versiones/github/EVALUACION-ACUMULATIVA.md,0,Tramo 19–20: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,control-de-versiones/github/EVALUACION-ACUMULATIVA.md,0,Tramo 21–26: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,programacion/algoritmia/EVALUACION-ACUMULATIVA.md,0,Tramo 01–04: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,programacion/algoritmia/EVALUACION-ACUMULATIVA.md,0,Tramo 05–08: no se identifica enlace directo a su rectificación específica
+RECTIFICACION_MODULO,programacion/algoritmia/EVALUACION-ACUMULATIVA.md,0,Tramo 09–10: no se identifica enlace directo a su rectificación específica
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/01-crea-una-macro-de-practica-segura.md,114,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/01-crea-una-macro-de-practica-segura.md,115,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/02-variables-y-funciones-sencillas.md,118,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/02-variables-y-funciones-sencillas.md,119,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/03-celdas-rangos-y-nombres.md,126,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/03-celdas-rangos-y-nombres.md,127,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/05-recorre-filas-y-detecta-la-ultima-fila.md,129,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/05-recorre-filas-y-detecta-la-ultima-fila.md,130,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/06-hojas-libros-y-referencias-explicitas.md,117,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/06-hojas-libros-y-referencias-explicitas.md,118,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/07-tablas-filtros-y-validacion.md,139,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,automatizacion-de-oficina/excel-vba/capitulos/07-tablas-filtros-y-validacion.md,140,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md,92,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md,93,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/02-prepara-la-portada-de-tu-primer-informe.md,81,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/02-prepara-la-portada-de-tu-primer-informe.md,82,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/03-anade-encabezado-y-pie.md,87,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/03-anade-encabezado-y-pie.md,88,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/05-presenta-datos-en-tablas.md,93,actividad de recuperación del módulo que cierra en 07; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/05-presenta-datos-en-tablas.md,94,actividad de recuperación del módulo que cierra en 07; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/06-escribe-formulas-que-se-puedan-leer.md,84,actividad de recuperación del módulo que cierra en 07; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/06-escribe-formulas-que-se-puedan-leer.md,85,actividad de recuperación del módulo que cierra en 07; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/08-reutiliza-formato-y-numera-fichas.md,83,actividad de recuperación del módulo que cierra en 12; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/08-reutiliza-formato-y-numera-fichas.md,84,actividad de recuperación del módulo que cierra en 12; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/09-dibuja-una-grafica-con-tus-datos.md,84,actividad de recuperación del módulo que cierra en 12; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/09-dibuja-una-grafica-con-tus-datos.md,85,actividad de recuperación del módulo que cierra en 12; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/10-crea-una-diapositiva-y-planea-un-poster.md,73,actividad de recuperación del módulo que cierra en 12; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/10-crea-una-diapositiva-y-planea-un-poster.md,74,actividad de recuperación del módulo que cierra en 12; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/11-compila-y-documenta-una-herramienta.md,76,actividad de recuperación del módulo que cierra en 12; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/11-compila-y-documenta-una-herramienta.md,77,actividad de recuperación del módulo que cierra en 12; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/13-practica-facil-prepara-una-ficha.md,90,actividad de recuperación del módulo que cierra en 15; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/13-practica-facil-prepara-una-ficha.md,91,actividad de recuperación del módulo que cierra en 15; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/14-practica-intermedia-informe-con-tabla-formula-y-citas.md,95,actividad de recuperación del módulo que cierra en 15; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,documentacion-tecnica/latex/capitulos/14-practica-intermedia-informe-con-tabla-formula-y-citas.md,96,actividad de recuperación del módulo que cierra en 15; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/01-distingue-lenguaje-biblioteca-y-clr.md,98,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/01-distingue-lenguaje-biblioteca-y-clr.md,99,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/02-crea-y-ejecuta-un-proyecto-framework.md,112,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/02-crea-y-ejecuta-un-proyecto-framework.md,113,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/03-trabaja-con-texto-fechas-y-cultura.md,118,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/03-trabaja-con-texto-fechas-y-cultura.md,119,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/05-entiende-memoria-gc-y-jit.md,109,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/05-entiende-memoria-gc-y-jit.md,110,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/06-lee-archivos-rutas-y-zip.md,113,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/06-lee-archivos-rutas-y-zip.md,114,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md,145,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/dotnet-framework/capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md,146,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/01-distingue-entidad-contexto-y-orm.md,101,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/01-distingue-entidad-contexto-y-orm.md,102,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/02-crea-tu-primer-modelo-y-consulta.md,138,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/02-crea-tu-primer-modelo-y-consulta.md,139,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/03-comprende-convenciones-y-anotaciones.md,138,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/03-comprende-convenciones-y-anotaciones.md,139,actividad de recuperación del módulo que cierra en 04; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md,164,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md,165,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/06-modela-muchos-a-muchos-y-herencia.md,172,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/06-modela-muchos-a-muchos-y-herencia.md,173,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/07-aplica-migraciones-con-respaldo.md,166,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,plataformas-y-frameworks/entity-framework/capitulos/07-aplica-migraciones-con-respaldo.md,167,actividad de recuperación del módulo que cierra en 08; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md,103,actividad de recuperación del módulo que cierra en 05; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md,104,actividad de recuperación del módulo que cierra en 05; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/02-guarda-datos-en-variables-tipadas.md,111,actividad de recuperación del módulo que cierra en 05; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/02-guarda-datos-en-variables-tipadas.md,112,actividad de recuperación del módulo que cierra en 05; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/03-compara-colecciones-y-toma-decisiones.md,113,actividad de recuperación del módulo que cierra en 05; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/03-compara-colecciones-y-toma-decisiones.md,114,actividad de recuperación del módulo que cierra en 05; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/04-forma-registros-con-cadenas-y-objetos.md,108,actividad de recuperación del módulo que cierra en 05; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/04-forma-registros-con-cadenas-y-objetos.md,109,actividad de recuperación del módulo que cierra en 05; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/06-reutiliza-un-calculo-con-un-modulo.md,112,actividad de recuperación del módulo que cierra en 11; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/06-reutiliza-un-calculo-con-un-modulo.md,113,actividad de recuperación del módulo que cierra en 11; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/07-distingue-una-salida-de-un-error.md,124,actividad de recuperación del módulo que cierra en 11; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/07-distingue-una-salida-de-un-error.md,125,actividad de recuperación del módulo que cierra en 11; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/08-lee-respuestas-json-de-prueba.md,107,actividad de recuperación del módulo que cierra en 11; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/08-lee-respuestas-json-de-prueba.md,108,actividad de recuperación del módulo que cierra en 11; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/09-ejecuta-y-revisa-trabajos-de-prueba.md,103,actividad de recuperación del módulo que cierra en 11; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/09-ejecuta-y-revisa-trabajos-de-prueba.md,104,actividad de recuperación del módulo que cierra en 11; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/10-previsualiza-cambios-y-cuida-credenciales.md,92,actividad de recuperación del módulo que cierra en 11; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/10-previsualiza-cambios-y-cuida-credenciales.md,93,actividad de recuperación del módulo que cierra en 11; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/12-practica-facil-inventaria-archivos.md,107,actividad de recuperación del módulo que cierra en 14; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/12-practica-facil-inventaria-archivos.md,108,actividad de recuperación del módulo que cierra en 14; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/13-practica-intermedia-identifica-duplicados.md,97,actividad de recuperación del módulo que cierra en 14; comprobar si exige conceptos aún no enseñados
+REPASO_FUTURO,sistemas-operativos/powershell/capitulos/13-practica-intermedia-identifica-duplicados.md,98,actividad de recuperación del módulo que cierra en 14; comprobar si exige conceptos aún no enseñados
+REPASO_REPETIDO,automatizacion-de-oficina/excel-vba/capitulos/01-crea-una-macro-de-practica-segura.md,115,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,automatizacion-de-oficina/excel-vba/capitulos/02-variables-y-funciones-sencillas.md,119,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,automatizacion-de-oficina/excel-vba/capitulos/03-celdas-rangos-y-nombres.md,127,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,automatizacion-de-oficina/excel-vba/capitulos/04-decisiones-y-arreglos.md,141,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,automatizacion-de-oficina/excel-vba/capitulos/05-recorre-filas-y-detecta-la-ultima-fila.md,130,repaso idéntico en 10 capítulos; revisar
+REPASO_REPETIDO,automatizacion-de-oficina/excel-vba/capitulos/06-hojas-libros-y-referencias-explicitas.md,118,repaso idéntico en 10 capítulos; revisar
+REPASO_REPETIDO,automatizacion-de-oficina/excel-vba/capitulos/07-tablas-filtros-y-validacion.md,140,repaso idéntico en 10 capítulos; revisar
+REPASO_REPETIDO,automatizacion-de-oficina/excel-vba/capitulos/08-detecta-duplicados-sin-eliminar.md,140,repaso idéntico en 10 capítulos; revisar
+REPASO_REPETIDO,documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md,93,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,documentacion-tecnica/latex/capitulos/02-prepara-la-portada-de-tu-primer-informe.md,82,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,documentacion-tecnica/latex/capitulos/03-anade-encabezado-y-pie.md,88,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,documentacion-tecnica/latex/capitulos/04-organiza-secciones-y-tipografia.md,87,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,documentacion-tecnica/latex/capitulos/08-reutiliza-formato-y-numera-fichas.md,84,repaso idéntico en 5 capítulos; revisar
+REPASO_REPETIDO,documentacion-tecnica/latex/capitulos/09-dibuja-una-grafica-con-tus-datos.md,85,repaso idéntico en 5 capítulos; revisar
+REPASO_REPETIDO,documentacion-tecnica/latex/capitulos/10-crea-una-diapositiva-y-planea-un-poster.md,74,repaso idéntico en 5 capítulos; revisar
+REPASO_REPETIDO,documentacion-tecnica/latex/capitulos/11-compila-y-documenta-una-herramienta.md,77,repaso idéntico en 5 capítulos; revisar
+REPASO_REPETIDO,documentacion-tecnica/latex/capitulos/12-explora-la-notacion-musical.md,84,repaso idéntico en 5 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/dotnet-framework/capitulos/01-distingue-lenguaje-biblioteca-y-clr.md,99,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/dotnet-framework/capitulos/02-crea-y-ejecuta-un-proyecto-framework.md,113,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/dotnet-framework/capitulos/03-trabaja-con-texto-fechas-y-cultura.md,119,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/dotnet-framework/capitulos/04-organiza-datos-con-colecciones-tipos-y-linq.md,117,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/dotnet-framework/capitulos/05-entiende-memoria-gc-y-jit.md,110,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/dotnet-framework/capitulos/06-lee-archivos-rutas-y-zip.md,114,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/dotnet-framework/capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md,146,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/dotnet-framework/capitulos/08-intercambia-datos-json-y-xml.md,143,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/entity-framework/capitulos/01-distingue-entidad-contexto-y-orm.md,102,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/entity-framework/capitulos/02-crea-tu-primer-modelo-y-consulta.md,139,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/entity-framework/capitulos/03-comprende-convenciones-y-anotaciones.md,139,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/entity-framework/capitulos/04-define-reglas-con-fluent-api.md,162,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/entity-framework/capitulos/05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md,165,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/entity-framework/capitulos/06-modela-muchos-a-muchos-y-herencia.md,173,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/entity-framework/capitulos/07-aplica-migraciones-con-respaldo.md,167,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,plataformas-y-frameworks/entity-framework/capitulos/08-consulta-proyecta-y-distingue-seguimiento.md,142,repaso idéntico en 8 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/01-que-es-bash.md,69,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/02-argumentos-y-comillas.md,75,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/03-guarda-un-valor-en-una-variable.md,74,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/04-conecta-comandos-con-tuberias.md,75,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/05-lee-el-codigo-de-salida.md,92,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/06-escribe-tu-primer-guion-con-una-decision.md,99,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/07-recorre-una-lista-sin-romper-nombres-con-espacios.md,89,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/08-reutiliza-una-comprobacion-con-funciones.md,102,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/09-valida-argumentos-y-evita-sobrescribir.md,90,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/10-genera-un-informe-repetible.md,116,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/11-practicas-faciles-predice-que-hara-cada-orden.md,85,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/12-practicas-intermedias-crea-un-resumen-a-partir-de-una-lista.md,85,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/bash/capitulos/13-practicas-dificiles-ejecuta-y-valida-un-informe-reproducible.md,69,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/01-que-es-linux.md,81,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/02-elige-y-prueba-linux.md,79,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/03-descarga-y-verifica-la-iso.md,88,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/04-instala-linux-en-una-maquina-virtual.md,77,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/05-identifica-un-dispositivo.md,75,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/06-archivos-y-actualizaciones.md,75,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/07-permisos-de-un-archivo.md,99,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/08-procesos-y-servicios.md,86,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/09-lee-registros.md,84,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/10-instala-y-retira-un-paquete.md,89,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/13-gestiona-usuarios-y-permisos-compartidos.md,105,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/14-configura-y-comprueba-un-servicio-de-laboratorio.md,111,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/15-programa-y-verifica-un-respaldo-pequeno.md,107,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/16-opera-y-recupera-tu-laboratorio.md,108,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/17-aisla-la-causa-de-un-servicio-local.md,107,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/18-documenta-y-comprueba-la-recuperacion.md,91,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/19-practicas-faciles-reconoce-y-revisa-tu-entorno.md,87,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/linux/capitulos/20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md,87,repaso idéntico en 4 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md,104,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/02-guarda-datos-en-variables-tipadas.md,112,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/03-compara-colecciones-y-toma-decisiones.md,114,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/04-forma-registros-con-cadenas-y-objetos.md,109,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/05-filtra-objetos-y-exporta-csv.md,113,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/06-reutiliza-un-calculo-con-un-modulo.md,113,repaso idéntico en 10 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/07-distingue-una-salida-de-un-error.md,125,repaso idéntico en 10 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/08-lee-respuestas-json-de-prueba.md,108,repaso idéntico en 10 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/09-ejecuta-y-revisa-trabajos-de-prueba.md,104,repaso idéntico en 10 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/10-previsualiza-cambios-y-cuida-credenciales.md,93,repaso idéntico en 10 capítulos; revisar
+REPASO_REPETIDO,sistemas-operativos/powershell/capitulos/11-comprueba-version-y-comandos-disponibles.md,93,repaso idéntico en 10 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/01-introduccion.md,64,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/02-requisitos.md,76,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/03-consola-y-firmware.md,63,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/04-almacenamiento.md,73,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/05-prepara-microsd-en-windows.md,86,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/06-google-drive-y-win32-disk-imager.md,79,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/07-migra-tu-instalacion.md,82,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/08-transferencia-ftp.md,78,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/09-validacion-final.md,70,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/10-solucion-de-problemas.md,78,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/11-preguntas-frecuentes.md,76,repaso idéntico en 11 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md,76,repaso idéntico en 9 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/13-apps-y-carpetas.md,70,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/14-retroarch-primera-prueba.md,70,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/15-nes-y-super-nintendo.md,74,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/16-game-boy-gbc-gba.md,75,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/17-sega-mega-drive.md,69,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/18-vita-db-y-dependencias.md,62,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/19-nintendo-64-daedalusx64.md,62,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/20-psp-adrenaline.md,62,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/21-ps1-eboot.md,67,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/22-paquetes-licencias.md,59,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/23-neo-geo-finalburn-neo.md,81,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/24-retroflow-biblioteca.md,81,repaso idéntico en 16 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/25-imagen-y-respaldo-nas.md,77,repaso idéntico en 13 capítulos; revisar
+REPASO_REPETIDO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/26-verifica-y-manten.md,83,repaso idéntico en 13 capítulos; revisar
+RESPUESTA_VISIBLE,programacion/python/EVALUACIONES-ACUMULATIVAS.md,59,nota de solución/comprobación con dato concreto fuera de desplegable; revisar si anticipa respuesta
+RESPUESTA_VISIBLE,programacion/python/capitulos/04-toma-decisiones-con-if.md,159,nota de solución/comprobación con dato concreto fuera de desplegable; revisar si anticipa respuesta
+RESPUESTA_VISIBLE,programacion/python/capitulos/14-comprueba-las-reglas-con-pruebas.md,108,nota de solución/comprobación con dato concreto fuera de desplegable; revisar si anticipa respuesta
+RESPUESTA_VISIBLE,programacion/python/capitulos/16-practicas-faciles.md,89,nota de solución/comprobación con dato concreto fuera de desplegable; revisar si anticipa respuesta

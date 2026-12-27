@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Señales revisables de calidad 3.1. No juzga automáticamente comprensión, corrección ni aprendizaje."""
+"""Señales revisables de calidad pedagógica. No juzga automáticamente comprensión, corrección ni aprendizaje."""
 import argparse
 import csv
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
 from verificar_catalogo import chapter_files, links_in, normalize, slug, visible_lines
+from pedagogia_semantica import (anchors_in, exact_rectification, inspect_hints, inspect_matrix,
+    inspect_recovery, inspect_reveal, module_index, weak_boundary_candidates, SOLUTION_FILENAME)
 
 EVAL_NAMES = {"EVALUACIONES-ACUMULATIVAS.MD", "EVALUACIONES.MD",
               "EVALUACIONES-POR-MODULOS.MD", "EVALUACION-ACUMULATIVA.MD"}
@@ -51,6 +53,9 @@ def inspect(root):
     hint_occ=defaultdict(list)
     review_occ=defaultdict(list)
     metrics=Counter()
+    # Las pistas se auditan por archivo único, incluso si están enlazadas desde más de un lugar.
+    hint_solutions=defaultdict(set)
+    anchors_in.cache_clear()
     for p in chapters:
         route=p.parent.parent
         number=int(p.name[:2])
@@ -82,6 +87,9 @@ def inspect(root):
         hint_refs={(d,f) for _,_,_,_,d,f in refs if d and d.is_file() and "pistas" in d.name.casefold()}
         hints={d for d,_ in hint_refs}
         solutions={d for _,_,_,_,d,_ in refs if d and d.is_file() and ("rectifica" in d.name.casefold() or "solucion" in d.name.casefold())}
+        for hint in hints:
+            hint_solutions[hint].update(solutions)
+        inspect_reveal(p,metrics,mark)
         max_positions=0
         for d,fragment in hint_refs:
             h=read(d)
@@ -110,17 +118,26 @@ def inspect(root):
         metrics["capitulos_con_solucion"]+=bool(solutions)
     for route, nums in by_route.items():
         evaluations=[p for p in route.rglob("*.md") if p.name.upper() in EVAL_NAMES]
+        index=module_index(evaluations,modules)
+        for number,chapter in nums.items():
+            inspect_recovery(chapter,number,index,metrics,mark)
         if not evaluations:
             mark("EVALUACION",route,0,"no se detecta archivo de evaluación acumulativa; revisar plan")
         for eval_file in evaluations:
             items=list(modules(eval_file))
             raw_eval=read(eval_file)
+            inspect_reveal(eval_file,metrics,mark)
+            weak_boundary_candidates(eval_file,modules,mark,metrics)
             if re.search(r"(?:(?:/|sobre|máximo(?: de)?)\s*(?:8|10)\b|cuatro criterios.{0,40}0.{0,8}2)",raw_eval,re.I) and not re.search(r"(?:100 puntos|/100|rúbrica común|proporción)",raw_eval,re.I):
                 mark("RUBRICA",eval_file,0,"escala local detectada sin correspondencia explícita con rúbrica común")
             if not items:
                 mark("EVALUACION",eval_file,0,"no se reconocen rangos de módulos; cotejar manualmente")
             for name,start,end,segment,anchors in items:
                 metrics["modulos_detectados"]+=1
+                if exact_rectification(eval_file,name,segment,anchors):
+                    metrics["modulos_rectificacion_directa"]+=1
+                else:
+                    mark("RECTIFICACION_MODULO",eval_file,0,f"{name}: no se identifica enlace directo a su rectificación específica")
                 close=nums.get(end)
                 if close:
                     links=list(links_in(root,close))
@@ -140,23 +157,11 @@ def inspect(root):
             mark("DEPENDENCIAS",route,0,"no se encuentra matriz de conocimientos; revisar cada requisito y orden")
         else:
             metrics["guias_con_matriz_detectada"]+=1
-            # Solo inferimos orden a partir de columnas explícitas; nunca decimos que hemos
-            # reconocido toda la sintaxis de una tecnología.
+            # Orden y campos de ambas representaciones. Un dato textual sin
+            # referencia precisa se cuenta aparte; no se considera validado.
             for matrix in matrices:
-                if matrix.suffix.lower()!=".csv":
-                    continue
-                with matrix.open(encoding="utf-8-sig",newline="") as handle:
-                    for line,row in enumerate(csv.DictReader(handle),2):
-                        fields={normalize(k):v for k,v in row.items() if k and isinstance(v,str)}
-                        intro=next((v for k,v in fields.items() if "introduc" in k),"")
-                        explanation=next((v for k,v in fields.items() if "explicaci" in k),"")
-                        first=next((v for k,v in fields.items() if "primera pr" in k),"")
-                        def chapter(value):
-                            m=re.match(r"^\s*(\d{2})\b",value)
-                            return int(m.group(1)) if m else None
-                        a,b,c=chapter(intro),chapter(explanation),chapter(first)
-                        if c is not None and any(n is not None and n>c for n in (a,b)):
-                            mark("DEPENDENCIAS_ORDEN",matrix,line,"el requisito declarado aparece después de su primera práctica; comprobar secuencia")
+                metrics["matrices_"+matrix.suffix.casefold().lstrip(".")]+=1
+                inspect_matrix(matrix,index,metrics,mark)
         for p in route.rglob("*.md"):
             raw_text=read(p)
             vis="\n".join(line for _,line in visible_lines(raw_text))
@@ -168,6 +173,9 @@ def inspect(root):
                     mark("NAVEGACION",p,line_no,"enlace de navegación posiblemente incompleto")
             name=p.name.casefold()
             if "pistas" in name:
+                linked={d for _,_,_,_,d,_ in links_in(root,p)
+                        if d and d.is_file() and SOLUTION_FILENAME.search(d.name)}
+                inspect_hints(p,HINT,hint_solutions[p]|linked,metrics,mark)
                 for m in HINT.finditer(read(p)):
                     content=normalize(m.group(2))
                     if len(content)>18:
@@ -211,5 +219,6 @@ def main():
     print("Métricas de detección:",dict(metrics))
     print("Señales por familia:",dict(Counter(r[0] for r in rows)))
     print(f"Total señales: {len(rows)}. Son candidatas, no una nota de aprendizaje ni un recuento de fallos demostrados.")
+    print("Las familias ESTRUCTURA_* describen un hecho sintáctico observable; las demás orientan revisión semántica. Un campo no interpretable no se declara comprobado.")
 if __name__=="__main__":
     main()
