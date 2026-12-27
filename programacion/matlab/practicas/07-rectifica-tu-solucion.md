@@ -6,8 +6,20 @@ Consulta estas alternativas cuando tengas una predicción y un intento. No const
 
 <details><summary>Reto fácil · Respuesta y razonamiento</summary>
 
-Ambos [10 40 0], `isequal` verdadero.
+~~~matlab
+medidas = [1 4 0];
+porVector = medidas .* 10;
+porCiclo = zeros(size(medidas));
+for i = 1:numel(medidas)
+    porCiclo(i) = medidas(i) * 10;
+end
+disp(porVector)
+disp(porCiclo)
+disp(isequal(porCiclo,porVector))
+~~~
+Ambos [10 40 0], isequal verdadero; compara los datos completos y no solo el primero.
 
+**Si tu intento falla:** Multiplicar por índice en vez de medida cambia el significado; comprueba posición cero.
 </details>
 
 <details><summary>Reto intermedio · Solución orientativa</summary>
@@ -27,16 +39,31 @@ Resultados esperados: [122 92 152] en ambos métodos y verdadero. Para [0 4 8], 
 
 **Comprobación editorial:** Sintaxis cotejada con documentación oficial de MATLAB R2026b; ejecución en MATLAB y comprobación de gráficas pendientes. Las salidas son predicciones calculadas.
 
+**Si tu intento falla:** Añadir 2 antes de convertir agrega 20 mm en vez de 2.
 </details>
 
 <details><summary>Reto difícil · Contraste, corrección y límites</summary>
 
-[9 11 -1] no cambia última posición al cambiar precio porque la cantidad es cero; comparar dos métodos con `isequal`.
+~~~matlab
+cantidades = [2 4 0];
+precios = [5 3 8];
+porVector = cantidades .* precios - 1;
+porCiclo = zeros(size(cantidades));
+for i = 1:numel(cantidades)
+    porCiclo(i) = cantidades(i)*precios(i)-1;
+end
+disp(porVector)
+disp(isequal(porVector,porCiclo))
+precios(3) = 12;
+disp(cantidades .* precios - 1)
+~~~
+Inicial [9 11 -1] y equivalencia verdadera. Tras cambiar 8 a 12 queda [9 11 -1] porque 0×12−1 es −1. No interpretamos este ajuste como ingreso real; es una prueba aritmética. Verifica que ambos vectores siguen siendo filas con tres posiciones.
 
 **Diagnóstico orientativo:** Un vector columna contra fila crea tabla cuadrada: comprueba `size` antes de operar.
 
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
+**Si tu intento falla:** Si la cantidad final es cero, cambiar precio no altera -1 después del ajuste; no cambies a 0 solo por precio.
 </details>
 
 Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+
+**Un intento nuevo sin consultar:** Convierte [3 0 7] cm a mm con ciclo y vector. Conserva tu predicción y registra qué ocurrió.

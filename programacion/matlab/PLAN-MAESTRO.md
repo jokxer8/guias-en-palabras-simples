@@ -30,6 +30,19 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 Las prácticas finales serán distintas entre sí y tendrán pistas y soluciones en archivos separados. Las pendientes indican el orden de aprendizaje, no una fecha.
 
 
-## Aprendizaje acumulativo 3.0
+## Aprendizaje acumulativo 3.1
 
-Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Cada módulo se enlaza abajo desde su capítulo de cierre. Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
+
+## Recorrido y comprobación 3.1
+
+[Matriz de conocimientos y dependencias](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+
+| Tramo | Evaluación inicial | Para continuar |
+|---|---|---|
+| 01–04 · [cierre](capitulos/04-decisiones-y-ciclos.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-funciones-y-ayuda.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-entorno-y-primer-calculo.md). |
+| 05–08 · [cierre](capitulos/08-graficas-2d-y-subgraficas.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](PLAN-MAESTRO.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-funciones-y-ayuda.md). |
+
+El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
+
+**Corte 3.1:** los 8 capítulos, sus 24 prácticas independientes, 96 pistas y dos módulos tienen recuperación, rectificación y navegación revisadas. El entorno específico no estuvo disponible: la ejecución de código nuevo y la eficacia pedagógica permanecen pendientes.

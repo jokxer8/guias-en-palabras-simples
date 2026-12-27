@@ -1,6 +1,6 @@
 # 04 · Decisiones y ciclos
 
-[← Capítulo 03](03-operadores-y-dimensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-funciones-y-ayuda.md)
+[← Capítulo 03](03-operadores-y-dimensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Clasificar números y recorrer datos.
 
@@ -108,16 +108,13 @@ Un almacén registra [0 3 5 3]; cuenta valores mayores que 3 y los iguales a 3 p
 
 **Aceptación:** Mantén separados conteos estrictos e iguales y comprueba ambos con todos ceros, controlando los límites de cada condición.
 
-### Evaluación acumulativa
-
-Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba cuenta umbral incluido y diferencia estricto. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Cuenta los valores >=5 en [4 5 7] con contador.
+- En 7 días: Registra [18 19 23 20], cuenta >=20; cambia 19 a 20.
+- En 30 días: Con [1 4 4 6], cuenta por separado mayores e iguales a 4; luego repite con [0 0 0 0].
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
@@ -128,4 +125,14 @@ Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#m
 
 Fuentes: [if](https://www.mathworks.com/help/matlab/ref/if.html) · [for](https://www.mathworks.com/help/matlab/ref/for.html) · [while](https://www.mathworks.com/help/matlab/ref/while.html).
 
-[← Capítulo 03](03-operadores-y-dimensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-funciones-y-ayuda.md)
+[← Capítulo 03](03-operadores-y-dimensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+## Antes de pasar al siguiente módulo
+
+Comprueba estas capacidades: Ejecuta o predice 24 y 0; identifica archivo; Lee coordenadas sin intercambiar fila/columna; Contrasta dos productos y sus dimensiones; Cuenta umbral incluido y diferencia estricto.
+
+[Evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) · [Rúbrica acumulativa (100 puntos)](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo de este módulo](01-entorno-y-primer-calculo.md) · [Rectificación después de intentar](../practicas/EVALUACIONES-RECTIFICACION.md#modulo-1). Intenta sin ayuda; anota pistas o solución consultadas. Puedes continuar libremente, pero si faltan requisitos esenciales vuelve al tramo de refuerzo y repite con sus nuevos datos antes de declarar autonomía.
+
+[Continuar al capítulo 05](05-funciones-y-ayuda.md) después de intentar las prácticas.

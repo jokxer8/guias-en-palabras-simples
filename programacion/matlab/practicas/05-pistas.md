@@ -1,39 +1,95 @@
 # 05 · Pistas graduales
 
-[← Capítulo](../capitulos/05-funciones-y-ayuda.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/05-funciones-y-ayuda.md) · [Rectifica tu solución](05-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-Nombre de archivo y función principal deben coincidir; la ayuda describe entradas/salida.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Una función devuelve un valor, no solo muestra
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. El archivo y la primera función deben llamarse igual.
-2. La salida es el producto; usa dos entradas separadas por coma.
-3. Escribe los comentarios inmediatamente después de la primera línea.
-
-
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Cómo se llama doble.m con 3?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: MATLAB dice función no reconocida: comprueba nombre de archivo, función y carpeta actual. No copies la solución; prueba una hipótesis cada vez.
+Haz coincidir archivo y nombre
 
 </details>
 
-[Rectifica tu solución](05-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+function salida = doble(x)
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+Dos parámetros representan medidas distintas
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué resultado esperas para 2 por 9?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Escribe comentario inicial y producto
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+area = base * ...
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+Archivo, carpeta y ayuda deben corresponder
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué pasa si la cantidad de cajas es 0?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Separa función en su .m y llamadas en Command Window
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+help nombre y nombre(cajas,...)
+
+</details>

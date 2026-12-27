@@ -1,39 +1,95 @@
 # 08 · Pistas graduales
 
-[← Capítulo](../capitulos/08-graficas-2d-y-subgraficas.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/08-graficas-2d-y-subgraficas.md) · [Rectifica tu solución](08-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-Cada vector y eje X deben corresponder; `subplot(1,2,i)` elige panel.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+plot relaciona dos vectores de igual tamaño
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-1. Trabaja con un vector de días de cuatro posiciones.
-2. Para dos paneles lado a lado usa una fila, dos columnas y posiciones 1 y 2.
-3. Coloca títulos y etiquetas tras cada plot; revisa los máximos leyendo puntos y valores.
-
-
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Qué pareja corresponde al día 2?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Una serie tiene tres puntos y eje X cuatro: revisa longitud antes de graficar. No copies la solución; prueba una hipótesis cada vez.
+Etiqueta eje días y unidades de ingresos
 
 </details>
 
-[Rectifica tu solución](08-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+plot(dias,...)
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+Cada subplot es un panel
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuál tramo entre días 1 y 2 tiene valores iguales?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Ubica dos paneles y conserva mismo eje horizontal
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+subplot(1,2,...)
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+Los valores de y no fijan días sin coordenadas
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué días se intercambian al invertir dos valores?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Comprueba igual longitud antes de graficar
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+numel(dias) frente a numel(serie)
+
+</details>
