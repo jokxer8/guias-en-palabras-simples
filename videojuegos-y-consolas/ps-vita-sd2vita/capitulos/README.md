@@ -43,3 +43,15 @@
 
 - [25 · Respalda la microSD en imagen y verifica la copia en el NAS](25-imagen-y-respaldo-nas.md)
 - [26 · Verificación final, matriz de errores y glosario](26-verifica-y-manten.md)
+
+
+## Recorrido de evaluación · 3.1
+
+Comienza por la entrada indicada en la guía. Cada cierre conduce a una evaluación acumulativa con datos concretos y una segunda oportunidad de recuperación. La práctica diaria usa autonomía 0–4, y el cierre usa la rúbrica de 100; el nivel de ayuda se registra aparte. Leer no acredita ejecución.
+
+[Matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.md) · [Evaluaciones por módulo](../EVALUACIONES-ACUMULATIVAS.md)
+
+- 12 primero, después 01–04: [evaluación 01](../EVALUACIONES-ACUMULATIVAS.md#módulo-01) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01).
+- 05–11: [evaluación 02](../EVALUACIONES-ACUMULATIVAS.md#módulo-02) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02).
+- 13–24: [evaluación 03](../EVALUACIONES-ACUMULATIVAS.md#módulo-03) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03).
+- 25–26: [evaluación 04](../EVALUACIONES-ACUMULATIVAS.md#módulo-04) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04).

@@ -4,7 +4,7 @@
 
 ## Antes del ejemplo: recuerda y prepara
 
-Sin mirar las respuestas, explica con tus palabras qué relación tienen **consola, adaptador** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+Imagina que te entregan una consola o una foto de su carcasa. ¿Qué datos podrías anotar sin saber aún cómo funciona? No hace falta conocer la tecnología: comienza con lo que ves y lo que no puedes confirmar.
 
 Una ranura y un medio son piezas físicas diferentes; controlador es software que permite usar el medio. No instalar nada.
 
@@ -43,6 +43,8 @@ En papel, dibuja una consola y dos ranuras etiquetadas «juego» y «memoria». 
 
 ## Comprueba tu autonomía
 
+**Datos para las actividades:** Fichas: consola con ranura de memoria; tarjeta oficial; adaptador con microSD, sin reconocimiento confirmado.
+
 Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
 | Nivel | Situación y tarea | Criterio de aceptación |
@@ -55,6 +57,13 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 [Abre una pista cada vez](../PISTAS-3.0.md#capítulo-01) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-01).
 
-**Recuperación activa:** mañana, vuelve a explicar la diferencia entre consola, adaptador sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+**Recuperación activa:**
 
-**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+- **24 horas:** Una ficha dice «tarjeta en adaptador» y otra «medio identificado por el sistema»: qué diferencia de evidencia existe?
+- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
+- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+
+**Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
+
+
+**Después de tus actividades:** Recorrido documental; mantén sin intervenir los medios reales. [Siguiente lectura →](02-requisitos.md).
