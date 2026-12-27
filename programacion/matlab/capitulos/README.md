@@ -15,4 +15,6 @@
 
 7. [Vectorización](07-vectorizacion.md)
 
-**Siguiente (pendiente):** 08 · Gráficas 2D y subgráficas.
+8. [Gráficas 2D y subgráficas](08-graficas-2d-y-subgraficas.md)
+
+**Siguiente (pendiente):** 09 · Transformaciones, imágenes y gráficos 3D.

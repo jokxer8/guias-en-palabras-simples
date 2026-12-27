@@ -1,6 +1,6 @@
 # 07 · Vectorización
 
-[← Capítulo 06](06-conjuntos-y-logica.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Gráficas 2D y subgráficas
+[← Capítulo 06](06-conjuntos-y-logica.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-graficas-2d-y-subgraficas.md)
 
 **Meta:** Comparar un ciclo con una operación vectorizada que produce los mismos datos.
 
@@ -61,4 +61,4 @@ Un taller mide tres piezas en centímetros: [12 9 15]. Convierte cada medida a m
 
 Fuentes: [Vectorización](https://www.mathworks.com/help/matlab/matlab_prog/vectorization.html).
 
-[← Capítulo 06](06-conjuntos-y-logica.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Gráficas 2D y subgráficas
+[← Capítulo 06](06-conjuntos-y-logica.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-graficas-2d-y-subgraficas.md)
