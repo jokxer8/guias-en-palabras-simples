@@ -80,9 +80,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Representa promedio de 4 y 8 como fracción; cambia 8 a 10 y recalcula.
-- **7 días:** resuelve la recuperación de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Modo matemático, frac, subíndice y exponente.
-- **30 días:** completa la transferencia de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Representa promedio de 4 y 8 como fracción; cambia 8 a 10 y recalcula. Explica qué representan numerador y denominador.
+- **7 días:** Dos grupos de cantidades 2,6 y 5,9. Redacta dos fracciones promedio, identifica numerador y denominador, calcula resultados y unidades.
+- **30 días:** La fórmula del promedio usa suma de dos valores sin dividir. Con 4 y 8 contrasta la salida incorrecta con la definición y corrige el denominador.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-06).
 
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
 

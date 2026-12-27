@@ -141,9 +141,10 @@ Configura códigos de tres dígitos y valida 123,12,A12; guarda solo válidos en
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Predice patrón ASCII exactamente 2 dígitos para "07","7","A7"; guarda solo válido en caché y predice ausencia al retirarlo.
-- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a App.config, Regex y caché.
-- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Predice patrón ASCII exactamente 2 dígitos para "07","7","A7"; guarda solo válido en caché y predice ausencia al retirarlo. Explica por qué un código no encontrado en caché no equivale a formato inválido.
+- **7 días:** Valida código de exactamente dos dígitos ASCII: "10","01","A1","1". Representa ajuste de configuración y guarda solo válidos en caché; indica qué ocurre al solicitar ausente.
+- **30 días:** El patrón acepta "A1" porque solo busca un dígito sin anclajes. Explica la condición del código completo y por qué una ausencia de caché no implica dato inválido.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-07).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)

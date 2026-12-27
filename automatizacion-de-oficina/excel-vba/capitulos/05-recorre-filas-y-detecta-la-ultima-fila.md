@@ -125,9 +125,10 @@ Fuentes: [Range.End](https://learn.microsoft.com/en-us/office/vba/api/excel.rang
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Coloca encabezado A1 y códigos K en A3, L en A7; calcula última fila y recuento antes y después de vaciar A7.
-- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a For, End(xlUp), última fila y huecos.
-- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Coloca encabezado A1 y códigos K en A3, L en A7; calcula última fila y recuento antes y después de vaciar A7. Explica por qué última fila y cantidad de registros no son lo mismo.
+- **7 días:** Hoja con códigos B2=X, B4=Y, B6=Z (demás vacías). Recorre desde fila 2 hasta la última de B y cuenta no vacías; verifica tras retirar Z de la copia.
+- **30 días:** Un informe dice que hubo cinco solicitudes porque contó todas las posiciones 2–6, aunque hay huecos. Diseña una tabla de fila/valor/contabilizada y ajusta el For para contar solo celdas no vacías.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-05).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

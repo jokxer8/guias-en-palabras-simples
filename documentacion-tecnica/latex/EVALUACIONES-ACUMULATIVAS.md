@@ -18,12 +18,14 @@ Crea un informe ficticio de limpieza de aula: portada separada con fecha fija, d
 
 ### Recuperación del módulo 1
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Bosqueja un documento con título Club, sección Actividad y subsección Horario; explica qué orden tiene portada, índice y cuerpo.
 
 - **7 días:** Informe «Huerta» con fecha 2 mayo 2027, dos secciones Siembra y Riego, subsección Horario de Riego, encabezado Huerta y nota final sin numerar. Bosqueja portada y dos páginas.
 - **30 días:** Informe de un club con fecha 9 junio 2027, sección Reuniones, subsección Abril; añade sección Acuerdos después de primera pasada. Identifica salida vieja vs índice nuevo y verifica pies 1 y 2.
 
-[Rectifica luego de intentar ambas](practicas/EVALUACIONES-RECTIFICACION.md#recuperacion-1).
+[Rectifica luego de intentar las actividades](practicas/EVALUACIONES-RECTIFICACION.md#recuperacion-1).
 
 <a id="modulo-2"></a>
 
@@ -39,12 +41,14 @@ Una actividad ficticia recibió 6, 12 y 9 unidades en tres sesiones. Crea tabla 
 
 ### Recuperación del módulo 2
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Tabla de valores 2 y 4: explica diferencia entre datos, promedio y clave de referencia, sin consultar código.
 
 - **7 días:** Tabla de tres jornadas con 3,6,12. Promedio y tabla numerada con cita real a documentación; cambia tercera a 9.
 - **30 días:** Un informe presenta tabla 5,10,15 y promedio 5. Corrige, después cambia valor central a 7; verifica que referencia a la tabla resuelva.
 
-[Rectifica luego de intentar ambas](practicas/EVALUACIONES-RECTIFICACION.md#recuperacion-2).
+[Rectifica luego de intentar las actividades](practicas/EVALUACIONES-RECTIFICACION.md#recuperacion-2).
 
 <a id="modulo-3"></a>
 
@@ -60,12 +64,14 @@ Tres registros de actividad: 2, 2 y 5. Define comando reutilizable, crea gráfic
 
 ### Recuperación del módulo 3
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Pares (1,2),(2,2): explica cómo una definición reutilizada, una gráfica y una lámina comunican los mismos datos sin duplicar cambios.
 
 - **7 días:** Datos 1,4,4 para días 1–3; una definición y tres llamadas, gráfico rotulado y dos frames.
 - **30 días:** Informe con 3,3,6; agrega día 4=2 y nuevo Registro. Cambia rótulo a «Visita» en definición, actualiza gráfico y documenta qué no se puede verificar sin dependencias.
 
-[Rectifica luego de intentar ambas](practicas/EVALUACIONES-RECTIFICACION.md#recuperacion-3).
+[Rectifica luego de intentar las actividades](practicas/EVALUACIONES-RECTIFICACION.md#recuperacion-3).
 
 <a id="modulo-4"></a>
 
@@ -82,12 +88,14 @@ Un club ficticio mide 7 y 11 préstamos en dos días. Diseña una entrega con in
 
 ### Recuperación del módulo 4
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Informe y lámina comparten 4 y 6. Identifica qué archivos forman la evidencia de una entrega reproducible y qué comprueba la nueva compilación.
 
 - **7 días:** Dos jornadas lecturas 8 y 12; crea fuentes para tabla, gráfico y resumen; cambia 12→14.
 - **30 días:** Una copia contiene PDF con 5 y 9, fuentes con 5 y 11. Define pruebas de reconstrucción y consistencia; corrige solo en copia.
 
-[Rectifica luego de intentar ambas](practicas/EVALUACIONES-RECTIFICACION.md#recuperacion-4).
+[Rectifica luego de intentar las actividades](practicas/EVALUACIONES-RECTIFICACION.md#recuperacion-4).
 
 
 [Rectificación de los módulos](practicas/EVALUACIONES-RECTIFICACION.md), solo después del intento. Registra en la rúbrica el nivel de ayuda y el requisito a reforzar. Los resultados de compilación y observación con estudiantes siguen pendientes.

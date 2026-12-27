@@ -96,9 +96,11 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Dos valores 3 y 9: diseña informe/lámina con datos.tex; cambia 9→6 y enumera textos a actualizar.
-- **7 días:** resuelve la recuperación de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4), indicando qué parte aplica a Fuente común, informe y presentación reproducible.
-- **30 días:** completa la transferencia de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Dos valores 3 y 9: diseña informe/lámina con datos.tex; cambia 9→6 y enumera textos a actualizar. Explica por qué una fuente común evita cifras contradictorias.
+- **7 días:** Organiza una entrega ficticia con datos.tex, informe.tex, presentación.tex y README; comparte los datos 2 y 8 sin copiar números a mano a ambos documentos.
+- **30 días:** La presentación muestra dato 8 después de cambiarlo a 5 en el archivo común. Traza la dependencia de los dos documentos, corrige la ruta o lectura y prueba ambos desde copia limpia.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-15).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4) desde esa fecha. No empiezan al leer una lección previa.
 
 [Pistas](../practicas/15-pistas.md) · [Rectifica tu solución](../practicas/15-rectifica-tu-solucion.md)
 

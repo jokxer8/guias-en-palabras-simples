@@ -29,7 +29,7 @@
 El recorrido se inspira en el [índice público de GoalKicker](https://goalkicker.com/DotNETFrameworkBook/), con temas reorganizados por prerrequisitos y ejemplos propios. Se consulta la [documentación oficial](https://learn.microsoft.com/en-us/dotnet/framework/get-started/overview) por capítulo; los apartados históricos se marcan como panorama y no se enseñan como recomendaciones actuales. Las tres prácticas finales tendrán enunciados, pistas y soluciones en archivos separados. Las pendientes indican el orden del aprendizaje, no una fecha. La validación documental es distinta de la ejecución.
 
 
-## Recorrido acumulativo 3.1
+## Recorrido acumulativo 3.2
 
 [Preparación inicial: lectura o laboratorio](PREPARA-TU-ENTORNO.md)
 
@@ -39,3 +39,5 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 - Capítulos 05–08 → [evaluación del módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

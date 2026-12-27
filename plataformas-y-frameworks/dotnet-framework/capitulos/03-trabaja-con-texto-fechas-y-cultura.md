@@ -114,9 +114,10 @@ Un insumo «  Cinta  » vence el 3 de marzo de 2027 y vale 12.30; presenta fecha
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Presenta "  Sol  ", fecha 2027-06-01, 2.50 con culturas en-US, es-ES; predice diferencia de separador.
-- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Trim, DateTime y CultureInfo.
-- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Presenta "  Sol  ", fecha 2027-06-01, 2.50 con culturas en-US, es-ES; predice diferencia de separador. Explica por qué el separador no altera la cantidad numérica.
+- **7 días:** Limpia texto "  Luna ", representa fecha 2027-05-10 y cantidad decimal 3.5; compara formato de salida en dos culturas sin cambiar valor.
+- **30 días:** Una cifra se muestra 3,5 y el informe la interpreta como 35. Distingue representación de almacenamiento y explica qué cultura fijar al leer el dato.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-03).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)

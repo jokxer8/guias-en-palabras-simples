@@ -46,7 +46,7 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 
 [Encargos y criterios 3.0](EVALUACIONES-ACUMULATIVAS.md); el cierre editorial no certifica compilación ni competencia.
 
-## Recorrido acumulativo 3.1
+## Recorrido acumulativo 3.2
 
 [Preparación inicial: lectura o laboratorio](PREPARA-TU-ENTORNO.md)
 
@@ -58,3 +58,5 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 - Capítulos 13–15 → [evaluación del módulo 4](EVALUACIONES-ACUMULATIVAS.md#modulo-4) → [recuperación](EVALUACIONES-ACUMULATIVAS.md#recuperacion-4).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

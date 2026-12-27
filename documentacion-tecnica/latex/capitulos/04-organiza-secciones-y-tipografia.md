@@ -82,9 +82,11 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Dibuja árbol Registro, debajo Día, y una Nota final estrellada. Predice qué incluirá índice.
-- **7 días:** resuelve la recuperación de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Section, subsection, estrella e índice.
-- **30 días:** completa la transferencia de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Dibuja árbol Registro, debajo Día, y una Nota final estrellada. Predice qué incluirá índice. Explica la función de la estrella en esa estructura.
+- **7 días:** Diseña un documento con sección Inventario, subsección Herramientas y sección final sin número. Bosqueja jerarquía y entradas del índice.
+- **30 días:** El índice muestra Apartado A pero no Nota final. Decide si la omisión proviene de una sección con estrella o de no recompilar; explica qué revisar antes de cambiar el contenido.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-04).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1) desde esa fecha. No empiezan al leer una lección previa.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 

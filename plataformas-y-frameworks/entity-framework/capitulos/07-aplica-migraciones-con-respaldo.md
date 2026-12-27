@@ -162,9 +162,10 @@ Sobre un catálogo nuevo sin datos reales, guarda dos filas, registra respaldo v
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Añade columna Nota opcional a ficha con dos filas; dibuja Up y Down y qué se perdería si Nota ya contiene texto.
-- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Migración Up/Down y respaldo comprobado.
-- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Añade columna Nota opcional a ficha con dos filas; dibuja Up y Down y qué se perdería si Nota ya contiene texto. Explica por qué volver al esquema viejo no recupera los datos eliminados.
+- **7 días:** Base desechable con 2 filas y Nota aún inexistente. Esquematiza Up para columna opcional, chequeo filas y Down; decide qué observar antes y después.
+- **30 días:** Una migración Down quitaría Nota que ya contiene "Revisado". Explica por qué volver al esquema anterior no restaura datos automáticamente y cómo verificar un respaldo aislado.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-07).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)

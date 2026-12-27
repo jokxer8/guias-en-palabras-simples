@@ -77,9 +77,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Título Jornada, autor Grupo B, fecha 5 mayo 2027. Indica dónde declarar cada dato y qué comando los imprime.
-- **7 días:** resuelve la recuperación de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Metadatos, maketitle y date.
-- **30 días:** completa la transferencia de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Título Jornada, autor Grupo B, fecha 5 mayo 2027. Indica dónde declarar cada dato y qué comando los imprime. Explica por qué declarar título y mostrarlo son acciones distintas.
+- **7 días:** Arma una portada ficticia de informe «Inventario», autora Ana y fecha explícita 10 de junio; coloca dos frases del cuerpo tras la portada. Distingue declaración y acción que muestra.
+- **30 días:** Un documento cambia el título en metadatos pero no muestra portada. Localiza el comando que aplica los metadatos dentro del documento y explica qué no hace title por sí solo.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-02).
 
 [Pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 

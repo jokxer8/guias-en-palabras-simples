@@ -137,9 +137,11 @@ En catálogo aislado con tres fichas 0,2,6 unidades, consulta cantidad >=2 orden
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Con A=1,B=4,C=0, proyecta títulos positivos ordenados y predice seguimiento en contextos limpios: proyección, consulta normal y AsNoTracking.
-- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Where, Select, seguimiento y AsNoTracking.
-- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Con A=1,B=4,C=0, proyecta títulos de cantidad positiva ordenados por título ascendente y predice seguimiento en contextos limpios: proyección, consulta normal y AsNoTracking. Explica por qué proyectar un título y recuperar entidad no son la misma operación.
+- **7 días:** Datos A=0,B=3,C=1. Filtra positivos, proyecta títulos, ordena y diferencia seguimiento entre consulta normal, proyección escalar y AsNoTracking en contextos nuevos.
+- **30 días:** Una consulta de solo lectura con entidades rastreadas deja objetos en el contexto. Explica qué cambiar para el informe y cómo comprobar cantidades rastreadas sin confundirlo con permisos.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-08).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2) desde esa fecha. No empiezan al leer una lección previa.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)

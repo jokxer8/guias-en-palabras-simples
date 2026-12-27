@@ -105,9 +105,10 @@ Crea dos listas independientes y alias de primera; agrega 3 por alias y asigna n
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Una lista [1], alias y lista independiente [9]. Añade 2 por alias; haz inicial null. Predice recuentos y accesibilidad.
-- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Referencias, alias, alcance, GC y JIT.
-- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Una lista [1], alias y lista independiente [9]. Añade 2 por alias; haz inicial null. Predice recuentos y accesibilidad. Explica qué referencia conserva acceso a cada lista.
+- **7 días:** Referencias a una lista [2] y su alias; copia independiente [8]. Añade 7 por alias y luego corta una referencia; dibuja quién conserva acceso al objeto.
+- **30 días:** Una aplicación cree que poner una variable a null libera inmediatamente la lista aunque otra la referencia. Explica qué queda alcanzable y qué puede decidir GC.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-05).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)

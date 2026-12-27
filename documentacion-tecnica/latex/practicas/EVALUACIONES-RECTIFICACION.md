@@ -28,6 +28,8 @@ Metadatos y maketitle, título en portada, cuerpo con 1/2 y 2.1 en índice y Not
 <details>
 <summary>Módulo 1 · Rectificación de recuperación</summary>
 
+24 h: Declarar metadatos antes del cuerpo, mostrar portada e índice dentro del documento; jerarquía sección/subsección.
+
 7 días: título/fecha fija, 1 Siembra,2 Riego,2.1 Horario; nota fuera de índice, encabezado en cuerpo. 30 días: Acuerdos debe aparecer tras recompilar, no editar .toc ni numerar manual.
 
 [Regresa a las actividades](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
@@ -49,6 +51,8 @@ Metadatos y maketitle, título en portada, cuerpo con 1/2 y 2.1 en índice y Not
 
 <details>
 <summary>Módulo 2 · Rectificación de recuperación</summary>
+
+24 h: Promedio 3; datos 2/4 son fuente; clave identifica una referencia, no un valor.
 
 7 días: medias 7→6. 30 días: media 10→9, tres filas, referencia coherente. Revisar denominador y no confundir promedio con mínimo.
 
@@ -72,6 +76,8 @@ Secuencia 1,2,3; párrafo no incrementa. Gráfica plana de 1 a 2 y ascenso a 5. 
 <details>
 <summary>Módulo 3 · Rectificación de recuperación</summary>
 
+24 h: Numeración/estilo compartido; tramo plano; lámina se basa en mismos datos y no añade tendencia.
+
 7 días: numeración 1–3, incremento seguido de tramo plano; datos en dos frames no cambiar. 30 días: Visita 1–4, gráfica 3,3,6,2; README con requisito y salida.
 
 [Regresa a las actividades](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
@@ -93,6 +99,8 @@ Media 9→10. El cambio detecta una fuente no reutilizada, gráfico antiguo o pr
 
 <details>
 <summary>Módulo 4 · Rectificación de recuperación</summary>
+
+24 h: Fuentes, archivo de datos, requisitos, comandos y log, más salidas recompiladas; abrir un PDF no basta.
 
 7 días: promedio 10→11. 30 días: PDF viejo media7, fuente media8. Verifica contenido, ruta, registro y referencias nuevas; conserva originales.
 

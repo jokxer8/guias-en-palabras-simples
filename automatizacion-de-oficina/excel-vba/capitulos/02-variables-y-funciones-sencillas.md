@@ -114,9 +114,10 @@ Fuentes: [Dim](https://learn.microsoft.com/en-us/office/vba/language/reference/u
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Predice Len de "A B", "" y " AB "; registra las tres longitudes.
-- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a String, Long, Len y asignación.
-- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Predice Len de "A B", "" y " AB "; registra las tres longitudes. Justifica por qué los espacios también cuentan en Len.
+- **7 días:** Con textos " A ", "" y "AB" guarda cada texto como String y sus longitudes como Long; muestra texto y longitud, no conviertas "007" en número.
+- **30 días:** Un informe guarda el código "007" como cantidad Long; luego identifica la ficha como 7. Explica por qué se pierde información y propón dos variables con los tipos adecuados.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-02).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

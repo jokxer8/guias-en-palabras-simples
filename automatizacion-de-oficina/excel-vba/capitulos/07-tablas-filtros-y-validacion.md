@@ -135,9 +135,10 @@ Fuentes: [ListObject](https://learn.microsoft.com/en-us/office/vba/api/excel.lis
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Tres filas X/Pendiente/1,Y/Hecho/5,Z/Pendiente/0: predice visibles, total y qué cantidad rechazaría validación 1–5.
-- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a ListObject, AutoFilter y validación de datos.
-- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Tres filas X/Pendiente/1,Y/Hecho/5,Z/Pendiente/0: predice visibles, total de cantidad visible y qué cantidad rechazaría validación 1–5. Explica cómo se distingue una fila filtrada de una fila inválida.
+- **7 días:** Tabla ficticia Código/Estado/Cantidad: A/Pendiente/4, B/Hecho/2, C/Pendiente/1. Filtra Estado, calcula cantidad visible y registra qué valores pasan la validación 1–4.
+- **30 días:** Un filtro oculta B y alguien cree que se borró. Distingue el recuento visible del total y explica cómo restaurar la vista sin cambiar valores.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-07).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

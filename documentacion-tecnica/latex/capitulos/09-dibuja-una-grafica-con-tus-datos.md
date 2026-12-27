@@ -80,9 +80,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Días 1–3 visitas 6,2,5; escribe pares y predice los tramos sin invertir ejes.
-- **7 días:** resuelve la recuperación de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3), indicando qué parte aplica a Ejes, coordenadas y gráfica.
-- **30 días:** completa la transferencia de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Días 1–3 visitas 6,2,5; escribe pares y predice los tramos sin invertir ejes. Explica qué representa cada eje y la unidad de los datos.
+- **7 días:** Dos días hay 2 y 5 solicitudes y un tercero 5. Dibuja pares con día en eje horizontal, solicitudes en vertical, y señala tramo plano.
+- **30 días:** Una gráfica pone día=(2,5,5) y solicitudes=(1,2,3). Diagnostica la inversión usando los datos originales, corrige etiquetas y pares sin alterar magnitudes.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-09).
 
 [Pistas](../practicas/09-pistas.md) · [Rectifica tu solución](../practicas/09-rectifica-tu-solucion.md)
 

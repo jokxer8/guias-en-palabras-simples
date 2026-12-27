@@ -1,0 +1,101 @@
+# Rectifica los repasos individuales
+
+[Volver a capítulos](../capitulos/README.md)
+
+Consulta después de intentar las actividades. Las claves son expectativas razonadas; no certifican ejecución. Los repasos de módulo se encuentran enlazados únicamente desde el cierre correspondiente.
+
+<a id="capitulo-01"></a>
+
+## Capítulo 01 · distingue lenguaje biblioteca y clr
+
+**24 h:** Referencias para compilar; CLR/runtime compatible para ejecutar. Fuente y ensamblado son etapas distintas.
+
+**7 días:** Fuente → compilador/referencias → ensamblado → CLR/runtime; comprobar destino.
+
+**30 días:** Compilación y ejecución son etapas distintas; verificar runtime/compatibilidad y registrar pendiente si falta.
+
+[Regresa al capítulo](../capitulos/01-distingue-lenguaje-biblioteca-y-clr.md).
+
+<a id="capitulo-02"></a>
+
+## Capítulo 02 · crea y ejecuta un proyecto framework
+
+**24 h:** Resultado 9; falta punto y coma provoca fallo de compilación, no ejecutar binario anterior.
+
+**7 días:** Salida 13 tras el mensaje; compilar código nuevo y ejecutar su ensamblado.
+
+**30 días:** Corregir sintaxis, comprobar compilación correcta y ejecutar desde misma carpeta de salida.
+
+[Regresa al capítulo](../capitulos/02-crea-y-ejecuta-un-proyecto-framework.md).
+
+<a id="capitulo-03"></a>
+
+## Capítulo 03 · trabaja con texto fechas y cultura
+
+**24 h:** Sol sin espacios exteriores; fecha depende del formato cultural, 2.50 o 2,50 expresa la misma magnitud.
+
+**7 días:** Trim produce Luna; fecha/decimal son valores, representación varía con cultura.
+
+**30 días:** Mantener tipo decimal y cultura de lectura explícita; no quitar coma como si fuera decoración.
+
+[Regresa al capítulo](../capitulos/03-trabaja-con-texto-fechas-y-cultura.md).
+
+<a id="capitulo-04"></a>
+
+## Capítulo 04 · organiza datos con colecciones tipos y linq
+
+**24 h:** Filtro <=5 deja [2,2,5], tres elementos; límite 1 deja 0. Ordenar conserva repetidos.
+
+**7 días:** Orden [2,4,4], 3 elementos.
+
+**30 días:** Ordenación no elimina duplicados; quitar operación que los descarta, comprobar 3 elementos.
+
+[Regresa al capítulo](../capitulos/04-organiza-datos-con-colecciones-tipos-y-linq.md).
+
+<a id="capitulo-05"></a>
+
+## Capítulo 05 · entiende memoria gc y jit
+
+**24 h:** Lista compartida queda [1,2] por alias; inicial null no cambia alias; independiente [9].
+
+**7 días:** Alias e inicial comparten [2,7]; copia independiente [8]; una referencia restante mantiene objeto accesible.
+
+**30 días:** Null corta una referencia; mientras exista alias el objeto es alcanzable; GC no tiene liberación inmediata garantizada.
+
+[Regresa al capítulo](../capitulos/05-entiende-memoria-gc-y-jit.md).
+
+<a id="capitulo-06"></a>
+
+## Capítulo 06 · lee archivos rutas y zip
+
+**24 h:** Extraído b.txt Tres; original b Dos y a Uno, ZIP no cambia sin nueva escritura.
+
+**7 días:** Origen/ZIP sin cambios; a extraído modificado; b conserva B.
+
+**30 días:** Separar salida de origen; verificar nombres/contenidos de copia y comparar originales antes/después.
+
+[Regresa al capítulo](../capitulos/06-lee-archivos-rutas-y-zip.md).
+
+<a id="capitulo-07"></a>
+
+## Capítulo 07 · gestiona ajustes expresiones regulares y cache
+
+**24 h:** 07 válido; 7 y A7 inválidos; al retirar clave válida de caché, ausencia no prueba formato inválido.
+
+**7 días:** 10/01 válidos; A1/1 inválidos; ausencia de caché diferenciada.
+
+**30 días:** Patrón debe exigir exactamente dos ASCII de inicio a fin; caché ausente puede reconstruirse desde origen.
+
+[Regresa al capítulo](../capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md).
+
+<a id="capitulo-08"></a>
+
+## Capítulo 08 · intercambia datos json y xml
+
+**24 h:** JSON y XML recuperan Nombre, Cantidad 0 y Unidad bolsa si las tres son públicas y DataMember; sin DataMember de Unidad la propiedad no viaja en JSON, XML conserva la pública.
+
+**7 días:** JSON conserva Nombre y Cantidad; XML incluye también Unidad pública. Contrasta los valores tras releer, no el orden del texto.
+
+**30 días:** Añadir DataMember a Unidad si forma parte del contrato; contrastar ida y vuelta, no solo existencia del archivo.
+
+[Regresa al capítulo](../capitulos/08-intercambia-datos-json-y-xml.md).

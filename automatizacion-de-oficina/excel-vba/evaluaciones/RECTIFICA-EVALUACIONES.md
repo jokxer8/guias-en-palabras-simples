@@ -33,6 +33,8 @@ La posición 4 y la 0 deben rechazarse antes del acceso; una prueba que omite es
 <details>
 <summary>Módulo 1 · Rectificación de recuperación</summary>
 
+24 h: Código String conserva ceros; Long representa cantidad; comprobar límites antes de consultar posición 4.
+
 7 días: suma 12, longitud 3, suficiente/suficiente/insuficiente; 0 inválida. 30 días: longitud 6, suma 11, el valor 5 debe ser suficiente; 4 inválida. Una comparación estricta confunde igualdad.
 
 [Regresa a las actividades](EVALUACIONES.md#recuperacion-1).
@@ -54,6 +56,8 @@ Ahora hay seis filas, cuatro pendientes y grupo duplicado T1/t1 de tres miembros
 
 <details>
 <summary>Módulo 2 · Rectificación de recuperación</summary>
+
+24 h: Última fila 6, dos códigos; indicar libro/hoja explícitos no depende de ventana activa.
 
 7 días: última fila 5, dos códigos, 3 visibles de 4, R1/r1 repetidos, vacío separado; 0/6 rechaza 1/5 admite. 30 días: recuento 2, última 6; B dos veces, vacío separado; retirar filtro recupera cinco.
 

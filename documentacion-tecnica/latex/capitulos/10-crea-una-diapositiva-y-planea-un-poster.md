@@ -69,9 +69,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Para 4 equipos y 9 estudiantes diseña dos frames; uno contexto y uno resultado. No mezcles cifras.
-- **7 días:** resuelve la recuperación de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3), indicando qué parte aplica a Beamer, frame y póster.
-- **30 días:** completa la transferencia de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Para 4 equipos y 9 estudiantes diseña dos frames; uno contexto y uno resultado. No mezcles cifras. Explica por qué una lámina resume y no sustituye el informe.
+- **7 días:** Diseña presentación de dos frames para contar 3 salas y 12 asistentes: contexto y resultado; asigna una idea principal a cada frame y registra cuándo sería útil un póster.
+- **30 días:** Una lámina repite texto largo del informe y omite unidad del 12. Rediseña una versión breve que conserve asistentes y salas claramente etiquetados.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-10).
 
 [Pistas](../practicas/10-pistas.md) · [Rectifica tu solución](../practicas/10-rectifica-tu-solucion.md)
 

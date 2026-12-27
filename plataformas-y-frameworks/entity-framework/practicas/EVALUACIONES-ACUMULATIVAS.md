@@ -22,12 +22,14 @@ Diseña entidad Material con clave Numero explícita, propiedad Clave de máximo
 
 ### Recuperación del módulo 1
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Etiqueta obligatoria de máximo 3: dibuja un objeto "AB", uno null, uno "ABCD". Explica cómo se distingue validar, confirmar y recuperar desde mismo catálogo.
 
 - **7 días:** Modelo Equipo, Id clave, Etiqueta obligatoria máximo 3. Prueba "A","ABC","ABCD",null. Recupera desde contexto nuevo solo válidas.
 - **30 días:** Un catálogo admite "MAPA2" en Rotulo requerido de máximo 4 y null; claves Numero. Inspecciona modelo/validación, corrige y prueba "MAPA", "M", "MAPA2", null.
 
-[Rectifica luego de intentar ambas](EVALUACIONES-RECTIFICACION.md#recuperacion-1).
+[Rectifica luego de intentar las actividades](EVALUACIONES-RECTIFICACION.md#recuperacion-1).
 
 <a id="modulo-2"></a>
 
@@ -48,12 +50,14 @@ Dibuja una sala con dos recursos y otra sin ellos, relación opcional de ficha, 
 
 ### Recuperación del módulo 2
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Una sala tiene un recurso, otra ninguno. Explica qué representa la clave foránea y qué ocurre al consultar solo título vs entidad seguida.
 
 - **7 días:** Salas X,Y con 1 y 0 recursos; ficha solo X; P1 entra a dos cursos. Dibuja vínculos, verifica recurso con FK desconocida antes de guardar y compara consulta escalar vs normal.
 - **30 días:** Una tarea solicita añadir Nota nullable a dos filas. La migración propone quitar Descripcion, aunque ficha existe. Define decisión, prueba de restauración, script correcto y verificación tras consulta independiente.
 
-[Rectifica luego de intentar ambas](EVALUACIONES-RECTIFICACION.md#recuperacion-2).
+[Rectifica luego de intentar las actividades](EVALUACIONES-RECTIFICACION.md#recuperacion-2).
 
 
 Usa las recuperaciones concretas de cada módulo, al completar el tramo correspondiente. No se declara dominio profesional o aprendizaje demostrado hasta evaluación real.

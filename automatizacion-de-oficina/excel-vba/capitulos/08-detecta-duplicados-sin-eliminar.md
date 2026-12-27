@@ -135,9 +135,11 @@ Fuentes: [CountIf](https://learn.microsoft.com/en-us/office/vba/api/excel.worksh
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** En A2:A6 coloca Q1,Q1,q1,R2,vacío; predice los grupos sin borrar registros.
-- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a CountIf y vacío.
-- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** En A2:A6 coloca Q1,Q1,q1,R2,vacío; predice los grupos sin borrar registros. Explica el criterio elegido de normalización y por qué no se elimina ninguna fila.
+- **7 días:** Lista A2:A7: Z1,z1,Y2,"",Z1,Y3. Decide una política de mayúsculas y vacíos como la de la lección; marca coincidencias sin borrar, registra grupos y recuento.
+- **30 días:** Dos códigos tienen misma descripción pero IDs distintos. El informe los marcó duplicados por descripción. Propón comprobar la clave y contrastar dos registros con mismo ID frente a dos con descripción igual.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-08).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../evaluaciones/EVALUACIONES.md#recuperacion-2) desde esa fecha. No empiezan al leer una lección previa.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

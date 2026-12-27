@@ -97,9 +97,10 @@ Dibuja catálogo con tres objetos ficticios: Id 1 Atlas, Id 2 Sol, Id 3 Mar. Sup
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Dibuja dos objetos L3 y L4 con título "Atlas"; solo L3 se guarda. Qué recuperaría un contexto nuevo?
-- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Entidad, clave, contexto, proveedor y motor.
-- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Dibuja dos objetos L3 y L4 con título "Atlas"; solo L3 se guarda. Qué recuperaría un contexto nuevo? Explica qué evidencia diferencia fila y objeto.
+- **7 días:** Dibuja las fichas Id 7 y 8 con título «Mapa», y una tercera Id 9 aún solo en memoria. Distingue clase/objeto/fila y qué recupera un contexto distinto.
+- **30 días:** Un reporte concluye que hay tres filas porque ve tres objetos; solo dos se confirmaron. Distingue qué observación demostraría persistencia y qué no.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-01).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
