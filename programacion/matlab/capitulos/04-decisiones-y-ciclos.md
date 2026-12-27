@@ -78,8 +78,6 @@ Esperas 0. Si omites un `end`, el editor debe señalar un bloque incompleto. Si 
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando cada dato puede necesitar una decisión. Si conoces de antemano cuántas posiciones recorres, un `for` es adecuado. Si solo conoces la condición de parada, considera `while`.
@@ -111,7 +109,7 @@ Un almacén registra [0 3 5 3]; cuenta valores mayores que 3 y los iguales a 3 p
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba cuenta umbral incluido y diferencia estricto. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Comprueba si el conteo incluye exactamente el umbral y explica qué cambiaría con una comparación estricta. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Cuenta los valores >=5 en [4 5 7] con contador.
 - En 7 días: Registra [18 19 23 20], cuenta >=20; cambia 19 a 20.
 - En 30 días: Con [1 4 4 6], cuenta por separado mayores e iguales a 4; luego repite con [0 0 0 0].

@@ -69,7 +69,7 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 **Recuperación activa:**
 
-- **24 horas:** Con titulo='Acta general', predice las salidas de printf '%s\\n' "$titulo" y printf '%s\\n' '$titulo'.
+- **24 horas:** Con titulo='Acta general', predice las salidas de printf '%s\n' "$titulo" y printf '%s\n' '$titulo'.
 - **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
 - **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
 

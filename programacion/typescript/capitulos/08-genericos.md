@@ -67,8 +67,6 @@ Esperas LUIS y 6. La lógica de selección es idéntica en ambas llamadas; la an
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando varias operaciones usan la misma lógica sobre tipos distintos y es importante conservar la relación de tipos al retornar el resultado.
@@ -100,7 +98,7 @@ Crea `ultimoSi<T>` que devuelve segundo cuando está activo; úsala con { nombre
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba mismo T se conserva por llamada, diagnóstico real o pendiente. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Coteja el tipo específico conservado en cada llamada; indica si el diagnóstico se comprobó o quedó pendiente. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Define primero<T> y prueba primero<number>(5,2) y primero<string>("A","B").
 - En 7 días: Prueba reemplazarSi 8→9 con true/false, "pendiente"→"hecho" con false y llamada incompatible.
 - En 30 días: Con fichas {nombre:"Caja",cantidad:2} y {nombre:"Papel",cantidad:3}, selector activo/inactivo; prueba los tipos number y string incompatible explícito.

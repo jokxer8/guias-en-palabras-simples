@@ -71,8 +71,6 @@ Primero la lista nace con dos elementos; después dos variables alcanzan el mism
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando investigues por qué un objeto sigue disponible, distinguiendo la memoria administrada de recursos externos como archivos abiertos. Un objeto sin referencias alcanzables puede recuperarse, pero no sabes en qué momento. No uses GC.Collect para «mejorar» un programa sin una medición justificada.

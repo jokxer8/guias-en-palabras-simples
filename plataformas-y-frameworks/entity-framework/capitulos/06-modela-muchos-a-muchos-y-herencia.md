@@ -134,8 +134,6 @@ Esperamos 1, 1, 1, 2 y 1, después del nombre de la base. Una identidad particip
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando ambas entidades permiten asociaciones múltiples sin atributos propios del vínculo. Si una inscripción tiene fecha o estado, suele convenir representarla como entidad de unión explícita; no fuerces una asociación implícita. Usa herencia si las clases comparten una identidad y representan tipos de un mismo concepto, no para cualquier dato parecido.

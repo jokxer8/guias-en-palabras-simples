@@ -59,8 +59,6 @@ Ejecuta Run. Deberías ver `7`. Si escribes `disp(inventario(1, 2))` en lugar de
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando tienes números que puedes organizar en tabla (por ejemplo medidas por día y estación). El próximo capítulo distinguirá operaciones sobre matrices de operaciones sobre cada elemento.
@@ -91,7 +89,7 @@ Representa tres días con dos medidas [2 7;5 0;6 4]; extrae segunda columna y ca
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba lee coordenadas sin intercambiar fila/columna. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Lee una coordenada explicando qué indica la fila y qué indica la columna. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Con [4 1;8 2], consulta fila 2 columna 1 y luego fila 1 columna 2.
 - En 7 días: Anota lunes/ martes, 6/9 llamadas y 2/5 visitas; cambia solo visitas del martes a 0.
 - En 30 días: Con tres días [3 8;4 0;5 6], extrae columna 2, sustituye dato del segundo día por 9 y demuestra que el resto sigue intacto.

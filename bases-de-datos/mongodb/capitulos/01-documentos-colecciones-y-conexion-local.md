@@ -61,7 +61,9 @@ Si tu laboratorio usa autenticación, utiliza su conexión aprobada y deja que e
 
 Ya **dentro de mongosh**, predice qué debería devolver la primera línea. Ejecuta una línea cada vez.
 
-```javascript
+Pega las órdenes una a una en la consola interactiva mongosh. `use nombre` y `show collections` son ayudas del intérprete, no instrucciones JavaScript válidas en un archivo .js común; `db.getName()` y `db.version()` sí tienen forma de llamadas a métodos. La versión no identifica de forma única el servidor: compara primero la conexión autorizada.
+
+```text
 db.version()
 db.getName()
 use biblioteca_lab
@@ -93,8 +95,6 @@ En lectura, usa fichas ficticias A (versión 8.x, biblioteca_lab, sin coleccione
 | Difícil | En un motor desechable registra fichas nuevas aula1_lab y aula2_lab, versión y límites: no insertes ni asumas que una base seleccionada ya existe físicamente. | Documenta ambos contextos, versión del servidor y limitaciones, sin insertar ni exponer credenciales. |
 
 [Pistas progresivas](../practicas/01-pistas.md) · [Rectifica tus resultados](../practicas/01-rectifica-tu-solucion.md)
-
-**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
 
 **Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. mongosh recibe instrucciones, URI se refiere a conexión. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 

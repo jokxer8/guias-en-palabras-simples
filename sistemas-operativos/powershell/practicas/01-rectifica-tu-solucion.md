@@ -7,6 +7,10 @@ Contrasta una práctica a la vez después de resolverla. Los resultados que sigu
 <details>
 <summary>Fácil · Tamaños</summary>
 
+En la carpeta propia con los dos archivos, ejecuta:
+~~~powershell
+Get-ChildItem -LiteralPath . -File | Sort-Object Name | Select-Object Name, Length
+~~~
 En orden: nota.txt 2, vacio.txt 0. Sin -File entrarían carpetas. Comprueba que los archivos siguen intactos y que no añadiste un salto al texto.
 
 </details>
@@ -14,14 +18,18 @@ En orden: nota.txt 2, vacio.txt 0. Sin -File entrarían carpetas. Comprueba que 
 <details>
 <summary>Intermedia · Proyección</summary>
 
-nota.txt,vacio.txt,z.txt; z.txt mide 3 aunque no se muestre. Verifica reejecutando vista completa, no vuelve a crearse ni modifica archivos.
+Ejecuta el mismo comando cambiando únicamente la última parte:
+~~~powershell
+Get-ChildItem -LiteralPath . -File | Sort-Object Name | Select-Object Name
+~~~
+nota.txt, vacio.txt, z.txt; z.txt mide 3 aunque no se muestre. Verifica reejecutando vista completa, no vuelve a crearse ni modifica archivos.
 
 </details>
 
 <details>
 <summary>Difícil · Inventario</summary>
 
-a=2,b=3,c=0. AB y CD podrían tener igual tamaño sin igual contenido. Si usaste archivo con salto, explica la diferencia; no alteres los ficheros para ocultarla.
+Ejecuta la consulta de versión y la de propiedades del ejemplo guiado, una línea por orden. Se esperan nota.txt=2, vacio.txt=0, z.txt=3, ordenados por nombre. AB y CD podrían tener igual tamaño sin igual contenido; la tabla de longitudes no muestra esos contenidos. Si usaste archivo con salto, explica la diferencia; no alteres los ficheros para ocultarla.
 
 </details>
 

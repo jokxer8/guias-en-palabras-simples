@@ -37,3 +37,7 @@ Se compilaron y ejecutaron también estos bloques completos nuevos (último bloq
 | [12 · Rectificación](practicas/12-rectifica-tu-solucion.md) | 7, candidato nuevo |
 
 Son 9 procesos adicionales correctos; las variantes no ensayadas permanecen pendientes.
+
+## Contraprueba posterior · módulos 2 y 3
+
+Se construyeron los modelos completos [módulo 2](practicas/evaluaciones-acumulativas-rectificacion.md#modulo-2) y [módulo 3](practicas/evaluaciones-acumulativas-rectificacion.md#modulo-3), no solo la respuesta textual. El [verificador](../../herramientas/verificar_contraprueba_31.py) extrae los archivos directamente de Markdown. En Linux, GCC 14.2.0 C17, 14 casos agrupados: etiqueta de 7 bytes con salto y EOF, un byte, 8 bytes, entrada vacía, EOF inmediato, ajuste al índice correcto y mutantes de índice/truncado; reserva/enlace, creación y relectura de total, segunda ejecución, destino preexistente, directorio y mutación w (solo carpeta ficticia). Cuatro controles negativos detectados. No se afirma que se probaran todas las nuevas variantes ni fallo de memoria física o apagón.

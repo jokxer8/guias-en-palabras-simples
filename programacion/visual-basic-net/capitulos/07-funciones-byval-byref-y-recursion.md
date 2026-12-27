@@ -86,8 +86,6 @@ Guarda y ejecuta `dotnet run`. Espera Piezas: 12, Antes: 4, Pendientes: 3, Conte
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Usa Function cuando necesitas un resultado; ByVal como opción habitual para enteros. ByRef solo si la variable original debe cambiar. Para contar cantidades simples, un bucle suele ser más práctico; aquí la recursión ayuda a entender problemas que se dividen en partes menores.
@@ -118,7 +116,7 @@ Define descuento de un pendiente por ByRef sin bajar de cero y una función recu
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba comprueba ByRef/ByVal y caso base. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Contrasta la modificación ByRef con ByVal y explica el caso base de la función recursiva. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Define minutos(4,8) y (0,6), comprueba retorno.
 - En 7 días: Con tres sobres de cuatro tarjetas, calcula total, reduce pendiente en uno y suma pendientes hasta cero; prueba cero.
 - En 30 días: Desde contador 6, reduce por referencia pero no bajo cero, compara ByVal; calcula suma recursiva de 3 y 0.

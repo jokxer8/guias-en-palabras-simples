@@ -65,7 +65,15 @@ Cambia UNION a UNION ALL y conserva ambas salidas para comprobar la diferencia. 
 
 Contexto y datos ficticios: Añade D4 a mañana y C3 a tarde.
 
-**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+**Datos preparados para los retos (no son una solución):** abre una sesión SQLite nueva en memoria como en [Preparación desde cero](../PREPARA-TU-ENTORNO.md), donde se explican CREATE, tipos, INSERT y sus signos. Copia solo este bloque una vez. Crear e insertar por cuenta propia se aprende en el capítulo 08; aquí debes comprender los datos y escribir las consultas, no memorizar la preparación. En papel, utiliza esas mismas filas sin ejecutar nada.
+
+<!-- datos-contraprueba:sql-05 -->
+~~~sql
+CREATE TEMP TABLE manana(codigo TEXT);
+CREATE TEMP TABLE tarde(codigo TEXT);
+INSERT INTO manana VALUES ('A1'),('A1'),('B2'),('C3'),('D4');
+INSERT INTO tarde VALUES ('B2'),('D4'),('C3');
+~~~
 
 Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
 

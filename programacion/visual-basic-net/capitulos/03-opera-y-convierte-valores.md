@@ -74,8 +74,6 @@ Para reconocer el error de tipo, cambia únicamente la expresión del cociente e
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Usa reparto entero y Mod para agrupar objetos que no pueden dividirse. Usa Decimal cuando la regla admite decimales y un tipo exacto sea conveniente. Las conversiones que redondean requieren una decisión explícita.
@@ -106,7 +104,7 @@ Compara 18 y 21 sobres en cajas de 4; informa paquetes completos y sobrantes; us
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba reconstruye unidades con cociente y residuo, promedio decimal. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Reconstruye la cantidad original con cociente y residuo, y distingue el promedio decimal. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Divide 22 unidades en grupos de 5 y calcula promedio de 7 y 8.
 - En 7 días: Con 33 y 36 sobres de 5, verifica cociente, residuo y promedio por dos estantes.
 - En 30 días: Compara repartos de 14 y 21 en cajas de 3 y calcula promedio decimal entre cantidades; prueba que no haya paquetes fraccionarios.

@@ -72,8 +72,6 @@ El panel superior debe mostrar 5, 9 y 7; el inferior 4, 6 y 10. El día 2 tiene 
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando necesitas comparar tendencias ordenadas y explicar los valores de cada serie. El gráfico de líneas no implica mediciones entre los días registrados.
@@ -105,7 +103,7 @@ Dos equipos miden [2 3 2] y [5 1 4] en tres días. Usa dos subgráficas y justif
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba dos paneles con pares, unidades y máximo correcto. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Comprueba que cada panel tiene datos, ejes y unidades coherentes; identifica el máximo a partir de las mediciones. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Dibuja días [1 2 3] y personas [4 9 3], señala máximo.
 - En 7 días: Grafica dos paneles con [4 7 10 5] y [3 3 6 8]; cambia 10 a 2 y localiza máximo.
 - En 30 días: En dos paneles compara [1 4 2] con [6 3 8], intercambia últimos valores de segunda y explica el cambio; prueba longitudes 3 y 2.

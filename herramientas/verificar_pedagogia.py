@@ -163,7 +163,8 @@ def inspect(root):
             if len(re.findall(r"<details\b",vis,re.I)) != len(re.findall(r"</details>",vis,re.I)):
                 mark("DESPLEGABLE",p,0,"desplegable posiblemente sin cierre")
             for line_no,line in visible_lines(raw_text):
-                if re.search(r"^\s*\*\*(?:Siguiente|Continuar)[^\n]*:\*\*[^\n]*\[[^\]\n]*$",line,re.I):
+                if (re.search(r"^\s*\*\*(?:Siguiente|Continuar)[^\n]*:\*\*[^\n]*\[[^\]\n]*$",line,re.I)
+                    or re.search(r"(?:^|[·|]\s*)\[(?:\d{2}|Siguiente|Anterior)(?:\s*[^\]\n]*)?$",line,re.I)):
                     mark("NAVEGACION",p,line_no,"enlace de navegación posiblemente incompleto")
             name=p.name.casefold()
             if "pistas" in name:

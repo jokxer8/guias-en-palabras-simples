@@ -7,7 +7,16 @@ Contrasta una práctica a la vez después de resolverla. Los resultados que sigu
 <details>
 <summary>Fácil · Aviso</summary>
 
-El título es Horario y párrafo Abre a las nueve; las barras y llaves no son visibles. En fuente escribe \section{Horario} y esa frase dentro de document. Si falta salida, inspecciona primer error de compilación y ruta.
+Guarda aviso.tex en la carpeta de prueba, con las mismas piezas que el ejemplo:
+~~~latex
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\begin{document}
+\section{Horario}
+Abre a las nueve.
+\end{document}
+~~~
+El título es Horario y párrafo Abre a las nueve; las barras y llaves no son visibles. Con el motor disponible ejecuta la orden del capítulo usando aviso.tex. Si falta salida, inspecciona primer error de compilación y ruta.
 
 </details>
 
@@ -21,7 +30,7 @@ Antes Materiales, después Recursos; «Lápices útiles» intacta. Si desaparece
 <details>
 <summary>Difícil · Diagnóstico</summary>
 
-Primera: fuente truncada, restaura cierre y verifica código de salida. Segunda: el PDF de otra carpeta puede ser viejo, compara ruta/timestamp y contenido. Nunca sobrescribas originales.
+Primera: fuente truncada, falta `\end{document}`; añade esa línea al final de una copia de nota.tex y comprueba el código de salida de la compilación. Segunda: no cambies la fuente para que coincida con el PDF antiguo. Comprueba la ruta de la carpeta nueva, compila allí aviso.tex y abre ese aviso.pdf; su sección debe ser Horario, no Materiales. Si el motor no existe, documenta ambos pasos sin afirmar que generaste el PDF. Nunca sobrescribas originales.
 
 </details>
 

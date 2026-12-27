@@ -50,7 +50,7 @@ Actualizar un documento identificado, asignar un valor concreto e incrementar o 
 
 En mongosh ya conectado al entorno de laboratorio, verifica:
 
-```javascript
+```text
 use biblioteca_lab
 db.getName()
 show collections
@@ -111,8 +111,6 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Difícil | Dos fichas (_id 6, cantidad2), (_id 7, cantidad4); cambia cantidad de 6 en +2, intenta modificar 99 y compara ambas; no uses filtro vacío. | Se incrementa exclusivamente el ID elegido; el intento inexistente no cambia ninguno de los dos documentos. |
 
 [Pistas progresivas](../practicas/04-pistas.md) · [Rectifica tus resultados](../practicas/04-rectifica-tu-solucion.md)
-
-**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
 
 **Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. updateOne recibe filtro y documento de operadores. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 

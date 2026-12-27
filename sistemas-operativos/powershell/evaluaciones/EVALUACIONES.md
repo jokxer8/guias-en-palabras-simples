@@ -15,7 +15,7 @@ Resuelve al final de cada tramo, sin copiar ejemplos. Parte de los datos fictici
 ## Módulo 1
 **Capítulos 01–05 · Inventario de archivos de una biblioteca**
 
-En carpeta de laboratorio crea a.txt vacío, b.txt con 2 bytes y c.txt con 6 bytes (ASCII, sin salto). Guarda variable texto de estante 007 y el límite entero 3. Lista propiedades Name/Length, ordena por nombre, clasifica los archivos con tamaño no mayor a 3 y exporta CSV fuera de la carpeta.
+En una carpeta de laboratorio copia [los datos preparados](../practicas/datos/modulo-01/README.md): a.txt vacío, b.txt con 2 bytes y c.txt con 6 bytes (ASCII, sin salto). Guarda variable texto de estante 007 y el límite entero 3. Lista propiedades Name/Length, ordena por nombre, clasifica los archivos con tamaño no mayor a 3 y exporta CSV fuera de la carpeta.
 
 **Criterios de aceptación:** Entrega versión y edición, captura o transcripción de tabla, CSV reimportado y explicación. Los tres archivos deben seguir intactos, el código 007 conservar ceros y el CSV no debe entrar en su propio inventario.
 

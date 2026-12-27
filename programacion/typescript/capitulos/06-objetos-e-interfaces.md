@@ -67,8 +67,6 @@ Esperas Papel y 12. El parámetro p recibe la ficha completa. En local guarda `p
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando varios datos describen una misma cosa y necesitas mantener coherencia al pasar la información entre funciones.
@@ -99,7 +97,7 @@ Crea una ficha de préstamo con título, días y devuelto; devuelve días pendie
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba no muta ficha al calcular minutos/días pendientes. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Comprueba que el cálculo no modifica las propiedades de la ficha utilizada. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Crea Material «Papel»,5 y muestra cantidad.
 - En 7 días: Ficha Revisar de 10 minutos realizada y pendiente; ficha Leer de 15 pendiente, calcula sin mutar.
 - En 30 días: Préstamo con 6 días no devuelto, 6 devuelto y 0 días no devuelto; prueba días de tipo texto y comprueba diagnóstico.

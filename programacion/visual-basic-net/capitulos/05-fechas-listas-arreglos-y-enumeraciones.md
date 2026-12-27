@@ -83,8 +83,6 @@ Antes de guardar y ejecutar `dotnet run`, anota: día siguiente 7, primer turno 
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Usa Date para cálculos de calendario, arreglos para grupos de tamaño fijo, listas para grupos que crecen y Enum para nombres de estados. Los estados pueden requerir otras validaciones si proceden de datos externos.
@@ -115,7 +113,7 @@ Registra 2 turnos [20,40], lista de 2 nombres y enum Disponible/Ocupada; añade 
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba date.AddDays, índice, recuento y estado Enum. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Identifica el nuevo día, el índice, el recuento de elementos y el estado de la enumeración. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Con fecha 30 abril 2027 y turnos [20,35], imprime día siguiente y segundo turno.
 - En 7 días: Lista tres grupos G1/G2/G3, turnos [10,25] para 31 marzo 2027 y estado Disponible; cambia a Ocupada.
 - En 30 días: Dos turnos [10,50] y nombres A,B; añade C, cambia estado con Enum y compara Length y Count.

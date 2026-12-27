@@ -78,8 +78,6 @@ El cinco no cumple la condición y el ocho tampoco. El recuento deriva de la con
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Para filtrar, ordenar y examinar resultados de colecciones de memoria. Consultar a una base de datos usa otro proveedor LINQ, que veremos en la guía EF6; no todos los métodos locales se traducen a SQL.

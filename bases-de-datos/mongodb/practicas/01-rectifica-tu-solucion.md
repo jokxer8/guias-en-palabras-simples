@@ -25,7 +25,7 @@ Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h d
 
 Reproduce en una base o esquema de laboratorio nuevo y vacío únicamente si lo tienes autorizado. La siguiente solución es un modelo razonado, no una salida ejecutada; para lectura utiliza los datos ficticios del enunciado.
 
-~~~javascript
+~~~text
 use biblioteca_lab
 db.getName()
 db.version()

@@ -86,8 +86,6 @@ Si estudias en papel, utiliza fichas (usuario, esquema, servicio) A (ALUMNO,AULA
 
 [Pistas progresivas](../practicas/01-pistas.md) · [Rectifica tus resultados](../practicas/01-rectifica-tu-solucion.md)
 
-**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
-
 **Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. SELECT elige columnas. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Practica y comprueba

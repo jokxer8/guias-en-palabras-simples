@@ -24,7 +24,7 @@ Elegir filas mediante `WHERE` y fijar el orden con `ORDER BY`, incluso si dos fi
 
 ![Filtrar por tema → Filtrar por plazo → Ordenar y desempatar](../assets/03-recorrido.svg)
 
-`IN` acepta cualquiera de las categorías indicadas. `AND` exige también que queden hasta tres días. `ORDER BY dias ASC, id ASC` sitúa primero lo urgente y usa el identificador para desempatar.
+`IN` acepta cualquiera de las categorías indicadas. `AND` exige también que queden hasta tres días. `ORDER BY dias ASC, id ASC` sitúa primero lo urgente y usa el identificador para desempatar. `ASC` significa de menor a mayor; `DESC`, de mayor a menor. Si quieres plazos entre dos y cinco, escribe `dias BETWEEN 2 AND 5`. Incluye ambos extremos: 2, 3, 4 y 5 pasan si son plazos conocidos; 1 y 6 no. Es equivalente a `dias >= 2 AND dias <= 5` (mayor o igual y menor o igual); NULL queda fuera porque ninguna comparación resulta verdadera. Antes de seguir, decide qué pasaría con 2 y 5.
 
 **Antes de ejecutar:** Lee el filtro de izquierda a derecha y separa las filas descartadas por tema, por plazo y por falta de dato. Entre las que queden, decide cuál tiene el ID más bajo.
 
@@ -62,7 +62,13 @@ Cambia solo ASC a DESC en el desempate; compara los IDs sin cambiar el filtro. C
 
 Contexto y datos ficticios: Préstamos del ejemplo y dos nuevos: (6,cocina,3),(7,huerto,5).
 
-**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+**Datos preparados para los retos (no son una solución):** abre una sesión SQLite nueva en memoria como en [Preparación desde cero](../PREPARA-TU-ENTORNO.md), donde se explican CREATE, tipos, INSERT y sus signos. Copia solo este bloque una vez. Crear e insertar por cuenta propia se aprende en el capítulo 08; aquí debes comprender los datos y escribir las consultas, no memorizar la preparación. En papel, utiliza esas mismas filas sin ejecutar nada.
+
+<!-- datos-contraprueba:sql-03 -->
+~~~sql
+CREATE TEMP TABLE prestamos(id INTEGER PRIMARY KEY,tema TEXT,dias INTEGER);
+INSERT INTO prestamos VALUES (3,'huerto',2),(1,'cocina',2),(4,'cocina',5),(2,'historia',1),(5,'huerto',NULL),(6,'cocina',3),(7,'huerto',5);
+~~~
 
 Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
 
@@ -92,6 +98,6 @@ Cuando completes los capítulos 01–04, usa también la [evaluación acumulativ
 
 [Documentación de SQLite](https://www.sqlite.org/lang_select.html) · [Libro de consulta SQL](https://goalkicker.com/SQLBook/)
 
-[← Anterior](02-nombra-columnas-tipos-y-null.md) · [04
+[← Anterior](02-nombra-columnas-tipos-y-null.md)
 
 **Siguiente, después de practicar:** [Capítulo 04](04-agrupa-y-filtra-grupos.md).

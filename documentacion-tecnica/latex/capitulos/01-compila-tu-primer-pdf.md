@@ -65,11 +65,21 @@ Crea aviso.tex con sección Horario y una frase «Abre a las nueve». Entrega fu
 
 ### Intermedia · Ficha de aula
 
-En una carpeta distinta, crea una ficha con sección Materiales y una frase con tilde; cambia después solo el título a Recursos. Presenta dos resultados o bocetos anotados.
+En una carpeta distinta, crea ficha.tex con sección Materiales y la frase «Lápices útiles»; cambia después solo el título a Recursos. Presenta dos resultados o bocetos anotados.
 
 ### Difícil · Documento que no se puede abrir
 
-Recibes dos copias ficticias: una fuente que termina justo después de la frase y otra con fuente completa, pero PDF de otra carpeta. Clasifica el problema, corrige la primera en una copia y explica cómo comprobar la segunda.
+Trabaja en dos carpetas nuevas ficticias. Caso A, nota.tex tiene exactamente estas líneas, y no existe ningún PDF reciente:
+
+~~~text
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\begin{document}
+\section{Horario}
+Abre a las nueve.
+~~~
+
+Caso B: en la carpeta nueva hay una fuente completa igual al ejemplo Fácil, con sección Horario; en otra carpeta quedó un PDF antiguo llamado aviso.pdf cuyo título es Materiales. No se afirma que el visor esté abierto sobre la copia correcta. Clasifica A y B, repara solo A en una copia, y explica cómo comprobar ruta y título en B. Si falta el motor, entrega fuente y un plan de comprobación, no un PDF inventado.
 
 ### Autoevaluación y recuperación
 

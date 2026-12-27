@@ -107,8 +107,6 @@ Antes de ejecutar predice las tres líneas. Esperamos True, True, True en una ej
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando una aplicación de escritorio necesita una regla sencilla, propia y configurable. Si el valor es permanente o contiene secretos, una caché no sustituye la fuente de datos ni un almacén seguro.

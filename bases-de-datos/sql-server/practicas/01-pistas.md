@@ -60,25 +60,25 @@ Modelo incompleto (adáptalo al caso): Tabla: instancia / versión / base
 
 <details><summary>Pista 1 · Recuerda la regla</summary>
 
-master no es laboratorio
+master no es el laboratorio; una base con nombre familiar en una instancia ajena tampoco lo es.
 
 </details>
 
 <details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Qué comprobar antes de continuar?
+La ventana EXTERNO muestra misma versión y taller_lab: qué dato de la conexión difiere de LAB?
 
 </details>
 
 <details><summary>Pista 3 · Organiza la comprobación</summary>
 
-Lee contexto, confirma nombre autorizado y detente si distinto
+Contrasta instancia autorizada, versión y base. Si la instancia o base no coincide, detente.
 
 </details>
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT DB_NAME(); decisión
+Modelo incompleto: instancia esperada ___ / observada ___; SELECT DB_NAME(); decisión ___
 
 </details>
 

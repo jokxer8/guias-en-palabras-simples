@@ -89,8 +89,6 @@ Con `dotnet run` espera True, False, False, True, A: 3, B: 2. Cambia la segunda 
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando varias entidades comparten comportamiento pero tienen valores independientes, y cuando debemos conservar condiciones válidas después de cada operación. No toda función necesita una clase; para cálculos sin estado basta una función.
@@ -122,7 +120,7 @@ Dos estantes independientes capacidad 5; solicita 0,4,1,2 en primero y 3 en segu
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba rechazo no muta estado; objetos independientes. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Comprueba que una solicitud rechazada no modifica el estado y que dos objetos tienen cantidades independientes. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Casillero con capacidad 4, intenta ocupar 3 y 2, verifica estados.
 - En 7 días: Dos cajas de 5; solicita 4,2,0 en primera y 2 en segunda, prueba rechazos.
 - En 30 días: Dos estantes de 6; intenta ocupar 6,1,0 en primero, 3 en segundo y demuestra que rechazo conserva los dos estados.

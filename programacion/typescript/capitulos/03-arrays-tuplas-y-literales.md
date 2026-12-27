@@ -69,8 +69,6 @@ Ejecuta Run si no hay errores. Esperas `4 3`, luego `18`, y finalmente `Cuaderno
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Arrays para colecciones; tuplas para pares de significado conocido y tipos literales para valores restringidos. Un literal no valida por sí solo datos externos en ejecución.
@@ -101,7 +99,7 @@ Diseña una ficha tupla de un estante («Norte», 4), lista [4,0,6] y estado lit
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba accede índices, modifica array, literal inválido. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Accede a la posición solicitada, modifica el arreglo y explica por qué un literal no permitido se rechaza. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Con [9,4,2], lee primera y tercera posiciones por índice.
 - En 7 días: Registra [4,6,1], ficha ["Regla",7] y estado "nuevo"; cambia último valor a 0.
 - En 30 días: Modela estante ["Oeste",6], array [1,0,6], prueba segundo valor a 4 y estado "antiguo" no permitido.

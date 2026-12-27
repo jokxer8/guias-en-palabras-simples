@@ -66,7 +66,15 @@ Coloca un filtro de estado en ON y luego en WHERE; observa si desaparecen equipo
 
 Contexto y datos ficticios: Añade (4,Patio) a equipos y (13,1,abierta),(14,4,cerrada) a solicitudes.
 
-**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+**Datos preparados para los retos (no son una solución):** abre una sesión SQLite nueva en memoria como en [Preparación desde cero](../PREPARA-TU-ENTORNO.md), donde se explican CREATE, tipos, INSERT y sus signos. Copia solo este bloque una vez. Crear e insertar por cuenta propia se aprende en el capítulo 08; aquí debes comprender los datos y escribir las consultas, no memorizar la preparación. En papel, utiliza esas mismas filas sin ejecutar nada.
+
+<!-- datos-contraprueba:sql-06 -->
+~~~sql
+CREATE TEMP TABLE equipos(id INTEGER PRIMARY KEY,nombre TEXT);
+CREATE TEMP TABLE solicitudes(id INTEGER PRIMARY KEY,equipo_id INTEGER,estado TEXT);
+INSERT INTO equipos VALUES(1,'Aula'),(2,'Biblioteca'),(3,'Lab'),(4,'Patio');
+INSERT INTO solicitudes VALUES(10,1,'abierta'),(11,1,'cerrada'),(12,2,'cerrada'),(13,1,'abierta'),(14,4,'cerrada');
+~~~
 
 Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
 

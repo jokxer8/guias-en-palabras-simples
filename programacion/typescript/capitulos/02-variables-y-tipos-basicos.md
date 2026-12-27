@@ -67,8 +67,6 @@ Ejecuta Run. Esperas los tres valores `Marcador 24 true` (el formato de presenta
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando un dato tiene una clase conocida y quieres que el editor avise de usos incoherentes. Un tipo numérico no impide cantidades negativas ni comprueba precios reales: las reglas de negocio necesitan otras comprobaciones que veremos después.
@@ -99,7 +97,7 @@ Un puesto registra 3 vasos a 6 y 2 platos a 5; calcula total y cambia solo los v
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba recalcula y rechaza asignación incompatible. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Recalcula al cambiar una cantidad e identifica la asignación de tipo incompatible. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Declara nombre «pluma», precio 3 y cantidad 6, disponibilidad falsa; calcula total.
 - En 7 días: Prueba 4 carpetas de 6 y 0 carpetas; intenta precio "6" como number y registra diagnóstico.
 - En 30 días: Con 2 mesas de 9 y 3 sillas de 4, cambia sillas a 0, verifica separado cada subtotal.

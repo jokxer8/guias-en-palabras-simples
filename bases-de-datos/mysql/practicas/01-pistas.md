@@ -8,7 +8,7 @@ Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene
 
 <details><summary>Pista 1 · Recuerda la regla</summary>
 
-VERSION() lee servidor
+VERSION() lee versión, no identifica un servidor único
 
 </details>
 
@@ -60,25 +60,25 @@ Modelo incompleto (adáptalo al caso): Tabla: versión y base actual
 
 <details><summary>Pista 1 · Recuerda la regla</summary>
 
-Base no reconocida no se toca
+Una base con nombre conocido en un servidor no autorizado tampoco se toca
 
 </details>
 
 <details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Qué consulta te permite confirmar sospecha?
+La versión y el nombre coinciden, pero qué dato de conexión no coincide?
 
 </details>
 
 <details><summary>Pista 3 · Organiza la comprobación</summary>
 
-Lee contexto, confirma nombre autorizado y detente
+Contrasta servidor/perfil autorizado, versión y base; detente si el perfil no coincide
 
 </details>
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT DATABASE(); decisión: coincide/no coincide
+Modelo incompleto (adáptalo al caso): Ficha: conexión esperada / conexión observada / base / decisión ___
 
 </details>
 

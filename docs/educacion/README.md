@@ -65,6 +65,7 @@ Estos documentos explican qué se encontró, qué se cambió y qué pudo verific
 
 | Documento complementario | Qué contiene y cómo utilizarlo |
 |---|---|
+| [CONTRAPRUEBA-3.1-2026-12-27.md](CONTRAPRUEBA-3.1-2026-12-27.md) | Segunda comprobación del propio corte 3.1: datos de práctica, código reproducible, navegación y defectos detectados antes de pedir una nueva evaluación independiente. |
 | [AUDITORIA-PEDAGOGICA.md](AUDITORIA-PEDAGOGICA.md) | Informe de los cortes 3.0 y 3.1, problemas, correcciones, pruebas, límites y próximos pasos. Lee primero el **corte 3.1**; los cortes anteriores conservan la historia de la intervención. |
 | [MATRIZ-HALLAZGOS-2026-12-27.csv](MATRIZ-HALLAZGOS-2026-12-27.csv) | Los 41 hallazgos del primer corte: capítulo, archivo, evidencia, gravedad, solución, estado y comprobación posterior. Sirve para investigar el origen de una corrección, no como lista vigente de tareas pendientes. |
 | [revision-integral-2026-12-27/](revision-integral-2026-12-27/README.md) | Índice de ocho matrices del cierre de 3.0. Conserva la evidencia histórica, no sustituye el registro nuevo. |

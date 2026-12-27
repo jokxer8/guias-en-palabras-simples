@@ -51,7 +51,7 @@ Combinar criterios y devolver una selección de campos, sin alterar el catálogo
 
 En tu mongosh de laboratorio, revisa el contexto:
 
-```javascript
+```text
 use biblioteca_lab
 db.getName()
 show collections
@@ -114,8 +114,6 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Difícil | Usa las tres fichas intermedias más 4/Revista/130/true. Conserva títulos de fichas disponibles con páginas desde 50 inclusive hasta 130 exclusivo; muestra campos sin _id, consulta completa después y prueba páginas >=200. | Presenta la selección, caso sin coincidencia y consulta íntegra para demostrar que conserva los cuatro documentos. |
 
 [Pistas progresivas](../practicas/03-pistas.md) · [Rectifica tus resultados](../practicas/03-rectifica-tu-solucion.md)
-
-**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
 
 **Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. find acepta documento de filtro y proyección. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 

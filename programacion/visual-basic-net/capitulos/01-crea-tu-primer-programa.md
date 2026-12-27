@@ -82,8 +82,6 @@ Si prefieres Visual Studio, crea un proyecto del tipo Console App en Visual Basi
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cada vez que quieras comprobar una idea pequeña sin desarrollar todavía toda una interfaz.
@@ -114,7 +112,7 @@ Crea dos mensajes de recepción y cierre; invierte el orden, localiza una comill
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba distingue guardar/compilar/ejecutar, detecta literal incompleto. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Distingue guardar, compilar y ejecutar; explica el diagnóstico de texto sin comilla de cierre. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Muestra «Aula abierta» en programa nuevo.
 - En 7 días: Cambia aviso a «Revisión lista», quita temporalmente una comilla y corrige antes de ejecutar.
 - En 30 días: Muestra primero «Recibido» y luego «Entregado», invierte; verifica proyecto de inicio y evita ejecutar programa viejo.

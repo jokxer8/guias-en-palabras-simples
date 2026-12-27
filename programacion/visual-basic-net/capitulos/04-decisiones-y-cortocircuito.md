@@ -84,8 +84,6 @@ Con capacidad cero, AndAlso evita la división. Para ver por qué, analiza sin e
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando necesites validar una entrada antes de operar, o elegir una respuesta entre varios casos. Ordena las condiciones para rechazar datos inválidos primero; usa OrElse para validar alternativas, por ejemplo `piezas < 0 OrElse capacidad <= 0`.
@@ -117,7 +115,7 @@ Una sala permite dividir personas en grupos solo si tamaño positivo; prueba (12
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba evita división por cero; prueba límite. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Comprueba que una capacidad de cero no alcanza la división y prueba un valor exactamente en el límite. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Clasifica 3,4,5 para capacidad mínima 4.
 - En 7 días: Tornillos 10 y 4, capacidad 5; prueba capacidad 0 y tornillos -1.
 - En 30 días: Personas y tamaño (8,2),(1,2),(8,0),(-2,2), valida antes de dividir.

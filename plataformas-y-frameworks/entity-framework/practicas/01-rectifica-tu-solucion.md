@@ -21,7 +21,7 @@ Dos filas Martillo si guardado correcto; antes ninguna fila nueva. Para afirmar 
 <details>
 <summary>Difícil · Persistencia</summary>
 
-Se esperan 1 y 2, no 3. Si una ficha desaparece, revisa si SaveChanges se completó y si consulta misma base; refuta consulta equivocada verificando nombre de base. Sin hardware no hay prueba técnica.
+Se esperan 1 y 2, no 3. Si una ficha desaparece, revisa si SaveChanges se completó y si consulta misma base; refuta consulta equivocada verificando nombre de base. Sin un entorno EF6 y un motor de prueba no hay ejecución técnica; el dibujo es evidencia conceptual, no persistencia observada.
 
 </details>
 

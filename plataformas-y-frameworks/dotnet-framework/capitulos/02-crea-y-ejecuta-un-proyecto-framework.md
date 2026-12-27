@@ -74,8 +74,6 @@ Si una compilación falla, no aceptes ejecutar el último binario correcto para 
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Al empezar a trabajar en una aplicación local o investigar si una modificación dejó de compilar.

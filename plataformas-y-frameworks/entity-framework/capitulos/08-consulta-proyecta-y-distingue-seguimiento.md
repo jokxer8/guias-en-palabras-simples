@@ -103,8 +103,6 @@ Después del nombre variable, esperamos Papel: 4, 0, 2, 0, 2 y 2. Proyectamos va
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Proyecta valores para un informe; AsNoTracking es adecuado para leer entidades que no necesitas editar en ese contexto. Usa seguimiento al gestionar cambios.

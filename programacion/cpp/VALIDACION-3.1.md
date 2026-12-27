@@ -36,3 +36,7 @@ Se compilaron y ejecutaron también estos bloques completos nuevos (último bloq
 | [11 · Rectificación](practicas/11-rectifica-tu-solucion.md) | Ausente; Este Norte Sur; Sur Norte Este |
 
 Son 8 procesos adicionales correctos; las variantes no ensayadas permanecen pendientes.
+
+## Contraprueba posterior · módulos 2 y 3
+
+Se añadieron modelos completos [módulo 2](practicas/evaluaciones-acumulativas-rectificacion.md#modulo-2) y [módulo 3](practicas/evaluaciones-acumulativas-rectificacion.md#modulo-3). El [verificador](../../herramientas/verificar_contraprueba_31.py) extrae los bloques Markdown, compila con G++ 14.2.0 C++17 y ejecuta en carpetas desechables Linux. 15 casos agrupados: presencia/ausencia, original y copia, préstamo y duplicados, tres mutantes; lectura de última línea y vacía, destino accesible preexistente, archivo ausente, directorio, enlace sin implementación, y mutaciones que cuentan vacías u ocultan ausencia. Seis controles negativos detectados. C++17 no tiene apertura exclusiva portable con ofstream; el modelo se limita a una carpeta nueva de laboratorio, no afirma protección contra colisiones concurrentes ni durabilidad física.

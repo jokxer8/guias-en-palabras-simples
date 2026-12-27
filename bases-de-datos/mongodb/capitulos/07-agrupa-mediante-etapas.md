@@ -52,7 +52,7 @@ Crear una agregación de lectura, distinguir selección de agrupación y ordenar
 
 En mongosh y una instancia local autorizada, selecciona una base desechable. Verifica que pedidos_resumen_lab no exista; si existe, elige otro nombre y cambia todas las referencias. No borres nada.
 
-```javascript
+```text
 use cafeteria_resumen_lab
 db.getName()
 show collections
@@ -109,8 +109,6 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Difícil | Agrega pago 5/Sur/3/pagado al caso intermedio (Sur empata con Norte), compara orden con criterio de desempate por sala y confirma que no cambió colección. | El desempate vuelve estable el orden para totales iguales; comprueba que agregar no altera colección. |
 
 [Pistas progresivas](../practicas/07-pistas.md) · [Rectifica tus resultados](../practicas/07-rectifica-tu-solucion.md)
-
-**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
 
 **Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. pipeline es lista de etapas. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 

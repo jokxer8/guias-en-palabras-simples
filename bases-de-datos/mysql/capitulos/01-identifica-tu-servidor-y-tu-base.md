@@ -4,7 +4,7 @@
 
 ## Antes de comenzar
 
-Un ejemplo de papel: versión 8.4, conexión A sin base, B con cafeteria_lab. Explica cuál contexto usarías; no necesitas instalar nada para decidir. Puedes responder en papel, sin saber comandos. Si dispones de laboratorio, sigue la [preparación desde cero](../PREPARA-TU-ENTORNO.md). VERSION() lee servidor; DATABASE() devuelve contexto y USE selecciona base existente autorizada.
+Un ejemplo de papel: versión 8.4, conexión A sin base, B con cafeteria_lab. Explica cuál contexto usarías; no necesitas instalar nada para decidir. Puedes responder en papel, sin saber comandos. Si dispones de laboratorio, sigue la [preparación desde cero](../PREPARA-TU-ENTORNO.md). VERSION() lee la versión del servidor; DATABASE() devuelve contexto y USE selecciona base existente autorizada.
 
 **Predice antes de ejecutar:** Qué puede devolver DATABASE() si no seleccionaste ninguna? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
 
@@ -18,7 +18,7 @@ En una cafetería de prueba, el cliente se abre correctamente, pero eso no dice 
 
 ## ¿Para qué?
 
-Leer versión, contexto y selección antes de consultar el catálogo.
+Leer versión, contexto y selección antes de consultar el catálogo. Dos servidores distintos pueden tener exactamente la misma versión y nombres de bases iguales; VERSION() no identifica por sí solo el servidor. Comprueba primero la conexión (host y puerto, o perfil de conexión) contra el laboratorio autorizado. Un perfil es la configuración que indica a qué servicio te conectas; no publiques el nombre interno ni las credenciales.
 
 ## ¿Cómo?
 
@@ -56,9 +56,9 @@ Compara dos sesiones de laboratorio del mismo servidor sin crear tablas. Comprue
 
 ## Tres prácticas independientes
 
-Contexto y datos ficticios: Dos fichas ficticias: sesión A sin base, sesión B sobre cafeteria_lab autorizada.
+Contexto y datos ficticios: Dos fichas ficticias del servidor autorizado A-laboratorio: sesión A sin base, sesión B sobre cafeteria_lab. La sesión C pertenece a B-externo, que no fue autorizado.
 
-**Preparación de la práctica:** usa las fichas ficticias del contexto. Si cuentas con laboratorio autorizado, consulta únicamente la identidad y base actual con el comando que acabas de estudiar. No necesitas crear tablas ni escribir datos en este capítulo.
+**Preparación de la práctica:** usa las fichas ficticias del contexto. Si cuentas con laboratorio autorizado, consulta únicamente la versión y base actual con el comando que acabas de estudiar. No necesitas crear tablas ni escribir datos en este capítulo.
 
 Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
 
@@ -66,7 +66,7 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 |---|---|
 | Fácil | En lectura, escribe qué consulta permite conocer versión y base de A. |
 | Intermedia | Compara ambas fichas: identifica qué columna debe variar y cuál permanecer si ambas usan mismo servidor. |
-| Difícil | Una tercera sesión indica una base no autorizada: diseña comprobación y decisión sin modificar datos ni permisos. |
+| Difícil | Una tercera sesión muestra la misma versión 8.4, pero su conexión es al servidor ficticio B-externo (no autorizado) y también dice cafeteria_lab. Explica por qué esos dos valores no bastan y qué decisión tomas sin cambiar nada. |
 
 ### Autoevaluación y recuperación
 

@@ -2,7 +2,7 @@
 
 [Volver al capítulo](../capitulos/01-identifica-tu-servidor-y-tu-base.md) · [Pistas](01-pistas.md)
 
-VERSION() identifica el servidor en ambos casos. DATABASE() respeta el contexto de cada sesión, y seleccionar una base no crea la base ni altera sus tablas.
+VERSION() devuelve la versión del motor en ambos casos; dos servidores distintos pueden devolver el mismo valor. DATABASE() respeta el contexto de cada sesión, y seleccionar una base no crea la base ni altera sus tablas.
 
 Si no coincide, vuelve al ejemplo inicial y verifica el contexto antes de repetir el cambio.
 
@@ -13,13 +13,13 @@ Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir
 
 - **Fácil:** SELECT VERSION(), DATABASE(); puede mostrar NULL como base.
 - **Intermedia:** Misma versión, base B cafeteria_lab, A NULL; si no hay dos sesiones, lectura.
-- **Difícil:** Contrasta contexto y servidor antes de cualquier cambio; detente si no es el autorizado.
+- **Difícil:** La sesión C muestra la misma versión y cafeteria_lab, pero el perfil B-externo es distinto de A-laboratorio: detente. VERSION() y DATABASE() no autentican el destino; coteja host/puerto o perfil autorizado, sin revelar datos reales.
 
 Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.
 
 ## Diagnóstico de la regla y repetición breve
 
-VERSION() identifica servidor; DATABASE() puede devolver NULL. USE selecciona una base autorizada existente, no concede acceso.
+VERSION() devuelve versión, no identidad; DATABASE() puede devolver NULL. USE selecciona una base autorizada existente, no concede acceso.
 
 Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
 

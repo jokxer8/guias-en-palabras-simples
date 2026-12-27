@@ -71,8 +71,6 @@ Los nombres de botones pueden variar entre versiones. El número aparece porque 
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Usa la ventana de comandos para experimentar con una cuenta breve; utiliza el script para conservar los pasos y repetirlos.
@@ -103,7 +101,7 @@ Un taller tiene 2 paquetes de 8 y 3 de 5. Calcula y muestra total; cambia solo e
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba ejecuta o predice 24 y 0; identifica archivo. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Calcula el total de la primera práctica y repite con cero bandejas; identifica qué archivo ejecutaste. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Calcula en un .m cinco bandejas de cuatro unidades y cambia bandejas a cero.
 - En 7 días: Calcula 2 cajas de 6 y 3 de 4 en un solo archivo, muestra cada subtotal y el total.
 - En 30 días: Tu taller cambia 6 cajas de 4 a 0 cajas, pero el archivo muestra 24: registra qué archivo corriste, cambia cantidad y comprueba ambos casos.

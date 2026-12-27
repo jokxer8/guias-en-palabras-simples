@@ -100,8 +100,6 @@ Si aparece un error de compilación por System.Data.Entity, revisa la referencia
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Al iniciar un modelo nuevo de laboratorio y confirmar que las clases y el almacenamiento se comunican correctamente. En un sistema real las migraciones y las reglas de permisos se planifican antes.

@@ -47,6 +47,10 @@ class PedagogiaTest(unittest.TestCase):
         self.put("MATRIZ-CONOCIMIENTOS.csv","concepto,introduccion,explicacion,primera practica\nconcepto X,01,02,01\n")
         rows,_=inspect(self.root)
         self.assertIn("DEPENDENCIAS_ORDEN",{r[0] for r in rows})
+    def test_enlace_incompleto_en_barra_de_navegacion(self):
+        self.put("capitulos/01-inicio.md","# Inicio\n[Anterior](01-inicio.md) · [04\n")
+        rows,_=inspect(self.root)
+        self.assertTrue(any("enlace de navegación posiblemente incompleto" in row[3] for row in rows))
     def test_codigo_no_es_indicacion(self):
         self.put("capitulos/01-inicio.md","# Inicio\n```txt\nRecuerda el capítulo anterior.\n```\n")
         rows,_=inspect(self.root)
