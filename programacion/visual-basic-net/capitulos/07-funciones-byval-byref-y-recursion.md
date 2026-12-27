@@ -1,6 +1,6 @@
 # 07 · Funciones, ByVal, ByRef y recursión
 
-[← Capítulo 06](06-bucles-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Clases y encapsulación
+[← Capítulo 06](06-bucles-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 08](./08-clases-y-encapsulacion.md)
 
 **Meta:** Distinguir una función que devuelve un resultado de un procedimiento que modifica una variable, y prever cómo termina una llamada recursiva.
 
@@ -81,4 +81,4 @@ Simula sobres de invitaciones: hay cinco sobres y dos tarjetas por sobre. Escrib
 
 Fuentes: [ByVal y ByRef](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/procedures/differences-between-passing-an-argument-by-value-and-by-reference) · [Recursión](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/procedures/recursive-procedures) · [Índice](https://goalkicker.com/VisualBasic_NETBook/). Se consultó el índice de GoalKicker como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 06](06-bucles-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Clases y encapsulación
+[← Capítulo 06](06-bucles-y-diccionarios.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 08](./08-clases-y-encapsulacion.md)

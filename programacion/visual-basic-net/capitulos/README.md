@@ -15,4 +15,6 @@
 
 7. [Funciones, ByVal, ByRef y recursión](07-funciones-byval-byref-y-recursion.md)
 
-**Siguiente (pendiente):** 08 · Clases y encapsulación.
+8. [Clases y encapsulación](08-clases-y-encapsulacion.md)
+
+**Siguiente (pendiente):** 09 · Genéricos y LINQ.
