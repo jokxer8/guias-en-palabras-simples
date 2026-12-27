@@ -13,4 +13,6 @@
 
 6. [Objetos e interfaces](06-objetos-e-interfaces.md)
 
-**Siguiente (pendiente):** 07 · Clases y composición.
+7. [Clases y composición](07-clases-y-composicion.md)
+
+**Siguiente (pendiente):** 08 · Genéricos.

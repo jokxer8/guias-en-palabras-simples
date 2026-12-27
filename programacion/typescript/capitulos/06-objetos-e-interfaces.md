@@ -1,6 +1,6 @@
 # 06 · Objetos e interfaces
 
-[← Capítulo 05](05-funciones-y-retorno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Clases y composición
+[← Capítulo 05](05-funciones-y-retorno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 07 →](07-clases-y-composicion.md)
 
 **Meta:** Definir una estructura de datos y usarla como entrada de una función.
 
@@ -61,4 +61,4 @@ Una agenda tiene tareas con título, minutos estimados y un estado de realizaci�
 
 Fuentes: [Tipos de objetos](https://www.typescriptlang.org/docs/handbook/2/objects.html) · [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html).
 
-[← Capítulo 05](05-funciones-y-retorno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Clases y composición
+[← Capítulo 05](05-funciones-y-retorno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 07 →](07-clases-y-composicion.md)

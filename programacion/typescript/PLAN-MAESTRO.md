@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**6 publicados · 12 pendientes.** No necesitas conocimientos previos.
+**7 publicados · 11 pendientes.** No necesitas conocimientos previos.
 
 Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https://goalkicker.com/TypeScriptBook2/) de 2018; números de referencia en la última columna. Se contrasta con la [documentación oficial](https://www.typescriptlang.org/docs/handbook/intro.html). Los ejemplos y diagramas son originales; las tecnologías históricas se distinguen de las prácticas actuales.
 
@@ -14,7 +14,7 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 | 04 | [Condiciones, uniones, null y estrechamiento](capitulos/04-condiciones-uniones-null-y-estrechamiento.md) | Tratar casos de tipos alternativos y datos ausentes. | Publicado | 11–12 |
 | 05 | [Funciones y retorno](capitulos/05-funciones-y-retorno.md) | Definir parámetros y resultado comprobable. | Publicado | 6 |
 | 06 | [Objetos e interfaces](capitulos/06-objetos-e-interfaces.md) | Describir una estructura de datos. | Publicado | 9 |
-| 07 | Clases y composición | Crear objetos que colaboren. | Pendiente | 7 |
+| 07 | [Clases y composición](capitulos/07-clases-y-composicion.md) | Crear objetos que colaboren. | Publicado | 7 |
 | 08 | Genéricos | Conservar el tipo al reutilizar una función. | Pendiente | 10 |
 | 09 | Enumeraciones y guardas | Limitar estados y refinar tipos. | Pendiente | 5, 12 |
 | 10 | Módulos | Separar y reutilizar una función importada. | Pendiente | 15 |
