@@ -1,6 +1,6 @@
 # 06 · Modela colecciones e inspecciona metadatos
 
-[← Capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Agrupa mediante etapas
+[← Capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-agrupa-mediante-etapas.md)
 
 ## Empieza por la idea
 
@@ -80,4 +80,4 @@ Diseña una ficha 613 de un nuevo libro ficticio del autor 601 en la sala Norte.
 
 [Modelado](https://www.mongodb.com/docs/manual/data-modeling/best-practices/) · [getCollectionInfos](https://www.mongodb.com/docs/manual/reference/method/db.getCollectionInfos/) · [Límites](https://www.mongodb.com/docs/manual/reference/limits/)
 
-[← Capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Agrupa mediante etapas
+[← Capítulo 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-agrupa-mediante-etapas.md)
