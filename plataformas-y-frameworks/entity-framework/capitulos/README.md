@@ -12,4 +12,6 @@
 
 7. [Aplica migraciones con respaldo](07-aplica-migraciones-con-respaldo.md)
 
-**Siguiente (pendiente):** 08 · Consulta, proyecta y distingue seguimiento.
+8. [Consulta, proyecta y distingue seguimiento](08-consulta-proyecta-y-distingue-seguimiento.md)
+
+**Siguiente (pendiente):** 09 · Gestiona cambios, estados y transacciones.

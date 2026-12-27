@@ -1,6 +1,6 @@
 # 07 · Aplica migraciones con respaldo
 
-[← Capítulo 06](06-modela-muchos-a-muchos-y-herencia.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Consulta, proyecta y distingue seguimiento
+[← Capítulo 06](06-modela-muchos-a-muchos-y-herencia.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-consulta-proyecta-y-distingue-seguimiento.md)
 
 Una biblioteca ficticia guarda fichas con título y necesita añadir una nota opcional. Aprenderemos a revisar un cambio de esquema sin perder el dato anterior.
 
@@ -124,4 +124,4 @@ En otro catálogo local nuevo, crea una ficha con Descripcion y valor "Mapa". Ge
 
 Fuentes: [Migraciones Code First EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/migrations/) · [BACKUP](https://learn.microsoft.com/en-us/sql/t-sql/statements/backup-transact-sql) · [RESTORE VERIFYONLY](https://learn.microsoft.com/en-us/sql/t-sql/statements/restore-statements-verifyonly-transact-sql).
 
-[← Capítulo 06](06-modela-muchos-a-muchos-y-herencia.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Consulta, proyecta y distingue seguimiento
+[← Capítulo 06](06-modela-muchos-a-muchos-y-herencia.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-consulta-proyecta-y-distingue-seguimiento.md)
