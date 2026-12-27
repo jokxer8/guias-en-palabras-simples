@@ -8,7 +8,7 @@ Abre solo una pista cada vez y vuelve a intentar el reto. Anota cuánta ayuda ut
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Dos datos conocidos y un resultado.
+Cada entrada vale cinco pesos; se vende una cantidad de entradas. Recuerda qué representa cada variable.
 
 </details>
 
@@ -20,13 +20,13 @@ Qué operación expresa precio por cada entrada?
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Identifica tres nombres y mantenlos separados.
+Usa un nombre para seis entradas, otro para cinco pesos y otro para el total; cambia solo el primero a cero.
 
 </details>
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Asigna el resultado de la operación a una tercera variable.
+total = cantidad * …; deja que el segundo dato represente el precio.
 
 </details>
 
@@ -52,7 +52,7 @@ Calcula primero el total y después la diferencia.
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Guarda ambos resultados en variables distintas.
+Primero total = filas * sillas_por_fila, luego disponibles = total - …; conserva el total inicial.
 
 </details>
 

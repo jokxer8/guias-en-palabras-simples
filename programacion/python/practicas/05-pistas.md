@@ -8,13 +8,13 @@ Abre solo una pista cada vez y vuelve a intentar el reto. Anota cuánta ayuda ut
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Cada valor se recorre por turno.
+Las bolsas contienen 2, 5 y 1 kits en ese orden: for asigna cada cantidad a la misma variable.
 
 </details>
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Qué expresión calcula etiquetas por bolsa?
+Cada kit usa tres etiquetas; qué operación necesitas dentro de la vuelta para dos kits?
 
 </details>
 
@@ -40,7 +40,7 @@ Puedes decidir dentro de un bloque repetido.
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Qué valor debe rechazarse?
+En [4,-2,0,6], cuál es negativo y cuál se admite con resultado cero?
 
 </details>
 
@@ -66,7 +66,7 @@ Recuerda qué instrucciones repite for.
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Cuáles son las dos salidas distintas que exige el encargado?
+El encargado exige una línea por cantidad y un único cierre aunque no haya grupos.
 
 </details>
 

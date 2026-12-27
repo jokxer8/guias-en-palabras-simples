@@ -8,19 +8,19 @@ Abre una pista por vez y vuelve a intentar la actividad antes de abrir la siguie
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Recuerda entrada y texto.
+input devuelve el nombre como texto; strip quita espacios de ambos extremos.
 
 </details>
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-¿Qué significa un texto sin caracteres útiles?
+Con dos espacios al inicio de Luis, qué queda al aplicar strip? Y con solo espacios?
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Organiza los datos, la regla y los casos antes de programar.
+Registra Ana, Luis con espacios y espacios solos en una tabla; separa saludo de aviso.
 
 </details>
 
@@ -35,7 +35,7 @@ Guarda lo escrito con `input()` y quita espacios. Comprueba si el resultado es v
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Recuerda operaciones y errores.
+Multiplica las meriendas por 35 y las bebidas por 15; solo suma tras convertir cantidades.
 
 </details>
 
@@ -47,7 +47,7 @@ Recuerda operaciones y errores.
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Organiza los datos, la regla y los casos antes de programar.
+Prepara dos cantidades por caso; calcula cada subtotal con los precios fijos de merienda y bebida, y separa conversiones de signos.
 
 </details>
 
@@ -62,7 +62,7 @@ Convierte cada entrada por separado. Multiplica cada cantidad por su precio y su
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Recuerda comparaciones y decisiones.
+La plaza 12 es válida; <= 0 y > 12 rechazan por razones diferentes.
 
 </details>
 
@@ -74,7 +74,7 @@ Recuerda comparaciones y decisiones.
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Organiza los datos, la regla y los casos antes de programar.
+Dibuja tres rutas para una cantidad entera: no positiva, más de 12, y dentro del intervalo. Añade una ruta de texto no entero.
 
 </details>
 

@@ -14,13 +14,13 @@ La regla de contar lápices es reutilizable.
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Qué representa el parámetro?
+Cuando cajas vale siete, la variable de la función representa siete cajas, no siete lápices.
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Separa cálculo de salida.
+La función cuenta seis lápices por caja sin imprimir; deja las tres llamadas y sus mensajes fuera.
 
 </details>
 
@@ -40,7 +40,7 @@ Recuerda listas y función.
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Qué recibe la función en cada vuelta?
+Con pedidos [2,0,4], cada vuelta da una cantidad; qué resultado debe regresar la función para cero?
 
 </details>
 
@@ -66,7 +66,7 @@ Una función puede hacer trabajo sin entregar un número.
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Qué valor se guarda en importe?
+Si costo(4) solo imprime, qué guarda la variable importe y por qué no puede sumarse dos?
 
 </details>
 

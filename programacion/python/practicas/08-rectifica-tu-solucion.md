@@ -48,3 +48,6 @@ print(comprueba('Ruta B: acción'))
 Si el resultado difiere, revisa qué paso no satisface el criterio y prueba nuevamente con los mismos datos. Una alternativa es válida si respeta los mismos casos, límites y restricciones.
 
 **Verificación (27/12/2026):** 4 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.
+
+
+**Comprobación para repetir sin ayuda:** Si el archivo conserva dos informes en vez de dos líneas, has usado acumulación en lugar de reemplazo o escribiste dos veces. Prueba el informe con 5 grupos, reabre y luego con 0 en la copia desechable; comprueba texto exacto, no solo pantalla.

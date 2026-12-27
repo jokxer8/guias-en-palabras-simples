@@ -36,3 +36,15 @@
 **Ruta editorial completa.** Regresa a las prácticas cuando necesites comprobar tus conocimientos.
 
 [Evaluaciones acumulativas del piloto 3.0](../EVALUACIONES-ACUMULATIVAS.md) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md)
+
+
+## Recorrido recomendado 3.1: evalúa antes de avanzar
+
+| Capítulos | Encargo | Refuerzo |
+|---|---|---|
+| 01–04 | [Evaluación acumulativa](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-a) | [Capítulo 04](04-toma-decisiones-con-if.md) |
+| 05–08 | [Evaluación acumulativa](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-b) | [Capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md) |
+| 09–12 | [Evaluación acumulativa](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-c) | [Capítulo 10](10-lee-una-tabla-csv.md) |
+| 13–18 | [Evaluación acumulativa](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-d) | [Capítulo 18](18-practicas-avanzadas.md) |
+
+Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.md) para identificar requisitos y evidencias. La revisión editorial no certifica ejecución ni competencia de estudiantes.

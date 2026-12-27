@@ -1,6 +1,6 @@
 # 09 · Entiende los errores y valida entradas
 
-[← Capítulo 08](08-lee-y-escribe-archivos-de-texto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 10 →](10-lee-una-tabla-csv.md)
+[← Capítulo 08](08-lee-y-escribe-archivos-de-texto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Imagina que tu programa de cuadernos pregunta cuántos vas a comprar. Si escribes «tres» en lugar de 3, no puede convertir ese texto en un entero. Si intentas recuperar una nota que todavía no existe, tampoco puede abrirla. Son problemas distintos y necesitan mensajes distintos. Hoy aprenderás a reconocerlos y a comunicar qué puede hacer la persona que usa el programa.
 
@@ -23,6 +23,22 @@ Intenta responder sin mirar la solución. Si no puedes, vuelve a la referencia y
 - `<=` significa menor o igual; `>` significa mayor. Una función de validación puede devolver `True` (válido) o `False` (inválido) además de mostrar un aviso concreto. Delimita el bloque `try` a aquello que esperas que falle; nunca uses excepciones generales para esconder errores. `>=` significa mayor o igual y `and` exige que ambas condiciones sean verdaderas.
 
 ![Dos tipos de problemas, cada uno con un mensaje específico.](../assets/mapa-09.svg)
+
+En un lector, la ausencia de un archivo, un problema de codificación o una falta de acceso no son una fila de datos incorrecta. `OSError` agrupa errores al operar sobre archivos; `FileNotFoundError` es un caso más específico. `UnicodeError` agrupa problemas al interpretar texto, como bytes no válidos para UTF-8. Una tupla entre paréntesis en `except (OSError, UnicodeError):` atiende cualquiera de esos tipos. Coloca los mensajes específicos primero si necesitas distinguirlos. El `else` de `try` no es otra decisión numérica: solo se ejecuta cuando el bloque `try` acabó sin excepción.
+
+Lee este ejemplo en una carpeta de práctica, primero sin el archivo y luego creando `aviso.txt` con la palabra «Listo». Predice qué bloque se ejecutará:
+
+~~~python
+try:
+    with open("aviso.txt", "r", encoding="utf-8") as archivo:
+        mensaje = archivo.read()
+except (OSError, UnicodeError):
+    print("No pude leer el archivo")
+else:
+    print(mensaje)
+~~~
+
+No trates un fallo de lectura como texto vacío. Los archivos reales quedan fuera de esta práctica.
 
 ### ¿Por qué?
 
@@ -117,7 +133,11 @@ Una oficina ficticia exige entre 1 y 5 solicitudes por persona. El programa ante
 
 ¿Puedes explicar la regla, anticipar una salida, modificar un dato, corregir un error y justificar por qué el resultado cumple el encargo? Registra si lo resolviste sin ayuda, con una pista conceptual, varias pistas, solución o después de repetir. Si no coincide, observa el síntoma, formula dos causas posibles, revisa la línea o dato correspondiente, cambia una cosa y prueba de nuevo. Si necesitas copiar el procedimiento, vuelve a practicar con otros datos.
 
-**Repaso acumulativo (propuesta):** En 24 h vuelve a distinguir conversión y regla con una entrada propia. En 7 días combina un archivo de texto con una cantidad válida y otra inválida. En 30 días recibe un caso nuevo y registra hipótesis, prueba y corrección.
+**Repaso posterior:**
+
+- **24 h:** Pide una cantidad de 8 cajas como mínimo; prueba 7, 8 y «ocho».
+- **7 días:** En pedido.txt de prueba, lee una cantidad y muestra el doble cuando sea no negativa; prueba ausencia, «4», «-2» y «cuatro».
+- **30 días:** Un taller acepta 2–7 reservas pero registra éxito al recibir un archivo inexistente y también 8. Diseña dos comprobaciones independientes: lectura y regla numérica, con archivo ausente, 2, 7, 8 y «tres».
 
 **Validación 3.0 (27/12/2026):** 13 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente. Se conserva la comprobación histórica separada.
 
@@ -125,4 +145,10 @@ Una oficina ficticia exige entre 1 y 5 solicitudes por persona. El programa ante
 
 Fuente: [Tutorial oficial de Python: errores y excepciones](https://docs.python.org/3/tutorial/errors.html#handling-exceptions).
 
-[← Capítulo 08](08-lee-y-escribe-archivos-de-texto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 10 →](10-lee-una-tabla-csv.md)
+[← Capítulo 08](08-lee-y-escribe-archivos-de-texto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 10](10-lee-una-tabla-csv.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-c).
+
+**Comprobación del puente 3.1:** se ejecutó el nuevo ejemplo Python incluido en esta lección en Python 3.12.16/Linux, mediante [verificador de evaluaciones y puentes](../practicas/verificar_evaluaciones_3_1.py); las otras variantes nuevas de repaso no se certifican por este resultado.

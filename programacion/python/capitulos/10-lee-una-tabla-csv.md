@@ -1,6 +1,6 @@
 # 10 · Lee una tabla CSV
 
-[← Capítulo 09](09-entiende-los-errores-y-valida-entradas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 11 →](11-guarda-datos-en-json.md)
+[← Capítulo 09](09-entiende-los-errores-y-valida-entradas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Una lista de pedidos puede guardarse en una hoja de cálculo y exportarse a un archivo CSV. A veces faltan datos: una fila tiene el producto, pero no la cantidad. Antes de calcular o importar los pedidos conviene saber cuántas filas contienen los campos previstos. Hoy leerás ese archivo como tabla y separarás las filas completas de las incompletas sin cambiar la información original.
 
@@ -24,6 +24,18 @@ Intenta responder sin mirar la solución. Si no puedes, vuelve a la referencia y
 - Un CSV puede contener saltos de línea dentro de campos entre comillas: el lector entrega registros lógicos, no necesariamente cada línea física. `strip()` devuelve texto sin espacios al inicio y al final; úsalo solo cuando tu regla considere blancos como vacío. `int()` y `ValueError` permiten revisar cantidades cuando sea requisito, más allá de la estructura. `or` exige al menos una condición verdadera. `!=` compara desigualdad, `+= 1` incrementa y `return estructura, invalidas, validas` devuelve tres valores juntos, mostrados entre paréntesis.
 
 ![Una fila entra al lector CSV, se valida su cantidad de campos y se suma al contador correspondiente.](../assets/mapa-10.svg)
+
+Para validar una fila, conviene comprobar su longitud antes de consultar posiciones. `not texto.strip()` pregunta si quedó vacío después de retirar espacios periféricos; `not` invierte el resultado lógico. Con `or`, el segundo término no se consulta si el primero ya es verdadero. Anticipa qué sucede con `["R1"]`, `[" ", "4"]` y `["R2", "4"]` en este ejemplo de papel y luego ejecútalo:
+
+~~~python
+for fila in [["R1"], [" ", "4"], ["R2", "4"]]:
+    if len(fila) != 2 or not fila[0].strip():
+        print("Revisar")
+    else:
+        print("Forma válida")
+~~~
+
+La forma válida todavía no certifica la cantidad. `csv.Error` representa un problema que el lector CSV puede detectar; en la lectura real no se debe emitir un informe de éxito si ese error interrumpió la revisión.
 
 ### ¿Por qué?
 
@@ -111,7 +123,11 @@ Una biblioteca te entrega `libros.csv`: `"Ciencia, nivel 1",2`, `Arte,0`, `Mapa,
 
 ¿Puedes explicar la regla, anticipar una salida, modificar un dato, corregir un error y justificar por qué el resultado cumple el encargo? Registra si lo resolviste sin ayuda, con una pista conceptual, varias pistas, solución o después de repetir. Si no coincide, observa el síntoma, formula dos causas posibles, revisa la línea o dato correspondiente, cambia una cosa y prueba de nuevo. Si necesitas copiar el procedimiento, vuelve a practicar con otros datos.
 
-**Repaso acumulativo (propuesta):** En 24 h recupera la regla de campos antes de acceder por índice. En 7 días combina CSV y conversión numérica. En 30 días recibe un CSV nuevo, diseña los criterios y justifica cada rechazo.
+**Repaso posterior:**
+
+- **24 h:** Clasifica estas filas CSV sin encabezado: `Regla,2`, `Goma`, `Lápiz,3`; cuenta forma válida e inválida.
+- **7 días:** Lee `Borrador,2`, `"Tinta, azul",3`, `Cinta,mal`, `Cuaderno`; suma enteros positivos y distingue formato de valor.
+- **30 días:** Un reporte de pedidos `A,2`, `B,-1`, `C`, `D,4`, `"E, grande",3` marca todo correcto. Define revisión estructural y numérica; entrega totales sin tocar el archivo.
 
 **Validación 3.0 (27/12/2026):** 8 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente. Se conserva la comprobación histórica separada.
 
@@ -119,4 +135,10 @@ Una biblioteca te entrega `libros.csv`: `"Ciencia, nivel 1",2`, `Arte,0`, `Mapa,
 
 Fuente: [Biblioteca estándar de Python: lector CSV](https://docs.python.org/3/library/csv.html#csv.reader).
 
-[← Capítulo 09](09-entiende-los-errores-y-valida-entradas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 11 →](11-guarda-datos-en-json.md)
+[← Capítulo 09](09-entiende-los-errores-y-valida-entradas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 11](11-guarda-datos-en-json.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-c).
+
+**Comprobación del puente 3.1:** se ejecutó el nuevo ejemplo Python incluido en esta lección en Python 3.12.16/Linux, mediante [verificador de evaluaciones y puentes](../practicas/verificar_evaluaciones_3_1.py); las otras variantes nuevas de repaso no se certifican por este resultado.

@@ -1,6 +1,6 @@
 # 15 · Construye un verificador de archivos sencillo
 
-[← Capítulo 14](14-comprueba-las-reglas-con-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 16 →](16-practicas-faciles.md)
+[← Capítulo 14](14-comprueba-las-reglas-con-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 Imagina que una persona registra asistentes a una actividad en un archivo de texto. Antes de entregar la lista, necesitas saber cuántas líneas contienen un nombre y cuántas están vacías. Si el archivo no se puede leer, no quieres confundir ese error con una lista sin nombres. Hoy construirás una herramienta pequeña que resume la revisión y comunica si terminó correctamente, sin modificar el archivo original.
 
@@ -99,17 +99,21 @@ Al revisar listas de trabajo pequeñas y ficticias antes de consumirlas en otro 
 
 Trabaja en carpetas de prueba y registra tu predicción antes de ejecutar. Los casos no requieren instalaciones nuevas ni datos reales.
 
-**Fácil · Registro de asistencia.** Un grupo te entrega dos archivos ficticios: uno con tres líneas no vacías y otro con una línea de espacios. Aplica el verificador del laboratorio y, sin cambiarlo, anticipa contadores y estado. Entrega tus dos archivos y tabla de resultados; se acepta si registras el estado inmediatamente y ambas copias conservan sus contenidos.
+**Fácil · Registro de asistencia.** Un grupo te entrega dos archivos ficticios: uno con tres líneas no vacías (Ana, Luz, Joel, una por línea) y otro con una línea de tres espacios. Aplica el verificador del laboratorio y, sin cambiarlo, anticipa contadores y estado. Entrega tus dos archivos y tabla de resultados; se acepta si registras el estado inmediatamente y ambas copias conservan sus contenidos.
 
 **Intermedia · Reglas de inventario.** Crea otra carpeta de ejemplo y verifica una lista de etiquetas de inventario. Esta vez una etiqueta válida debe tener exactamente cuatro caracteres después de quitar los espacios de los extremos. `len(nombre)` devuelve la cantidad de caracteres; `len(nombre) == 4` compara ese número con cuatro. Usa `etiquetas.txt` como entrada y cambia el diagnóstico para identificar la lista. Antes de ejecutar, prepara cuatro casos: dos etiquetas válidas, una demasiado corta, espacios solos y una demasiado larga. Explica cuál es el estado de una lista vacía y de un archivo inexistente.
 
 Entrega archivo fuente, casos sintéticos y estados. Se acepta si compruebas longitud exacta, los estados 0, 1 y 2 y conservas los datos sin cambios.
 
-**Difícil · Revisión de incidencias.** Una persona informa que el verificador de etiquetas no devuelve un informe útil; no sabes si la entrada no cumple la regla o si no es legible. Diseña una tabla de cuatro casos (válidas, inválidas, vacío, falta de archivo) con nombres distintos a los del ejemplo, ejecuta tu solución intermedia y propone comprobaciones para distinguir ambas causas. No borres archivos ajenos ni cambies permisos. Entrega predicciones, salidas, estados y causa razonada; se acepta si no confundes un problema de calidad con una imposibilidad de lectura y no se alteran originales.
+**Difícil · Revisión de incidencias.** Una persona informa que el verificador de etiquetas no devuelve un informe útil; no sabes si la entrada no cumple la regla o si no es legible. Diseña una tabla de cuatro casos (válidas, inválidas, vacío, falta de archivo) con contenido válido AB12 y ZX90 en líneas separadas, inválido A12, vacío sin bytes, y ausencia de etiquetas.txt, ejecuta tu solución intermedia y propone comprobaciones para distinguir ambas causas. No borres archivos ajenos ni cambies permisos. Entrega predicciones, salidas, estados y causa razonada; se acepta si no confundes un problema de calidad con una imposibilidad de lectura y no se alteran originales.
 
 **Autoevaluación:** indica si resolviste sin ayuda, con una pista, con varias, consultando solución o después de repetir. Explica qué regla te costó y a qué aprendizaje volverás.
 
-**Repaso posterior:** 24 h: explica los estados 0, 1 y 2 sin tener el código abierto. 7 días: crea casos diferentes con espacios y archivo vacío. 30 días: documenta cómo reconocer un problema de lectura frente a uno de calidad.
+**Repaso posterior:**
+
+- **24 h:** En una carpeta nueva prepara un archivo con Ana, Joel y espacios en líneas separadas; compara conteos y estado.
+- **7 días:** Para etiquetas válidas de cuatro caracteres, prueba AB12, CD34, A12, espacios solos y ABCDE en un archivo de práctica.
+- **30 días:** Recibes dos diagnósticos ficticios «estado 1 con inválidas» y «estado 2 sin conteos». Construye uno con A12 y otro sin etiquetas.txt; distingue los casos y conserva el contenido.
 
 [Pistas](../practicas/15-pistas.md) · [Rectifica tu solución](../practicas/15-rectifica-tu-solucion.md)
 
@@ -121,4 +125,8 @@ Entrega archivo fuente, casos sintéticos y estados. Se acepta si compruebas lon
 
 Fuentes: [Archivos y lectura](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files) · [Excepciones](https://docs.python.org/3/library/exceptions.html) · [Estado de salida](https://docs.python.org/3/library/sys.html#sys.exit).
 
-[← Capítulo 14](14-comprueba-las-reglas-con-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 16 →](16-practicas-faciles.md)
+[← Capítulo 14](14-comprueba-las-reglas-con-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 16](16-practicas-faciles.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-d).

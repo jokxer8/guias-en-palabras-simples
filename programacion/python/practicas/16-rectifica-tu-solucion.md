@@ -86,3 +86,6 @@ Verificación: 13/13 entradas coincidieron en procesos independientes de Python 
 | tres | Escribe un número entero |
 
 Si no coinciden, registra la primera discrepancia, comprueba la regla y repite el caso. La evidencia histórica sigue correspondiendo al código y casos originales, no a una observación de estudiantes.
+
+
+**Comprobación para repetir sin ayuda:** Un saludo con nombre limpio se distingue de una cadena sin caracteres útiles; las cantidades cero en merienda son válidas pero en turnos no. Repite con 1 merienda, 2 bebidas y luego solicitud de exactamente 12; justifica por qué son decisiones distintas.

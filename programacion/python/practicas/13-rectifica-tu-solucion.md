@@ -26,3 +26,6 @@ En una terminal sin otro entorno activo, usa el intérprete base (`py minutos.py
 Fácil: `pyvenv.cfg` dentro de `.venv` indica creación del entorno, no prueba que el archivo propio se ejecutó allí. Guárdalo fuera de `.venv`. Difícil: reproduce el programa de comprobación del ejemplo en una carpeta desechable; las rutas de los intérpretes permiten ejecutar el mismo código, y la comparación de prefijos discrimina el entorno. Si la ruta no existe, verifica primero qué carpeta abrió la terminal y después los archivos de `.venv`. Si existe pero el resultado difiere, comprueba el intérprete elegido antes de modificar el código. El resultado de aislamiento no prueba seguridad de acceso a archivos.
 
 Las variantes especificadas se comprobaron en Linux mediante el [verificador de prácticas 13–18](../../../herramientas/verificar_python_13_18.py). Consulta el estado y el alcance exacto en el capítulo; la observación pedagógica permanece pendiente.
+
+
+**Comprobación para repetir sin ayuda:** Si en ambos casos el aislamiento sale True, puede que el supuesto intérprete base ya pertenezca a otro entorno; identifica la ruta antes de modificar el programa. Repite con 3 horas y demuestra 180 minutos sin atribuir el cálculo al aislamiento.

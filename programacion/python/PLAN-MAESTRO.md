@@ -32,3 +32,16 @@ Las tres prácticas finales tienen enunciados, pistas y soluciones en archivos s
 Los 18 capítulos se revisaron con el nuevo estándar; las prácticas de cada lección tienen tres actividades diferenciadas, ayuda gradual, rectificación y repaso. Consulta las [cuatro evaluaciones acumulativas](EVALUACIONES-ACUMULATIVAS.md); el nivel 2 es una meta acotada, no una competencia demostrada automáticamente. [Continuación profesional planificada](../../docs/educacion/RUTAS-DE-APRENDIZAJE.md).
 
 Verificación de esta revisión: en Linux con Python 3.12.16, 88 procesos de soluciones 01–12, más 27 procesos y tres unitarias de las evaluaciones acumulativas. Los ejemplos y soluciones de 13–18 conservan las comprobaciones de las ediciones anteriores; otras variantes están pendientes. No se observó a estudiantes.
+
+## Recorrido recomendado 3.1: evalúa antes de avanzar
+
+| Capítulos | Encargo | Refuerzo |
+|---|---|---|
+| 01–04 | [Evaluación acumulativa](EVALUACIONES-ACUMULATIVAS.md#evaluacion-a) | [Capítulo 04](capitulos/04-toma-decisiones-con-if.md) |
+| 05–08 | [Evaluación acumulativa](EVALUACIONES-ACUMULATIVAS.md#evaluacion-b) | [Capítulo 07](capitulos/07-organiza-datos-con-listas-y-diccionarios.md) |
+| 09–12 | [Evaluación acumulativa](EVALUACIONES-ACUMULATIVAS.md#evaluacion-c) | [Capítulo 10](capitulos/10-lee-una-tabla-csv.md) |
+| 13–18 | [Evaluación acumulativa](EVALUACIONES-ACUMULATIVAS.md#evaluacion-d) | [Capítulo 18](capitulos/18-practicas-avanzadas.md) |
+
+Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.md) para identificar requisitos y evidencias. La revisión editorial no certifica ejecución ni competencia de estudiantes.
+
+**Control de la edición 3.1:** 56 comprobaciones del [verificador directo](practicas/verificar_evaluaciones_3_1.py) en Linux/Python 3.12.16, incluidas cuatro mutaciones detectadas. Las comprobaciones históricas de 88 procesos (01–12) y 64 controles (13–18) se repitieron sin fallos; no se suman como casos distintos automáticamente. Windows/macOS, nuevas variantes de repaso y observación de estudiantes pendientes.

@@ -14,13 +14,13 @@ El número introducido comienza siendo texto.
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Qué debe entrar en la multiplicación?
+Cuatro es respuesta del usuario; al multiplicar por seis quieres usar el número cuatro o el texto "4"?
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Separa la pregunta, conversión y operación.
+Guarda paquetes como texto primero, conviértelo y calcula seis por cada paquete.
 
 </details>
 
@@ -40,7 +40,7 @@ Cada respuesta llega por separado.
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Qué dos cantidades debe proporcionar la persona?
+Para 3 mesas y 4 tarjetas por mesa, qué pregunta debe hacerse primero y qué representa la segunda?
 
 </details>
 
@@ -52,7 +52,7 @@ Distingue ambas variables convertidas antes de multiplicar.
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Repite el par pregunta-conversión para cada dato.
+mesas = int(input(…)), tarjetas = int(input(…)); después usa ambos datos en la cuenta.
 
 </details>
 

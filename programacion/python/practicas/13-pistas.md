@@ -8,25 +8,25 @@ Abre una pista por vez y vuelve a intentar la actividad antes de abrir la siguie
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-¿Qué artefacto indica que venv creó su carpeta?
+Un entorno nuevo contiene pyvenv.cfg, archivo que describe la configuración del intérprete.
 
 </details>
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-¿Dónde debe estar el archivo propio?
+Al crear .venv, dónde guardarías el archivo de texto de biblioteca para que siga disponible si reconstruyes el entorno?
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Distingue entorno base y ruta relativa.
+Organiza la carpeta biblioteca, .venv dentro y el código junto a .venv, no dentro.
 
 </details>
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Comprueba pyvenv.cfg; ejecuta el mismo script por cada ruta y coteja sys.prefix y sys.base_prefix.
+Comprueba .venv/pyvenv.cfg; no confundas existencia del archivo con ejecutar dentro del entorno.
 
 </details>
 
@@ -62,24 +62,24 @@ Ejecuta el archivo con la ruta del entorno y con la instalación base. Anota qu�
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-¿Qué artefacto indica que venv creó su carpeta?
+El aislamiento lo prueba la diferencia entre sys.prefix y sys.base_prefix; pyvenv.cfg solo prueba creación.
 
 </details>
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-¿Qué evidencia permite separar el síntoma de la causa?
+Si la ficha dice False, se cambió el código o solo la ruta del intérprete? Compara ambos prefijos para esa ejecución.
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Organiza dos o más casos; compara una sola condición cada vez.
+Conserva el archivo y la fórmula; ejecuta con intérprete base y con el de .venv; deja una tabla de ruta, prefijos y salida.
 
 </details>
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Comprueba pyvenv.cfg; ejecuta el mismo script por cada ruta y coteja sys.prefix y sys.base_prefix.
+Ejecuta el archivo por .venv/bin/python (Linux/macOS) o .venv\Scripts\python.exe (Windows) y luego por el intérprete base; cambia solo la ruta.
 
 </details>

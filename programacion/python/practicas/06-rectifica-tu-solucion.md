@@ -50,3 +50,6 @@ print("Con envio:", importe + 2)
 Antes, `print` muestra el número pero la función termina sin devolverlo: el valor asignado es `None`. Sumar None y un entero desencadena `TypeError`. Con `return` se obtiene 14 y, al cambiar a 0, 2.
 
 **Rectificación:** conserva resultado observado, explicación de discrepancias y corrección. Si tu respuesta no cumple un requisito, cambia una cosa y vuelve a comprobar. Validación: 6 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.
+
+
+**Comprobación para repetir sin ayuda:** Si importe contiene None, la función terminó sin return. El mensaje de la función no equivale a un dato que puedas sumar. Repite con 5 unidades y precio 3, envío 2; después con 0.

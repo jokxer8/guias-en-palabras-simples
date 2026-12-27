@@ -38,3 +38,6 @@ print("Objetos:", total)
 Respuesta 5: `Objetos: 15`. Respuesta `cinco`: `ValueError` antes de calcular. No confundas convertir con manejar errores.
 
 **Rectificación:** conserva resultado observado, explicación de discrepancias y corrección. Si tu respuesta no cumple un requisito, cambia una cosa y vuelve a comprobar. Validación: 6 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.
+
+
+**Comprobación para repetir sin ayuda:** Para las tarjetas, introducir 0 mesas conserva la conversión válida y el total es 0 cualquiera que sea la cantidad de tarjetas. Si falla solo al escribir palabras, la multiplicación no es el origen; todavía no se captura ValueError aquí. Repite con 2 mesas y 5 tarjetas.

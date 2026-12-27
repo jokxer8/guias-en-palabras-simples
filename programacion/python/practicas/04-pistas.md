@@ -8,19 +8,19 @@ Abre solo una pista cada vez y vuelve a intentar el reto. Anota cuánta ayuda ut
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Distingue el primer valor permitido.
+La rifa exige comprar como mínimo una boleta, no cero.
 
 </details>
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Qué entradas están por debajo de él?
+De -1, 0 y 1, cuál es la primera cantidad permitida?
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Decide las dos rutas y separa sus instrucciones.
+Dibuja una rama de aviso (cantidad inferior al mínimo) y otra de cálculo de ocho pesos por boleta.
 
 </details>
 
@@ -40,13 +40,13 @@ La cantidad solicitada no puede superar la capacidad.
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Cuál es el número límite?
+La sala tiene seis plazas; con seis solicitudes, sobra espacio negativo o exactamente cero?
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Distingue si la capacidad es menor que la solicitud.
+Compara la solicitud de siete con la capacidad seis antes de restar; en 4 y 6 puedes continuar.
 
 </details>
 

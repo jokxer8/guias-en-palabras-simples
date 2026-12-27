@@ -84,3 +84,6 @@ print('Total:', total)
 Si el resultado difiere, revisa qué paso no satisface el criterio y prueba nuevamente con los mismos datos. Una alternativa es válida si respeta los mismos casos, límites y restricciones.
 
 **Verificación (27/12/2026):** 9 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.
+
+
+**Comprobación para repetir sin ayuda:** Si el consumidor muestra «Prueba» al importar, una impresión quedó fuera del bloque __main__. Cambia la nueva regla compartida a cinco piezas por caja y prueba dos consumidores; ambos deben usar la única función.

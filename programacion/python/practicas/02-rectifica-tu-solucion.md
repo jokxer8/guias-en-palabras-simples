@@ -42,3 +42,6 @@ print("Total:", total, "pesos")
 La cadena `"4"` se repite tres veces. El entero 4 multiplica numéricamente. Se comprueba `Total: 12 pesos` y `Total: 0 pesos`.
 
 **Rectificación:** conserva resultado observado, explicación de discrepancias y corrección. Si tu respuesta no cumple un requisito, cambia una cosa y vuelve a comprobar. Validación: 6 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.
+
+
+**Comprobación para repetir sin ayuda:** Una cantidad 0 debe producir importe 0, no texto vacío. Para reconocer el mismo defecto en otro caso, prueba 2 artículos de precio 11 entero y luego texto "11"; solo la primera representación es apropiada para la cuenta.

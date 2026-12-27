@@ -8,19 +8,19 @@ Abre solo una pista cada vez y vuelve a intentar el reto. Anota cuánta ayuda ut
 
 <details><summary>Pista 1 · Recuerda</summary>
 
-Recuerda la función para mostrar texto.
+La biblioteca necesita una sola línea: recuerda qué instrucción del saludo muestra una cadena literal.
 
 </details>
 
 <details><summary>Pista 2 · Pregunta</summary>
 
-Qué parte debe ser literal?
+Qué caracteres deben ir dentro de las comillas para que no se imprima ni una comilla extra?
 
 </details>
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Separa el mensaje de la instrucción que lo muestra.
+Escribe primero «Bienvenido a la biblioteca» fuera del editor para comparar cada carácter.
 
 </details>
 
@@ -46,7 +46,7 @@ Qué aviso debe aparecer primero?
 
 <details><summary>Pista 3 · Organiza</summary>
 
-Escribe primero los dos mensajes en papel.
+Anota Sala abierta arriba y Respeta el silencio abajo; compara cuántas llamadas a print necesita esa salida.
 
 </details>
 

@@ -59,6 +59,34 @@ Ejecuta en la terminal con el comando del capítulo 03, cambiando el nombre del 
 
 Si ves `IndentationError`, busca la línea que señala Python y revisa los espacios del bloque. Si tu programa muestra **un total y el aviso** con la misma entrada, comprueba que el cálculo y el último `print()` estén dentro de `else`. Con un texto que no represente un entero seguirás viendo `ValueError` al convertir; es un problema distinto.
 
+### Cuando hay tres decisiones
+
+Imagina una sala pequeña que admite entre dos y ocho visitantes. No es suficiente decir «válido» o «inválido»: si piden uno, necesitan otra persona; si piden nueve, deben esperar.
+
+Ya conoces `<` (menor que). `>` pregunta lo contrario: «mayor que». `==` comprueba igualdad, mientras que `=` **guarda** un valor. Con 8, `cantidad > 8` es falso y `cantidad == 8` es verdadero. `<=` significa menor o igual a y `>=` mayor o igual a; ambas comparaciones incluyen la igualdad. Por ejemplo, `8 <= 8` y `8 >= 8` son verdaderos; `8 < 8` es falso.
+
+Lee `elif` como «si lo anterior no se cumplió, prueba esta otra condición». Una cadena `if / elif / else` comprueba las condiciones en orden y ejecuta **solamente el primer bloque cuya condición es verdadera**; si ninguna lo es, ejecuta `else`. No son tres preguntas independientes.
+
+Predice el mensaje para 1, 2, 8 y 9 antes de guardar y ejecutar:
+
+~~~python
+cantidad = int(input("Visitantes: "))
+if cantidad < 2:
+    print("Falta alguien")
+elif cantidad > 8:
+    print("Sin espacio")
+else:
+    print("Entrada permitida")
+~~~
+
+<details><summary>Contrasta tu predicción</summary>
+
+1: Falta alguien; 2 y 8: Entrada permitida; 9: Sin espacio. Si sustituyes `>` por `>=`, rechazas erróneamente el ocho. Si primero preguntas `cantidad > 1` y después `elif cantidad > 8`, con 9 se cumple la primera condición y no se llega a la segunda. Por eso coloca primero las condiciones que realmente separan los casos.
+
+</details>
+
+Antes de abrir la evaluación A, ensaya una sala de 3 a 5 personas. Qué debe ocurrir con 2, 3, 5 y 6? No copies el resultado de la sala anterior: cambia ambos límites y verifica que las cuatro entradas recorren las ramas correctas.
+
 ### ¿Cuándo usarlo?
 
 Cuando una regla cambia la respuesta: el programa acepta un dato en un caso y avisa en el otro. Nosotros elegimos que 0 sí sea válido. Otra situación puede tener otro límite.
@@ -107,9 +135,9 @@ Conserva el precio de nueve pesos. Comprueba −1, 0, 1 y 3.
 
 - Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
 - Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
-- Al día siguiente: Construye un aviso cuando la cantidad sea menor que tres.
-- En siete días: Cambia el contexto a préstamo de sillas y verifica el límite exacto.
-- En treinta días: Analiza un programa existente que admite una cantidad prohibida; decide qué prueba permite detectarlo.
+- **24 h:** Un teatro acepta 2–5 reservas. Predice y prueba 1,2,5,6; usa un aviso distinto a cada lado.
+- **7 días:** Pide las fichas para 3–9 estudiantes y calcula a 6 pesos cuando el dato sea válido; verifica 2,3,9,10.
+- **30 días:** Una regla de estacionamiento acepta 1–4 vehículos, pero el programa con `cantidad >= 4` como condición de rechazo impide entrar a cuatro. Corrige y comprueba 0,1,4,5 sin cambiar el precio ficticio de 10.
 
 Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
 
@@ -119,4 +147,15 @@ Los plazos son orientativos; cambia de contexto y revisa la solución solo despu
 
 Fuentes: [Condiciones en el tutorial oficial de Python](https://docs.python.org/3/tutorial/controlflow.html#if-statements) y [sangría en la referencia del lenguaje](https://docs.python.org/3/reference/lexical_analysis.html#indentation). Referencia de recorrido: *Python Notes for Professionals*, secciones 1.3 y 1.7, y capítulo 3.
 
-[← Capítulo 03](03-pide-un-dato-y-conviertelo.md) · [Capítulo 05 →](05-repite-instrucciones-con-for.md)
+[← Capítulo 03](03-pide-un-dato-y-conviertelo.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+
+## Antes del siguiente módulo · evaluación acumulativa
+
+Ya trabajaste entradas enteras, límites inclusivos y tres decisiones. Demuestra estas capacidades sin mirar la rectificación antes de continuar: [resuelve la evaluación de los capítulos 01–04](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-a). Usa la [rúbrica general](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Puedes utilizar apuntes de lecciones, pero anota toda ayuda; consultar la solución no cuenta como intento autónomo. Si no logras resolver, [refuerza el capítulo 04](04-toma-decisiones-con-if.md) y vuelve a intentar. No necesitas bloquear la navegación.
+
+Cuando estés listo, [continúa con el capítulo 05](05-repite-instrucciones-con-for.md).
+
+**Comprobación del puente 3.1:** se ejecutó el nuevo ejemplo Python incluido en esta lección en Python 3.12.16/Linux, mediante [verificador de evaluaciones y puentes](../practicas/verificar_evaluaciones_3_1.py); las otras variantes nuevas de repaso no se certifican por este resultado.

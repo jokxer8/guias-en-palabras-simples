@@ -32,3 +32,6 @@ print("Sala cerrada")
 El anterior es sintácticamente inválido; Python interpreta palabras sin comillas como código, no como un mensaje literal. Lee `SyntaxError`, comprueba el archivo y línea, delimita el texto, guarda y vuelve a ejecutar.
 
 **Rectificación:** conserva resultado observado, explicación de discrepancias y corrección. Si tu respuesta no cumple un requisito, cambia una cosa y vuelve a comprobar. Validación: 4 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.
+
+
+**Comprobación para repetir sin ayuda:** Si el cartel todavía produce SyntaxError, comprueba si la línea contiene dos comillas y un par de paréntesis; prueba en otra copia print("Lectura lista") y predice la única línea.

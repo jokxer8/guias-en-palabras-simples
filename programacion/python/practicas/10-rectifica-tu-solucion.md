@@ -78,3 +78,6 @@ except FileNotFoundError:
 Si el resultado difiere, revisa qué paso no satisface el criterio y prueba nuevamente con los mismos datos. Una alternativa es válida si respeta los mismos casos, límites y restricciones.
 
 **Verificación (27/12/2026):** 8 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.
+
+
+**Comprobación para repetir sin ayuda:** Si una coma dentro de «Historia, tomo 2» se interpreta como otro campo, dividiste por todas las comas en lugar de usar csv.reader. Repite con "Papel, carta",2 y una fila Papel sin cantidad; distingue los grupos y mantén la entrada.

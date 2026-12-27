@@ -126,9 +126,9 @@ print(Sala cerrada)
 
 - Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
 - Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
-- Al día siguiente: Sin mirar, escribe y ejecuta un aviso de cierre.
-- En siete días: Crea dos archivos distintos con mensajes diferentes. Comprueba que ejecutas cada archivo, no el anterior.
-- En treinta días: Recibe de otra persona un saludo de prueba que no funciona; registra síntoma, hipótesis y corrección.
+- **24 h:** Escribe un archivo cartel.py que muestre exactamente «Puerta cerrada» en una línea. Guarda y ejecuta.
+- **7 días:** Crea aula.py con «Aula 2» y salida.py con «Hasta mañana». Ejecuta ambos en su propia carpeta y comprueba que el mensaje corresponde al nombre del archivo.
+- **30 días:** Recibes `print(Puerta abierta)` y el intérprete marca SyntaxError. Explica qué carácter falta, corrige solo el mensaje y confirma la salida «Puerta abierta».
 
 Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
 
@@ -137,3 +137,7 @@ Los plazos son orientativos; cambia de contexto y revisa la solución solo despu
 Fuentes: [`print()`](https://docs.python.org/3/library/functions.html#print), [errores y excepciones](https://docs.python.org/3/tutorial/errors.html), [Python en Windows](https://docs.python.org/3.14/using/windows.html), [Python en Linux y otros sistemas Unix](https://docs.python.org/3.14/using/unix.html), [descargas oficiales](https://www.python.org/downloads/).
 
 **Sigue:** [02 · Guarda datos y calcula un resultado](02-guarda-datos-y-calcula-un-resultado.md)
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 02](02-guarda-datos-y-calcula-un-resultado.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../EVALUACIONES-ACUMULATIVAS.md#evaluacion-a).
