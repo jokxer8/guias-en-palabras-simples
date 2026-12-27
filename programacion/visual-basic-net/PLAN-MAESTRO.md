@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**6 publicados · 12 pendientes.** No necesitas conocimientos previos.
+**8 publicados · 10 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
@@ -12,8 +12,8 @@
 | 04 | [Decisiones y cortocircuito](capitulos/04-decisiones-y-cortocircuito.md) | Separar decisiones y evitar evaluar cuando no corresponde. | Publicado | 5–6 |
 | 05 | [Fechas, listas, arreglos y enumeraciones](capitulos/05-fechas-listas-arreglos-y-enumeraciones.md) | Representar datos de un calendario. | Publicado | 7–10 |
 | 06 | [Bucles y diccionarios](capitulos/06-bucles-y-diccionarios.md) | Recorrer elementos y consultar valores. | Publicado | 11–12 |
-| 07 | Funciones, ByVal, ByRef y recursión | Dividir una tarea y comprobar su resultado. | Pendiente | 18, 20–21 |
-| 08 | Clases y encapsulación | Proteger las reglas de un objeto. | Pendiente | 23, 32 |
+| 07 | [Funciones, ByVal, ByRef y recursión](capitulos/07-funciones-byval-byref-y-recursion.md) | Dividir una tarea y comprobar su resultado. | Publicado | 18, 20–21 |
+| 08 | [Clases y encapsulación](capitulos/08-clases-y-encapsulacion.md) | Proteger las reglas de un objeto. | Publicado | 23, 32 |
 | 09 | Genéricos y LINQ | Filtrar colecciones con tipos claros. | Pendiente | 24, 36 |
 | 10 | Archivos, compresión y Using | Guardar y recuperar datos de práctica. | Pendiente | 13–14, 25, 27, 44 |
 | 11 | Errores y depuración | Localizar el origen de una excepción. | Pendiente | 26, 31, 50 |

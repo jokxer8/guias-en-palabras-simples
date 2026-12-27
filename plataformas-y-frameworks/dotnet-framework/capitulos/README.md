@@ -11,4 +11,8 @@
 
 6. [Lee archivos, rutas y ZIP](06-lee-archivos-rutas-y-zip.md)
 
-**Siguiente (pendiente):** 07 · Gestiona ajustes, expresiones regulares y caché.
+7. [Gestiona ajustes, expresiones regulares y caché](07-gestiona-ajustes-expresiones-regulares-y-cache.md)
+
+8. [Intercambia datos JSON y XML](08-intercambia-datos-json-y-xml.md)
+
+**Siguiente (pendiente):** 09 · Gestiona dependencias con NuGet.

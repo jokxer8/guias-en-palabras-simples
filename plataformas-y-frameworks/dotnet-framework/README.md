@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 6 de 19 capítulos publicados.
+**Estado:** En desarrollo · 8 de 19 capítulos publicados.
 
 Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
@@ -26,12 +26,15 @@ Windows compatible, Visual Studio con herramientas de desarrollo .NET Framework 
 4. [Organiza datos con colecciones, tipos y LINQ](capitulos/04-organiza-datos-con-colecciones-tipos-y-linq.md).
 5. [Entiende la memoria, GC y JIT](capitulos/05-entiende-memoria-gc-y-jit.md).
 6. [Lee archivos, rutas y ZIP](capitulos/06-lee-archivos-rutas-y-zip.md).
+7. [Gestiona ajustes, expresiones regulares y caché](capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md).
+
+8. [Intercambia datos JSON y XML](capitulos/08-intercambia-datos-json-y-xml.md).
 
 Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
 
 **Prueba:** Antes de ejecutar un programa, identifica su destino. Comprueba que diga .NET Framework 4.8 y no .NET 8; son plataformas diferentes.
 
-**Comprobación:** los capítulos 01–06 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
+**Comprobación:** los capítulos 01–08 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
 
 ## Referencias
 

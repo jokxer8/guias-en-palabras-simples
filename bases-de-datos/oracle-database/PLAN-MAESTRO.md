@@ -12,8 +12,8 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 | 04 | [Tablas, claves, restricciones y secuencias](capitulos/04-tablas-claves-restricciones-y-secuencias.md) (26, 35) | Publicado |
 | 05 | [Combinaciones, paginación y CTE](capitulos/05-combinaciones-paginacion-y-cte.md) (9, 13–14) | Publicado |
 | 06 | [Funciones, estadísticas y ventanas](capitulos/06-funciones-estadisticas-y-ventanas.md) (17–19) | Publicado |
-| 07 | Operaciones de filas y transacciones (15–16, 36 (panorama)) | Pendiente |
-| 08 | Bloques PL/SQL y variables (2–3, 43) | Pendiente |
+| 07 | [Operaciones de filas y transacciones](capitulos/07-operaciones-de-filas-y-transacciones.md) (15–16, 36 (panorama)) | Publicado |
+| 08 | [Bloques PL/SQL y variables](capitulos/08-bloques-plsql-y-variables.md) (2–3, 43) | Publicado |
 | 09 | Decisiones, bucles y colecciones (12, 22, 24) | Pendiente |
 | 10 | Procedimientos y funciones (4, 17) | Pendiente |
 | 11 | Cursores y procesamiento por lotes (25, 41) | Pendiente |
@@ -28,4 +28,4 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–06:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–08:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.

@@ -13,4 +13,8 @@
 
 6. [Hojas, libros y referencias explícitas](06-hojas-libros-y-referencias-explicitas.md)
 
-**Siguiente (pendiente):** 07 · Tablas, filtros y validación.
+7. [Tablas, filtros y validación](07-tablas-filtros-y-validacion.md)
+
+8. [Detecta duplicados sin eliminar](08-detecta-duplicados-sin-eliminar.md)
+
+**Siguiente (pendiente):** 09 · Formato condicional y rangos combinados.

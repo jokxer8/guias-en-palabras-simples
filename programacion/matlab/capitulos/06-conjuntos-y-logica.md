@@ -1,6 +1,6 @@
 # 06 · Conjuntos y lógica
 
-[← Capítulo 05](05-funciones-y-ayuda.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Vectorización
+[← Capítulo 05](05-funciones-y-ayuda.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 07 →](07-vectorizacion.md)
 
 **Meta:** Identificar coincidencias, elementos ausentes y condiciones combinadas.
 
@@ -69,4 +69,4 @@ En un taller hay solicitudes [12 13 12 16] y piezas listas [16 12 20]. Calcula l
 
 Fuentes: [intersect](https://www.mathworks.com/help/matlab/ref/intersect.html) · [ismember](https://www.mathworks.com/help/matlab/ref/ismember.html) · [setdiff](https://www.mathworks.com/help/matlab/ref/setdiff.html) · [union](https://www.mathworks.com/help/matlab/ref/union.html) · [operadores lógicos](https://www.mathworks.com/help/matlab/logical-operations.html).
 
-[← Capítulo 05](05-funciones-y-ayuda.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Vectorización
+[← Capítulo 05](05-funciones-y-ayuda.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 07 →](07-vectorizacion.md)

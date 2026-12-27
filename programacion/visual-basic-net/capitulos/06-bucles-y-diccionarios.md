@@ -1,6 +1,6 @@
 # 06 · Bucles y diccionarios
 
-[← Capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Funciones, ByVal, ByRef y recursión
+[← Capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 07](./07-funciones-byval-byref-y-recursion.md)
 
 **Meta:** Recorrer varias entradas y consultar valores por una clave sin asumir que existe.
 
@@ -77,4 +77,4 @@ Representa tres códigos de aulas con cupos disponibles 8, 0 y 3. Calcula cuánt
 
 Fuentes: [Collections](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/concepts/collections) · [For Each](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/for-each-next-statement) · [For...Next](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/for-next-statement) · [TryGetValue](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2.trygetvalue). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Funciones, ByVal, ByRef y recursión
+[← Capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 07](./07-funciones-byval-byref-y-recursion.md)

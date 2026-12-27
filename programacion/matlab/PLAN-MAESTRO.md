@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**6 publicados · 12 pendientes.** No necesitas conocimientos previos.
+**8 publicados · 10 pendientes.** No necesitas conocimientos previos.
 
 Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https://goalkicker.com/MATLABBook/) de 2018; números de referencia en la última columna. Se contrasta con la [documentación oficial](https://www.mathworks.com/help/matlab/). Los ejemplos y diagramas son originales; las tecnologías históricas se distinguen de las prácticas actuales.
 
@@ -14,8 +14,8 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 | 04 | [Decisiones y ciclos](capitulos/04-decisiones-y-ciclos.md) | Clasificar números y recorrer datos. | Publicado | 3, 8 |
 | 05 | [Funciones y ayuda](capitulos/05-funciones-y-ayuda.md) | Separar un cálculo y documentar su uso. | Publicado | 4, 6 |
 | 06 | [Conjuntos y lógica](capitulos/06-conjuntos-y-logica.md) | Identificar coincidencias y condiciones. | Publicado | 5, 7 |
-| 07 | Vectorización | Comparar solución vectorizada y bucle. | Pendiente | 10 |
-| 08 | Gráficas 2D y subgráficas | Comparar dos series con etiquetas. | Pendiente | 12, 14, 16 |
+| 07 | [Vectorización](capitulos/07-vectorizacion.md) | Comparar solución vectorizada y bucle. | Publicado | 10 |
+| 08 | [Gráficas 2D y subgráficas](capitulos/08-graficas-2d-y-subgraficas.md) | Comparar dos series con etiquetas. | Publicado | 12, 14, 16 |
 | 09 | Transformaciones, imágenes y gráficos 3D | Transformar puntos y visualizar una matriz de imagen. | Pendiente | 13, 15, 16 |
 | 10 | Sistemas lineales y descomposición | Resolver y verificar un sistema sencillo. | Pendiente | 11 |
 | 11 | Interpolación e integración | Estimar un valor y comparar áreas. | Pendiente | 20, 21 |

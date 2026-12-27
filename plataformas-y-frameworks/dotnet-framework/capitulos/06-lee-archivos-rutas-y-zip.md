@@ -1,6 +1,6 @@
 # 06 · Lee archivos, rutas y ZIP
 
-[← Capítulo 05](05-entiende-memoria-gc-y-jit.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Gestiona ajustes, expresiones regulares y caché
+[← Capítulo 05](05-entiende-memoria-gc-y-jit.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-gestiona-ajustes-expresiones-regulares-y-cache.md)
 
 Un taller necesita conservar una lista pequeña de materiales en un archivo y comprobar que puede recuperar el contenido desde un ZIP. Construirás una carpeta de prueba con un nombre irrepetible, guardarás un texto ficticio y lo leerás de nuevo después de extraer el ZIP.
 
@@ -71,4 +71,4 @@ En otra carpeta temporal única, crea dos archivos: inventario.txt con «Mesa: 2
 
 Fuentes: [Path.Combine](https://learn.microsoft.com/en-us/dotnet/api/system.io.path.combine?view=netframework-4.8) · [File.WriteAllText](https://learn.microsoft.com/en-us/dotnet/api/system.io.file.writealltext?view=netframework-4.8) · [ZipFile](https://learn.microsoft.com/en-us/dotnet/api/system.io.compression.zipfile?view=netframework-4.8).
 
-[← Capítulo 05](05-entiende-memoria-gc-y-jit.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Gestiona ajustes, expresiones regulares y caché
+[← Capítulo 05](05-entiende-memoria-gc-y-jit.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-gestiona-ajustes-expresiones-regulares-y-cache.md)

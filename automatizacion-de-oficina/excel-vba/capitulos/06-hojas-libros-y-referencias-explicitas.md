@@ -1,6 +1,6 @@
 # 06 · Hojas, libros y referencias explícitas
 
-[← Capítulo 05](05-recorre-filas-y-detecta-la-ultima-fila.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Tablas, filtros y validación
+[← Capítulo 05](05-recorre-filas-y-detecta-la-ultima-fila.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 07](./07-tablas-filtros-y-validacion.md)
 
 **Meta:** Leer un dato y su origen exacto aunque otra hoja o libro esté seleccionado.
 
@@ -62,4 +62,4 @@ En dos hojas nuevas, Ventas y Devoluciones, registra A2 como 12 y 3 respectivame
 
 Fuentes: [Workbook](https://learn.microsoft.com/en-us/office/vba/api/excel.workbook) · [ThisWorkbook](https://learn.microsoft.com/en-us/office/vba/api/excel.application.thisworkbook) · [ActiveWorkbook](https://learn.microsoft.com/en-us/office/vba/api/excel.application.activeworkbook) · [Worksheet](https://learn.microsoft.com/en-us/office/vba/api/excel.worksheet) · [Range](https://learn.microsoft.com/en-us/office/vba/api/excel.range%28object%29). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 05](05-recorre-filas-y-detecta-la-ultima-fila.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Tablas, filtros y validación
+[← Capítulo 05](05-recorre-filas-y-detecta-la-ultima-fila.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 07](./07-tablas-filtros-y-validacion.md)

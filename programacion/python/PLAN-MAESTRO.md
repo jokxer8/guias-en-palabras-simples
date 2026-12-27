@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**16 publicados · 2 pendientes.** No necesitas conocimientos previos.
+**18 publicados · 0 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado |
 |---:|---|---|---|
@@ -22,7 +22,7 @@
 | 14 | [Comprueba las reglas con pruebas](capitulos/14-comprueba-las-reglas-con-pruebas.md) | Ver pasar un caso válido y fallar de forma explicable un caso incorrecto. | Publicado |
 | 15 | [Construye un verificador de archivos sencillo](capitulos/15-construye-un-verificador-de-archivos-sencillo.md) | Presentar totales y devolver un estado útil para saber si la revisión terminó bien. | Publicado |
 | 16 | [Prácticas fáciles](capitulos/16-practicas-faciles.md) | Resolver ejercicios de texto, números y decisiones, con pistas y soluciones separadas. | Publicado |
-| 17 | Prácticas intermedias | Combinar listas, funciones y errores en problemas distintos de la práctica fácil. | Pendiente |
-| 18 | Prácticas avanzadas | Entregar un verificador reproducible de CSV con datos ficticios, informes y pruebas; comparar con pistas y soluciones separadas. | Pendiente |
+| 17 | [Prácticas intermedias](capitulos/17-practicas-intermedias.md) | Combinar listas, funciones y errores en problemas distintos de la práctica fácil. | Publicado |
+| 18 | [Prácticas avanzadas](capitulos/18-practicas-avanzadas.md) | Entregar un verificador reproducible de CSV con datos ficticios, informes y pruebas; comparar con pistas y soluciones separadas. | Publicado |
 
-Las tres prácticas finales tendrán enunciados, pistas y soluciones en archivos separados. Las pendientes indican el orden del aprendizaje, no una fecha.
+Las tres prácticas finales tienen enunciados, pistas y soluciones en archivos separados. Ruta editorial completa; la verificación indicada en cada capítulo conserva su alcance por entorno.

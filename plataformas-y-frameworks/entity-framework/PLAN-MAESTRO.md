@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**6 publicados · 10 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
+**8 publicados · 8 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -12,8 +12,8 @@
 | 04 | [Define reglas con Fluent API](capitulos/04-define-reglas-con-fluent-api.md) | Definir una restricción y comprobar su efecto. | 7, 17 | Publicado |
 | 05 | [Relaciona entidades uno a muchos y uno a uno](capitulos/05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) | Representar relaciones y detectar un dato huérfano. | 8, 9 | Publicado |
 | 06 | [Modela muchos a muchos y herencia](capitulos/06-modela-muchos-a-muchos-y-herencia.md) | Explicar una relación múltiple y sus tablas de unión. | 6, 9 | Publicado |
-| 07 | Aplica migraciones con respaldo | Inspeccionar una migración antes de aplicarla a una copia. | 5 | Pendiente |
-| 08 | Consulta, proyecta y distingue seguimiento | Consultar solo los campos requeridos y distinguir seguimiento. | 13 | Pendiente |
+| 07 | [Aplica migraciones con respaldo](capitulos/07-aplica-migraciones-con-respaldo.md) | Inspeccionar una migración antes de aplicarla a una copia. | 5 | Publicado |
+| 08 | [Consulta, proyecta y distingue seguimiento](capitulos/08-consulta-proyecta-y-distingue-seguimiento.md) | Consultar solo los campos requeridos y distinguir seguimiento. | 13 | Publicado |
 | 09 | Gestiona cambios, estados y transacciones | Verificar una transacción en datos desechables. | 14, 15 | Pendiente |
 | 10 | Carga relaciones y evita consultas repetidas | Comparar consultas y detectar repetición evitables. | 16 | Pendiente |
 | 11 | Genera modelos desde una base y usa tipos complejos | Inspeccionar un modelo generado sin cambiar una base real. | 10–12 | Pendiente |

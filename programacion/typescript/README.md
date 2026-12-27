@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 6 de 18 capítulos publicados.
+**Estado:** En desarrollo · 8 de 18 capítulos publicados.
 
 Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder construir un programa organizado y comprobar sus reglas de tipos y comportamiento.
 
@@ -31,8 +31,12 @@ Un navegador con conexión permite usar el Playground oficial sin instalación. 
 
 6. [Objetos e interfaces](capitulos/06-objetos-e-interfaces.md)
 
-**Siguiente:** Clases y composición (pendiente).
+7. [Clases y composición](capitulos/07-clases-y-composicion.md)
+
+8. [Genéricos](capitulos/08-genericos.md)
+
+**Siguiente:** Enumeraciones y guardas (pendiente).
 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
-**Comprobación:** 01–02: comprobaciones de salida en Node.js. 03–04: 14 verificaciones equivalentes JavaScript. 05–06: 12 comprobaciones equivalentes de valores y ramas en V8 aislado. Sintaxis cotejada con documentación oficial; compilación TypeScript, diagnósticos estáticos y Playground pendientes.
+**Comprobación:** 01–02: comprobaciones de salida en Node.js. 03–04: 14 verificaciones equivalentes JavaScript. 05–06: 12 comprobaciones equivalentes de valores y ramas en V8 aislado. 07–08: 16 comprobaciones equivalentes JavaScript en V8 aislado. Sintaxis cotejada con documentación oficial; compilación TypeScript, diagnósticos estáticos y Playground pendientes.
