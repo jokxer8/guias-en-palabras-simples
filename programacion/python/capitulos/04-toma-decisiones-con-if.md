@@ -4,6 +4,12 @@
 
 En el capítulo 03 ya puedes pedir una cantidad. Pero si alguien escribe **−2**, la cuenta da un número negativo de pesos aunque la compra no tenga sentido. Hoy vas a comprobar la cantidad **antes** de calcular. Un cero sí vale: significa que no llevas cuadernos.
 
+## Punto de partida
+
+Practica `input`, `int` y el cálculo del [capítulo 03](03-pide-un-dato-y-conviertelo.md).
+
+**Recupera lo aprendido:** Qué ocurre cuando se escribe `cinco` al pedir un entero? Qué representa el valor cero en el problema de cuadernos?
+
 ## Las piezas que vas a usar
 
 - **Comparación (`<`).** `cantidad < 0` pregunta si lo de la izquierda es menor que lo de la derecha. La respuesta es verdadera o falsa. Con −2 es verdadera; con 0, falsa. El signo menos delante de un número indica que es negativo.
@@ -53,11 +59,57 @@ Si ves `IndentationError`, busca la línea que señala Python y revisa los espac
 
 Cuando una regla cambia la respuesta: el programa acepta un dato en un caso y avisa en el otro. Nosotros elegimos que 0 sí sea válido. Otra situación puede tener otro límite.
 
-### Práctica
+### Modifica y comprueba
 
-Para una rifa, necesitas comprar **al menos una boleta**. Cada boleta vale 8 pesos. Pide cuántas quiere la persona. Decide qué comparación debe rechazar tanto −1 como 0, sin rechazar 1. Predice y comprueba los tres casos. No reutilices la comparación de los cuadernos sin revisarla.
+Cambia la regla del ejemplo guiado para que solo acepte cantidades mayores que cero. Predice con cero y uno.
 
-[Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
+**Límite:** Una comparación valida solo la regla que expresas. La conversión de texto puede fallar antes de comprobarla; todavía no captures excepciones.
+
+## Prácticas independientes
+
+Trabaja en archivos de práctica nuevos, con datos ficticios. Antes de ejecutar, registra tu predicción; después anota lo observado y explica cualquier diferencia. No consultes la solución hasta haber intentado cada reto. Usa las instrucciones de ejecución de este capítulo y del capítulo 01.
+
+### Fácil · Rifa
+
+Cada boleta cuesta ocho pesos; necesitas comprar al menos una. Pide el número; prueba −1, 0 y 1.
+
+**Entrega y aceptación:** Ante cantidades menores que una muestra un aviso sin total; con una o más calcula. Registra predicciones y resultados.
+
+### Intermedia · Sala de actividades
+
+Hay seis asientos disponibles. Pregunta cuántos solicita una persona (supón enteros positivos). Informa si la solicitud cabe y, si cabe, cuántos asientos sobran. Prueba 4, 6 y 7.
+
+**Entrega y aceptación:** Un archivo con una decisión, una resta cuando se acepta y un aviso si se rechaza. No muestres existencias negativas.
+
+### Difícil · Cobro de taller
+
+El programa siguiente debería rechazar reservas de cero y negativas; sin embargo con 0 cobra un total. Localiza la causa del comportamiento.
+
+~~~python
+cantidad = int(input("Reservas: "))
+if cantidad < 0:
+    print("No disponible")
+else:
+    print("Total:", cantidad * 9)
+~~~
+Conserva el precio de nueve pesos. Comprueba −1, 0, 1 y 3.
+
+**Entrega y aceptación:** Entrega una modificación mínima, los cuatro resultados y una explicación del límite. No uses un operador o condición todavía no enseñados.
+
+
+[Abre pistas progresivas](../practicas/04-pistas.md) cuando lo necesites. [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md) solo después de intentar resolver. Los resultados y el código completo están separados.
+
+### Autoevaluación y repaso
+
+- Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
+- Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
+- Al día siguiente: Construye un aviso cuando la cantidad sea menor que tres.
+- En siete días: Cambia el contexto a préstamo de sillas y verifica el límite exacto.
+- En treinta días: Analiza un programa existente que admite una cantidad prohibida; decide qué prueba permite detectarlo.
+
+Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
+
+**Validación 3.0 (27/12/2026):** 10 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente.
 
 **Verificación:** ejemplo y solución ejecutados en Linux con Python 3.12.16 (6 casos, incluidos los límites de ambas prácticas).
 

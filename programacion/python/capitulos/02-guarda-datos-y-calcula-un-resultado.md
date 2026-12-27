@@ -2,7 +2,11 @@
 
 [← Portada](../README.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-**Antes de empezar:** usa la misma carpeta y el mismo comando de ejecución del capítulo 01, cambiando el nombre del archivo a `cuadernos.py`.
+## Punto de partida
+
+Comprueba que puedes guardar y ejecutar un archivo con `print()` según el [capítulo 01](01-ejecuta-tu-primer-programa.md).
+
+**Recupera lo aprendido:** Qué función muestra un mensaje? Qué diferencia hay entre código y salida? Explica sin mirar la lección anterior.
 
 **Meta:** calcular el precio de varios cuadernos y detectar qué pasa si escribes un número como texto.
 
@@ -27,8 +31,6 @@ Porque una cuenta escrita como `3 * 4` da 12, pero no dice qué representa cada 
 
 Para tomar dos datos, calcular un resultado y mostrarlo. Aquí los datos son cantidad y precio; en otra práctica podrían ser las filas de un salón y los asientos por fila.
 
-![Cantidad 3 multiplicada por el precio 4 da un total de 12 pesos.](../assets/mapa-02.svg)
-
 ### ¿Cómo?
 
 En tu editor, abre un archivo nuevo llamado `cuadernos.py`. Constrúyelo en tres pasos. Cada bloque continúa el anterior; no borres las líneas que ya escribiste.
@@ -40,7 +42,7 @@ cantidad = 3
 precio_por_cuaderno = 4
 ~~~
 
-**2. Escribe la cuenta.** Debajo, agrega la siguiente línea. Python primero busca los valores de los dos nombres a la derecha, multiplica `3 * 4` y luego asigna `12` al nombre `total`. Antes de seguir, intenta decir esa secuencia con tus palabras.
+**2. Escribe la cuenta.** Debajo, agrega la siguiente línea. Python primero busca los valores de los dos nombres a la derecha, los multiplica y asigna el resultado al nombre `total`. Antes de seguir, anota cuánto esperas y explica esa secuencia con tus palabras.
 
 ~~~python
 total = cantidad * precio_por_cuaderno
@@ -54,9 +56,15 @@ print("Total:", total, "pesos")
 
 Guarda el archivo. Ahora sí pasa del editor a la terminal, en la misma carpeta del capítulo 01. En Windows usa `py cuadernos.py` (o `python cuadernos.py` si fue el comando que comprobaste); en Linux o macOS, `python3 cuadernos.py`. Compara la salida con tu cuenta a mano:
 
+<details><summary>Contrasta el resultado después de predecir</summary>
+
 ~~~text
 Total: 12 pesos
 ~~~
+
+![Cantidad 3 multiplicada por el precio 4 da un total de 12 pesos.](../assets/mapa-02.svg)
+
+</details>
 
 **Un programa puede correr y aun así dar un resultado incorrecto.** Antes de probarlo, piensa qué cambiaría si escribieras `cantidad = "3"`. Las comillas convierten ese dato en texto, aunque por fuera parezca un número. En Python, `"3" * 4` repite el texto cuatro veces: el resultado sería `Total: 3333 pesos`, no 12. Si quieres comprobarlo, prueba el cambio y luego quita las comillas. La cuenta a mano te ayudó a descubrir un error que Python no señaló.
 
@@ -64,28 +72,56 @@ Total: 12 pesos
 
 Usa variables cuando una cantidad o un precio pueda cambiar. Usa enteros para contar cuadernos; usa texto para nombres o etiquetas que no participan en la cuenta. En este ejemplo ponemos nosotros los datos: en el capítulo siguiente aprenderás a pedirlos.
 
-### Práctica
+### Modifica y comprueba
 
-Imagina que ahora vendes entradas: tienes **6 entradas** y cada una cuesta **5 pesos**. Sin mirar la solución, calcula el total a mano y escribe un programa nuevo en `entradas.py`. Elige tus propios nombres, escribe la operación y usa `print()` para que el mensaje diga cuánto cuestan las entradas. Luego prueba con **0 entradas**. Explica por qué no tuviste que cambiar la fórmula.
+Cambia la cantidad de cuadernos a cinco y conserva la fórmula. Predice antes la cantidad total y compara después.
 
-<details><summary>Pista</summary>
+**Límite:** No estamos validando cantidades ni representando pagos reales. Una operación puede ejecutarse sin errores y dar un valor incorrecto si un dato es texto.
 
-Identifica los dos datos que ya sabes y ponle un nombre a cada uno. Para el tercer nombre, combina los dos primeros con el operador que expresa «tantas entradas a tantos pesos cada una». Si ves el nombre de la variable en pantalla en vez del número, mira si lo pusiste entre comillas.
+## Prácticas independientes
 
-</details>
+Trabaja en archivos de práctica nuevos, con datos ficticios. Antes de ejecutar, registra tu predicción; después anota lo observado y explica cualquier diferencia. No consultes la solución hasta haber intentado cada reto. Usa las instrucciones de ejecución de este capítulo y del capítulo 01.
 
-<details><summary>Solución y comprobación</summary>
+### Fácil · Entradas de evento
+
+Vendes seis entradas a cinco pesos cada una. Escribe un programa nuevo con nombres para cantidad y precio; cambia la cantidad a cero y ejecuta de nuevo.
+
+**Entrega y aceptación:** Guarda `entradas.py`, registra predicciones, salidas y por qué la fórmula sigue funcionando. El total debe coincidir con la multiplicación manual.
+
+### Intermedia · Inventario de sillas
+
+Hay cuatro filas de siete sillas. Se retiran tres sillas para repararlas. Calcula cuántas quedan; repite retirando cero.
+
+**Entrega y aceptación:** Un programa con variables y operaciones; la salida debe coincidir con el conteo manual para ambos casos, sin modificar los datos de filas.
+
+### Difícil · Factura equivocada
+
+Un programa de práctica muestra `Total: 444 pesos` cuando debe mostrar el costo real de tres artículos de cuatro pesos. Recibiste este código:
 
 ~~~python
-entradas = 6
-precio_por_entrada = 5
-total = entradas * precio_por_entrada
-print("Total de las entradas:", total, "pesos")
+precio = "4"
+articulos = 3
+total = precio * articulos
+print("Total:", total, "pesos")
 ~~~
+Diagnostica el síntoma y comprueba la corrección con tres artículos y con cero.
 
-Debe salir `Total de las entradas: 30 pesos`. Si cambias `entradas` a `0`, debe salir `Total de las entradas: 0 pesos`. La fórmula no cambió: siempre multiplica la cantidad por el precio de una entrada.
+**Entrega y aceptación:** Entrega predicciones, salidas y código corregido. Debe hacer una cuenta numérica, no repetir texto.
 
-</details>
+
+[Abre pistas progresivas](../practicas/02-pistas.md) cuando lo necesites. [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md) solo después de intentar resolver. Los resultados y el código completo están separados.
+
+### Autoevaluación y repaso
+
+- Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
+- Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
+- Al día siguiente: Calcula el costo de cuatro cuadernos a cinco pesos sin copiar la fórmula.
+- En siete días: Crea un programa que calcule vasos disponibles después de una retirada.
+- En treinta días: Detecta si un cálculo de cajas y unidades mostrado en pantalla es texto repetido o resultado numérico.
+
+Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
+
+**Validación 3.0 (27/12/2026):** 6 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente.
 
 Fuentes: [Tutorial oficial de Python: números y texto](https://docs.python.org/3.14/tutorial/introduction.html) y [referencia de `print()`](https://docs.python.org/3/library/functions.html#print). Se consultó el índice de *Python Notes for Professionals* (GoalKicker) como referencia editorial. Los ejemplos y diagramas son originales.
 

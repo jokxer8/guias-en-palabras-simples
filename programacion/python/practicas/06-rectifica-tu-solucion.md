@@ -1,8 +1,10 @@
 # Rectifica tu solución · Python 06
 
-[← Capítulo](../capitulos/06-divide-el-trabajo-en-funciones.md)
+[← Volver a la práctica](../capitulos/06-divide-el-trabajo-en-funciones.md) · [Pistas](./06-pistas.md)
 
-Compara tu decisión con esta propuesta; no necesitas usar los mismos nombres.
+Consulta la propuesta después de resolver. Puedes usar otros nombres y estructuras si respetan los requisitos. Ejecuta y compara cada caso con tu predicción. Una solución vista no demuestra autonomía: vuelve a intentar otro caso sin ayuda.
+
+## Fácil · Lápices por cajas
 
 ~~~python
 def lapices_por_cajas(cajas):
@@ -16,12 +18,35 @@ print("Siete cajas:", siete)
 print("Sin cajas:", ninguna)
 ~~~
 
-Salida esperada:
+Salen 12, 42 y 0, respectivamente. Cero también es válido.
 
-~~~text
-Dos cajas: 12
-Siete cajas: 42
-Sin cajas: 0
+
+## Intermedia · Precio de varias bolsas
+
+~~~python
+def costo(cantidad):
+    return cantidad * 5
+
+pedidos = [2, 0, 4]
+for cantidad in pedidos:
+    importe = costo(cantidad)
+    print("Total:", importe)
+print("Fin de pedidos")
 ~~~
 
-El valor 0 también es un resultado válido. Si guardaras el valor devuelto en otro sitio, la función no necesitaría saberlo.
+Salen 10, 0, 20 y el cierre. Si la lista es vacía, solo el cierre. El cálculo ocurre dentro de la función.
+
+
+## Difícil · Una cuenta que no puede reutilizarse
+
+~~~python
+def costo(cantidad):
+    return cantidad * 3
+
+importe = costo(4)
+print("Con envio:", importe + 2)
+~~~
+
+Antes, `print` muestra el número pero la función termina sin devolverlo: el valor asignado es `None`. Sumar None y un entero desencadena `TypeError`. Con `return` se obtiene 14 y, al cambiar a 0, 2.
+
+**Rectificación:** conserva resultado observado, explicación de discrepancias y corrección. Si tu respuesta no cumple un requisito, cambia una cosa y vuelve a comprobar. Validación: 6 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.

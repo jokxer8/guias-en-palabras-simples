@@ -4,6 +4,12 @@
 
 **Meta:** guardar un archivo de instrucciones, pedirle a Python que lo lea y comprobar que salió tu mensaje.
 
+## Punto de partida
+
+No necesitas programación previa. Localiza el editor, una carpeta personal y la terminal. Un archivo es información guardada con un nombre; la extensión `.py` identifica aquí el archivo de instrucciones. Si aún no tienes Python, sigue el paso 1 de este capítulo.
+
+**Recupera lo aprendido:** Antes de abrir el editor, explica qué diferencia hay entre escribir una instrucción y ver su resultado. Si no lo sabes todavía, intenta distinguirlo después de la primera ejecución.
+
 ## Antes de escribir: cómo se muestra un mensaje
 
 Imagina que quieres que la computadora te salude al abrir tu programa. Hoy vas a escribir una sola instrucción y a comprobar que el saludo que ves es exactamente el que escribiste.
@@ -41,20 +47,24 @@ print("¡Hola, Python!")
 
 Guárdalo dentro de esa carpeta como `hola.py`, en texto plano UTF-8. En el Bloc de notas, si la opción aparece, elige «Todos los archivos» al guardar para evitar que se añada `.txt`. Si usas TextEdit, cambia el documento a texto sin formato antes de guardar. No añadas los símbolos de la terminal al archivo: por ahora contiene una sola línea.
 
-**3. Pide a Python que lea el archivo.** Primero, en la terminal, entra en tu carpeta de práctica:
+**3. Pide a Python que lea el archivo.** Una ruta indica la ubicación de una carpeta o archivo. `cd` significa cambiar de carpeta. `$HOME` representa tu carpeta personal; las barras separan carpetas y las comillas delimitan la ruta completa. Si creaste la carpeta en otro sitio, adapta la ruta. Primero, en la terminal, entra en tu carpeta de práctica:
 
 | Equipo | Comando para entrar a la carpeta personal de práctica |
 |---|---|
 | Windows PowerShell | `cd "$HOME\Aprendo-Python"` |
 | Linux o macOS | `cd "$HOME/Aprendo-Python"` |
 
-Ejecuta ahora el comando de tu equipo de la primera tabla. En pantalla debe salir esto:
+Antes de ejecutar, anota qué texto esperas ver y si aparecerán comillas o paréntesis. Ejecuta ahora el comando de tu equipo de la primera tabla. Compara después:
+
+<details><summary>Resultado esperado</summary>
 
 ~~~text
 ¡Hola, Python!
 ~~~
 
-**Si algo no coincide:** si aparece `>>>`, estás dentro del intérprete interactivo; escribe `exit()` para volver a la terminal. Si Python dice que no encuentra el archivo, comprueba que estés en la carpeta correcta y que el nombre no sea `hola.py.txt`. Si la línea se copió desde un procesador de textos, comprueba que las comillas sean rectas y no curvas. No repitas la instalación por un problema de nombre o carpeta.
+</details>
+
+**Si algo no coincide:** si aparece `>>>`, estás dentro del intérprete interactivo; escribe `exit()` (la instrucción de salida del intérprete interactivo) para volver a la terminal. Si Python dice que no encuentra el archivo, comprueba que estés en la carpeta correcta y que el nombre no sea `hola.py.txt`. Si la línea se copió desde un procesador de textos, comprueba que las comillas sean rectas y no curvas. No repitas la instalación por un problema de nombre o carpeta.
 
 ## Si escribes algo mal, Python te da pistas
 
@@ -77,21 +87,52 @@ SyntaxError: '(' was never closed
 
 Cada vez que quieras probar un programa pequeño en Python sin construir todavía una aplicación completa. La versión y el mensaje son dos comprobaciones distintas: que Python esté instalado no significa que esté leyendo el archivo correcto.
 
-### Práctica
+### Modifica y comprueba
 
-Cambia solo el mensaje a `Este es mi primer programa`. Predice lo que aparecerá, guarda y repite el comando.
+Cambia solo el saludo por otro mensaje de tu elección. Antes de ejecutar, predice si las comillas y los paréntesis se verán.
 
-<details><summary>Pista</summary>
+**Límite:** Todavía no podemos pedir datos ni tomar decisiones. Una línea de salida demuestra que Python ejecutó el archivo, no que cualquier programa funcione.
 
-Cambia el texto entre comillas. No borres los paréntesis ni escribas la instrucción en la terminal.
+## Prácticas independientes
 
-</details>
+Trabaja en archivos de práctica nuevos, con datos ficticios. Antes de ejecutar, registra tu predicción; después anota lo observado y explica cualquier diferencia. No consultes la solución hasta haber intentado cada reto. Usa las instrucciones de ejecución de este capítulo y del capítulo 01.
 
-<details><summary>Solución y comprobación</summary>
+### Fácil · Cartel de bienvenida
 
-La línea debe quedar como `print("Este es mi primer programa")`. Al ejecutar, debe aparecer una sola línea, sin comillas. Si ves el mensaje anterior, verifica que guardaste y que estás ejecutando el archivo de la carpeta de práctica.
+Una biblioteca quiere un mensaje fijo de apertura: `Bienvenido a la biblioteca`. Crea un archivo nuevo y ejecútalo, sin modificar el saludo guiado.
 
-</details>
+**Entrega y aceptación:** Un archivo `.py` y una captura o copia de la salida; se debe ver exactamente el texto solicitado en una línea.
+
+### Intermedia · Dos avisos
+
+Una sala de estudio debe mostrar dos avisos: `Sala abierta` y `Respeta el silencio`, cada uno en una línea. Diseña el archivo desde cero usando únicamente lo aprendido.
+
+**Entrega y aceptación:** Dos líneas en el orden indicado, sin comillas impresas. Explica qué instrucción produce cada línea.
+
+### Difícil · Diagnóstico de cartel
+
+Un archivo de práctica de otra persona contiene lo siguiente. Al ejecutarlo no se ve el mensaje solicitado. Identifica la causa usando el mensaje del intérprete y corrige únicamente lo necesario.
+
+~~~python
+print(Sala cerrada)
+~~~
+
+**Entrega y aceptación:** Entrega el código corregido, la salida `Sala cerrada` en una línea y la explicación del síntoma, causa y corrección. No reinstales Python.
+
+
+[Abre pistas progresivas](../practicas/01-pistas.md) cuando lo necesites. [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md) solo después de intentar resolver. Los resultados y el código completo están separados.
+
+### Autoevaluación y repaso
+
+- Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
+- Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
+- Al día siguiente: Sin mirar, escribe y ejecuta un aviso de cierre.
+- En siete días: Crea dos archivos distintos con mensajes diferentes. Comprueba que ejecutas cada archivo, no el anterior.
+- En treinta días: Recibe de otra persona un saludo de prueba que no funciona; registra síntoma, hipótesis y corrección.
+
+Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
+
+**Validación 3.0 (27/12/2026):** 4 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente.
 
 Fuentes: [`print()`](https://docs.python.org/3/library/functions.html#print), [errores y excepciones](https://docs.python.org/3/tutorial/errors.html), [Python en Windows](https://docs.python.org/3.14/using/windows.html), [Python en Linux y otros sistemas Unix](https://docs.python.org/3.14/using/unix.html), [descargas oficiales](https://www.python.org/downloads/).
 
