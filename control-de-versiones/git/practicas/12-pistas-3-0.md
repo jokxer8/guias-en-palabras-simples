@@ -60,7 +60,7 @@ Guarda texto de ambas ramas y redacta contenido acordado.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-Sala B; Hora ...; compara cada propuesta.
+Sala ← …; Hora ← …; contrasta cada dato con el acuerdo y no con el nombre de la rama.
 
 </details>
 

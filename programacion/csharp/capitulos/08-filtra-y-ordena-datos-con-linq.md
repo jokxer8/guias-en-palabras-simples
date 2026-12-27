@@ -36,7 +36,7 @@ LINQ permite construir una consulta con pasos. Where selecciona; OrderBy ordena.
 
 Usa Where para quedarte con las tareas pendientes. OrderBy compara por prioridad; ThenBy resuelve empates por título usando comparación ordinal. ToList ejecuta la consulta y materializa los resultados en una lista nueva.
 
-La comparación ordinal compara caracteres por su código, no por las reglas alfabéticas de cada idioma. Para los títulos sencillos A, Z y B de este ejercicio, A precede a Z. El motor .NET realiza una ordenación estable: si dos elementos coinciden en **todos** los criterios de la consulta, conserva su orden relativo de entrada. Puedes observarlo con dos tarjetas con título y prioridad iguales, pero ID distinto. El ID identifica una tarjeta; no se usa como tercer criterio salvo que el requisito lo pida. Antes de pasar al ejemplo, predice qué ocurre con tarjetas Z(1), A(1) y otra A(1). Si falta ThenBy, ambas A permanecerán después de Z.
+La comparación ordinal compara caracteres por su código, no por las reglas alfabéticas de cada idioma. Para los títulos sencillos A, Z y B de este ejercicio, A precede a Z. En estas consultas LINQ sobre colecciones en memoria, la ordenación es estable: si dos elementos coinciden en **todos** los criterios de la consulta, conserva su orden relativo de entrada. Puedes observarlo con dos tarjetas con título y prioridad iguales, pero ID distinto. El ID identifica una tarjeta; no se usa como tercer criterio salvo que el requisito lo pida. Antes de pasar al ejemplo, predice el orden de las tarjetas Z1, A3 y A2 según prioridad y título. Cambiar el orden de llegada de las dos A permite comprobar estabilidad; el ID no debe decidir un empate exacto.
 
 ~~~csharp
 using System;
@@ -45,8 +45,8 @@ using System.Collections.Generic;
 
 var tarjetas = new List<Tarjeta> {
     new("Z1", "Z", 1),
-    new("A2", "A", 1),
-    new("A3", "A", 1)
+    new("A3", "A", 1),
+    new("A2", "A", 1)
 };
 var orden = tarjetas.OrderBy(t => t.Prioridad)
     .ThenBy(t => t.Titulo, StringComparer.Ordinal);
@@ -54,7 +54,15 @@ foreach (var t in orden) Console.WriteLine(t.Id);
 record Tarjeta(string Id, string Titulo, int Prioridad);
 ~~~
 
-Verifica en papel primero el criterio secundario y después la estabilidad entre las dos A. [OrderBy](https://learn.microsoft.com/dotnet/api/system.linq.enumerable.orderby) y [ThenBy](https://learn.microsoft.com/dotnet/api/system.linq.enumerable.thenby) describen las garantías del ordenador.
+Verifica en papel primero el criterio secundario y después la estabilidad entre las dos A.
+
+<details><summary>Contrasta el ejemplo después de predecir</summary>
+
+La vista muestra A3, A2, Z1. Si añades un tercer criterio por ID ordinal, A2 aparece antes de A3; esa corrección aparente rompe la regla. Sin ThenBy por título aparecería Z1 primero. La lista original no se reordena por ejecutar esta consulta.
+
+</details>
+
+[OrderBy](https://learn.microsoft.com/dotnet/api/system.linq.enumerable.orderby) y [ThenBy](https://learn.microsoft.com/dotnet/api/system.linq.enumerable.thenby) describen las garantías de estas operaciones de ordenación.
 
 <details>
 <summary>Abre el recorrido visual después de anotar tu predicción</summary>
@@ -132,7 +140,7 @@ Si quitas ToList, la consulta se ejecuta al recorrerla; cambios hechos antes del
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
 - **24 h:** Lista (D,pendiente),(E,hecha),(F,pendiente) filtra pendientes; cuenta también fuente.
 - **7 días:** En orden Z(1),B(2),A(1),X(0 hecha), compara vista con y sin ThenBy.
-- **30 días:** Lista de fichas P1 Z(2), P2 C(1), P3 A(1), P4 X(0 hecha). Filtra, ordena y cambia prioridad P1=0; después todas hechas, confirma longitud fuente.
+- **30 días:** Una cola de materiales debe conservar llegada cuando coinciden prioridad y título. Fuente en orden P3 A(1 pendiente), P1 A(1 pendiente), P2 Z(1 pendiente), P4 X(0 hecha). Aplica vista por prioridad y título; prueba en otra lista con el orden de llegada de P1 y P3 intercambiado. Si añades ID como tercer criterio, cuál de las dos listas incumple la regla? Justifica por qué y conserva todas las fichas.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

@@ -60,7 +60,7 @@ Anota valores acordados para cada campo, no elijas rama entera sin mirar.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-hora ← 11:00; sala ← ...; archivo final ...
+Conserva dos campos en el archivo final: hora ← …; sala ← …; decide de qué propuesta proviene cada uno según el acuerdo.
 
 </details>
 

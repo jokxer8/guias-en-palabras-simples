@@ -58,8 +58,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Menú visible pero muestra propia no abre: diferencia problema de interfaz y carga con evidencia pendiente.
-- **7 días:** resuelve [el caso de recuperación del módulo 03](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-03) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Tres fichas de entorno PSP: A menú visible sin muestra; B menú y muestra propia abre, interacción pendiente; C interfaz no visible y versión desconocida. Separa la fase observada de lo que queda por comprobar en cada ficha.
+- **30 días:** Diagnostica y transfiere. Un informe común atribuye las tres fichas a un problema de archivo, aunque C ni siquiera muestra el menú. Diseña un esquema de diagnóstico con las fases interfaz/carga, explica qué dato mínimo solicitarías por cada fase y evita proponer reinstalaciones.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-20). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

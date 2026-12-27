@@ -45,6 +45,8 @@ A123,ABCD,A válidos; ABCDE y null inválidos. Deben recuperarse tres filas con 
 <details>
 <summary>Módulo 1 · Rectificación de recuperación</summary>
 
+24 h: AB válido, null y ABCD inválidos; consultar otro contexto del mismo catálogo confirma persistencia.
+
 7 días: A y ABC válidas; ABCD/null inválidas; dos filas. 30 días: MAPA y M válidas; otras dos inválidas; demuestra validación y nueva consulta, no inferir del objeto.
 
 [Regresa a las actividades](EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
@@ -64,6 +66,8 @@ A tiene dos, B cero; una ficha; cursos C1=1,C2=2, dos participantes y tres vínc
 
 <details>
 <summary>Módulo 2 · Rectificación de recuperación</summary>
+
+24 h: Clave apunta al padre; ausencia de hijos válida; proyección escalar no rastrea entidad, consulta normal sí en contexto limpio.
 
 7 días: X=1,Y=0, una ficha, dos vínculos de un participante; huérfano no entra; proyección 0 vs normal 1 seguimiento. 30 días: no aplicar DropColumn inesperado; requiere copia restaurable, Up adición y recuento 2.
 

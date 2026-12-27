@@ -101,8 +101,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Lector atraviesa directorio y lee hoja, pero logra modificarla. Explica qué criterio de rol incumple y qué evidencia revisar sin ampliar permisos.
-- **7 días:** resuelve [el caso de recuperación del módulo 06](../EVALUACIONES-ACUMULATIVAS.md#recuperación-06) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-06) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Matriz ficticia: gestor r/w de hoja y x carpeta; lector r hoja y x carpeta; tercero sin acceso. Lector atraviesa y lee, pero además escribe. Separa predicción y observado por rol y elige qué verificación es prioritaria.
+- **30 días (repaso individual):** Los dos nombres ficticios de cuentas ya existen según getent. Un lector de esa instalación no abre una hoja aunque tiene r en archivo. Explica condición de parada al preparar cuentas y plantea una hipótesis de ruta sin reutilizarlas, borrarlas o modificarlas.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-13).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

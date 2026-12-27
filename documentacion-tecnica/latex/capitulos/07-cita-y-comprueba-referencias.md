@@ -78,9 +78,11 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Fuente ficticia clave manual1 y cita manual2. Señala causa de ?? y qué cambio mantiene referencia.
-- **7 días:** resuelve la recuperación de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a cite, bibitem y pasadas.
-- **30 días:** completa la transferencia de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Fuente ficticia clave manual1 y cita manual2. Señala causa de ?? y qué cambio mantiene referencia. Explica por qué las claves identifican referencias distintas.
+- **7 días:** Documento cita fichaA y fichaB; define dos referencias internas ficticias y usa cada clave. Bosqueja cómo confirmar que no queda ?? tras compilar según la lección.
+- **30 días:** Un informe muestra ?? solo en fichaB: el texto cita fichab y la referencia usa fichaB. Identifica la diferencia exacta y planifica comprobación de compilaciones sin tocar fichaA.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-07).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2) desde esa fecha. No empiezan al leer una lección previa.
 
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 

@@ -90,6 +90,6 @@ Marca índices 0,1,2 y nueva posición 3; verifica antes de leer.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-si posición < longitud y lista[posición] = objetivo: ...
+Antes de leer lista[posición], comprueba posición … longitud; en el camino seguro aún debes decidir cómo confirmar que coincide con el objetivo.
 
 </details>

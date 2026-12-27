@@ -27,7 +27,7 @@
 La numeración de la última columna corresponde a los capítulos del [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/). Es una correspondencia temática, no una reproducción del libro. Los temas históricos se revisarán a la luz de la [documentación oficial](https://learn.microsoft.com/en-us/office/vba/api/overview/excel), y los contenidos de panorama no implican instalar servicios. Las tres prácticas finales tendrán enunciados, pistas y soluciones por separado. Los estados no certifican la ejecución cuando la evidencia sigue pendiente.
 
 
-## Recorrido acumulativo 3.1
+## Recorrido acumulativo 3.2
 
 [Preparación inicial: lectura o laboratorio](PREPARA-TU-ENTORNO.md)
 
@@ -37,3 +37,5 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 - Capítulos 05–08 → [evaluación del módulo 2](evaluaciones/EVALUACIONES.md#modulo-2) → [recuperación](evaluaciones/EVALUACIONES.md#recuperacion-2).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

@@ -88,9 +88,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Bosqueja fuente con sección Aula y frase «Está abierta»; predice qué texto se imprime y qué llaves no.
-- **7 días:** resuelve la recuperación de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Fuente .tex, clase, entorno y compilador.
-- **30 días:** completa la transferencia de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Bosqueja fuente con sección Aula y frase «Está abierta»; predice qué texto se imprime y qué llaves no. Explica qué diferencia hay entre fuente y PDF.
+- **7 días:** Escribe un archivo .tex mínimo con clase article, documento y dos frases dentro; señala qué parte es instrucción y qué parte verá el lector.
+- **30 días:** Se conserva un PDF antiguo tras editar la fuente y la compilación informa error de llave. ¿Qué archivos y log comparas para no confundir el PDF previo con el nuevo?
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-01).
 
 [Pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 

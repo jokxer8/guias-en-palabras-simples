@@ -91,9 +91,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Visitas 4,8,12: calcula promedio; cambia 12 a 3 y predice resultado. Define unidad correctamente.
-- **7 días:** resuelve la recuperación de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4), indicando qué parte aplica a Tabla, promedio y cita integrada.
-- **30 días:** completa la transferencia de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Visitas 4,8,12: calcula promedio; cambia 12 a 3 y predice resultado. Define unidad correctamente. Explica por qué también hay que revisar el texto del informe.
+- **7 días:** Informe de 3 tandas de visitas 2,6,10: crea tabla, promedio y una referencia ficticia para explicar el origen. Comprueba los mismos datos en los tres lugares.
+- **30 días:** La tabla indica 4,8,12 pero el promedio está calculado con 4,8,9. Recalcula, señala qué cifra fue desactualizada y conserva la cita sin fingir una fuente real.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-14).
 
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 

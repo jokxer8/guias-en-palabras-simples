@@ -90,7 +90,7 @@ Separa escritura, lectura y comparación; no compares antes de releer.
 <details>
 <summary>Pista 4</summary>
 
-Usa `return recuperado == texto` tras cerrar el segundo bloque.
+Tras cerrar el segundo archivo, usa `return recuperado __ texto`. Elige el operador que devuelve verdadero únicamente si coincide lo leído con lo escrito.
 
 </details>
 

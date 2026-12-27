@@ -49,8 +49,10 @@ Marca una tarea con [x] cuando la termines. Deja [ ] para las pendientes.
 
 - [ ] Repasar GitHub
 
-[Ver la lista completa](ejemplo.md)
+[Ir a las actividades de la lista](ejemplo.md#actividades)
 ```
+
+Antes de guardar, predice qué abrirá cada referencia: `ejemplo.md` abre el archivo; `ejemplo.md#actividades` apunta a una de sus secciones. Revisa que el encabezado de tu archivo guardado siga diciendo «Actividades», como en el [capítulo 03](03-primer-commit.md#comprueba-qué-revisión-tiene-el-destino). Si usaste otro encabezado, copia su enlace real y adapta el fragmento; no cambies el archivo para que coincida por accidente.
 
 ## 3. Abre y revisa un pull request (PR)
 
@@ -65,7 +67,7 @@ Marca una tarea con [x] cuando la termines. Deja [ ] para las pendientes.
 
 - **¿Por qué?** Una propuesta abierta todavía no es el resultado en la rama principal.
 - **¿Para qué?** Incorporar el cambio revisado y confirmar que resolvió la tarea.
-- **¿Cómo?** Antes de fusionar, comprueba que el issue vinculado sigue abierto. Si el cambio está bien, en tu repositorio de práctica usa **Merge pull request** y confirma. Abre **Code** en la rama predeterminada, sigue el enlace a `ejemplo.md` y vuelve a **Issues** para verificar el cierre.
+- **¿Cómo?** Antes de fusionar, comprueba que el issue vinculado sigue abierto. Si el cambio está bien, en tu repositorio de práctica usa **Merge pull request** y confirma. Abre **Code** en la rama predeterminada, sigue el enlace a la sección «Actividades» de `ejemplo.md` y vuelve a **Issues** para verificar el cierre.
 - **¿Cuándo usarlo?** Cuando la propuesta cumple lo acordado. En un proyecto compartido, respeta los permisos y revisiones requeridos.
 
 ![Maqueta: Pull requests › Conversación. Comprueba el PR y luego el issue. El enlace de main abre ejemplo.md.](../../../assets/interfaz/04-4-fusionar-pr.svg)
@@ -75,7 +77,7 @@ Marca una tarea con [x] cuando la termines. Deja [ ] para las pendientes.
 ## Comprueba que funcionó
 
 - [ ] El PR dice **Merged** y en **Files changed** solo aparece el README.
-- [ ] En la rama predeterminada se ve el ejemplo y el enlace abre `ejemplo.md`.
+- [ ] En la rama predeterminada se ve el ejemplo y el enlace abre `ejemplo.md` en el encabezado previsto; comprueba ambas cosas.
 - [ ] El issue correcto dice **Closed**.
 
 **¿Sigue abierto?** Revisa que `Closes #` lleva el número real, sin espacio entre `#` y el número, que lo escribiste en la descripción y que el PR se fusionó a la rama predeterminada. Cerrar un PR sin fusionarlo no completa el ejercicio.
@@ -84,7 +86,7 @@ Marca una tarea con [x] cuando la termines. Deja [ ] para las pendientes.
 
 ## Tres retos independientes
 
-En la maqueta base main, rama horario propone «Lunes 9:00». Issue 2: agenda.md no existe, docs/agenda.md sí. PR 4 cambia la ruta. En el difícil, el formulario muestra base ensayo y compare main, pero se quiere entregar a main.
+En la maqueta base main, rama horario propone «Lunes 9:00». Issue 2: README contiene un enlace `agenda.md#turno`, pero `agenda.md` no existe; `docs/agenda.md` sí contiene «## Turnos de estudio» y «## Turnos de trabajo». PR 4 propone mover la ruta al archivo existente y el issue pide llegar al encabezado «Turnos de estudio». Comprueba tanto la ruta como la sección. En el difícil, el formulario muestra base ensayo y compare main, pero se quiere entregar a main.
 
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
@@ -94,7 +96,7 @@ Describe propuesta para agregar horario ficticio. **Aceptación:** Representa ba
 
 ### Intermedia · transfiere
 
-Relación issue/propuesta y prueba de un vínculo. **Aceptación:** Enlaza o asocia la ficha con la propuesta; muestra qué líneas cambian y cuál es el criterio de comprobación.
+Relaciona el issue 2 con la propuesta 4. Determina el enlace completo y dibuja la revisión antes/después sin cambiar el manual. **Aceptación:** Asocia ambas fichas; compara la única línea del README que cambiará y demuestra por qué un enlace al archivo correcto que lleve al otro encabezado no cumple.
 
 ### Difícil · decide
 

@@ -78,7 +78,7 @@ Compara base antes de inspeccionar lista
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT DATABASE(); SHOW TABLES; decisión detener/confirmar
+Contrasta primero la base actual y las tablas visibles; ficha A: comprobación ___; ficha B: comprobación ___. Decide cuándo detenerte sin alterar nada.
 
 </details>
 

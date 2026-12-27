@@ -113,9 +113,10 @@ Fuentes: [Workbook](https://learn.microsoft.com/en-us/office/vba/api/excel.workb
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Copia ficticia A hoja Datos A1=18; copia B A1=4. Predice qué devuelve la macro instalada en A al activar B.
-- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a ThisWorkbook, Worksheet y referencias calificadas.
-- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Copia ficticia A hoja Datos A1=18; copia B A1=4. Predice qué devuelve la macro instalada en A al activar B. Explica qué libro identifica ThisWorkbook.
+- **7 días:** Dos libros de prueba A y B tienen hoja Datos y A2=8/14 respectivamente. Macro reside en A. Lee el valor de A con referencia explícita y explica qué pasaría al activar B.
+- **30 días:** Un informe preparado desde A leyó 14 de B porque se activó otro libro. Explica qué objeto se debe fijar y qué nombre de hoja necesita conservarse; evita modificar B.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-06).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

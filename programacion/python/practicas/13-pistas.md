@@ -26,7 +26,7 @@ Organiza la carpeta biblioteca, .venv dentro y el código junto a .venv, no dent
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Comprueba .venv/pyvenv.cfg; no confundas existencia del archivo con ejecutar dentro del entorno.
+Completa la ruta `.venv/____` con el nombre del archivo de configuración que ya viste; comprueba que existe y decide qué demuestra esa observación sobre el entorno.
 
 </details>
 

@@ -17,11 +17,28 @@
 
 Una tienda revisa tres estantes con 8, 2 y 4 artículos. Quiere saber cuántos estantes necesitan reposición cuando tienen menos de cinco artículos.
 
-- Una **condición** compara valores y produce verdadero o falso. `<` significa menor que; `>=` significa mayor o igual; `==` comprueba igualdad, distinto de `=` que asigna un valor.
-- `if` ejecuta un bloque cuando la condición es verdadera. `elseif` prueba otra condición si la anterior fue falsa; `else` cubre el caso restante. `end` cierra el bloque.
-- Un **ciclo** repite instrucciones. `for i = 1:3` recorre índices 1, 2 y 3; los dos puntos generan una secuencia por pasos de uno. Cada vuelta asigna a i el índice siguiente. `end` cierra también el ciclo. Indentar (dejar espacios al comienzo) hace visible qué instrucciones pertenecen a cada bloque.
-- `contador = contador + 1` toma el valor anterior del contador, suma uno y guarda el nuevo. Los paréntesis de `stock(i)` consultan el índice i del vector fila que ya conocemos.
-- `while` repite mientras una condición sea verdadera; exige cambiar las variables que controlan la condición para evitar un ciclo interminable.
+### 1 · Decide antes de repetir
+
+Una **condición** compara valores y produce verdadero o falso. Para un umbral de cinco, contrasta primero 4, 5 y 6:
+
+| Comparación | 4 | 5 | 6 |
+|---|---|---|---|
+| `cantidad < 5` (menor que) | verdadera | falsa | falsa |
+| `cantidad > 5` (mayor que) | falsa | falsa | verdadera |
+| `cantidad == 5` (igual a) | falsa | verdadera | falsa |
+| `cantidad >= 5` (mayor o igual) | falsa | verdadera | verdadera |
+
+`=` asigna un valor; `==` pregunta por igualdad. Menor y mayor estrictos pueden ser falsos simultáneamente en el límite. Anticipa cuáles filas cambiarían si el umbral fuera 4.
+
+`if` ejecuta sus instrucciones si la condición es verdadera; `end` cierra el bloque. Si necesitas una respuesta alternativa, `else` cubre el caso falso. Primero prueba mentalmente qué pasaría con la decisión para un estante de valor 2.
+
+### 2 · Aplica la decisión a cada elemento
+
+Un **ciclo** repite instrucciones. En `for i = 1:3`, la secuencia `1:3` contiene 1, 2, 3; los dos puntos expresan los extremos con pasos de uno. En cada vuelta, `i` recibe el valor siguiente y `stock(i)` consulta la posición i del vector fila explicado en el [capítulo 02](02-variables-matrices-e-indices.md).
+
+Antes del ciclo guarda `contador = 0`. La orden `contador = contador + 1` lee el valor anterior, suma uno con `+` y guarda el nuevo. El `end` interior cierra la decisión; el exterior cierra el ciclo. Indentar (dejar espacios al comienzo) muestra qué instrucciones pertenecen a cada bloque.
+
+Predice con 8, 2 y 4: escribe una tabla con posición, condición y contador antes/después de cada vuelta. No necesitas aprender todavía cómo funciona un ciclo de parada desconocida.
 
 ### ¿Por qué?
 
@@ -80,7 +97,7 @@ Esperas 0. Si omites un `end`, el editor debe señalar un bloque incompleto. Si 
 
 ### ¿Cuándo usarlo?
 
-Cuando cada dato puede necesitar una decisión. Si conoces de antemano cuántas posiciones recorres, un `for` es adecuado. Si solo conoces la condición de parada, considera `while`.
+Cuando cada dato puede necesitar una decisión. Si conoces de antemano cuántas posiciones recorres, un `for` es adecuado. Si solo conoces la condición de parada, considera `while` como profundización opcional: repite mientras una condición sea verdadera y necesita una actualización que permita detenerla. `elseif` permite una segunda decisión cuando la primera es falsa. Estas dos estructuras se presentan aquí solo para reconocerlas; no son requisitos de los tres retos ni del módulo.
 
 ### Prácticas independientes
 

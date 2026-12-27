@@ -105,11 +105,15 @@ Entrega ambos archivos, los resultados de tres pruebas y la evidencia del fallo 
 
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
+<details><summary>Evidencias técnicas (abre después de resolver)</summary>
+
 **Verificación de ejemplos y práctica original:** Python 3.12.16 en Linux: se ejecutaron los seis grupos desde archivos físicos, con `-B` en carpeta nueva. De 15 casos, 12 pasaron y 3 fallaron deliberadamente con los resultados previstos; se repitieron después de corregir. También se comprobó la lógica en memoria. Durante el ensayo rápido inicial, el código compilado almacenado podía ocultar un cambio inmediato; se repitió sin generarlo. Windows/macOS pendientes.
 
 **Comprobación adicional 3.0:** ocho ejecuciones de grupos de pruebas con factores y expectativas diferenciadas. Los fallos deliberados (dos de fórmula, uno de expectativa) aparecen en los informes y las correcciones pasan. Validación pedagógica pendiente.
 
 **Reproduce:** [Verificador de las prácticas 13–18](../../../herramientas/verificar_python_13_18.py).
+
+</details>
 
 Fuente: [unittest: documentación oficial de Python](https://docs.python.org/3/library/unittest.html).
 

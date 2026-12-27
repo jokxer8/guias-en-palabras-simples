@@ -1,6 +1,6 @@
 # 02 · Variables y tipos básicos
 
-[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · Arrays, tuplas y literales](03-arrays-tuplas-y-literales.md)
+[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Arrays, tuplas y literales](03-arrays-tuplas-y-literales.md)
 
 **Meta:** Detectar asignaciones incompatibles y calcular un total.
 
@@ -19,7 +19,7 @@ Una tienda desea mostrar un marcador, calcular cuánto cuestan cuatro unidades d
 
 - Una **variable** es un nombre asociado a un valor. `const` declara un nombre al que no vamos a asignar otro valor; `let` permite reasignarlo. Hoy utilizaremos `const` y, para cambiar la cantidad, editaremos su valor inicial y volveremos a ejecutar.
 - Tras el nombre, los dos puntos `:` introducen una anotación de tipo: `number` para números (enteros o decimales), `string` para texto y `boolean` para verdadero o falso (`true` o `false`, sin comillas). Una anotación no se imprime ni convierte el dato por sí sola.
-- `=` asigna el valor situado a la derecha; `*` multiplica. El compilador comprobará la compatibilidad de tipos, y JavaScript realizará la cuenta al ejecutar.
+- `=` asigna el valor situado a la derecha. `*` multiplica y `+` suma números, por ejemplo 2 + 8. Si uno de los dos operandos es texto, JavaScript puede unirlos como texto (`"2" + 8` produce «28» en lugar de 10); la anotación ayuda a evitar esta confusión. El compilador comprobará la compatibilidad de tipos, y JavaScript realizará la cuenta al ejecutar.
 - En `console.log()`, estudiada antes, una coma **fuera de las comillas** separa argumentos. Cada argumento es un valor que pasamos a la función. El número no va entre comillas, pero el texto sí. El punto y coma termina cada instrucción.
 
 ### ¿Por qué?
@@ -58,7 +58,22 @@ console.log(producto, total, disponible);
 
 Ejecuta Run. Esperas los tres valores `Marcador 24 true` (el formato de presentación puede variar). El JavaScript generado ya no necesita las anotaciones de tipo. En ruta local guarda el conjunto como `inventario.ts`; ejecuta `tsc --noEmitOnError inventario.ts` y, si compila correctamente, `node inventario.js`. La opción `--noEmitOnError` indica que no se debe generar salida nueva si existen errores de compilación.
 
-**4.** Cambia temporalmente `cantidad: number = 4` por `cantidad: number = "4"`. El texto entre comillas no satisface el tipo declarado: el editor debe señalar una incompatibilidad (TS2322). No ejecutes mientras haya errores. Devuelve el valor a 4. Luego edita el valor inicial a 0, predice y comprueba que el total sea 0. No es un error de tipo.
+**4.** En un archivo nuevo prueba un subtotal que sí puede cambiar durante la ejecución. `let` permite reasignar el valor; no vuelvas a poner `let` cuando lo cambies. Si no escribes una anotación, TypeScript puede inferir el tipo a partir del valor inicial, por ejemplo `let bolsas = 3` se infiere como número. Predice las dos salidas antes de ejecutar:
+
+~~~typescript
+let bolsas: number = 3;
+const precioBolsa: number = 6;
+const extra: number = 2;
+let subtotal = bolsas * precioBolsa;
+console.log(subtotal + extra);
+bolsas = 0;
+subtotal = bolsas * precioBolsa;
+console.log(subtotal + extra);
+~~~
+
+**Comprueba después de la predicción:** aparece 20 y luego 2. El cálculo de `subtotal` se repite después de la asignación: modificar `bolsas` no recalcula automáticamente el subtotal anterior.
+
+**5.** Cambia temporalmente `cantidad: number = 4` por `cantidad: number = "4"`. El texto entre comillas no satisface el tipo declarado: el editor debe señalar una incompatibilidad (TS2322). No ejecutes mientras haya errores. Devuelve el valor a 4. Luego edita el valor inicial a 0, predice y comprueba que el total sea 0. No es un error de tipo.
 
 
 ![4 unidades × 6 pesos; number · string · boolean; Marcador · 24 · true.](../assets/mapa-02.svg)
@@ -91,7 +106,7 @@ Crea un programa nuevo para cinco carpetas de ocho pesos, con un nombre de produ
 
 Un puesto registra 3 vasos a 6 y 2 platos a 5; calcula total y cambia solo los vasos a cero, sin duplicar fórmulas.
 
-**Incidencia sin causa revelada:** Una suma da «36» en lugar de 9. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+**Incidencia independiente:** Una prueba de suma del mismo puesto usa los operandos 3 y 6 y muestra «36». El requisito es una suma numérica. Plantea qué dato de origen y qué tipo comprobarías antes de cambiar la expresión; luego crea una prueba mínima con dos operandos numéricos. Verifica también uno de los datos en cero. No hace falta usar otra biblioteca ni modificar el programa principal.
 
 **Aceptación:** Entrega dos subtotales y un total calculados con datos de origen; al cambiar una cantidad a cero, comprueba qué subtotal permanece intacto y qué tipo debe conservarse.
 
@@ -105,16 +120,18 @@ Un puesto registra 3 vasos a 6 y 2 platos a 5; calcula total y cambia solo los v
 
 [Ver pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 
-**Comprobación:** Node.js 24.24.0 con evaluación TypeScript en memoria, sin comprobación de tipos, produjo los cuatro totales esperados (24, 0, 40 y 16). Verificación estática del diagnóstico TS2322, compilación con tsc y Playground pendientes. La eliminación de tipos al ejecutar no equivale a comprobarlos.
+**Comprobación histórica:** Node.js 24.24.0 con evaluación TypeScript en memoria, sin comprobación de tipos, produjo los cuatro totales esperados (24, 0, 40 y 16). Verificación estática del diagnóstico TS2322, compilación con tsc y Playground pendientes. La eliminación de tipos al ejecutar no equivale a comprobarlos.
 
 **Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) · [Conceptos básicos](https://www.typescriptlang.org/docs/handbook/2/basic-types.html) · [noEmitOnError](https://www.typescriptlang.org/tsconfig/noEmitOnError.html).
 
-[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · Arrays, tuplas y literales](03-arrays-tuplas-y-literales.md)
+[← Capítulo 01](01-entorno-y-primer-programa.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Arrays, tuplas y literales](03-arrays-tuplas-y-literales.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
 
 [Continuar al capítulo 03](03-arrays-tuplas-y-literales.md) después de intentar las prácticas.
 
 [Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.
+
+La [contraprueba adicional](../../../herramientas/verificar_muestra_auditoria_3.py) ejecutó cinco controles de comportamiento de los bloques publicados con Node 24.24.0, incluidas dos variantes defectuosas; compilación estática y aprendizaje real siguen pendientes. Consulta la evidencia técnica solo después del intento.

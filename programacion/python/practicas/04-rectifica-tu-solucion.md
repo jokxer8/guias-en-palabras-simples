@@ -74,3 +74,9 @@ else:
 En los rechazos no aparece ningún total. La prueba con cuatro es discriminante: los otros tres casos no revelan el defecto. Si tu solución rechaza cero o calcula fuera de los límites, revisa las condiciones y la sangría de `else`. Otras estructuras pueden resolver el problema, pero aquí la intención es practicar el cambio de un único operador.
 
 **Reintento sin ayuda:** un taller admite de 2 a 6 bicicletas por solicitud y cobra 12 pesos por bicicleta admitida. Adapta los límites y el precio, y prueba 1, 2, 6 y 7; conserva un aviso distinto para cada rechazo. Registra si pudiste explicar ambos límites sin consultar la rectificación.
+
+<a id="validacion-del-repaso"></a>
+
+### Validación del repaso
+
+En el corte del 27/12/2026 se realizaron [ocho ejecuciones desde los dos bloques publicados](verificar_repaso_04.py) con Python 3.12.16/Linux, cuatro entradas por versión. El original falla únicamente para cuatro, entre los datos indicados; el corregido satisface las cuatro entradas. No certifica otras plataformas ni aprendizaje real.

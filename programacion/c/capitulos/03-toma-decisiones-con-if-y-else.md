@@ -10,7 +10,16 @@ El inventario necesita avisar al llegar a tres unidades, no solo después de baj
 
 **Recupera sin mirar:** Calcula una cantidad y distingue verdadero de falso al compararla con 3. Escribe tu respuesta antes de avanzar.
 
-**Piezas que debes reconocer:** const evita modificar la variable tras inicializarla; `<=` incluye el límite; < excluye el límite; `==` compara igualdad y no es asignación; las llaves agrupan instrucciones de cada rama.
+**Piezas que debes reconocer:** `const` impide modificar la variable tras inicializarla; `==` pregunta si dos valores son iguales (no los asigna). Las llaves agrupan instrucciones de una misma rama. `puts("texto")` muestra el texto y añade un salto de línea; lo usamos aquí para un mensaje sin números.
+
+| Comparación | Pregunta que hace | Si ambas cantidades son 3 |
+|---|---|---|
+| `<` | Es menor? | Falso |
+| `<=` | Es menor o igual? | Verdadero |
+| `>` | Es mayor? | Falso |
+| `>=` | Es mayor o igual? | Verdadero |
+
+Por eso `3 > 3` y `3 < 3` son ambas falsas. En C la condición verdadera selecciona la primera rama; si es falsa, se ejecuta la otra. En el ejemplo se fija un mínimo; en una caja hay una capacidad máxima y no se puede aplicar sin pensar la misma regla.
 
 ## Antes de seguir
 
@@ -107,7 +116,20 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
 - En 24 h: Decide si 9, 10 y 11 cumplen un mínimo 10.
 - En 7 días: En una caja de 16 plazas prueba ocupaciones 15,16,17; muestra si cabe otra.
-- En 30 días: Un envío gratis se activa al superar 90: un aviso falla en 90. Prueba 89,90,91 y demuestra el cambio mínimo.
+- En 30 días: una tienda ofrece envío gratuito solo cuando una compra **supera** 90 pesos. El programa de abajo falla en algún caso. Predice, compila y prueba 89, 90 y 91; modifica una comparación sin cambiar precios ni textos. Explica por qué el mínimo para un aviso de reposición no es la misma regla que la de un beneficio exclusivo. Consulta [la rectificación separada](../practicas/03-rectifica-tu-solucion.md#repaso-de-envío) después de intentar.
+
+~~~c
+#include <stdio.h>
+int main(void) {
+    int compra = 89;
+    if (compra >= 90) puts("Envío gratuito");
+    else puts("Envío normal");
+    return 0;
+}
+~~~
+
+Cambia el valor inicial para cada caso, recompila y registra la salida. No supongas que el programa impreso es correcto.
+
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 

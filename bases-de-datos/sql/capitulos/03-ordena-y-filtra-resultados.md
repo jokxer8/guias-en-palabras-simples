@@ -84,9 +84,19 @@ Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas;
 
 Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
 
-- **24 h:** Préstamos 8/huerto/3,9/cocina/3,10/cocina/4,11/cocina/NULL: lista cocina hasta 3.
+- **24 h:** Préstamos 8/huerto/3,9/cocina/3,10/cocina/4,11/cocina/NULL,12/cocina/1: lista cocina hasta 3. Incluye ID y explica cada descarte.
 - **7 días:** Lista cocina y huerto entre 3 y 4 y ordena por días y luego ID descendente; incluye los bordes.
-- **30 días:** Una alerta confunde el préstamo 11 con cero días: construye lista urgente <=3 y otra separada de ausentes; confirma que el de 4 queda fuera.
+- **30 días:** Una alerta confunde el préstamo 11 con cero días: construye lista urgente <=3 y otra separada de ausentes; confirma que el de 4 días queda fuera y que el valor interior no se pierde. Compara tu filtro con otro que usara igualdad en vez del límite inclusivo.
+
+Si quieres ejecutar estos repasos, sin diseñar aún tablas ni insertar por tu cuenta, abre una nueva sesión de SQLite en memoria y prepara exactamente estos datos. Trabaja también sobre las filas en papel si falta el motor.
+
+<!-- datos-contraprueba:repaso-sql-03 -->
+~~~sql
+CREATE TEMP TABLE prestamos(id INTEGER PRIMARY KEY,tema TEXT,dias INTEGER);
+INSERT INTO prestamos VALUES(8,'huerto',3),(9,'cocina',3),(10,'cocina',4),(11,'cocina',NULL),(12,'cocina',1);
+~~~
+
+[Comprueba los repasos solo después del intento](../practicas/03-rectifica-tu-solucion.md#recuperación-espaciada).
 
 Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 

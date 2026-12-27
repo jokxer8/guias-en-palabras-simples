@@ -26,7 +26,7 @@ Agrupa por sala y suma campo de ventas
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): {$group:{_id:'$sala', total:{$sum:'$monto'}}}
+`{$group:{_id:'$___',total:{$sum:'$___'}}}`: decide campo de agrupación y de importe.
 
 </details>
 
@@ -78,7 +78,7 @@ Ordena total y sala y compara consulta completa
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): {$sort:{total:-1,_id:1}}
+`{$sort:{total:___,_id:___}}`: elige las dos direcciones y verifica el empate con los documentos dados.
 
 </details>
 

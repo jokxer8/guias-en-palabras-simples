@@ -26,7 +26,7 @@ Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una 
 
 **Controles por módulo:** [evaluaciones acumulativas](EVALUACIONES-ACUMULATIVAS.md) con enunciados distintos de las prácticas finales y [rectificación](practicas/evaluaciones-acumulativas-rectificacion.md). No cambian la numeración ni el estado editorial.
 
-## Recorrido y comprobación 3.1
+## Recorrido y comprobación 3.2
 
 [Matriz de conocimientos y dependencias](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
 
@@ -39,3 +39,5 @@ Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
 [Pruebas técnicas 3.1: casos realmente ejecutados y límites](VALIDACION-3.1.md).
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

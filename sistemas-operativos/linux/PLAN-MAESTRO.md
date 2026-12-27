@@ -65,7 +65,7 @@ Los ejercicios complementarios de la ruta incluyen [pistas progresivas](PISTAS-3
 Al cerrar cada módulo, resuelve un caso nuevo que combina los capítulos anteriores. [Evaluaciones por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md). No se agregan capítulos ni se altera el recorrido. Las evaluaciones no certifican dominio profesional ni ejecución real sin evidencia.
 
 
-## Recorrido de evaluación · 3.1
+## Recorrido de evaluación · 3.2
 
 Comienza por la entrada indicada en la guía. Cada cierre conduce a una evaluación acumulativa con datos concretos y una segunda oportunidad de recuperación. La práctica diaria usa autonomía 0–4, y el cierre usa la rúbrica de 100; el nivel de ayuda se registra aparte. Leer no acredita ejecución.
 
@@ -78,3 +78,7 @@ Comienza por la entrada indicada en la guía. Cada cierre conduce a una evaluaci
 - 11–12: [evaluación 05](EVALUACIONES-ACUMULATIVAS.md#módulo-05) · [recuperación](EVALUACIONES-ACUMULATIVAS.md#recuperación-05).
 - 13–16: [evaluación 06](EVALUACIONES-ACUMULATIVAS.md#módulo-06) · [recuperación](EVALUACIONES-ACUMULATIVAS.md#recuperación-06).
 - 17–21: [evaluación 07](EVALUACIONES-ACUMULATIVAS.md#módulo-07) · [recuperación](EVALUACIONES-ACUMULATIVAS.md#recuperación-07).
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.
+
+Los capítulos anteriores al cierre de su tramo tienen repasos individuales con fichas ficticias de 7 y 30 días. Las [rectificaciones de esos repasos](REPASOS-INDIVIDUALES-RECTIFICACION.md) se consultan después del intento; los repasos acumulativos se reservan para sus siete cierres respectivos. No se exige completar capítulos futuros para recuperar lo aprendido en un capítulo ya estudiado.

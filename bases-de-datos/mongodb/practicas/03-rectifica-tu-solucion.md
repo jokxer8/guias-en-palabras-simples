@@ -35,7 +35,7 @@ Reproduce en una base o esquema de laboratorio nuevo y vacío únicamente si lo 
 ~~~javascript
 db.librosF.insertMany([{_id:1,titulo:'Mapa',paginas:80},{_id:2,titulo:'Guía',paginas:100},{_id:3,titulo:'Atlas',paginas:150}])
 db.librosF.find({paginas:{$gte:100}},{_id:0,titulo:1})
-db.librosI.insertMany([{_id:1,titulo:'Mapa',paginas:50,disponible:true},{_id:2,titulo:'Guía',paginas:100,disponible:true},{_id:3,titulo:'Atlas',paginas:130,disponible:false}])
+db.librosI.insertMany([{_id:1,titulo:'Mapa',paginas:50,disponible:true},{_id:2,titulo:'Guía',paginas:100,disponible:true},{_id:3,titulo:'Atlas',paginas:120,disponible:false}])
 db.librosI.find({paginas:{$gte:50,$lt:130},disponible:true},{_id:0,titulo:1})
 db.librosI.insertMany([{_id:4,titulo:'Revista',paginas:130,disponible:true}])
 db.librosI.find({paginas:{$gte:50,$lt:130},disponible:true},{_id:0,titulo:1})
@@ -43,4 +43,6 @@ db.librosI.find({paginas:{$gte:200}})
 db.librosI.find({})
 ~~~
 
-Fácil: Guía y Atlas. Media: Mapa y Guía. Difícil: Revista se excluye por límite superior aunque disponible; Atlas por límite y estado. >=200 no devuelve fichas; lectura completa sigue teniendo cuatro. Con $lte:130 incluirías Revista indebidamente. Es la posición del límite, no la proyección. Si no se requiere orden, compara conjuntos de títulos.
+Fácil: Guía y Atlas. Media: Mapa y Guía. Difícil: Revista se excluye por límite superior aunque disponible; Atlas sí está dentro del rango (120), pero su estado no está disponible. >=200 no devuelve fichas; lectura completa sigue teniendo cuatro. Con $lte:130 incluirías Revista indebidamente; si omites disponibilidad, incluirías Atlas (120); si usas $gt:50 perderías Mapa. Comprueba que el filtro excluye ambas causas de forma independiente. No es cuestión de la proyección. Si no se requiere orden, compara conjuntos de títulos.
+
+**Contraprueba 3.2 (27/12/2026):** el [verificador de trazas](verificar_filtros_03.py) extrae las fichas de esta solución y coteja sus campos y los resultados de condiciones correctas e incorrectas en Python, incluida la independencia de disponibilidad y límite superior. No ejecuta MongoDB ni demuestra aprendizaje; el laboratorio del motor permanece pendiente.

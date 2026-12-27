@@ -110,9 +110,10 @@ Fuentes: [Excel VBA](https://learn.microsoft.com/en-us/office/vba/api/overview/e
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** En libro ficticio, predice qué muestra una macro llamada Inicio que contiene MsgBox "Aula lista"; cambia solo el mensaje a "Fin".
-- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a Macro, libro y módulo.
-- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** En libro ficticio, predice qué muestra una macro llamada Inicio que contiene MsgBox "Aula lista"; cambia solo el mensaje a "Fin". Explica por qué ejecutar Inicio no cambia el contenido de la hoja.
+- **7 días:** Bosqueja una macro Aviso que muestre «Revisar entradas» y otra Confirmar con «Revisión terminada». Explica en qué módulo de práctica quedan y qué ocurre si solo ejecutas Aviso.
+- **30 días:** En una captura ficticia de un libro desconocido aparece una alerta para habilitar macros. La tarea es únicamente leer una tabla. Decide qué hacer y dónde probarías una macro propia sin tocar ese libro.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-01).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

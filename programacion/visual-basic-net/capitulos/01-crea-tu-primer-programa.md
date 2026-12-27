@@ -7,26 +7,26 @@
 
 ### Antes de continuar
 
-**Requisitos:** Un proyecto de consola VB.NET como se explica en esta lección; si no puedes crearlo, comienza con predicciones en papel.
-
-**Dos formas de avanzar:** Puedes predecir resultados en papel. Para validar compilación y ejecución necesitas un proyecto de consola VB.NET en .NET moderno y SDK compatible ya autorizado, como explica el capítulo 01. No necesitas .NET Framework ni comprar IDE; sin SDK anota ejecución pendiente.
+**Requisitos y dos formas de avanzar:** Puedes empezar en papel y predecir resultados. Si tienes un SDK de .NET disponible y autorizado, podrás crear un proyecto de consola en VB.NET siguiendo los pasos de esta lección. Sin él, deja compilación y ejecución pendientes. No necesitas .NET Framework ni comprar un editor.
 
 **Explora antes de empezar:** Imagina que escribes «Bienvenido» en un documento, pero deseas que aparezca al iniciar una aplicación. Qué diferencias hay entre guardar y ejecutar? No necesitas haber programado.
 
-**La regla que vamos a investigar:** `Sub Main` es entrada; `WriteLine` muestra una línea y comillas delimitan texto.
+## Antes de escribir: un saludo en una línea
 
-## Antes de escribir
+Vamos a trabajar con **un único mensaje de salida**. Visual Basic .NET es el lenguaje en que escribiremos instrucciones; .NET es la plataforma que proporciona las herramientas para comprobarlas y ejecutarlas. En una aplicación de consola el resultado aparece como texto.
 
-Imagina que quieres mostrar un aviso al iniciar tu programa. Antes de construir ventanas o bases de datos, vamos a comprobar qué ocurre entre escribir una instrucción y verla ejecutada.
+### 1 · Reconoce la acción
 
-**Visual Basic .NET** es un lenguaje de programación. **.NET** es la plataforma que proporciona herramientas y bibliotecas para que nuestros programas puedan funcionar. El **SDK** incluye el compilador y otras herramientas; el compilador comprueba cómo escribiste las instrucciones y prepara el programa para ejecutarse. Visual Studio es un entorno de edición y desarrollo, no el lenguaje. En esta práctica usaremos una consola en .NET moderno; .NET Framework tiene su propia guía.
+`System.Console.WriteLine("Bienvenido")` es una instrucción que muestra la palabra Bienvenido y pasa a la línea siguiente.
 
-### Las piezas que vas a usar
+- `WriteLine` es el nombre de la acción. Los paréntesis rodean el dato que le entregamos y las comillas rectas señalan dónde empieza y termina el texto; las comillas no se imprimen.
+- Los puntos de `System.Console` permiten localizar una acción de la biblioteca de .NET. `System` agrupa elementos por nombre (espacio de nombres); `Console` es la clase de la biblioteca que ofrece acciones de consola. Por ahora basta reconocer este camino; más adelante construirás tus propias clases y métodos.
 
-- `Module Program` comienza un módulo, un grupo de instrucciones. `Program` es su nombre; `End Module` indica dónde termina.
-- `Sub Main()` abre el procedimiento de entrada: las instrucciones que empezarán a trabajar cuando ejecutemos el programa. `Sub` no devuelve un valor; `Main` es su nombre y los paréntesis vacíos indican que aquí no declaramos datos de entrada. `End Sub` cierra el procedimiento. Las líneas dentro se sangran para ver su pertenencia.
-- `System.Console.WriteLine("Bienvenido")` llama a un método preparado por .NET. Los puntos separan nombres: `System` es un espacio de nombres, `Console` es una clase de la biblioteca y `WriteLine` escribe una línea. Los paréntesis rodean el texto que le entregas; las comillas rectas marcan sus límites y no se imprimen.
-- `Program.vb` es el archivo de instrucciones (extensión `.vb`). `.vbproj` identifica la configuración del proyecto que crea el SDK. El código se escribe en el archivo, no en la terminal.
+Predice en papel: si sustituyes Bienvenido por Aula abierta dentro de las comillas, qué se mostraría? Y si deseas otra línea, cuántas instrucciones de salida necesitas?
+
+### 2 · Prepara el entorno (apoyo)
+
+El editor es la herramienta donde escribes. El archivo de instrucciones de este proyecto se llama `Program.vb`. La terminal es una ventana que recibe órdenes de texto; escribe una orden y presiona Enter, pero no pegues allí el código VB. **SDK** significa conjunto de herramientas para desarrollar; incluye el compilador que comprueba el código y prepara el programa para ejecutar. Visual Studio es un entorno de edición/desarrollo, no el lenguaje. La configuración del proyecto se conserva en un archivo `.vbproj` generado por el SDK; no debes editarlo en esta práctica.
 
 ### ¿Por qué?
 
@@ -38,7 +38,7 @@ Para comprobar que el editor, el compilador y la consola cumplen tareas diferent
 
 ## Del ejemplo a una hipótesis
 
-**Predice primero:** Escribe qué esperas de `Console.WriteLine` con un texto entre comillas. Guarda tu hipótesis antes de abrir el ejemplo.
+**Predice primero:** Escribe qué esperas de `System.Console.WriteLine` con un texto entre comillas. Guarda tu hipótesis antes de abrir el ejemplo.
 
 <details>
 <summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
@@ -46,7 +46,7 @@ Para comprobar que el editor, el compilador y la consola cumplen tareas diferent
 
 **1. Comprueba tu entorno.** Abre PowerShell en Windows o Terminal en Linux/macOS. La terminal recibe órdenes de texto; escribe y presiona Enter. `dotnet` es el comando del SDK, `--list-sdks` una opción para listar las versiones instaladas (los dos guiones marcan la opción). Escribe `dotnet --list-sdks`. Si aparece una lista de versiones, puedes continuar. Si no, consulta la [descarga oficial de .NET](https://dotnet.microsoft.com/download) y selecciona un SDK compatible que puedas instalar con permiso. No basta el entorno de ejecución (runtime).
 
-**2. Crea un proyecto.** Usa el explorador de archivos para abrir una carpeta nueva llamada `Aprendo-VB` destinada solo a ejercicios. Abre la terminal dentro de ella; por ejemplo, en Windows puedes escribir `powershell` en la barra de dirección del explorador. `dotnet new console` solicita la plantilla de consola; `-lang VB` elige Visual Basic y `-o Saludo` crea la carpeta de salida. Los guiones preceden opciones y los espacios separan cada parte. `cd` cambia la carpeta de trabajo y `Saludo` es la carpeta recién creada. Escribe:
+**2. Crea un proyecto.** Usa el explorador de archivos para abrir una carpeta nueva llamada `Aprendo-VB` destinada solo a ejercicios. Abre la terminal dentro de ella; por ejemplo, en Windows puedes escribir `powershell` en la barra de dirección del explorador y presionar Enter. En Linux/macOS puedes abrir una terminal en la carpeta con la opción correspondiente del explorador; si no existe, usa `cd "ruta de tu carpeta"` con la ruta real. `cd` cambia la carpeta de trabajo. `dotnet new console` solicita la plantilla de consola; `-lang VB` elige Visual Basic y `-o Saludo` crea la carpeta de salida. Los guiones preceden opciones y los espacios separan cada parte. `cd` cambia la carpeta de trabajo y `Saludo` es la carpeta recién creada. Escribe:
 
 ~~~text
 dotnet new console -lang VB -o Saludo
@@ -55,7 +55,12 @@ cd Saludo
 
 Si ya existe, usa una carpeta nueva; no sobrescribas otro proyecto.
 
-**3. Escribe las instrucciones.** Abre `Program.vb` dentro de Saludo con el editor, sustituye su contenido por el bloque de abajo y guarda. Primero están los límites del módulo y de Main; después una sola acción entre ellos. Predice qué texto saldrá.
+**3. Escribe las instrucciones.** Abre `Program.vb` dentro de Saludo con el editor. La acción central que vimos necesita una estructura que indique al programa dónde empezar; por ahora la tratamos como una plantilla de apoyo:
+
+- `Module Program` abre un módulo, grupo de elementos del programa cuyo nombre aquí es Program. `End Module` lo cierra.
+- `Sub Main()` abre el procedimiento de inicio. `Sub` indica un bloque de instrucciones que no devuelve un valor, Main es su nombre y los paréntesis vacíos indican que aquí no declaramos datos de entrada. `End Sub` lo cierra. Los espacios al comienzo de las líneas (sangría) muestran la pertenencia de cada instrucción a ese bloque.
+
+Sustituye el contenido por el bloque siguiente. Solo cambia el texto de la línea central en tu primer ensayo; conserva la estructura. Guarda y predice qué aparecerá.
 
 ~~~vb
 Module Program

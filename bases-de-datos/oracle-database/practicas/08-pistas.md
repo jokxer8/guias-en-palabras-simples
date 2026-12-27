@@ -26,7 +26,7 @@ Declara y muestra subtotal mediante DBMS_OUTPUT
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): subtotal := cantidad*tamano
+`subtotal := ___ * ___;` y una salida etiquetada. Decide qué variables representan grupos y sillas.
 
 </details>
 
@@ -52,7 +52,7 @@ Conserva subtotal y usa variable total separada
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): total := subtotal + extra
+`total := subtotal ___ extra;`: decide operación y conserva el subtotal para la impresión.
 
 </details>
 
@@ -78,7 +78,7 @@ Prueba 0 y5 con mismo bloque y registra cada salida
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): DBMS_OUTPUT.PUT_LINE('Subtotal: ' ...); imprime total aparte
+Imprime subtotal y total en líneas separadas; tabla: cajas ___ / subtotal ___ / extras ___ / total ___. Repite cantidad cero y cinco sin alterar las otras entradas.
 
 </details>
 

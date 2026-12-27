@@ -26,7 +26,7 @@ Presenta resultado formateado ISO
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): TO_CHAR(DATE '2027-01-30'+2,'YYYY-MM-DD')
+`TO_CHAR(DATE '2027-01-30' + ___, 'YYYY-MM-DD')`: completa los días y anticipa mes y día de la salida.
 
 </details>
 
@@ -78,7 +78,7 @@ Compara fecha/actividad antes y después de sustituir aula
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): NVL(CAST(NULL AS VARCHAR2(20)),'sin aula')
+`NVL(CAST(NULL AS VARCHAR2(20)), ___)`: elige el texto de sustitución. Conserva las otras columnas: fecha + ___ y etiqueta concatenada; compara solo aula.
 
 </details>
 

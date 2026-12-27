@@ -30,7 +30,7 @@ Consulta status antes y después de add; después consulta log.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git status --short; git add lista.txt; git commit -m '...'; git log -1 --oneline
+Después de crear la lista, completa `git … lista.txt` para prepararla y `git … -m '…'` para registrar. Decide qué consulta usarás para verificar cada estado.
 
 </details>
 
@@ -60,7 +60,7 @@ Consulta estado antes y tras preparar agenda; recuerda que borrador debe quedar 
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git add agenda.txt; git status --short; git commit -m '...'; git status --short
+Elige qué archivo preparar y qué registro crear; completa `git … agenda.txt` y comprueba el estado antes y después.
 
 </details>
 

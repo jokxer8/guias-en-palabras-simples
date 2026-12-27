@@ -30,7 +30,7 @@ Ficha enlace Success, móvil sin ejecución; dos filas.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-Enlace: correcto; móvil: ...
+Enlace …; móvil …; evidencia observada para cada dato … . No uses una prueba para acreditar la otra.
 
 </details>
 

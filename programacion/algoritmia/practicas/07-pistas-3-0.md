@@ -30,7 +30,7 @@ Después de cada nueva ficha, escribe tramo inicial ordenado.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-[5] → [1,5] → insertar 3 en ...
+[5] → [ … , … ] → insertar 3 en …; deja indicado qué parte ya está ordenada.
 
 </details>
 
@@ -46,21 +46,21 @@ Una ordenación estable conserva el orden de fichas de igual valor.
 <details>
 <summary>Pista 2 · Pregunta</summary>
 
-Cuál 3 llegó primero, 3a o 3b?
+Cuál 3 llegó primero en la entrada [3b,2,3a,1]?
 
 </details>
 
 <details>
 <summary>Pista 3 · Organización</summary>
 
-Inserta 2, luego 3b y luego 1; mueve solo fichas mayores.
+Inserta 2, luego 3a y luego 1; compara solo los valores.
 
 </details>
 
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-[3a]→[2,3a]→[2,3a,...]→...
+[3b] → [2,…] → tras insertar 3a, verifica el orden relativo de ambas fichas.
 
 </details>
 
@@ -76,20 +76,20 @@ Desplazar iguales puede cambiar su orden relativo.
 <details>
 <summary>Pista 2 · Pregunta</summary>
 
-Si insertas 2b antes de 2a, qué pasa con la llegada de a?
+Si 2b llegó antes que 2a, qué sucede cuando la desigualdad estricta no detiene el desplazamiento?
 
 </details>
 
 <details>
 <summary>Pista 3 · Organización</summary>
 
-Traza ambas reglas: desplazar >= y desplazar > en [2a,2b].
+Traza la condición de parada con igualdad y sin igualdad en [2b,2a]; apunta en cada caso qué ficha se desplaza.
 
 </details>
 
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-mientras anterior > actual: desplazar anterior
+Completa la condición que detiene el bucle cuando anterior … actual. Comprueba el hueco de la ficha 2a antes de escribirla.
 
 </details>

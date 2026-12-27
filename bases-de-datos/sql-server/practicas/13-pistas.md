@@ -52,7 +52,7 @@ Calcula ambas métricas sin filtro
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT COUNT(*), SUM(unidades) FROM piezas
+`SELECT COUNT(___), SUM(___) FROM piezas`: decide qué cuenta piezas y qué suma unidades.
 
 </details>
 
@@ -78,7 +78,7 @@ Contrasta grupos <5 y >=5 y total cuatro
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): WHERE unidades >= 5
+`WHERE unidades ___ 5` y `WHERE unidades ___ 5`: decide operadores complementarios y comprueba que ningún ID pertenece a los dos grupos.
 
 </details>
 

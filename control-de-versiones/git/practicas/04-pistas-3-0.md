@@ -30,7 +30,7 @@ Consulta rama actual y estado al crear y regresar.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git switch -c ensayo; git branch --show-current; git switch nombre-base
+`git switch -c …`; antes de editar, usa una consulta para comprobar qué rama se seleccionó. Después vuelve a la referencia de partida.
 
 </details>
 
@@ -60,7 +60,7 @@ Registra en rama de ensayo, vuelve con estado seguro a base y lee archivo e hist
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git switch -c ensayo; editar, add, commit; git switch base...
+Completa el nombre de rama al crearla; decide en qué rama editar y registrar. Después selecciona … para comparar lo que quedó en ambas.
 
 </details>
 

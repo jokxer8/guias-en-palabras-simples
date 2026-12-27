@@ -30,7 +30,7 @@ Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una 
 
 [Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–05, 06–10, 11–13. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
 
-## Recorrido recomendado 3.1: evalúa antes de avanzar
+## Recorrido recomendado 3.2: evalúa antes de avanzar
 
 | Capítulos | Encargo | Refuerzo |
 |---|---|---|
@@ -41,3 +41,7 @@ Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una 
 Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.md) para identificar requisitos y evidencias. La revisión editorial no certifica ejecución ni competencia de estudiantes.
 
 **Control de la edición 3.1:** se diseñaron casos que detectan omisión de desempate, pérdida de IDs repetidos por título, diferencia entre cero y ausencia, escritura indebida o pérdida de fuente. La comparación de resultados es documental; no se ejecutó compilador .NET en este corte porque no estaba disponible. La observación pedagógica permanece pendiente.
+
+**Contraprueba posterior:** se fortalecieron las evaluaciones con un valor interior de la meta, un empate exacto con orden de llegada invertido, invariantes de ID 21 y los casos de identidad del capítulo 07. Los resultados de diseño no sustituyen la ejecución C#; consulta las [comprobaciones y límites](evaluaciones/VALIDACION-CONTRAPRUEBA.md).
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

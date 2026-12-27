@@ -34,12 +34,14 @@ En libro de práctica .xlsm con hoja Etiquetas, A1=4 y A2=7, crea Sub con saludo
 
 ### Recuperación del módulo 1
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Explica qué conservan String y Long con código "007" y cantidad 7; señala cómo comprobar posición 4 cuando el arreglo tiene 3 posiciones.
 
 - **7 días:** En hoja Etiquetas de copia nueva A1=3, A2=9, etiqueta "A 7"; calcula suma/longitud y clasifica arreglo 3,4,0 con mínimo 3; prueba posición 0 y 3.
 - **30 días:** Un colega entrega etiqueta "Caja 4", celdas 5 y 6 y arreglo 1,5,8 con mínimo 5. Diagnostica por qué el segundo valor sale insuficiente, prueba posición 4 y conserva celdas.
 
-[Rectifica luego de intentar ambas](RECTIFICA-EVALUACIONES.md#recuperacion-1).
+[Rectifica luego de intentar las actividades](RECTIFICA-EVALUACIONES.md#recuperacion-1).
 
 <a id="modulo-2"></a>
 
@@ -67,12 +69,14 @@ En hoja propia Gestion crea tabla Taller con columnas Código/Estado/Cupos y cin
 
 ### Recuperación del módulo 2
 
-Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+Comienza a contar estos intervalos el día en que completes todos los capítulos **y su evaluación acumulativa**. No son requisito de una lección anterior.
+
+- **24 h:** Dibuja hoja auxiliar con A2=X, A6=Y, huecos. Explica última fila y número de datos, y por qué seleccionar libro explícito evita leer otra copia.
 
 - **7 días:** Nueva tabla R1/Pendiente/1, R2/Hecho/4, r1/Pendiente/5, vacío/Pendiente/2. Hoja auxiliar códigos en A2 y A5. Registra recuento y marcas; prueba 0/1/5/6.
 - **30 días:** Un filtro deja dos filas visibles de cinco, códigos A,B,B,C,vacío; hoja auxiliar tiene códigos en A2/A6. Elige comprobaciones que distingan ocultar de borrar, duplicados y fila final; documenta sin escribir en origen.
 
-[Rectifica luego de intentar ambas](RECTIFICA-EVALUACIONES.md#recuperacion-2).
+[Rectifica luego de intentar las actividades](RECTIFICA-EVALUACIONES.md#recuperacion-2).
 
 
 ## Cómo valorar el resultado

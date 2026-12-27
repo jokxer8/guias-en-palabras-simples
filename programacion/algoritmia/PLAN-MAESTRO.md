@@ -24,12 +24,12 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 
 Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.
 
-## Evaluación acumulativa 3.1
+## Evaluación acumulativa 3.2
 
 Al terminar cada tramo utiliza la [evaluación acumulativa](EVALUACION-ACUMULATIVA.md). Los nuevos retos de cada capítulo incluyen ayuda gradual y rectificación separadas. La secuencia y total de capítulos se mantienen; publicación, ejecución técnica y validación pedagógica son estados distintos.
 
 
-## Recorrido de comprobación 3.1
+## Recorrido de comprobación 3.2
 
 Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, vuelve al capítulo correspondiente e intenta el caso alternativo. No se bloquea el acceso a capítulos posteriores.
 
@@ -38,3 +38,9 @@ Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, v
 - [09–10 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-09-10); [inicio del tramo](capitulos/09-cuenta-operaciones.md).
 
 [Matriz de conocimientos](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+
+## Contraprueba de estabilidad
+
+El capítulo 07 y módulo 05–08 utilizan etiquetas con orden de llegada contrario al alfabético; el [verificador de trazas](practicas/verificar_estabilidad_3_2.py) reprodujo cuatro casos y detectó ocho variantes erróneas (dos por cada entrada con empate). La ejecución es de una reproducción en Python, no de un intérprete de pseudocódigo; tampoco certifica competencia de estudiantes.
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

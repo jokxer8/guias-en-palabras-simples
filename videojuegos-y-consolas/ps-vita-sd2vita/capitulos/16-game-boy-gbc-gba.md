@@ -71,8 +71,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** GBC abre y guarda, GBA solo menú: qué estados y límites registras por separado?
-- **7 días:** resuelve [el caso de recuperación del módulo 03](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-03) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Tres fichas hipotéticas GB abre, GBC únicamente detectada, GBA mensaje de dependencia desconocida. Crea una tabla de plataforma, apertura, persistencia y dependencia; marca lo pendiente por separado y no deduzcas qué archivo se requiere.
+- **30 días:** Diagnostica y transfiere. Un reporte dice «Como GB abre, también funciona GBA; basta conseguir la dependencia». Contrasta las fichas y corrige esa generalización: separa plataforma de motor, identifica la evidencia documental pendiente para GBA y conserva la autorización como requisito.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-16). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

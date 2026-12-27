@@ -94,9 +94,10 @@ Dos equipos dicen «.NET», uno destino Framework 4.8 y otro .NET moderno; redac
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Dibuja recorrido para app C# cuyo destino dice Framework 4.8; indica dónde buscar referencias para construir y runtime para ejecutar.
-- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Lenguaje, compilador, biblioteca y CLR.
-- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Dibuja recorrido para app C# cuyo destino dice Framework 4.8; indica dónde buscar referencias para construir y runtime para ejecutar. Explica por qué biblioteca y entorno de ejecución tienen funciones distintas.
+- **7 días:** Dibuja ruta de fuente C# a ensamblado y CLR para destino 4.8; distingue biblioteca de referencia al compilar y biblioteca usada en ejecución.
+- **30 días:** Una app se compila, pero otro equipo carece del runtime Framework de destino. Explica por qué el compilador no soluciona esa ausencia y qué evidencia registrar sin instalar.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-01).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)

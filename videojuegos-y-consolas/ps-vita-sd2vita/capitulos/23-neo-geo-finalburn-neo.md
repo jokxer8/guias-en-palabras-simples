@@ -77,8 +77,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Dos archivos hipotéticos comparten nombre, uno tiene CRC distinto. Escribe una conclusión acotada sin afirmar contenido ni licencia.
-- **7 días:** resuelve [el caso de recuperación del módulo 03](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-03) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Tabla ficticia de archivos de texto: referencia A CRC H1, B H2, C H3; observado A H1, B H9, C no figura. Separa coincidencia, diferencia y ausencia; son etiquetas de prueba, no huellas de contenido comercial.
+- **30 días:** Diagnostica y transfiere. Un informe afirma «tres nombres casi iguales, inventario correcto» aunque B tiene etiqueta CRC distinta y C no aparece. Reescribe la comparación por fila, explica qué puede decir una coincidencia y qué no prueba sobre origen/permiso, y decide cuándo detener el proceso documental.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-23). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

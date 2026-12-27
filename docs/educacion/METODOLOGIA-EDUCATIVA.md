@@ -1,4 +1,4 @@
-# En palabras simples 3.1 · Metodología educativa
+# En palabras simples 3.2 · Metodología educativa
 
 [Catálogo](../../README.md) · [Plan Maestro](../../PLAN-MAESTRO.md) · [Estándar](ESTANDAR-EDITORIAL.md)
 
@@ -39,6 +39,21 @@ La versión 3.0 introdujo la estructura: tres niveles de práctica, pistas separ
 **Cómo se estudia desde cero:** plantea primero una situación que el lector reconoce. Pídele anticipar qué haría sin código, explica la herramienta solo cuando resuelve una necesidad, construye el ejemplo por partes y deja que pruebe una variante. Una analogía tiene límites: aclara cuándo deja de representar la tecnología. En el primer capítulo explora conocimientos cotidianos, nunca un capítulo que no existe.
 
 **Cómo se comprueba el aprendizaje:** al cerrar un módulo, el lector usa lo aprendido sobre un problema diferente; la [rúbrica](RUBRICAS-DE-EVALUACION.md) y una repetición con datos nuevos distinguen saber seguir un ejemplo de saber resolver por cuenta propia. La consulta de la solución es aprendizaje guiado, no autonomía. Si falta el entorno, se registra lectura/diseño y ejecución pendiente.
+
+## De la estructura correcta a la evaluación que discrimina (3.2)
+
+La tercera auditoría externa valoró el diseño con 8.9/10 en el corte `7db4ab41`; no midió aprendizaje de una muestra real. Confirmó que una lección puede ser clara y que un código puede funcionar, pero una evaluación puede aceptar accidentalmente una regla incorrecta. El valor de una evaluación está en la capacidad que distingue, no en la cantidad de pruebas aprobadas.
+
+| Principio | Aplicación práctica |
+|---|---|
+| Diseñar desde la evidencia | Define antes qué debe hacer el estudiante y qué error razonable produciría el mismo resultado; busca un caso que separe ambas explicaciones. |
+| Retirar ayuda gradualmente | Reconoce, comprende, observa, predice, modifica, completa un fragmento, crea y diagnostica. Una consulta completa en la cuarta pista sustituye la decisión que se pretende enseñar. |
+| Precisión sencilla | Enseñar con palabras cotidianas no permite equivalencias falsas. Contrasta el ejemplo y un contraejemplo antes de usar un concepto. |
+| Carga cognitiva | Distingue concepto principal y preparación auxiliar; enseña por etapas, muestra enlaces a prerrequisitos exactos y permite recorrido conceptual cuando no hay entorno. |
+| Recuperación según avance | Al día siguiente recuperar y explicar lo ya aprendido; a la semana combinar lo conocido; al mes transferir con una decisión distinta. La recuperación acumulativa empieza después de cerrar el módulo, no en el primer capítulo. |
+| Validar sin confundir | Código, archivos, evaluación y aprendizaje son comprobaciones independientes. Una demostración editorial o una auditoría de IA no sustituye un intento de un principiante real. |
+
+El [estándar editorial](ESTANDAR-EDITORIAL.md) contiene el procedimiento obligatorio, y la [lista](LISTA-DE-VERIFICACION-EDITORIAL.md) su control. La [rúbrica](RUBRICAS-DE-EVALUACION.md) utiliza puntos discretos definidos por evidencia. El [piloto](PILOTO-OBSERVACION.md) está preparado, sin participantes ni resultados. La [ruta profesional prioritaria](RUTAS-DE-APRENDIZAJE.md) está diseñada, no implementada.
 
 ## Fundamento y límites
 

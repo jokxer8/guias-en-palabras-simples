@@ -60,7 +60,7 @@ Lee diferencia y mensajes de los dos antes de integrar.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git log HEAD..origin/main; git diff HEAD origin/main; luego avance si válido.
+Completa `git log HEAD..…` y una comparación de los dos extremos. Elige qué referencia remota contrastar y decide si se permite avanzar.
 
 </details>
 

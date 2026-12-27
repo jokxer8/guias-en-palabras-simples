@@ -78,7 +78,7 @@ Coteja conteos agotados/disponibles y total
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): COUNT(*) con existencias=0, con >0 y global
+Tres conteos: `WHERE existencias ___ 0`, `WHERE existencias ___ 0` y total sin filtro. Decide los operadores complementarios y comprueba la igualdad.
 
 </details>
 

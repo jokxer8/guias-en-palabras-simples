@@ -52,7 +52,7 @@ Compara conversiones de 03:59 y04:00
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): DATE(CONVERT_TZ(valor,'+00:00','-04:00'))
+`DATE(CONVERT_TZ(valor, '+00:00', ___))`: elige el desplazamiento y anota si cambia el día, antes de calcular la segunda fila.
 
 </details>
 

@@ -136,9 +136,11 @@ Prepara un nuevo caso: tres archivos ficticios de la sección de mantenimiento, 
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Con dos archivos ficticios, explica tres casos separados: WhatIf, destino ocupado y destino libre; anota evidencia esperada.
-- **7 días:** resuelve la recuperación de [módulo 3](../evaluaciones/EVALUACIONES.md#recuperacion-3), indicando qué parte aplica a Cmdlet avanzado, SupportsShouldProcess y pruebas.
-- **30 días:** completa la transferencia de [módulo 3](../evaluaciones/EVALUACIONES.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Con dos archivos ficticios, explica tres casos separados: WhatIf, destino ocupado y destino libre; anota evidencia esperada. Explica qué evidencias diferencian las tres condiciones.
+- **7 días:** Para a.txt=AB,b.log=C, prepara escenarios WhatIf, salida externa nueva y destino ya existente; exige evidencia de nombre, tamaño y conservación.
+- **30 días:** Un CSV guarda tamaño pero se escribió en origen, y un destino ocupado desapareció. Diagnostica ambas violaciones y diseña pruebas de no modificación sin usar datos reales.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-14).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../evaluaciones/EVALUACIONES.md#recuperacion-3) desde esa fecha. No empiezan al leer una lección previa.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 Para la evaluación acumulativa, entrega además una tabla de casos nuevos de los capítulos que acabas de combinar, y una explicación de los límites del proyecto. No uses el ejemplo resuelto como prueba de autonomía.

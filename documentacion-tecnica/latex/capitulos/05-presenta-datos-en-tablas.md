@@ -89,9 +89,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Diseña tabla dos columnas Producto/Cantidad para Tiza 3, Regla 4. Cuántos & por fila?
-- **7 días:** resuelve la recuperación de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Tabular, alineaciones, & y referencias.
-- **30 días:** completa la transferencia de [módulo 2](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Diseña tabla dos columnas Producto/Cantidad para Tiza 3, Regla 4. Cuántos & por fila? Explica por qué el número de separadores depende de las columnas.
+- **7 días:** Bosqueja una tabla de tres columnas Nombre/Unidad/Total con Lápiz/2/6 y Regla/1/4. Elige alineaciones y cuenta separadores de cada fila.
+- **30 días:** Una fila de tabla tiene cuatro celdas cuando caben tres y el log señala exceso de alineación. Corrige únicamente esa fila y prueba que las otras mantienen su contenido.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-05).
 
 [Pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
 

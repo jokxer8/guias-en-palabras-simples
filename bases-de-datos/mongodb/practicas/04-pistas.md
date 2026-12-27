@@ -52,7 +52,7 @@ Registra matchedCount y modifiedCount después de cada llamada
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): updateOne({_id:5},{$set:{estado:'revisada'}})
+`updateOne({_id: ___},{$set:{estado: ___}})`: escoge el ID y nuevo texto; recupera luego la ficha para contrastar los demás campos.
 
 </details>
 
@@ -78,7 +78,7 @@ Comprueba cantidades de 6 y7 antes/después de dos operaciones
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): updateOne({_id:6},{$inc:{cantidad:2}}), luego ID99
+`updateOne({_id: ___},{$inc:{cantidad: ___}})`. Repite con el ID inexistente y compara los dos documentos iniciales; no uses filtro vacío.
 
 </details>
 

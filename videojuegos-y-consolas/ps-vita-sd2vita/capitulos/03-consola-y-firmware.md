@@ -59,8 +59,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Una ficha indica PCH-2000 y versión 3.65 sin dato de tarjeta. Qué afirma y qué no afirma?
-- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Ficha A: PCH-1000, versión 3.73 antes/después, icono ausente solo en tarjeta nueva. Ficha B: PCH-2000, versión 3.65 declarada y sin historial. Separa en cada ficha los datos sobre modelo, firmware y preparación; indica cuál permite afirmar que hubo cambio de firmware.
+- **30 días:** Diagnostica y transfiere. Una incidencia dice «el icono desapareció, por tanto hay que cambiar el firmware». Los registros solo muestran versión idéntica antes/después en A y un síntoma visual. Reescribe la incidencia como observación, dos hipótesis y datos pendientes, sin proponer intervención.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-03). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

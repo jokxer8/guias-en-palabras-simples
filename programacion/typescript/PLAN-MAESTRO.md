@@ -46,11 +46,11 @@ Antes de afirmar validación estática, registra la versión instalada de `tsc`,
 **Validación pedagógica:** pendiente. Los ocho capítulos contienen ejemplos, actividades y pistas/rectificación separadas. Las actividades independientes, la recuperación espaciada y evaluaciones están integradas; su eficacia observada permanece pendiente. La publicación y las pruebas registradas no demuestran una competencia profesional.
 
 
-## Aprendizaje acumulativo 3.1
+## Aprendizaje acumulativo 3.2
 
 Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Cada módulo se enlaza abajo desde su capítulo de cierre. Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
 
-## Recorrido y comprobación 3.1
+## Recorrido y comprobación 3.2
 
 [Matriz de conocimientos y dependencias](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
 
@@ -62,3 +62,5 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
 [Pruebas técnicas 3.1: casos realmente ejecutados y límites](VALIDACION-3.1.md).
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

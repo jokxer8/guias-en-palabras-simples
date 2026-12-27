@@ -22,7 +22,7 @@ Una ruta dice en qué carpeta se busca un archivo. Si el README busca `docs/guia
 
 **¿Para qué?** Para que la persona que revise pueda llegar al mismo punto usando los mismos pasos.
 
-**¿Cómo?** Si el ejemplo del capítulo 01–04 no tiene esta estructura, agrega al final del README, en la rama predeterminada de tu repositorio privado, una sección «Práctica 11–12» con `[Guía rápida](docs/guia-rapida.md)` y `[Preguntas frecuentes](docs/preguntas-frecuentes.md)`. Comprueba que esos nombres aún no existen. En una carpeta `ayuda/`, crea `guia-rapida.md` y `preguntas-frecuentes.md` con un título distinto en cada archivo. Desde el README, abre «Guía rápida» y anota qué ocurre. Luego abre el archivo correcto desde la lista de archivos del repositorio, usando la misma cuenta y la misma rama. Así verificas que el documento existe pero el enlace apunta a otra carpeta.
+**¿Cómo?** Si el ejemplo del capítulo 01–04 no tiene esta estructura, agrega al final del README, en la rama predeterminada de tu repositorio privado, una sección «Práctica 11–12» con `[Guía rápida](docs/guia-rapida.md)` y `[Preguntas frecuentes](docs/preguntas-frecuentes.md)`. Comprueba que esos nombres aún no existen. En una carpeta `ayuda/`, crea `guia-rapida.md` y `preguntas-frecuentes.md` con el encabezado `# Guía rápida` en el primero y `# Preguntas frecuentes` en el segundo. Desde el README, abre «Guía rápida» y anota qué ocurre. Luego abre el archivo correcto desde la lista de archivos del repositorio, usando la misma cuenta y la misma rama. Así verificas que el documento existe pero el enlace apunta a otra carpeta.
 
 **¿Cuándo usarlo?** Cuando un enlace, botón o instrucción falla y puedes repetir el problema sin tocar un proyecto real.
 

@@ -160,9 +160,10 @@ En otra base crea dos estantes, uno con ficha y dos libros, otro sin ficha y un 
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Estantes A id 1,B id 2: libro X FK 1, Y FK 1, Z FK 3. Identifica referencia inválida y cuántos hijos legítimos por estante.
-- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Uno-a-muchos, clave foránea y relación opcional.
-- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Estantes A id 1,B id 2: libro X FK 1, Y FK 1, Z FK 3. Identifica referencia inválida y cuántos hijos legítimos por estante. Explica qué provoca una referencia a padre ausente.
+- **7 días:** Padres Estante 1 y 2; hijos A FK1, B FK2, C FK1 y D FK9. Dibuja relaciones y cuenta hijos válidos; separa caso inválido antes de guardar.
+- **30 días:** Un reporte exige que todo objeto padre tenga ficha opcional, por lo que elimina los padres sin ella. Distingue la ausencia legítima de ficha de una clave ajena sin padre.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-05).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)

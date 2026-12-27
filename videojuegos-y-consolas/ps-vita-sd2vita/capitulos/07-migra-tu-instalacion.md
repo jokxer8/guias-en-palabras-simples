@@ -78,8 +78,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Origen 3 archivos, copia 3 archivos pero uno tiene tamaño distinto. Qué comprobación falla aunque recuento coincida?
-- **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Origen ficticio: A (4 KB), B (2 KB), C (6 KB). Copia externa: A (4 KB), B (3 KB), C (6 KB). Construye tabla con recuento y total por ubicación; localiza la discrepancia y decide si se acredita respaldo comprobado.
+- **30 días:** Diagnostica y transfiere. Un informe indica «tamaño total 12 KB, 3 archivos, migración correcta». La copia D contiene A (5 KB), B (1 KB), C (6 KB); el origen sigue A (4 KB), B (2 KB), C (6 KB). Diseña una comprobación por archivo, corrige la conclusión y establece una condición de retorno sin escribir en origen.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-07). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

@@ -52,7 +52,7 @@ console.log(subtotalVasos, subtotalPlatos, subtotalVasos + subtotalPlatos);
 ~~~
 Primera línea 18,10,28; segunda 0,10,10. La regla de cada subtotal no cambia. Si al pasar vasos a cero también cambian platos, revisa variables que intervienen.
 
-**Diagnóstico orientativo:** Una suma da «36» en lugar de 9: comprueba tipos y evita convertir por afirmación; prueba números 3 y 6.
+**Diagnóstico orientativo:** Una suma da «36» en lugar de 9: comprueba si uno de los operandos llega como texto y no intentes ocultar el problema con una afirmación de tipo. Usa una prueba nueva con `const a: number = 3; const b: number = 6; console.log(a + b);`: devuelve 9. Cambia el valor de `a` a 0: devuelve 6. Si comparas la expresión JavaScript `"3" + 6`, el resultado es una cadena «36»; esto no cumple el contrato numérico. Revisa datos de origen y vuelve a ejecutar la prueba numérica.
 
 **Si tu intento falla:** Un solo producto de todos los datos no suma dos pedidos; cero en vasos deja 10 de platos.
 </details>

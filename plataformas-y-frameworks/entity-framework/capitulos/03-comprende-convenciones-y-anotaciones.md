@@ -134,9 +134,10 @@ Crea entidad Etiqueta con clave Numero, propiedad Texto limitada a 10 y columna 
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Diseña clase Equipo con Numero entero, clave no convencional, tabla Equipos y columna NombreCorto para texto de máximo 6.
-- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Key, Table, Column, MaxLength.
-- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Diseña clase Equipo con Numero entero, clave no convencional, tabla Equipos y columna NombreCorto para texto de máximo 6. Justifica las anotaciones de clave, tabla y longitud por separado.
+- **7 días:** Define entidad Socio con Numero no convencional como clave, tabla Socios y columna Alias de máximo 8. Explica qué anotación resuelve cada requisito y qué necesita una prueba de esquema.
+- **30 días:** Dos objetos comparten Alias pero tienen distinto Numero. Un informe cree que el alias es clave. Distingue anotación de clave frente a longitud y diseña prueba con ambos IDs.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-03).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)

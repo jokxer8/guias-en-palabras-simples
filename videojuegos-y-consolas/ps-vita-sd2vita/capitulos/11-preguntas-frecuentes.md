@@ -72,8 +72,7 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Una consulta dice «no funciona». Reescríbela con versión, síntoma observado, estado de original y pregunta concreta, sin datos privados.
-- **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+**Recuperación acumulativa:** una vez completado y evaluado el módulo 02, inicia el intervalo del módulo. A los 7 días, [recuperación 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02); a los 30, [transferencia 02](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02). Intervalos orientativos; ambas son actividades documentales y no exigen intervención.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

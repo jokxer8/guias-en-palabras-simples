@@ -79,9 +79,11 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Dibuja símbolo de una negra aislada y explica qué prueba encontrar ruta del paquete; no reproduzcas música existente.
-- **7 días:** resuelve la recuperación de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3), indicando qué parte aplica a Extensión MusiXTeX y verificación de salida.
-- **30 días:** completa la transferencia de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Dibuja símbolo de una negra aislada y explica qué prueba encontrar ruta del paquete; no reproduzcas música existente. Explica la diferencia entre un símbolo de duración y su sonido.
+- **7 días:** En una ficha de práctica dibuja dos símbolos aislados de duración como los vistos (negra y blanca), etiqueta sus duraciones en pulsos y distingue dibujo de reproducción sonora.
+- **30 días:** Un ejemplo de notación no compila porque falta un paquete. Explica cómo registrar el requisito y cuándo declarar solo lectura conceptual, sin instalar ni reproducir una obra musical.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-12).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3) desde esa fecha. No empiezan al leer una lección previa.
 
 [Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md)
 

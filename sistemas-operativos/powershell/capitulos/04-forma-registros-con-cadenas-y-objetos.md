@@ -104,9 +104,10 @@ Con 5 materiales y un mínimo de 5, decide qué estado esperas sin modificar -lt
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Crea registro "  Sur " de 3 unidades y mínimo 3; predice estado y nombre limpio, cambia solo unidades a 2.
-- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a Trim y PSCustomObject.
-- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Crea registro "  Sur " de 3 unidades y mínimo 3; predice estado y nombre limpio, cambia solo unidades a 2. Explica qué propiedad cambia al limpiar espacios.
+- **7 días:** Dos registros ficticios nombre "  Este ", cantidad 4 y nombre "Norte", cantidad 1; limpia espacios y clasifica con mínimo 3. Dibuja las propiedades de los dos objetos.
+- **30 días:** Un informe considera iguales los nombres "Este" y " Este " tras limpiar; explica qué se puede normalizar sin alterar las cantidades y cómo verificar cada registro.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-04).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

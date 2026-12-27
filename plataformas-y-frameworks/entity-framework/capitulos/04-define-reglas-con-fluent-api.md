@@ -157,9 +157,11 @@ En nueva base define código obligatorio longitud 3; prueba AB1,ABC1,null; retir
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Predice si AB12,ABC12 y null cumplen obligatorio y máximo 4. Qué comprobación detecta omitir máximo?
-- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Fluent API, IsRequired y HasMaxLength.
-- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Predice si AB12,ABC12 y null cumplen obligatorio y máximo 4. Qué comprobación detecta omitir máximo? Explica por qué una regla de longitud no sustituye la de presencia.
+- **7 días:** Diseña configuración Fluent para código obligatorio de máximo 5; prueba null, "ABCD", "ABCDE", "ABCDEF". Dibuja qué controla cada regla.
+- **30 días:** La validación de un código rechaza null pero admite seis caracteres. Identifica qué regla falta y añade un caso límite que no detectaría probar solo cuatro caracteres.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-04).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1) desde esa fecha. No empiezan al leer una lección previa.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)

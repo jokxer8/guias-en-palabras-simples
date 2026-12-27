@@ -45,6 +45,8 @@ Texto Regla; fecha 2027-04-09 en ambas culturas; 2.50/2,50. <3 produce 0,1 (2); 
 <details>
 <summary>Módulo 1 · Rectificación de recuperación</summary>
 
+24 h: Se conservan tres elementos (0,3,3); destino y runtime deben verificarse por separado.
+
 7 días: Tiza, fecha fija, 0.00/0,00, selección 0,2,2 (3). 30 días: 4.50/4,50 mismo decimal; <3 0,1 (2), <=3 0,1,3 (3).
 
 [Regresa a las actividades](EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
@@ -64,6 +66,8 @@ Alias ve 2 fichas y lista independiente 0; AB válido, A y ab inválidos; retira
 
 <details>
 <summary>Módulo 2 · Rectificación de recuperación</summary>
+
+24 h: Alias comparte referencia, copia independiente no; persistencia exige escribir y recuperar miembros, no solo conservar objeto.
 
 7 días: alias 2, independiente 0; AA válida; caché ausente tras retirar; Silla/0/pieza recuperados. 30 días: restaura DataMember en copia y compara unidad/cero; elige ZIP nuevo, original intacto.
 

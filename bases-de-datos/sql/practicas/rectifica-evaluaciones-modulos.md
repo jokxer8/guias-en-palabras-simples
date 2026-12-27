@@ -8,22 +8,47 @@ Los resultados son referencias razonadas, no evidencia de ejecución de estos nu
 
 **01–04 · Reporte de becas para un centro cultural**
 
-La selección no elimina filas; música IDs 2 y 4 (se excluye 6 por superar límite). Arte tiene 3 filas, 2 mediciones y suma 2; música 3 filas, 3 mediciones y suma 10. NULL no es cero. ORDER BY horas,id hace estable el empate, y la política de posición de NULL debe anotarse.
+La selección conserva las ocho filas; música IDs 2, 4 y 12. El 12 tiene 1 hora (interior), 2 y 4 tienen 3 (límite), 6 tiene 4 (excede el límite) y 13 tiene NULL (dato desconocido; no se puede afirmar que tiene hasta 3 horas). Arte tiene 3 filas, 2 mediciones y suma 2; música 5 filas, 4 mediciones y suma 11. En SQLite como aquí se utiliza, dos NULL aparecen primero, ordenados por ID; ORDER BY horas,id también ordena los empatados de 3 horas por ID. Cero y NULL son distintos.
 
 ### Modelo que puedes reproducir
 
 <!-- prueba-modulo-31-1 -->
 ~~~sql
 CREATE TEMP TABLE becas(id INTEGER, area TEXT, horas INTEGER);
-INSERT INTO becas VALUES(4,'música',3),(1,'arte',0),(2,'música',3),(3,'arte',NULL),(5,'arte',2),(6,'música',4);
+INSERT INTO becas VALUES(4,'música',3),(1,'arte',0),(2,'música',3),(3,'arte',NULL),(5,'arte',2),(6,'música',4),(12,'música',1),(13,'música',NULL);
 SELECT id,area,horas FROM becas ORDER BY horas,id;
 SELECT id FROM becas WHERE area='música' AND horas<=3 ORDER BY id;
 SELECT area,COUNT(*),COUNT(horas),SUM(horas) FROM becas GROUP BY area ORDER BY area;
 ~~~
 
-**Por qué una respuesta incompleta no debe pasar:** Una respuesta que usa <3 pierde 2 y 4; una que omite límite incluye 6. Una que usa COUNT(*) como mediciones asigna a Arte 3 aunque tiene solo 2 valores medidos. Una que omite el ID secundario no garantiza orden. La rectificación detalla SQL ejecutable y casos contrastantes.
+**Por qué una respuesta incompleta no debe pasar:** La tabla muestra cuatro defectos razonables y las filas que los hacen visibles. La secuencia correcta de IDs es 2, 4, 12.
 
-**Repetición independiente:** Segunda oportunidad: usa filas 8/arte/NULL,7/arte/0,10/música/2,9/música/2,11/música/3; cambia umbral a 2 horas. Entrega listado ordenado, filtro y resumen.
+| Error | Resultado del filtro equivocadamente | Prueba discriminante |
+|---|---|---|
+| Igualdad (=3) en vez de incluir valores interiores | 2, 4 | No aparece 12 |
+| Desigualdad estricta (<3) | 12 | Desaparecen 2 y 4 |
+| Sin filtro de horas | 2, 4, 6, 12, 13 | Se incluye el valor superior 6 y el desconocido 13 |
+| Convertir NULL a cero mediante COALESCE | 2, 4, 12, 13 | Se incluye incorrectamente el 13 |
+
+Una respuesta que use COUNT(*) para mediciones también falla: arte tendría 3 en vez de 2, música 5 en vez de 4. Una que omita el ID secundario no garantiza el orden. En el caso de ensayo se ve primero el 4 antes del 2 si falta ese criterio; los resultados de otras ejecuciones no garantizan orden sin ORDER BY completo. Verifica las pruebas con el modelo restaurado después de probar cada defecto.
+
+**Repetición independiente:** [vuelve al segundo intento del módulo](../EVALUACIONES-POR-MODULOS.md#módulo-1) y entrega la consulta sin mirar este bloque. Después compara.
+
+<details>
+<summary>Rectificación del segundo intento: abre solo después de resolver</summary>
+
+<!-- prueba-modulo-31-1-repeticion -->
+~~~sql
+CREATE TEMP TABLE becas(id INTEGER, area TEXT, horas INTEGER);
+INSERT INTO becas VALUES(8,'arte',NULL),(7,'arte',0),(10,'música',2),(9,'música',2),(11,'música',3),(14,'música',1),(15,'música',NULL);
+SELECT id,area,horas FROM becas ORDER BY horas,id;
+SELECT id FROM becas WHERE area='música' AND horas<=2 ORDER BY id;
+SELECT area,COUNT(*),COUNT(horas),SUM(horas) FROM becas GROUP BY area ORDER BY area;
+~~~
+
+Orden de IDs del listado: 8, 15, 7, 14, 9, 10, 11. Filtro: 9, 10, 14. Arte tiene 2 filas, 1 medición y suma 0; música 5 filas, 4 mediciones y suma 8. Con igualdad (=2) se pierde 14; con desigualdad estricta (<2) se pierden 9 y 10. Si se omite el filtro entran 11 y 15; si se trata NULL como cero entra 15. Si COUNT(*) se confunde con mediciones, se cuentan indebidamente los valores desconocidos en ambos grupos.
+
+</details>
 
 [Regresa al módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1) · [Repasa el capítulo 04](../capitulos/04-agrupa-y-filtra-grupos.md).
 
@@ -97,4 +122,6 @@ Para la consulta parametrizada, usa .parameter init y .parameter set ?1 con los 
 
 [Regresa al módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3) · [Repasa el capítulo 15](../capitulos/15-practica-avanzada-auditoria-reproducible-de-prestamos.md).
 
-**Comprobación técnica 3.1:** [verificador reproducible](verificar_modelos_31.py) extrae los bloques literalmente de estas tres evaluaciones y de las rectificaciones 02–15; 115 comprobaciones en conjunto, incluidas 12 consultas deliberadamente incompletas detectadas. Motor SQLite 3.55.0, Python 3.12.16, memoria aislada Linux; no prueba consola, tiempos ni otros motores.
+**Comprobación técnica 3.1 (histórica, antes de añadir las filas discriminantes):** [verificador reproducible](verificar_modelos_31.py) extrae los bloques literalmente de estas tres evaluaciones y de las rectificaciones 02–15; 115 comprobaciones en conjunto, incluidas 12 consultas deliberadamente incompletas detectadas. Motor SQLite 3.55.0, Python 3.12.16, memoria aislada Linux; no prueba consola, tiempos ni otros motores.
+
+**Contraprueba 3.2 (27/12/2026):** el mismo [verificador](verificar_modelos_31.py) compara las dos preparaciones literales con los modelos, prueba ambas oportunidades y restaura cada consulta correcta tras seis mutaciones por conjunto. Resultado total: 152 comprobaciones agrupadas, 29 detecciones deliberadamente incorrectas (incluidos el repaso del capítulo 03 y las 12 históricas; el total cuenta controles repetidos, no competencias diferentes). SQLite 3.55.0/Python 3.12.16/Linux, conexiones desechables. Sin ejecución de otros motores ni observación pedagógica.

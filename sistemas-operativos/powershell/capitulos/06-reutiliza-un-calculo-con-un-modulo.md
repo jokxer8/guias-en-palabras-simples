@@ -108,9 +108,10 @@ Antes de probar cantidad 0, explica por qué ese caso no equivale a un total vá
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Con función del ejemplo registra llamadas 2×0 y 0×2, justifica cuál se admite y cuál no.
-- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a Función, módulo y validación de parámetros.
-- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Con función del ejemplo registra llamadas 2×0 y 0×2, justifica cuál se admite y cuál no. Justifica cuál cero es total válido y cuál representa cantidad no permitida.
+- **7 días:** Función de módulo calcula cantidad × precio si cantidad positiva. Prueba 1×8,3×0,0×8; distingue cero válido de cantidad rechazada y por qué.
+- **30 días:** Una función devuelve 0 tanto para 0×8 como 3×0; propone separar estado inválido de resultado válido usando la decisión enseñada, y prueba ambos casos.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-06).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

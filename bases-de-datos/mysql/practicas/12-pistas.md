@@ -52,7 +52,7 @@ Traza matriz cuenta/objeto, prepara prueba denegada
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): GRANT SELECT ON ...facturas TO segunda cuenta
+`GRANT SELECT ON ...___ TO ___`: completa tabla permitida e identidad autorizada; la tabla interna será la prueba negativa.
 
 </details>
 
@@ -78,7 +78,7 @@ Comprueba identidad, dos consultas y cifrado sin secretos
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SHOW GRANTS de cuenta autorizada, SELECT positivo y negativo
+Registro: identidad ___ / permiso esperado ___ / lectura permitida ___ / lectura denegada ___ / TLS ___. Ejecuta solo comprobaciones autorizadas y no publiques secretos.
 
 </details>
 

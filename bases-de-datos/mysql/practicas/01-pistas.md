@@ -52,7 +52,7 @@ Compara fichas misma versión, bases distintas
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): Tabla: versión y base actual
+Tabla: base A ___ / base B ___ / versión A ___ / versión B ___. Decide qué cambia y qué no debería cambiar.
 
 </details>
 

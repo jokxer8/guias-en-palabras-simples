@@ -78,7 +78,7 @@ Lee IDs52,53 antes, borra solo52 y verifica ambos
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): deleteOne({_id:52}), deleteOne({_id:99})
+En dos operaciones separadas: `deleteOne({_id: ___})` para el ID cuya presencia verificaste y para el inexistente. Consulta después el ID que se debía conservar.
 
 </details>
 

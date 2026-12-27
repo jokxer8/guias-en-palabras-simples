@@ -79,8 +79,7 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** En revisión siguiente el conteo aumenta de 5 a 6 sin nuevo respaldo. Redacta qué evidencia falta y condición de parada.
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+**Recuperación acumulativa:** una vez completado y evaluado el módulo 04, inicia el intervalo del módulo. A los 7 días, [recuperación 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04); a los 30, [transferencia 04](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04). Intervalos orientativos; ambas son actividades documentales y no exigen intervención.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

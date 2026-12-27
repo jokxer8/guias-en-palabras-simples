@@ -69,27 +69,27 @@ if (typeof distancia === "number") ...
 <details>
 <summary>Pista 1</summary>
 
-No uses verdad lógica para distinguir cero
+Recuerda que el cero es un dato numérico y que la primera condición verdadera decide la rama que se ejecuta.
 
 </details>
 
 <details>
 <summary>Pista 2</summary>
 
-null debe producir el mismo mensaje que "cerrado"?
+Con contador = 0, qué ocurre en la primera comparación y se llega a la segunda?
 
 </details>
 
 <details>
 <summary>Pista 3</summary>
 
-Construye cuatro filas por tipo y resultado
+Compara el orden de las condiciones con la tabla de 0,8, texto y null. Conserva las ramas cuyo comportamiento ya es válido.
 
 </details>
 
 <details>
 <summary>Pista 4</summary>
 
-else if (valor === null) ...
+Identifica qué condición trata cero de manera especial y qué otra puede reconocer todos los números, dejándote decidir cuál conservar.
 
 </details>

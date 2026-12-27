@@ -40,7 +40,7 @@ $lt excluye extremo
 
 <details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Fichas50,100 true y130 false: cuál sale?
+Las fichas de 50 y 100 páginas están disponibles; la de 120 no lo está. ¿Por qué el rango por sí solo no basta?
 
 </details>
 
@@ -52,7 +52,7 @@ Combina disponibilidad y rango semiabierto
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): {paginas: {$gte:50,$lt:130}, disponible:true}
+Construye el objeto con `$gte: ___` y `$lt: ___`, y agrega por separado el requisito de disponibilidad. Escoge los límites de la ficha.
 
 </details>
 
@@ -78,7 +78,7 @@ Compara filtro con consulta completa de cuatro fichas
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): find({paginas:{$gte:...},disponible:true},{titulo:1,_id:0})
+`find({paginas:{$gte: ___,$lt: ___}, disponible: ___},{titulo:1,_id:0})`: completa los límites, luego cambia solo el criterio de páginas para la prueba sin coincidencias.
 
 </details>
 

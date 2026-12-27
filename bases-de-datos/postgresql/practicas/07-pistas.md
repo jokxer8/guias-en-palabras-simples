@@ -26,7 +26,7 @@ Numera por zona y desempata IDs2 y4
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): ROW_NUMBER() OVER(PARTITION BY zona ORDER BY monto DESC,id)
+`ROW_NUMBER() OVER(PARTITION BY ___ ORDER BY monto ___,id)`: decide grupo y dirección principal antes de comparar el empate.
 
 </details>
 

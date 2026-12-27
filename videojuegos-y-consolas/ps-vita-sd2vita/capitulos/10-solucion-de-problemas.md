@@ -74,8 +74,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Ficha indica nombre de archivo ausente pero catálogo visible. Escribe dos hipótesis y qué inventario pedirías sin actuar.
-- **7 días:** resuelve [el caso de recuperación del módulo 02](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-02) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Fichas A medio no visible; B medio visible pero faltan dos nombres en el inventario; C icono vuelve a figurar con el medio original. Escribe por ficha síntoma, dos posibles explicaciones y una evidencia distinta para descartar alguna, sin tocar el equipo.
+- **30 días:** Diagnostica y transfiere. Un diagnóstico propone una misma reparación para A, B y C porque «todo empezó al cambiar tarjeta». Reescríbelo como tres ramas independientes en una tabla, indica en qué rama falta identificación del medio, en cuál comparación de contenido y en cuál información de asignación. Añade una condición de parada común.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-10). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

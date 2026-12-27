@@ -18,7 +18,7 @@ Consulta después de intentar. Las comprobaciones descritas son resultados model
 <details>
 <summary>Ver razonamiento, error y comprobación</summary>
 
-[1,2,3a,3b]. Conservar ambas etiquetas prueba que ni se perdió duplicado ni se invirtió empate. Repite [2a,1,2b].
+[1,2,3b,3a]. El primer 3 es b porque llegó antes; ordenar las letras pondría a antes de b y no cumpliría. Conserva las cuatro fichas, verificando que [3b,2,3a,1] no se altere si trabajas con una copia. Prueba otra entrada [2b,1,2a] y revisa cuál 2 debe encontrarse primero al buscar por valor.
 
 </details>
 
@@ -27,6 +27,6 @@ Consulta después de intentar. Las comprobaciones descritas son resultados model
 <details>
 <summary>Ver razonamiento, error y comprobación</summary>
 
-Con >= se invierte a,b; con > queda [2a,2b]. Ambos ordenan números, solo el segundo cumple estabilidad. Repite [1a,2,1b].
+En [2b,2a], con parada estricta `anterior < actual` la igualdad es falsa y el bucle mueve 2b: termina [2a,2b]. Con parada `anterior ≤ actual`, la igualdad detiene el movimiento y queda [2b,2a]. Ambas listas numéricas aparentan estar ordenadas; solo la segunda conserva el orden de llegada. Repite [1b,2,1a] y luego [3,2,1]; explica por qué sin empates no detectarías el defecto.
 
 </details>

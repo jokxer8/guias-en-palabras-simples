@@ -30,7 +30,7 @@ Anota contenido en etiqueta y en rama tras cambiar a cuatro.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git show etiqueta:archivo; git show HEAD:archivo
+Completa `git show …:archivo` dos veces, una para la etiqueta y otra para la revisión actual; explica qué pregunta responde cada consulta.
 
 </details>
 

@@ -30,7 +30,7 @@ Consulta diff normal y staged sin ejecutar add.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git diff -- tareas.txt; git diff --staged -- tareas.txt
+Completa dos consultas: `git diff -- tareas.txt` y `git diff … -- tareas.txt`; decide en cuál esperas ver Papel y en cuál ninguna línea.
 
 </details>
 
@@ -60,7 +60,7 @@ Registra el estado en tres columnas: historial, selección, trabajo.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-diff normal = trabajo menos selección; staged = selección menos historial.
+Dibuja trabajo, selección e historial como tres columnas. Une cada comparación con sus dos columnas, y escribe qué línea pertenece a cada diferencia.
 
 </details>
 
@@ -90,6 +90,6 @@ Comprueba diff staged antes de commit y normal después.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git diff --staged; git commit -m 'Añade Papel'; git log -2 --oneline; git diff
+Primero mira la selección. Si contiene solo la edición aprobada, completa `git … -m '…'`, registra y vuelve a comparar historial, selección y trabajo para justificar que Lápiz queda pendiente.
 
 </details>

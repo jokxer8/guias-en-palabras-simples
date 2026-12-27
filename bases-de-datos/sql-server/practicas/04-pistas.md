@@ -26,7 +26,7 @@ Registra recepción y fecha de vencimiento
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): DATEADD(day,2,@recepcion)
+`DATEADD(day,___,@recepcion)`: completa plazo y anticipa cuándo vence.
 
 </details>
 

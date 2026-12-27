@@ -22,6 +22,10 @@ Un **issue** es una ficha para seguir una tarea, un error o una mejora. Si el re
 
 ![Maqueta de un issue abierto con el título Agregar un ejemplo al README, número 1 y criterio de cierre.](../../../assets/ejemplo-issue.svg)
 
+Antes de registrar una incidencia con un enlace, repasa [archivo y sección en el capítulo 01](01-repositorio-y-readme.md#cómo-llegar-a-otro-archivo-o-a-una-sección). Supón que en la maqueta existe `docs/guia.md`, con las secciones «Mapa» y «Uso». Desde el README hay dos referencias: `docs/guia.md#uso` y `docs/otra-guia.md` (este segundo archivo no existe). Predice qué parte falla en cada una. Después, imagina que una tercera referencia abre `docs/guia.md#mapas`. El archivo existe, pero el fragmento no coincide con ningún encabezado. Si solo compruebas que abre el archivo, puedes confundir ese caso con un éxito.
+
+Para reproducirlo, anota ruta, fragmento (si existe), rama seleccionada, resultado observado y encabezado esperado. En la maqueta puedes contrastar esos datos en la lista de archivos y títulos; con acceso a tu repositorio, abre primero el archivo, luego pulsa el enlace de la portada y comprueba a qué encabezado llega. No atribuyas el fallo a los permisos si solo conoces el texto del enlace.
+
 Un criterio de cierre es una prueba que puedes expresar sin depender de quién haga el trabajo. «Que quede bonito» no da esa prueba. «Que desde la portada se pueda abrir el ejemplo y leer cómo usarlo» sí permite comprobar el resultado.
 
 ## 1. Crear una ficha de trabajo (issue)

@@ -26,7 +26,7 @@ Registra Ana, Luis con espacios y espacios solos en una tabla; separa saludo de 
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Guarda lo escrito con `input()` y quita espacios. Comprueba si el resultado es vacío. Muestra un saludo o un aviso, no ambos.
+Completa `nombre = input(...).___()`. Después elige una condición sobre ese dato para separar los dos mensajes.
 
 </details>
 
@@ -53,7 +53,7 @@ Prepara dos cantidades por caso; calcula cada subtotal con los precios fijos de 
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Convierte cada entrada por separado. Multiplica cada cantidad por su precio y suma los subtotales solo si ambas cantidades son no negativas. Usa `try` y `except ValueError` para entradas no enteras.
+Organiza un `try:` con las dos conversiones, una condición que compruebe ambos signos y un `except ...:`. Decide qué tipo de error tratar y cómo calcular los subtotales aceptados.
 
 </details>
 
@@ -80,7 +80,7 @@ Dibuja tres rutas para una cantidad entera: no positiva, más de 12, y dentro de
 
 <details><summary>Pista 4 · Estructura</summary>
 
-Comprueba primero si la solicitud es menor o igual a cero. Después si supera 12. Si no, calcula la diferencia. Exactamente 12 es válido.
+Completa `if solicitud __ 0:` y `elif solicitud __ 12:`; elige los operadores, los mensajes de rechazo y la operación de la alternativa. La conversión del texto tiene su propio control de error.
 
 </details>
 

@@ -86,9 +86,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Ficha lunes 5 y martes 2 préstamos: bosqueja tabla y total; cambia lunes a 6 en copia y predice cambio.
-- **7 días:** resuelve la recuperación de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4), indicando qué parte aplica a Ficha, tabla, cálculo y documentación.
-- **30 días:** completa la transferencia de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Ficha lunes 5 y martes 2 préstamos: bosqueja tabla y total; cambia lunes a 6 en copia y predice cambio. Explica cómo la unidad permite leer el total.
+- **7 días:** Ficha ficticia con tareas A=3 minutos y B=5 minutos. Organiza dos filas de una tabla, total y portada simple; distingue columna de unidad.
+- **30 días:** Una ficha mezcla minutos y horas en una sola suma. Con A=3 minutos y B=5 horas, explica qué debe etiquetarse o distinguirse antes de calcular; no cambies valores de origen.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-13).
 
 [Pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 

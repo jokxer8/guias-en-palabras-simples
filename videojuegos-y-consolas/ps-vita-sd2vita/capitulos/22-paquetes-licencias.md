@@ -55,8 +55,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Una app libre lista contenido no autorizado: explica por qué la licencia de la app no demuestra permiso de esos elementos.
-- **7 días:** resuelve [el caso de recuperación del módulo 03](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-03) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Tres fichas inventadas: herramienta libre con licencia disponible, material propio de procedencia registrada, entrada de catálogo visible cuyo derecho de uso no consta. Clasifica por separado acceso técnico, herramienta y autorización de cada elemento.
+- **30 días:** Diagnostica y transfiere. Una ficha comercial anuncia «catálogo visible y aplicación libre = contenido permitido». Redacta un criterio de aceptación documental que rechace esa inferencia y enumere qué permisos faltan para cada elemento no confirmado. No accedas al catálogo ni instales archivos.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-22). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

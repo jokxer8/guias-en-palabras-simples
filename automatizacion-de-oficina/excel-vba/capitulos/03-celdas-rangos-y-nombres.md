@@ -122,9 +122,10 @@ Fuentes: [Worksheet.Range](https://learn.microsoft.com/en-us/office/vba/api/exce
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** En hoja de práctica A1=8 y A2=3; predice la suma y qué dirección corresponde a Cells(2,1).
-- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a Range, Cells y nombre de rango.
-- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** En hoja de práctica A1=8 y A2=3; predice la suma y qué dirección corresponde a Cells(2,1). Explica qué significan las dos coordenadas de Cells.
+- **7 días:** Una hoja ficticia tiene B2=4 y B4=7; expresa ambas referencias con Range y Cells, lee los valores y calcula su suma. No uses filas futuras.
+- **30 días:** Al leer una cantidad que debía estar en B4, el código usa Cells(2,4). Dibuja filas 2/4 y columnas B/D, identifica el cruce erróneo y corrige sin tocar las otras celdas.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-03).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

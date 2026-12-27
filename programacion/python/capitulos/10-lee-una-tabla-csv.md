@@ -43,7 +43,7 @@ Si divides una fila simplemente por cada coma, puedes romper un nombre que conti
 
 ### ¿Para qué?
 
-Separar registros completos de los que requieren revisión antes de utilizarlos. «Completa» significa aquí exactamente dos campos no vacíos. No significa que la cantidad sea un entero válido ni que esté dentro de un rango. En este capítulo no comprobamos cantidades numéricas, espacios en blanco, encabezados ni todos los formatos CSV posibles.
+Separar registros completos de los que requieren revisión antes de utilizarlos. «Completa» significa aquí exactamente dos campos no vacíos. No significa que la cantidad sea un entero válido ni que esté dentro de un rango. El ejemplo básico solo comprueba dos campos no vacíos. El puente anterior y las prácticas intermedia y difícil extienden esa regla a blancos y cantidades numéricas; no abordamos todos los formatos CSV posibles ni encabezados en estas actividades.
 
 ### ¿Cómo?
 

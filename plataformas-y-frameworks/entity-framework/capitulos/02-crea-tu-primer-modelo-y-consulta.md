@@ -7,34 +7,80 @@ Una sala de lectura quiere registrar una ficha sencilla y recuperarla al instant
 
 ### Antes de continuar
 
-**Requisitos:** Proyecto aislado de .NET Framework 4.8, EF6 y LocalDB según 02, exclusivamente un catálogo nuevo de prueba. Para ejercicios en papel no hace falta instalar nada.
+**Requisitos y dos recorridos:** Para estudiar en papel solo necesitas las ideas del capítulo 01. Para ejecutar necesitas [la preparación del entorno](../PREPARA-TU-ENTORNO.md): Windows de laboratorio, proyecto C# .NET Framework 4.8, paquete EF6 y LocalDB ya disponibles o autorizados. Si faltan, sigue el recorrido conceptual y marca ejecución pendiente.
 
-**Recupera sin mirar:** Recuerda objeto, fila, Id, contexto y diferencia memoria/disco. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+**Recupera sin mirar:** Una obra representada por un objeto tiene un título y una clave. ¿En qué se distingue ese objeto de una fila en una base? Explica tu respuesta con una ficha dibujada.
 
-**La regla que vamos a investigar:** Add prepara inserción y SaveChanges persiste; nuevo contexto confirma.
+**Objetivo de hoy:** diferenciar agregar una entidad, confirmar cambios y comprobar la persistencia desde otro contexto del mismo catálogo. Una aplicación no debe afirmar que guardó una ficha solo porque la tiene en memoria.
 
-## Las piezas que vas a usar
+## 1 · Reconoce qué cambia
 
-- Trabaja con `class` (declara una clase) y llaves `{ }` (delimitan bloques). `public` permite acceder desde otros tipos. `int` es entero, `string` texto y `void` indica que un método no devuelve un dato. `static void Main()` inicia el programa sin recibir parámetros.
-- Las propiedades usan `get;` para leer y `set;` para asignar. `Id` se reconoce, por convención Code First, como clave. El proveedor de SQL Server puede generar automáticamente la clave entera.
-- Los dos puntos `:` en `TallerContext : DbContext` expresan que la primera clase hereda de la segunda. El constructor tiene el mismo nombre de su clase y `: base(conexion)` pasa su cadena de conexión a DbContext. `DbSet<Obra>` usa los signos menor y mayor para indicar el tipo de entidad del conjunto.
-- `using System;` y `using System.Data.Entity;` permiten emplear tipos de esos espacios de nombres. Dentro de Main, `using (var db = new TallerContext(conexion))` tiene otro propósito: liberar los recursos del contexto al cerrar las llaves. `var` deja que el compilador deduzca el tipo; `new` crea un objeto.
-- El punto accede a propiedades o métodos; los paréntesis sirven para una llamada y contienen argumentos. `Guid.NewGuid().ToString("N")` genera un identificador y lo convierte a texto sin guiones. `+` une dos cadenas. `=` asigna; el punto y coma termina una instrucción. Las comillas delimitan una cadena; la `@` antes de ellas conserva la barra inversa sin duplicarla. `Data Source=(localdb)\MSSQLLocalDB` elige la instancia local de SQL Server Express; los paréntesis son parte de su nombre en la cadena, no una llamada C#. `Initial Catalog` indica el nombre de base; `Integrated Security=True` usa la identidad Windows, no una contraseña. Los signos de punto y coma dentro de la cadena separan opciones; el igual de esas opciones asigna valores de conexión, no variables C#.
-- `Database.SetInitializer` establece la estrategia de inicialización. `new CreateDatabaseIfNotExists<TallerContext>()` crea solo si falta la base; no elijas inicializadores que borran. `new Obra { Titulo = "Luz del mar" }` crea un objeto y establece su título. `Add` registra la entidad para inserción. `SaveChanges()` solicita confirmar cambios en la base; un objeto agregado aún no es una fila confirmada.
-- `foreach (var obra in db.Obras)` recorre las entidades obtenidas, una por una. `in` indica el conjunto recorrido; `Console.WriteLine()` muestra lo entregado.
+Piensa en una tarjeta sobre un escritorio y un archivo de tarjetas guardado. La tarjeta todavía en tu mano no demuestra que la guardaste en el fichero. En EF6 distinguimos tres operaciones:
 
+| Operación | Qué representa |
+|---|---|
+| `Add` | El contexto registra la intención de agregar el objeto. |
+| `SaveChanges()` | Solicita confirmar los cambios en la base; puede fallar. |
+| Consulta con contexto nuevo del mismo catálogo | Busca lo que se conservó, sin confiar en el objeto del contexto anterior. |
 
-### ¿Por qué?
+Una instancia nueva por sí sola no garantiza que estés consultando el mismo catálogo. El nombre de base debe coincidir.
 
-Una aplicación no debe declarar que guardó datos simplemente porque existen en memoria.
+## 2 · Observa y predice, sin abrir el programa completo
 
-### ¿Para qué?
+Usa tres tarjetas ficticias: A «Luz», B «Sol» y C «Mar». A se agregó y su guardado fue confirmado; B se agregó pero no se llamó a SaveChanges; C nunca se agregó.
 
-Para observar cómo Code First relaciona una clase con una tabla, guarda un objeto y permite leerlo después.
+Dibuja una columna para memoria y otra para base. Anota dónde está cada tarjeta y qué esperas recuperar desde otro contexto del mismo catálogo. Luego lee el fragmento mínimo: **pertenece al contexto ya preparado**; no es un programa autónomo.
 
-## Del ejemplo a una hipótesis
+~~~csharp
+db.Obras.Add(new Obra { Titulo = "Luz" });
+db.SaveChanges();
+~~~
 
-**Predice primero:** Predice qué observarás en contexto nuevo tras guardar una fila en catálogo aislado. Guarda tu hipótesis antes de abrir el ejemplo.
+`db` representa el contexto; el punto permite acceder a su conjunto `Obras`. Una obra nueva se crea con `new Obra { ... }`, las llaves del inicializador asignan el título y el punto y coma cierra cada instrucción. Add prepara la inserción, SaveChanges pide guardarla. No supongas que la llamada tuvo éxito si el motor informa un error.
+
+<details><summary>Contrasta tu predicción de las tres tarjetas</summary>
+
+Solo A debe aparecer en otra consulta del mismo catálogo: está confirmada. B y C existen como objetos de la explicación, pero no como nuevas filas confirmadas. Esta es una predicción conceptual, no una prueba ejecutada.
+
+</details>
+
+## 3 · Modifica y completa antes del modelo
+
+En el fragmento de A, cambia el título a «Nube». Después completa mentalmente esta secuencia: preparar una obra «Río»; abrir otro contexto del mismo catálogo sin confirmar; decidir si se recuperará «Río» y qué llamada faltó. Anota una hipótesis y la forma de comprobarla con otro contexto. No ejecutes estos fragmentos de forma aislada.
+
+## 4 · Prepara el laboratorio solo si está disponible
+
+La capacidad protagonista son las tres operaciones anteriores. La infraestructura que permite probarlas es auxiliar: clase, constructor, conexión y proyecto. No necesitas aprenderla toda de memoria para entender A, B y C. Si no conoces C#, refuerza [clases, propiedades y objetos](../../../programacion/csharp/capitulos/07-representa-tareas-con-clases.md), [métodos](../../../programacion/csharp/capitulos/05-divide-una-tarea-en-metodos.md) y [primer programa de consola](../../../programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md). Para comprender una fila consultada, revisa [columnas de una tabla SQL](../../../bases-de-datos/sql/capitulos/01-elige-columnas-de-una-tabla.md). Puedes seguir leyendo mientras ese refuerzo queda pendiente.
+
+Lee las tres etapas siguientes por separado; solo abre la que necesites para interpretar el modelo completo.
+
+<details><summary>Etapa A · Forma de la entidad y contexto</summary>
+
+**Entidad:** `class` declara una clase (una forma de objetos) y `{ }` delimitan su bloque. `public` permite acceso desde otros tipos; `int` entero, `string` texto. Las propiedades utilizan `get;` para leer y `set;` para asignar. `Id` se reconoce por convención Code First como clave y el proveedor SQL Server puede generar automáticamente el valor entero.
+
+**Contexto:** `TallerContext : DbContext` significa que la clase TallerContext hereda del contexto EF6. El constructor tiene el nombre de su clase y `: base(conexion)` lleva su cadena de conexión a DbContext. Los signos `< >` de `DbSet<Obra>` indican que este conjunto guarda entidades de tipo Obra. Son elementos auxiliares ya preparados, no se pide rediseñarlos al comenzar.
+
+</details>
+
+<details><summary>Etapa B · Proyecto y conexión segura</summary>
+
+`using System;` y `using System.Data.Entity;` permiten usar sus tipos. `static void Main()` inicia el programa; `void` significa que no devuelve dato. Dentro de Main, `Guid.NewGuid().ToString("N")` produce un identificador nuevo sin guiones para no reutilizar una base de datos anterior; `+` une cadenas y `=` asigna. Las comillas delimitan el texto y la arroba `@"..."` permite conservar literalmente la barra inversa.
+
+La cadena de conexión es una dirección, no un algoritmo de guardado: `Data Source=(localdb)\MSSQLLocalDB` indica la instancia local, `Initial Catalog` el nombre y `Integrated Security=True` la identidad Windows; los puntos y coma separan opciones de conexión. Verifica ese destino antes de ejecutar; no uses servidor remoto ni credenciales.
+
+`Database.SetInitializer(new CreateDatabaseIfNotExists<TallerContext>())` selecciona una estrategia que crea la base si falta. No la sustituyas por un inicializador que borra.
+
+</details>
+
+<details><summary>Etapa C · Dos contextos y una lectura</summary>
+
+Dentro de Main, `using (var db = new TallerContext(conexion))` libera el contexto al terminar las llaves; `var` deduce el tipo y `new` construye el objeto. Los paréntesis delimitan la llamada y sus argumentos. El primer contexto agrega y confirma; el segundo recibe **la misma** cadena y consulta. Con `foreach (var obra in db.Obras)`, `in` indica la colección recorrida y `Console.WriteLine(obra.Titulo)` muestra cada título. No es requisito memorizar toda la infraestructura; señala en qué dos bloques ocurren guardado y lectura.
+
+</details>
+
+## 5 · Modelo completo del laboratorio
+
+Antes de abrirlo, registra tu predicción: ¿qué título aparecerá en el segundo contexto tras confirmar una obra? ¿qué cambiaría si omites SaveChanges?
 
 <details>
 <summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
@@ -124,7 +170,7 @@ Crea otra base desechable con una entidad `Herramienta` (Id entero y Nombre text
 
 En nueva base registra dos fichas de mismo nombre con Id autogenerados; muestra recuento y claves en contexto nuevo sin exigir orden.
 
-**Incidencia sin causa revelada:** Se recupera cero tras agregar objeto. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+**Incidencia sin causa revelada:** Caso ficticio de diagnóstico: el registro de la sesión de escritura indica catálogo `EF6Practica_Aula`, operación Add completada y confirmación de 1 cambio; la sesión de lectura indica catálogo `EF6Practica_Lectura`, consulta completada y 0 filas. Sin actuar sobre esos nombres ficticios, identifica qué evidencia necesitas comparar, escribe una hipótesis, un cambio aislado al modelo preparado y cómo comprobar que dos títulos iguales conservan dos claves distintas. Luego consulta las pistas o la rectificación.
 
 **Aceptación:** Comprueba nombre repetido con claves distintas, guarda y vuelve a consultar; documenta nombre de base, contexto y condición de guardado.
 
@@ -134,9 +180,10 @@ En nueva base registra dos fichas de mismo nombre con Id autogenerados; muestra 
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** En base ficticia imagina insertar «Lápiz» y «Regla», guardar solo la primera; predice qué permite recuperar nueva sesión y qué falta probar.
-- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a DbSet, Add, SaveChanges y nuevo contexto.
-- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** En base ficticia imagina insertar «Lápiz» y «Regla», guardar solo la primera; predice qué permite recuperar nueva sesión y qué falta probar. Explica cuál operación confirmó la escritura.
+- **7 días:** Sin ejecutar, dibuja la secuencia de tres obras: agregar A, confirmar A, agregar B sin confirmar. Abre otro contexto del mismo catálogo y predice qué recupera; C queda solo como una instancia local.
+- **30 días:** Una obra aparece en el primer proceso pero no en el segundo. Considera ausencia de SaveChanges y uso de catálogo distinto como hipótesis separadas; propone evidencia del catálogo y guardado sin alterar bases reales.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-02).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)

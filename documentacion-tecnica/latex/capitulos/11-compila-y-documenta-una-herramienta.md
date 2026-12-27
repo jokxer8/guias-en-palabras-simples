@@ -72,9 +72,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Diseña README para cartel.tex con requisito, orden y salida; si log señala error pero PDF existe, explica qué queda pendiente.
-- **7 días:** resuelve la recuperación de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3), indicando qué parte aplica a README, reconstrucción y registro.
-- **30 días:** completa la transferencia de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Diseña README para cartel.tex con requisito, orden y salida; si log señala error pero PDF existe, explica qué queda pendiente. Explica por qué abrir un PDF no prueba la compilación más reciente.
+- **7 días:** Paquete ficticio nota.tex y README: lista entrada, herramienta, comando de compilación, salida y cómo reconocer error; bosqueja revisión de log antes de distribuir.
+- **30 días:** El PDF abre, pero corresponde a una versión anterior y el último log tiene error. Diseña prueba de entrega reproducible que separa existencia del archivo de compilación exitosa.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-11).
 
 [Pistas](../practicas/11-pistas.md) · [Rectifica tu solución](../practicas/11-rectifica-tu-solucion.md)
 

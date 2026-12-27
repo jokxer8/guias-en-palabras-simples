@@ -112,8 +112,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Fichas «a.txt» vacía y «b c.txt» con tres saltos: predice cada fila y qué estado documentar si faltara la carpeta.
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** En una carpeta nueva con `fichas`, prepara «a b.txt» con dos saltos completos (una línea «uno», otra «dos») y «vacia.txt» vacía; añade un subdirectorio ficticio «carpeta.txt». Usa el informe.sh de la lección; genera dos salidas nuevas y compáralas. Antes de ejecutar, predice qué rutas se excluyen, el orden y los conteos.
+- **30 días:** Un informe indica 1 línea para una ficha que en pantalla parece mostrar dos renglones. En una copia de laboratorio prepara «a.txt» con bytes de `printf 'uno\ndos'` (sin salto final) y «b.txt» con `printf 'uno\ndos\n'`. Usa informe.sh y contrasta conteos. Decide si un informe de renglones requeriría otra regla; no modifiques los archivos originales ni declares fallo de wc -l.
+
+[Contrasta estos dos repasos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#capítulo-10). Los plazos son orientativos y comienzan al estudiar esta lección. La recuperación del módulo tiene su propio calendario a partir del cierre de todo el tramo.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

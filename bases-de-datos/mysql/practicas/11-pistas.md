@@ -52,7 +52,7 @@ Lee ambas bases por ID, compara columnas y claves
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT id,nombre FROM equipos ORDER BY id
+`SELECT ___,___ FROM equipos ORDER BY ___`: decide columnas y criterio estable; contrasta también las definiciones, no solo un conteo.
 
 </details>
 

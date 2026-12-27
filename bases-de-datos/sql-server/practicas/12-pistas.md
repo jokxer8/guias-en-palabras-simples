@@ -26,7 +26,7 @@ Construye vista sin coste_interno
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): CREATE VIEW dbo.insumos_almacen AS SELECT codigo,existencias FROM dbo.insumos
+`CREATE VIEW dbo.insumos_almacen AS SELECT ___, ___ FROM ___`: decide qué columnas mínimas necesita almacén e identifica tabla; omite datos internos.
 
 </details>
 

@@ -8,7 +8,7 @@ Realiza cada caso al terminar su tramo, con datos ficticios. Entrega predicción
 
 <a id="tramo-01-03"></a>
 
-[Volver al capítulo 03](capitulos/03-ignora-archivos-generados.md) · [Refuerzo 01](capitulos/01-primer-historial-local.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 04](capitulos/04-crea-una-rama-local.md)
+[Volver al capítulo 03](capitulos/03-ignora-archivos-generados.md) · [Refuerzo 01](capitulos/01-primer-historial-local.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 04](capitulos/04-crea-una-rama-local.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-01-03)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 
@@ -22,7 +22,7 @@ En carpeta desechable registra catalogo.txt con A y .gitignore con /salida/. Agr
 
 <a id="tramo-04-06"></a>
 
-[Volver al capítulo 06](capitulos/06-revierte-un-cambio-ya-registrado.md) · [Refuerzo 04](capitulos/04-crea-una-rama-local.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 07](capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md)
+[Volver al capítulo 06](capitulos/06-revierte-un-cambio-ya-registrado.md) · [Refuerzo 04](capitulos/04-crea-una-rama-local.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 07](capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-04-06)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 
@@ -36,7 +36,7 @@ En repositorio local desechable, base A contiene portada.txt: «Horario». El re
 
 <a id="tramo-07-10"></a>
 
-[Volver al capítulo 10](capitulos/10-entrega-y-recupera-una-version.md) · [Refuerzo 07](capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 11](capitulos/11-practicas-faciles-reconoce-que-guardo-git.md)
+[Volver al capítulo 10](capitulos/10-entrega-y-recupera-una-version.md) · [Refuerzo 07](capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 11](capitulos/11-practicas-faciles-reconoce-que-guardo-git.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-07-10)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 

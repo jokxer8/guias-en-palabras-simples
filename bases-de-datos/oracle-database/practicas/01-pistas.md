@@ -26,7 +26,7 @@ Pide solo atributo de esquema con encabezado
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT SYS_CONTEXT('USERENV','CURRENT_SCHEMA') AS esquema FROM DUAL
+`SELECT SYS_CONTEXT('USERENV', '___') AS ___ FROM DUAL;`: completa atributo y alias que corresponden al esquema.
 
 </details>
 
@@ -78,7 +78,7 @@ Compara ambas fichas autorizadas y registra dato faltante
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): Tabla: esquema / servicio / usuario / alcance
+Ficha por sesión: esquema ___ / servicio ___ / usuario ___ / conclusión sobre instancia ___. Selecciona qué atributos consultar y separa dato observado de dato deducido.
 
 </details>
 

@@ -2,7 +2,7 @@
 
 [Portada](README.md) · [Plan Maestro](PLAN-MAESTRO.md) · [Evaluaciones](EVALUACIONES-ACUMULATIVAS.md)
 
-Matriz de los conceptos protagonistas por capítulo (no inventario de cada símbolo). A = dominio requerido; B = herramienta auxiliar proporcionada; C = profundización opcional; D = futura, no requisito. «Evaluación» es el primer módulo acumulativo asignado para esta competencia, no certificación; el dominio exige resolver una actividad independiente. Las herramientas auxiliares no se califican como dominio.
+Matriz de los conceptos protagonistas por capítulo (no inventario de cada símbolo). A = dominio requerido; B = herramienta auxiliar proporcionada; C = profundización opcional; D = futura, no requisito. «Evaluación» es el primer módulo acumulativo asignado para esta competencia, no certificación; el dominio exige resolver una actividad independiente. Las herramientas auxiliares no se califican como dominio. **Orden didáctico excepcional de seguridad:** se estudia primero el [capítulo 12](capitulos/12-antes-de-cambiar-la-consola.md), luego el 01–04 antes del módulo 01. El número de capítulo refleja el historial editorial, no el orden de inicio. El detector numérico puede marcar el 12 como posterior al 04; la secuencia real lo sitúa antes, no requiere una tecnología futura.
 
 | Concepto y significado | Clase | Introducción, explicación y primer ejemplo | Primera práctica independiente | Primera evaluación acumulativa | Requisitos | Nivel previsto y evidencia |
 |---|---|---|---|---|---|---|

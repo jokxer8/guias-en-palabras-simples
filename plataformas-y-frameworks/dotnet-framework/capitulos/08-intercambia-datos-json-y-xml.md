@@ -138,9 +138,11 @@ Agrega propiedad Unidad y otra ficha con 0, serializa en carpeta única y prueba
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Ficha Tiza, 0, bolsa: predice qué miembros recupera JSON con DataMember y XML con propiedad pública, y qué faltaría al omitir atributo.
-- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a DataContract, DataMember, serialización JSON/XML.
-- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Ficha con Nombre=Tiza, Cantidad=0, Unidad=bolsa (las tres propiedades públicas con DataMember): predice qué miembros recupera JSON y XML, y qué faltaría en JSON al omitir DataMember de Unidad. Explica por qué verificar archivo y verificar sus campos son dos pruebas.
+- **7 días:** Ficha ficticia Nombre=Mapa, Cantidad=4 y Unidad="pieza". Declara las tres propiedades públicas y solo Nombre y Cantidad con DataMember; dibuja cuáles miembros viajan en JSON y cuáles en XML.
+- **30 días:** El archivo JSON existe pero Unidad no vuelve porque no estaba declarada para serialización. Distingue presencia de archivo de recuperación de cada miembro; revisa atributo y prueba relectura.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-08).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2) desde esa fecha. No empiezan al leer una lección previa.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)

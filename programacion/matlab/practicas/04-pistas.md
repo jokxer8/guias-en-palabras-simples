@@ -90,6 +90,6 @@ Usa dos acumuladores independientes
 <details>
 <summary>Pista 4</summary>
 
-if x > 3 ... elseif x == ...
+Dentro del bucle: if datos(i) ___ 3 ... end; otra condición independiente if datos(i) ___ 3 ... end. Elige qué comparación incrementa cada contador.
 
 </details>

@@ -73,8 +73,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Una copia documentada de 16 GB coincide en huella pero no hay prueba de apertura. Qué puedes afirmar?
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Corresponde a tres fichas inventadas: A 16 GB y huellas H1/H1, finalizada, sin reapertura; B 16 GB y H1/H2; C 12 GB de un objetivo de 16, 75 %. Clasifica integridad, finalización y estado de restauración para cada una.
+- **30 días:** Diagnostica y transfiere. Un informe de respaldo externo equipara «mismo tamaño» con «recuperación asegurada». Usa A, B y C para diseñar un registro de copia y recuperación por etapas; decide cuáles pueden considerarse íntegras según la ficha y qué falta para afirmar restauración, sin escribir en tarjeta ni NAS.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-25). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

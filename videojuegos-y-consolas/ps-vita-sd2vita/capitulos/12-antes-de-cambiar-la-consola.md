@@ -72,8 +72,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Una cuarta ficha PCH-2000 con versión declarada, pero sin medio identificado: clasifícala y di qué falta antes de continuar.
-- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Fichas D: PCH-1000, versión 3.70 anotada, responsable confirma de fábrica; E: PCH-2000, versión 3.70 anotada, historial y medio desconocidos. Escribe una tabla de modelo, versión, preparación y dato pendiente. Decide cuál de las dos permite afirmar que la consola está de fábrica.
+- **30 días:** Diagnostica y transfiere. Un informe de recepción afirma «Las dos consolas de versión 3.70 están preparadas para SD2Vita». Corrige la afirmación usando las fichas D y E; redacta una pregunta distinta para el responsable de cada consola y una condición que detendría cualquier cambio.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-12). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

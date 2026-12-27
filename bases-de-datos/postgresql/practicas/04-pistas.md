@@ -26,7 +26,7 @@ Presenta original y recortado para cuatro filas
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT id,nombre,btrim(nombre) FROM solicitudes
+`SELECT id,nombre,___(nombre) FROM solicitudes`: elige la función que recorta espacios sin escribir.
 
 </details>
 
@@ -78,7 +78,7 @@ Compara dos listados y conserva cuatro filas
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): WHERE nombre IS NULL vs NULLIF(btrim(nombre),'') IS NULL
+`WHERE nombre IS NULL` frente a `WHERE NULLIF(btrim(nombre),'') IS ___`: completa el segundo predicado y decide qué filas se solapan.
 
 </details>
 

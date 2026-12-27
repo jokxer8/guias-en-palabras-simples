@@ -30,7 +30,7 @@ Ficha A sin iniciar, B se está redactando; coloca cada una.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-A: Pendiente; B: ...
+A: …; B: … . Justifica cada columna usando el dato de estado de la ficha.
 
 </details>
 
@@ -60,7 +60,7 @@ Datos: A sin editar, B redactada sin revisión, C enlace comprobado. Ordena tabl
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-A Pendiente; B En curso; C ...
+Ficha A → …, B → …, C → …; revisa si la evidencia permite avanzar cada una.
 
 </details>
 

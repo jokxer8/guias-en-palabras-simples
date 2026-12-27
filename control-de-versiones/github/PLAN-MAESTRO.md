@@ -14,7 +14,7 @@ Sigue 01 → 29. Si llegaste por un tema, consulta «De dónde vienes» antes de
 
 | Capítulos | Etapa | Señal de que puedes continuar |
 |---|---|---|
-| 01–04 | Abre tu proyecto y cambia un archivo | Puedes mostrar tu README, un issue y el cambio que lo cerró. |
+| 01–04 | Abre tu proyecto y cambia un archivo | Puedes mostrar tu README, distinguir ruta de fragmento, reproducir un enlace roto y demostrar el cambio que lo corrige. |
 | 05–06 | Organiza y publica una entrega | El tablero y la etiqueta muestran estados verificables. |
 | 07–10 | Aprende a leer herramientas sin depender de ellas | Distingues un paquete, un resultado de Actions y una respuesta documentada. |
 | 11–16 | Pasa del reporte a una mejora que se pueda repetir | Puedes reportar, revisar, citar una revisión, revertir, comparar entregas y preparar una plantilla. |
@@ -66,12 +66,12 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 
 **Prueba de continuidad:** si el lector se pierde al pasar del issue a una rama, del PR a su historial o de la etiqueta a la entrega, se corrige ese paso antes de ampliar la ruta.
 
-## Evaluación acumulativa 3.1
+## Evaluación acumulativa 3.2
 
 Al terminar cada tramo utiliza la [evaluación acumulativa](EVALUACION-ACUMULATIVA.md). Los nuevos retos de cada capítulo incluyen ayuda gradual y rectificación separadas. La secuencia y total de capítulos se mantienen; publicación, ejecución técnica y validación pedagógica son estados distintos.
 
 
-## Recorrido de comprobación 3.1
+## Recorrido de comprobación 3.2
 
 Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, vuelve al capítulo correspondiente e intenta el caso alternativo. No se bloquea el acceso a capítulos posteriores.
 
@@ -84,3 +84,9 @@ Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, v
 - [21–26 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-21-26); [inicio del tramo](capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md).
 
 [Matriz de conocimientos](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+
+## Contraprueba de la tercera auditoría
+
+El primer módulo enseña rutas y anclas antes del issue y la propuesta; cada tramo enlaza a su rectificación concreta. El [verificador de navegación](practicas/verificar_navegacion_3_2.py) comprobó 13 módulos de Git, GitHub y Algoritmia y ejecutó el modelo de enlace en repositorio Git local desechable. El contraste de secciones es una reproducción de la regla de encabezados sencillos, no certifica renderización de GitHub ni aprendizaje.
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

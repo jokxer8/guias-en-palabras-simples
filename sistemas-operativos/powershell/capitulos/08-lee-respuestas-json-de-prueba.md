@@ -103,9 +103,10 @@ Diseña un archivo de estado ficticio de una biblioteca con nombre y disponibili
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Analiza {"abierta":true,"plazas":0} frente a {"abierta":"true","plazas":0}, compara tipo y valor.
-- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a ConvertFrom-Json y tipos.
-- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Analiza {"abierta":true,"plazas":0} frente a {"abierta":"true","plazas":0}, compara tipo y valor. Explica por qué la cadena no representa booleano solo por su escritura.
+- **7 días:** Compara JSON {"activo":false,"cantidad":4} y {"activo":"false","cantidad":4}; identifica tipos de ambas propiedades y explica por qué texto no equivale a booleano.
+- **30 días:** Un reporte etiqueta activo porque la cadena "false" es no vacía. Diseña validación de tipo antes de decidir y prueba booleano false, string false y true.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-08).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

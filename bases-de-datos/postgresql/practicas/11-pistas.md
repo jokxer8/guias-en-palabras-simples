@@ -78,7 +78,7 @@ Compara conteos 4/3 y limitaciones de otros objetos
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT id,nombre FROM cajas ORDER BY id
+`SELECT ___,___ FROM cajas ORDER BY ___`: elige campos y orden, compara las dos bases tras añadir la fila al origen; no declares copia íntegra de infraestructura.
 
 </details>
 

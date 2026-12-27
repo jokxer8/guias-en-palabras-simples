@@ -52,7 +52,7 @@ Presenta solo confirmados con precio/nombre/fecha
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): WHERE precio IS NOT NULL
+`WHERE precio IS ___ NULL`: decide la condición que excluye ausencia sin excluir 0 y conserva los demás campos.
 
 </details>
 

@@ -78,7 +78,7 @@ Añade nota y tercera fila con dato de cupos, inspecciona anteriores
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): ALTER TABLE reservas_lab ADD COLUMN nota VARCHAR(60)
+`ALTER TABLE reservas_lab ADD COLUMN nota VARCHAR(60) ___`: decide si admite ausencia y verifica qué sucede al omitir el valor en una nueva fila; no intentes revertir DDL.
 
 </details>
 

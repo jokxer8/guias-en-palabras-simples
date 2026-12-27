@@ -30,7 +30,7 @@ Maqueta: antes enlace guia.md ausente; después docs/guia.md existe.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-− enlace anterior; + enlace ...; prueba abrir...
+− referencia …; + referencia …; destino y encabezado que necesitas comprobar … . Completa ambos lados de la diferencia.
 
 </details>
 

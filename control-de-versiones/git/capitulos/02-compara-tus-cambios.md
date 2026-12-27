@@ -83,7 +83,7 @@ flowchart LR
 
 ## Tres retos independientes
 
-Usa tareas.txt inicialmente con «Agenda»; parte de un commit limpio. En cada reto guarda nuevas líneas al final, no reemplaces el texto. Para el difícil reproduce exactamente el estado de la intermedia.
+Usa tareas.txt inicialmente con «Agenda»; parte de un commit limpio. En cada reto guarda nuevas líneas al final, no reemplaces el texto. Para el reto intermedio parte del estado final del fácil (Papel escrito pero todavía no preparado); para el difícil reproduce exactamente el estado de la intermedia.
 
 Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
@@ -108,7 +108,7 @@ Decide qué registrar si solo Papel está aprobado; comprueba el historial y el 
 - Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
 - 24 horas: Agrega «Pegamento» a lista registrada sin preparar, predice diff y staged.
 - 7 días: Prepara «Regla»; añade «Tijera» sin preparar; dibuja las tres versiones y las dos diferencias.
-- 30 días: Solo «Libro» está autorizado y «Goma» sigue en el editor; conserva prueba del próximo registro y la diferencia restante.
+- 30 días: Parte de un commit limpio con «Materiales» en tareas.txt. En el editor añade «Libro» y prepara el archivo; después añade «Goma» sin preparar de nuevo. La autorización cambia: solo «Goma» puede quedar pendiente para revisión, «Libro» sí se registra. Conserva el contenido del nuevo commit y la diferencia restante. Luego diagnostica qué pasaría si alguien ejecuta add otra vez antes del commit; no lo hagas sobre tu resultado válido.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
 

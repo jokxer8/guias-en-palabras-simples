@@ -90,7 +90,7 @@ Cuenta elementos aceptados/rechazados solo cuando el documento sea una lista.
 <details>
 <summary>Pista 4</summary>
 
-Dentro del recorrido prueba `isinstance(registro, dict) and 'producto' in registro`.
+Dentro del recorrido completa `isinstance(registro, ___) and ___ in registro`. Decide qué tipo puedes consultar con seguridad y qué clave exige el contrato.
 
 </details>
 

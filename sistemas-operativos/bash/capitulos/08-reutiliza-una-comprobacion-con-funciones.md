@@ -98,8 +98,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** En un laboratorio inventado, «a.txt» regular, «b.txt» directorio y «c.txt» ausente: clasifica sus códigos de -f y explica el límite.
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** En una carpeta nueva de práctica, prepara un archivo regular «acta final.txt» (un salto de línea), el propio directorio y una ruta «no existe.txt» inexistente. Define una sola regla de archivo regular y guarda el código de cada llamada antes de imprimir su nombre. Contrasta tipo y existencia; no borres nada.
+- **30 días:** Un operador cambió la función para comprobar siempre la primera ruta: `es_archivo_regular() { [[ -f "$laboratorio/acta final.txt" ]]; }`. Usa los tres objetos del repaso de 7 días en otro laboratorio y predice por qué el directorio y la ruta ausente podrían parecer archivos regulares. Restaura una sola función que reciba la ruta de cada llamada (`local ruta="${1-}"`) y verifica las tres respuestas. No uses archivos ajenos ni borres nada.
+
+[Contrasta estos dos repasos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#capítulo-08). Los plazos son orientativos y comienzan al estudiar esta lección. La recuperación del módulo tiene su propio calendario a partir del cierre de todo el tramo.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

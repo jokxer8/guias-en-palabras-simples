@@ -47,6 +47,20 @@ Carga una lista JSON, valida cada ID y actualiza solo el indicado. Escribe y vue
 
 </details>
 
+### Recurso auxiliar: conservar el archivo original
+
+Comparar una salida de consola con otra no demuestra integridad del archivo. Antes de probar el gestor, usa el explorador de archivos para copiar la fuente ficticia y renombra esa copia con un nombre como fuente-antes.json. No vuelvas a guardar esa copia en un editor. Tras ejecutar tu gestor, conserva fuente.json y fuente-antes.json en la misma carpeta; compáralos.
+
+Si necesitas verificar igualdad exacta de bytes, puedes copiar los dos archivos a un proyecto de consola separado para ejecutar este recurso de comprobación. `File.ReadAllBytes` lee el contenido sin escribir; devuelve una lista fija (arreglo) de bytes, las unidades que representa el archivo. `SequenceEqual` compara cada byte en orden y también el tamaño. No modifica ninguno. Es un auxiliar preparado, no se exige construir de memoria este comparador.
+
+~~~csharp
+byte[] antes = File.ReadAllBytes("fuente-antes.json");
+byte[] despues = File.ReadAllBytes("fuente.json");
+Console.WriteLine(antes.SequenceEqual(despues));
+~~~
+
+Si falta un archivo no tienes una comparación válida; conserva ambos archivos y comprueba en qué carpeta ejecutas la consola. Usa solo datos ficticios. Puedes emplear el mismo procedimiento con un candidato preexistente que no deba cambiar, ajustando ambos nombres a sus copias de práctica.
+
 ## Tres retos independientes
 
 Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.

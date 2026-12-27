@@ -86,11 +86,15 @@ Los tres retos anteriores son la práctica de este capítulo. Guarda las tres so
 
 [Pistas por reto](../practicas/16-pistas.md) · [Rectifica tu solución](../practicas/16-rectifica-tu-solucion.md)
 
+<details><summary>Evidencias técnicas (abre después de resolver)</summary>
+
 **Verificación:** Python 3.12.16 en Linux: 13 ejecuciones independientes de las soluciones con entradas de las tablas suministradas en memoria; 13 resultados correctos. Los mismos 13 casos se repitieron desde tres archivos físicos en carpetas temporales de Linux, enviando las entradas por la terminal del proceso; todas las salidas coincidieron. Windows/macOS pendientes.
 
 **Validación pedagógica:** pendiente de observación con estudiantes. Las comprobaciones técnicas conservadas corresponden al código de la solución, que no fue modificado en esta revisión.
 
 **Nueva comprobación reproducible (27 de diciembre):** 13 casos, incluyendo las pruebas unitarias correspondientes cuando aplican, comprobados en Linux. [Verificador 13–18](../../../herramientas/verificar_python_13_18.py). No se certifica aprendizaje ni otros sistemas.
+
+</details>
 
 Fuentes: [Control de flujo](https://docs.python.org/3/tutorial/controlflow.html) · [Funciones incorporadas](https://docs.python.org/3/library/functions.html).
 

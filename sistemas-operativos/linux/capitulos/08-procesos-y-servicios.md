@@ -82,8 +82,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Un proceso tiene PID 900 y unidad activa. Qué falta para comprobar que una página local contiene el texto esperado?
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Maqueta: dos ventanas bash con PID 125 y 231; diario-aula.service informa active y Main PID 500. Elige consultas del capítulo para comprobar cada dato y dibuja qué corresponde a proceso y unidad.
+- **30 días (repaso individual):** Programa instalado, aula.service inactive, otra ventana del programa posee PID 870. Una persona concluye que hay que reiniciar el servicio. Distingue programa, instancias y unidad e indica qué observación faltaría antes de decidir.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-08).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

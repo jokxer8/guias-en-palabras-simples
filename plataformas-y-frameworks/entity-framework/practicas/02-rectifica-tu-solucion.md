@@ -21,7 +21,7 @@ Se esperan dos nombres en cualquier orden, recuento 2; claves distintas. Si coun
 <details>
 <summary>Difícil · Nombre igual</summary>
 
-Dos nombres iguales, Id distintos (no presupongas números concretos). Cero filas puede ser ausencia de confirmación o base errónea; verifica ambos y no repitas inserción indiscriminada.
+Dos nombres iguales, Id distintos (no presupongas números concretos). Cero filas puede ser ausencia de confirmación o base errónea. En la ficha ficticia del capítulo consta un cambio confirmado pero los nombres de catálogo de escritura y lectura difieren. Revisa la misma cadena en los dos contextos antes de repetir la inserción. En una copia aislada, confirma dos altas y comprueba dos claves distintas con el mismo título. No presupongas que la confirmación de una fila implica dos guardadas ni que cero filas significa pérdida.
 
 </details>
 

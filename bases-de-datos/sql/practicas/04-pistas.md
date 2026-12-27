@@ -26,7 +26,7 @@ Filtra estado antes de agrupar y cuenta por sala
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): WHERE estado='hecha' GROUP BY sala
+`WHERE estado=___ GROUP BY sala`: elige el estado y una agregación que también cuente filas sin minutos.
 
 </details>
 
@@ -78,7 +78,7 @@ Contrasta filas y mediciones de Norte y Sur
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT sala,COUNT(*),COUNT(minutos) ... GROUP BY ...
+`SELECT sala,COUNT(___),COUNT(___) ... GROUP BY sala`: decide cuál cuenta todas las filas y cuál solo mediciones.
 
 </details>
 

@@ -11,7 +11,7 @@
 
 **Recupera sin mirar:** Recupera `boolean`, `number`, texto, cero y el significado de una unión. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
 
-**La regla que vamos a investigar:** Comprueba primero el valor ausente y luego el tipo; no sumes antes de estrechar.
+**La regla que vamos a investigar:** Distingue ausencia, número y texto antes de calcular. Puedes comprobar null primero o comprobar el tipo de número primero; lo importante es que las ramas no confundan cero con ausencia.
 
 ## Antes de escribir: no todos los datos permiten calcular
 
@@ -19,7 +19,7 @@ En un registro de pedidos una cantidad puede ser un número, el texto "Pendiente
 
 - Una **unión de tipos** permite alternativas. La barra vertical `|` entre tipos significa uno u otro; `number | string | null` permite números, texto o el valor especial `null` (ausencia explícita). No lleva comillas.
 - Una **condición** es una expresión verdadera o falsa. `===` comprueba igualdad estricta sin convertir tipos; no es `=`, que asigna. `typeof` pregunta la clase de un valor en ejecución y devuelve texto; compararlo con `"number"` permite reconocer números.
-- `if (condición) { ... }` ejecuta las instrucciones entre llaves si la condición es verdadera. Los paréntesis contienen la condición; las llaves delimitan el bloque. `else if` comprueba otra condición si la anterior fue falsa; `else` maneja los casos restantes. Los puntos suspensivos de la descripción son solo un marcador, no se escriben.
+- `if (condición) { ... }` ejecuta las instrucciones entre llaves si la condición es verdadera. Los paréntesis contienen la condición; las llaves delimitan el bloque. `else if` comprueba otra condición si la anterior fue falsa; `else` maneja los casos restantes. Los puntos suspensivos de la descripción son solo un marcador, no se escriben. Si la regla necesita una comparación numérica adicional, `<` significa menor que: `3 < 3` es falso, `2 < 3` es verdadero. Haz la comparación dentro de la rama que ya sabe que el dato es un número.
 - El **estrechamiento** es el refinamiento que realiza TypeScript cuando una condición descarta alternativas. Tras comprobar `typeof dato === "number"`, el bloque numérico puede usar el dato como número.
 - Utilizaremos `let` para cambiar un valor entre pruebas, `*` para multiplicar dos números y `console.log()` para mostrar el resultado. Las comillas indican texto; los dos puntos anotan tipos; el punto y coma termina las instrucciones.
 
@@ -98,7 +98,20 @@ Registra una distancia en kilómetros como número, "No recorrida" o null. Si es
 
 Un contador acepta número, «cerrado» o null: suma 5 solo a números, deja texto y distingue ausencia. Prueba 0, 8, cerrado, null.
 
-**Incidencia sin causa revelada:** Aparece «Sin registro» para cero. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+**Incidencia sin causa revelada:** el siguiente programa muestra «Sin registro» cuando el dato es 0. Cambia la inicialización para cada caso. Traza qué condición es verdadera primero, explica el síntoma y corrige el comportamiento con un cambio mínimo. No consultes la explicación antes de hacer el contraste.
+
+~~~typescript
+let contador: number | string | null = 0;
+if (contador === 0) {
+    console.log("Sin registro");
+} else if (typeof contador === "number") {
+    console.log(contador + 5);
+} else if (contador === null) {
+    console.log("Sin registro");
+} else {
+    console.log(contador);
+}
+~~~
 
 **Aceptación:** Entrega cuatro resultados y la condición que selecciona cada uno; demuestra que cero no se confunde con ausencia.
 
@@ -108,7 +121,7 @@ Un contador acepta número, «cerrado» o null: suma 5 solo a números, deja tex
 - Ahora: Distingue el cero numérico, una cadena y null antes de decidir qué operación corresponde. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Comprueba 0 y null con mensajes de existencia.
 - En 7 días: Para distancia 3,0,null,"Pendiente", muestra triple solo a número y aviso a null.
-- En 30 días: Un registro de minutos acepta 0,7,"cerrado",null; añade 2 solo a números, verifica mensajes.
+- En 30 días: un control de temperatura recibe `null` (sensor sin lectura), texto `"Mantenimiento"`, o una temperatura numérica. Las inferiores a 0 deben mostrar «Bajo cero», las de 0 o más «Lectura disponible», el texto se conserva y null muestra «Sin registro». Usa una decisión numérica dentro de la rama numérica, no conviertas la ausencia en cero. Predice −1, 0, 8, «Mantenimiento» y null; [rectifica](../practicas/04-rectifica-tu-solucion.md#repaso--temperatura) tras comprobar.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)

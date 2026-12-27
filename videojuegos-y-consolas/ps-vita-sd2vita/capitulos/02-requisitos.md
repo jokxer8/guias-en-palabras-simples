@@ -72,8 +72,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Original hipotética contiene 12 GB y se proponen 8 GB libres: identifica requisito incumplido y qué debe permanecer intacto.
-- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Ficha de migración: original contiene 18 GB, nueva 64 GB, el PC A dispone de 20 GB libres y el PC B de 10 GB; no existe aún verificación de copia externa. Decide qué requisito de capacidad cumple cada PC y qué requisito sigue pendiente para ambos.
+- **30 días:** Diagnostica y transfiere. Un compañero propone liberar espacio usando como única copia la tarjeta nueva porque cabe todo. Redacta un esquema con tres ubicaciones distintas y una decisión de parada; explica cómo cambia la decisión si la nueva tiene espacio, pero no existe copia fuera de original y destino.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-02). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

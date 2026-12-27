@@ -30,7 +30,7 @@ Registra máximo después de cada lectura -9,-2,-7.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-máximo ← primer valor; si actual > máximo: máximo ← ...
+máximo ← …; si actual … máximo: actualizar …; comprueba cuál inicio funciona con todos los valores negativos.
 
 </details>
 

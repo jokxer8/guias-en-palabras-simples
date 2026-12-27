@@ -83,8 +83,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Ficha con 4 GB libres, archivo modo solo lectura y servicio activo: redacta tres conclusiones acotadas y una afirmación que no se puede hacer.
-- **7 días:** resuelve [el caso de recuperación del módulo 07](../EVALUACIONES-ACUMULATIVAS.md#recuperación-07) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-07) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Inventario: Debian invitado, nota.txt modo -r--r-----, terminal PID 411, df 12 GB libres y no se pudo consultar ip. Haz ficha de cuatro observaciones e indica qué dato falta para comprobar red.
+- **30 días (repaso individual):** Una persona afirma «Linux funciona y tiene red» porque ve 12 GB libres y una entrada antigua del diario; no hay consulta de interfaz ni ruta por defecto. Identifica observaciones para comprobar configuración y alcance real, sin cambiar sistema.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-19).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

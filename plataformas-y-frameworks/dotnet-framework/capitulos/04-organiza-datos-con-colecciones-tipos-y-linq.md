@@ -112,9 +112,11 @@ Un lote [8,2,8,0,1] pide menores o iguales a 2 ordenados; luego límite -1; just
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Filtra [9,2,5,2] por <=5 y ordena; compara duplicados y recuento cuando límite es 1.
-- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a List, Where, OrderBy y Count.
-- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Filtra [9,2,5,2] por <=5 y ordena; compara duplicados y recuento cuando límite es 1. Explica por qué ordenar no elimina repetidos.
+- **7 días:** Lista [4,2,4,7]; filtra hasta 4, ordena y cuenta. Distingue posición de valor para los dos 4.
+- **30 días:** Un reporte elimina duplicados al ordenar y muestra 2,4 en lugar de mantener ambos 4. Identifica la operación extra indebida y prueba la cantidad correcta.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-04).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1) desde esa fecha. No empiezan al leer una lección previa.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)

@@ -26,7 +26,7 @@ Filtra papel y registra métricas antes de índice
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): db.fichas.find({categoria:'papel'}).explain('executionStats')
+`db.fichas.find({categoria: ___}).explain('executionStats')`: completa el valor y registra IDs devueltos, sin confundirlos con examinados.
 
 </details>
 
@@ -52,7 +52,7 @@ Compara los IDs reales, no solo el plan
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): db.fichas.createIndex({categoria:1})
+`db.fichas.createIndex({___:1})`: identifica el campo que filtra la consulta y compara sus métricas antes/después.
 
 </details>
 
@@ -78,7 +78,7 @@ Registra examined y returned por filtro en colección nueva
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): find({sala:'Norte'}).explain('executionStats')
+`find({___: ___}).explain('executionStats')`: repite para ambos campos, manteniendo los mismos criterios; no fuerces índice ni deduzcas tiempos.
 
 </details>
 

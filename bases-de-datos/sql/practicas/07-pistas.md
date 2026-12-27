@@ -78,7 +78,7 @@ Prueba un EXISTS por estado y contrasta con no abierta
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): WHERE EXISTS(...) AND EXISTS(...)
+`WHERE EXISTS(... estado=___) AND EXISTS(... estado=___)`: completa en cada subconsulta la condición de enlace y un estado distinto. Explica si un equipo sin abiertas cumple ambas.
 
 </details>
 

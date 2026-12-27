@@ -80,8 +80,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** 11:05 un aviso y 11:30 estado activo: registra dos hipótesis y una consulta que distinguiría estado de resultado.
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Diario A: 08:00 «se inició» y 08:05 «advertencia»; a las 09:00 estado active. Unidad B no permite leer diario. Escribe nota por unidad separando hora, mensaje, estado presente y acceso; indica consulta filtrada.
+- **30 días (repaso individual):** Un informe combina aviso del arranque anterior a las 17:00 con unidad activa hoy a las 10:00 y concluye «la advertencia continúa». Diseña dos observaciones para comprobar hipótesis, sin reiniciar ni publicar datos privados.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-09).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

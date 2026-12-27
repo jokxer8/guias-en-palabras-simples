@@ -66,8 +66,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Ficha «Editor C», licencia no anotada y autor declarado: qué requisito aún falta antes de considerar su uso?
-- **7 días:** resuelve [el caso de recuperación del módulo 03](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-03) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Aplica y combina. Inventario ficticio: archivo Analizador.vpk con autor y licencia registrados, notas propias en notas.txt y Utilidad.vpk de fuente desconocida; no hay aplicación visible en la ficha. Clasifica instalador, datos y estado de procedencia; separa qué demuestra el nombre de archivo de qué demuestra la licencia.
+- **30 días:** Diagnostica y transfiere. Un inventario afirma «VPK copiado = aplicación instalada y autorizada». La ficha solo registra nombre, versión y carpeta; autor/licencia ausentes e interfaz no observada. Corrige la afirmación en tres columnas (paquete, instalación, autorización), añade qué datos pedirías y deja estado pendiente sin ejecutar nada.
+
+[Contrasta ambos casos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#repasos-13). Estos intervalos parten de esta lección; no requieren terminar el módulo ni acceder a medios reales.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

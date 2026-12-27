@@ -9,7 +9,19 @@ Consulta después de intentar. Las comprobaciones descritas son resultados model
 <details>
 <summary>Ver razonamiento, error y comprobación</summary>
 
-Un ejemplo válido: # Catálogo de libros; ## Qué encontrarás; «Fichas de préstamos ficticios». Si ambos llevan #, la jerarquía no distingue sección subordinada. Repite catálogo de plantas.
+Una posibilidad de respuesta, con título y sección elegidos para el catálogo:
+
+```markdown
+# Catálogo de libros
+
+[Ver fichas](#fichas)
+
+## Fichas
+
+Fichas de préstamos ficticios.
+```
+
+Comprueba que los dos # del subencabezado no se confunden con el # dentro del destino. Si escribes otro encabezado, cambia el fragmento y asegúrate de que llega al título correcto; no es suficiente que se mantenga abierto el mismo archivo. Repite con el catálogo de plantas y la sección «Cuidados básicos» sin mirar la solución.
 
 </details>
 

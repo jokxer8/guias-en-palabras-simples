@@ -168,9 +168,10 @@ Crea dos usuarios, dos cursos: A ambos, B solo primero; añade un Manual y dos r
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Dibuja usuarios U1/U2, cursos C1/C2, enlaces U1-C1,U1-C2,U2-C2 y Manual R1, recurso R2; recuenta por curso y tipo.
-- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Muchos-a-muchos, tabla de unión y herencia TPH.
-- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Dibuja usuarios U1/U2, cursos C1/C2, enlaces U1-C1,U1-C2,U2-C2 y Manual R1, recurso R2; recuenta por curso y tipo. Explica cómo se distinguen participantes de vínculos.
+- **7 días:** Cursos 10/20 y alumnos 1/2, vínculos 1–10, 1–20, 2–20. Un recurso es Manual y otro es otro subtipo; dibuja tabla de unión y conteos.
+- **30 días:** El listado cuenta tres vínculos como tres alumnos distintos. Identifica la entidad y la participación; plantea consulta conceptual con dos conteos diferentes sin inventar otra inscripción.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-06).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)

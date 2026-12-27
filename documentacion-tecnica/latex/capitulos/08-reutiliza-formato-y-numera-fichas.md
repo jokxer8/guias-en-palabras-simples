@@ -79,9 +79,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Tres fichas A,B,C usando contador. Inserta D antes de B y predice números; cambia etiqueta a Visita una sola vez.
-- **7 días:** resuelve la recuperación de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3), indicando qué parte aplica a newcommand, argumento y contador.
-- **30 días:** completa la transferencia de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Tres fichas A,B,C usando contador. Inserta D antes de B y predice números; cambia etiqueta a Visita una sola vez. Explica qué elimina el contador del trabajo manual.
+- **7 días:** Crea tres fichas con contador y formato compartido; agrega una antes de la segunda, predice numeración y explica una única modificación para el rótulo.
+- **30 días:** El autor escribió números 1,2,3 a mano en cada ficha. Al insertar una queda repetido 2. Propón sustituir los números escritos por el contador y probar cuatro fichas.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-08).
 
 [Pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
 

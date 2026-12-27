@@ -26,7 +26,7 @@ Inserta 3 y4 sin estado, observa etiquetas
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): INSERT INTO estaciones(id,plazas) VALUES(3,2),(4,0)
+`INSERT INTO estaciones(id,plazas) VALUES(3,___),(4,___)`: recupera los valores de las fichas, omite el estado y comprueba sus etiquetas.
 
 </details>
 

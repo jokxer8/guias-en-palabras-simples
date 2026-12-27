@@ -78,7 +78,7 @@ Compara filtros, intenta ID repetido y revisa fuente
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): db.fichas.find({disponible: true}) vs "true"
+Compara `find({disponible: ___})` para ambos tipos, sin comillas alrededor del booleano; intenta el ID duplicado y registra recuentos antes y después. Decide qué valor admite cada consulta.
 
 </details>
 

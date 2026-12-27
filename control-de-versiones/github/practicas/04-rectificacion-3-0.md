@@ -18,7 +18,7 @@ PR ficticio: horario→main agrega «Lunes 9:00». Todavía no está en main; cr
 <details>
 <summary>Ver razonamiento, error y comprobación</summary>
 
-Relaciona issue 2 con PR4 que cambia agenda.md→docs/agenda.md; verifica destino en revisión propuesta. Cerrarlo sin comprobar el enlace no demuestra corrección. Repite docs/horario.md.
+Relaciona issue 2 con PR4: de `agenda.md#turno` a `docs/agenda.md#turnos-de-estudio`. En la maqueta, la carpeta y el archivo coinciden, y el identificador corresponde a «Turnos de estudio». Una propuesta que cambie solo la carpeta deja un fragmento inexistente; una que apunte a `#turnos-de-trabajo` llega a otra sección. Comprueba ambos datos antes de considerar resuelta la ficha. Nuevo ensayo: el archivo pasa a `docs/horario.md` y el encabezado a «Clases de tarde». Decide qué dos partes deben cambiar y conserva la evidencia de la revisión.
 
 </details>
 

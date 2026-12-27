@@ -90,8 +90,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Copia ficticia con dos nombres iguales al original pero una huella distinta: qué demuestra y qué sigue pendiente?
-- **7 días:** resuelve [el caso de recuperación del módulo 05](../EVALUACIONES-ACUMULATIVAS.md#recuperación-05) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-05) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Ficha: 800 MB libres; carpeta ocupa 120 MB. Copia listada contiene nota.txt y se recupera en otra carpeta, pero huella distinta. Separa dato de capacidad, tamaño y recuperación; decide si fue verificada.
+- **30 días (repaso individual):** Alguien tiene respaldo de tres archivos de aula; aparecen los tres nombres, pero solo se comprobó coincidencia de bytes del primero. Propón procedimiento para verificar los otros dos sin tocar originales y explica por qué tres nombres correctos no bastan.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-11).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

@@ -26,7 +26,7 @@ Cuenta filas y suma por producto antes de copia
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): mysqldump --single-transaction ... origen > archivo-nuevo.sql
+En terminal: `mysqldump --___ ... origen > archivo-nuevo.sql`. Selecciona la opción de consistencia enseñada para tablas transaccionales, luego registra conteos y unidades.
 
 </details>
 

@@ -30,7 +30,7 @@ Mantén la función fuera del bloque de prueba.
 <details>
 <summary>Pista 4</summary>
 
-`if __name__ == '__main__'` condiciona la impresión.
+Completa `if __name__ == '___':` y decide cuáles instrucciones deben quedar dentro; la función compartida no debe depender de ejecutar directamente el archivo.
 
 </details>
 

@@ -30,7 +30,7 @@ Lista ambos archivos en editor y consulta status; contrasta con regla.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-.gitignore: /temporal/; git status --short
+Completa una regla de .gitignore para la carpeta temporal desde la raíz: /…/ . Verifica con una consulta de estado qué queda fuera.
 
 </details>
 
@@ -60,7 +60,7 @@ Dibuja rutas salida/informe.txt e informe.txt raíz; compara estado.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-.gitignore contiene /salida/; consulta status con ambos archivos.
+Completa la regla para excluir la carpeta de resultados desde la raíz; contrasta el estado de los dos archivos sin eliminarlos.
 
 </details>
 

@@ -75,7 +75,7 @@ for n, expected in expect.items():
     db.close()
 
 mods = {
-1:[[(3,"arte",None),(1,"arte",0),(5,"arte",2),(2,"música",3),(4,"música",3),(6,"música",4)],rows(2,4),[("arte",3,2,2),("música",3,3,10)]],
+1:[[(3,"arte",None),(13,"música",None),(1,"arte",0),(12,"música",1),(5,"arte",2),(2,"música",3),(4,"música",3),(6,"música",4)],rows(2,4,12),[("arte",3,2,2),("música",5,4,11)]],
 2:[rows("B2"),rows("A1"),rows("C3"),rows("A1","B2","C3"),rows("A1","A1","B2","B2","C3"),[(1,1),(2,0),(3,0),(4,1)],rows(3),[(1,"confirmado"),(2,"pendiente"),(3,"pendiente"),(4,"confirmado")],[(1,1),(2,1),(3,0),(4,1)],[(1,"confirmado"),(2,"pendiente"),(3,"pendiente"),(4,"confirmado")]],
 3:[[(2,"X",1),(1,"X",2),(5,"Y",1),(3,"Y",2),(7,"Z",1),(6,"Z",2),(4,"Z",3)],[(2,"X"),(5,"Y"),(7,"Z")],[(1,"abierto"),(3,"abierto"),(5,"abierto"),(6,"abierto")],[(2,"cerrado"),(4,"cerrado"),(7,"cerrado")],[("plan",True)],[("plan",True)],rows(7)],
 }
@@ -87,7 +87,7 @@ for n, expected in mods.items():
     for i,(got,want) in enumerate(zip(actual,expected),1): assert_equal(got,want,f"module {n} result {i}")
     # Deliberately incomplete SQL; these must fail the same exact assertion.
     variants={
-        1:[("SELECT id,area,horas FROM becas ORDER BY horas",mods[1][0]),("SELECT id FROM becas WHERE area='música' AND horas<3 ORDER BY id",mods[1][1]),("SELECT id FROM becas WHERE area='música' ORDER BY id",mods[1][1]),("SELECT area,COUNT(*),COUNT(*),SUM(horas) FROM becas GROUP BY area ORDER BY area",mods[1][2])],
+        1:[("SELECT id,area,horas FROM becas ORDER BY horas",mods[1][0]),("SELECT id FROM becas WHERE area='música' AND horas=3 ORDER BY id",mods[1][1]),("SELECT id FROM becas WHERE area='música' AND horas<3 ORDER BY id",mods[1][1]),("SELECT id FROM becas WHERE area='música' AND COALESCE(horas,0)<=3 ORDER BY id",mods[1][1]),("SELECT id FROM becas WHERE area='música' ORDER BY id",mods[1][1]),("SELECT area,COUNT(*),COUNT(*),SUM(horas) FROM becas GROUP BY area ORDER BY area",mods[1][2])],
         2:[("SELECT s.id,COUNT(*) FROM socios s LEFT JOIN pagos p ON p.socio_id=s.id AND p.estado='confirmado' GROUP BY s.id ORDER BY s.id",mods[2][5]),("SELECT s.id,COUNT(p.id) FROM socios s LEFT JOIN pagos p ON p.socio_id=s.id WHERE p.estado='confirmado' GROUP BY s.id ORDER BY s.id",mods[2][5]),("SELECT s.id FROM socios s WHERE NOT EXISTS(SELECT 1 FROM pagos p WHERE p.socio_id=s.id AND p.estado='confirmado') ORDER BY s.id",mods[2][6]),("SELECT codigo FROM manana UNION SELECT codigo FROM tarde ORDER BY codigo",mods[2][4])],
         3:[("SELECT MIN(fila),codigo FROM donaciones GROUP BY codigo ORDER BY codigo",mods[3][1]),("WITH orden AS(SELECT fila,codigo,ROW_NUMBER() OVER(ORDER BY fila DESC) AS n FROM donaciones) SELECT fila,codigo FROM orden WHERE n=1 ORDER BY codigo",mods[3][1]),("SELECT fila,estado FROM informe WHERE estado='cerrado' ORDER BY fila",mods[3][2]),("SELECT fila,codigo,estado FROM donaciones WHERE estado='abierto' ORDER BY fila",mods[3][2])],
     }[n]
@@ -95,5 +95,77 @@ for n, expected in mods.items():
         assert_equal(db.execute(query).fetchall()!=correct,True,"deliberately incomplete SQL detected")
         mutations += 1
     db.close()
+
+# Both literal student fixtures must exactly match the model's initialization.
+enunciado = ROOT.parent / "EVALUACIONES-POR-MODULOS.md"
+rectificacion = ROOT / "rectifica-evaluaciones-modulos.md"
+for datos_marca, modelo_marca in [
+    ("datos-modulo-1-original", "prueba-modulo-31-1"),
+    ("datos-modulo-1-segundo-intento", "prueba-modulo-31-1-repeticion"),
+]:
+    datos = extract(enunciado, datos_marca)
+    modelo = extract(rectificacion, modelo_marca)
+    inicializacion = modelo.split("SELECT id,area,horas")[0].strip()
+    assert_equal(datos.strip(), inicializacion, f"{datos_marca} exact initialization")
+
+# Test each sign/filter decision on both original and recovery case.
+repeticion = extract(rectificacion, "prueba-modulo-31-1-repeticion")
+esperado = [
+    [(8,"arte",None),(15,"música",None),(7,"arte",0),(14,"música",1),
+     (9,"música",2),(10,"música",2),(11,"música",3)],
+    rows(9,10,14),
+    [("arte",2,1,0),("música",5,4,8)],
+]
+db, actual = run(repeticion)
+assert_equal(actual, esperado, "module 1 second attempt published block")
+db.close()
+
+# Run the whole original/restored code on fresh in-memory DBs; mutate only one
+# filter rule, summary expression or order. Compare the exact published result.
+for etiqueta, codigo, limite, esperado in [
+    ("original", extract(rectificacion, "prueba-modulo-31-1"), 3, mods[1]),
+    ("second attempt", repeticion, 2, esperado),
+]:
+    filtro = f"horas<={limite}"
+    for nombre, original, defecto in [
+        ("equality only", filtro, f"horas={limite}"),
+        ("strict inequality", filtro, f"horas<{limite}"),
+        ("missing limit", f" AND {filtro}", ""),
+        ("NULL treated as zero", filtro, f"COALESCE(horas,0)<={limite}"),
+        ("wrong count of measurements", "COUNT(horas)", "COUNT(*)"),
+        ("missing tie-break", "ORDER BY horas,id", "ORDER BY horas"),
+    ]:
+        assert codigo.count(original) == 1, (etiqueta, nombre)
+        db, actual = run(codigo.replace(original, defecto, 1))
+        assert_equal(actual != esperado, True, f"{etiqueta}: {nombre} detected")
+        mutations += 1
+        db.close()
+        db, restaurado = run(codigo)
+        assert_equal(restaurado, esperado, f"{etiqueta}: restored after {nombre}")
+        db.close()
+
+# Independent recovery must detect the same equality bug on a context
+# that Astra did not name explicitly (chapter 03).
+repaso = extract(ROOT / "03-rectifica-tu-solucion.md", "prueba-repaso-32")
+datos = extract(ROOT.parent / "capitulos/03-ordena-y-filtra-resultados.md",
+                "datos-contraprueba:repaso-sql-03")
+assert_equal(datos.strip(), repaso.split("SELECT id FROM prestamos", 1)[0].strip(),
+             "chapter 03 recovery fixture identical")
+esperado = [rows(9,12), rows(9,8,10), rows(8,9,12), rows(11)]
+db, actual = run(repaso)
+assert_equal(actual, esperado, "chapter 03 recovery literal results")
+for nombre, alternativa, indice in [
+    ("equality", "WHERE tema='cocina' AND dias=3", 0),
+    ("strict interval", "WHERE tema IN ('cocina','huerto') AND dias>3 AND dias<4", 1),
+    ("NULL as zero", "WHERE tema IN ('cocina','huerto') AND COALESCE(dias,0)<=3", 2),
+]:
+    orden = "ORDER BY dias ASC,id DESC" if indice == 1 else "ORDER BY id"
+    mutada = db.execute(f"SELECT id FROM prestamos {alternativa} {orden}").fetchall()
+    assert_equal(mutada != esperado[indice], True, f"chapter 03 {nombre} detected")
+    mutations += 1
+    db2, restored = run(repaso)
+    assert_equal(restored, esperado, f"chapter 03 restored after {nombre}")
+    db2.close()
+db.close()
 
 print(f"SQLite {sqlite3.sqlite_version}; Python {sys.version.split()[0]}; {checks} checks, including {mutations} deliberately incorrect variants detected.")

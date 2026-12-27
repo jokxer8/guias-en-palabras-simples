@@ -109,9 +109,10 @@ Guarda dos notas originales ficticias, comprime en ZIP fuera de origen y extrae 
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Diseña origen con a.txt="Uno", b.txt="Dos"; ZIP externo y extracción nueva. Cambia solo b extraído a "Tres"; establece qué texto difiere.
-- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Path, File, ZIP y extracción.
-- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Diseña origen con a.txt="Uno", b.txt="Dos"; ZIP externo y extracción nueva. Cambia solo b extraído a "Tres"; establece qué texto difiere. Explica por qué origen, comprimido y extracción deben separarse.
+- **7 días:** En papel planifica origen a.txt="A", b.txt="B", ZIP externo y extracción en carpeta nueva; cambia solo el a extraído y registra cuál copia conserva A.
+- **30 días:** Un ZIP se generó dentro de la fuente y el inventario lo incluye en sí mismo. Diseña ruta externa y evidencia para comprobar originales y extracción sin reemplazarlos.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-06).
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)

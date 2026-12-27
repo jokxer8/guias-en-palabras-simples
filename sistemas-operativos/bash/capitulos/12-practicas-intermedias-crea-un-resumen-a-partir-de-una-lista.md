@@ -30,6 +30,29 @@ Lee un TSV de dos columnas: tabulación entre nombre y cantidad. Trabaja en memo
 
 ![A: Lee filas; B: Valida; C: Resume](../assets/12-esquema.svg)
 
+### Piezas necesarias: lee y separa una fila
+
+Antes de resolver el resumen completo, observa una sola lectura. En Bash, `read -r linea` guarda la línea en la variable `linea` sin interpretar barras invertidas; `IFS=` evita perder espacios de los extremos. `while` repite mientras una comprobación tenga éxito, como la condición estudiada en los capítulos 05 y 06. La opción `-n` comprueba si una cadena tiene texto y `||` permite entrar al bloque también si queda ese texto sin salto final. No confundas el código de fin de lectura con un dato inválido.
+
+En una carpeta temporal nueva, prueba solo este fragmento de lectura, no el programa completo:
+
+~~~bash
+practica=$(mktemp -d) && cd "$practica" &&
+printf 'Aula norte\t03\nAula sur\t5' > ensayo.tsv
+tab=$'\t'
+while IFS= read -r linea || [[ -n $linea ]]; do
+  if [[ $linea == *"$tab"* ]]; then
+    nombre=${linea%%"$tab"*}
+    cantidad=${linea#*"$tab"}
+    printf 'Nombre: <%s> Cantidad: <%s>\n' "$nombre" "$cantidad"
+  fi
+done < ensayo.tsv
+~~~
+
+La notación `$'\t'` guarda el carácter tabulación real; `*` representa cualquier texto en un patrón. La expansión `${linea%%"$tab"*}` quita desde la primera tabulación hacia el final, dejando el nombre. `${linea#*"$tab"}` quita el inicio hasta la primera tabulación, dejando la cantidad. La redirección `< ensayo.tsv` envía los bytes de ese archivo a la lectura sin modificarlo. Este fragmento no decide todavía si la cantidad es válida ni genera un resumen. Predice ambas líneas, prueba sin salto final y observa qué pasa si sustituyes la tabulación por un espacio.
+
+Para combinar lo anterior con la validación del capítulo 09, usa `[[ $cantidad =~ ^[0-9]{1,6}$ ]]`: exige entre uno y seis dígitos, desde el inicio hasta el final. Tras validar, `$((10#$cantidad))` convierte esos dígitos en valor decimal, incluso `09`. Una cantidad vacía o letra no debe convertirse. Antes de escribir tu resumen, decide qué mensajes y estados reservar para lista vacía, fila inválida y dos filas válidas; no publiques un total provisional mientras queden datos por comprobar.
+
 ### 1. Procesa entradas válidas
 
 Prepara dos filas: `Cable largo` con 03 y `Placa base` con 5. Incluye un archivo cuya última línea no termine en salto de línea.
@@ -81,8 +104,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Con «Tiza roja<TAB>02» y «Papel<TAB>3» sin salto final, predice filas, total y efecto de cambiar la segunda cantidad a x.
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días:** Para el resumen de lista, prepara en carpeta nueva `printf 'Mesa larga\t09\nSilla\t1' > valida.tsv` (sin salto final) y `printf 'Mesa larga\t09\nSilla\tx\n' > invalida.tsv`. Antes de ejecutar, traza cantidad decimal y filas aceptadas; usa tu solución del capítulo, guarda estado/salidas y comprueba que la inválida no imprime un total parcial.
+- **30 días:** El registro de un almacén cambia de requisito: una fila de cantidad cero es válida si su nombre está completo, pero una fila que carece de tabulación no se puede sumar. En copia privada prepara `printf 'Caja roja\t0\nCaja azul\t08\n' > cero.tsv`, `printf 'Caja roja\t0\nCaja azul 8\n' > sin-tab.tsv` y archivo vacío con `printf '' > vacia.tsv`. Prueba los tres casos y repite el válido: conserva fuentes, justifica cuándo emitir un resumen y cuándo un aviso, y registra estados diferenciados.
+
+[Contrasta estos dos repasos después de intentarlos](../RECTIFICA-REPASOS-INDIVIDUALES.md#capítulo-12). Los plazos son orientativos y comienzan al estudiar esta lección. La recuperación del módulo tiene su propio calendario a partir del cierre de todo el tramo.
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 

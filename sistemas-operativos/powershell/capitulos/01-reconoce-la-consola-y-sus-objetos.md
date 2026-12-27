@@ -99,9 +99,10 @@ Predice el tamaño de un archivo vacío antes de mirar la tabla y explica por qu
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** En papel, usa dos nuevas fichas: a.txt vacío y b.txt con texto ABCD (4 bytes ASCII, sin salto). Predice Name y Length; luego anticipa la salida con solo Name. Si quieres repetir en laboratorio, conserva solo los archivos de prueba y verifica sus tamaños; si no coinciden, declara la diferencia.
-- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a Objetos, cmdlets y tubería.
-- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** En papel, usa dos nuevas fichas: a.txt vacío y b.txt con texto ABCD (4 bytes ASCII, sin salto). Predice Name y Length; luego anticipa la salida con solo Name. Si quieres repetir en laboratorio, conserva solo los archivos de prueba y verifica sus tamaños; si no coinciden, declara la diferencia. Explica por qué una selección de propiedades no cambia los archivos.
+- **7 días:** Fichas ficticias A.txt=ABC (3 bytes) y B.txt=vacío. Dibuja los objetos con Name/Length; selecciona solo Name y explica qué datos dejan de verse sin cambiar archivos.
+- **30 días:** Una tabla solo muestra nombres y alguien afirma que los tamaños desaparecieron. Comprueba la diferencia entre seleccionar propiedades y modificar el archivo; usa los tamaños originales como control.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-01).
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

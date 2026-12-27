@@ -83,9 +83,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** Dos páginas con Club arriba a la derecha y pie centro: bosqueja campos y número de cada una.
-- **7 días:** resuelve la recuperación de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a fancyhdr, campos y número de página.
-- **30 días:** completa la transferencia de [módulo 1](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** Dos páginas con Club arriba a la derecha y pie centro: bosqueja campos y número de cada una. Explica qué hace el contador en vez de escribir números fijos.
+- **7 días:** Diseña dos páginas con encabezado izquierdo Taller, derecho Informe y pie centrado con número. Explica cómo comprobar cada región después de compilar.
+- **30 días:** Una entrega tiene el número centrado en la primera página pero no en la segunda. Compara configuración de estilo y campos con los del modelo; distingue número de página de texto fijo.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-03).
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 

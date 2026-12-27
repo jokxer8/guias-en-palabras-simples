@@ -26,7 +26,7 @@ Ordena por id y registra total siete
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT COUNT(*),SUM(unidades) FROM dbo.Piezas
+`SELECT COUNT(___),SUM(___) FROM dbo.Piezas`: decide conteo y campo numérico antes de la copia.
 
 </details>
 

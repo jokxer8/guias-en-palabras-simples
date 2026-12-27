@@ -1,10 +1,10 @@
-# Educación · En palabras simples 3.1
+# Educación · En palabras simples 3.2
 
 [Volver al catálogo](../../README.md) · [Plan Maestro general](../../PLAN-MAESTRO.md) · [Evaluaciones de las guías](INDICE-EVALUACIONES.md)
 
 Esta carpeta reúne el método de enseñanza, los criterios de calidad, las evaluaciones y las evidencias de revisión que sustentan el proyecto **En palabras simples**. Su propósito es que cada guía enseñe a comprender, practicar, comprobar y resolver problemas de manera autónoma, incluso si el lector comienza sin conocimientos previos.
 
-No es necesario leer todos los documentos para empezar a estudiar. Los capítulos están en el catálogo; aquí se explica cómo se construyen, cómo se evalúan y cómo se mejoran. La 3.1 conserva las prácticas de la 3.0 y exige que cada ejercicio sea resoluble, cada ayuda aporte información propia y cada evaluación detecte errores reales.
+No es necesario leer todos los documentos para empezar a estudiar. Los capítulos están en el catálogo; aquí se explica cómo se construyen, cómo se evalúan y cómo se mejoran. La 3.2 conserva avances anteriores e incorpora pruebas que distinguen errores plausibles, recuperación por lección, descriptores observables de rúbrica y retirada gradual de ayuda.
 
 > **Corte educativo 3.1: 27 de diciembre de 2026.** El [registro de 3.1](revision-3.1-2026-12-27/README.md) reúne los cambios y matrices de conocimientos de las 24 guías, 326 capítulos y 76 encargos de evaluación acumulativa del corte. La ejecución de variantes faltantes y la validación con estudiantes siguen pendientes. Estos números pertenecen al corte, no al crecimiento posterior del catálogo.
 
@@ -50,7 +50,9 @@ Estos archivos explican las reglas, el recorrido y la forma de evaluar. Son la p
 | [RUBRICAS-DE-EVALUACION.md](RUBRICAS-DE-EVALUACION.md) | Criterios de valoración sobre 100 puntos, requisitos esenciales y modelo de registro personal de la ayuda recibida. | Al evaluar una solución propia, no únicamente al terminar una lectura. |
 | [RUTAS-DE-APRENDIZAJE.md](RUTAS-DE-APRENDIZAJE.md) | Recorridos integradores entre tecnologías, requisitos, encargos ficticios y módulos profesionales planificados de Python. | Para orientar el siguiente paso. Distingue los proyectos planificados de los ya publicados. |
 | [INDICE-EVALUACIONES.md](INDICE-EVALUACIONES.md) | Accesos a los encargos acumulativos organizados por guía. | Cuando finalices un tramo y quieras comprobar si puedes aplicar lo aprendido sin repetir el ejemplo. |
+| [BITACORA-DE-ESTUDIO.md](BITACORA-DE-ESTUDIO.md) | Ficha privada por capítulo para registrar predicción, bloqueos, ayuda y reintento. | Al estudiar individualmente y comunicar mejoras sin compartir datos personales. |
 | [PILOTO-OBSERVACION.md](PILOTO-OBSERVACION.md) | Instrumentos para observar conocimientos previos, ayuda, errores, recuperación y transferencia de forma voluntaria. | Preparar un piloto, sin confundir formularios con resultados. |
+| [PILOTO-PYTHON02-PAUTA-OBSERVADOR.md](PILOTO-PYTHON02-PAUTA-OBSERVADOR.md) | Clave separada para observador, criterios comparables y registro vacío. | Solo después de cada intento, no entregar antes a participantes. |
 | [VALIDACION-PEDAGOGICA.md](VALIDACION-PEDAGOGICA.md) | Diferencias entre publicación, revisión documental, ejecución técnica, aprendizaje observado y competencia individual; protocolo de observación con participantes. | Para registrar evidencias sin confundir una prueba técnica con aprendizaje demostrado. |
 
 ## 4. Auditoría y registros de la evolución
@@ -65,8 +67,9 @@ Estos documentos explican qué se encontró, qué se cambió y qué pudo verific
 
 | Documento complementario | Qué contiene y cómo utilizarlo |
 |---|---|
+| [TERCERA-AUDITORIA-2026-12-27.md](TERCERA-AUDITORIA-2026-12-27.md) | Hallazgos, causas, correcciones, pruebas y límites de la tercera auditoría. |
 | [CONTRAPRUEBA-3.1-2026-12-27.md](CONTRAPRUEBA-3.1-2026-12-27.md) | Segunda comprobación del propio corte 3.1: datos de práctica, código reproducible, navegación y defectos detectados antes de pedir una nueva evaluación independiente. |
-| [AUDITORIA-PEDAGOGICA.md](AUDITORIA-PEDAGOGICA.md) | Informe de los cortes 3.0 y 3.1, problemas, correcciones, pruebas, límites y próximos pasos. Lee primero el **corte 3.1**; los cortes anteriores conservan la historia de la intervención. |
+| [AUDITORIA-PEDAGOGICA.md](AUDITORIA-PEDAGOGICA.md) | Informe de los cortes 3.0 y 3.1, problemas, correcciones, pruebas, límites y próximos pasos. Lee primero el **corte 3.2**; los cortes anteriores conservan la historia de la intervención. |
 | [MATRIZ-HALLAZGOS-2026-12-27.csv](MATRIZ-HALLAZGOS-2026-12-27.csv) | Los 41 hallazgos del primer corte: capítulo, archivo, evidencia, gravedad, solución, estado y comprobación posterior. Sirve para investigar el origen de una corrección, no como lista vigente de tareas pendientes. |
 | [revision-integral-2026-12-27/](revision-integral-2026-12-27/README.md) | Índice de ocho matrices del cierre de 3.0. Conserva la evidencia histórica, no sustituye el registro nuevo. |
 | [revision-3.1-2026-12-27/](revision-3.1-2026-12-27/README.md) | Índice de las matrices de conocimientos, registro de cambios por categoría, indicadores antes/después y señales automáticas que permanecen. |
@@ -93,7 +96,7 @@ Por ejemplo, si quieres conocer la revisión de Python 02, abre la [matriz de Pr
 
 ## 6. Continuidad y mantenimiento
 
-Las nuevas publicaciones se rigen por la [metodología 3.1](METODOLOGIA-EDUCATIVA.md), el [estándar editorial](ESTANDAR-EDITORIAL.md) y la [lista de verificación](LISTA-DE-VERIFICACION-EDITORIAL.md). Los inventarios históricos no se sobrescriben para aparentar que una revisión anterior nunca tuvo problemas; los cambios posteriores deben contar con su propia evidencia. El [Plan Maestro general](../../PLAN-MAESTRO.md) determina qué se publica y en qué orden.
+Las nuevas publicaciones se rigen por la [metodología 3.2](METODOLOGIA-EDUCATIVA.md), el [estándar editorial](ESTANDAR-EDITORIAL.md) y la [lista de verificación](LISTA-DE-VERIFICACION-EDITORIAL.md). Los inventarios históricos no se sobrescriben para aparentar que una revisión anterior nunca tuvo problemas; los cambios posteriores deben contar con su propia evidencia. El [Plan Maestro general](../../PLAN-MAESTRO.md) determina qué se publica y en qué orden.
 
 Si encuentras una explicación confusa, un símbolo sin explicar, una práctica que revela la respuesta o un resultado que no puedes reproducir, [comparte el hallazgo mediante un Issue](https://github.com/jokxer8/guias-en-palabras-simples/issues). Indica la guía, el capítulo, qué intentaste y qué esperabas que ocurriera. Así podemos mejorar el contenido sin perder su enfoque educativo.
 

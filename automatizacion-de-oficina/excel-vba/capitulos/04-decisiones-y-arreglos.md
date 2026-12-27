@@ -136,9 +136,11 @@ Fuentes: [Arreglos en VBA](https://learn.microsoft.com/en-us/office/vba/language
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** En arreglo 3,1,8 con mínimo 3, clasifica posiciones 1,2,3 y 4 sin leer la inválida.
-- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a If, Else y límites de arreglo.
-- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
+- **24 h:** En arreglo 3,1,8 con mínimo 3, clasifica posiciones 1,2,3 y 4 sin leer la inválida. Justifica la comprobación del índice antes de consultar el valor.
+- **7 días:** Un arreglo de posiciones 1 a 3 contiene 5,0,9. Diseña If/Else para comprobar posición válida antes de leer y notificar si su valor supera o iguala 5; prueba 0,1,3,4.
+- **30 días:** El código comprueba valor antes de comprobar la posición y la posición 4 causa fallo. Describe qué condición va primero y por qué; no intentes leer una posición inexistente.
+- [Rectifica después de intentar los tres repasos](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-04).
+- **Recuperación acumulativa:** Cuando completes el módulo y su evaluación, inicia los intervalos del [repaso de módulo](../evaluaciones/EVALUACIONES.md#recuperacion-1) desde esa fecha. No empiezan al leer una lección previa.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

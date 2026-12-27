@@ -149,7 +149,7 @@ El guion avisa por stderr «Falta el nombre.» y devuelve 2. Un argumento presen
 
 <details><summary>Intermedia · resolución razonada</summary>
 
-Con nombre: Hola, Ana Peña, stdout y estado 0. Sin argumentos: aviso stderr y 2. Evita invocar Ana Peña sin comillas (el guion solo usa el primer argumento).
+Con comillas dentro de printf: una línea «Hola, Ana Peña», estado 0. Sin las comillas del valor expandido, printf recibe dos palabras y repite el formato: «Hola, Ana» y «Hola, Peña» en dos líneas, también con estado 0. Ana sola sigue dando una línea. Sin argumentos, el aviso y el estado 2 permanecen. Restaura las comillas de la variable y verifica nuevamente los tres casos; no basta comprobar el estado.
 
 </details>
 
@@ -171,6 +171,8 @@ fi
 </details>
 
 **Reintento sin ayuda (24 h):** Una etiqueta «Biblioteca» y otra entrada vacía: escribe el estado y canal de salida esperados antes de ejecutar.
+
+**Repaso 30 días, rectificación después del intento:** Ejecuta `if bash aula.sh 'Sala Norte'; then printf 'Lista preparada\n'; fi`. Con etiqueta, el guion tiene estado 0 y se imprime el anuncio. Sin etiqueta, su estado 2 evita el anuncio y el aviso original aparece en stderr. Predice primero, prueba ambos y conserva la salida del guion. Este if decide con el estado de la orden; comprobar el estado después de ejecutar otro comando no serviría.
 
 ## Capítulo 07
 

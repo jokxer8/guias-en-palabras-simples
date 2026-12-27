@@ -95,8 +95,10 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 **Recuperación activa:**
 
 - **24 horas:** Carpeta ficticia permite atravesar pero archivo niega lectura: distingue la prueba que hay que revisar de la del caso anterior.
-- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
-- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+- **7 días (repaso individual):** Copia propia ficticia -rw-r-----, cuenta normal y propietaria. Predice el modo al retirar solo escritura del propietario y restaurarla; dibuja tres grupos de permisos y explica qué consulta comprueba acceso real.
+- **30 días (repaso individual):** Un lector autorizado recibe permiso denegado. El archivo muestra -rw-r----- y el lector pertenece al grupo; la carpeta del recorrido no permite atravesarla. Formula hipótesis y evidencia que revisarías antes de cambiar permisos del archivo. No amplíes permisos.
+
+Trabaja con la ficha ficticia en papel. Después del intento, consulta la [rectificación individual](../REPASOS-INDIVIDUALES-RECTIFICACION.md#repaso-07).
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 
