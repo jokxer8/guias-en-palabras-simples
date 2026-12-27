@@ -1,6 +1,6 @@
 # 17 · Prácticas intermedias
 
-[← Capítulo 16](16-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 18 · Prácticas avanzadas.
+[← Capítulo 16](16-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 18 →](18-practicas-avanzadas.md)
 
 Ya sabes que un programa puede trabajar con varios datos, no solo con uno. En este capítulo vas a revisar listas de minutos de lectura, agrupar materiales por categoría y revisar un archivo de pedidos de práctica. La diferencia con las prácticas fáciles es que cada solución debe separar una regla del resto del programa mediante una función, y seguir trabajando cuando un dato individual no sea válido.
 
@@ -87,4 +87,4 @@ Los tres retos constituyen la práctica. Guarda tu código y una tabla de casos 
 
 Fuentes: [Control de flujo](https://docs.python.org/3/tutorial/controlflow.html) · [Estructuras de datos](https://docs.python.org/3/tutorial/datastructures.html) · [Errores y excepciones](https://docs.python.org/3/tutorial/errors.html).
 
-[← Capítulo 16](16-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 18 · Prácticas avanzadas.
+[← Capítulo 16](16-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 18 →](18-practicas-avanzadas.md)

@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 17 de 18 capítulos publicados.
+**Estado:** Completa editorialmente · 18 de 18 capítulos publicados.
 
 No necesitas saber programar ni usar la terminal. Empiezas con un mensaje y una cuenta simple. La meta es leer un archivo de ejemplo, separar sus filas válidas de las inválidas y explicar el resultado con pruebas.
 
@@ -43,8 +43,10 @@ Necesitas una computadora y permiso para instalar Python 3 si no está disponibl
 
 17. [Prácticas intermedias](capitulos/17-practicas-intermedias.md).
 
-Más adelante: completa las prácticas avanzadas.
+18. [Prácticas avanzadas](capitulos/18-practicas-avanzadas.md).
+
+Las tres prácticas finales incluyen enunciados, pistas y soluciones separados. Resuélvelas primero y conserva tus resultados.
 
 **Prueba:** cambia de 3 a 5 cuadernos. Antes de ejecutar, anota el total esperado. Guarda el programa y la salida para comparar.
 
-**Comprobación:** los capítulos indican sus pruebas y el entorno donde se ejecutaron. No se verificaron los ejemplos de esta tanda en Windows o macOS.
+**Comprobación:** los capítulos indican sus pruebas y el entorno donde se ejecutaron. La finalización editorial no equivale a la validación en todos los sistemas; revisa el estado indicado en cada capítulo.
