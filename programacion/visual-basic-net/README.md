@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 6 de 18 capítulos publicados.
+**Estado:** En desarrollo · 7 de 18 capítulos publicados.
 
 Aprende a escribir programas en Visual Basic .NET desde tu primer mensaje hasta aplicaciones con datos, archivos y pruebas. El lenguaje de esta guía no es VBA: trabaja sobre .NET, no dentro de Excel.
 
@@ -31,7 +31,9 @@ Una computadora con .NET SDK y un editor de texto, o Visual Studio con la carga 
 
 6. [Bucles y diccionarios](capitulos/06-bucles-y-diccionarios.md)
 
-Más adelante: Funciones, ByVal, ByRef y recursión.
+7. [Funciones, ByVal, ByRef y recursión](capitulos/07-funciones-byval-byref-y-recursion.md)
+
+Más adelante: Clases y encapsulación.
 
 **Prueba:** Cambia el mensaje de bienvenida; predice qué se verá.
 

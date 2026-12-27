@@ -13,4 +13,6 @@
 
 6. [Bucles y diccionarios](06-bucles-y-diccionarios.md)
 
-**Siguiente (pendiente):** 07 · Funciones, ByVal, ByRef y recursión.
+7. [Funciones, ByVal, ByRef y recursión](07-funciones-byval-byref-y-recursion.md)
+
+**Siguiente (pendiente):** 08 · Clases y encapsulación.
