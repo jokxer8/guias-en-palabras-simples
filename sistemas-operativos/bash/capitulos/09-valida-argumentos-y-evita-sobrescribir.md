@@ -2,6 +2,16 @@
 
 [Anterior](08-reutiliza-una-comprobacion-con-funciones.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](10-genera-un-informe-repetible.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **argumentos y evitación de cambios** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`$#` cuenta argumentos; `=~` usa patrón; `set -C` evita sobrescribir archivos regulares con `>` en el entorno controlado.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Solo datos ficticios en Bash de práctica; no utilices permisos elevados ni archivos ajenos.
+
 Vas a guardar una nota con Bash. Si olvidas el nombre o escribes el de una nota existente, el guion debe avisarte y dejar tus archivos intactos.
 
 Vuelve a los argumentos y códigos de salida de los capítulos 05 y 06. `$#` cuenta cuántos datos recibió el guion; `=~` contrasta el nombre con un patrón y `set -C` protege un archivo regular existente ante `>`. Un nombre válido puede no ser un destino disponible. Antes de ejecutar, separa cómo debe responder un nombre inválido de cómo debe responder un nombre válido que ya existe.
@@ -56,3 +66,21 @@ La primera ejecución devuelve 0. La segunda devuelve 1 aunque el nombre parezca
 `-L` detecta también un enlace simbólico cuyo destino no existe. Este ejemplo no pretende proteger rutas controladas por otras personas: usa un directorio privado y no ejecutes el guion con permisos elevados.
 
 **Fuente:** [GNU Bash: opción noclobber](https://www.gnu.org/software/bash/manual/html_node/The-Set-Builtin.html).
+
+## Comprueba tu autonomía
+
+Usa únicamente textos y archivos ficticios, en una carpeta desechable si hay escritura. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Predice resultado para nombre inválido frente a válido pero existente. | Dos nombres clasificados con motivo separado: estructura y disponibilidad del destino. |
+| Intermedia · transfiere | En carpeta temporal, prueba un nombre nuevo y repítelo; compara bytes del primero. | En carpeta temporal, documenta creación inicial, rechazo al repetir y comparación de bytes del primero. |
+| Difícil · decide | Diseña tres pruebas: cero argumentos, ruta fuera de la carpeta y archivo válido existente, sin tocar datos ajenos. | Tres casos definidos con predicción, estado, mensaje y conservación del contenido; ningún dato ajeno se toca. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-09) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-09).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre argumentos y evitación de cambios sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

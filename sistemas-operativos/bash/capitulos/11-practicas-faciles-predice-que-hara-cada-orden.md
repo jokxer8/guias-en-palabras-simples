@@ -2,6 +2,16 @@
 
 [Anterior](10-genera-un-informe-repetible.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](12-practicas-intermedias-crea-un-resumen-a-partir-de-una-lista.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **argumentos, variables y estado** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Una predicción debe explicar cómo Bash lee el argumento antes de observar la salida.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Solo datos ficticios en Bash de práctica; no utilices permisos elevados ni archivos ajenos.
+
 Un compañero te enseña tres órdenes que parecen iguales. Antes de ejecutarlas, explica cuántos argumentos reciben y qué salida puedes esperar.
 
 En las prácticas anteriores cambiaste datos y comprobaste salidas. Ahora haz la lectura al revés: antes de ejecutar, señala en cada caso qué texto es dato, qué símbolo cambia su interpretación y qué esperarías observar. La predicción explica el mecanismo, no solo el resultado.
@@ -51,3 +61,23 @@ Intenta primero las tres actividades. Luego consulta [Pistas](11-practicas-facil
 Lee `$?` inmediatamente si lo necesitas: una orden posterior reemplaza su valor.
 
 [Referencia técnica oficial](https://www.gnu.org/software/bash/manual/html_node/Shell-Expansions.html).
+
+## Comprueba tu autonomía
+
+Usa únicamente textos y archivos ficticios, en una carpeta desechable si hay escritura. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Cuenta argumentos y justifica comillas en los casos del capítulo. | Conteo y justificación de límites por caso; incluye al menos una invocación con espacios. |
+| Intermedia · transfiere | Registra código de salida distinto para dos búsquedas silenciosas. | Dos búsquedas silenciosas con estados guardados de inmediato y explicación de por qué se distinguen. |
+| Difícil · decide | Sigue tres vueltas de un bucle y modifica una entrada con espacios; anota estado y salida. | Traza tres vueltas del bucle, cambia una entrada compuesta y registra el efecto sobre iteraciones, salida y estado. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-11) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-11).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre argumentos, variables y estado sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

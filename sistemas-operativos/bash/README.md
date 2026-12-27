@@ -35,3 +35,7 @@ Tienes una carpeta con tres archivos, uno vacío. Decide qué quieres contar ant
 Bash recibe instrucciones y las interpreta. Empezarás por un comando y terminarás reuniendo varios en un guion (script) que puedas comprobar. [Linux de 0 a profesional](../linux/README.md) enseña a usar el sistema; aquí aprenderás a darle instrucciones y automatizar tareas.
 
 **Para practicar:** usa la máquina virtual de Ubuntu de la guía de Linux, con datos inventados y sin privilegios de administrador. Si no puedes usarla, sigue las maquetas como lectura. No necesitas Git ni una cuenta de GitHub.
+
+## Evaluaciones acumulativas
+
+Al cerrar cada módulo, resuelve un caso nuevo que combina los capítulos anteriores. [Evaluaciones por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md). No se agregan capítulos ni se altera el recorrido. Las evaluaciones no certifican dominio profesional ni ejecución real sin evidencia.

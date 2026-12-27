@@ -2,6 +2,16 @@
 
 [← Capítulo 02](02-argumentos-y-comillas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: capítulo 04](04-conecta-comandos-con-tuberias.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **comillas y argumento** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+La asignación no lleva espacios alrededor de `=`; `$` expande variable; comillas dobles conservan espacios, las simples muestran literal.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Solo datos ficticios en Bash de práctica; no utilices permisos elevados ni archivos ajenos.
+
 Si escribes el nombre de un informe cinco veces, corregirlo luego da más trabajo. Puedes darle un nombre una sola vez: `titulo='Informe de práctica'` asigna una frase a la variable `titulo`, sin espacios a los lados del igual.
 
 En el capítulo 02 usaste comillas para mantener una frase como un solo argumento. Aquí sirven además para decidir qué se imprime: con `"$titulo"`, Bash usa el valor completo; con `'$titulo'`, imprime los caracteres `$titulo` tal como están escritos.
@@ -40,3 +50,21 @@ Comprueba que la primera línea imprime `Título: Informe de práctica` y la seg
 Usa `"${titulo}_copia"` si quieres añadir texto pegado al nombre. Las llaves aclaran dónde termina el nombre de la variable.
 
 **Fuente de consulta:** [Manual de GNU Bash](https://www.gnu.org/software/bash/manual/bash.html).
+
+## Comprueba tu autonomía
+
+Usa únicamente textos y archivos ficticios, en una carpeta desechable si hay escritura. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Predice diferencia entre `"$titulo"` y `'$titulo'`. | Dos predicciones y dos resultados que distinguen expansión de lectura literal. |
+| Intermedia · transfiere | Cambia un título de práctica y úsalo dos veces sin repetir la frase en el código. | El título aparece en dos lugares con una sola asignación; registra el cambio al editar el valor. |
+| Difícil · decide | Diseña una pequeña ficha con dos variables y muestra cada valor en una línea preservando espacios. | Dos variables independientes; dos líneas comprobadas y conservación literal de los espacios de cada valor. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-03) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-03).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre comillas y argumento sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

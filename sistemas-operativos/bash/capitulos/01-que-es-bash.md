@@ -2,6 +2,16 @@
 
 [← Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: argumentos y comillas](02-argumentos-y-comillas.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **terminal y programa** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`bash --noprofile --norc` abre Bash sin perfiles de inicio; `printf` usa `%s` y `\n`; las comillas delimitan argumentos.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Solo datos ficticios en Bash de práctica; no utilices permisos elevados ni archivos ajenos.
+
 ## De qué trata este capítulo
 
 Una terminal es la ventana donde escribes; Bash es el programa que interpreta lo que le pides dentro de esa ventana. Vamos a probar una orden que no modifica archivos: `printf` muestra texto. Le darás un **formato** (cómo presentar el mensaje) y una **frase** (qué mostrar). En el formato de nuestro ejemplo, `%s` marca dónde aparecerá la frase y `\n` pasa el cursor a la línea siguiente. Primero verás esa frase en pantalla, no un programa instalado ni un archivo nuevo.
@@ -35,3 +45,21 @@ flowchart LR
 **Comprueba:** cambia solo «Hola, Bash» por «Estoy aprendiendo Bash» y predice la salida. Debes ver la frase nueva en una sola línea. Ahora escribe una orden que muestre el nombre de tu propio ejemplo de práctica, sin cambiar el formato. Explica dónde escribiste la orden y qué programa la interpretó. Cuando hayas confirmado que abriste la sesión de Bash de práctica, usa `exit` una vez para volver a la sesión anterior. Si no tienes VM, marca «solo lectura».
 
 **Fuente:** [Manual de referencia de GNU Bash](https://www.gnu.org/software/bash/manual/bash.html).
+
+## Comprueba tu autonomía
+
+Usa únicamente textos y archivos ficticios, en una carpeta desechable si hay escritura. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Predice cuántas líneas imprimirá un mensaje con un único marcador. | Predicción anotada y conteo de saltos de línea en la salida; explica el papel del formato. |
+| Intermedia · transfiere | Cambia solo la frase a «Aula de práctica»; compara la salida antes y después. | Compara texto antes/después de alterar solo la frase; conserva formato y número de líneas. |
+| Difícil · decide | Diseña una orden para mostrar tu tarea ficticia en una sola línea sin escribir archivos. | Orden reproducible que imprime una tarea en una línea y no crea archivos; anota salida observada. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-01) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-01).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre terminal y programa sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
