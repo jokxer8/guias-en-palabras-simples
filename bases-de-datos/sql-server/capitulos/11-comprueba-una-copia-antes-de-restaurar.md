@@ -4,6 +4,12 @@
 
 Una copia de una base de prueba puede parecer correcta aunque no sepamos todavía si se recuperan sus datos. Usaremos dos comprobaciones que no restauran ni reemplazan una base.
 
+## Recupera y prepara
+
+Recuerda separación de base, disco y entorno de práctica. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. BACKUP DATABASE crea respaldo, COPY_ONLY no altera cadena habitual, CHECKSUM comprueba páginas y flujo disponible; VERIFYONLY no restaura; FILELISTONLY enumera archivos.
+
+**Predice antes de ejecutar:** Una verificación exitosa prueba que una aplicación puede leer cada fila restaurada? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Antes de escribir
 
 En SSMS abre una consulta conectada a una instancia de laboratorio. Prepara previamente una base ficticia llamada `GuiasCopia11` y una carpeta para respaldos que el servicio de SQL Server pueda escribir y leer. `BACKUP DATABASE` crea una copia, `TO DISK = N'…'` indica la ruta vista por el servidor; `N` conserva texto Unicode y las comillas simples encierran la ruta. `WITH COPY_ONLY` evita alterar la base de una futura copia diferencial y `CHECKSUM` solicita comprobaciones de integridad. La coma separa estas opciones. `RESTORE VERIFYONLY` verifica la copia sin restaurar; `RESTORE FILELISTONLY` muestra los archivos lógicos que contiene. Cambia la ruta de ejemplo por una ruta nueva y no reutilices un archivo existente.
@@ -39,13 +45,41 @@ Si la verificación pasa, anota el mensaje y los nombres de los archivos lógico
 
 Después de generar una copia y antes de ensayar la recuperación en un destino aislado.
 
-## Práctica
+## Ensayo guiado
 
 Dos copias verificadas guardan versiones diferentes de una lista de turnos. Define cómo demostrar que recuperaste la versión que incluye el último turno sin tocar el original.
 
+### Investiga y modifica
+
+Cambia solo el nombre del archivo de laboratorio, nunca sobrescribas una copia existente. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Caso de papel de base GuiasCopiaNueva y ruta privada de laboratorio autorizada, copia nueva .bak.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Diseña comando BACKUP con COPY_ONLY y CHECKSUM. |
+| Intermedia | Describe VERIFYONLY y FILELISTONLY sobre la nueva copia; conserva mensajes sin datos sensibles. |
+| Difícil | Diseña restauración posterior aislada que valide filas y permisos; explica por qué no debe confundirse con verificación del archivo. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/11-pistas.md) · [Rectifica tu solución](../practicas/11-rectifica-tu-solucion.md)
 
-**Validación:** revisión documental. No se ejecutó en SQL Server; los resultados indicados son los esperados.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** revisión documental. No se ejecutó en SQL Server; los resultados indicados son los esperados.
 
 [Referencia oficial](https://learn.microsoft.com/en-us/sql/t-sql/statements/backup-transact-sql) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/): 11,51,64–65,71,75,77,89,95,99,107.
 

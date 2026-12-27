@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda DECLARE, texto Unicode y conversión. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. OPENJSON con WITH define columnas y rutas; XML nodes enumera nodos y value extrae atributos; [1] elige primer valor.
+
+**Predice antes de ejecutar:** Cuántas filas producen dos pedidos representados en ambos formatos? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Dos formatos, la misma lista de pedidos
 
 Un sistema entrega dos pedidos en JSON y otro en XML. El informe necesita las mismas dos columnas, `id` y `total`, sin importar de dónde vino la ficha.
@@ -33,19 +39,52 @@ SELECT p.n.value('(@id)[1]','int') AS id,
 FROM @x.nodes('/pedidos/pedido') AS p(n) ORDER BY id;
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 **Resultado esperado:** Ambas consultas muestran 1/12.00 y 2/8.00. En XML, `@total` es un atributo y `[1]` indica que se toma un solo valor.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Al importar documentos de terceros o migrar una integración. Comprueba campos y tipos antes de guardar; `ISJSON` verifica la sintaxis, no que tus campos tengan todos los valores válidos.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Calcula el total del ejemplo JSON y compáralo con la suma esperada.
 
+### Investiga y modifica
+
+Cambia solo un importe en XML y compara suma con JSON. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Pedidos 1/5.00,2/7.00,3/8.00; prepara equivalentes JSON y XML.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Extrae las tres filas desde JSON. |
+| Intermedia | Extrae desde XML y compara IDs, montos y suma. |
+| Difícil | Simula cambiar monto del ID2 solo en XML a 9; localiza discrepancia sin corregir fuente automáticamente. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 
-**Validación:** Revisado con la referencia técnica. Ejecución de este ejemplo en SQL Server pendiente.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Revisado con la referencia técnica. Ejecución de este ejemplo en SQL Server pendiente.
 
 [Referencia técnica](https://learn.microsoft.com/es-es/sql/t-sql/functions/openjson-transact-sql) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/), capítulos 26–32.
 

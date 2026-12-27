@@ -4,6 +4,12 @@
 
 Un taller ficticio necesita recuperar su inventario y demostrar que el usuario de consulta no modifica información. Son dos evidencias diferentes: reconstrucción de datos y límites del acceso. Vamos a comprobarlas sin actuar sobre una instancia real.
 
+## Recupera y prepara
+
+Recuerda respaldo, restauración y permisos mínimos. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. Una copia restaurada debe compararse valor a valor; EXECUTE AS USER simula usuario, REVERT vuelve a original; HAS_PERMS_BY_NAME consulta permiso efectivo.
+
+**Predice antes de ejecutar:** Que un usuario pueda leer demuestra que no puede modificar? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Antes de escribir
 
 Usa solo una instancia desechable autorizada y SSMS. Si no tienes permiso para crear bases, respaldo, restauración y usuario ficticio, no ejecutes: registra pendiente. Crea desde el Explorador de objetos (clic derecho en Bases de datos, Nueva base de datos) una base libre `TallerCierreOrigen` y selecciona esa base en el desplegable de la ventana de consulta. `DB_NAME()` muestra la base activa. `dbo` es el esquema; el punto une esquema y tabla. `CREATE TABLE` crea una tabla persistente; `PRIMARY KEY` evita duplicados; `int` y `nvarchar(40)` representan entero y texto Unicode. El prefijo `N` en una cadena conserva Unicode; las comas separan elementos, los paréntesis agrupan y `;` cierra cada sentencia. `SELECT`, `FROM`, `ORDER BY`, `COUNT(*)`, `SUM` permiten comprobar filas y cantidades. Para ensayar permisos, `CREATE USER ... WITHOUT LOGIN` crea una identidad local a la base, sin acceso directo al servidor. `GRANT SELECT ON ... TO` concede lectura de un objeto; `EXECUTE AS USER = '...'` adopta temporalmente esa identidad dentro de la base y `REVERT` vuelve al contexto anterior. `HAS_PERMS_BY_NAME` devuelve 1 si el usuario tiene el permiso indicado, 0 si no y NULL si el objeto o argumento no se reconoce. `UPDATE ... SET ... WHERE` representa una modificación; no la ejecutaremos, pues la comprobación de permiso no modifica datos. En `OBJECT::dbo.Piezas`, `OBJECT::` indica la clase de objeto protegido; los dos puntos dobles separan clase y nombre. Los tres argumentos de HAS_PERMS_BY_NAME nombran objeto, clase y permiso.
@@ -50,13 +56,41 @@ En origen y destino esperamos las mismas tres filas y un total de 14. El lector 
 
 Antes de confiar en una recuperación o acreditar un control de acceso de laboratorio; conserva comprobaciones por separado.
 
-## Práctica
+## Ensayo guiado
 
 Repite con otras bases nuevas y piezas diferentes: arandela 3, tuerca 5, tornillo 1, perno 6 (identificadores 11–14). Conserva archivo nuevo, verifica origen/destino fila por fila y suma; crea lector distinto únicamente en el destino, comprueba lectura y ausencia de UPDATE. Si falta entorno, prepara la tabla de evidencia y deja las pruebas sin ejecutar.
 
+### Investiga y modifica
+
+Separa prueba de lectura y prueba negativa de modificación usando usuario de laboratorio. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Bases de papel origen y destino aislado con piezas 1 Cable 5,2 Fusible 2,3 Soporte 0.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Diseña comprobación de filas y total antes del respaldo. |
+| Intermedia | Diseña recuperación a base nueva y comparación tras restaurar; registra contexto y filas ordenadas. |
+| Difícil | Diseña prueba de usuario sin login con SELECT sobre Piezas y verificación de UPDATE no permitido; registra resultado y vuelve a identidad original. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/15-pistas.md) · [Rectifica tu solución](../practicas/15-rectifica-tu-solucion.md)
 
-**Validación:** revisión documental; ejecución en el motor y verificación del entorno pendientes. Los resultados descritos son esperados, no medidos.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** revisión documental; ejecución en el motor y verificación del entorno pendientes. Los resultados descritos son esperados, no medidos.
 
 [Restaurar una base a una ubicación nueva](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/restore-a-database-to-a-new-location-sql-server) · [HAS_PERMS_BY_NAME](https://learn.microsoft.com/en-us/sql/t-sql/functions/has-perms-by-name-transact-sql) · [EXECUTE AS](https://learn.microsoft.com/en-us/sql/t-sql/statements/execute-as-transact-sql).
 

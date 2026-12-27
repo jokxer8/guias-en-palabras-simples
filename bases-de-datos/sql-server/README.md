@@ -47,3 +47,7 @@ Abre dos ventanas de consulta en la misma instancia de prueba. La versión del m
 La ruta editorial está completa. Practica de forma progresiva: [fácil](capitulos/13-practica-facil-consulta-el-catalogo.md), [intermedia](capitulos/14-practica-intermedia-reporte-de-movimientos.md) y [avanzada](capitulos/15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md). Guarda evidencia de cada ejecución real; las pruebas de motor aún están pendientes.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://learn.microsoft.com/en-us/sql/t-sql/functions/serverproperty-transact-sql)
+
+## Evaluación acumulativa por módulos
+
+[Abre los tres retos de evaluación (01–04, 05–09 y 10–15)](EVALUACIONES-POR-MODULOS.md) · [Rectifica después de tu intento](practicas/rectifica-evaluaciones-modulos.md). Son controles de aprendizaje separados de los capítulos y no cambian su numeración.

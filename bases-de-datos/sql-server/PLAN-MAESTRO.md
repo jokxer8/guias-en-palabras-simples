@@ -35,3 +35,7 @@ El [índice del libro de referencia](https://goalkicker.com/MicrosoftSQLServerBo
 **Capítulos 14–15:** Revisión documental; ejecución en su entorno pendiente.
 
 **Estado editorial:** 15 de 15 capítulos publicados. La ejecución de las prácticas sigue pendiente en el motor correspondiente.
+
+## Evaluación acumulativa por módulos
+
+[Abre los tres retos de evaluación (01–04, 05–09 y 10–15)](EVALUACIONES-POR-MODULOS.md) · [Rectifica después de tu intento](practicas/rectifica-evaluaciones-modulos.md). Son controles de aprendizaje separados de los capítulos y no cambian su numeración.
