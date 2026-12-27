@@ -15,4 +15,6 @@
 
 7. [Clases y composición](07-clases-y-composicion.md)
 
-**Siguiente (pendiente):** 08 · Genéricos.
+8. [Genéricos](08-genericos.md)
+
+**Siguiente (pendiente):** 09 · Enumeraciones y guardas.

@@ -1,6 +1,6 @@
 # 07 · Clases y composición
 
-[← Capítulo 06](06-objetos-e-interfaces.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Genéricos
+[← Capítulo 06](06-objetos-e-interfaces.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-genericos.md)
 
 **Meta:** Crear clases con datos y comportamiento y relacionar sus objetos mediante composición.
 
@@ -73,4 +73,4 @@ Un servicio de impresión calcula una factura a partir de una clase TarifaPagina
 
 Fuentes: [Clases, constructores y métodos](https://www.typescriptlang.org/docs/handbook/2/classes.html).
 
-[← Capítulo 06](06-objetos-e-interfaces.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Genéricos
+[← Capítulo 06](06-objetos-e-interfaces.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-genericos.md)
