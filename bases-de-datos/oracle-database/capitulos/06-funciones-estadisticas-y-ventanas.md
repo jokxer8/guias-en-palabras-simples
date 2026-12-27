@@ -1,6 +1,6 @@
 # 06 · Funciones, estadísticas y ventanas
 
-[← Capítulo 05](05-combinaciones-paginacion-y-cte.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Operaciones de filas y transacciones
+[← Capítulo 05](05-combinaciones-paginacion-y-cte.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-operaciones-de-filas-y-transacciones.md)
 
 ## Empieza por la idea
 
@@ -97,4 +97,4 @@ Añade a la CTE una venta 5 del área Arte por 30. Sin ejecutar, calcula el cont
 
 [Funciones de agregación](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Aggregate-Functions.html) · [Funciones analíticas](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Analytic-Functions.html) · [ROW_NUMBER](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/ROW_NUMBER.html)
 
-[← Capítulo 05](05-combinaciones-paginacion-y-cte.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Operaciones de filas y transacciones
+[← Capítulo 05](05-combinaciones-paginacion-y-cte.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-operaciones-de-filas-y-transacciones.md)
