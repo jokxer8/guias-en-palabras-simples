@@ -10,6 +10,12 @@ Recuerda el capítulo 06: `LEFT JOIN` conserva cada fila de la tabla izquierda i
 
 ![Relaciona lectores → Filtra en ON → Cuenta y contrasta](../assets/14-recorrido.svg)
 
+## Recupera y prepara
+
+Recuerda claves, JOIN y suma de conteos. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. LEFT JOIN conserva lectores aunque no coincidan; el filtro del estado en ON conserva al lector sin coincidencia.
+
+**Predice antes de ejecutar:** Qué lector sin préstamos debe continuar visible? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## ¿Por qué?
 
 Si excluimos a un lector sin préstamo, el informe puede sugerir que no existe.
@@ -34,19 +40,52 @@ GROUP BY l.id,l.nombre ORDER BY l.id;
 SELECT COUNT(*) FROM prestamos WHERE estado='abierto';
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 La primera consulta devuelve Ana/1, Luis/1 y Eva/0; la segunda devuelve 2. La suma de los abiertos por lector coincide con 2. Si Eva desaparece, revisa si moviste el filtro de estado a WHERE: allí se descarta la fila sin coincidencia. Si Eva figura con 1, revisa COUNT(*).
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando se muestran clientes sin pedidos, estudiantes sin entregas o lectores sin préstamos.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Incorpora a Noa (ID 4) y agrega los préstamos 14/1/abierto y 15/4/cerrado. Elabora un informe de préstamos cerrados por lector. Predice las cuatro cantidades, explica por qué Luis y Eva siguen visibles y verifica que la suma coincida con el total cerrado. Haz una segunda consulta de lectores con dos o más préstamos de cualquier estado.
 
+### Investiga y modifica
+
+Cambia solo el estado solicitado y examina el lector que pasa a cero. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Usa lectores Ana,Luis,Eva del caso y añade Noa 4; préstamos originales más 14/4/abierto y 15/2/cerrado.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Cuenta préstamos cerrados por lector incluyendo ceros. |
+| Intermedia | Identifica lectores con dos o más préstamos, sin importar estado. |
+| Difícil | Contrasta total de préstamos abiertos por lector con consulta directa; detecta si el informe omite lectores sin abiertos. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
-**Validación:** Ejecutado en SQLite 3.55.0 en memoria: 5 resultados de ejemplo y práctica comprobados. No se probaron otros motores.
+**Revisión 3.0:** 57 comprobaciones nuevas para los capítulos 02–15, con Python 3 y SQLite 3.55.0 en Linux, conexiones :memory: y datos reproducidos; no cubre todas las acciones manuales ni otros motores. La prueba usó enlace API para los parámetros del capítulo 12, no la consola. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Ejecutado en SQLite 3.55.0 en memoria: 5 resultados de ejemplo y práctica comprobados. No se probaron otros motores.
 
 [Documentación oficial](https://www.sqlite.org/lang_select.html) · [Referencia complementaria](https://www.sqlite.org/lang_aggfunc.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/).
 

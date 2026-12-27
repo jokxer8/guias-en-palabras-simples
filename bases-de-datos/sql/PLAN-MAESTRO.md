@@ -41,3 +41,7 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 **Capítulo 14:** Ejecutado en SQLite 3.55.0 en memoria: 5 resultados de ejemplo y práctica comprobados. No se probaron otros motores.
 
 **Capítulo 15:** Ejecutado en SQLite 3.55.0 en memoria: 11 resultados de ejemplo y práctica comprobados. No se probaron otros motores.
+
+## Evaluación acumulativa por módulos
+
+[Abre los tres retos de evaluación (01–04, 05–09 y 10–15)](EVALUACIONES-POR-MODULOS.md) · [Rectifica después de tu intento](practicas/rectifica-evaluaciones-modulos.md). Son controles de aprendizaje separados de los capítulos y no cambian su numeración.

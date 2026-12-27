@@ -10,6 +10,12 @@ Un bibliotecario quiere ver únicamente los préstamos abiertos sin escribir una
 
 ![Consulta fija → Valor separado → IDs esperados](../assets/12-recorrido.svg)
 
+## Recupera y prepara
+
+Recuerda SELECT con WHERE y tipos de texto. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. El parámetro ?1 reserva un valor; la consola usa órdenes con punto y la aplicación usa su API. No concede permisos.
+
+**Predice antes de ejecutar:** Qué cambia al asignar cerrado al mismo parámetro? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## ¿Por qué?
 
 El texto recibido no tiene que convertirse en parte del programa SQL; permite reutilizar la consulta.
@@ -32,19 +38,52 @@ SELECT id FROM prestamos WHERE estado = ?1 ORDER BY id;
 SELECT id FROM prestamos WHERE estado = ?1 ORDER BY id;
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 Primero aparecen 1 y 3. Después solo 2. Cambió el valor, no el SQL. Si aparece un error cerca del punto, verifica que estés en la consola sqlite3. Si tu aplicación usa otro controlador, consulta su mecanismo de enlace; SQLite no tiene cuentas GRANT como un servidor MySQL. En SQLite también se protege el archivo y el acceso de la aplicación; en motores con usuarios, limita a los objetos estrictamente necesarios.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando un filtro recibe un dato que cambia, o al diseñar un informe con permisos mínimos. Un parámetro no sustituye la validación del dato ni la política de acceso.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Consulta un estado llamado `pendiente` sin modificar los datos ni la instrucción. Predice cuántas filas aparecerán.
 
+### Investiga y modifica
+
+Cambia el valor, no la sentencia SQL, y registra las filas vacías. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Usa prestamos del ejemplo; inserta (4,'pendiente'),(5,'abierto') antes de enlazar.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Consulta pendiente con parámetro. |
+| Intermedia | Reutiliza idéntica consulta para abierto y un estado inexistente; compara resultados. |
+| Difícil | Diseña una entrega de datos para una aplicación de informes que solo puede leer: explica límite de parámetros y protección de archivo sin otorgar permisos de servidor. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md)
 
-**Validación:** Ocho resultados comprobados en SQLite 3.55.0 mediante enlace de parámetros y consultas en memoria; revisión documental de la CLI y otros motores.
+**Revisión 3.0:** 57 comprobaciones nuevas para los capítulos 02–15, con Python 3 y SQLite 3.55.0 en Linux, conexiones :memory: y datos reproducidos; no cubre todas las acciones manuales ni otros motores. La prueba usó enlace API para los parámetros del capítulo 12, no la consola. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Ocho resultados comprobados en SQLite 3.55.0 mediante enlace de parámetros y consultas en memoria; revisión documental de la CLI y otros motores.
 
 [Documentación oficial](https://sqlite.org/cli.html) · [Referencia complementaria](https://www.sqlite.org/c3ref/bind_blob.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/).
 

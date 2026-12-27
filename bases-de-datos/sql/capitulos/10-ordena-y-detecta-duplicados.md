@@ -10,6 +10,12 @@ Con una lista de entregas resulta fácil contar dos veces el mismo envío.
 
 ![Agrupa por código → Numera cada grupo → Filtra por posición](../assets/10-recorrido.svg)
 
+## Recupera y prepara
+
+Recuerda GROUP BY y el criterio estable de orden. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. ROW_NUMBER numera filas en cada PARTITION BY; WITH nombra una consulta auxiliar para filtrar su resultado.
+
+**Predice antes de ejecutar:** En dos envíos del mismo código cuál recibe el número 1 si ordenas por id descendente? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## ¿Por qué?
 
 Separa el cálculo de la selección: así sabes qué registro descartas.
@@ -39,13 +45,41 @@ Se conservan 2/A y 3/B. Al buscar descartes aparece 1/A.
 
 Cuando tengas un criterio claro para elegir la fila vigente; aquí el ID mayor representa el registro más nuevo.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Conserva el registro más antiguo por código. Antes de ejecutar predice ambos IDs.
 
+### Investiga y modifica
+
+Invierte solo el orden dentro de OVER y explica el ID que cambia. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Añade a envios (4,'B'),(5,'C'),(6,'A').
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Selecciona el ID mayor de cada código. |
+| Intermedia | Elabora una segunda salida con el ID menor y compara. |
+| Difícil | Una auditoría necesita identificar los duplicados sin borrarlos: conserva todas las filas numeradas e identifica las que quedarían fuera si conservases la última. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/10-pistas.md) · [Rectifica tu solución](../practicas/10-rectifica-tu-solucion.md)
 
-**Validación:** Ejemplo y práctica ejecutados con SQLite 3.55.0 en memoria. No se probaron otros motores.
+**Revisión 3.0:** 57 comprobaciones nuevas para los capítulos 02–15, con Python 3 y SQLite 3.55.0 en Linux, conexiones :memory: y datos reproducidos; no cubre todas las acciones manuales ni otros motores. La prueba usó enlace API para los parámetros del capítulo 12, no la consola. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Ejemplo y práctica ejecutados con SQLite 3.55.0 en memoria. No se probaron otros motores.
 
 [Documentación oficial](https://www.sqlite.org/windowfunctions.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 38,40,44–46.
 

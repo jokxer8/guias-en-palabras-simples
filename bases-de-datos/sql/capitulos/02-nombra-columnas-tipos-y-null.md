@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda fila, columna y orden del capítulo 01. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. Las comillas preservan un código como texto; NULL señala un valor ausente, no cero.
+
+**Predice antes de ejecutar:** Cuál fila representa cero y cuál una ausencia? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Cuándo cero y sin datos significan cosas distintas
 
 En el inventario, cero significa que alguien anotó que no hubo revisiones. `NULL` significa que no hay un valor registrado. La consulta comprobará esta diferencia sin adivinar por qué falta el dato.
@@ -33,19 +39,52 @@ WHERE revisiones IS NULL
 ORDER BY codigo;
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 **Resultado esperado:** Una fila: `042 | NULL`. Algunas interfaces muestran `NULL` como una celda vacía.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando una ausencia cambia el sentido de una cifra. Un conteo de cero fue registrado; `NULL` no indica un conteo conocido.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Encuentra el código con cero revisiones. Después comprueba si `WHERE revisiones = NULL` encuentra filas.
 
+### Investiga y modifica
+
+Cambia solo el alias y comprueba que el nombre real de la columna no cambia. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: En inventario de práctica añade ('009',0) y ('011',NULL).
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Detecta los códigos con un cero confirmado; entrega una lista ordenada. |
+| Intermedia | Separa los códigos sin dato de los que tienen valor; deben aparecer en dos listados excluyentes. |
+| Difícil | Explica por qué comparar con = NULL no funciona y demuestra que el total de los dos grupos cubre las cinco filas sin perder ceros iniciales. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 
-**Validación:** Ejecutado en SQLite; coincidieron el ejemplo y las dos consultas de la práctica. No comprobado en otros motores.
+**Revisión 3.0:** 57 comprobaciones nuevas para los capítulos 02–15, con Python 3 y SQLite 3.55.0 en Linux, conexiones :memory: y datos reproducidos; no cubre todas las acciones manuales ni otros motores. La prueba usó enlace API para los parámetros del capítulo 12, no la consola. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Ejecutado en SQLite; coincidieron el ejemplo y las dos consultas de la práctica. No comprobado en otros motores.
 
 [Documentación de SQLite](https://www.sqlite.org/datatype3.html) · [Libro de consulta SQL](https://goalkicker.com/SQLBook/)
 

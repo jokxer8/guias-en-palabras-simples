@@ -28,7 +28,12 @@ Predice qué dos encabezados verás y qué título aparecerá primero. Luego esc
 SELECT titulo, disponible FROM libros ORDER BY id;
 ~~~
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 El resultado debe contener tres filas, dos columnas y orden de id 1, 2, 3. Puedes ordenar por id sin mostrarlo. Si no coincide, revisa una cosa a la vez: si aparece «no such table», comprueba que preparaste la tabla en esta misma sesión; si dice «no such column», revisa el nombre de la columna, no crees otra tabla. El indicador ...> suele señalar una instrucción incompleta; añade el punto y coma después de comprobarla.
+
+</details>
 
 Modifica únicamente el orden de las columnas en la selección y repite: predice qué cambia y qué no antes de ejecutarla.
 
