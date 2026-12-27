@@ -88,11 +88,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Origen nuevo estaciones 1 Monte/4,2 Valle/0,3 Río/1: inventario previo.
+- **7 días:** Restaura copia a destino vacío y compara tres filas y total cinco.
+- **30 días:** Simula copia donde falta Valle pero suma permanece 5; diseña comparación que detecte ausencia, y deja permisos no probados.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/15-pistas.md) · [Rectifica tu solución](../practicas/15-rectifica-tu-solucion.md)
 
@@ -103,3 +107,9 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 [pg_dump](https://www.postgresql.org/docs/18/app-pgdump.html) · [pg_restore](https://www.postgresql.org/docs/18/app-pgrestore.html) · [createdb](https://www.postgresql.org/docs/18/app-createdb.html).
 
 [← Anterior](14-practica-intermedia-demanda-por-horario-y-mantenimiento.md) · [Índice](README.md) · [Fin del recorrido](../PLAN-MAESTRO.md)
+
+## Comprueba el módulo 3 antes de seguir
+
+Ya exploraste Permiso por columna; pg_dump y pg_restore; Continuidad, recuperación y remoto; WHERE y agregación; Ventanas de tiempo semiabiertas; Recuperación comprobada. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 10–15](../EVALUACIONES-POR-MODULOS.md#módulo-3) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](10-limita-un-rol-a-los-datos-que-necesita.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)

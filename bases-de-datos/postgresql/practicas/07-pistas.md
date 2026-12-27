@@ -1,40 +1,91 @@
-# 07 · Pistas
+# Pistas · 07 · Organiza consultas con CTE y ventanas
 
-[Volver al capítulo](../capitulos/07-organiza-consultas-con-cte-y-ventanas.md)
+[Regresa al enunciado](../capitulos/07-organiza-consultas-con-cte-y-ventanas.md) · [Rectifica después del intento](07-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+PARTITION BY reinicia ventana
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué venta de norte tiene monto mayor?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Numera por zona y desempata IDs2 y4
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): ROW_NUMBER() OVER(PARTITION BY zona ORDER BY monto DESC,id)
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+CTE permite filtrar posiciones
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué ID queda primero en norte si empatan?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Prepara ranking y filtra posición1
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WITH ranking AS (...) SELECT ... WHERE posicion=___
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+ASC invierte elección
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cuál menor venta de sur?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara principio de cada ranking ascendente y descendente
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): ORDER BY monto ___,id
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 Muestra únicamente la venta de mayor monto por zona.
 
 **Pista:** Pon el SELECT que incluye ROW_NUMBER en una segunda CTE y filtra afuera.
 
-[Rectifica tu solución](./07-rectifica-tu-solucion.md)
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-WITH nombra una expresión de tabla; ROW_NUMBER asigna posición dentro de PARTITION BY; el filtro de posición se aplica en una consulta exterior.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Si hay empate de monto qué columna decide el primer puesto? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Numera todas las ventas por zona y monto descendente. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: ROW_NUMBER por zona y monto,id. Completa solo los nombres y valores del caso.
-- Intermedia: CTE exterior con posición 1. Comprueba que el primer caso sigue siendo válido.
-- Difícil: ASC en lugar de DESC para menor. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

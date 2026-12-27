@@ -62,7 +62,7 @@ Cambia el mínimo en la consulta preparada sin reescribirla; compara con CSV nue
 
 ## Tres prácticas independientes
 
-Contexto y datos ficticios: Estaciones del ejemplo más Oeste 3 y Centro 1.
+Contexto y datos ficticios: Estaciones del ejemplo más Oeste 3 y Centro 1; las filas del ejemplo son Norte 2, Este 0 y Sur 4.
 
 **Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
 
@@ -76,11 +76,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Estaciones Sol/4,Río/3,Monte/0: ejecuta consulta preparada mínimo 3.
+- **7 días:** Exporta ese criterio a archivo nuevo, coteja filas y encabezado.
+- **30 días:** Mínimo 5 devuelve ninguna fila. Explica por qué CSV con encabezado solo no demuestra fallo y conserva archivo anterior.
+
+Cuando completes los capítulos 05–09, usa también la [evaluación acumulativa del módulo 2](../EVALUACIONES-POR-MODULOS.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/09-pistas.md) · [Rectifica tu solución](../practicas/09-rectifica-tu-solucion.md)
 
@@ -90,4 +94,10 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [psql y \copy](https://www.postgresql.org/docs/current/app-psql.html) · [PREPARE](https://www.postgresql.org/docs/current/sql-prepare.html) · [Parámetros en libpq](https://www.postgresql.org/docs/current/libpq-exec.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/), 17 (exportación), 25 (acceso desde código) y 26 (puente a un cliente Java, sin instalar ni conectar uno).
 
-[← Anterior](08-calcula-el-estado-con-un-disparador.md) · [Siguiente →](10-limita-un-rol-a-los-datos-que-necesita.md)
+[← Anterior](08-calcula-el-estado-con-un-disparador.md)
+
+## Comprueba el módulo 2 antes de seguir
+
+Ya exploraste Identidad, RETURNING y rollback; JSONB, extracción y agrupación; CTE, ROW_NUMBER y empate; Disparador y estado derivado; PREPARE, CSV y resultado vacío. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 05–09](../EVALUACIONES-POR-MODULOS.md#módulo-2) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](05-altas-y-cambios-con-returning.md) · [Continuar después: capítulo 10](10-limita-un-rol-a-los-datos-que-necesita.md)

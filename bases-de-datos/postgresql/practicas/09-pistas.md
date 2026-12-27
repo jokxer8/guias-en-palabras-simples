@@ -1,36 +1,91 @@
-# 09 · Pistas
+# Pistas · 09 · Exporta un CSV y separa la entrada de la consulta
+
+[Regresa al enunciado](../capitulos/09-exporta-un-csv-y-separa-la-entrada-de-la-consulta.md) · [Rectifica después del intento](09-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+PREPARE separa valor del SQL
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué estaciones cumplen mínimo3?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Ejecuta parámetro y registra orden
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): EXECUTE minimo_plazas_lab09(___)
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+copy escribe archivo cliente
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cuál consulta debe producir el mismo resultado?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Usa mínimo3 y compara encabezado y filas
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): \copy (SELECT ... WHERE plazas>=3 ORDER BY nombre) TO 'archivo-nuevo.csv' WITH (FORMAT csv, HEADER true)
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Una consulta vacía puede ser válida
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué pasa con mínimo5?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara resultado y CSV de encabezado únicamente
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): EXECUTE minimo_plazas_lab09(5)
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [← Enunciado](../capitulos/09-exporta-un-csv-y-separa-la-entrada-de-la-consulta.md)
 
 Cambia el argumento de EXECUTE. En la exportación cambia también el número de la condición y usa otro nombre de archivo para no sobrescribir la primera prueba.
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-PREPARE fija SQL con parámetro $1; EXECUTE suministra valor; \copy actúa en el cliente, archivo CSV contiene encabezado y datos.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué estaciones superan un mínimo de tres plazas? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Ejecuta consulta preparada con mínimo 3. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: EXECUTE con mínimo nuevo. Completa solo los nombres y valores del caso.
-- Intermedia: CSV con mismo WHERE y orden. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Archivo solo encabezado si consulta vacía. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

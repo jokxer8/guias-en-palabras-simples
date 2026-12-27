@@ -1,6 +1,6 @@
 # 11 · Restaura una copia en una base aislada
 
-[Inicio](../README.md) · [← Anterior](10-limita-un-rol-a-los-datos-que-necesita.md) · [Índice](README.md) · [Siguiente →](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md)
+[Inicio](../README.md) · [← Anterior](10-limita-un-rol-a-los-datos-que-necesita.md) · [Índice](README.md)
 
 Una copia no demuestra recuperación por sí sola. En un servidor de laboratorio haremos una copia lógica de un inventario ficticio y la abriremos en otra base, sin tocar la original.
 
@@ -63,15 +63,19 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 |---|---|
 | Fácil | Diseña respaldo con nombre de archivo nuevo y destino vacío. |
 | Intermedia | Compara esquema, filas por ID y número de registros. |
-| Difícil | Añade fila al origen tras respaldo y verifica que destino conserva tres; aclara que respaldo parcial no cubre toda infraestructura. |
+| Difícil | Añade fila 4/Guía al origen tras respaldo y verifica que destino conserva tres; aclara que respaldo parcial no cubre toda infraestructura. |
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Origen de prueba cajas 1 Libro,2 Lápiz; destino nuevo vacío: planifica copia en archivo nuevo.
+- **7 días:** Verifica inventario del archivo, esquema y ambas filas después de restaurar.
+- **30 días:** Agrega 3 Mapa origen tras copia, destino continúa dos; explica cobertura de roles y otras bases.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/11-pistas.md) · [Rectifica tu solución](../practicas/11-rectifica-tu-solucion.md)
 
@@ -81,4 +85,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia oficial](https://www.postgresql.org/docs/current/app-pgrestore.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/): 23–24.
 
-[← Anterior](10-limita-un-rol-a-los-datos-que-necesita.md) · [Índice](README.md) · [Siguiente →](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md)
+[← Anterior](10-limita-un-rol-a-los-datos-que-necesita.md) · [Índice](README.md)
+
+**Siguiente, después de practicar:** [Capítulo 12](12-distingue-disponibilidad-respaldo-y-acceso-remoto.md).

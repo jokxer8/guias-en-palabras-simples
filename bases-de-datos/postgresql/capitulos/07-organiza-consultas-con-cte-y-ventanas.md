@@ -78,11 +78,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Ventas 9/norte/10,2/norte/10,8/sur/7,3/sur/5: numera por zona y monto DESC con ID ASC.
+- **7 días:** Primer puesto por zona y menor puesto en segunda salida.
+- **30 días:** Si filtras monto >=8 antes de numerar, Sur desaparece; explica diferencias entre conjunto filtrado y numerado completo.
+
+Cuando completes los capítulos 05–09, usa también la [evaluación acumulativa del módulo 2](../EVALUACIONES-POR-MODULOS.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
 
@@ -92,4 +96,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia técnica](https://www.postgresql.org/docs/current/queries-with.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/), capítulos 12–14.
 
-[← Anterior](06-lee-y-resume-atributos-jsonb.md) · [Siguiente →](08-calcula-el-estado-con-un-disparador.md)
+[← Anterior](06-lee-y-resume-atributos-jsonb.md)
+
+**Siguiente, después de practicar:** [Capítulo 08](08-calcula-el-estado-con-un-disparador.md).

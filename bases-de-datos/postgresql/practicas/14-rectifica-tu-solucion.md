@@ -28,3 +28,22 @@ Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir
 - **Difícil:** 10–11 da 5; ambas 12, global14; 08:59 aporta2.
 
 Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.
+
+## Diagnóstico de la regla y repetición breve
+
+Límite inclusivo inferior y exclusivo superior evita doble cuenta de 10:00. No reemplazar con BETWEEN inclusivo ambos.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
+
+## Modelo desarrollado de la rectificación
+
+Los resultados del apartado anterior son razonados, no una ejecución registrada. Solo usa un entorno desechable autorizado. Las líneas que empiezan con comentarios describen pasos de papel o terminal; las que tienen SQL se escriben en el cliente del motor. Cuando se indique preparar el ejemplo, conserva su estructura, en sesión nueva, y carga únicamente datos de la práctica. No uses nombres existentes en bases compartidas.
+
+~~~sql
+CREATE TEMP TABLE solicitudes(momento timestamp,cantidad int);
+INSERT INTO solicitudes VALUES('2026-12-24 08:59',2),('2026-12-24 09:00',3),('2026-12-24 09:59',4),('2026-12-24 10:00',5);
+SELECT date_trunc('hour',momento) AS hora,SUM(cantidad) FROM solicitudes GROUP BY hora ORDER BY hora;
+SELECT SUM(cantidad) FROM solicitudes WHERE momento>='2026-12-24 09:00' AND momento<'2026-12-24 10:00';
+SELECT SUM(cantidad) FROM solicitudes WHERE momento>='2026-12-24 10:00' AND momento<'2026-12-24 11:00';
+SELECT SUM(cantidad) FROM solicitudes;
+~~~

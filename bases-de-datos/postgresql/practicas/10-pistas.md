@@ -1,4 +1,88 @@
-# 10 · Pistas
+# Pistas · 10 · Limita un rol a los datos que necesita
+
+[Regresa al enunciado](../capitulos/10-limita-un-rol-a-los-datos-que-necesita.md) · [Rectifica después del intento](10-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Permiso de columna reduce alcance
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué campo no debe leer el rol?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Otorga acceso a título solamente en papel
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): GRANT SELECT(titulo) ON TABLE ... TO ___
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Permisos independientes
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué segunda columna autorizada se añade?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Prueba lectura de dos columnas y denegación de contacto
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): GRANT SELECT(codigo) ON ...
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+No evaluar desde administrador
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cómo confirmas identidad y fin de permiso?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Desde rol limitado verifica contacto en transacción separada y revierte
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SET ROLE ...; SELECT contacto ...; ROLLBACK
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [Capítulo](../capitulos/10-limita-un-rol-a-los-datos-que-necesita.md)
 
@@ -6,33 +90,4 @@ Concede únicamente `SELECT (actividad)` y prueba cada columna en ejecuciones se
 
 Anota tu predicción antes de consultar la [solución](10-rectifica-tu-solucion.md).
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-NOLOGIN no permite entrar directamente; GRANT SELECT (titulo) concede columna específica; SET LOCAL ROLE simula permisos durando la transacción.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué resultado esperas al pedir contacto con rol limitado? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Diseña permiso de lectura de titulo únicamente. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: GRANT SELECT(titulo) por columna. Completa solo los nombres y valores del caso.
-- Intermedia: GRANT SELECT(codigo) al mismo rol. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Prueba negativa en transacción separada. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.
