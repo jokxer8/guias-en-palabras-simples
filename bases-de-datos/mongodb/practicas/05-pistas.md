@@ -1,41 +1,88 @@
-# 05 · Pistas
+# Pistas · 05 · Crea condicionalmente con upsert y elimina datos desechables
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Rectifica después del intento](05-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué diferencia hay entre coincidencia y modificación?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+upsert inserta si no coincide
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. upsert true permite insertar si no coincide; $setOnInsert solo se aplica al insertar; deleteOne borra una coincidencia; usa exclusivamente ID confirmado en colección nueva.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Ficha51 ya existe?
 
 </details>
 
-No consultes la [rectificación](./05-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Conserva sala y estado al crear caso nuevo
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): updateOne({_id:51},{$set:{estado:...},$setOnInsert:{sala:...}},{upsert:true})
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+$setOnInsert solo en inserción
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué pasa si cambias sala en la segunda llamada?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara sala original y estado nuevo
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): updateOne({_id:51},{$set:{estado:...},$setOnInsert:{sala:...}},{upsert:true})
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+deleteOne con ID exacto
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué debe pasar con53 y99?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Lee IDs52,53 antes, borra solo52 y verifica ambos
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): deleteOne({_id:52}), deleteOne({_id:99})
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [← Capítulo 05](../capitulos/05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Capítulos](../capitulos/README.md)
 

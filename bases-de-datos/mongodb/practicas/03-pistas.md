@@ -1,43 +1,88 @@
-# 03 · Pistas
+# Pistas · 03 · Filtra documentos y proyecta campos
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/03-filtra-documentos-y-proyecta-campos.md) · [Rectifica después del intento](03-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué es filtro? Cómo se escribe un valor numérico no textual?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+$gte incluye límite
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. find acepta documento de filtro y proyección; $gte y $lt comparan números; 1 incluye y 0 excluye; _id es excepción a mezcla de inclusión y exclusión.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué fichas llegan a cien páginas?
 
 </details>
 
-No consultes la [rectificación](./03-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Filtra por páginas y proyecta solo título
 
-[Volver al capítulo](../capitulos/03-filtra-documentos-y-proyecta-campos.md)
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): db.libros.find({paginas: {$gte: ___}},{titulo:1,_id:0})
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+$lt excluye extremo
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Fichas50,100 true y130 false: cuál sale?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Combina disponibilidad y rango semiabierto
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): {paginas: {$gte:50,$lt:130}, disponible:true}
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Proyección no modifica documento
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué filtro no encuentra nada?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara filtro con consulta completa de cuatro fichas
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): find({paginas:{$gte:...},disponible:true},{titulo:1,_id:0})
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. Combina los límites con $gte y $lt dentro del mismo campo.
 2. En la proyección incluye los dos campos y excluye _id.

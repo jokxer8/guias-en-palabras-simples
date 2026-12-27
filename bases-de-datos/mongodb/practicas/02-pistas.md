@@ -1,43 +1,88 @@
-# Pistas · Inserta y consulta documentos
+# Pistas · 02 · Inserta y consulta documentos
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/02-inserta-y-consulta-documentos.md) · [Rectifica después del intento](02-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué distingue base, colección y documento?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+_id debe ser único
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. { } crean documento, : asocia campo y valor, [] lista fichas; true/false booleanos; _id identifica documento y debe ser único; find recibe filtro.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué valor booleano corresponde disponible?
 
 </details>
 
-No consultes la [rectificación](./02-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Inserta fichas 1 y2 y consulta todos
 
-[Volver al capítulo](../capitulos/02-inserta-y-consulta-documentos.md)
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): db.fichas.insertMany([{ _id:1, disponible: ___ }, ...])
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Booleano distinto de texto
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué salas tienen abierta true?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Cuenta tres fichas y el grupo true por separado
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): db.salas.find({ abierta: ___ })
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Duplicado de ID se rechaza
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué filtro encuentra true booleano pero no cadena?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara filtros, intenta ID repetido y revisa fuente
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): db.fichas.find({disponible: true}) vs "true"
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. La colección debe estar ausente antes de escribir.
 2. Elige dos identificadores verdaderos y un valor falso.

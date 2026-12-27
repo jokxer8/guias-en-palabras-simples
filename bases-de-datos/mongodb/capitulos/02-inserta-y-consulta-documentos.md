@@ -1,6 +1,6 @@
 # 02 · Inserta y consulta documentos
 
-[← Capítulo 01](01-documentos-colecciones-y-conexion-local.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Filtra documentos y proyecta campos](03-filtra-documentos-y-proyecta-campos.md)
+[← Capítulo 01](01-documentos-colecciones-y-conexion-local.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -94,9 +94,9 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
-| Fácil | Inserta dos fichas ficticias 1,2 con disponible verdadero/falso y consulta ambas. | Inserta exactamente los IDs y estados solicitados en colección nueva; lee ambos. |
-| Intermedio | En colección nueva crea tres salas con campo abierta; filtra solo true y registra conteo. | Registra las tres fichas, consulta solo estado true y coteja el total completo. |
-| Difícil | En colección desechable compara filtro booleano con cadena, intenta ID repetido sin alterar lo previo y verifica documentos que quedaron. | Compara booleano con texto, captura rechazo de ID repetido y confirma datos previos sin cambios. |
+| Fácil | Inserta dos fichas ficticias 1/Mapa/true y 2/Regla/false con disponible booleano y consulta ambas. | Inserta exactamente los IDs y estados solicitados en colección nueva; lee ambos. |
+| Intermedio | En colección nueva crea tres salas _id/nombre/abierta: 1/Norte/true,2/Sur/false,3/Este/true; filtra solo true y registra conteo. | Registra las tres fichas, consulta solo estado true y coteja el total completo. |
+| Difícil | En colección desechable crea 1/Mapa/true,2/Regla/false,3/Atlas/"true" (cadena) con campo disponible. Compara filtros, intenta insertar 1/Otro/false y verifica documentos que quedaron. | Compara booleano con texto, captura rechazo de ID repetido y confirma datos previos sin cambios. |
 
 [Pistas progresivas](../practicas/02-pistas.md) · [Rectifica tus resultados](../practicas/02-rectifica-tu-solucion.md)
 
@@ -114,7 +114,7 @@ En otra colección nueva de la base de práctica, llamada materiales, registra t
 
 [insertMany](https://www.mongodb.com/docs/manual/reference/method/db.collection.insertMany/) · [find](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/)
 
-[← Capítulo 01](01-documentos-colecciones-y-conexion-local.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Filtra documentos y proyecta campos](03-filtra-documentos-y-proyecta-campos.md)
+[← Capítulo 01](01-documentos-colecciones-y-conexion-local.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -122,9 +122,15 @@ En otra colección nueva de la base de práctica, llamada materiales, registra t
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Dos documentos id1/disponible true, id2/false: representa filtro booleano.
+- **7 días:** Añade tercero con disponible texto 'true' y compara booleano frente a texto.
+- **30 días:** Intento nuevo de ID1 debe fallar; confirma ambos originales y tercero intactos.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../evaluaciones/EVALUACIONES.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 03](03-filtra-documentos-y-proyecta-campos.md).

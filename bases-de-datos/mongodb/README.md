@@ -8,6 +8,9 @@
 
 Organiza información en documentos.
 
+
+**Empieza aquí:** [preparación desde cero](PREPARA-TU-ENTORNO.md). Distingue la modalidad conceptual de un laboratorio autorizado. No necesitas instalar software para aprender los primeros conceptos; la ejecución sin entorno queda pendiente.
+
 ## Antes de empezar
 
 Una instancia Community de laboratorio ya disponible en tu equipo, cliente mongosh compatible y acceso autorizado. La edición Community es de uso gratuito; consulta sus condiciones. No uses el NAS ni instancias reales; no necesitas contratar nube. Si no tienes entorno, revisa el diseño y conserva las preguntas para cuando dispongas de uno.
@@ -51,3 +54,9 @@ Operaciones por lotes. Completarás el recorrido con tres prácticas integradora
 ## Evaluaciones acumulativas 3.0
 
 [Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+
+## Recorrido recomendado de aprendizaje 3.1
+
+[Preparación desde cero](PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](DEPENDENCIAS-APRENDIZAJE.md)
+
+Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](evaluaciones/EVALUACIONES.md#módulo-2). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.

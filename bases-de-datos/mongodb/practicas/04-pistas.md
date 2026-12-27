@@ -1,43 +1,88 @@
-# 04 · Pistas
+# Pistas · 04 · Actualiza documentos con operadores
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/04-actualiza-documentos-con-operadores.md) · [Rectifica después del intento](04-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Cómo identificas exactamente una ficha? Qué significa disponibilidad?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+$inc usa delta
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. updateOne recibe filtro y documento de operadores; $set asigna campo, $inc suma una cantidad; matchedCount distingue coincidencia, modifiedCount distingue cambio.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué queda de dos copias menos una?
 
 </details>
 
-No consultes la [rectificación](./04-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Filtra ID4 y verifica cantidad
 
-[Volver al capítulo](../capitulos/04-actualiza-documentos-con-operadores.md)
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): updateOne({_id:4},{$inc:{copias:___}})
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+$set asigna el valor
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Segunda asignación idéntica modifica algo?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Registra matchedCount y modifiedCount después de cada llamada
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): updateOne({_id:5},{$set:{estado:'revisada'}})
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Filtro exacto protege otros documentos
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué pasa con ID99?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Comprueba cantidades de 6 y7 antes/después de dos operaciones
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): updateOne({_id:6},{$inc:{cantidad:2}}), luego ID99
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. Filtra con el identificador 402.
 2. Usa $set, no $inc, para cambiar revisado.

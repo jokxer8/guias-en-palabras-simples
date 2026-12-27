@@ -1,41 +1,88 @@
-# 08 · Pistas
+# Pistas · 08 · Índices y planes de consulta
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/08-indices-y-planes-de-consulta.md) · [Rectifica después del intento](08-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué diferencia hay entre resultado de consulta y costo de buscar?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+explain informa plan observado
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. createIndex crea estructura de apoyo en colección propia; explain("executionStats") muestra plan y medidas; resultados y métricas son diferentes; un motor puede elegir escaneo.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué IDs tienen categoría papel?
 
 </details>
 
-No consultes la [rectificación](./08-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Filtra papel y registra métricas antes de índice
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): db.fichas.find({categoria:'papel'}).explain('executionStats')
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+createIndex prepara acceso
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué debe mantenerse idéntico antes/después?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara los IDs reales, no solo el plan
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): db.fichas.createIndex({categoria:1})
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Plan depende de datos y filtros
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cuál campo no indexado usas en prueba?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Registra examined y returned por filtro en colección nueva
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): find({sala:'Norte'}).explain('executionStats')
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [← Volver al capítulo](../capitulos/08-indices-y-planes-de-consulta.md)
 
