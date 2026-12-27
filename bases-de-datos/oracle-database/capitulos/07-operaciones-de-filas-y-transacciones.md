@@ -2,6 +2,22 @@
 
 [← Capítulo 06](06-funciones-estadisticas-y-ventanas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-bloques-plsql-y-variables.md)
 
+## Antes de empezar: recupera y anticipa
+
+Necesitas cliente SQL y una sesión autorizada de Oracle Database de prueba. Usa un esquema desechable y verifica conexión antes de escribir. Para DML desactiva autocommit; no experimentes en producción.
+
+Sin consultar el capítulo anterior: Qué conserva COMMIT? Cómo limitas actualización a ID? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** UPDATE cambia filas, DELETE retira filas, SAVEPOINT crea marca, ROLLBACK TO vuelve a marca y ROLLBACK revierte transacción no confirmada. Desactiva autocommit en laboratorio; DDL puede confirmar.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Una tienda ficticia recibe mercancía. Quiere registrar cinco unidades nuevas, pero alguien anota por error un retiro que no ocurrió. Necesitamos distinguir un cambio pendiente de uno confirmado.
@@ -16,7 +32,12 @@ Insertar, consultar, actualizar y eliminar filas ficticias de modo controlado, u
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Cambia datos, verifica las filas y confirma o deshace.](../assets/07-recorrido.svg)
+
+</details>
 
 ### Las piezas antes de tocar filas
 
@@ -69,7 +90,12 @@ DELETE FROM inventario_07_lab WHERE id = 2;
 SELECT id, cantidad FROM inventario_07_lab ORDER BY id;
 ```
 
+<details>
+<summary>Comprueba después de predecir</summary>
+
 Espera una fila, (1, 15). Predice qué ocurrirá al volver a la marca.
+
+</details>
 
 ```sql
 ROLLBACK TO SAVEPOINT recepcion;
@@ -83,6 +109,22 @@ La eliminación se deshace: (1, 15), (2, 4). Después de confirmar, una sesión 
 
 En movimientos que deben confirmarse juntos. Si falla una sentencia, no supongas que Oracle deshizo por sí solo toda la transacción: comprueba y, si el resultado es incorrecto, termina con ROLLBACK antes de salir.
 
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Confirma dos filas ficticias (1,2),(2,3); cambia primera y revierte. | Solo la fila elegida cambia antes de revertir y luego recupera sus valores confirmados. |
+| Intermedio | En tabla nueva, confirma filas (1,5),(2,8), cambia primera, guarda marca y elimina segunda; vuelve a marca. | Registra estado tras cada movimiento y tras volver a la marca sin confirmar parcialmente. |
+| Difícil | Repite con otros dos IDs y simula dos estados tras rollback a marca y total; conserva tabla base sin DDL dentro de transacción. | Muestra estado tras retroceso parcial y total, y conserva las filas base sin DDL ni autocommit. |
+
+[Pistas progresivas](../practicas/07-pistas.md) · [Rectifica tus resultados](../practicas/07-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. UPDATE cambia filas, DELETE retira filas, SAVEPOINT crea marca, ROLLBACK TO vuelve a marca y ROLLBACK revierte transacción no confirmada. Desactiva autocommit en laboratorio. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
+
 ### Practica y comprueba
 
 En una tabla nueva de reservas ficticias, con id y plazas no negativas, confirma dos filas (1, 3) y (2, 5). Suma dos plazas a la primera, marca un punto, retira la segunda, verifica y retrocede. Luego deshaz *toda* la transacción. Predice los dos estados tras cada retroceso.
@@ -94,3 +136,16 @@ En una tabla nueva de reservas ficticias, con id y plazas no negativas, confirma
 [COMMIT](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/COMMIT.html) · [SAVEPOINT](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/SAVEPOINT.html) · [ROLLBACK](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/ROLLBACK.html)
 
 [← Capítulo 06](06-funciones-estadisticas-y-ventanas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-bloques-plsql-y-variables.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

@@ -2,6 +2,22 @@
 
 [← Capítulo 02](02-consulta-inicial-dual-y-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Tablas, claves, restricciones y secuencias](04-tablas-claves-restricciones-y-secuencias.md)
 
+## Antes de empezar: recupera y anticipa
+
+Necesitas cliente SQL y una sesión autorizada de Oracle Database de prueba. Usa un esquema desechable y verifica conexión antes de escribir. Para DML desactiva autocommit; no experimentes en producción.
+
+Sin consultar el capítulo anterior: Cómo diferencias número y texto? Qué papel tiene DUAL? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** DATE literal exige formato YYYY-MM-DD; + suma días; TO_CHAR formatea; el operador de dos barras verticales conecta textos; NVL devuelve el primer texto si no es nulo, o la alternativa; NULL indica ausencia.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Una sala de lectura necesita una ficha de reserva. Conoce el día y la actividad, pero todavía no sabe la hora de llegada. En Oracle, una fecha es un valor que se puede calcular; el texto es otro tipo y la ausencia de información no significa cero.
@@ -16,7 +32,12 @@ Representar una fecha de forma inequívoca, unir dos textos y distinguir un dato
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Una fecha y un texto conocidos; el dato pendiente se reconoce como NULL.](../assets/03-recorrido.svg)
+
+</details>
 
 ### Las piezas antes de consultar
 
@@ -38,7 +59,12 @@ SELECT TO_CHAR(DATE '2027-01-06' + 2, 'YYYY-MM-DD') AS dia,
 FROM DUAL;
 ```
 
+<details>
+<summary>Comprueba después de predecir</summary>
+
 El resultado esperado es una fila con dia 2027-01-08 y actividad Sala norte. Observa que el espacio está dentro del segundo texto. El cálculo de fecha se hizo antes de convertirla en texto para mostrarla.
+
+</details>
 
 ### Paso 2: reconoce la ausencia
 
@@ -48,7 +74,12 @@ FROM DUAL
 WHERE NULL IS NULL;
 ```
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 Se espera una fila con Pendiente. Eso es una etiqueta de presentación, no una hora inventada. Si cambias WHERE por `WHERE NULL IS NOT NULL`, esperas cero filas. No hay cambios en tablas.
+
+</details>
 
 ### Paso 3: rectifica una predicción
 
@@ -57,6 +88,22 @@ Si alguien te dice que NULL es igual a 0, pregúntale qué ocurre si llega una r
 ## ¿Cuándo usarlo?
 
 Para informes de reservas, fechas de entregas y registros con información pendiente. Conserva el tipo DATE para calcular y da formato al presentar.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Suma 2 días al 2027-01-30, muestra ISO. | La fecha calculada se presenta en formato ISO y respeta cambio de mes. |
+| Intermedio | Suma 3 días al 2027-02-27 y muestra texto de aula no nula. | Muestra fecha que atraviesa fin de febrero y aula no nula sin alterar datos. |
+| Difícil | Muestra actividad con fecha 2027-12-31+1, etiqueta compuesta y aula NULL; sustituye aula y compara únicamente ese campo. | Compara ambas consultas conservando fecha y actividad, y modifica solo presentación de aula. |
+
+[Pistas progresivas](../practicas/03-pistas.md) · [Rectifica tus resultados](../practicas/03-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. DATE literal exige formato YYYY-MM-DD. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Practica y comprueba
 
@@ -69,3 +116,16 @@ La actividad "Taller" se realizará tres días después del 28 de enero de 2027.
 [Literales](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Literals.html) · [NULL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Nulls.html) · [TO_CHAR de fecha](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/TO_CHAR-datetime.html) · [NVL](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/NVL.html)
 
 [← Capítulo 02](02-consulta-inicial-dual-y-tipos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 04 · Tablas, claves, restricciones y secuencias](04-tablas-claves-restricciones-y-secuencias.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

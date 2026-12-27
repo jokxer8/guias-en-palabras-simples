@@ -2,6 +2,22 @@
 
 [← Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-funciones-estadisticas-y-ventanas.md)
 
+## Antes de empezar: recupera y anticipa
+
+Necesitas cliente SQL y una sesión autorizada de Oracle Database de prueba. Usa un esquema desechable y verifica conexión antes de escribir. Para DML desactiva autocommit; no experimentes en producción.
+
+Sin consultar el capítulo anterior: Qué diferencia hay entre clave y descripción? Qué significa consultar dos conjuntos? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** WITH nombra conjuntos de consulta; INNER JOIN conserva coincidencias, LEFT JOIN conserva izquierda; ON declara condición; ORDER BY estabiliza orden, OFFSET omite filas y FETCH limita.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Una sala de estudio tiene una lista de actividades y otra de inscripciones. Queremos relacionarlas sin copiar el nombre de la actividad en cada inscripción. Luego mostraremos una página pequeña de resultados.
@@ -16,7 +32,12 @@ Construir resultados relacionados, identificar actividades sin inscripciones y l
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Dos conjuntos se relacionan por identificador y el resultado ordenado se divide en páginas.](../assets/05-recorrido.svg)
+
+</details>
 
 ### Las piezas nuevas
 
@@ -48,11 +69,21 @@ JOIN inscripciones i ON a.id = i.actividad_id
 ORDER BY a.id ASC, i.id ASC;
 ```
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 Espera dos filas: Lectura 51 y Lectura 52. Pintura no tiene coincidencias y por eso no aparece. La segunda clave de orden distingue las dos inscripciones de Lectura.
+
+</details>
 
 ### Paso 2: conserva las actividades sin inscripción
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 Repite la sentencia entera cambiando JOIN por LEFT JOIN (no cambies ON). Espera tres filas: Lectura 51, Lectura 52 y Pintura NULL. La fila de Pintura no representa una inscripción; muestra que una actividad no tiene ninguna.
+
+</details>
 
 ### Paso 3: selecciona una página
 
@@ -69,6 +100,22 @@ La segunda fila es Lectura 52. Si cambias OFFSET a 2, será Pintura NULL. No hay
 
 Al generar informes, listados y pantallas paginadas. Usa LEFT JOIN para detectar entidades sin relación y un orden inequívoco para dividir resultados. En un sistema con datos que cambian entre páginas, paginar por posiciones puede omitir o repetir filas; aquí usamos datos fijos para aprender.
 
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Construye CTE de dos actividades y una inscripción; consulta coincidencias. | La consulta devuelve únicamente coincidencias de las dos CTE. |
+| Intermedio | Tres actividades, dos inscripciones de la primera y una de tercera; compara inner y left. | Compara cardinalidad INNER y LEFT y distingue actividad sin inscripción. |
+| Difícil | Agrega otra actividad sin inscripción y pagina LEFT JOIN con orden estable por IDs; comprueba filas y ausencias. | Ordena con claves estables antes de paginar, valida ausencias y que se conservan filas de CTE. |
+
+[Pistas progresivas](../practicas/05-pistas.md) · [Rectifica tus resultados](../practicas/05-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. WITH nombra conjuntos de consulta. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
+
 ### Practica y comprueba
 
 Agrega una tercera actividad, Debate, identificador 3, y una inscripción 53 para ella en las CTE. Mantén Pintura sin inscripción. Predice el número de filas en INNER JOIN y LEFT JOIN. Muestra la tercera fila de la consulta LEFT JOIN con paginación.
@@ -80,3 +127,16 @@ Agrega una tercera actividad, Debate, identificador 3, y una inscripción 53 par
 [SELECT, combinaciones, WITH y limitación de filas](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/SELECT.html)
 
 [← Capítulo 04](04-tablas-claves-restricciones-y-secuencias.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 06](06-funciones-estadisticas-y-ventanas.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

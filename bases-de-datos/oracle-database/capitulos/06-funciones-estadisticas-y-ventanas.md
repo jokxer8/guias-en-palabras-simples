@@ -2,6 +2,22 @@
 
 [← Capítulo 05](05-combinaciones-paginacion-y-cte.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-operaciones-de-filas-y-transacciones.md)
 
+## Antes de empezar: recupera y anticipa
+
+Necesitas cliente SQL y una sesión autorizada de Oracle Database de prueba. Usa un esquema desechable y verifica conexión antes de escribir. Para DML desactiva autocommit; no experimentes en producción.
+
+Sin consultar el capítulo anterior: Qué diferencia hay entre fila original y resultado agrupado? Qué hace CTE? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** COUNT cuenta filas o valores según argumento, SUM agrega, AVG promedia; GROUP BY reduce grupos; OVER conserva detalle con ventana; ROW_NUMBER exige orden para ranking estable.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Una tienda ficticia registra ventas por área. A veces necesita un total por área y otras veces quiere mostrar cada venta junto con el total de su área. Hoy aprenderás a distinguir esos dos resultados.
@@ -16,7 +32,12 @@ Calcular sumas, conteos y promedios, y añadir estadísticas a un resultado sin 
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Las filas se resumen por grupo o conservan su detalle con un total de ventana.](../assets/06-recorrido.svg)
+
+</details>
 
 ### Las piezas antes de calcular
 
@@ -29,7 +50,7 @@ Calcular sumas, conteos y promedios, y añadir estadísticas a un resultado sin 
 
 ### Paso 1: realiza un resumen
 
-Predice si el promedio de Libros será 20 o 30. Ejecuta una consulta de solo lectura:
+Predice el promedio de Libros a partir de las cantidades conocidas; no incluyas NULL como cero. Ejecuta una consulta de solo lectura:
 
 ```sql
 WITH ventas AS (
@@ -47,11 +68,15 @@ ORDER BY area;
 
 Se espera:
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 | Área | Filas | Conocidos | Total | Promedio |
 |---|---:|---:|---:|---:|
 | Arte | 1 | 1 | 30 | 30 |
 | Libros | 3 | 2 | 60 | 30 |
 
+</details>
 Los valores nulos no cuentan para el promedio. No cambies NULL a cero sin decidir qué significa en tus datos.
 
 ### Paso 2: conserva el detalle
@@ -72,6 +97,9 @@ ORDER BY area, posicion;
 
 Espera cuatro filas:
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 | ID | Área | Importe | Total del área | Posición |
 |---:|---|---:|---:|---:|
 | 4 | Arte | 30 | 30 | 1 |
@@ -79,6 +107,7 @@ Espera cuatro filas:
 | 1 | Libros | 20 | 60 | 2 |
 | 3 | Libros | NULL | 60 | 3 |
 
+</details>
 SUM no elimina el importe desconocido del resultado de ventana. La posición numérica es independiente para cada área. No sumes de nuevo total_area sobre todas las filas: repetirías el mismo total y producirías un resultado incorrecto.
 
 Si recibes un error de agrupación al añadir id al primer SELECT, comprueba que no confundes un resumen con una ventana. Para ver el identificador, utiliza la segunda forma.
@@ -86,6 +115,22 @@ Si recibes un error de agrupación al añadir id al primer SELECT, comprueba que
 ## ¿Cuándo usarlo?
 
 Agrupa para producir indicadores por categoría; usa ventanas para comparar cada registro con su categoría o asignar posiciones. Para informes reales, define cómo se tratarán valores desconocidos y empates antes de calcular.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Calcula total y promedio para 10,20 de un grupo. | Cantidad, suma y promedio corresponden a los dos valores de entrada. |
+| Intermedio | Dos grupos A:3,5 y B:2,8; resume cantidad, total y promedio. | Entrega las tres métricas por grupo y contrasta los dos grupos sin mezclar categorías. |
+| Difícil | Agrega empate de importe en un grupo y ordena ventana por importe e ID; compara detalle original contra resumen. | El ranking resuelve empate por ID, el detalle conserva filas y el resumen se reduce por grupos. |
+
+[Pistas progresivas](../practicas/06-pistas.md) · [Rectifica tus resultados](../practicas/06-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. COUNT cuenta filas o valores según argumento, SUM agrega, AVG promedia. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Practica y comprueba
 
@@ -98,3 +143,16 @@ Añade a la CTE una venta 5 del área Arte por 30. Sin ejecutar, calcula el cont
 [Funciones de agregación](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Aggregate-Functions.html) · [Funciones analíticas](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Analytic-Functions.html) · [ROW_NUMBER](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/ROW_NUMBER.html)
 
 [← Capítulo 05](05-combinaciones-paginacion-y-cte.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-operaciones-de-filas-y-transacciones.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
