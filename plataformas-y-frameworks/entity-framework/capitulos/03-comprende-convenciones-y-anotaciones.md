@@ -1,6 +1,6 @@
 # 03 · Comprende convenciones y anotaciones
 
-[← Capítulo 02](02-crea-tu-primer-modelo-y-consulta.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 04 →](04-define-reglas-con-fluent-api.md)
+[← Capítulo 02](02-crea-tu-primer-modelo-y-consulta.md)
 
 Queremos guardar fichas de inventario. La clase contiene una propiedad llamada Codigo en vez de Id y una descripción llamada Nombre. EF6 no sabe que Codigo debe distinguir cada ficha solo por su nombre. Ahora le explicaremos el modelo con anotaciones, sin modificar una base existente.
 
@@ -133,9 +133,12 @@ Crea entidad Etiqueta con clave Numero, propiedad Texto limitada a 10 y columna 
 ### Comprueba lo aprendido y vuelve a practicar
 
 - Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Diseña clase Equipo con Numero entero, clave no convencional, tabla Equipos y columna NombreCorto para texto de máximo 6.
+- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Key, Table, Column, MaxLength.
+- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
@@ -146,4 +149,6 @@ Crea entidad Etiqueta con clave Numero, propiedad Texto limitada a 10 y columna 
 
 Fuentes: [Convenciones Code First](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/conventions/built-in) · [Anotaciones Code First](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/data-annotations).
 
-[← Capítulo 02](02-crea-tu-primer-modelo-y-consulta.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 04 →](04-define-reglas-con-fluent-api.md)
+[← Capítulo 02](02-crea-tu-primer-modelo-y-consulta.md)
+
+**Siguiente:** [Siguiente · capítulo 04](04-define-reglas-con-fluent-api.md) cuando hayas terminado las prácticas.

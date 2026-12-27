@@ -1,6 +1,6 @@
 # 05 · Relaciona entidades uno a muchos y uno a uno
 
-[← Capítulo 04](04-define-reglas-con-fluent-api.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-modela-muchos-a-muchos-y-herencia.md)
+[← Capítulo 04](04-define-reglas-con-fluent-api.md)
 
 Una biblioteca guarda los libros por estante. Cada libro debe pertenecer a uno; un estante puede tener varios libros. Además, cada estante admite como máximo una ficha de identificación. Representaremos estas dos relaciones con EF6, sin confundirlas con EF Core.
 
@@ -19,7 +19,7 @@ Una biblioteca guarda los libros por estante. Cada libro debe pertenecer a uno; 
 - La clave primaria distingue un registro. Una **clave externa** contiene la clave de otro registro; `EstanteId` en Libro guarda la del estante. Un dato huérfano apuntaría a una clave que no existe.
 - Una propiedad de navegación permite expresar una asociación por objetos. `Estante Estante { get; set; }` representa una referencia al objeto; `ICollection<Libro>` representa un conjunto de libros asociado. Los signos angulares indican el tipo admitido y System.Collections.Generic da acceso a ICollection.
 - `HasRequired` expresa una referencia obligatoria. `WithMany` configura su dirección inversa con varios elementos. `HasForeignKey` elige la propiedad que guarda la clave externa. `WillCascadeOnDelete(false)` evita configurar borrado en cascada para esa relación; no borramos nada.
-- `HasOptional(e => e.Ficha).WithRequired(f => f.Estante)` expresa una ficha opcional desde el estante y una referencia obligatoria desde la ficha. EF6 utiliza la clave primaria de la ficha también como clave externa a Estante: identifica como máximo una ficha por estante. 
+- `HasOptional(e => e.Ficha).WithRequired(f => f.Estante)` expresa una ficha opcional desde el estante y una referencia obligatoria desde la ficha. EF6 utiliza la clave primaria de la ficha también como clave externa a Estante: identifica como máximo una ficha por estante.
 - `Count(l => l.EstanteId == id)` cuenta únicamente libros que cumplen la condición; `==` compara, mientras que `=` asigna. `Any(e => e.Id == 0)` devuelve True si existe al menos una fila que cumple. System.Linq ofrece esas consultas. El capítulo 04 explicó lambdas, contexto y LocalDB.
 - `int id;` declara una variable entera que recibirá la clave generada tras guardar; solo se lee después de asignarle valor.
 
@@ -159,9 +159,12 @@ En otra base crea dos estantes, uno con ficha y dos libros, otro sin ficha y un 
 ### Comprueba lo aprendido y vuelve a practicar
 
 - Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Estantes A id 1,B id 2: libro X FK 1, Y FK 1, Z FK 3. Identifica referencia inválida y cuántos hijos legítimos por estante.
+- **7 días:** resuelve la recuperación de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2), indicando qué parte aplica a Uno-a-muchos, clave foránea y relación opcional.
+- **30 días:** completa la transferencia de [módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
@@ -172,4 +175,6 @@ En otra base crea dos estantes, uno con ficha y dos libros, otro sin ficha y un 
 
 Fuentes: [Relaciones y propiedades de navegación](https://learn.microsoft.com/en-us/ef/ef6/fundamentals/relationships) · [Fluent API: relaciones EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/relationships).
 
-[← Capítulo 04](04-define-reglas-con-fluent-api.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-modela-muchos-a-muchos-y-herencia.md)
+[← Capítulo 04](04-define-reglas-con-fluent-api.md)
+
+**Siguiente:** [Siguiente · capítulo 06](06-modela-muchos-a-muchos-y-herencia.md) cuando hayas terminado las prácticas.

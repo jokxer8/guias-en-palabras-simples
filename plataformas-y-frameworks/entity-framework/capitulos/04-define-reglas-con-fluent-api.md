@@ -1,6 +1,6 @@
 # 04 · Define reglas con Fluent API
 
-[← Capítulo 03](03-comprende-convenciones-y-anotaciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md)
+[← Capítulo 03](03-comprende-convenciones-y-anotaciones.md)
 
 Una mesa de préstamo necesita una etiqueta obligatoria que no supere doce caracteres. Queremos que la configuración esté separada de la clase para ver todas las reglas del modelo juntas. Usaremos Fluent API de EF6 y comprobaremos un caso válido y dos inválidos, antes de guardar.
 
@@ -153,16 +153,15 @@ En nueva base define código obligatorio longitud 3; prueba AB1,ABC1,null; retir
 
 **Aceptación:** Registra configuración Fluent, tres casos de validación y recuperación del permitido; distingue validar objeto de verificar esquema y persistencia.
 
-### Evaluación acumulativa
-
-Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
-
 ### Comprueba lo aprendido y vuelve a practicar
 
 - Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Predice si AB12,ABC12 y null cumplen obligatorio y máximo 4. Qué comprobación detecta omitir máximo?
+- **7 días:** resuelve la recuperación de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1), indicando qué parte aplica a Fluent API, IsRequired y HasMaxLength.
+- **30 días:** completa la transferencia de [módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
@@ -173,4 +172,10 @@ Completa [el desafío del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#m
 
 Fuentes: [Fluent API tipos y propiedades](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/types-and-properties) · [Validación de datos EF6](https://learn.microsoft.com/en-us/ef/ef6/saving/validation).
 
-[← Capítulo 03](03-comprende-convenciones-y-anotaciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md)
+[← Capítulo 03](03-comprende-convenciones-y-anotaciones.md)
+
+## Antes de continuar: evaluación del módulo 1
+
+Acabas de practicar Fluent API, IsRequired y HasMaxLength. Comprueba que puedes explicar y aplicar esa idea y resolver las demás capacidades del módulo sin copiar. [Realiza la evaluación](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) y aplica la [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Las pistas pueden consultarse después del primer intento, registrando el grado de ayuda; la solución se reserva para rectificar. Si no puedes justificar una respuesta, revisa [este capítulo de refuerzo](04-define-reglas-con-fluent-api.md) y repite la [recuperación del módulo](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
+
+**Siguiente:** [Siguiente · capítulo 05](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) cuando hayas terminado las prácticas.

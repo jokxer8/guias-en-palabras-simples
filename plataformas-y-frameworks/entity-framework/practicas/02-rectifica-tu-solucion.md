@@ -1,16 +1,32 @@
 # 02 · Rectifica tu solución
 
-[← Capítulo](../capitulos/02-crea-tu-primer-modelo-y-consulta.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/02-crea-tu-primer-modelo-y-consulta.md) · [Pistas](02-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Ficha</summary>
 
-Una ficha recuperada si SaveChanges se completó; nombre único de catálogo registrado.
+Se espera una Regla; un contexto posterior en otra base no es evidencia. Si no dispones LocalDB, predice sin afirmar inserción.
 
 </details>
 
-<details><summary>Reto intermedio · Solución orientativa</summary>
+<details>
+<summary>Intermedia · Herramientas</summary>
+
+Se esperan dos nombres en cualquier orden, recuento 2; claves distintas. Si count 0, verifica cadena/base/guardado, no fuerces orden.
+
+</details>
+
+<details>
+<summary>Difícil · Nombre igual</summary>
+
+Dos nombres iguales, Id distintos (no presupongas números concretos). Cero filas puede ser ausencia de confirmación o base errónea; verifica ambos y no repitas inserción indiscriminada.
+
+</details>
+
+<details>
+<summary>Implementación orientativa del reto intermedio</summary>
 
 En la estructura del capítulo usa `public class Herramienta` con propiedades `public int Id { get; set; }` y `public string Nombre { get; set; }`. Cambia `DbSet<Obra> Obras` por `DbSet<Herramienta> Herramientas`. Mantén el constructor y la base local única. Sustituye el bloque de escritura por:
 
@@ -27,14 +43,4 @@ En la segunda sesión recorre `db.Herramientas` e imprime la propiedad Nombre en
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
-
-Dos filas con claves distintas; sin OrderBy no hay garantía de orden. No usar base real.
-
-**Diagnóstico orientativo:** Se recupera cero tras agregar objeto: revisa SaveChanges, conexión y contexto nuevo; no presupongas pérdida.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
-</details>
-
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

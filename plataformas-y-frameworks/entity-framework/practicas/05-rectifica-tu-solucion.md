@@ -1,16 +1,32 @@
 # 05 · Rectifica tu solución
 
-[← Capítulo](../capitulos/05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) · [Pistas](05-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Estantes</summary>
 
-Dos libros tienen Id del segundo estante; primero puede no tener hijos.
+Estante 1:0; 2:2. No dupliques padre ni inventes hijo para representar ausencia.
 
 </details>
 
-<details><summary>Reto intermedio · Solución orientativa</summary>
+<details>
+<summary>Intermedia · Ficha opcional</summary>
+
+A 3,B 1, cuatro libros; una ficha, B sin ficha. Si omite B una consulta interna, comprueba existencia de ambos padres por separado.
+
+</details>
+
+<details>
+<summary>Difícil · Huérfano</summary>
+
+Tres libros, una ficha; FK99 rechazada antes de guardar. Si consulta multiplica filas, revisa claves/forma de consulta, no elimines objetos válidos.
+
+</details>
+
+<details>
+<summary>Implementación orientativa del reto intermedio</summary>
 
 En Main conserva la conexión única y el inicializador. En el primer bloque using, cambia el contenido por:
 
@@ -44,14 +60,4 @@ Esperamos 3, 1, 1 y False. B no es inválido: la ficha es opcional.
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
-
-Recuentos 2 y 1, fichas 1 y ausencia para otro; FK inexistente detectada y no insertada.
-
-**Diagnóstico orientativo:** Aparecen libros duplicados al consultar: revisa vínculo, claves y carga; no agregues duplicados para compensar.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
-</details>
-
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

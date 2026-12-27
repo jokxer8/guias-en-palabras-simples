@@ -26,6 +26,13 @@
 El recorrido se inspira en el [índice público de GoalKicker](https://goalkicker.com/EntityFrameworkBook/), con temas reorganizados por prerrequisitos y ejemplos propios. Se consulta la [documentación oficial](https://learn.microsoft.com/en-us/ef/ef6/) por capítulo; los apartados históricos se marcan como panorama y no se enseñan como recomendaciones actuales. Las tres prácticas finales tendrán enunciados, pistas y soluciones en archivos separados. Las pendientes indican el orden del aprendizaje, no una fecha. La validación documental es distinta de la ejecución.
 
 
-## Aprendizaje acumulativo 3.0
+## Recorrido acumulativo 3.1
 
-Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
+[Preparación inicial: lectura o laboratorio](PREPARA-TU-ENTORNO.md)
+
+Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identificar conceptos centrales, requisitos y evaluación prevista.
+
+- Capítulos 01–04 → [evaluación del módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
+- Capítulos 05–08 → [evaluación del módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
+
+Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

@@ -1,16 +1,32 @@
 # 06 · Rectifica tu solución
 
-[← Capítulo](../capitulos/06-modela-muchos-a-muchos-y-herencia.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/06-modela-muchos-a-muchos-y-herencia.md) · [Pistas](06-pistas.md)
 
-Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
 
-<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+<details>
+<summary>Fácil · Un participante</summary>
 
-Dos vínculos distintos en tabla de unión; un solo participante.
+Una persona, dos talleres, dos vínculos. No copies persona con otro Id para registrarla dos veces.
 
 </details>
 
-<details><summary>Reto intermedio · Solución orientativa</summary>
+<details>
+<summary>Intermedia · Dos participantes</summary>
+
+A=1,B=2, usuarios=2, Manual=2, Recursos total 3. Si B=1 omitiste enlace del segundo.
+
+</details>
+
+<details>
+<summary>Difícil · Cursos</summary>
+
+A=2,B=1, Manual=1, total recursos 3. Si aparecen tres usuarios, revisa que no hayas creado otro U1 al inscribirlo; verifica Id antes de guardar.
+
+</details>
+
+<details>
+<summary>Implementación orientativa del reto intermedio</summary>
 
 En el primer using de Main sustituye la creación de datos por:
 
@@ -42,14 +58,4 @@ Include carga los participantes sin depender de carga diferida. Resultados esper
 
 </details>
 
-<details><summary>Reto difícil · Contraste, corrección y límites</summary>
-
-Curso primero 2, segundo 1; manuales 1; tabla unión 3 relaciones y discriminador TPH distingue subtipos.
-
-**Diagnóstico orientativo:** Dos inscripciones crean dos entidades duplicadas: revisa si reutilizas la misma instancia y claves; no forzar nuevas filas.
-
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
-</details>
-
-Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

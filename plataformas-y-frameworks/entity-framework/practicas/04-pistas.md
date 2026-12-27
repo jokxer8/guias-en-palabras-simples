@@ -1,38 +1,95 @@
-# 04 · Pistas graduales
+# 04 · Pistas progresivas
 
-[← Capítulo](../capitulos/04-define-reglas-con-fluent-api.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/04-define-reglas-con-fluent-api.md) · [Rectificación](04-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil · Luz
 
-`Property(...).IsRequired().HasMaxLength(...)` configura el modelo; no equivale a ejecución real.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+IsRequired rechaza null; HasMaxLength establece máximo.
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-- Configura Entity<Equipo> y selecciona su propiedad con una lambda.
-- El límite es inclusivo: cinco caracteres sí caben, seis no.
-- No guardes datos inválidos: agrega, valida y retira solo los aún no persistidos.
-- Usa otro contexto para recuperar el dato.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Luz, Luces y null: qué dimensiones de regla examina cada uno?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Se acepta código largo al inspeccionar objeto: valida explícitamente antes de SaveChanges y distingue del esquema. No copies la solución; prueba una hipótesis cada vez.
+Tabla valor, longitud, válida/errónea.
 
 </details>
 
-[Rectifica tu solución](04-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Property(e=>e.Nombre).IsRequired().HasMaxLength(4); prueba los tres.
+
+</details>
+
+## Intermedia · Equipo
+
+<details>
+<summary>Pista 1</summary>
+
+El límite 5 incluye exactamente cinco.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+AB123 tiene cuántos caracteres? ABC123?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra válida, excede, falta; retira inválidos antes de SaveChanges.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Configura Codigo requerido y max 5; usa validación del ejemplo y guarda solo AB123.
+
+</details>
+
+## Difícil · Código
+
+<details>
+<summary>Pista 1</summary>
+
+Propiedad asignable en memoria no significa válida para persistencia.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+AB1,ABC1,null corresponden a límite exacto, exceso, ausencia.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Valida entidad y distingue inspección de regla vs lectura posterior.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Regla requerido, máximo 3; retira inválidos, guarda AB1, consulta después.
+
+</details>

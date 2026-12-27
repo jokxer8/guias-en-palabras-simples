@@ -1,37 +1,95 @@
-# 01 · Pistas graduales
+# 01 · Pistas progresivas
 
-[← Capítulo](../capitulos/01-distingue-entidad-contexto-y-orm.md) · [Capítulos](../capitulos/README.md)
+[Capítulo](../capitulos/01-distingue-entidad-contexto-y-orm.md) · [Rectificación](01-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil · Clave
 
-ORM relaciona clases y tablas; contexto gestiona operaciones; motor persiste.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Título repetido no implica la misma identidad.
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-No uses nombre como clave. Distingue lo que está en memoria de la fila ya confirmada. Una nueva sesión debe leer desde la misma base.
-
-
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Qué distingue dos libros llamados Atlas?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Una ficha visible en pantalla desaparece al reabrir: comprueba si se guardó y si la consulta usa la misma base. No copies la solución; prueba una hipótesis cada vez.
+Tabla Id,Titulo con dos filas y dos objetos.
 
 </details>
 
-[Rectifica tu solución](01-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+Elige Id=1,2 con mismo título; flechas a sus filas.
+
+</details>
+
+## Intermedia · Sesiones
+
+<details>
+<summary>Pista 1</summary>
+
+Crear objeto no guarda automáticamente fila.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Los Martillo tienen misma etiqueta, pero claves distintas?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Dibuja memoria antes de guardar y tabla después.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Modelo Herramienta Id 1/2 y Nombre; confirma guardado y consulta posterior.
+
+</details>
+
+## Difícil · Persistencia
+
+<details>
+<summary>Pista 1</summary>
+
+Solo filas confirmadas se recuperan en contexto nuevo.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Define objeto 1 y 2 guardados y 3 creado sin guardar.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza objeto→contexto→proveedor→fila; distingue etapas.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Hipótesis: SaveChanges no realizado o conexión diferente; verifica primero base y guardado.
+
+</details>
