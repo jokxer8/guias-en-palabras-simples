@@ -103,10 +103,20 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Dos llamadas dan un resultado inesperado: registra argumentos, retorno y texto por separado. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Escribe una función triple y prueba 5 y 0.
+- En 7 días: Escribe una función que indique 1 si hay 3 o menos sillas libres; prueba 2,3,4.
+- En 30 días: Un almacén recibe (4 cajas,3 piezas) y (1,8); llama a una función de total dos veces y comprueba el caso del segundo lote cero.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+## Antes de pasar al siguiente módulo
+
+Comprueba estas capacidades: Diferencia código fuente/ejecutable con dos compilaciones; Calcula 15 y 0 desde factores, explica printf; Incluye 18 y excluye ocupación 12; Registra n=0 y acumulación 0/2/8; Devuelve resultados calculados sin imprimir dentro de función.
+
+[Evaluación del módulo 1](../EVALUACIONES-ACUMULATIVAS.md#modulo-1) · [Rúbrica acumulativa (100 puntos)](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo de este módulo](01-compila-y-ejecuta-tu-primer-programa.md) · [Rectificación después de intentar](../practicas/evaluaciones-acumulativas-rectificacion.md#modulo-1). Intenta sin ayuda; anota pistas o solución consultadas. Puedes continuar libremente, pero si faltan requisitos esenciales vuelve al tramo de refuerzo y repite con sus nuevos datos antes de declarar autonomía.
+
+[Continuar al capítulo 06](06-guarda-datos-con-arreglos-y-cadenas.md) después de intentar las prácticas.

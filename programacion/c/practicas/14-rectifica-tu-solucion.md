@@ -8,19 +8,19 @@ Compara tu entrega solo después de intentar el problema. No copies: identifica 
 
 Original 5,2; temporal 3,3. No escribir original.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** Si aplicas directo al original, pierdes el punto de retorno: trabaja en una copia y compara origen 5,2.
 
 ## Intermedia
 
 Primer movimiento temporal posible, segundo inválido; resultado rechazado, original 4,2 intacto y sin candidato.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** El segundo movimiento deja stock por debajo de cero aunque el primero sea válido; rechaza lote completo y no publica candidato parcial.
 
 ## Difícil
 
 Candidato 6,5 solo si no existe; con TEST la creación falla y conserva contenido. Comprueba original 8,3 y registra estado; no hay garantía de corte eléctrico.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** La copia en memoria correcta no garantiza escritura; si wx detecta TEST, falla sin truncarlo. Comprueba después ambos archivos.
 
 ## Rectificación del ejercicio anterior (archivo conservado)
 
@@ -80,3 +80,5 @@ int main(void) {
 ```
 
 Ejecuta en una carpeta desechable. El modo wx exige que el candidato no exista. No se instala como inventario definitivo ni se garantiza durabilidad ante un corte. Si una escritura falla, descarta el candidato incompleto después de inspeccionarlo.
+
+**Un intento nuevo sin consultar:** Con original [6,2] simula -1 al primero y +2 al segundo, verifica que origen no cambia. Conserva tu predicción y registra qué ocurrió.

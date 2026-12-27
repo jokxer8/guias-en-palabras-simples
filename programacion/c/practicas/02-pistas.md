@@ -30,14 +30,7 @@ calcula antes de imprimir
 <details>
 <summary>Pista 4</summary>
 
-int total = ...
-
-</details>
-
-<details>
-<summary>Pista 5</summary>
-
-printf con %d.
+int total = ...; printf con %d.
 
 </details>
 

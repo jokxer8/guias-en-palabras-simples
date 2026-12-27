@@ -20,3 +20,15 @@
 14. [Prácticas difíciles: construye y comprueba un inventario](14-practicas-dificiles-construye-y-comprueba-un-inventario.md)
 
 **Cierre:** la ruta termina con la práctica avanzada.
+
+## Recorrido y comprobación 3.1
+
+[Matriz de conocimientos y dependencias](../MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+
+| Tramo | Evaluación inicial | Para continuar |
+|---|---|---|
+| 01–05 · [cierre](05-divide-el-programa-en-funciones.md) | [Módulo 1](../EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](06-guarda-datos-con-arreglos-y-cadenas.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](01-compila-y-ejecuta-tu-primer-programa.md). |
+| 06–08 · [cierre](08-entiende-direcciones-punteros-y-duracion.md) | [Módulo 2](../EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](09-agrupa-datos-y-separa-archivos.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 06](06-guarda-datos-con-arreglos-y-cadenas.md). |
+| 09–11 · [cierre](11-lee-y-escribe-archivos-y-comprueba-errores.md) | [Módulo 3](../EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Siguiente tramo](12-practicas-faciles-calcula-decide-y-repite.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 09](09-agrupa-datos-y-separa-archivos.md). |
+
+El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.

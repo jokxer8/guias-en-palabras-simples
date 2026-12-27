@@ -8,19 +8,44 @@ Compara tu entrega solo después de intentar el problema. No copies: identifica 
 
 int total=0; recorre los tres datos y retorna total. 15; con cero añadido sigue 15.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** Si la función imprime, no puedes reutilizar el total; devuelve 15 y verifica el cero extra sin alterar resultado.
 
 ## Intermedia
 
 Con int *p=&fichas[1].cantidad y *p=7, primera queda 2 y segunda 7. Respeta longitud de nombre.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** Si usas el índice 0, cambias la primera ficha: apunta al segundo campo y verifica ambos.
 
 ## Difícil
 
 Resultado 7; archivo nuevo con 7 y salto; existente se conserva y la apertura falla.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** No confundas validación del cálculo 7 con escritura: comprueba apertura wx, fprintf, cierre y lectura; otro candidato no se sobreescribe.
+
+~~~c
+#include <stdio.h>
+#include <stdlib.h>
+int main(void) {
+    int prestamos[2] = {3,4};
+    int total = prestamos[0] + prestamos[1];
+    FILE *salida = fopen("candidato.txt", "wx");
+    if (salida == NULL) return EXIT_FAILURE;
+    int bien = fprintf(salida,"%d\n",total) >= 0;
+    if (fclose(salida) != 0) bien = 0;
+    if (!bien) return EXIT_FAILURE;
+    FILE *entrada = fopen("candidato.txt","r");
+    if (entrada == NULL) return EXIT_FAILURE;
+    char linea[16];
+    if (fgets(linea,sizeof linea,entrada) == NULL) {
+        fclose(entrada);
+        return EXIT_FAILURE;
+    }
+    printf("%s",linea);
+    if (fclose(entrada) != 0) return EXIT_FAILURE;
+    return EXIT_SUCCESS;
+}
+~~~
+En carpeta nueva, candidato.txt contiene 7 y salto; compara contenido después de cerrar. En carpeta separada con candidato existente, retorna fallo sin modificarlo. El total correcto no prueba que se guardó: conserva evidencia del archivo reabierto y del rechazo.
 
 ## Rectificación del ejercicio anterior (archivo conservado)
 
@@ -30,7 +55,7 @@ Si tu respuesta es distinta, compara primero los datos y después la decisión. 
 
 ## C1 · Total de tres compras
 
-`int total(const int *p, size_t n) { int s=0; for(size_t i=0;i<n;++i) s+=p[i]; return s>=40 ? s-5 : s; }`. Esperados: 35, 39 y 0. Compila con avisos. Cubre capítulos 01–06.
+`int total(const int *p, size_t n) { int s=0; for(size_t i=0;i<n;++i) s+=p[i]; if(s>=40) return s-5; return s; }`. Esperados: 35, 39 y 0. Compila con avisos. Cubre capítulos 01–06.
 
 ## C2 · Ficha y memoria
 
@@ -39,3 +64,5 @@ Lee con un temporal de 17 posiciones, acepta hasta 15 y rechaza más; retira `\n
 ## C3 · Guarda el resultado
 
 `fprintf(salida,"%d\n",35)` debe devolver un valor no negativo y `fclose(salida)` debe devolver cero. Reabre en modo lectura y verifica que el texto sea `35`. La entrada inexistente debe devolver error, no confundirse con un total igual a cero. Cubre capítulo 11.
+
+**Un intento nuevo sin consultar:** Suma precios [2,9,0] desde una función. Conserva tu predicción y registra qué ocurrió.

@@ -1,6 +1,6 @@
 # 01 · Compila y ejecuta tu primer programa en C
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-guarda-numeros-y-muestra-un-total.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## De qué trata este capítulo
 
@@ -12,7 +12,9 @@ Vas a escribir un saludo que puedas abrir como programa. `hola.c` es texto que p
 
 **Antes de comenzar:** Usa una terminal Bash y un editor de texto; verifica `gcc --version` antes de seguir. Crea una carpeta vacía y abre allí la terminal.
 
-**Recupera sin mirar:** Separa archivo fuente, compilador y ejecutable; explica por qué guardar no actualiza el programa. Escribe tu respuesta antes de avanzar.
+**Dos formas de avanzar:** Puedes empezar en papel prediciendo la salida; para demostrar ejecución necesitas editor, terminal y GCC autorizado. Si gcc --version no devuelve una versión, no instales nada por obligación: marca pendiente la compilación. El capítulo 01 explica cómo construir y comprobar el ejecutable. No es necesario conocer Bash; los comandos se explican allí.
+
+**Explora antes de empezar:** Has escrito un mensaje en papel; ahora piensa qué tendría que hacer una herramienta para convertirlo en un aviso que puedas abrir. Distingue el archivo que editas del programa que ejecutas.
 
 **Piezas que debes reconocer:** Las llaves delimitan el cuerpo de main; `void` indica que no recibe argumentos; int indica que devuelve un entero; paréntesis delimitan argumentos; comillas delimitan texto; punto y coma termina una instrucción. En la terminal `-std=c17` selecciona C17; `-Wall`, `-Wextra` y `-pedantic` habilitan avisos; `-o` nombra el ejecutable; `&&` solo ejecuta la segunda orden si la primera funciona.
 
@@ -72,7 +74,7 @@ Debe salir `Hoy aprendo C`. Si ves el texto inicial, comprueba que guardaste el 
 
 </details>
 
-[Continúa al capítulo 02 →](02-guarda-numeros-y-muestra-un-total.md)
+
 
 ## Resuelve sin copiar
 
@@ -103,10 +105,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Se imprime un mensaje anterior: registra hora de guardado, comando y estado; compara con una compilación nueva, sin anticipar qué falló. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Un aviso de recepción dice «Mesa 2»; escribe un programa que lo muestre y compila una vez.
+- En 7 días: Escribe «Entrada A» y «Entrada B» en dos líneas; identifica el archivo fuente y el ejecutable que compruebas.
+- En 30 días: En un laboratorio, el aviso «Cerrado» debe sustituirse por «Abierto»; conserva el ejecutable anterior con otro nombre y demuestra qué versión ejecutas.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 02](02-guarda-numeros-y-muestra-un-total.md) después de intentar las prácticas.

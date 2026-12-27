@@ -30,21 +30,7 @@ separa bucle y cierre
 <details>
 <summary>Pista 4</summary>
 
-for (int i=1
-
-</details>
-
-<details>
-<summary>Pista 5</summary>
-
-i<=n
-
-</details>
-
-<details>
-<summary>Pista 6</summary>
-
-++i).
+for (int i=1; i<=n; ++i).
 
 </details>
 

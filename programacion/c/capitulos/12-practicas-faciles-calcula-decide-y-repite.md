@@ -1,6 +1,6 @@
 # 12 · Prácticas fáciles: calcula, decide y repite
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](11-lee-y-escribe-archivos-y-comprueba-errores.md) · Siguiente: capítulo 13 en el [Plan Maestro](../PLAN-MAESTRO.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](11-lee-y-escribe-archivos-y-comprueba-errores.md)
 
 <details>
 <summary>Recorrido visual: abre después de anticipar el resultado</summary>
@@ -33,10 +33,10 @@ Anota primero qué esperas observar y por qué. Lee las instrucciones como un re
 Haz un ejercicio a la vez. Antes de ejecutar, escribe el resultado que esperas. Si no coincide, anota el primer paso que cambia el resultado.
 
 ### C1 · Total de tres compras
-Crea `total` para recorrer un arreglo de precios enteros [12, 8, 20] y descontar 5 cuando la suma sea al menos 40. Comprueba un precio de 39 y un arreglo sin elementos.
+Crea `total` para recorrer un arreglo de precios enteros [12, 8, 20] y descontar 5 cuando la suma sea al menos 40. Comprueba un precio de 39 y un recorrido de longitud 0 (usa arreglo real con longitud lógica 0; C17 no admite arreglo de tamaño 0 estándar).
 
 ### C2 · Ficha y memoria
-Lee un nombre de hasta 15 caracteres ASCII de una línea preparada de práctica. Colócalo en una estructura `Ficha`; reserva un arreglo dinámico de dos fichas, copia dos valores y cambia por puntero la puntuación de la segunda a 7.
+Lee nombres "Mesa" y "Silla" de líneas preparadas, máximo 15 caracteres ASCII; registra puntuaciones iniciales 2 y 4. Colócalo en una estructura `Ficha`; reserva un arreglo dinámico de dos fichas, copia dos valores y cambia por puntero la puntuación de la segunda a 7.
 
 ### C3 · Guarda el resultado
 En una carpeta de práctica, escribe el total 35 en `total.txt`, ciérralo y léelo de nuevo. Prueba abrir un archivo de entrada que no existe.
@@ -51,7 +51,7 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 
 [WG14: biblioteca de C, §7.21 y §7.22](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf)
 
-[Siguiente: Prácticas intermedias: valida y organiza registros](13-practicas-intermedias-valida-y-organiza-registros.md)
+
 
 ## Evaluación acumulativa 3.0: tres casos nuevos
 
@@ -65,7 +65,7 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Intermedia
 
-**Situación y objetivo:** Una estructura de préstamo tiene nombre y número, cambia el número de la segunda ficha con puntero.
+**Situación y objetivo:** Una estructura de préstamo tiene nombre y cantidad: "Libro A",2 y "Libro B",4; cambia cantidad de la segunda ficha mediante puntero.
 
 **Entregable, restricciones y aceptación:** prueba dos fichas iniciales 2 y 4, cambio a 7. Registra predicción y comprobación de cada caso.
 
@@ -82,10 +82,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Un caso límite difiere del resultado, separa cálculo, datos y persistencia. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Suma precios [2,9,0] desde una función.
+- En 7 días: Crea dos préstamos con cantidades 3 y 6; cambia solo segundo a 8 mediante puntero.
+- En 30 días: Guarda un total de 3+8 en un candidato nuevo; prueba también un candidato con «Guardar» preexistente y conserva bytes.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 13](13-practicas-intermedias-valida-y-organiza-registros.md) después de intentar las prácticas.

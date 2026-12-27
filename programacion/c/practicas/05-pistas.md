@@ -30,14 +30,7 @@ separa función y main
 <details>
 <summary>Pista 4</summary>
 
-int doble(int n) { return ...
-
-</details>
-
-<details>
-<summary>Pista 5</summary>
-
-}.
+int doble(int n) { return ...; }.
 
 </details>
 

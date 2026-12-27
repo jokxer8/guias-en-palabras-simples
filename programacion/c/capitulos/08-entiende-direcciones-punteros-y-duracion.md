@@ -1,6 +1,6 @@
 # 08 · Entiende direcciones, punteros y duración de los datos
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-lee-y-valida-texto-con-fgets.md) · [Siguiente →](09-agrupa-datos-y-separa-archivos.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-lee-y-valida-texto-con-fgets.md)
 
 Una función debe aumentar las unidades anotadas en el inventario. Queremos que el dato original cambie, no solo una copia.
 
@@ -108,10 +108,20 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** El argumento cambia dentro de la función pero no fuera: registra valores antes/después y tipo del parámetro. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Aumenta int puntos=10 en 3 mediante puntero y muestra resultado; prueba puntero NULL.
+- En 7 días: Define limpiar y úsala con puntuaciones 8 y 0 en pruebas independientes.
+- En 30 días: Una función suma 5 a una copia de contador=2 y otra a su dirección; registra ambos originales después, explica cuál usar para cambiarlo.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+## Antes de pasar al siguiente módulo
+
+Comprueba estas capacidades: Suma y cuenta usando tamaño real sin salir del arreglo; Distingue 7 bytes + EOF de 8 bytes; Comprueba dirección o NULL sin acceso inválido.
+
+[Evaluación del módulo 2](../EVALUACIONES-ACUMULATIVAS.md#modulo-2) · [Rúbrica acumulativa (100 puntos)](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo de este módulo](06-guarda-datos-con-arreglos-y-cadenas.md) · [Rectificación después de intentar](../practicas/evaluaciones-acumulativas-rectificacion.md#modulo-2). Intenta sin ayuda; anota pistas o solución consultadas. Puedes continuar libremente, pero si faltan requisitos esenciales vuelve al tramo de refuerzo y repite con sus nuevos datos antes de declarar autonomía.
+
+[Continuar al capítulo 09](09-agrupa-datos-y-separa-archivos.md) después de intentar las prácticas.

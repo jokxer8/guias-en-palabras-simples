@@ -10,6 +10,10 @@
 
 **Piezas que debes reconocer:** Lote es grupo que se acepta completo; candidato es copia separada; validar índice y cantidad antes de actualizar, preservar original, wx evita sobrescribir y cerrar/verificar antes de declarar éxito.
 
+## Puente: copia y actualización segura de una lista pequeña
+
+No necesitas una función nueva para copiar dos cantidades: con `int temporal[2]={original[0], original[1]};` reservas otra lista e inicializas con los dos datos. Si cambias `temporal[0]` a 2, `original[0]` conserva su valor. Para el caso general puedes recorrer posiciones en el rango permitido. La rectificación muestra además `memcpy` (herramienta auxiliar de string.h): copia bytes de un objeto válido hacia otro de tamaño suficiente y no superpuesto. Para este ejercicio puedes elegir el bucle o copia explícita sin utilizar copia por bytes ni punteros genéricos. Comprueba primero con original {3,4} y temporal {3,4}; cambia solo el primero de la copia y explica qué sucede.
+
 ## Antes de seguir
 
 El **lote** es el grupo de movimientos que se acepta o rechaza completo. La copia temporal permite probarlos sin modificar el original; el archivo candidato guarda el resultado aparte. Imagina que el primer movimiento funciona y el segundo falla: anota cómo demostrarás que no se aplicó ninguno al original.
@@ -72,9 +76,9 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Difícil
 
-**Situación y objetivo:** Prepara stock {8,3}, lote válido {-2,+2}, y prueba repetición con candidato existente conteniendo "TEST". Entrega archivos y tabla de estados..
+**Situación y objetivo:** Prepara stock {8,3}, lote válido {-2 al primer producto,+2 al segundo}, y prueba repetición con candidato existente conteniendo "TEST". Entrega archivos y tabla de estados.
 
-**Entregable, restricciones y aceptación:** . Registra predicción y comprobación de cada caso.
+**Entrega:** Registra los casos solicitados por separado, sus predicciones y resultados.
 
 [Pistas graduales](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
@@ -83,10 +87,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Un candidato no coincide con el lote: contrasta estado antes, temporal y original sin reemplazar archivos. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Con original [6,2] simula -1 al primero y +2 al segundo, verifica que origen no cambia.
+- En 7 días: Desde [4,3] mueve -2 al primero y -4 al segundo; rechaza todo y verifica origen.
+- En 30 días: Con original [9,1] prueba -2 y +3 en candidato; ejecuta luego con destino preexistente «FIJO», conserva ambos originales.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Volver al índice de la guía](README.md).

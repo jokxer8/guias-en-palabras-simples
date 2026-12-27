@@ -1,6 +1,6 @@
 # 07 · Lee y valida texto sin superar el tamaño del búfer
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-guarda-datos-con-arreglos-y-cadenas.md) · [Siguiente →](08-entiende-direcciones-punteros-y-duracion.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-guarda-datos-con-arreglos-y-cadenas.md)
 
 Pide una etiqueta corta para un cajón. Si no cabe en el espacio previsto, el programa debe avisar en lugar de aceptar solo un fragmento.
 
@@ -109,7 +109,7 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Intermedia
 
-**Situación y objetivo:** Crea una segunda variante para código de seis bytes de capacidad.
+**Situación y objetivo:** Crea una segunda variante para búfer de seis bytes de capacidad total, incluido el terminador nulo.
 
 **Entregable, restricciones y aceptación:** prueba cinco y seis caracteres ASCII sin alterar el programa original. Registra predicción y comprobación de cada caso.
 
@@ -126,10 +126,16 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Una etiqueta queda truncada, anota longitud, presencia de salto y fin de entrada; inspecciona la condición de aceptación antes de reparar. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Con búfer de cinco posiciones prueba «ABCD», «ABCDE» y vacío.
+- En 7 días: Conserva una variante de seis posiciones; compara «12345» y «123456» con y sin salto.
+- En 30 días: Dibuja qué bytes faltan por leer si recibe «ABCDE» sin salto o «ABCDEF» y capacidad 6; distingue EOF normal de exceso y prueba ambas.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 08](08-entiende-direcciones-punteros-y-duracion.md) después de intentar las prácticas.
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.

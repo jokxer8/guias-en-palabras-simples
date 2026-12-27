@@ -8,19 +8,19 @@ Compara tu entrega solo después de intentar el problema. No copies: identifica 
 
 4 y 0 válidos; vacío rechazado. Orden ascendente 0,4. Usa strtol y endptr como en capítulo.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** Si fin==s no se leyó un dígito: vacío no puede interpretarse como cero; comprueba el fin de conversión.
 
 ## Intermedia
 
 1000 y 2 válidos; orden 2,1000; tres rechazos. Revisa errno y endptr.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** strtol puede leer prefijo 9 en 9x: exige fin en nulo y rango 0–1000; luego ordena solo válidos.
 
 ## Difícil
 
 Primer lote 1,3,3 sin rechazo; segundo 1,3 con un rechazo; conserva entradas originales.
 
-Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+**Si tu intento falla:** Un duplicado numérico válido no es error de texto: no uses deduplicación; 3x falla porque deja caracteres sin leer.
 
 ## Rectificación del ejercicio anterior (archivo conservado)
 
@@ -70,3 +70,5 @@ int main(void) {
 ```
 
 Esta solución trabaja con un lote en memoria; en un archivo real, primero elimina el salto de línea de cada registro y añade el número de fila a cada rechazo.
+
+**Un intento nuevo sin consultar:** Con lote «5», «», «0» separa válidos y rechazos. Conserva tu predicción y registra qué ocurrió.

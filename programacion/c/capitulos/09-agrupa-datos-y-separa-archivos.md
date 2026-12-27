@@ -1,6 +1,6 @@
 # 09 · Agrupa datos con estructuras y separa archivos
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-entiende-direcciones-punteros-y-duracion.md) · [Siguiente →](10-maneja-memoria-dinamica.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-entiende-direcciones-punteros-y-duracion.md)
 
 ## Prepara el terreno
 
@@ -117,13 +117,13 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Intermedia
 
-**Situación y objetivo:** Añade una ficha "Goma",0 y otra "Lapiz",2. Entrega salida en el orden creado sin cambiar el contrato..
+**Situación y objetivo:** Añade una ficha "Goma",0 y otra "Lapiz",2. Entrega salida en el orden creado sin cambiar el contrato.
 
-**Entregable, restricciones y aceptación:** . Registra predicción y comprobación de cada caso.
+**Entrega:** Registra los casos solicitados por separado, sus predicciones y resultados.
 
 ### Difícil
 
-**Situación y objetivo:** Diseña un campo adicional de ubicación (char[20]) y muestra dos fichas con mismo nombre y distinta zona.
+**Situación y objetivo:** Diseña un campo adicional de ubicación (char[20]) y muestra dos fichas con mismo nombre "Lapiz", cantidades 3 y 4, zonas "Norte" y "Sur".
 
 **Entregable, restricciones y aceptación:** registra qué archivos cambias. Registra predicción y comprobación de cada caso.
 
@@ -134,10 +134,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Ante un fallo al enlazar, registra el primer mensaje, comando completo y existencia de los dos .c. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Modela «Regla», cantidad 3; muestra la ficha desde una función de otro .c.
+- En 7 días: Añade otras dos fichas «Tiza»,0 y «Tiza»,4; verifica ambas sin cambiar contrato.
+- En 30 días: Incorpora un campo zona en la ficha y crea «Tiza» en Norte y Sur; compila los dos .c e identifica qué firma o inicializador cambió.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de compilación](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html) · [WG14, borrador público C11 n1570; conceptos aplicables a C17](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 10](10-maneja-memoria-dinamica.md) después de intentar las prácticas.
