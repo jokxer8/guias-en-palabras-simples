@@ -2,7 +2,20 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](11-practicas-faciles-explica-y-modifica-un-programa.md) · Siguiente: capítulo 13 en el [Plan Maestro](../PLAN-MAESTRO.md)
 
+<details>
+<summary>Recorrido visual: abre después de anticipar el resultado</summary>
+
 ![Encuentra por ID → valida → modifica → ordena una copia](../assets/12-recorrido.svg)
+
+</details>
+
+## Prepara el terreno
+
+**Antes de comenzar:** Capítulos 05–07, vector, búsquedas y estructuras.
+
+**Recupera sin mirar:** Distingue ID, índice y cantidad. Escribe tu respuesta antes de avanzar.
+
+**Piezas que debes reconocer:** ID identifica registro y no posición; las comparaciones del orden deben resolver empates; conserva original y ordena una copia; si usas comparador específico, consulta sus reglas en la rectificación previa.
 
 ## Antes de seguir
 
@@ -14,7 +27,9 @@ Buscar y cambiar son pasos distintos: una búsqueda fallida no debería mover tu
 ## ¿Para qué?
 Actualizar una colección y preparar una vista sin alterar el orden original.
 
-## ¿Cómo?
+## Evaluación acumulativa: ejercicios originales de repaso
+
+Anota primero qué esperas observar y por qué. Lee las instrucciones como un recorrido, no como un ejercicio de memoria; después contrasta lo observado con tu predicción.
 Haz un ejercicio a la vez. Antes de ejecutar, escribe el resultado que esperas. Si no coincide, anota el primer paso que cambia el resultado.
 
 ### P3 · Actualiza por ID
@@ -34,3 +49,40 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 [C++ Core Guidelines: recursos y duración](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rr-raii)
 
 [Siguiente: Prácticas difíciles: construye un catálogo de lecturas](13-practicas-dificiles-construye-un-catalogo-de-lecturas.md)
+
+## Evaluación acumulativa 3.0: tres casos nuevos
+
+Registra una predicción para cada caso. Entrega los resultados y la explicación de la decisión; usa solo las herramientas y las piezas ya explicadas. Si no puedes ejecutar, distingue lo que escribiste de lo que queda por comprobar.
+
+### Fácil
+
+**Situación y objetivo:** Con IDs 3 y 7, cantidades 2 y 4, cambia 7 a 6.
+
+**Entregable, restricciones y aceptación:** prueba ID 9. Registra predicción y comprobación de cada caso.
+
+### Intermedia
+
+**Situación y objetivo:** Actualiza ID 7 a -1 y después a 0.
+
+**Entregable, restricciones y aceptación:** entrega estados y conservación de datos. Registra predicción y comprobación de cada caso.
+
+### Difícil
+
+**Situación y objetivo:** Con los IDs 3,7,5 y cantidades 4,2,4, construye vista descendente por cantidad, desempata ascendente ID.
+
+**Entregable, restricciones y aceptación:** verifica original. Registra predicción y comprobación de cada caso.
+
+[Pistas graduales](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md)
+
+## Comprueba tu autonomía
+
+**Diagnóstico:** Una actualización afecta otra fila: revisa ID solicitado y datos antes/después. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
+
+- Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
+- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
+- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
+- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+
+**Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
+
+**Fuente de consulta:** [Manual oficial GCC, opciones de C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html) · [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).

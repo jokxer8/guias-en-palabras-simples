@@ -23,3 +23,5 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 13 | [Prácticas difíciles: construye un catálogo de lecturas](capitulos/13-practicas-dificiles-construye-un-catalogo-de-lecturas.md) | Publicado |
 
 Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.
+
+**Controles por módulo:** [evaluaciones acumulativas](EVALUACIONES-ACUMULATIVAS.md) con enunciados distintos de las prácticas finales y [rectificación](practicas/evaluaciones-acumulativas-rectificacion.md). No cambian la numeración ni el estado editorial.

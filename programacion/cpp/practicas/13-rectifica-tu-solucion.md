@@ -1,3 +1,29 @@
+# 13 · Rectifica tus prácticas independientes
+
+[Capítulo](../capitulos/13-practicas-dificiles-construye-un-catalogo-de-lecturas.md) · [Pistas](13-pistas.md)
+
+Compara tu entrega solo después de intentar el problema. No copies: identifica el primer punto de diferencia, corrige y repite cada caso. Las propuestas son referencias de revisión, no ejecuciones certificadas.
+
+## Fácil
+
+11 Sol,12 Mar. Dos títulos iguales eran válidos antes del cambio.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Intermedia
+
+Primer lote rechazado sin candidato; segundo aceptado si resto válido.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Difícil
+
+ID ausente no produce candidato; existente modifica exactamente una fila; original intacto. No asegures recuperación ante corte físico.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Rectificación del ejercicio anterior (archivo conservado)
+
 # Rectifica tu solución · Dos libros con el mismo título
 
 [Volver al enunciado](../capitulos/13-practicas-dificiles-construye-un-catalogo-de-lecturas.md) · [Volver a las pistas](./13-pistas.md)
