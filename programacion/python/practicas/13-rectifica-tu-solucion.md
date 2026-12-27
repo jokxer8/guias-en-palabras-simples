@@ -19,3 +19,10 @@ Minutos: 120
 ~~~
 
 En una terminal sin otro entorno activo, usa el intérprete base (`py minutos.py` o `python3 minutos.py`). El primer valor debe ser False, el segundo seguirá siendo 120. Explica que la fórmula no cambió: lo distinto es el intérprete. No elimines ni modifiques proyectos existentes.
+
+
+## Rectificación de las actividades fácil y difícil
+
+Fácil: `pyvenv.cfg` dentro de `.venv` indica creación del entorno, no prueba que el archivo propio se ejecutó allí. Guárdalo fuera de `.venv`. Difícil: reproduce el programa de comprobación del ejemplo en una carpeta desechable; las rutas de los intérpretes permiten ejecutar el mismo código, y la comparación de prefijos discrimina el entorno. Si la ruta no existe, verifica primero qué carpeta abrió la terminal y después los archivos de `.venv`. Si existe pero el resultado difiere, comprueba el intérprete elegido antes de modificar el código. El resultado de aislamiento no prueba seguridad de acceso a archivos.
+
+Las actividades nuevas están revisadas documentalmente; aún no se han ejecutado como escenarios independientes ni observado con estudiantes. La evidencia técnica histórica corresponde a los ejemplos y práctica original.
