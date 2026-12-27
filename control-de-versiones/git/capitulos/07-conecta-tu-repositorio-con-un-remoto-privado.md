@@ -2,6 +2,16 @@
 
 [Anterior](06-revierte-un-cambio-ya-registrado.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](08-trae-cambios-remotos-sin-integrarlos-a-ciegas.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras commits locales y ramas.
+
+`remote add origin URL` registra dirección, no transfiere; `ls-remote --heads` consulta referencias; `push -u` envía rama y configura seguimiento. URL sin credenciales.
+
+`laboratorio=$(mktemp -d)` guarda la ruta de una carpeta nueva; `&&` detiene la cadena al primer fallo; `$laboratorio` recupera su nombre, y las comillas protegen espacios. `printf '%s\n'` escribe una línea por argumento; `>` sustituye el archivo desechable. `rev-parse HEAD` muestra el hash completo; `status -sb` resume rama y estado. Sustituye TU-USUARIO y TU-REPO-PRIVADO únicamente con la dirección de tu repositorio ficticio.
+
+**Predice antes de comprobar:** Predice qué ve el remoto antes y después del primer envío; contrasta hashes.
+
 Tienes una lista con su historial en tu equipo. Quieres guardar una versión en un espacio privado y saber exactamente cuál llegó.
 
 Un remoto es otro repositorio. `git remote add` asocia la dirección con el nombre `origin`; no envía tu trabajo. `git ls-remote` consulta qué referencias tiene ese destino y `git push` es el paso que envía la rama. El identificador del commit sirve para comparar ambos extremos.
@@ -64,3 +74,41 @@ Privado no equivale a respaldo probado ni autoriza subir secretos. Si te equivoc
 **Fuentes:** [Git: remotos](https://git-scm.com/docs/git-remote) y [Git: enviar cambios](https://git-scm.com/docs/git-push).
 
 **Verificación editorial:** Ejercicio de Git reproducido con un remoto local. La creación y autenticación del repositorio privado de GitHub no se probaron.
+
+### Mapa de la idea · Conexión local y remoto
+
+Lee el recorrido sin asumir un resultado: Repositorio local → Referencia remota → Repositorio autorizado → Comprueba destino y permisos.
+
+~~~mermaid
+flowchart LR
+ A["Repositorio local"] --> B["Referencia remota"] --> C["Repositorio autorizado"] --> D["Comprueba destino y permisos"]
+~~~
+
+## Tres retos independientes
+
+Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+En remoto privado de práctica, identifica dirección antes de enviar. **Aceptación:** Anota el nombre del remoto, su destino de práctica y el estado de sus referencias sin enviar nada.
+
+### Intermedia · transfiere
+
+Envía rama local a remoto vacío y compara hash. **Aceptación:** Contrasta el hash local con la referencia remota de la rama enviada, indicando si fue una ejecución o una maqueta.
+
+### Difícil · decide
+
+Remoto ya tiene una rama y commit distinto, decide sin modificarlo. **Aceptación:** Identifica la diferencia de referencias y justifica una decisión que conserve el trabajo remoto sin envío forzado.
+
+**Diagnóstico:** Si aparece rama remota inesperada o error de autenticación, detente; no publiques claves ni fuerces.
+
+[Pistas graduales](../practicas/07-pistas-3-0.md) · [Rectifica tu solución](../practicas/07-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con commits locales y ramas.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

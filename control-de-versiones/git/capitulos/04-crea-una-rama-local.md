@@ -2,6 +2,16 @@
 
 [← Capítulo 03](03-ignora-archivos-generados.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras estado limpio y registro.
+
+Rama = referencia a un registro; `git branch --show-current` muestra nombre; `switch -c` crea y abre; `switch nombre` cambia a una existente.
+
+Para editar con terminal, `printf` produce texto y `>>` lo añade; con editor, añade la línea sin reemplazar el archivo. `--` separa opciones de la ruta, `log -1 --oneline` muestra el último registro resumido.
+
+**Predice antes de comprobar:** Predice en qué rama verás una nueva línea tras registrar en la rama de ensayo.
+
 Quieres probar un cambio en tu lista sin tocar la versión que ya funciona.
 
 **Meta:** Aísla una mejora y verifica en qué historial quedó.  
@@ -27,10 +37,11 @@ flowchart LR
 
 ## Práctica
 
+Abre `tareas.txt` en el editor, agrega «Ensayar un nuevo título» al final y guarda.
+
 Ya en `practica-lista`, agrega una tarea ficticia a `tareas.txt` sin reemplazar su contenido.
 
 ```bash
-printf '%s\n' 'Ensayar un nuevo título' >> tareas.txt
 git diff -- tareas.txt
 git add -- tareas.txt
 git commit -m 'Prueba una tarea en una rama local'
@@ -48,3 +59,32 @@ Volver a la base no integra ni borra tu ensayo. No uses opciones de forzado si G
 **Fuente de consulta:** [Manual oficial de Git](https://git-scm.com/docs/git-switch).
 
 [Siguiente: 05 · Integra una rama y comprueba qué llegó](05-integra-una-rama-y-comprueba-que-llego.md)
+
+## Tres retos independientes
+
+Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Anota base; abre ensayo, comprueba nombre; vuelve a base sin editar. **Aceptación:** Anota los nombres de la rama inicial y de ensayo, y compara ambos identificadores antes de editar.
+
+### Intermedia · transfiere
+
+Registra «Agenda» en una rama y vuelve a base; conserva comprobaciones. **Aceptación:** Comprueba el contenido en la rama de ensayo y en la base; conserva los identificadores de cada una.
+
+### Difícil · decide
+
+Un colega abre la base pero el cambio sigue sin registrar; explica por qué no basta cambiar de rama y prueba segura. **Aceptación:** Presenta el estado anterior al cambio de rama y explica el riesgo de transportar modificaciones pendientes; decide un paso que las preserve.
+
+**Diagnóstico:** Si al volver a base aparece una advertencia, mira cambios pendientes y detente.
+
+[Pistas graduales](../practicas/04-pistas-3-0.md) · [Rectifica tu solución](../practicas/04-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con estado limpio y registro.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

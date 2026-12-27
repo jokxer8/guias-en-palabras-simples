@@ -2,6 +2,14 @@
 
 [Anterior](10-entrega-y-recupera-una-version.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](12-practicas-intermedias-ordena-cambios-que-llegaron-por-separado.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras estado, historial, rama y remoto.
+
+`status` muestra trabajo actual; `diff --staged` muestra selección; `show` lee archivo histórico sin cambiar rama.
+
+**Predice antes de comprobar:** Predice qué texto recupera una etiqueta mientras el archivo tiene cambios no registrados.
+
 Te entregan una carpeta y te dicen que todo está guardado. Antes de confiar, averigua qué existe solo en tu carpeta, qué está preparado y qué quedó registrado.
 
 Repasa tus tres fuentes de evidencia: `git status` te orienta sobre el estado, `git diff --staged` muestra lo preparado y `git show` puede leer una versión guardada. No necesitas una receta nueva: decide cuál consulta contesta cada pregunta y luego contrasta el resultado.
@@ -53,3 +61,32 @@ Intenta primero las tres actividades. Luego consulta [Pistas](11-practicas-facil
 El texto de un archivo y su versión en el historial pueden diferir aunque tengan el mismo nombre.
 
 [Referencia técnica oficial](https://git-scm.com/docs/git-status).
+
+## Tres retos independientes
+
+Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Lista registrada A; prepara B y añade C sin preparar. **Aceptación:** Presenta el estado inicial y las dos comparaciones con su referencia de origen y su texto.
+
+### Intermedia · transfiere
+
+Pon etiqueta a versión inicial, registra cambio y lee etiqueta. **Aceptación:** Anota la etiqueta, el texto consultado y la rama actual antes y después de leer la versión.
+
+### Difícil · decide
+
+Compara identificador de remoto y local tras una edición no registrada. **Aceptación:** Compara los identificadores de ambas copias y el estado del trabajo local; explica qué contenido puede estar fuera de lo enviado.
+
+**Diagnóstico:** Si dos salidas difieren, busca qué estado representa cada una.
+
+[Pistas graduales](../practicas/11-pistas-3-0.md) · [Rectifica tu solución](../practicas/11-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con estado, historial, rama y remoto.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

@@ -2,6 +2,14 @@
 
 [Anterior](12-practicas-intermedias-ordena-cambios-que-llegaron-por-separado.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras conflicto, etiqueta y revertir.
+
+Identificar entrega antigua no equivale a volverla actual; reversión nueva conserva historial; marcador no es solución.
+
+**Predice antes de comprobar:** Predice qué queda en versión antigua, rama corregida y remoto.
+
 Debes entregar el horario de un taller. Dos ramas cambiaron la misma fila y una entrega posterior introdujo un dato incorrecto. Tu tarea es conservar lo ocurrido y señalar la revisión que sí se puede usar.
 
 El conflicto del 09, la reversión del 06 y la etiqueta del 10 resuelven problemas distintos: decidir una línea, deshacer un registro y señalar una entrega exacta. Antes de empezar, asigna esas herramientas a las etapas del taller y decide qué evidencia guardarás para cada una.
@@ -37,3 +45,32 @@ Intenta resolverlo primero. Si te atoras, abre [Pistas](13-practicas-dificiles-r
 La rama seguirá avanzando. Consulta el archivo desde la etiqueta para comprobar lo que entregaste, no desde tu carpeta de trabajo.
 
 **Fuentes:** [Integración](https://git-scm.com/docs/git-merge) · [Reversión](https://git-scm.com/docs/git-revert) · [Etiquetas](https://git-scm.com/docs/git-tag).
+
+## Tres retos independientes
+
+Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Identifica en papel dos commits y la etiqueta inicial; elige qué leer. **Aceptación:** Identifica el registro al que apunta la etiqueta y describe cómo leerlo sin cambiar la rama.
+
+### Intermedia · transfiere
+
+Combina dos cambios incompatibles con acuerdo explícito, verifica archivo. **Aceptación:** Muestra qué condición acordada aporta cada rama, cómo queda el texto y cómo verificaste ausencia de marcadores.
+
+### Difícil · decide
+
+Entrega corrección ficticia etiquetada y revierte un fallo posterior; prueba etiqueta, contenido y remoto. **Aceptación:** Documenta etiqueta estable, texto corregido, historial de la reversión y referencia remota; distingue los estados de cada uno.
+
+**Diagnóstico:** Si la etiqueta cambia de contenido, revisa punto elegido, no recrees etiqueta a ciegas.
+
+[Pistas graduales](../practicas/13-pistas-3-0.md) · [Rectifica tu solución](../practicas/13-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con conflicto, etiqueta y revertir.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

@@ -2,6 +2,16 @@
 
 [Anterior](07-conecta-tu-repositorio-con-un-remoto-privado.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](09-resuelve-un-conflicto-de-texto.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras origen, rama local y remoto.
+
+`fetch` actualiza referencia remota; `origin/main` es referencia local de lo visto en remoto; `rev-list --left-right --count A...B` cuenta registros exclusivos de cada lado.
+
+`HEAD..origin/main` enumera lo que está en la referencia remota pero no en HEAD; `HEAD...origin/main` con `--left-right --count` cuenta exclusivos de cada lado; `&&` solo continúa si el comando anterior tuvo éxito. `cat` muestra el archivo.
+
+**Predice antes de comprobar:** Predice archivos e historial inmediatamente después de fetch y tras integración rápida.
+
 Editaste tu lista de práctica desde la web. Antes de incorporar ese cambio, quieres ver qué se modificó y si tu historial local puede avanzar sin conflictos.
 
 `origin/main` en tu equipo no es tu rama `main`: es el último estado de la rama remota que Git conoce. `git fetch` refresca esa información sin editar tu lista. Después `git diff` compara el contenido, y `git rev-list --left-right --count` cuenta los registros exclusivos de cada lado.
@@ -53,3 +63,41 @@ La protección `--ff-only` rechaza una integración que requeriría combinar his
 **Fuentes:** [Git: descargar](https://git-scm.com/docs/git-fetch) y [Git: combinar](https://git-scm.com/docs/git-merge).
 
 **Verificación editorial:** Ejercicio de Git reproducido con un remoto local. La creación y autenticación del repositorio privado de GitHub no se probaron.
+
+### Mapa de la idea · Separar descarga e integración
+
+Lee el recorrido sin asumir un resultado: Historial local → Fetch → Comparación → Decide si integrar.
+
+~~~mermaid
+flowchart LR
+ A["Historial local"] --> B["Fetch"] --> C["Comparación"] --> D["Decide si integrar"]
+~~~
+
+## Tres retos independientes
+
+Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Descarga una actualización de remoto de ensayo y observa archivo antes de integrar. **Aceptación:** Presenta las referencias antes y después de descargar y el contenido local antes de integrar.
+
+### Intermedia · transfiere
+
+Con conteo 0 y 2, integra leyendo diff antes. **Aceptación:** Lee las diferencias de los dos registros recibidos y contrasta referencias y contenido una vez integrada la actualización.
+
+### Difícil · decide
+
+Con conteo 1 y 1, determina por qué no basta fetch o ff-only. **Aceptación:** Explica qué representa cada lado del conteo y qué decisión preserva el historial que existe en ambos lados.
+
+**Diagnóstico:** Si ambas ramas tienen registros exclusivos, no insistas con avance directo.
+
+[Pistas graduales](../practicas/08-pistas-3-0.md) · [Rectifica tu solución](../practicas/08-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con origen, rama local y remoto.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
