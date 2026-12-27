@@ -36,6 +36,8 @@ El archivo `.md` contiene texto con marcas. En la lista de ejemplo, el guion ini
 ```markdown
 # Lista de estudio
 
+## Actividades
+
 - [x] Crear mi primer repositorio
 - [ ] Repasar GitHub
 ```
@@ -57,6 +59,12 @@ El archivo `.md` contiene texto con marcas. En la lista de ejemplo, el guion ini
 - **¿Cuándo usarlo?** Después de guardar un cambio para comprobarlo, o más adelante cuando necesites saber qué se modificó.
 
 ![Maqueta: Code › ejemplo.md › History. Busca el mensaje que acabas de escribir. Verifica el mensaje y el archivo del cambio.](../../../assets/interfaz/03-3-historial-archivo.svg)
+
+### Comprueba qué revisión tiene el destino
+
+En la carpeta del proyecto, `ejemplo.md` es hermano de README, por eso un enlace desde README puede escribir `ejemplo.md` sin anteponer una carpeta. Para llegar a la sección «Actividades», añade el fragmento: `ejemplo.md#actividades`. Recuerda la forma de escribir enlaces del [capítulo 01](01-repositorio-y-readme.md#cómo-llegar-a-otro-archivo-o-a-una-sección).
+
+Ahora imagina que editas ese encabezado para que diga «Actividades de estudio», pero aún no guardas el cambio. Predice cuál de los dos fragmentos funciona en el archivo guardado y cuál correspondería al texto de la vista previa. Cuando hagas un cambio real, compara la revisión guardada con la vista previa y actualiza las referencias que dependan de ese encabezado. No atribuyas a una revisión un destino que solo existe en el editor. En esta actividad guiada conserva el encabezado «Actividades», que reutilizarás en el 04.
 
 **Ponlo a prueba:** Escribe una tercera tarea ficticia y elige si estará hecha o pendiente. Antes de guardar, predice cómo se verá y usa la vista previa para verificarlo.
 

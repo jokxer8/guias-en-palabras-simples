@@ -90,6 +90,6 @@ Consulta en maqueta estado hito, existencia de etiqueta y destino.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-Hito: 100%; etiqueta ...; versión ...
+Hito …%; etiqueta …; versión … . Completa cada dato y señala cuál requiere evidencia adicional.
 
 </details>

@@ -30,7 +30,7 @@ Consulta nombre, dirección y visibilidad antes de enviar; registra alias sin cr
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git remote -v; git branch --show-current
+Primero obtén una lista del remoto y de la rama seleccionada; completa los comandos y distingue a qué pregunta responde cada uno.
 
 </details>
 

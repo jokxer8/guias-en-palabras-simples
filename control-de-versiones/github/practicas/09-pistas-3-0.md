@@ -30,7 +30,7 @@ Ordena: localizar archivo → error → paso siguiente omitido.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-Paso localizar: Failure; posterior ...
+Localiza el primer paso con estado no exitoso; completa nombre …, estado …, consecuencia para otro paso … .
 
 </details>
 
@@ -60,7 +60,7 @@ Separa preparación Fallo de prueba no iniciada; consulta permiso autorizado.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-Preparación: denied; prueba: ...
+Estado de preparación …; dato que lo respalda …; estado de prueba … . No conviertas la ausencia de ejecución en un resultado de la prueba.
 
 </details>
 

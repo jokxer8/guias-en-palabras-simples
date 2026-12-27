@@ -8,11 +8,35 @@ Realiza cada caso al terminar su tramo, con datos ficticios. Entrega predicción
 
 <a id="tramo-01-04"></a>
 
-[Volver al capítulo 04](capitulos/04-ramas-y-pull-requests.md) · [Refuerzo 01](capitulos/01-repositorio-y-readme.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 05](capitulos/05-github-projects.md)
+[Volver al capítulo 04](capitulos/04-ramas-y-pull-requests.md) · [Refuerzo 01](capitulos/01-repositorio-y-readme.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 05](capitulos/05-github-projects.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-01-04)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 
-Maqueta privada biblioteca: README apunta a docs/manual.md#horarios, pero la sección existente se titula «Horario» (#horario). Redacta README breve, issue reproducible y un PR desde rama reparar-armonía a base main que modifica solo ancla. No simules publicación ni aprobación; prueba el nuevo destino en maqueta.
+Maqueta privada biblioteca en la revisión A (main). Los dos archivos existen, con el siguiente contenido mínimo. No necesitas crearlos en GitHub para resolver el caso:
+
+```markdown
+# Biblioteca de práctica
+
+[Consultar el horario](docs/manual.md#horarios)
+```
+
+El archivo `docs/manual.md` contiene:
+
+```markdown
+# Manual
+
+## Horario
+
+Lunes a viernes.
+
+## Préstamos
+
+Consulta las fichas.
+```
+
+Redacta el issue reproducible con ruta, referencia y resultado observado/esperado; determina cómo corregir solo el enlace y representa un PR desde la rama de trabajo reparar-armonía a base main. **Prueba discriminante:** el archivo existe antes y después; una revisión que solo comprueba si abre el documento no basta. Debes determinar si llega al encabezado «Horario» y no a «Préstamos» ni a cualquier otro. No simules publicación ni aprobación. Anota la comprobación en maqueta y, opcionalmente, en un repositorio privado propio.
+
+**Segundo intento independiente:** si el manual cambia posteriormente «Horario» por «Horario de biblioteca», y en esa misma revisión el texto bajo el nuevo título no cambia, ajusta tu estrategia y explica qué debe comprobarse en la ruta y el fragmento. No hace falta abrir un issue real.
 
 **Criterio:** Entrega README, issue reproducible y una propuesta con cambio único, base/origen y criterio de aceptación; no publiques un ejercicio ficticio.
 
@@ -22,7 +46,7 @@ Maqueta privada biblioteca: README apunta a docs/manual.md#horarios, pero la sec
 
 <a id="tramo-05-06"></a>
 
-[Volver al capítulo 06](capitulos/06-tu-primera-release.md) · [Refuerzo 05](capitulos/05-github-projects.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 07](capitulos/07-github-packages.md)
+[Volver al capítulo 06](capitulos/06-tu-primera-release.md) · [Refuerzo 05](capitulos/05-github-projects.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 07](capitulos/07-github-packages.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-05-06)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 
@@ -36,7 +60,7 @@ En papel, ficha 11 corregir enlace (prueba mostrada en revisión A) y 12 agregar
 
 <a id="tramo-07-10"></a>
 
-[Volver al capítulo 10](capitulos/10-respuestas-en-discussions.md) · [Refuerzo 07](capitulos/07-github-packages.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 11](capitulos/11-reportar-un-enlace-roto.md)
+[Volver al capítulo 10](capitulos/10-respuestas-en-discussions.md) · [Refuerzo 07](capitulos/07-github-packages.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 11](capitulos/11-reportar-un-enlace-roto.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-07-10)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 
@@ -50,7 +74,7 @@ Maqueta Package notas 0.2, propietario EquipoA; Release v0.2, etiqueta v0.2→B 
 
 <a id="tramo-11-16"></a>
 
-[Volver al capítulo 16](capitulos/16-plantilla-para-reportar-errores.md) · [Refuerzo 11](capitulos/11-reportar-un-enlace-roto.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 17](capitulos/17-resuelve-un-conflicto.md)
+[Volver al capítulo 16](capitulos/16-plantilla-para-reportar-errores.md) · [Refuerzo 11](capitulos/11-reportar-un-enlace-roto.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 17](capitulos/17-resuelve-un-conflicto.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-11-16)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 
@@ -64,7 +88,7 @@ Catálogo ficticio: revisión A README→docs/guia.md#antigua, sección presente
 
 <a id="tramo-17-18"></a>
 
-[Volver al capítulo 18](capitulos/18-comprueba-antes-de-fusionar.md) · [Refuerzo 17](capitulos/17-resuelve-un-conflicto.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 19](capitulos/19-prepara-instrucciones-para-colaborar.md)
+[Volver al capítulo 18](capitulos/18-comprueba-antes-de-fusionar.md) · [Refuerzo 17](capitulos/17-resuelve-un-conflicto.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 19](capitulos/19-prepara-instrucciones-para-colaborar.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-17-18)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 
@@ -78,7 +102,7 @@ Propuesta con conflicto: rama actual «Sala 1», propuesta «Sala 2», no hay ac
 
 <a id="tramo-19-20"></a>
 
-[Volver al capítulo 20](capitulos/20-integra-y-demuestra-tu-entrega.md) · [Refuerzo 19](capitulos/19-prepara-instrucciones-para-colaborar.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 21](capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md)
+[Volver al capítulo 20](capitulos/20-integra-y-demuestra-tu-entrega.md) · [Refuerzo 19](capitulos/19-prepara-instrucciones-para-colaborar.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 21](capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-19-20)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 
@@ -92,7 +116,7 @@ Manual: issue 21 reporta enlace raíz mapa.md ausente; PR 22 propone docs/mapa.m
 
 <a id="tramo-21-26"></a>
 
-[Volver al capítulo 26](capitulos/26-manten-una-entrega-despues-de-publicarla.md) · [Refuerzo 21](capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 27](capitulos/27-practicas-faciles-sigue-el-rastro-de-un-cambio.md)
+[Volver al capítulo 26](capitulos/26-manten-una-entrega-despues-de-publicarla.md) · [Refuerzo 21](capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 27](capitulos/27-practicas-faciles-sigue-el-rastro-de-un-cambio.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-21-26)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 

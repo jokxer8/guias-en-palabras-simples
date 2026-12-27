@@ -30,7 +30,7 @@ Ficha: ubicación, pasos, observado, esperado.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-Título «Enlace a agenda no abre»; pasos: desde portada abrir ...
+Título «…»; pasos: desde portada abrir …; esperado: … . Elige qué detalle distingue el problema de la nueva petición.
 
 </details>
 

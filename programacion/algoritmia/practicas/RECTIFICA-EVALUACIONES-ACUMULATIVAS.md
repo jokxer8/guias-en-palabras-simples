@@ -4,7 +4,9 @@
 
 ## Tramo 01–04
 
-[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-01-04) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md)
+<a id="tramo-01-04"></a>
+
+[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-01-04) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo 01](../capitulos/01-datos-pasos-y-resultado.md) · [Continuar al capítulo siguiente](../capitulos/05-divide-un-problema-en-funciones.md)
 
 <details>
 <summary>Rectificación razonada y variante de refuerzo</summary>
@@ -15,18 +17,22 @@
 
 ## Tramo 05–08
 
-[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-05-08) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md)
+<a id="tramo-05-08"></a>
+
+[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-05-08) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo 05](../capitulos/05-divide-un-problema-en-funciones.md) · [Continuar al capítulo siguiente](../capitulos/09-cuenta-operaciones.md)
 
 <details>
 <summary>Rectificación razonada y variante de refuerzo</summary>
 
-9→posición 1, 4→5, 8 y []→ausencia. No continúes tras primer 9 ni uses la posición del segundo. Copia [1,3,4,9a,9b] conserva cinco valores y orden de empates. Binaria 4: centro 2 encontrado; 8: c2=4, c3=9, termina −1; 1: c2=4, c0=1, encontrado índice 0. Si borras duplicados, reordenas original, devuelves último 9 o descartas extremos incorrectamente, estas pruebas lo detectan. Refuerzo capítulos 05–08; réplica con [3a,1,3b,2] buscando 3 y 5.
+9→posición 1, 4→5, 8 y []→ausencia. No continúes tras primer 9 ni uses la posición del segundo. Copia [1,3,4,9b,9a] conserva cinco valores y orden de empates. Una variante que desempata por letra produciría [1,3,4,9a,9b] y debe fallar aunque el orden numérico sea correcto. Binaria 4: centro 2 encontrado; 8: c2=4, c3=9, termina −1; 1: c2=4, c0=1, encontrado índice 0. Si borras duplicados, reordenas original, devuelves último 9 o descartas extremos incorrectamente, estas pruebas lo detectan. Refuerzo capítulos 05–08; réplica con [3b,1,3a,2] buscando 3 y 5.
 
 </details>
 
 ## Tramo 09–10
 
-[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-09-10) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md)
+<a id="tramo-09-10"></a>
+
+[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-09-10) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo 09](../capitulos/09-cuenta-operaciones.md) · [Continuar al capítulo siguiente](../capitulos/11-practicas-faciles-comprueba-pasos-y-resultados.md)
 
 <details>
 <summary>Rectificación razonada y variante de refuerzo</summary>

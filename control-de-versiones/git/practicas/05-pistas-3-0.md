@@ -30,7 +30,7 @@ Consulta nombre de rama y verifica origen antes de integrar.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git switch base; git merge --ff-only ensayo; comprobar archivo...
+En la rama que recibe, completa `git merge --… …`; elige la opción que no crea una combinación si no puede avanzar directamente. Comprueba el archivo.
 
 </details>
 
@@ -60,7 +60,7 @@ Compara log antes y después y busca ambos mensajes.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git switch base; git merge --ff-only ensayo; git log --oneline
+Selecciona la rama de destino; completa `git … --ff-only …` con la operación y su origen. El historial debe contener la referencia que integraste.
 
 </details>
 
@@ -90,6 +90,6 @@ Dibuja un ancestro con dos hijos; consulta cada identificador sin modificarlo.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git merge --ff-only ensayo; si falla: observar estado e historial...
+Completa la operación que solo permite avanzar la rama si el historial lo autoriza; si falla conserva el estado y examina las referencias antes de decidir.
 
 </details>

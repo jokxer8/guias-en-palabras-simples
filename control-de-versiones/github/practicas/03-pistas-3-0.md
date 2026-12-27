@@ -30,7 +30,7 @@ Escribe la línea añadida y un verbo que indique la acción.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-nota.md: «Horario: 8»; mensaje: añade ...
+Archivo …; contenido …; registro … . Comprueba cuál de estos tres datos identifica la edición y cuál la deja en historial.
 
 </details>
 

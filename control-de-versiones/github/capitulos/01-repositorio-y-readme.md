@@ -26,6 +26,28 @@ Un **repositorio** es el espacio de tu proyecto: guarda archivos y su historial.
 
 El README explica el proyecto; Markdown es la forma de escribir ese texto con marcas sencillas. En el ejemplo, `#` anuncia el título y `##` abre una sección. **Preview** muestra cómo quedará antes de guardarlo.
 
+### Cómo llegar a otro archivo o a una sección
+
+Piensa en un cartel que dice «Lee el manual». El cartel es el texto que ves; la dirección indica adónde ir. Markdown separa ambos: los corchetes `[ ]` contienen el texto que leerás; los paréntesis `( )` contienen el destino.
+
+```markdown
+[Lee el manual](docs/manual.md)
+[Ve a los materiales](#materiales)
+```
+
+- En la primera línea, `docs/manual.md` es una **ruta relativa**: desde la carpeta del README, entra en `docs` y busca `manual.md`. El enlace solo funciona si ese archivo existe en la revisión que estás leyendo.
+- En la segunda línea, `#materiales` es un **ancla**: indica una sección del archivo actual. A diferencia del `#` al comienzo de un título, aquí se escribe dentro de la dirección. Imagina que el README tiene este encabezado:
+
+```markdown
+## Materiales
+```
+
+GitHub genera un identificador de sección a partir del encabezado. Para un título sencillo utiliza minúsculas y cambia cada espacio por un guion: `## Materiales de estudio` se convierte en `#materiales-de-estudio`.
+
+Predice adónde irán los dos enlaces. Luego prueba estos dos enlaces reales de la guía: [abrir el índice de capítulos](README.md) y [saltar a Escribir el README](#2-escribir-el-readme). Uno abre otro archivo; el otro te deja en este y desplaza la vista a su encabezado. Comprueba que el texto que aparece es el esperado, no solo que se abrió una página.
+
+Para obtener el identificador real en GitHub, abre el archivo guardado en su vista de lectura, coloca el puntero junto al encabezado y pulsa el icono de enlace que aparece; copia el fragmento a partir de `#` desde la dirección del navegador. Si el icono no aparece, usa el menú del esquema del documento para localizar la sección. Algunos encabezados con signos, formato o nombres repetidos llevan identificadores distintos de la regla sencilla; copia el enlace real en vez de adivinarlo. Sin cuenta puedes usar la maqueta: el ejemplo de las dos líneas es conceptual y no exige crear todavía el archivo del manual. [Documentación oficial sobre enlaces y secciones](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links).
+
 ## 1. Crear un repositorio
 
 - **¿Por qué?** Si el trabajo queda repartido entre carpetas y correos, cuesta saber cuál es la versión actual.
@@ -49,12 +71,14 @@ El README explica el proyecto; Markdown es la forma de escribir ese texto con ma
 
 Aquí practico GitHub con archivos de ejemplo.
 
-## Qué encontrarás
+[Ir a los materiales](#materiales)
+
+## Materiales
 
 Notas y ejercicios que puedo compartir sin usar datos reales.
 ```
 
-**Ponlo a prueba:** En vez de copiar la presentación, ponle tu propio título a un proyecto ficticio y escribe una línea que diga para qué sirve. Antes de previsualizar, predice qué parte se verá como título principal.
+**Ponlo a prueba:** En vez de copiar la presentación, ponle tu propio título a un proyecto ficticio y escribe una línea que diga para qué sirve. Antes de previsualizar, predice qué parte se verá como título principal y adónde llegará el enlace de materiales. Cuando guardes la edición, prueba el enlace desde la vista de lectura. Si cambias el título «Materiales» por «Recursos», cambia también el fragmento del enlace y vuelve a probarlo: guardar el archivo sin comprobarlo puede dejar un enlace que abre la página, pero no salta a la sección.
 
 ## Comprueba que funcionó
 
@@ -72,7 +96,7 @@ Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propi
 
 ### Fácil · reconoce
 
-Presenta un catálogo ficticio en README con título y sección. **Aceptación:** La portada tiene un título principal y una sección subordinada con propósito explícito y se distingue su jerarquía en vista previa.
+Presenta un catálogo ficticio en README con título y sección que expliques con tus propias palabras. Añade un enlace que salte a esa sección dentro del mismo archivo. **Aceptación:** La portada tiene un título principal y una sección subordinada con propósito explícito; la vista previa distingue su jerarquía y el enlace coincide con el encabezado elegido.
 
 ### Intermedia · transfiere
 
@@ -89,7 +113,7 @@ Una portada cambió en otra rama; identifica revisión y privacidad antes de com
 ### Autoevaluación y repaso
 
 - Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
-- 24 horas: Redacta en papel una portada de un catálogo de plantas con # título y ## sección de uso.
+- 24 horas: Redacta en papel una portada de un catálogo de plantas con # título y ## sección de uso. Elige el texto del enlace y el identificador que llevaría a esa sección.
 - 7 días: Proyecto ficticio inventario con README guardado en main; propone título y explica cómo verificar que quedó registrado.
 - 30 días: Maqueta: README en main dice «Catálogo», en ensayo «Catálogo 2» y repo privado. Indica qué versión se leerá al abrir main y qué comprobar al compartir.
 

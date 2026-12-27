@@ -4,7 +4,9 @@
 
 ## Tramo 01–03
 
-[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-01-03) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md)
+<a id="tramo-01-03"></a>
+
+[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-01-03) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo 01](../capitulos/01-primer-historial-local.md) · [Continuar al capítulo siguiente](../capitulos/04-crea-una-rama-local.md)
 
 <details>
 <summary>Rectificación razonada y variante de refuerzo</summary>
@@ -15,7 +17,9 @@ Antes de add, diff normal +B, staged vacío. Después de preparar B y agregar C,
 
 ## Tramo 04–06
 
-[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-04-06) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md)
+<a id="tramo-04-06"></a>
+
+[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-04-06) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo 04](../capitulos/04-crea-una-rama-local.md) · [Continuar al capítulo siguiente](../capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md)
 
 <details>
 <summary>Rectificación razonada y variante de refuerzo</summary>
@@ -26,7 +30,9 @@ Base A recibe B → portada Horario/Lunes; C queda únicamente en ensayo-domingo
 
 ## Tramo 07–10
 
-[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-07-10) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md)
+<a id="tramo-07-10"></a>
+
+[Volver al encargo](../EVALUACION-ACUMULATIVA.md#tramo-07-10) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo 07](../capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md) · [Continuar al capítulo siguiente](../capitulos/11-practicas-faciles-reconoce-que-guardo-git.md)
 
 <details>
 <summary>Rectificación razonada y variante de refuerzo</summary>

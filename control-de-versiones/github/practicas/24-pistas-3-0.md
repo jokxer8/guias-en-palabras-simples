@@ -60,7 +60,7 @@ Datos checkout Success; test -s archivo devuelve 1, tamaño no indicado.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-checkout: OK; prueba: Failure; verificar ...
+Paso previo …; paso de comprobación …; evidencia …; explica si ambos se ejecutaron y qué revisarías.
 
 </details>
 

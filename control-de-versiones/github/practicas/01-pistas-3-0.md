@@ -23,14 +23,14 @@ Qué título verá alguien que busca libros?
 <details>
 <summary>Pista 3 · Organización</summary>
 
-Escribe un título y una sección que indique qué contiene.
+Escribe un título y una sección que indique qué contiene. Separa el cartel del enlace y el identificador del encabezado al que quieres saltar.
 
 </details>
 
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-# Catálogo de libros; ## Qué encontrarás; añade una frase...
+Completa título y sección con tus propias palabras. Para el enlace interno escribe sus corchetes y paréntesis y completa el fragmento después de #; recuerda que proviene del encabezado.
 
 </details>
 
@@ -60,7 +60,7 @@ Ficha: nombre biblioteca-practica, Private, README e historial con mensaje.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-# Biblioteca de práctica; ## Cómo iniciar; abrir lista de notas...
+Completa un título, una sección con instrucciones y una frase propia; escribe aparte la visibilidad y el mensaje de registro.
 
 </details>
 
@@ -90,6 +90,6 @@ Dibuja rama→README→identificador; añade columna visibilidad.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-Code: rama ensayo; comprobar commit del README y etiqueta Private.
+Code: rama … ; título observado … ; visibilidad … . Compara con main y justifica antes de compartir.
 
 </details>

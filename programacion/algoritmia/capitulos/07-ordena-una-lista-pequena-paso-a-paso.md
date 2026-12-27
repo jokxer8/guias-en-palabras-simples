@@ -77,11 +77,11 @@ Ordena [5,1,3] anotando tramos. **Aceptación:** Anota el tramo ordenado despué
 
 ### Intermedia · transfiere
 
-Ordena [3a,2,3b,1] por valor sin perder nombres. **Aceptación:** Muestra los estados con sus etiquetas, y verifica el orden relativo de los elementos iguales.
+Ordena [3b,2,3a,1] por valor, no por etiqueta. Las letras distinguen fichas, pero no definen su prioridad. **Aceptación:** Muestra los estados con sus etiquetas, conserva las cuatro fichas y comprueba el orden de llegada de las dos fichas de valor 3. Enumera por qué usar la letra como desempate no cumple el requisito.
 
 ### Difícil · decide
 
-Una variante desplaza también los iguales. Explica qué puede incumplir con [2a,2b] y cómo corregir. **Aceptación:** Demuestra qué ocurre con las dos fichas etiquetadas y qué condición debe respetar el requisito de estabilidad.
+Una variante cambia el símbolo de la comparación del pseudocódigo: la línea original `SI datos[j - 1] ≤ actual:` pasa a `SI datos[j - 1] < actual:`. Todo lo demás permanece igual. Explica qué ocurre con [2b,2a] si comparas solo el valor numérico; luego corrige la comparación. **Aceptación:** Traza las dos reglas y demuestra qué condición conserva el orden de llegada sin usar la letra como una segunda clave.
 
 **Diagnóstico:** Si falta una ficha al final, verifica qué valor apartaste antes de desplazar.
 
@@ -91,8 +91,8 @@ Una variante desplaza también los iguales. Explica qué puede incumplir con [2a
 
 - Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
 - 24 horas: Ordena [8,2,4] por inserción y registra tramos.
-- 7 días: Ordena [4A,2,4B,1] sin cambiar orden A,B; muestra la búsqueda de 4 en la copia.
-- 30 días: Con [3A,3B,1], una condición ≥ altera iguales; detecta la pérdida de estabilidad y cambia la comparación.
+- 7 días: Ordena una copia de [4B,2,4A,1] conservando el orden de llegada. En la copia, usa la búsqueda lineal de primera ocurrencia del capítulo 06 y localiza la primera ficha de valor 4; explica cómo cambia ese resultado si desempatas por letra.
+- 30 días: El programa de inserción se modifica de modo que el bucle solo se detiene cuando el valor anterior es estrictamente menor que actual. Con [3B,3A,1], traza lo que se mueve, localiza por qué el orden de llegada ya no se conserva y recupera la estabilidad. Comprueba también una lista sin empates [4,2,1] para explicar por qué ese único caso no habría revelado el defecto.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
 

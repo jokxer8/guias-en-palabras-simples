@@ -90,6 +90,6 @@ Sustituye campo secreto por versión, operación y texto sin token.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-Eliminar contraseña; agregar «mensaje sanitizado ...»
+Datos que nunca deben compartirse …; datos de diagnóstico que podrían conservarse …; redacta una propuesta de reporte sin copiar la credencial.
 
 </details>

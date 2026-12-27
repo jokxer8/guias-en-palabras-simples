@@ -8,7 +8,7 @@ Realiza cada caso al terminar su tramo, con datos ficticios. Entrega predicción
 
 <a id="tramo-01-04"></a>
 
-[Volver al capítulo 04](capitulos/04-encuentra-el-mayor-valor-de-una-lista.md) · [Refuerzo 01](capitulos/01-datos-pasos-y-resultado.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 05](capitulos/05-divide-un-problema-en-funciones.md)
+[Volver al capítulo 04](capitulos/04-encuentra-el-mayor-valor-de-una-lista.md) · [Refuerzo 01](capitulos/01-datos-pasos-y-resultado.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 05](capitulos/05-divide-un-problema-en-funciones.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-01-04)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 
@@ -22,11 +22,11 @@ Un almacén tiene 10 paquetes y cajas de 3; calcula cajas completas y sobrantes.
 
 <a id="tramo-05-08"></a>
 
-[Volver al capítulo 08](capitulos/08-prueba-la-busqueda-binaria-con-datos-ordenados.md) · [Refuerzo 05](capitulos/05-divide-un-problema-en-funciones.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 09](capitulos/09-cuenta-operaciones.md)
+[Volver al capítulo 08](capitulos/08-prueba-la-busqueda-binaria-con-datos-ordenados.md) · [Refuerzo 05](capitulos/05-divide-un-problema-en-funciones.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 09](capitulos/09-cuenta-operaciones.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-05-08)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 
-Para [9,3,9,1,4], diseña función de búsqueda lineal (base 1) de primera ocurrencia: prueba 9, 4, 8 y []. Ordena copia estable con etiquetas 9a y 9b, preserva entrada. En la copia ordenada, usa índices desde 0 para buscar 4, 8 y 1 por método binario y registra centros. Especifica contrato de ausencia.
+Para [9,3,9,1,4], diseña función de búsqueda lineal (base 1) de primera ocurrencia: prueba 9, 4, 8 y []. Ordena una copia estable: etiqueta como 9b la primera ficha de valor 9 y como 9a la segunda; la letra distingue su identidad y no se usa como criterio de ordenación. Preserva la entrada. Verifica tanto orden numérico como llegada de fichas con igual valor. En la copia ordenada, usa índices desde 0 para buscar 4, 8 y 1 por método binario y registra centros. Especifica contrato de ausencia.
 
 **Criterio:** Entrega la posición con su base de índices explícita, copia ordenada sin pérdida de repetidos y una traza de búsqueda con encontrado y ausente.
 
@@ -36,7 +36,7 @@ Para [9,3,9,1,4], diseña función de búsqueda lineal (base 1) de primera ocurr
 
 <a id="tramo-09-10"></a>
 
-[Volver al capítulo 10](capitulos/10-elige-una-estrategia.md) · [Refuerzo 09](capitulos/09-cuenta-operaciones.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 11](capitulos/11-practicas-faciles-comprueba-pasos-y-resultados.md)
+[Volver al capítulo 10](capitulos/10-elige-una-estrategia.md) · [Refuerzo 09](capitulos/09-cuenta-operaciones.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Continuar al capítulo 11](capitulos/11-practicas-faciles-comprueba-pasos-y-resultados.md) · [Rectifica este tramo después del intento](practicas/RECTIFICA-EVALUACIONES-ACUMULATIVAS.md#tramo-09-10)
 
 Intenta sin solución; si necesitas pistas o rectificación, registra la ayuda y vuelve a intentarlo con datos diferentes.
 

@@ -90,6 +90,6 @@ Separa afirmaciones comprobadas del rendimiento pendiente.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-Retirar «50%»; indicar «medición ... pendiente».
+Texto afirmado …; medición que lo respaldaría …; estado que sí puedes verificar … . Decide si conservar, medir o retirar esa afirmación.
 
 </details>

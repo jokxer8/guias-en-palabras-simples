@@ -30,7 +30,7 @@ Datos: revisión A, arreglo de enlace a agenda; expresa evidencia.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-v0.1.0: corrige enlace a agenda; prueba ...
+Etiqueta …; qué cambia …; prueba … . No le atribuyas un arreglo a una versión que no lo contiene.
 
 </details>
 

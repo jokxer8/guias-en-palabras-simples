@@ -30,7 +30,7 @@ Consulta log antes y después y lee archivo.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git revert HEAD; git log --oneline; git status --short
+`git revert …`; determina qué referencia identifica el último cambio no aprobado y conserva el historial como prueba.
 
 </details>
 
@@ -60,7 +60,7 @@ Anota hashes de ambos, revisa qué líneas afectan y elige primero.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-git log --oneline; git revert identificador-primero; verificar archivo
+Consulta primero el historial, identifica el commit que introduce el error y completa `git revert …`; verifica qué texto debe conservarse.
 
 </details>
 

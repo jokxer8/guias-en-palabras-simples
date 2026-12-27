@@ -36,12 +36,12 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 
 **Fuentes:** [tutorial oficial de Git](https://git-scm.com/docs/gittutorial) y, como apoyo complementario, [Git Notes for Professionals](https://goalkicker.com/GitBook/) (GoalKicker y colaboradores de Stack Overflow Documentation).
 
-## Evaluación acumulativa 3.1
+## Evaluación acumulativa 3.2
 
 Al terminar cada tramo utiliza la [evaluación acumulativa](EVALUACION-ACUMULATIVA.md). Los nuevos retos de cada capítulo incluyen ayuda gradual y rectificación separadas. La secuencia y total de capítulos se mantienen; publicación, ejecución técnica y validación pedagógica son estados distintos.
 
 
-## Recorrido de comprobación 3.1
+## Recorrido de comprobación 3.2
 
 Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, vuelve al capítulo correspondiente e intenta el caso alternativo. No se bloquea el acceso a capítulos posteriores.
 
@@ -50,3 +50,9 @@ Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, v
 - [07–10 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-07-10); [inicio del tramo](capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md).
 
 [Matriz de conocimientos](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+
+## Contraprueba de selección
+
+El repaso de 30 días del capítulo 02 ahora define el estado inicial y el orden de ediciones. El [verificador local](practicas/verificar_seleccion_3_2.py) registró únicamente la edición autorizada y detectó la variante que vuelve a preparar el archivo completo; se ejecutó con Git local en carpetas temporales. No hubo prueba en dispositivos ajenos.
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

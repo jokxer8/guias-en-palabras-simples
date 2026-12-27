@@ -30,7 +30,7 @@ Dibuja main y rama horario con una línea nueva.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-base: main; compare: horario; diff: ...
+Rellena base: … / compare: …; comprueba el sitio donde debería aparecer «Lunes 9:00» y después escribe el título.
 
 </details>
 
@@ -53,14 +53,14 @@ Qué vínculo roto se arregla y cómo confirmas?
 <details>
 <summary>Pista 3 · Organización</summary>
 
-Ficha issue 2, PR 4 con destino docs/agenda.md y comprobación.
+Dibuja la ruta desde README a agenda: conserva una casilla para la carpeta, otra para el archivo y otra para el encabezado elegido.
 
 </details>
 
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-Issue: enlace ausente; PR: corrige ruta; prueba: abrir...
+Issue: el lector debe llegar a «Turnos de estudio». Completa el destino con carpeta/archivo#sección; queda por decidir cómo se transforma el encabezado y contrastar el resultado en la maqueta.
 
 </details>
 

@@ -30,7 +30,7 @@ Lista AB,AC,AD, luego las de B con C,D y C con D.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-visitas: 4; parejas: 3+2+...
+visitas: …; parejas: 3+2+…; termina ambas cuentas por separado.
 
 </details>
 
@@ -60,7 +60,7 @@ Compara 8×7÷2 y 16×15÷2, además de visitas 8 y 16.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-n=8: 28; n=16: 16×...÷2
+n=8: 8×…÷2; n=16: 16×…÷2; explica por qué no basta duplicar la respuesta.
 
 </details>
 
@@ -90,6 +90,6 @@ Traza binaria [0,15] y [0,31] moviendo izquierda a centro+1.
 <details>
 <summary>Pista 4 · Estructura parcial</summary>
 
-lineal: n; binaria: centros 7,11,13,14,15 para n=16; n=32...
+lineal: …; binaria: primer centro ⌊(0+15)/2⌋, decide el siguiente intervalo y termina las visitas para n=16 y n=32 por separado.
 
 </details>
