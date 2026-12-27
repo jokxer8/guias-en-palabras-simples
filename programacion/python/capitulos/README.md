@@ -29,4 +29,6 @@
 
 16. [Prácticas fáciles](16-practicas-faciles.md)
 
-**Siguiente (pendiente):** 17 · Prácticas intermedias.
+17. [Prácticas intermedias](17-practicas-intermedias.md)
+
+**Siguiente (pendiente):** 18 · Prácticas avanzadas.

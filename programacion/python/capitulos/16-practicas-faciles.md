@@ -1,6 +1,6 @@
 # 16 · Prácticas fáciles
 
-[← Capítulo 15](15-construye-un-verificador-de-archivos-sencillo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas intermedias.
+[← Capítulo 15](15-construye-un-verificador-de-archivos-sencillo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practicas-intermedias.md)
 
 Has aprendido a mostrar valores, hacer cálculos, pedir datos y tomar decisiones. Ahora toca construir soluciones sin que te indiquemos todas las líneas. En esta primera práctica final podrás comprobar que entiendes esos fundamentos aunque todavía necesites consultar capítulos anteriores. No tienes que hacer los tres ejercicios de una vez.
 
@@ -78,4 +78,4 @@ Los tres retos anteriores son la práctica de este capítulo. Guarda las tres so
 
 Fuentes: [Control de flujo](https://docs.python.org/3/tutorial/controlflow.html) · [Funciones incorporadas](https://docs.python.org/3/library/functions.html).
 
-[← Capítulo 15](15-construye-un-verificador-de-archivos-sencillo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas intermedias.
+[← Capítulo 15](15-construye-un-verificador-de-archivos-sencillo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practicas-intermedias.md)
