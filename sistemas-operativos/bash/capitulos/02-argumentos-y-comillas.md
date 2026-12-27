@@ -54,6 +54,8 @@ flowchart LR
 
 ## Comprueba tu autonomía
 
+**Datos para las actividades:** Compara «Sala Norte», «Plan anual» y últimamente las dos etiquetas «Aula Sur» y «listo», con printf '[%s]\\n'.
+
 Usa únicamente textos y archivos ficticios, en una carpeta desechable si hay escritura. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
 | Nivel | Situación y tarea | Criterio de aceptación |
@@ -66,8 +68,16 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 [Abre una pista cada vez](../PISTAS-3.0.md#capítulo-02) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-02).
 
-**Recuperación activa:** mañana, vuelve a explicar la diferencia entre formato y argumento sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+**Recuperación activa:**
 
-**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+- **24 horas:** Para «Sala 5» y «cerrada», escribe dos invocaciones: una que imprima una etiqueta y otra que imprima ambas en dos líneas.
+- **7 días:** resuelve [el caso de recuperación del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
+- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-01) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
 
-**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.
+**Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
+
+
+
+### Antes de continuar
+
+Ya recorriste las competencias del módulo 01. Intenta [la evaluación acumulativa del módulo 01](../EVALUACIONES-ACUMULATIVAS.md#módulo-01) sin solución; usa pistas solo si hacen falta y registra ayuda. Contrasta con [la rúbrica general](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) y vuelve a [los capítulos del tramo](../EVALUACIONES-ACUMULATIVAS.md#módulo-01) si falta evidencia. No bloquea tu acceso a otros capítulos. [Siguiente tramo →](03-guarda-un-valor-en-una-variable.md).
