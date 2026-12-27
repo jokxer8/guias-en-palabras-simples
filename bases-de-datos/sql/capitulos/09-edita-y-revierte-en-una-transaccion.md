@@ -83,17 +83,21 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 | Nivel | Situación, objetivo y criterio de aceptación |
 |---|---|
-| Fácil | Ensaya cambiar el estado del préstamo 2 y revierte. |
+| Fácil | Ensaya cambiar el estado del préstamo 2 de devuelto a revisar y revierte. |
 | Intermedia | Ensaya eliminar el 1 y comprueba el contenido antes y después del rollback. |
-| Difícil | Simula una operación con un ID que no existe y otra válida; documenta por qué una consulta que termina sin error no prueba que cambió una fila. |
+| Difícil | Ensaya cambiar a revisar el ID99, que no existe, y luego el ID1; documenta por qué una consulta que termina sin error no prueba que cambió una fila. |
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Préstamos 1 abierto,2 pendiente: cambia 2 a cerrado y revierte.
+- **7 días:** Elimina temporalmente 1 y coteja ambos estados después del rollback.
+- **30 días:** Una actualización de ID 99 termina sin error: distingue cero coincidencias de una fila modificada, luego restaura.
+
+Cuando completes los capítulos 05–09, usa también la [evaluación acumulativa del módulo 2](../EVALUACIONES-POR-MODULOS.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/09-pistas.md) · [Rectifica tu solución](../practicas/09-rectifica-tu-solucion.md)
 
@@ -103,4 +107,10 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Transacciones (SQLite)](https://www.sqlite.org/lang_transaction.html) · [UPDATE (SQLite)](https://www.sqlite.org/lang_update.html) · [DELETE (SQLite)](https://www.sqlite.org/lang_delete.html) · [Índice GoalKicker](https://goalkicker.com/SQLBook/), capítulos 19,29–33,56.
 
-[← Anterior](08-crea-y-puebla-tablas-de-practica.md) · [Ordena y detecta duplicados →](10-ordena-y-detecta-duplicados.md)
+[← Anterior](08-crea-y-puebla-tablas-de-practica.md)
+
+## Comprueba el módulo 2 antes de seguir
+
+Ya exploraste UNION, INTERSECT y EXCEPT; JOIN y conservación de equipos; EXISTS y NOT EXISTS; Tabla temporal y restricciones; BEGIN, cambios y ROLLBACK. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 05–09](../EVALUACIONES-POR-MODULOS.md#módulo-2) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](05-combina-conjuntos.md) · [Continuar después: capítulo 10](10-ordena-y-detecta-duplicados.md)

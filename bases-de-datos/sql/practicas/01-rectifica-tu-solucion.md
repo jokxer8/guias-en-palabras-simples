@@ -17,3 +17,9 @@ Fácil: aparecen Aves del barrio, El río cercano y Mapa de lluvia. Intermedia: 
 Comprueba encabezados, las tres filas y el orden. Si alguna consulta carece de ORDER BY, no asumas que siempre sale ordenada. Si redactas una consulta de control que no muestra los tres atributos, no puedes comparar los datos completos del ejemplo. Repite sin pistas y explica qué diferencia hay entre seleccionar columnas y ordenar filas.
 
 **Comprobación 3.0 (27/12/2026):** SQLite 3.55.0 en Linux, cinco consultas de la rectificación ejecutadas sobre la preparación exacta en memoria; cinco resultados correctos y los tres registros originales intactos. Las órdenes de consola no se ejecutaron en esta comprobación. Validación pedagógica pendiente.
+
+## Diagnóstico de la regla y repetición breve
+
+Proyección no altera filas; SELECT id,titulo FROM libros ORDER BY id DESC mantiene todas. Si aparece un ID en el cartel, está en SELECT; si faltan filas, revisa preparación/WHERE.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.

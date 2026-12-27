@@ -23,3 +23,27 @@ Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir
 - **Difícil:** Urgentes 1,3,6 con dias<=3 y tema permitido; aparte 5 con IS NULL. El dato ausente no es urgente por sí mismo.
 
 Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.
+
+## Diagnóstico de la regla y repetición breve
+
+AND exige ambas condiciones, OR une alternativas y BETWEEN incluye extremos. NULL no satisface <=3. Ordena el empate de 3 por ID.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
+
+## Modelo completo de los tres retos
+
+Ejecuta únicamente en una conexión aislada vacía, o sigue en papel. Los datos de abajo reconstruyen los del enunciado; los resultados y límites se explican después. No sustituyas tablas que ya existan.
+
+<!-- prueba-modelo-31 -->
+~~~sql
+CREATE TEMP TABLE prestamos(id INTEGER PRIMARY KEY,tema TEXT,dias INTEGER);
+INSERT INTO prestamos VALUES (3,'huerto',2),(1,'cocina',2),(4,'cocina',5),(2,'historia',1),(5,'huerto',NULL),(6,'cocina',3),(7,'huerto',5);
+SELECT id FROM prestamos WHERE tema='cocina' AND dias<=3 ORDER BY id;
+SELECT id FROM prestamos WHERE tema IN ('cocina','huerto') AND dias BETWEEN 2 AND 5 ORDER BY dias,id DESC;
+SELECT id FROM prestamos WHERE tema IN ('cocina','huerto') AND dias<=3 ORDER BY dias,id;
+SELECT id FROM prestamos WHERE tema IN ('cocina','huerto') AND dias IS NULL ORDER BY id;
+~~~
+
+La primera lista es 1,6; la segunda 3,1,6,7,4. La urgente 1,3,6 no incluye historia ni el 5 desconocido. Si sustituyes NULL por 0 el ID5 se mezcla; revisa ausencia antes de comparar plazo.
+
+**Evidencia 3.1:** el código del bloque marcado se extrae literalmente mediante [verificar_modelos_31.py](verificar_modelos_31.py); ejecutado con Python 3.12.16 y SQLite 3.55.0 en Linux, en conexiones en memoria. El capítulo 12 utiliza enlazado de API, no los comandos de consola. El resultado no certifica otros motores, otros casos, rendimiento ni aprendizaje.

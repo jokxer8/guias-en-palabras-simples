@@ -20,3 +20,27 @@ Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir
 - **Difícil:** Cerrado 7; los IDs de ambos informes no coinciden y sus conteos suman 4.
 
 Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.
+
+## Diagnóstico de la regla y repetición breve
+
+ORDER BY fecha,id desambigua empate. Con estado pendiente, abiertos y cerrados no cubren todos; incluye tercer grupo en conciliación.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
+
+## Modelo completo de los tres retos
+
+Ejecuta únicamente en una conexión aislada vacía, o sigue en papel. Los datos de abajo reconstruyen los del enunciado; los resultados y límites se explican después. No sustituyas tablas que ya existan.
+
+<!-- prueba-modelo-31 -->
+~~~sql
+CREATE TABLE reservas(id INTEGER,estado TEXT,fecha TEXT);
+INSERT INTO reservas VALUES(6,'abierto','2026-12-03'),(7,'cerrado','2026-12-01'),(8,'abierto','2026-12-01'),(9,'abierto','2026-12-01');
+SELECT id FROM reservas WHERE estado='abierto' ORDER BY fecha,id;
+SELECT estado,COUNT(*) FROM reservas GROUP BY estado ORDER BY estado;
+SELECT COUNT(*) FROM reservas;
+SELECT id FROM reservas WHERE estado='cerrado' ORDER BY fecha,id;
+~~~
+
+Abiertos 8,9,6; cerrado 7. Conteos abierto3 y cerrado1; total4. Si omites el desempate por ID, 8 y9 no tienen orden garantizado. Las dos categorías cubren este conjunto, no todo posible catálogo con estados adicionales.
+
+**Evidencia 3.1:** el código del bloque marcado se extrae literalmente mediante [verificar_modelos_31.py](verificar_modelos_31.py); ejecutado con Python 3.12.16 y SQLite 3.55.0 en Linux, en conexiones en memoria. El capítulo 12 utiliza enlazado de API, no los comandos de consola. El resultado no certifica otros motores, otros casos, rendimiento ni aprendizaje.

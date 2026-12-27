@@ -1,38 +1,91 @@
-# 02 · Pistas: Nombra columnas y entiende los tipos y NULL
+# Pistas · 02 · Nombra columnas y entiende los tipos y NULL
 
-[Vuelve al capítulo](../capitulos/02-nombra-columnas-tipos-y-null.md)
+[Regresa al enunciado](../capitulos/02-nombra-columnas-tipos-y-null.md) · [Rectifica después del intento](02-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+El cero es valor
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué códigos tienen cero conocido?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Separa ceros de NULL y ordena texto
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WHERE revisiones ___ 0
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+NULL se comprueba con IS
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+007 puede tener valor aunque empiece en cero?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Haz dos listados por presencia y coteja códigos
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WHERE revisiones IS ___ / IS NOT ___
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+= NULL nunca es verdadero
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cuántos registros cubren ambos grupos?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Contrasta conteos, confirma que 007 y 009 conservan formato
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): COUNT(*) con IS NULL y con IS NOT NULL
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 Para un conteo conocido puedes comparar con un número. Para averiguar si falta el valor, usa `IS NULL`.
 
-Predice las filas antes de ejecutar la consulta. [Rectifica tu solución](02-rectifica-tu-solucion.md).
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-Las comillas preservan un código como texto; NULL señala un valor ausente, no cero.
+Predice las filas antes de ejecutar la consulta.
 
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Cuál fila representa cero y cuál una ausencia? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Detecta los códigos con un cero confirmado; entrega una lista ordenada. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: Comparación numérica =. Completa solo los nombres y valores del caso.
-- Intermedia: IS NULL frente a IS NOT NULL. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Dos conteos de grupos que no se solapan. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

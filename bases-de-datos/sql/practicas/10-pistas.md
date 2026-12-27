@@ -1,39 +1,90 @@
-# 10 · Pistas
+# Pistas · 10 · Ordena y detecta duplicados
 
-[Volver al capítulo](../capitulos/10-ordena-y-detecta-duplicados.md)
+[Regresa al enunciado](../capitulos/10-ordena-y-detecta-duplicados.md) · [Rectifica después del intento](10-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+ROW_NUMBER enumera cada grupo
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cuál id es mayor por código?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Agrupa ventana por código y ordena DESC
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): ROW_NUMBER() OVER(PARTITION BY codigo ORDER BY id ___)
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+ASC cambia prioridad
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué ID conserva cada grupo si eliges menor?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Conserva n=1 tras ordenar ASC
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): WITH ranking AS (...) SELECT ... WHERE n=1
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Numerar conserva fila
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué n se excluirían de última por cada código?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara n>1 sin ejecutar DELETE y total seis
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT ... FROM ranking WHERE n ___ 1
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. Anota primero lo que esperas observar.
 2. Invierte el orden con que se numera cada grupo, no el orden final.
 
-[Rectifica tu solución](./10-rectifica-tu-solucion.md)
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-ROW_NUMBER numera filas en cada PARTITION BY; WITH nombra una consulta auxiliar para filtrar su resultado.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-En dos envíos del mismo código cuál recibe el número 1 si ordenas por id descendente? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Selecciona el ID mayor de cada código. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: ROW_NUMBER con PARTITION BY código y DESC. Completa solo los nombres y valores del caso.
-- Intermedia: Invertir ASC y usar n=1. Comprueba que el primer caso sigue siendo válido.
-- Difícil: n>1 en consulta exterior, no DELETE. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.
