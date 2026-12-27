@@ -26,7 +26,7 @@ Crea dos variables; no asignes una a la otra.
 
 <details><summary>Pista 4</summary>
 
-var abrir = new Tarea(…); var cerrar = new Tarea(…); llama al método sobre una.
+Completa dos construcciones independientes: `var abrir = ...; var cerrar = ...;`. Decide cuál variable recibe la llamada y qué propiedad mostrar después.
 
 </details>
 
@@ -46,13 +46,13 @@ Cómo identificas la primera A y la tercera A?
 
 <details><summary>Pista 3</summary>
 
-Crea tres instancias con sus posiciones y llama a Completar en la primera y tercera.
+Crea tres instancias distintas y nombra las variables por posición; utiliza la primera prueba de identidad antes de decidir las llamadas.
 
 </details>
 
 <details><summary>Pista 4</summary>
 
-Imprime cada propiedad Completada de las tres variables en el orden inicial.
+Esboza `primera.Completar(); ...; Console.WriteLine(...);`. Elige la otra llamada y las propiedades necesarias para demostrar que la tercera A es independiente.
 
 </details>
 
@@ -78,7 +78,7 @@ Crea las tres instancias por separado y llama al método únicamente en la segun
 
 <details><summary>Pista 4</summary>
 
-Crea dos new Tarea con título Caja y una Sobre; no hagas segunda = primera.
+Completa `var primera = new ...; var segunda = ...;`. Quieres que segunda localice otra instancia con el mismo título o la instancia de primera? Decide cómo construirla antes de agregar Sobre.
 
 </details>
 

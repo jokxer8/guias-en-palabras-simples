@@ -28,11 +28,11 @@
 La numeración de la última columna corresponde a los capítulos del [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/). Es una correspondencia temática, no una reproducción del libro. Los temas históricos se revisarán a la luz de la [documentación oficial](https://learn.microsoft.com/en-us/dotnet/visual-basic/), y los contenidos de panorama no implican instalar servicios. Las tres prácticas finales tendrán enunciados, pistas y soluciones por separado. Los estados no certifican la ejecución cuando la evidencia sigue pendiente.
 
 
-## Aprendizaje acumulativo 3.1
+## Aprendizaje acumulativo 3.2
 
 Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Cada módulo se enlaza abajo desde su capítulo de cierre. Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
 
-## Recorrido y comprobación 3.1
+## Recorrido y comprobación 3.2
 
 [Matriz de conocimientos y dependencias](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
 
@@ -44,3 +44,5 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
 **Corte 3.1:** los 8 capítulos, sus 24 prácticas independientes, 96 pistas y dos módulos tienen recuperación, rectificación y navegación revisadas. El entorno específico no estuvo disponible: la ejecución de código nuevo y la eficacia pedagógica permanecen pendientes.
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

@@ -33,4 +33,21 @@ int main(void) {
     return 0;
 }
 ~~~
-Recompila con 40 y 41 conservando la condición. Salidas Sin descuento, Sin descuento, Descuento. En una reposición que se activa al llegar a un mínimo se usaría >=; este anuncio dice superar y no incluye 40.
+Recompila con 40 y 41 conservando la condición. Salidas Sin descuento, Sin descuento, Descuento. En una reposición al llegar a tres unidades o menos se usaría `<=`; para este descuento la regla es superar 40 y no incluye 40.
+
+
+## Repaso de envío
+
+La compra de 90 no supera 90. El código defecto usa `>=` (incluye igualdad), por eso da envío gratuito en esa frontera. El cambio mínimo es `>`, conservando los demás componentes.
+
+~~~c
+#include <stdio.h>
+int main(void) {
+    int compra = 89;
+    if (compra > 90) puts("Envío gratuito");
+    else puts("Envío normal");
+    return 0;
+}
+~~~
+
+Comprueba 89, 90 y 91. El defectuoso muestra normal, gratuito, gratuito; el corregido muestra normal, normal, gratuito. Si el primer o último caso cambia indebidamente, revisa orden de operandos y operador. Alternativa válida: `90 < compra`. Mantén el mismo caso límite en ambas alternativas.

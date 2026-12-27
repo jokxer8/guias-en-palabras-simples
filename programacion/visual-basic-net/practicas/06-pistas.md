@@ -60,7 +60,7 @@ Recorre y acumula cantidades, consulta aparte
 <details>
 <summary>Pista 4</summary>
 
-For Each cantidad As Integer In cupos.Values
+For Each cantidad As Integer In ___: elige la colección de valores del diccionario y completa el acumulador dentro del bucle.
 
 </details>
 

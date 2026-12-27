@@ -53,7 +53,7 @@ if (typeof contador === "number") {
 ~~~
 Prueba inicialización 0,8,"cerrado",null en cuatro ejecuciones independientes: espera 5,13,cerrado,Sin registro. La primera rama incluye cero; no uses una condición de verdad general.
 
-**Diagnóstico orientativo:** Aparece «Sin registro» para cero: identifica una comprobación de verdad en lugar de comparación explícita.
+**Diagnóstico:** En el programa defectuoso publicado, 0 cumple la primera comparación explícita y el resto de las ramas no se evalúa. Elimina esa rama especial y deja que `typeof contador === "number"` trate todos los números. No atribuyas al lenguaje un fallo que proviene de la regla; una condición basada en verdad general también podría confundir cero y ausencia, pero no es la causa concreta de este programa.
 
 **Si tu intento falla:** Si 0 no se incrementa a 5, la condición no distinguió ausencia de valor.
 </details>
@@ -61,3 +61,23 @@ Prueba inicialización 0,8,"cerrado",null en cuatro ejecuciones independientes: 
 Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
 
 **Un intento nuevo sin consultar:** Comprueba 0 y null con mensajes de existencia. Conserva tu predicción y registra qué ocurrió.
+
+
+## Repaso · Temperatura
+
+~~~typescript
+let lectura: number | string | null = -1;
+if (typeof lectura === "number") {
+    if (lectura < 0) {
+        console.log("Bajo cero");
+    } else {
+        console.log("Lectura disponible");
+    }
+} else if (lectura === null) {
+    console.log("Sin registro");
+} else {
+    console.log(lectura);
+}
+~~~
+
+Prueba −1, 0, 8, "Mantenimiento" y null: Bajo cero, Lectura disponible, Lectura disponible, Mantenimiento, Sin registro. Si usas `<= 0`, cero entra erróneamente en Bajo cero. La condición interior decide lo que significa una lectura **después** de estrechar el tipo; la ausencia no se compara con un número. No exige funciones ni conversiones nuevas.

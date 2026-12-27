@@ -60,7 +60,7 @@ Valida total y capacidad antes de dividir
 <details>
 <summary>Pista 4</summary>
 
-If tornillos<0 OrElse capacidad<=0 Then
+If ___ OrElse ___ Then: completa las dos condiciones de entrada inválida; decide qué comparación permite rechazar exactamente una capacidad de cero.
 
 </details>
 

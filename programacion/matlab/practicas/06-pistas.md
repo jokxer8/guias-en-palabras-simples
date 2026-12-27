@@ -90,6 +90,6 @@ Compara dos estados sin editar solicitudes
 <details>
 <summary>Pista 4</summary>
 
-mascara = ismember(solicitudes,listas)
+mascara = ismember(___, ___): elige qué vector define las posiciones que quieres conservar. Después completa el filtro de identificadores.
 
 </details>
