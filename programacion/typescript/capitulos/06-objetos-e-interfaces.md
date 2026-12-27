@@ -4,6 +4,15 @@
 
 **Meta:** Definir una estructura de datos y usarla como entrada de una función.
 
+
+### Antes de continuar
+
+**Requisitos:** Editor/Playground oficial con comprobación estricta o `tsc --strict --noEmitOnError` y Node para ejecutar el JavaScript nuevo. Node por sí solo no certifica tipos.
+
+**Recupera sin mirar:** Recuerda parámetros y valor de retorno; distingue el nombre de una variable de su tipo. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** `interface` describe propiedades; el objeto concreto usa `clave: valor`.
+
 ## Antes de escribir: una ficha con varios datos relacionados
 
 Una papelería necesita guardar el nombre de un producto, cuántas unidades tiene y el precio por unidad. Una variable por cada dato haría difícil distinguir productos al añadir más fichas.
@@ -21,9 +30,13 @@ Una estructura común permite comprobar que cada nueva ficha tenga los datos que
 
 Relacionar datos de una misma entidad y aceptar el objeto entero como parámetro.
 
-![Interfaz Producto define nombre, unidades y precio; un objeto cumple esos tipos y la función total devuelve 12.](../assets/mapa-06.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Una ficha tiene cuatro unidades a tres pesos; predice importe e identifica propiedades. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 **1.** Anticipa el valor de cuatro unidades a tres pesos. En el Playground con Strict activo, escribe:
 
@@ -47,17 +60,56 @@ Esperas Papel y 12. El parámetro p recibe la ficha completa. En local guarda `p
 
 **3.** Prueba quitar la propiedad precio temporalmente. El compilador debe señalar que falta una propiedad obligatoria. Restáurala y prueba cambiar el precio a texto; debe señalar incompatibilidad. Una interfaz no comprueba por sí sola datos recibidos desde un archivo o internet durante la ejecución. No la confundas con una validación de datos externos.
 
+
+![Interfaz Producto define nombre, unidades y precio; un objeto cumple esos tipos y la función total devuelve 12.](../assets/mapa-06.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando varios datos describen una misma cosa y necesitas mantener coherencia al pasar la información entre funciones.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Define `Material` con nombre y cantidad; crea «Tiza», 3 y muestra la cantidad.
+
+**Aceptación:** Define interfaz y objeto compatibles; accede desde el objeto a la cantidad registrada.
+
+#### 2 · Intermedia — transferencia
 
 Una agenda tiene tareas con título, minutos estimados y un estado de realización. Diseña la interfaz Tarea y una función que devuelva los minutos pendientes de una tarea: si ya se realizó, devuelve 0; si no, devuelve los minutos previstos. Comprueba una tarea Leer de 20 minutos sin realizar y realizada, y Revisar de 10 minutos sin realizar.
+
+**Aceptación:** Comprueba minutos para los tres estados de tareas, con resultado numérico y sin modificar la ficha original.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Crea una ficha de préstamo con título, días y devuelto; devuelve días pendientes (0 si devuelto). Prueba 5 no devuelto, 5 devuelto y 0 no devuelto.
+
+**Incidencia sin causa revelada:** La ficha dice días como texto y el compilador protesta. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Prueba préstamo pendiente, devuelto y duración cero; registra el diagnóstico del tipo erróneo por compilador y conserva la regla en una función.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
 
 **Comprobación editorial:** Sintaxis cotejada con documentación oficial. Doce comprobaciones equivalentes de resultados JavaScript en V8 aislado entre los dos capítulos; las 12 pasaron. Compilación TypeScript, diagnósticos estáticos y Playground pendientes.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Tipos de objetos](https://www.typescriptlang.org/docs/handbook/2/objects.html) · [Tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html).
 

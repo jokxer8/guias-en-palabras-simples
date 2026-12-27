@@ -4,6 +4,15 @@
 
 **Meta:** Distinguir editor, comprobación, JavaScript generado y salida.
 
+
+### Antes de continuar
+
+**Requisitos:** Un editor y el Playground oficial enlazado en esta lección; si ya tienes tsc y Node, la alternativa local también se explica aquí. No necesitas programar antes.
+
+**Explora antes de empezar:** Distingue una instrucción de un archivo y explica qué muestra una consola. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Una llamada por mensaje; comillas delimitan el dato, punto accede al método.
+
 ## Antes de escribir: una instrucción y dos lenguajes
 
 Quieres abrir un programa que salude a quien lo usa. Antes de crear una página completa, puedes aprender cómo se escribe una instrucción y cómo llega a ejecutarse.
@@ -23,9 +32,13 @@ Un error puede aparecer al escribir, al comprobar los tipos o al ejecutar. Separ
 
 Para escribir el primer programa en un entorno sencillo y comparar el código escrito, el generado y el mensaje que muestra.
 
-![Editor: hola.ts; Comprueba y genera JS; Ejecuta: saludo.](../assets/mapa-01.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Qué texto se verá al usar `console.log("Hola, TypeScript")` y qué signos no aparecerán? Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 **1. Abre el [TypeScript Playground oficial](https://www.typescriptlang.org/play).** Es un editor de práctica en el navegador. No pegues datos reales. Observa el panel TypeScript a la izquierda y el resultado generado de JavaScript a la derecha. Según versión, las opciones y botones pueden variar.
 
@@ -43,17 +56,56 @@ Escribe `tsc --noEmitOnError hola.ts`. `--noEmitOnError` significa que el compil
 
 **4. Reconoce errores.** En el Playground quita temporalmente la comilla final, sin pulsar Run. Debe marcar el problema de escritura. Reponla y comprueba que desaparezca. Cambiar el saludo a otro texto válido no genera error, pero sí modifica el resultado.
 
+
+![Editor: hola.ts; Comprueba y genera JS; Ejecuta: saludo.](../assets/mapa-01.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Utiliza el Playground para probar conceptos sin preparar proyectos. Usa editor y terminal cuando necesites conservar, compilar y ejecutar tus archivos en tu propia carpeta.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Muestra «Turno 4» en un archivo nuevo y anota qué parte delimita el mensaje.
+
+**Aceptación:** Entrega el archivo y anota qué signos delimitan el texto pero no se imprimen; coteja la línea completa.
+
+#### 2 · Intermedia — transferencia
 
 Escribe un mensaje que diga `Listo para practicar`. Antes de ejecutar, indica qué aparecerá y cuáles símbolos no aparecerán. Después cambia el punto final del mensaje (añádelo dentro de las comillas) y predice la nueva salida.
+
+**Aceptación:** Compara la salida antes y después de añadir puntuación dentro de las comillas, sin alterar la llamada.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Prepara dos instrucciones que muestran la recepción de un pedido y su cierre; invierte su orden y justifica la salida.
+
+**Incidencia sin causa revelada:** Un compañero no ve su mensaje actualizado. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Registra las dos secuencias de mensajes, explica el orden y documenta cómo comprobarías si se ejecutó un archivo antiguo.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea de esta introducción; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 
 **Validación técnica parcial (comportamiento):** Node.js 24.24.0 mostró el saludo y las dos variantes de la práctica en memoria (3 comprobaciones de salida JavaScript). El ejemplo no contiene anotaciones de tipo. No se ejecutó el compilador tsc ni el Playground; la comprobación estática, el diagnóstico de escritura y la generación del archivo siguen pendientes.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [TypeScript para principiantes](https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html) · [Primeros pasos con TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-tooling-in-5-minutes.html) · [Playground](https://www.typescriptlang.org/play) · [noEmitOnError](https://www.typescriptlang.org/tsconfig/noEmitOnError.html).
 

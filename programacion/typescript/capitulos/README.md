@@ -18,3 +18,8 @@
 8. [Genéricos](08-genericos.md)
 
 **Siguiente (pendiente):** 09 · Enumeraciones y guardas.
+
+
+## Aprendizaje acumulativo 3.0
+
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](../practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
