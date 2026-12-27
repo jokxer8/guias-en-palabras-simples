@@ -2,6 +2,22 @@
 
 Imagina que una oficina necesita generar un inventario de una carpeta todos los días. La dificultad no es solo enumerar archivos: hace falta saber si se escribió el informe, comprobar que el modo de simulación no escribe nada y guardar evidencia de los casos de prueba. Solo usarás archivos inventados en un directorio desechable.
 
+## Antes de empezar: recupera y anticipa
+
+Abre PowerShell 7 en una carpeta temporal propia. No uses archivos reales, privilegios adicionales ni cambios de perfil. Si falta un módulo, deja la ejecución pendiente.
+
+Sin consultar el capítulo anterior: Recuerda WhatIf, CSV y detección de errores. Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** CmdletBinding(SupportsShouldProcess) habilita previsualización; ShouldProcess protege escritura; Pester describe casos de prueba, no valida por tener instalación; destino ya existente se protege.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Antes de empezar
 
 Recupera [objetos y CSV](05-filtra-objetos-y-exporta-csv.md), [errores](07-distingue-una-salida-de-un-error.md) y [WhatIf](10-previsualiza-cambios-y-cuida-credenciales.md). Una función avanzada utiliza `[CmdletBinding(SupportsShouldProcess)]`: los corchetes delimitan el atributo y los paréntesis sus opciones; SupportsShouldProcess añade los parámetros WhatIf y Confirm. `param(...)` declara entradas entre paréntesis, `[Parameter(Mandatory)]` exige un valor y `[string]` indica texto. La coma separa parámetros o propiedades; el signo dólar identifica variables, y el punto accede a propiedades o métodos. `$PSCmdlet.ShouldProcess($Destino,'Crear inventario')` consulta si se autoriza la acción y devuelve verdadero o falso. `-WhatIf` anuncia la operación y hace que esta condición no permita escribir. Si un comando no implementa correctamente esa protección, el modo de revisión no lo vuelve seguro por sí solo.
@@ -10,7 +26,12 @@ Recupera [objetos y CSV](05-filtra-objetos-y-exporta-csv.md), [errores](07-disti
 
 Pester es un módulo de pruebas. Verifica si ya existe con `Get-Module -ListAvailable Pester`; `-ListAvailable` busca módulos disponibles aunque no estén cargados. El ejemplo de pruebas de la solución requiere Pester 5. Si no lo tienes, realiza los casos manuales y marca la ejecución automatizada pendiente. No cambies políticas de ejecución ni instales módulos externos sin revisar su procedencia. `Describe` agrupa casos; `BeforeAll` carga la función antes de las pruebas; `It` define un caso y `Should -Be` o `Should -BeFalse` comparan el resultado. El directorio temporal aislado `TestDrive:` lo crea Pester. La notación `. archivo.ps1` (punto y espacio) carga las funciones del archivo en la sesión actual; `Join-Path` une directorio y nombre. `$PSScriptRoot` señala la carpeta del archivo de prueba. `Invoke-Pester -Path` ejecuta pruebas en la ruta indicada.
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Previsualiza cambios → Prueba con Pester → Registra evidencia](../assets/14-recorrido.svg)
+
+</details>
 
 ## ¿Por qué?
 
@@ -57,18 +78,44 @@ New-Inventario -Origen ./muestras -Destino ./informe.csv -WhatIf
 Test-Path -LiteralPath ./informe.csv
 ```
 
+<details>
+<summary>Comprueba después de predecir</summary>
+
 Las opciones `-Origen` y `-Destino` reciben las rutas declaradas. La salida esperada es estado Sin escritura, Archivos 2 y False para existencia del informe. Repite sin WhatIf únicamente en el laboratorio:
+
+</details>
 
 ```powershell
 New-Inventario -Origen ./muestras -Destino ./informe.csv
 Import-Csv -LiteralPath ./informe.csv
 ```
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 `Import-Csv` lee el informe como objetos. Espera Guardado y dos filas. Una tercera ejecución con el mismo destino debe fallar sin sobrescribir. Si el origen no existe o no se puede leer, el comando debe mostrar un error y no anunciar éxito. Guarda los resultados de las cuatro pruebas y revisa que ningún archivo de entrada haya cambiado.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Al preparar pequeños comandos administrativos verificables, antes de confiar en ellos con datos reales. El resultado describe el inventario, no certifica una copia de seguridad ni sustituye la revisión de permisos.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Diseña inventario de laboratorio con dos archivos; presenta plan de pruebas normal y WhatIf. | Planifica caso normal y WhatIf, con recuento y destino como evidencias. |
+| Intermedio | Tres archivos con extensiones distintas; añade Extension y compara un CSV nuevo con fuente, conserva WhatIf. | El CSV incluye las tres propiedades, conserva los tres originales y supera previsualización. |
+| Difícil | En carpetas desechables prueba WhatIf, destino previamente ocupado y caso nuevo válido; escribe evidencia de contenido antes/después y registra pruebas Pester solo si ejecutadas. | Comprueba por separado ausencia de escritura, protección de destino ocupado y creación nueva; no afirma Pester si no lo ejecutó. |
+
+[Pistas progresivas](../practicas/14-pistas.md) · [Rectifica tus resultados](../practicas/14-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. CmdletBinding(SupportsShouldProcess) habilita previsualización. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ## Practica y comprueba
 
@@ -81,3 +128,18 @@ Prepara un nuevo caso: tres archivos ficticios de la sección de mantenimiento, 
 [CmdletBinding](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_cmdletbindingattribute) · [ShouldProcess](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_methods) · [Pester](https://pester.dev/docs/commands/Should) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/).
 
 [← Anterior](13-practica-intermedia-identifica-duplicados.md) · [Volver al índice →](README.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+Para la evaluación acumulativa, entrega además una tabla de casos nuevos de los capítulos que acabas de combinar, y una explicación de los límites del proyecto. No uses el ejemplo resuelto como prueba de autonomía.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

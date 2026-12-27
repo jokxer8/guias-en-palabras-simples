@@ -2,6 +2,22 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Anterior](04-forma-registros-con-cadenas-y-objetos.md) · [Siguiente tema](../PLAN-MAESTRO.md)
 
+## Antes de empezar: recupera y anticipa
+
+Abre PowerShell 7 en una carpeta temporal propia. No uses archivos reales, privilegios adicionales ni cambios de perfil. Si falta un módulo, deja la ejecución pendiente.
+
+Sin consultar el capítulo anterior: Qué significa pipeline? Qué diferencia hay entre objetos y texto? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** Where-Object ejecuta el bloque de filtro; $_ representa objeto actual, -le incluye límite; Export-Csv produce archivo y Import-Csv lo reconstruye con propiedades de texto.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## De qué trata este capítulo
 
 La coordinación solo necesita un archivo con materiales por reponer. Primero decidirás qué filas entran y qué columnas verá la persona que lo recibe. `|` pasa el resultado; `Where-Object` filtra, `$_` es el objeto actual, `-lt 5` significa menos de cinco, `Select-Object` elige columnas, `Export-Csv` guarda la tabla e `Import-Csv` vuelve a leerla.
@@ -16,7 +32,12 @@ Pasar registros por una canalización, conservar solo los que cumplen una condic
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Recibe los objetos → Filtra y selecciona → Exporta y vuelve a leer](../assets/05-recorrido.svg)
+
+</details>
 
 No pongas `Format-Table` antes de exportar: convertiría los registros en instrucciones de presentación. El ejemplo crea una subcarpeta única en el directorio temporal y no modifica archivos existentes. PowerShell mueve principalmente objetos entre cmdlets; una aplicación externa puede recibir o devolver texto, como ocurre normalmente en una canalización de Bash.
 
@@ -41,11 +62,32 @@ $releidos = @(Import-Csv -LiteralPath $csv)
 "Resultado: $($releidos[0].Nombre) / $($releidos[0].Cantidad)"
 ```
 
+<details>
+<summary>Comprueba después de predecir</summary>
+
 **Resultado esperado:** El CSV tiene los encabezados `Nombre` y `Cantidad` y un solo registro: Papel, 3. La consola muestra `Filas: 1` y `Resultado: Papel / 3`. Tras `Import-Csv`, los valores vuelven como texto: usa `[int]` al compararlos como cantidades.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Para compartir resultados tabulares o conservar una salida sin guardar datos innecesarios. Si tu otra herramienta espera punto y coma, configura el mismo delimitador al importar y exportar.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Filtra fichas X=2,Y=6,Z=4 con tope 4; muestra nombres. | Muestra únicamente nombres cuya cantidad no supera el tope. |
+| Intermedio | Exporta a carpeta nueva los registros A=1,B=5,C=6 con máximo 5, relee CSV y cuenta. | El CSV tiene encabezados y filas correctos, se guarda fuera del origen y se reimporta para contar. |
+| Difícil | Con fichas 0,5,6,10 compara dos CSV nuevos (tope 5 y 10), conserva nombres/cantidad y contrasta número tras conversión a entero. | Los dos CSV conservan nombre/cantidad, aplican límites distintos y se comparan usando cantidades enteras. |
+
+[Pistas progresivas](../practicas/05-pistas.md) · [Rectifica tus resultados](../practicas/05-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. Where-Object ejecuta el bloque de filtro. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Practica y comprueba
 
@@ -58,3 +100,18 @@ Para incluir el límite, escribe de memoria qué nombres deberían quedar y veri
 **Validación:** Revisión documental. Ejecución pendiente: no se encontró `pwsh` en el entorno de revisión.
 
 [Canalizaciones](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_pipelines) · [Export-Csv](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/export-csv) · [Import-Csv](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/import-csv) · [GoalKicker: 25, 28–29 y 32–34](https://goalkicker.com/PowerShellBook/)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+[Siguiente](06-reutiliza-un-calculo-con-un-modulo.md).
