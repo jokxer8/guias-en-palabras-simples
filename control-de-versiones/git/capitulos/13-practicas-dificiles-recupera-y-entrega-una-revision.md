@@ -48,6 +48,8 @@ La rama seguirá avanzando. Consulta el archivo desde la etiqueta para comprobar
 
 ## Tres retos independientes
 
+En el reto fácil, revisión A contiene una lista inicial y B agrega una línea; inicio apunta a A. En la intermedia, Sala 2 y Sala 3, con acuerdo de Sala 3. Para el difícil, considera revisión A inicial, B corrección, C fallo posterior y una reversión como revisión nueva.
+
 Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -68,9 +70,12 @@ Entrega corrección ficticia etiquetada y revierte un fallo posterior; prueba et
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con conflicto, etiqueta y revertir.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: A contiene lista X; B añade Y; inicio etiqueta A. Elige qué versión leer para probar X original.
+- 7 días: Horario A-10 frente A-12 y acuerdo 12; explica resolución y prueba de contenido.
+- 30 días: Entrega ficticia v1 apunta A, B añadió un error y C lo revierte; compara IDs, etiqueta y remoto sin fingir publicación.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluaciones por tramos](../EVALUACION-ACUMULATIVA.md). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Volver a la guía](../README.md).

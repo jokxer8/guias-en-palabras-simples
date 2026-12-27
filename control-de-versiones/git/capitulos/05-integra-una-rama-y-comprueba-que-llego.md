@@ -82,6 +82,8 @@ flowchart LR
 
 ## Tres retos independientes
 
+Parte de un registro común con «Agenda». En la intermedia la rama de ensayo recibe dos commits distintos: «Sala B», «Hora 9». En la difícil, base recibe «Sala C» y ensayo «Hora 8».
+
 Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -102,9 +104,12 @@ Base y ensayo registraron cambios distintos. Intenta ff-only solo en carpeta fic
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con rama abierta y rama base.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Integra desde base una rama con nueva línea «Sala D»; verifica texto e historial.
+- 7 días: Crea ensayo con dos registros «Plano» y «Horario», integra y confirma ambos mensajes.
+- 30 días: Base recibe «Sala C» y ensayo «Hora 8» desde un origen común; prueba la posibilidad de avance directo sin descartes.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 04–06](../EVALUACION-ACUMULATIVA.md#tramo-04-06). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 06](06-revierte-un-cambio-ya-registrado.md).

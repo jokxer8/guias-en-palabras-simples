@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 13
+# Rectifica tu solución · Capítulo 13
 
 [Volver al capítulo](../capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** lectura de etiqueta sin modificar rama..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Identificar entrega antigua no equivale a volverla actual; reversión nueva conserva historial; marcador no es solución. Si tu resultado difiere, localiza la primera decisión distinta. Si la etiqueta cambia de contenido, revisa punto elegido, no recrees etiqueta a ciegas.
+Leer A o inicio reproduce versión inicial; B es posterior. Si usas HEAD sin verificar, lees revisión variable. Repite puntos X→Y.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** marcadores fuera, ambos registros preservados..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Identificar entrega antigua no equivale a volverla actual; reversión nueva conserva historial; marcador no es solución. Si tu resultado difiere, localiza la primera decisión distinta. Si la etiqueta cambia de contenido, revisa punto elegido, no recrees etiqueta a ciegas.
+Con acuerdo explícito, conserva opción acordada y cambios compatibles; verifica texto, no solo estado. Si falta un acuerdo, detente. Repite sala 2 frente 3 con 3 acordada.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** etiqueta anterior intacta; reversión nuevo commit; referencias remotas comprobadas..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Identificar entrega antigua no equivale a volverla actual; reversión nueva conserva historial; marcador no es solución. Si tu resultado difiere, localiza la primera decisión distinta. Si la etiqueta cambia de contenido, revisa punto elegido, no recrees etiqueta a ciegas.
+Etiqueta conserva corrección; el error y su reversión permanecen en historia. Confirma hash remoto y lee contenido de etiqueta antes de afirmar entrega. Sin prueba real, maqueta. Repite nueva versión v2.
+
+</details>

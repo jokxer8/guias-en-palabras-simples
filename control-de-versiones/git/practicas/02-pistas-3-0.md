@@ -1,83 +1,95 @@
-# Pistas del capítulo 02 · revisión 3.0
+# Pistas · Capítulo 02
 
 [Volver al capítulo](../capitulos/02-compara-tus-cambios.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`git diff` contrasta trabajo con selección; `--staged` compara selección con último commit; los signos + y − identifican líneas añadidas y retiradas.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+diff normal muestra trabajo respecto a selección.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Papel se ha preparado o solo editado?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Consulta diff normal y staged sin ejecutar add.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git diff -- tareas.txt; git diff --staged -- tareas.txt
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`git diff` contrasta trabajo con selección; `--staged` compara selección con último commit; los signos + y − identifican líneas añadidas y retiradas.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Selección y archivo actual pueden tener dos contenidos distintos.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué edición quedó preparada antes de añadir Lápiz?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Registra el estado en tres columnas: historial, selección, trabajo.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+diff normal = trabajo menos selección; staged = selección menos historial.
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`git diff` contrasta trabajo con selección; `--staged` compara selección con último commit; los signos + y − identifican líneas añadidas y retiradas.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+commit guarda selección, no las ediciones posteriores.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Papel aparece en staged sin Lápiz?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si una comparación sale vacía, mira el estado y revisa la otra antes de concluir que perdiste el cambio.
+Comprueba diff staged antes de commit y normal después.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git diff --staged; git commit -m 'Añade Papel'; git log -2 --oneline; git diff
 
 </details>

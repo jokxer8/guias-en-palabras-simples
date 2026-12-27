@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 07
+# Rectifica tu solución · Capítulo 07
 
 [Volver al capítulo](../capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** origin apunta al destino previsto; todavía sin contenido nuevo..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `remote add origin URL` registra dirección, no transfiere; `ls-remote --heads` consulta referencias; `push -u` envía rama y configura seguimiento. URL sin credenciales. Si tu resultado difiere, localiza la primera decisión distinta. Si aparece rama remota inesperada o error de autenticación, detente; no publiques claves ni fuerces.
+Solo verifica dirección que coincide con tu proyecto privado de práctica; si difiere no envíes. Nunca compartas tokens. Repite con alias ensayo.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** remoto y local coinciden; no incluir secretos..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `remote add origin URL` registra dirección, no transfiere; `ls-remote --heads` consulta referencias; `push -u` envía rama y configura seguimiento. URL sin credenciales. Si tu resultado difiere, localiza la primera decisión distinta. Si aparece rama remota inesperada o error de autenticación, detente; no publiques claves ni fuerces.
+En remoto vacío, misma punta en rama enviada; archivos pendientes no se transfieren. Si hashes difieren, no declares envío exacto. Repite una rama consulta.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** detener envío, identificar origen/ramas; no usar --force..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `remote add origin URL` registra dirección, no transfiere; `ls-remote --heads` consulta referencias; `push -u` envía rama y configura seguimiento. URL sin credenciales. Si tu resultado difiere, localiza la primera decisión distinta. Si aparece rama remota inesperada o error de autenticación, detente; no publiques claves ni fuerces.
+No empujes forzadamente; documenta divergencia y decide con autorización una integración. Si ignoras R, arriesgas perder historia. Repite dos archivos independientes.
+
+</details>

@@ -86,6 +86,8 @@ flowchart LR
 
 ## Tres retos independientes
 
+En papel, el remoto vacío es una copia privada autorizada de ensayo; en el difícil el remoto tiene el commit R y tu copia un L de origen independiente. Los identificadores son rótulos ficticios.
+
 Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -106,9 +108,12 @@ Remoto ya tiene una rama y commit distinto, decide sin modificarlo. **Aceptació
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con commits locales y ramas.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Identifica en papel origen privado de práctica y rama local; explica qué representa cada uno.
+- 7 días: Envía una revisión a remoto local vacío autorizado y compara identificadores de las dos copias.
+- 30 días: Remoto ficticio ya tiene rama main con commit R y tu copia tiene L independiente; decide antes de enviar y no fuerces.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 07–10](../EVALUACION-ACUMULATIVA.md#tramo-07-10). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 08](08-trae-cambios-remotos-sin-integrarlos-a-ciegas.md).

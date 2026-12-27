@@ -75,6 +75,8 @@ flowchart LR
 
 ## Tres retos independientes
 
+Para el fácil, revisión A local, revisión B remota incorpora línea «Sala»; A es ancestro de B. Para 0 y 2 y 1 y 1, el primer valor cuenta commits exclusivos locales y el segundo los exclusivos de la referencia remota.
+
 Usa un repositorio local desechable distinto de trabajo real; para remoto usa maqueta o entorno de práctica autorizado. Entrega estado, historial o decisión según corresponda. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -95,9 +97,12 @@ Con conteo 1 y 1, determina por qué no basta fetch o ff-only. **Aceptación:** 
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con origen, rama local y remoto.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Maqueta: local A, remoto B hijo de A; fetch y describe qué referencia cambia y qué archivo no.
+- 7 días: Con base dos commits detrás, consulta cambios antes de avance y confirma ambos.
+- 30 días: Local B y remoto C son hijos distintos de A; clasifica el conteo y explica por qué avance directo no basta.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 07–10](../EVALUACION-ACUMULATIVA.md#tramo-07-10). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 09](09-resuelve-un-conflicto-de-texto.md).

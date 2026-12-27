@@ -76,9 +76,12 @@ Un informe ya registrado se modifica tras crear .gitignore: explica por qué sig
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con diferencia entre trabajo y registro.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Crea regla /salida/ en maqueta; compara salida/a.log con a.log fuera.
+- 7 días: Registra plan.txt, después ignora /temporal/ y crea temporal/copia.txt; comprueba qué se conserva y qué se registra.
+- 30 días: Un archivo informe.txt ya seguido aparece modificado pese a nueva regla; explica qué comprobar y qué no alterar.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 01–03](../EVALUACION-ACUMULATIVA.md#tramo-01-03). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar .gitignore, regla de raíz, archivos ignorados y seguidos y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](01-primer-historial-local.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 04](04-crea-una-rama-local.md).

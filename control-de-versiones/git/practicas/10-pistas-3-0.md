@@ -1,83 +1,95 @@
-# Pistas del capítulo 10 · revisión 3.0
+# Pistas · Capítulo 10
 
 [Volver al capítulo](../capitulos/10-entrega-y-recupera-una-version.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`git tag` da nombre a registro; `git show etiqueta:ruta` muestra archivo de ese punto; `:` separa revisión y ruta; etiqueta no es rama.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Una etiqueta fija una revisión cuando se crea.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué versión contiene tres plazas?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Anota contenido en etiqueta y en rama tras cambiar a cuatro.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git show etiqueta:archivo; git show HEAD:archivo
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`git tag` da nombre a registro; `git show etiqueta:ruta` muestra archivo de ese punto; `:` separa revisión y ruta; etiqueta no es rama.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Revert registra historia nueva sin mover etiqueta previa.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué revisión señaló la etiqueta antes del error?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Consulta etiqueta, error y reversión por separado y lee sus contenidos.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git show etiqueta:archivo; git log --oneline; comprobar rama
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`git tag` da nombre a registro; `git show etiqueta:ruta` muestra archivo de ese punto; `:` separa revisión y ruta; etiqueta no es rama.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Enviar rama no garantiza la entrega de etiquetas.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué identificador tiene la etiqueta frente a la punta remota?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si etiqueta y rama tienen textos iguales, compara hashes antes de decir que son mismo registro.
+Comprueba destino autorizado y existencia de etiqueta en remoto ficticio.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+git show etiqueta; consulta rama y etiqueta remotas...
 
 </details>

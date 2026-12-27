@@ -84,9 +84,12 @@ Comprueba que un remoto privado recibió ambos aportes: hash y lectura. **Acepta
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con ramas, fusión y comprobación de copia.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Abre ensayo1 y ensayo2 desde A en papel; compara IDs iniciales.
+- 7 días: Aporta sala C y hora 18 en ramas distintas; acuerdo conservar ambos; verifica texto.
+- 30 días: Remoto de práctica tiene revisión R con ambos aportes; local L contiene ambos textos pero hash distinto; define evidencia antes de afirmar identidad.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluaciones por tramos](../EVALUACION-ACUMULATIVA.md). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 13](13-practicas-dificiles-recupera-y-entrega-una-revision.md).
