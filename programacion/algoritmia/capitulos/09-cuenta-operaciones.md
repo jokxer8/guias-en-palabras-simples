@@ -107,9 +107,12 @@ Un catálogo estable debe responder ausencias en lista ordenada. Compara 16 y 32
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con búsqueda y orden.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Cuenta visitas y parejas únicas de 5 fichas.
+- 7 días: Compara 6 y 12 fichas; indica visitas lineales y parejas sin orden.
+- 30 días: Busca un ausente mayor que todos en una lista ordenada de 8 y otra de 16, cuenta comparaciones lineales y binarias sin inventar tiempos.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 09–10](../EVALUACION-ACUMULATIVA.md#tramo-09-10). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 10](10-elige-una-estrategia.md).

@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 04
+# Rectifica tu solución · Capítulo 04
 
 [Volver al capítulo](../capitulos/04-encuentra-el-mayor-valor-de-una-lista.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** −9→−2→−2..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `[]` agrupa elementos; coma separa valores; `>` compara; `PARA` recorre cada dato; las comillas delimitan un texto. Si tu resultado difiere, localiza la primera decisión distinta. Si aparece un máximo ausente, comprueba inicialización y lista vacía.
+Estados -9,-2,-2; -7 no supera -2. Iniciar en cero inventaría un valor. Repite con [-10,-3,-15].
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** 5,8, Sin datos; compara con >, no inventa valor..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `[]` agrupa elementos; coma separa valores; `>` compara; `PARA` recorre cada dato; las comillas delimitan un texto. Si tu resultado difiere, localiza la primera decisión distinta. Si aparece un máximo ausente, comprueba inicialización y lista vacía.
+[5,5,1]→5, [8]→8, []→sin máximo. El empate no obliga a actualizar si solo importa valor; no uses cero para ausencia. Repite con [2,2], [-1], [].
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** inicialización 0; tomar primer elemento solo si existe..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `[]` agrupa elementos; coma separa valores; `>` compara; `PARA` recorre cada dato; las comillas delimitan un texto. Si tu resultado difiere, localiza la primera decisión distinta. Si aparece un máximo ausente, comprueba inicialización y lista vacía.
+Inicializar en 0 es el fallo: ninguna comparación lo cambia. Primer elemento: [-4,-6]→-4; [1,5]→5; []→ausencia sin leer índice. Repite [-20,-10] y [].
+
+</details>

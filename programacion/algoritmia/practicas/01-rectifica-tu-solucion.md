@@ -1,21 +1,32 @@
-# Rectifica tu solución · Convierte una pregunta en pasos
+# Rectifica tu solución · Capítulo 01
 
-[Volver](../capitulos/01-datos-pasos-y-resultado.md) · [Pistas](01-pistas.md)
+[Volver al capítulo](../capitulos/01-datos-pasos-y-resultado.md)
 
-**Ejemplo modificado:** para 16 cuadernos salen 4 paquetes y 0 sobrantes; para 3 salen 0 paquetes y 3 sobrantes.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
-**Fácil:** 19 dividido entre 5: 3 paquetes y 4 sobrantes; 3 × 5 + 4 = 19.
+## Fácil · reconoce
 
-**Intermedia:**
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-| Total | Paquetes | Sobrantes | Comprobación |
-|---|---:|---:|---|
-| 26 | 4 | 2 | 4 × 6 + 2 = 26 |
-| 0 | 0 | 0 | 0 × 6 + 0 = 0 |
-| 4 | 0 | 4 | 0 × 6 + 4 = 4 |
+3 paquetes y 4 sobrantes: 3×5+4=19; 4 paquetes necesitarían 20, así detectas un redondeo indebido. Repite con 24 lápices en paquetes de 5.
 
-La regla no cambia para valores pequeños: nunca contamos un sobre incompleto como completo.
+</details>
 
-**Difícil:** 17 entre 3 produce 5 fundas completas y 2 fichas; 5 × 3 + 2 = 17. 17 entre 4 produce 4 fundas completas y 1 ficha; 4 × 4 + 1 = 17. Elegimos tamaño 4 porque deja menos fichas fuera, no porque tenga más fundas completas. Si el objetivo cambiara (por ejemplo, maximizar número de fundas llenas), la decisión podría cambiar. Dibujar grupos en lugar de dividir es alternativa válida si permite comprobar cada caso.
+## Intermedia · transfiere
 
-Si el sobrante es igual o mayor que el tamaño de grupo, aún puedes formar otro grupo completo. Si la comprobación no recupera el total, revisa las cuentas.
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
+
+26→4 sobres y 2 restantes; 0→0 y 0; 4→0 y 4. El residuo siempre menor que 6 y la reconstrucción 6×sobres+resto prueba que no se perdió nada. No fuerces una vuelta cuando hay menos de 6. Repite con 12 y 5.
+
+</details>
+
+## Difícil · decide
+
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
+
+Capacidad 3: 5 fundas, 2 fuera; capacidad 4: 4 fundas, 1 fuera. Elige 4 porque minimiza sobrantes; no confundas más fundas con mejor aprovechamiento. Repite con 19 fichas y las mismas capacidades.
+
+</details>

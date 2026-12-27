@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 03
+# Rectifica tu solución · Capítulo 03
 
 [Volver al capítulo](../capitulos/03-repite-pasos-con-un-contador.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** 0→1→2→3→4→5; cinco vueltas..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `MIENTRAS` pregunta antes de cada vuelta; `<` excluye igualdad; `+ 1` incrementa el contador. Sangría delimita el cuerpo. Si tu resultado difiere, localiza la primera decisión distinta. Si hay una vuelta de más o no termina, verifica límite e incremento juntos.
+Antes/después: 0→1,1→2,2→3,3→4,4→5. Si comienzas en 1 y cuentas entregas hechas, se pierde una vuelta. Repite con 3 vasos.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** 0 y 2 vueltas, respectivamente..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `MIENTRAS` pregunta antes de cada vuelta; `<` excluye igualdad; `+ 1` incrementa el contador. Sangría delimita el cuerpo. Si tu resultado difiere, localiza la primera decisión distinta. Si hay una vuelta de más o no termina, verifica límite e incremento juntos.
+0→ninguna vuelta, final 0; 2→0→1→2, dos bolsas. Si se entrega antes de revisar la condición, el caso cero falla. Prueba 1 y 4 bolsas.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** 0 y 2 entregas; iniciar 0 para representar entregas hechas..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** `MIENTRAS` pregunta antes de cada vuelta; `<` excluye igualdad; `+ 1` incrementa el contador. Sangría delimita el cuerpo. Si tu resultado difiere, localiza la primera decisión distinta. Si hay una vuelta de más o no termina, verifica límite e incremento juntos.
+Con inicial 1 y <, cantidad 1 entrega 0 y cantidad 3 entrega 2. Inicial 0 da 1 y 3 respectivamente; no arregles solo una entrada cambiando límites arbitrarios. Prueba cantidad 0 y 4.
+
+</details>

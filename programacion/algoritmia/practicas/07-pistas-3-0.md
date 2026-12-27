@@ -1,83 +1,95 @@
-# Pistas del capítulo 07 · revisión 3.0
+# Pistas · Capítulo 07
 
 [Volver al capítulo](../capitulos/07-ordena-una-lista-pequena-paso-a-paso.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Índices desde 0; `longitud(datos)-1` es el último índice; `j-1` indica el vecino anterior; `≤` detiene el desplazamiento de iguales; `SALIR` termina la repetición.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Al insertar, la parte ya recorrida queda ordenada.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Dónde cabe 1 en el tramo [5]?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Después de cada nueva ficha, escribe tramo inicial ordenado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+[5] → [1,5] → insertar 3 en ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Índices desde 0; `longitud(datos)-1` es el último índice; `j-1` indica el vecino anterior; `≤` detiene el desplazamiento de iguales; `SALIR` termina la repetición.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Una ordenación estable conserva el orden de fichas de igual valor.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuál 3 llegó primero, 3a o 3b?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Inserta 2, luego 3b y luego 1; mueve solo fichas mayores.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+[3a]→[2,3a]→[2,3a,...]→...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Índices desde 0; `longitud(datos)-1` es el último índice; `j-1` indica el vecino anterior; `≤` detiene el desplazamiento de iguales; `SALIR` termina la repetición.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Desplazar iguales puede cambiar su orden relativo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Si insertas 2b antes de 2a, qué pasa con la llegada de a?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si falta una ficha al final, verifica qué valor apartaste antes de desplazar.
+Traza ambas reglas: desplazar >= y desplazar > en [2a,2b].
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+mientras anterior > actual: desplazar anterior
 
 </details>

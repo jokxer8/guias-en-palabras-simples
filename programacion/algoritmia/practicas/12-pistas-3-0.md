@@ -1,83 +1,95 @@
-# Pistas del capítulo 12 · revisión 3.0
+# Pistas · Capítulo 12
 
 [Volver al capítulo](../capitulos/12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Una copia ordenada no modifica el original; repetir un dato no equivale a identificar una sola ficha.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Contar exige visitar cada ficha, aunque ya haya una coincidencia.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué sucede cuando hallas el segundo 3?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Traza acumulador 0→1→1→2→2.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+si valor = 3: contador ← contador + ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Una copia ordenada no modifica el original; repetir un dato no equivale a identificar una sola ficha.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Copia y original se mantienen por separado.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuántas apariciones de 9 debe conservar la copia?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Ordena [9,4,9,6] en copia y luego recorre para cada consulta.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+copia [4,6,9,9]; contar(9), contar(5), contar(6)...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Una copia ordenada no modifica el original; repetir un dato no equivale a identificar una sola ficha.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Una copia representa un instante, no cambios futuros.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Si original cambia de [A,C] a [A,B,C], qué responde la vieja copia a B?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si los métodos no coinciden, verifica contrato: presencia, conteo o posición.
+Escribe estado de origen previo, estado nuevo, copia, y consulta pendiente.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+antes de consultar: si versión de copia ≠ versión origen: ...
 
 </details>

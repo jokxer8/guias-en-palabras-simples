@@ -87,9 +87,12 @@ Una función continúa al detectar coincidencia y sobreescribe la posición; el 
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con función y listas vacías.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Busca 9 en [1,9,9] con posiciones desde 1 y cuenta comparaciones.
+- 7 días: Busca 5 y 0 en [2,5,8], y en [] declarándose ausente sin índice.
+- 30 días: Una lista [A,B,A] devuelve la última A, pero el contrato pide primera. Corrige en papel y prueba también C.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 05–08](../EVALUACION-ACUMULATIVA.md#tramo-05-08). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 07](07-ordena-una-lista-pequena-paso-a-paso.md).

@@ -6,7 +6,7 @@
 
 **Recupera:** explica con tus palabras orden estable e índice.
 
-Empate estable conserva el orden de llegada; un código único permite distinguir fichas; O(n) indica almacenamiento proporcional, O(n log n) describe crecimiento de referencia, no tiempo exacto.
+Un empate estable conserva el orden de llegada; un código único permite distinguir fichas. Un índice es una tabla auxiliar que asocia cada código con su dato. Si tienes tres fichas, puedes dibujar tres filas; con seis fichas, seis filas. El tamaño aumenta junto con el número de fichas, lo que abreviaremos como O(n), donde n es la cantidad de fichas. No se requiere aprender notación de crecimiento más avanzada para estas prácticas.
 
 **Predice antes de comprobar:** Predice orden cuando empatan dos horas y define decisión para ID duplicado.
 
@@ -28,10 +28,10 @@ Ordena por hora sin perder empates. Construye un índice por código y rechaza c
 
 Llegan P3 a las 09:00, P1 a las 08:30 y P2 a las 09:00. Predice el orden y la respuesta a las consultas P2 y X antes de leer la rectificación.
 
-Antes de programar, escribe las entradas y el resultado que esperas. Después ejecuta la solución con datos de prueba. Cambia una entrada y anticipa qué debe ocurrir sin alterar el caso original.
+En papel, forma primero una tabla código→hora, verificando si el código ya aparece antes de agregar cada fila. Haz una segunda copia con los pedidos ordenados por hora mediante inserción (capítulo 07), moviendo solo elementos estrictamente mayores, y consulta P2 en la tabla. Escribe los resultados antes de abrir la rectificación. Cambia un código a P3 y predice si podría construirse una tabla con claves únicas. Python es opcional, no requisito.
 
 ## ¿Cuándo usarlo?
-El ordenamiento cuesta O(n log n) y el índice ocupa O(n) memoria adicional. Sirve cuando vas a repetir consultas por código; para una consulta ocasional, recorrer la lista puede bastar.
+La inserción puede exigir muchas comparaciones si los datos llegan invertidos: para n fichas, hasta 0+1+…+(n−1). La tabla auxiliar guarda una fila por pedido válido. Si eliges otro algoritmo de orden, el costo puede cambiar; para una consulta ocasional, recorrer la lista puede bastar.
 
 ### Comprueba tu trabajo
 
@@ -43,6 +43,8 @@ El ordenamiento cuesta O(n log n) y el índice ocupa O(n) memoria adicional. Sir
 [Anterior](12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md) · [Volver a Programación](../../README.md)
 
 ## Tres retos independientes
+
+Para la búsqueda de código, declara explícitamente posiciones desde 1; la hora no es el identificador.
 
 Trabaja en papel; no necesitas programar. Usa datos indicados y registra entradas, pasos y salida. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
@@ -64,9 +66,12 @@ Diseña entrega de citas con D 12:00, E 11:00, F 12:00, después otro D; conserv
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con orden estable e índice.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Ordena G 07:00, H 06:00, I 07:00 sin romper empate.
+- 7 días: Define búsqueda por código G,H,I y comprueba H, Z y [] determinando una ausencia.
+- 30 días: Entregan G 08:00, H 07:00, I 08:00, luego G 06:00; conserva datos originales, rechaza repetido y prueba orden de salida.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluaciones por tramos](../EVALUACION-ACUMULATIVA.md). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Volver a la guía](../README.md).

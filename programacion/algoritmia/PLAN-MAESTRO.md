@@ -24,6 +24,17 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 
 Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.
 
-## Evaluación acumulativa 3.0
+## Evaluación acumulativa 3.1
 
 Al terminar cada tramo utiliza la [evaluación acumulativa](EVALUACION-ACUMULATIVA.md). Los nuevos retos de cada capítulo incluyen ayuda gradual y rectificación separadas. La secuencia y total de capítulos se mantienen; publicación, ejecución técnica y validación pedagógica son estados distintos.
+
+
+## Recorrido de comprobación 3.1
+
+Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, vuelve al capítulo correspondiente e intenta el caso alternativo. No se bloquea el acceso a capítulos posteriores.
+
+- [01–04 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-01-04); [inicio del tramo](capitulos/01-datos-pasos-y-resultado.md).
+- [05–08 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-05-08); [inicio del tramo](capitulos/05-divide-un-problema-en-funciones.md).
+- [09–10 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-09-10); [inicio del tramo](capitulos/09-cuenta-operaciones.md).
+
+[Matriz de conocimientos](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).

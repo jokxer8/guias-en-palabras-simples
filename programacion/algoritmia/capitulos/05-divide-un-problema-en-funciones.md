@@ -84,9 +84,12 @@ Un programa imprime el costo pero lo necesita luego para sumar dos pedidos; corr
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con entrada y salida, recorrer un conjunto.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Precio de 7 carpetas a 8; define entradas y valor devuelto.
+- 7 días: Una función calcula cajas completas: usa 17 artículos de 4 por caja y 0 artículos. Explica sus resultados y cómo se reutilizan.
+- 30 días: Una función imprime el precio de 3×8 y otra parte necesita sumar ese precio a 2×8. Cambia el diseño sin duplicar el cálculo.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 05–08](../EVALUACION-ACUMULATIVA.md#tramo-05-08). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 06](06-busca-un-elemento-y-explica-si-no-aparece.md).

@@ -41,9 +41,9 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 
 [Python: búsqueda por bisección](https://docs.python.org/es/3/library/bisect.html)
 
-[Siguiente: Prácticas difíciles: diseña y defiende una solución completa](13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md)
-
 ## Tres retos independientes
+
+Para el catálogo cambiante, toma como dato inicial [A,C], copia la lista y luego inserta B en el original. Consulta B.
 
 Trabaja en papel; no necesitas programar. Usa datos indicados y registra entradas, pasos y salida. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
@@ -65,9 +65,12 @@ Un catálogo cambia tras cada consulta. Diseña política de búsqueda y explica
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con buscar, ordenar, contar y preservar.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Cuenta 2 en [2,5,2,2].
+- 7 días: Ordena copia [8,1,8,4], cuenta 8 y 7 y compara original.
+- 30 días: Un catálogo [A,C] pasa a [A,B,C] después de copiarlo; decide cómo evitar que respuesta de B use copia obsoleta.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluaciones por tramos](../EVALUACION-ACUMULATIVA.md). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 13](13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md).

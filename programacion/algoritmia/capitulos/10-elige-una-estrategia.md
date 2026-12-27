@@ -100,9 +100,12 @@ Lista ordenada [2,5,8], consulta 9. Diagnostica acceso directo a índice de inse
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con coste de preparación y búsqueda.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Busca 6 en [8,6,3] sin ordenar; registra visitas.
+- 7 días: Una lista de 10 nombres no ordenados recibe una consulta por día o 40 seguidas; indica qué costo medirías antes de ordenar.
+- 30 días: Para [3,6,10] y objetivo 12, calcula índice de inserción y la condición previa a leer un elemento.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 09–10](../EVALUACION-ACUMULATIVA.md#tramo-09-10). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar elección de estrategia, costo de preparación y límite de inserción y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](09-cuenta-operaciones.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 11](11-practicas-faciles-comprueba-pasos-y-resultados.md).

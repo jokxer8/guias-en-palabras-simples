@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 09
+# Rectifica tu solución · Capítulo 09
 
 [Volver al capítulo](../capitulos/09-cuenta-operaciones.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** 4 y 6..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Lineal visita n en el caso ausente; binaria descarta un tramo; una pareja no ordenada se cuenta una vez. En Python opcional `def`, `for`, `len`, `//`, `+=` y `range` tienen ejemplos en la guía Python; en papel no se necesitan. Si tu resultado difiere, localiza la primera decisión distinta. Si el conteo de parejas da n², verifica que no cuenta la propia ficha ni ambas orientaciones.
+4 visitas y 6 parejas (3+2+1); AA o BA después de AB duplican indebidamente. Repite con 5 fichas.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** 28 y 120; 8 y 16..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Lineal visita n en el caso ausente; binaria descarta un tramo; una pareja no ordenada se cuenta una vez. En Python opcional `def`, `for`, `len`, `//`, `+=` y `range` tienen ejemplos en la guía Python; en papel no se necesitan. Si tu resultado difiere, localiza la primera decisión distinta. Si el conteo de parejas da n², verifica que no cuenta la propia ficha ni ambas orientaciones.
+8→8 visitas y 28 parejas; 16→16 y 120. Duplicar n no duplica las parejas. Repite n=4 y n=12.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** 5 y 6 visitas binarias máxima en este escenario, 16 y 32 lineales..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Lineal visita n en el caso ausente; binaria descarta un tramo; una pareja no ordenada se cuenta una vez. En Python opcional `def`, `for`, `len`, `//`, `+=` y `range` tienen ejemplos en la guía Python; en papel no se necesitan. Si tu resultado difiere, localiza la primera decisión distinta. Si el conteo de parejas da n², verifica que no cuenta la propia ficha ni ambas orientaciones.
+16→16 lineal/5 binaria; 32→32/6 para objetivo superior a todos. Son comparaciones, no segundos. Repite n=8, objetivo mayor.
+
+</details>

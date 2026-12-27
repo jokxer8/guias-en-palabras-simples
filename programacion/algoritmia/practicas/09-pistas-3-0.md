@@ -1,83 +1,95 @@
-# Pistas del capítulo 09 · revisión 3.0
+# Pistas · Capítulo 09
 
 [Volver al capítulo](../capitulos/09-cuenta-operaciones.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Lineal visita n en el caso ausente; binaria descarta un tramo; una pareja no ordenada se cuenta una vez. En Python opcional `def`, `for`, `len`, `//`, `+=` y `range` tienen ejemplos en la guía Python; en papel no se necesitan.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Una pareja única combina dos fichas distintas sin repetir orden.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuántas parejas tiene A con las otras tres?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Lista AB,AC,AD, luego las de B con C,D y C con D.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+visitas: 4; parejas: 3+2+...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Lineal visita n en el caso ausente; binaria descarta un tramo; una pareja no ordenada se cuenta una vez. En Python opcional `def`, `for`, `len`, `//`, `+=` y `range` tienen ejemplos en la guía Python; en papel no se necesitan.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Número de parejas es suma 1 hasta n−1.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Con 16 hay el doble de fichas, pero cuántas combinaciones surgen?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Compara 8×7÷2 y 16×15÷2, además de visitas 8 y 16.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+n=8: 28; n=16: 16×...÷2
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Lineal visita n en el caso ausente; binaria descarta un tramo; una pareja no ordenada se cuenta una vez. En Python opcional `def`, `for`, `len`, `//`, `+=` y `range` tienen ejemplos en la guía Python; en papel no se necesitan.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Un caso ausente exige agotar el intervalo o las visitas.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Si el objetivo es mayor a todos, cómo se acorta el intervalo?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si el conteo de parejas da n², verifica que no cuenta la propia ficha ni ambas orientaciones.
+Traza binaria [0,15] y [0,31] moviendo izquierda a centro+1.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+lineal: n; binaria: centros 7,11,13,14,15 para n=16; n=32...
 
 </details>

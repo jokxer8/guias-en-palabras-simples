@@ -67,6 +67,8 @@ Con `n` entradas no vacías haces `n − 1` comparaciones. Si buscas también la
 
 ## Tres retos independientes
 
+Para la práctica difícil, las tres clases de lista son [1,5], [-4,-6] y [].
+
 Trabaja en papel; no necesitas programar. Usa datos indicados y registra entradas, pasos y salida. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -87,9 +89,12 @@ Un cálculo devuelve 0 para [-4,-6]; localiza la decisión incorrecta y prueba l
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con contador y condición.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Mayor de [-8,-3,-11] con traza.
+- 7 días: Traza máximo de [2,7,7,3] y [] indicando cuándo tampoco existe primera comparación.
+- 30 días: Una lista de temperaturas [-12,-5] da 0. Identifica por qué y prueba con [-12,-5], [3,6] y [].
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 01–04](../EVALUACION-ACUMULATIVA.md#tramo-01-04). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar máximo provisional, lista vacía y negativos y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](01-datos-pasos-y-resultado.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 05](05-divide-un-problema-en-funciones.md).
