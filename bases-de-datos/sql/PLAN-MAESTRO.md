@@ -2,6 +2,8 @@
 
 [Portada](README.md) · [Capítulos](capitulos/README.md)
 
+[Preparación auxiliar del entorno SQLite](PREPARA-TU-ENTORNO.md): prerrequisito del capítulo 01 (no suma al catálogo).
+
 El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la ruta. Los números entre paréntesis corresponden al libro. Los ejercicios, textos y diagramas son propios.
 
 | N.º | Capítulo y referencia | Estado |

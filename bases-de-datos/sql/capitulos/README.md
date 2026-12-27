@@ -4,6 +4,8 @@
 
 **Estado:** Recorrido editorial completo · 15 capítulos publicados.
 
+[Preparación auxiliar desde cero](../PREPARA-TU-ENTORNO.md) · No cuenta como capítulo.
+
 1. [Elige columnas de una tabla](./01-elige-columnas-de-una-tabla.md)
 2. [Nombra columnas y entiende los tipos y NULL](./02-nombra-columnas-tipos-y-null.md)
 3. [Ordena y filtra resultados](./03-ordena-y-filtra-resultados.md)
