@@ -1,6 +1,6 @@
 # 07 · Agrupa mediante etapas
 
-[← Capítulo 06](06-modela-colecciones-e-inspecciona-metadatos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Índices y planes de consulta
+[← Capítulo 06](06-modela-colecciones-e-inspecciona-metadatos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-indices-y-planes-de-consulta.md)
 
 ## Empieza por la idea
 
@@ -87,4 +87,4 @@ En otra colección nueva, simula cuatro préstamos: sala Norte, 2 y 3 libros dev
 
 [Aggregation pipeline](https://www.mongodb.com/docs/manual/core/aggregation-pipeline/) · [$group](https://www.mongodb.com/docs/manual/reference/operator/aggregation/group/)
 
-[← Capítulo 06](06-modela-colecciones-e-inspecciona-metadatos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Índices y planes de consulta
+[← Capítulo 06](06-modela-colecciones-e-inspecciona-metadatos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-indices-y-planes-de-consulta.md)

@@ -13,7 +13,7 @@ El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orient
 | 05 | [Crea condicionalmente con upsert y elimina datos desechables](capitulos/05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) (2, 6) | Publicado |
 | 06 | [Modela colecciones e inspecciona metadatos](capitulos/06-modela-colecciones-e-inspecciona-metadatos.md) (3, 7) | Publicado |
 | 07 | [Agrupa mediante etapas](capitulos/07-agrupa-mediante-etapas.md) (8) | Publicado |
-| 08 | Índices y planes de consulta (9) | Pendiente |
+| 08 | [Índices y planes de consulta](capitulos/08-indices-y-planes-de-consulta.md) (9) | Publicado |
 | 09 | Operaciones por lotes (10) | Pendiente |
 | 10 | Datos geográficos y motores de almacenamiento: panorama (11–12) | Pendiente |
 | 11 | Conexión de aplicación: controladores y compatibilidad (13–14; Java panorámico, Python solo con base previa) | Pendiente |
@@ -26,4 +26,4 @@ El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orient
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–07:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–08:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
