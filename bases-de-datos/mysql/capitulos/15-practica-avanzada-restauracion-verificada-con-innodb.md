@@ -10,6 +10,12 @@ Tener un archivo de respaldo no demuestra que una aplicación pueda recuperar su
 
 ![Exporta instantánea → Restaura aislada → Compara y prueba](../assets/15-recorrido.svg)
 
+## Recupera y prepara
+
+Recuerda claves, InnoDB, respaldo y restauración aislada. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. --single-transaction obtiene una vista coherente de tablas transaccionales; --no-tablespaces limita metadatos; clave externa impide referencias inválidas.
+
+**Predice antes de ejecutar:** Una restauración con mismo conteo pero datos distintos es suficiente? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## ¿Por qué?
 
 Una copia sin prueba de restauración puede estar incompleta, carecer de restricciones o no poder leerse cuando se necesite.
@@ -57,13 +63,41 @@ En ambas bases: ID 1/2 filas/7 unidades; ID 2/1 fila/3 unidades; 3 movimientos e
 
 Antes de confiar en un volcado lógico MySQL, después de ajustar estrategias de respaldo o cuando se necesita entregar evidencia de recuperación.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Crea otro par de bases desechables con nombres nuevos. Agrega al origen un tercer producto y dos movimientos para él de 4 y 6 unidades; predice los conteos y sumas. Exporta y restaura usando otro archivo nuevo. Compara cada fila y definición de las dos tablas en ambas bases mediante consultas ordenadas por ID. En la base recuperada, comprueba que un movimiento con producto inexistente es rechazado; no desactives claves externas. Conserva versión de mysqldump/servidor, comando sin contraseña, salida y resultado de la prueba. Identifica qué queda fuera del volcado (cuentas y permisos, archivos externos y restauración de todo el servidor).
 
+### Investiga y modifica
+
+En destino restaurado intenta solo un movimiento con producto inexistente; registra rechazo. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Usa dos bases nuevas; productos 1 Pan,2 Jugo; movimientos 1/1/2,2/1/3,3/2/7.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Calcula conteos y unidades y exporta con los parámetros enseñados si hay entorno autorizado. |
+| Intermedia | Restaura en base vacía y compara filas, definiciones y agregados. |
+| Difícil | Prueba rechazo de referencia inválida en destino y documenta qué falta para afirmar restauración completa del servidor; no desactives restricciones. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/15-pistas.md) · [Rectifica tu solución](../practicas/15-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental con el manual oficial de MySQL 8.4. Ejecución y restauración de laboratorio pendientes; los resultados indicados son esperados.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Revisión documental con el manual oficial de MySQL 8.4. Ejecución y restauración de laboratorio pendientes; los resultados indicados son esperados.
 
 [Documentación oficial](https://dev.mysql.com/doc/refman/8.4/en/mysqldump.html) · [Referencia complementaria](https://dev.mysql.com/doc/refman/8.4/en/innodb-foreign-key-constraints.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/).
 

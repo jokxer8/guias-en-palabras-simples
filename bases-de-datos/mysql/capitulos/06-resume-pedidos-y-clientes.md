@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda cómo una clave identifica al cliente. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. LEFT JOIN conserva el cliente sin pedidos; COUNT(p.id) omite coincidencias ausentes; COALESCE toma el primer valor no nulo.
+
+**Predice antes de ejecutar:** Qué debe aparecer para Ana, que no hizo pedidos? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Un resumen que incluye quien no compró
 
 Ana aparece en la lista de clientes, pero no tiene pedidos. El informe debe mostrarla con cero, no hacerla desaparecer. Después compararás este cruce de tablas con apilar dos listados de turnos.
@@ -37,19 +43,52 @@ UNION ALL SELECT 'tarde', 1
 ORDER BY turno;
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 **Resultado esperado:** Marta/2/40.00, Luis/1/12.00 y Ana/0/0.00. La segunda consulta da dos filas: mañana/2 y tarde/1.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Usa JOIN para sumar columnas al mismo informe; UNION ALL para apilar filas. Agrega antes del cruce si unir otro detalle multiplicaría cada pedido.
 
-## Practica y comprueba
+## Ensayo guiado
 
 Muestra únicamente clientes con al menos dos pedidos.
 
+### Investiga y modifica
+
+Cambia solo LEFT JOIN por INNER JOIN y explica a quién perdiste. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Usa clientes/pedidos y agrega a Noa id4 y pedido 13/2/10.00.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Cuenta pedidos por cliente, incluidos ceros. |
+| Intermedia | Calcula importe por cliente y conserva solo quienes tengan dos o más pedidos. |
+| Difícil | Reconcilia el total de clientes con los que no pidieron; demuestra que COUNT(*) no sirve para contar pedidos reales en LEFT JOIN. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
 
-**Validación:** Revisado con la referencia técnica. Ejecución de este ejemplo en MySQL 8.4 pendiente.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** Revisado con la referencia técnica. Ejecución de este ejemplo en MySQL 8.4 pendiente.
 
 [Referencia técnica](https://dev.mysql.com/doc/refman/8.4/en/group-by-handling.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/), capítulos 14–18, 53 y 60.
 
