@@ -10,4 +10,6 @@
 5. [Relaciona entidades uno a muchos y uno a uno](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md)
 6. [Modela muchos a muchos y herencia](06-modela-muchos-a-muchos-y-herencia.md)
 
-**Siguiente (pendiente):** 07 · Aplica migraciones con respaldo.
+7. [Aplica migraciones con respaldo](07-aplica-migraciones-con-respaldo.md)
+
+**Siguiente (pendiente):** 08 · Consulta, proyecta y distingue seguimiento.

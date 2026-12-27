@@ -1,6 +1,6 @@
 # 06 · Modela muchos a muchos y herencia
 
-[← Capítulo 05](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Aplica migraciones con respaldo
+[← Capítulo 05](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-aplica-migraciones-con-respaldo.md)
 
 Un centro comunitario ofrece talleres y material didáctico. Una persona puede participar en varios talleres y cada taller admite varias personas. Además, algunos recursos son manuales, con número de páginas, y otros son recursos generales. Veremos cómo EF6 representa vínculos e herencia sin mezclar ambos conceptos.
 
@@ -130,4 +130,4 @@ En una base nueva crea dos participantes y dos talleres. El primero entra a ambo
 
 Fuentes: [Fluent API: relaciones EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/relationships) · [Mapeo de tipos y herencia EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/types-and-properties) · [Cargar entidades relacionadas](https://learn.microsoft.com/en-us/ef/ef6/querying/related-data).
 
-[← Capítulo 05](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Aplica migraciones con respaldo
+[← Capítulo 05](05-relaciona-entidades-uno-a-muchos-y-uno-a-uno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-aplica-migraciones-con-respaldo.md)
