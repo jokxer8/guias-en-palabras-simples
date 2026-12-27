@@ -1,6 +1,6 @@
 # 07 · Gestiona ajustes, expresiones regulares y caché
 
-[← Capítulo 06](06-lee-archivos-rutas-y-zip.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Intercambia datos JSON y XML
+[← Capítulo 06](06-lee-archivos-rutas-y-zip.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-intercambia-datos-json-y-xml.md)
 
 Una aplicación de inventario necesita reconocer códigos de material. El código aceptado empieza con dos letras mayúsculas y termina con tres cifras. El programa guarda la regla en la configuración, comprueba un código y conserva el resultado válido por un tiempo breve en memoria.
 
@@ -10,7 +10,7 @@ Una aplicación de inventario necesita reconocer códigos de material. El códig
 - ConfigurationManager.AppSettings["patron"] obtiene el texto asociado a la clave entre corchetes. Si no existe devuelve null (ausencia de valor); string.IsNullOrWhiteSpace comprueba ausencia, vacío o solo espacios.
 - Una expresión regular describe un patrón de texto. En `^[A-Z]{2}[0-9]{3}# 07 · Gestiona ajustes, expresiones regulares y caché
 
-[← Capítulo 06](06-lee-archivos-rutas-y-zip.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Intercambia datos JSON y XML
+[← Capítulo 06](06-lee-archivos-rutas-y-zip.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-intercambia-datos-json-y-xml.md)
 
 Una aplicación de inventario necesita reconocer códigos de material. El código aceptado empieza con dos letras mayúsculas y termina con tres cifras. El programa guarda la regla en la configuración, comprueba un código y conserva el resultado válido por un tiempo breve en memoria.
 
@@ -20,7 +20,7 @@ Una aplicación de inventario necesita reconocer códigos de material. El códig
 - ConfigurationManager.AppSettings["patron"] obtiene el texto asociado a la clave entre corchetes. Si no existe devuelve null (ausencia de valor); string.IsNullOrWhiteSpace comprueba ausencia, vacío o solo espacios.
 - Una expresión regular describe un patrón de texto. , `^` y `# 07 · Gestiona ajustes, expresiones regulares y caché
 
-[← Capítulo 06](06-lee-archivos-rutas-y-zip.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Intercambia datos JSON y XML
+[← Capítulo 06](06-lee-archivos-rutas-y-zip.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-intercambia-datos-json-y-xml.md)
 
 Una aplicación de inventario necesita reconocer códigos de material. El código aceptado empieza con dos letras mayúsculas y termina con tres cifras. El programa guarda la regla en la configuración, comprueba un código y conserva el resultado válido por un tiempo breve en memoria.
 
@@ -123,4 +123,4 @@ Un taller necesita códigos de una letra seguida de cuatro dígitos. Cambia solo
 
 Fuentes: [AppSettings](https://learn.microsoft.com/en-us/dotnet/api/system.configuration.configurationmanager.appsettings?view=netframework-4.8) · [Regex.IsMatch](https://learn.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regex.ismatch?view=netframework-4.8) · [MemoryCache.Set](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.caching.memorycache.set?view=netframework-4.8).
 
-[← Capítulo 06](06-lee-archivos-rutas-y-zip.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Intercambia datos JSON y XML
+[← Capítulo 06](06-lee-archivos-rutas-y-zip.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-intercambia-datos-json-y-xml.md)

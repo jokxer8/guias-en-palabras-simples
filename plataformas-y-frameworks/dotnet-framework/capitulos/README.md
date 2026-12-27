@@ -13,4 +13,6 @@
 
 7. [Gestiona ajustes, expresiones regulares y caché](07-gestiona-ajustes-expresiones-regulares-y-cache.md)
 
-**Siguiente (pendiente):** 08 · Intercambia datos JSON y XML.
+8. [Intercambia datos JSON y XML](08-intercambia-datos-json-y-xml.md)
+
+**Siguiente (pendiente):** 09 · Gestiona dependencias con NuGet.

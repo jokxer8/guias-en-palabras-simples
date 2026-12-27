@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**7 publicados · 12 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
+**8 publicados · 11 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -13,7 +13,7 @@
 | 05 | [Entiende la memoria, GC y JIT](capitulos/05-entiende-memoria-gc-y-jit.md) | Explicar qué conserva una referencia y cuándo interviene GC. | 7, 36, 45, 46 | Publicado |
 | 06 | [Lee archivos, rutas y ZIP](capitulos/06-lee-archivos-rutas-y-zip.md) | Leer y escribir una copia de práctica, sin afectar originales. | 16–19 | Publicado |
 | 07 | [Gestiona ajustes, expresiones regulares y caché](capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md) | Validar ajustes y reconocer patrones sin ocultar fallos. | 14, 15, 22 | Publicado |
-| 08 | Intercambia datos JSON y XML | Recuperar una estructura de datos de ejemplo. | 32–34 | Pendiente |
+| 08 | [Intercambia datos JSON y XML](capitulos/08-intercambia-datos-json-y-xml.md) | Recuperar una estructura de datos de ejemplo. | 32–34 | Publicado |
 | 09 | Gestiona dependencias con NuGet | Identificar versión y procedencia de un paquete. | 28 | Pendiente |
 | 10 | Consulta datos con ADO.NET parametrizado | Consultar una base desechable mediante parámetros. | 25 | Pendiente |
 | 11 | Separa dependencias y diseño | Sustituir una dependencia de práctica sin alterar la regla. | 26 | Pendiente |
