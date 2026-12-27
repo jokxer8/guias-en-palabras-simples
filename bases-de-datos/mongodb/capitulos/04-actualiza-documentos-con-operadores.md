@@ -2,6 +2,22 @@
 
 [← Capítulo 03](03-filtra-documentos-y-proyecta-campos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md)
 
+## Antes de empezar: recupera y anticipa
+
+Usa mongosh conectado a un motor desechable autorizado. Confirma el nombre de base y una colección nueva antes de escribir; si no puedes confirmar, detente. Nunca emplees credenciales ni datos reales.
+
+Sin consultar el capítulo anterior: Cómo identificas exactamente una ficha? Qué significa disponibilidad? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** updateOne recibe filtro y documento de operadores; $set asigna campo, $inc suma una cantidad; matchedCount distingue coincidencia, modifiedCount distingue cambio.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 La biblioteca registra un préstamo y necesita disminuir las existencias de un libro. No quiere sustituir la ficha completa ni modificar todos los libros por equivocación. Hoy vas a cambiar únicamente los campos de una ficha y a comprobar la operación.
@@ -16,7 +32,12 @@ Actualizar un documento identificado, asignar un valor concreto e incrementar o 
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Consulta inicial, actualización de una ficha y lectura del resultado.](../assets/04-recorrido.svg)
+
+</details>
 
 ### Las piezas antes de modificar
 
@@ -57,7 +78,12 @@ db.prestamos_lab.updateOne(
 db.prestamos_lab.find({})
 ```
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 Con la ficha inicial intacta se espera matchedCount 1 y modifiedCount 1. La ficha 401 conserva el título, queda con una copia y revisado verdadero. La 402 permanece sin cambios. Esta actualización de un documento es atómica; la condición de cantidad evita prestar cuando ya no hay existencias. No equivale a una transacción para varios documentos.
+
+</details>
 
 ### Paso 3: prueba una condición que no se cumple
 
@@ -74,6 +100,22 @@ Esperamos cero coincidencias, cero modificaciones y ninguna ficha nueva. Si la c
 
 En inventarios, registros de disponibilidad y cambios de estado. Un incremento tiene efectos acumulativos; solo debes ejecutarlo cuando tienes una operación nueva que registrar.
 
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Ficha ficticia 4 con 2 copias; resta una y consulta. | Consulta la ficha exacta y comprueba la cantidad tras la reducción. |
+| Intermedio | Ficha 5 con estado pendiente; cambia a revisada dos veces, compara contadores. | La segunda actualización repetida se distingue por contadores de coincidencia y modificación. |
+| Difícil | Dos fichas 6 y 7; cambia cantidad de 6 en +2, intenta modificar 99 y compara ambas; no uses filtro vacío. | Se incrementa exclusivamente el ID elegido; el intento inexistente no cambia ninguno de los dos documentos. |
+
+[Pistas progresivas](../practicas/04-pistas.md) · [Rectifica tus resultados](../practicas/04-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. updateOne recibe filtro y documento de operadores. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
+
 ### Practica y comprueba
 
 Con la colección del ejemplo tal como quedó al terminar, marca la ficha 402 como revisada sin cambiar la cantidad. Hazlo una vez y luego repite esa asignación para comparar contadores. Verifica que la ficha 401 sigue con una copia y la 402 también.
@@ -85,3 +127,16 @@ Con la colección del ejemplo tal como quedó al terminar, marca la ficha 402 co
 [updateOne](https://www.mongodb.com/docs/manual/reference/method/db.collection.updateOne/) · [$set](https://www.mongodb.com/docs/manual/reference/operator/update/set/) · [$inc](https://www.mongodb.com/docs/manual/reference/operator/update/inc/)
 
 [← Capítulo 03](03-filtra-documentos-y-proyecta-campos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 05](05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

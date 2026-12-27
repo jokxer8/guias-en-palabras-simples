@@ -47,3 +47,7 @@ Distinguir motor, cliente, base, colección y documento. Identificar versión y 
 Operaciones por lotes. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
 
 [Libro y recorrido](PLAN-MAESTRO.md) · [Documentación oficial](https://www.mongodb.com/docs/manual/)
+
+## Evaluaciones acumulativas 3.0
+
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.

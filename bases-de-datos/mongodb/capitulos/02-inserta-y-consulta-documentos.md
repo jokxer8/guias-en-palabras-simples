@@ -2,6 +2,22 @@
 
 [← Capítulo 01](01-documentos-colecciones-y-conexion-local.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Filtra documentos y proyecta campos](03-filtra-documentos-y-proyecta-campos.md)
 
+## Antes de empezar: recupera y anticipa
+
+Usa mongosh conectado a un motor desechable autorizado. Confirma el nombre de base y una colección nueva antes de escribir; si no puedes confirmar, detente. Nunca emplees credenciales ni datos reales.
+
+Sin consultar el capítulo anterior: Qué distingue base, colección y documento? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** { } crean documento, : asocia campo y valor, [] lista fichas; true/false booleanos; _id identifica documento y debe ser único; find recibe filtro.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Empieza por la idea
 
 Ya sabes confirmar el lugar donde trabajas. Ahora una pequeña biblioteca necesita guardar dos fichas y saber cuáles están disponibles. Primero aprenderás a escribir una ficha; después, a buscar sin modificarla.
@@ -16,7 +32,12 @@ Insertar dos fichas ficticias, reconocer sus identificadores y consultar una con
 
 ## ¿Cómo?
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Dos fichas se insertan en una colección; una consulta devuelve solo las fichas que cumplen.](../assets/02-recorrido.svg)
+
+</details>
 
 ### Entiende la notación antes de usarla
 
@@ -47,7 +68,12 @@ db.libros.insertMany([
 ])
 ```
 
+<details>
+<summary>Comprueba después de predecir</summary>
+
 La primera ficha tiene identificador 101 y está disponible; la segunda es 102 y no lo está. Si el almacén confirma la escritura con `acknowledged: true`, los identificadores insertados deberían corresponder a 101 y 102. Al insertar en una colección nueva, MongoDB la crea automáticamente. Comprueba el resultado, no des por hecho que se guardó.
+
+</details>
 
 ### Paso 3: busca sin modificar
 
@@ -62,6 +88,22 @@ Primero deben aparecer dos documentos, sin depender de su orden; después solo e
 
 Al modelar catálogos pequeños o guardar datos de formularios, antes de estudiar filtros y actualizaciones más avanzadas.
 
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Inserta dos fichas ficticias 1,2 con disponible verdadero/falso y consulta ambas. | Inserta exactamente los IDs y estados solicitados en colección nueva; lee ambos. |
+| Intermedio | En colección nueva crea tres salas con campo abierta; filtra solo true y registra conteo. | Registra las tres fichas, consulta solo estado true y coteja el total completo. |
+| Difícil | En colección desechable compara filtro booleano con cadena, intenta ID repetido sin alterar lo previo y verifica documentos que quedaron. | Compara booleano con texto, captura rechazo de ID repetido y confirma datos previos sin cambios. |
+
+[Pistas progresivas](../practicas/02-pistas.md) · [Rectifica tus resultados](../practicas/02-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. { } crean documento, : asocia campo y valor, [] lista fichas. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
+
 ### Practica y comprueba
 
 En otra colección nueva de la base de práctica, llamada materiales, registra tres recursos identificados con 201, 202 y 203. Solo dos estarán prestados; usa el campo prestado y valores lógicos. Predice cuáles devuelve el filtro, verifica que el total sea tres y explica la diferencia entre preguntar por true y por texto.
@@ -73,3 +115,16 @@ En otra colección nueva de la base de práctica, llamada materiales, registra t
 [insertMany](https://www.mongodb.com/docs/manual/reference/method/db.collection.insertMany/) · [find](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/)
 
 [← Capítulo 01](01-documentos-colecciones-y-conexion-local.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 03 · Filtra documentos y proyecta campos](03-filtra-documentos-y-proyecta-campos.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
