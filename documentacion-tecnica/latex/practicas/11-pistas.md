@@ -1,84 +1,96 @@
 # 11 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/11-compila-y-documenta-una-herramienta.md) · [Rectifica tu solución](11-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/11-compila-y-documenta-una-herramienta.md) · [Rectificación](11-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Entrega de ficha
+## Fácil · Ficha
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Nombre de fuente.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué programa coordina?.
+El README dice cómo reconstruir, no solo nombre de archivo.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Escribe requisitos y comandos.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-latexmk -pdf carnet.tex.
+Qué comando genera carnet.pdf desde carnet.tex?
 
 </details>
 
-## Intermedia · Reconstrucción limpia
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-Distingue fuentes y auxiliares.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué necesita el segundo entorno?.
+Enumera entorno, directorio, fuente y resultado verificable.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Copia solo entradas.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Compila y compara contenido.
+Indica pdflatex -halt-on-error carnet.tex o latexmk si se necesita y está instalado.
 
 </details>
 
-## Difícil · Salida antigua
+## Intermedia · Reconstrucción
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Existencia no significa éxito.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dice el registro?.
+Una prueba limpia empieza sin PDF anterior.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Distingue herramienta ausente del error fuente.
+Qué archivos copiarías si hay fuente, README y PDF viejo?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Comprueba versión, ruta, fecha y primer diagnóstico.
+Inventaría fuentes/recursos referenciados y README, no salidas antiguas.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Copia solo requeridos a carpeta vacía; ejecuta orden y revisa registro.
+
+</details>
+
+## Difícil · Registro viejo
+
+<details>
+<summary>Pista 1</summary>
+
+Un error de compilación no borra necesariamente el PDF anterior.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué distingue log actual con error de falta de latexmk?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Separa ruta/fecha del archivo y disponibilidad del programa.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Comprueba primer mensaje de error y ruta; verifica command -v o equivalente si ya enseñado.
 
 </details>
 

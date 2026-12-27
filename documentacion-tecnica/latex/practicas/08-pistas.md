@@ -1,84 +1,96 @@
 # 08 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/08-reutiliza-formato-y-numera-fichas.md) · [Rectifica tu solución](08-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/08-reutiliza-formato-y-numera-fichas.md) · [Rectificación](08-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Tres observaciones
+## Fácil · Observaciones
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Contador inicia en cero.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Cuándo sumar?.
+Una llamada incrementa contador una vez.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Separa definición de llamadas.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-stepcounter antes de arabic.
+Qué números tendrán tres llamadas?
 
 </details>
 
-## Intermedia · Cambio de etiqueta
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-No repitas formato.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Dónde está el rótulo?.
+Elige textos «Abre», «Préstamo», «Cierra»; dibuja 1,2,3.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Edita cuerpo del comando.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Agrega llamada inicial.
+Define un comando con [1] y #1, stepcounter antes de arabic; usa tres llamadas.
 
 </details>
 
-## Difícil · Numeración desplazada
+## Intermedia · Etiqueta
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Momento del incremento.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué ejecuta el párrafo normal?.
+Rótulo está dentro de definición, no en llamadas.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Busca stepcounter y su ubicación.
+Si insertas nueva visita al principio, quién pasa a 2?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Coloca incremento dentro de comando antes de arabic.
+Registra dos llamadas originales y una antes de ambas.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Cambia «Registro» a «Visita» en definición y agrega nueva llamada al comienzo.
+
+</details>
+
+## Difícil · Numeración
+
+<details>
+<summary>Pista 1</summary>
+
+contador inicia 0; stepcounter debe preceder lectura.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Por qué aparece Registro 0? y por qué cambia con párrafo común?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Comprueba ubicación de stepcounter y arabic en definición y exterior.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Mueve el incremento al interior del comando y antes de impresión.
 
 </details>
 

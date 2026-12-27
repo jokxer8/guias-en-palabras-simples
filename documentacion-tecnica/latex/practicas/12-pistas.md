@@ -1,84 +1,96 @@
 # 12 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/12-explora-la-notacion-musical.md) · [Rectifica tu solución](12-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/12-explora-la-notacion-musical.md) · [Rectificación](12-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Símbolo aislado
+## Fácil · Símbolo
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Una negra es un símbolo.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato indica altura?.
+Negra representa duración de un pulso en este ejemplo.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Separa macro y letra.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Identifica Notes, qu y en.
+Qué diferencia altura en pentagrama y duración?
 
 </details>
 
-## Intermedia · Verificación del entorno
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-Búsqueda no instala.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Una ruta garantiza PDF?.
+Dibuja un óvalo con plica y una marca de pulso; distingue esta figura de una pieza musical.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Separa disponibilidad y ejecución.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Anota salida o ausencia.
+Etiqueta «negra: un pulso» y escribe qué macro del capítulo corresponde.
 
 </details>
 
-## Difícil · Diagnóstico de salida
+## Intermedia · Disponibilidad
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Pasadas separadas.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Hay un PDF final?.
+kpsewhich solo localiza fichero solicitado.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Revisa registro y coordinador.
+Si devuelve una ruta, confirma también coordinador y PDF?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Distingue archivo intermedio de resultado.
+Registra ruta, coordinador disponible y estado de compilación por separado.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Ejecuta kpsewhich musixtex.tex solo si herramienta disponible; si no, registra pendiente.
+
+</details>
+
+## Difícil · Intermedios
+
+<details>
+<summary>Pista 1</summary>
+
+Un archivo temporal no es PDF final.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué distinguirías entre código fuente, archivos auxiliares y resultado?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Lista registro, salida esperada y comprobaciones.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Busca salida final con ruta/fecha y registro correcto; observa símbolo aislado si compilado.
 
 </details>
 

@@ -76,9 +76,12 @@ Un fichero de prueba produjo solo archivos intermedios. Diseña una comprobació
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Una negra es un símbolo. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar verificación del entorno con otro tema y compara dos resultados.
-- 30 días: practica diagnóstico de salida con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Dibuja símbolo de una negra aislada y explica qué prueba encontrar ruta del paquete; no reproduzcas música existente.
+- **7 días:** resuelve la recuperación de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3), indicando qué parte aplica a Extensión MusiXTeX y verificación de salida.
+- **30 días:** completa la transferencia de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md)
 
@@ -88,4 +91,10 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 [Referencia técnica](https://ctan.org/pkg/musixtex) · [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/).
 
-[← Anterior](11-compila-y-documenta-una-herramienta.md) · [Siguiente →](13-practica-facil-prepara-una-ficha.md)
+[← Anterior](11-compila-y-documenta-una-herramienta.md)
+
+## Antes de continuar: evaluación del módulo 3
+
+Acabas de practicar Extensión MusiXTeX y verificación de salida. Comprueba que puedes explicar y aplicar esa idea y resolver las demás capacidades del módulo sin copiar. [Realiza la evaluación](../EVALUACIONES-ACUMULATIVAS.md#modulo-3) y aplica la [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Las pistas pueden consultarse después del primer intento, registrando el grado de ayuda; la solución se reserva para rectificar. Si no puedes justificar una respuesta, revisa [este capítulo de refuerzo](12-explora-la-notacion-musical.md) y repite la [recuperación del módulo](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
+
+**Siguiente:** [Siguiente · capítulo 13](13-practica-facil-prepara-una-ficha.md) cuando hayas terminado las prácticas.

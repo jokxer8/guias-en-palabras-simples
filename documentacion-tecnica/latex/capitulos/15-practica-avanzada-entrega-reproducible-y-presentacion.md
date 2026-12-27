@@ -93,9 +93,12 @@ Una copia trae PDFs antiguos con 9 y 13, pero fuentes dicen 9 y 15. Define prueb
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Un archivo de datos no es principal. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar informe coherente con otro tema y compara dos resultados.
-- 30 días: practica reconstrucción independiente con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Dos valores 3 y 9: diseña informe/lámina con datos.tex; cambia 9→6 y enumera textos a actualizar.
+- **7 días:** resuelve la recuperación de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4), indicando qué parte aplica a Fuente común, informe y presentación reproducible.
+- **30 días:** completa la transferencia de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/15-pistas.md) · [Rectifica tu solución](../practicas/15-rectifica-tu-solucion.md)
 
@@ -106,3 +109,7 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [Beamer](https://ctan.org/pkg/beamer) · [latexmk](https://ctan.org/pkg/latexmk) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/).
 
 [← Anterior](14-practica-intermedia-informe-con-tabla-formula-y-citas.md) · [Volver al índice →](README.md)
+
+## Antes de continuar: evaluación del módulo 4
+
+Acabas de practicar Fuente común, informe y presentación reproducible. Comprueba que puedes explicar y aplicar esa idea y resolver las demás capacidades del módulo sin copiar. [Realiza la evaluación](../EVALUACIONES-ACUMULATIVAS.md#modulo-4) y aplica la [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Las pistas pueden consultarse después del primer intento, registrando el grado de ayuda; la solución se reserva para rectificar. Si no puedes justificar una respuesta, revisa [este capítulo de refuerzo](15-practica-avanzada-entrega-reproducible-y-presentacion.md) y repite la [recuperación del módulo](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4).

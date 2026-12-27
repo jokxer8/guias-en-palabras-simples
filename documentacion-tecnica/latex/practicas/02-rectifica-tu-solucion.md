@@ -2,6 +2,34 @@
 
 [Capítulo](../capitulos/02-prepara-la-portada-de-tu-primer-informe.md) · [Pistas](02-pistas.md)
 
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Taller</summary>
+
+Taller de lectura, Equipo A, 3 de marzo de 2027; fecha literal. No uses \today si quieres fecha fija; revisa ausencia de maketitle.
+
+</details>
+
+<details>
+<summary>Intermedia · Variantes</summary>
+
+Mismos metadatos, portada separada en segunda variante y Contexto después. Si título se repite, busca dos maketitle; conserva las fuentes separadas.
+
+</details>
+
+<details>
+<summary>Difícil · Diagnóstico</summary>
+
+Ficha 1 recupera portada; ficha 2 conserva 7 de julio (especifica año si necesario). Ejecuta ambas correcciones por separado y verifica fecha/título.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
+
+[Capítulo](../capitulos/02-prepara-la-portada-de-tu-primer-informe.md) · [Pistas](02-pistas.md)
+
 Una solución posible:
 
 ```latex
@@ -19,18 +47,6 @@ Plantamos seis lechugas y registramos su crecimiento.
 
 **Comprueba:** Pon «Huerta escolar: seguimiento de diciembre», «Grupo B» y una fecha fija. Activa `titlepage`. Comprueba dos páginas: portada y resumen.
 
-## Rectificación de los tres retos
+</details>
 
-### Fácil · Portada de taller
-
-Define title, author, date; maketitle los muestra. Usa fecha literal.
-
-### Intermedia · Dos diseños
-
-Sin opción el título comparte página; con titlepage aparece aparte. La sección conserva texto.
-
-### Difícil · Portada vacía
-
-Añade maketitle si falta; define date literal en la segunda. Comprueba título y fecha sin alterar resumen.
-
-Contrasta el criterio, no una coincidencia literal de código. Comprueba otra variante antes de marcar resuelta la práctica; registro y compilación reales siguen pendientes.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

@@ -1,84 +1,96 @@
 # 02 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/02-prepara-la-portada-de-tu-primer-informe.md) · [Rectifica tu solución](02-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/02-prepara-la-portada-de-tu-primer-informe.md) · [Rectificación](02-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Portada de taller
+## Fácil · Taller
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Identifica metadatos.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Cuál comando los reúne?.
+Los metadatos no se imprimen por sí solos.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Escribe las tres definiciones antes de document.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Llama a maketitle dentro.
+Qué fecha literal no debe cambiar con el día actual?
 
 </details>
 
-## Intermedia · Dos diseños
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-Clase y opción.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Dónde empieza el contexto?.
+Separa preámbulo de documento y portada visible.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Prepara archivo A y B.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Solo cambia [titlepage].
+Declara \title{...}, \author{...}, \date{...}; dentro de document \maketitle.
 
 </details>
 
-## Difícil · Portada vacía
+## Intermedia · Variantes
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Definir no es mostrar.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué comando reúne los datos?.
+titlepage cambia presentación del título, no el contenido.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Busca instrucción dentro de document y date.
+Contexto debe aparecer una vez tras portada, no duplicar título.
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Inspecciona maketitle y today.
+Dibuja article normal y article con opción titlepage.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Mantén metadatos y un maketitle por fuente; agrega sección Contexto.
+
+</details>
+
+## Difícil · Diagnóstico
+
+<details>
+<summary>Pista 1</summary>
+
+Portada ausente o fecha móvil son causas independientes.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Definir title/author/date basta para mostrar? \today conserva 7 julio?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Comprueba si existe maketitle y qué argumento contiene date.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Agrega maketitle dentro de document; sustituye \today por fecha fija.
 
 </details>
 

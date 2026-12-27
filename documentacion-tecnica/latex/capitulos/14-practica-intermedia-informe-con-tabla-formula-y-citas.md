@@ -1,7 +1,7 @@
 # 14 · Práctica intermedia: informe con tabla, fórmula y citas
 
 Una pequeña biblioteca quiere saber si está aprovechando su sala de lectura. Una cifra sin contexto no basta: el informe debe dejar claro qué se contó y cómo se obtuvo el promedio. Trabajarás con datos inventados y una referencia técnica, no con datos de usuarios.
- 
+
 ## Recupera y prepara
 
 Recuerda promedio, tabla, referencia y fuente ficticia. Predice resultado numérico a mano. Responde antes de consultar el ejemplo.
@@ -11,8 +11,8 @@ Una media de observaciones con igual peso es suma dividida entre cantidad. Repor
 ## Antes de empezar
 
 Retoma la [tabla del capítulo 05](05-presenta-datos-en-tablas.md), las [fórmulas](06-escribe-formulas-que-se-puedan-leer.md) y las [referencias](07-cita-y-comprueba-referencias.md). Un promedio se obtiene sumando las observaciones y dividiendo entre su cantidad; aquí cada día tiene igual peso. `$...$` delimita matemáticas en una línea, mientras `\[...\]` las presenta en una línea aparte. `\frac{numerador}{denominador}` usa dos grupos entre llaves. La barra invertida inicia un comando; `{...}` delimita sus argumentos. `\begin{tabular}{lr}` prepara dos columnas: izquierda para texto y derecha para números, `&` separa valores y `\\` termina la fila. `\hline` dibuja una línea horizontal. `\caption{...}` titula una tabla dentro de `table`; `\label{...}` le asigna una clave y `\ref{...}` recupera su número. Escribe label después de caption, porque el contador se actualiza allí.
- 
-El ejemplo usa `article` para informes. `table` puede desplazarse para aprovechar el espacio de la página; `\centering` centra su contenido. `\section` organiza títulos y `\cite{latex}` referencia la entrada `\bibitem{latex}` dentro de `thebibliography`; el 9 indica una etiqueta de una cifra. `\texttt{...}` distingue un texto de estilo de código. `\LaTeX{}` imprime el nombre y las llaves vacías evitan que se pierda el espacio posterior. Guarda en UTF-8. La terminal recibe las órdenes de compilación, no el texto LaTeX. 
+
+El ejemplo usa `article` para informes. `table` puede desplazarse para aprovechar el espacio de la página; `\centering` centra su contenido. `\section` organiza títulos y `\cite{latex}` referencia la entrada `\bibitem{latex}` dentro de `thebibliography`; el 9 indica una etiqueta de una cifra. `\texttt{...}` distingue un texto de estilo de código. `\LaTeX{}` imprime el nombre y las llaves vacías evitan que se pierda el espacio posterior. Guarda en UTF-8. La terminal recibe las órdenes de compilación, no el texto LaTeX.
 
 ![Ordena mediciones → Calcula y documenta → Comprueba las citas](../assets/14-recorrido.svg)
 
@@ -58,7 +58,7 @@ El documento se preparó según la documentación de \LaTeX{} \cite{latex}.
 \end{document}
 ```
 
-Desde la terminal, dentro de la carpeta de práctica, usa `latexmk -pdf informe.tex` (capítulo 11). `-pdf` selecciona la salida PDF. Si latexmk no está disponible pero sí pdfLaTeX, ejecuta `pdflatex informe.tex` dos veces para resolver las referencias y repite si el registro pide otra pasada. Busca total 30, promedio 10, tabla numerada y cita visible. LaTeX escribe la fórmula; no recalcula automáticamente los datos. Si cambias una cifra, verifica tú el resultado. Un signo de interrogación en la referencia indica que una clave o pasada falta; si hay un error de alineación, comprueba que cada fila tiene un solo `&`. 
+Desde la terminal, dentro de la carpeta de práctica, usa `latexmk -pdf informe.tex` (capítulo 11). `-pdf` selecciona la salida PDF. Si latexmk no está disponible pero sí pdfLaTeX, ejecuta `pdflatex informe.tex` dos veces para resolver las referencias y repite si el registro pide otra pasada. Busca total 30, promedio 10, tabla numerada y cita visible. LaTeX escribe la fórmula; no recalcula automáticamente los datos. Si cambias una cifra, verifica tú el resultado. Un signo de interrogación en la referencia indica que una clave o pasada falta; si hay un error de alineación, comprueba que cada fila tiene un solo `&`.
 
 ## ¿Cuándo usarlo?
 
@@ -88,9 +88,12 @@ Recibes datos 5,7,12 y un texto que declara promedio 12. Corrige dato derivado, 
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Cuenta observaciones. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar revisión de valor con otro tema y compara dos resultados.
-- 30 días: practica auditoría de informe con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Visitas 4,8,12: calcula promedio; cambia 12 a 3 y predice resultado. Define unidad correctamente.
+- **7 días:** resuelve la recuperación de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4), indicando qué parte aplica a Tabla, promedio y cita integrada.
+- **30 días:** completa la transferencia de [módulo 4](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
@@ -100,4 +103,6 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [latexmk (CTAN)](https://ctan.org/pkg/latexmk) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/).
 
-[← Anterior](13-practica-facil-prepara-una-ficha.md) · [Siguiente →](15-practica-avanzada-entrega-reproducible-y-presentacion.md)
+[← Anterior](13-practica-facil-prepara-una-ficha.md)
+
+**Siguiente:** [Siguiente · capítulo 15](15-practica-avanzada-entrega-reproducible-y-presentacion.md) cuando hayas terminado las prácticas.

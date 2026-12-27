@@ -66,9 +66,12 @@ Un frame combina 6 frases y el título no indica hallazgo. Reestructura en dos f
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Clase beamer. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar dos públicos con otro tema y compara dos resultados.
-- 30 días: practica lámina ilegible con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Para 4 equipos y 9 estudiantes diseña dos frames; uno contexto y uno resultado. No mezcles cifras.
+- **7 días:** resuelve la recuperación de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3), indicando qué parte aplica a Beamer, frame y póster.
+- **30 días:** completa la transferencia de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/10-pistas.md) · [Rectifica tu solución](../practicas/10-rectifica-tu-solucion.md)
 
@@ -78,4 +81,6 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 [Referencia técnica](https://ctan.org/pkg/beamer) · [Referencia complementaria](https://ctan.org/pkg/beamerposter) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 12, 16.
 
-[← Anterior](09-dibuja-una-grafica-con-tus-datos.md) · [Siguiente →](11-compila-y-documenta-una-herramienta.md)
+[← Anterior](09-dibuja-una-grafica-con-tus-datos.md)
+
+**Siguiente:** [Siguiente · capítulo 11](11-compila-y-documenta-una-herramienta.md) cuando hayas terminado las prácticas.

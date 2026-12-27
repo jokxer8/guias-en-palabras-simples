@@ -1,84 +1,96 @@
 # 13 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/13-practica-facil-prepara-una-ficha.md) · [Rectifica tu solución](13-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/13-practica-facil-prepara-una-ficha.md) · [Rectificación](13-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Ficha de consulta
+## Fácil · Ficha
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Organiza antes de escribir.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Cuántas columnas?.
+Cada día tiene una fila; total es dato derivado.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Separa estructura y datos.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-tabular lr y una suma en línea.
+2+6 da cuánto?
 
 </details>
 
-## Intermedia · Ficha informativa
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-Distingue cita y evidencia.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué etiquetas necesitas?.
+Separa título, datos, tabla y cálculo.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Crea clave, cita, entrada y pares.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Comprueba tabla/cálculo/gráfica.
+Crea fuente con sección Registro y dos filas; calcula total antes de compilar.
 
 </details>
 
-## Difícil · Entrega a una compañera
+## Intermedia · Gráfica
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Datos compartidos.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué salidas cambian?.
+Los pares deben corresponder a los mismos datos de tabla.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Lista dependencias de la cifra.
+Día 1 miércoles, día 2 jueves; qué valores llevan?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Revisa tabla, total, gráfico y comandos.
+Anota pares (1,2),(2,6), cita técnica con clave.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Añade gráfica/boceto y cita real oficial, sin notación musical.
+
+</details>
+
+## Difícil · Entrega
+
+<details>
+<summary>Pista 1</summary>
+
+Una copia permite cambio sin alterar original.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué cambia jueves 6→7?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Actualiza tabla, total 9 y punto (2,7); compara fuente inicial.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+README especifica motor, orden y fichero de salida; conserva ambos estados.
 
 </details>
 

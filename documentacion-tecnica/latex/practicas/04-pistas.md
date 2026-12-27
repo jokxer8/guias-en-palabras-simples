@@ -1,84 +1,96 @@
 # 04 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/04-organiza-secciones-y-tipografia.md) · [Rectifica tu solución](04-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/04-organiza-secciones-y-tipografia.md) · [Rectificación](04-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Manual de actividad
+## Fácil · Manual
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Jerarquía.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué título depende de otro?.
+Subsection depende de section anterior.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Define dos principales y un hijo.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Usa section y subsection.
+A qué padre pertenece Materiales?
 
 </details>
 
-## Intermedia · Nota de agradecimiento
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-Énfasis no crea sección.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué debe faltar en índice?.
+Árbol Preparación; Registro→Materiales.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Usa título con estrella separado.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Marca una frase con textbf y emph.
+Escribe \tableofcontents, dos \section y \subsection{Materiales} después de Registro.
 
 </details>
 
-## Difícil · Índice anterior
+## Intermedia · Nota
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Primera pasada escribe datos.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Existe estrella?.
+Estrella elimina número y entrada automática; textbf y emph delimitan fragmento.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Compara con fuente y segunda pasada.
+Qué texto debe destacar y cuál queda normal?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Inspecciona la forma del comando.
+Elige «3 de mayo» en negrita y palabra «gracias» con énfasis.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Usa \section*{Nota final}, \textbf{...}, \emph{...}.
+
+</details>
+
+## Difícil · Índice
+
+<details>
+<summary>Pista 1</summary>
+
+Índice puede quedar desactualizado; estrella no entra por defecto.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuál caso se arregla con otra pasada?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Compara título numerado recién agregado vs título con estrella.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Recompila fuente correcta y revisa .toc; conserva nota estrellada excluida.
 
 </details>
 

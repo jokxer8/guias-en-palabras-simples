@@ -1,21 +1,35 @@
 # 06 · Rectifica tu solución
 
-[Volver al capítulo](../capitulos/06-escribe-formulas-que-se-puedan-leer.md) · [Pistas](./06-pistas.md)
+[Capítulo](../capitulos/06-escribe-formulas-que-se-puedan-leer.md) · [Pistas](06-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Fracción</summary>
+
+Resultado 6; el subíndice 1 queda abajo. Si 3+9 se distribuye fuera de fracción, revisa llaves.
+
+</details>
+
+<details>
+<summary>Intermedia · Tres observaciones</summary>
+
+Promedio 6; a² en línea. Si usas denominador 2, obtienes 9 incorrecto. Comprueba conteo antes.
+
+</details>
+
+<details>
+<summary>Difícil · Dato nuevo</summary>
+
+Media 5 inicialmente, 7 con 10, 7 con tercera 7. Aunque ambos últimos resultados coincidan, prueba denominador para detectar omisión del tercer dato.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
 
 En el bloque escribe `\frac{x_1+x_2+x_3}{3} = \frac{4+6+8}{3} = 6`. Comprueba en el PDF que el 3 queda debajo y hay tres sumandos.
 
-## Rectificación de los tres retos
+</details>
 
-### Fácil · Fracción del taller
-
-Promedio 6; frac{3+9}{2}; x_1 en modo matemático.
-
-### Intermedia · Tres observaciones
-
-18/3=6; a^{2} en modo matemático en línea.
-
-### Difícil · Fórmula desactualizada
-
-4+10=14, promedio 7; con 7 adicional suma 21 y promedio 7. La coincidencia no elimina obligación de verificar.
-
-Contrasta el criterio, no una coincidencia literal de código. Comprueba otra variante antes de marcar resuelta la práctica; registro y compilación reales siguen pendientes.
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

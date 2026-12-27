@@ -69,9 +69,12 @@ Un compañero ve diploma.pdf, pero el último registro muestra error. Otra copia
 
 Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
 
-- 24 h: explica sin consultar: Nombre de fuente. Repite el caso fácil con datos propios.
-- 7 días: vuelve a intentar reconstrucción limpia con otro tema y compara dos resultados.
-- 30 días: practica salida antigua con un documento nuevo, conserva fuentes y registra limitaciones.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Diseña README para cartel.tex con requisito, orden y salida; si log señala error pero PDF existe, explica qué queda pendiente.
+- **7 días:** resuelve la recuperación de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3), indicando qué parte aplica a README, reconstrucción y registro.
+- **30 días:** completa la transferencia de [módulo 3](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 
 [Pistas](../practicas/11-pistas.md) · [Rectifica tu solución](../practicas/11-rectifica-tu-solucion.md)
 
@@ -81,4 +84,6 @@ Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o re
 
 [Referencia técnica](https://ctan.org/pkg/latexmk) · [Referencia complementaria](https://ctan.org/pkg/doc) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 14–15.
 
-[← Anterior](10-crea-una-diapositiva-y-planea-un-poster.md) · [Siguiente →](12-explora-la-notacion-musical.md)
+[← Anterior](10-crea-una-diapositiva-y-planea-un-poster.md)
+
+**Siguiente:** [Siguiente · capítulo 12](12-explora-la-notacion-musical.md) cuando hayas terminado las prácticas.

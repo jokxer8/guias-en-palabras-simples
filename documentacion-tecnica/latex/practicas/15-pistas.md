@@ -1,84 +1,96 @@
 # 15 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/15-practica-avanzada-entrega-reproducible-y-presentacion.md) · [Rectifica tu solución](15-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/15-practica-avanzada-entrega-reproducible-y-presentacion.md) · [Rectificación](15-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Dos salidas simples
+## Fácil · Una fuente
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Un archivo de datos no es principal.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué fuentes lo incorporan?.
+Comandos compartidos se definen en datos.tex.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Define dos comandos únicos.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-input en ambos, cambia un valor.
+Qué cifras aparecen antes/después de A cambiar 4→5?
 
 </details>
 
-## Intermedia · Informe coherente
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-La media no cambia sola.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué partes usan segunda cifra?.
+Dibuja tres archivos y relaciones mediante input.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Traza tabla, fórmula, gráfica y lámina.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Revisa datos comunes y cifras explícitas.
+Define comandos A/B en datos.tex; invócalos desde informe y presentación.
 
 </details>
 
-## Difícil · Reconstrucción independiente
+## Intermedia · Dos jornadas
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-PDF existente puede estar viejo.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué entró a la compilación?.
+Promedio y gráfico deben reflejar cambio.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Copia solo fuentes y README.
+10,14 → 10,16: qué medias?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Comprueba valores, registro y estado de salida.
+Tabla y dos pares, dos frames con contexto y resultado.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Actualiza fuente común, cualquier cálculo derivado, gráfico y reconstruye con README.
+
+</details>
+
+## Difícil · Salida vieja
+
+<details>
+<summary>Pista 1</summary>
+
+Fuente vigente puede no coincidir con PDF viejo.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+9,13 frente a 9,15: qué medias y diferencia?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra inventario limpio, fuente común, comandos y criterio de fecha/contenido.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Copia fuentes y README a carpeta vacía, reconstruye sin PDF y compara cifras/referencias.
 
 </details>
 

@@ -27,3 +27,16 @@
 15. [Práctica avanzada: entrega reproducible más presentación](./15-practica-avanzada-entrega-reproducible-y-presentacion.md)
 
 **Resumen:** [Consulta el Plan Maestro](../PLAN-MAESTRO.md).
+
+## Recorrido acumulativo 3.1
+
+[Preparación inicial: lectura o laboratorio](../PREPARA-TU-ENTORNO.md)
+
+Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.csv) para identificar conceptos centrales, requisitos y evaluación prevista.
+
+- Capítulos 01–04 → [evaluación del módulo 1](../EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
+- Capítulos 05–07 → [evaluación del módulo 2](../EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
+- Capítulos 08–12 → [evaluación del módulo 3](../EVALUACIONES-ACUMULATIVAS.md#modulo-3) → [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
+- Capítulos 13–15 → [evaluación del módulo 4](../EVALUACIONES-ACUMULATIVAS.md#modulo-4) → [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperacion-4).
+
+Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

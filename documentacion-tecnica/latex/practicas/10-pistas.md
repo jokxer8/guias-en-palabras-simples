@@ -1,84 +1,96 @@
 # 10 · Pistas progresivas
 
-[Volver al capítulo](../capitulos/10-crea-una-diapositiva-y-planea-un-poster.md) · [Rectifica tu solución](10-rectifica-tu-solucion.md)
+[Capítulo](../capitulos/10-crea-una-diapositiva-y-planea-un-poster.md) · [Rectificación](10-rectifica-tu-solucion.md)
 
-Abre una pista cada vez y vuelve a intentarlo.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
 
-## Fácil · Una lámina
+## Fácil · Lámina
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Clase beamer.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué delimita frame?.
+Frame delimita contenido de una diapositiva.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Abre document y frame.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-frametitle seguido de frase.
+Qué título resume participación de seis equipos?
 
 </details>
 
-## Intermedia · Dos públicos
+<details>
+<summary>Pista 3</summary>
 
-<details><summary>Pista 1 · Recuerda</summary>
-
-Quién verá cada formato?.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué debe entenderse sin narrador?.
+Bosqueja título y una frase sin detalles ajenos.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 4</summary>
 
-Ordena dos mensajes.
-
-</details>
-
-<details><summary>Pista 4 · Estructura</summary>
-
-Dos frames; póster con bloques.
+Clase beamer, frame con título «Comprueba participación» y frase de seis equipos.
 
 </details>
 
-## Difícil · Lámina ilegible
+## Intermedia · Públicos
 
-<details><summary>Pista 1 · Recuerda</summary>
+<details>
+<summary>Pista 1</summary>
 
-Una idea por lámina.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Cuál es el hallazgo?.
+Contexto y resultado responden preguntas distintas.
 
 </details>
 
-<details><summary>Pista 3 · Organiza</summary>
+<details>
+<summary>Pista 2</summary>
 
-Separa contexto de resultado.
+Cuál frame presenta la actividad y cuál los 12 préstamos?
 
 </details>
 
-<details><summary>Pista 4 · Estructura</summary>
+<details>
+<summary>Pista 3</summary>
 
-Dos frame con títulos distintos.
+Dibuja dos frames y un póster aparte con título/dato/evidencia.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Contexto: seguimiento de préstamos; resultado: 12 libros; póster: dato y fuente ficticia visible.
+
+</details>
+
+## Difícil · Claridad
+
+<details>
+<summary>Pista 1</summary>
+
+Títulos orientan al lector y exceso de frases oculta cifra.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué conservar al dividir seis frases? El dato 8 equipos.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Agrupa contexto en frame 1 y resultado en frame 2.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Usa un título que contenga el hallazgo y una frase con 8 equipos.
 
 </details>
 
