@@ -26,7 +26,7 @@ Ordena quienes tengan bicicletas de menor a mayor
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): WHERE bicis > 0 ORDER BY bicis
+`WHERE bicis ___ 0 ORDER BY bicis`: decide el operador que conserva disponibilidad positiva.
 
 </details>
 
@@ -78,7 +78,7 @@ Separa conteo positivas y cero, compara global
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): COUNT(*) con filtro vs SUM(bicis)
+Prepara tres valores: `COUNT(*)` con condición ___, con su complemento ___ y sin condición. Decide dónde comparar `SUM(bicis)` y por qué.
 
 </details>
 

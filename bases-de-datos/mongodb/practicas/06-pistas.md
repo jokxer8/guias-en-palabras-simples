@@ -52,7 +52,7 @@ Busca sala en colección libros y confirma referencia A1
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): db.libros.find({sala:'Sur'})
+`db.libros.find({sala: ___})`; completa la sala y contrasta la referencia al documento de autor sin duplicar datos.
 
 </details>
 
@@ -78,7 +78,7 @@ Lee documento del libro y busca su autor por ID en colección autores
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): db.autores.find({_id:...}) y getCollectionInfos
+`db.autores.find({_id: ___})` y una lectura de metadatos; anota cuál consulta responde si existe realmente el autor.
 
 </details>
 

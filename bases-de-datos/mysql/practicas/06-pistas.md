@@ -78,7 +78,7 @@ Compara total de pedidos con suma agrupada, no de clientes
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): COUNT(*) y COUNT(p.id) en columnas separadas
+Completa dos expresiones `COUNT(___)` sobre la relación izquierda: una cuenta filas y otra pedidos reales. Contrasta un cliente sin pedidos con el total global.
 
 </details>
 

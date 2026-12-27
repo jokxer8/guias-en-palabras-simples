@@ -46,8 +46,12 @@ El [índice del libro de referencia](https://goalkicker.com/SQLBook/) orienta la
 
 [Abre los tres retos de evaluación (01–04, 05–09 y 10–15)](EVALUACIONES-POR-MODULOS.md) · [Rectifica después de tu intento](practicas/rectifica-evaluaciones-modulos.md). Son controles de aprendizaje separados de los capítulos y no cambian su numeración.
 
-## Recorrido recomendado de aprendizaje 3.1
+## Recorrido recomendado de aprendizaje 3.2
 
 [Preparación desde cero](PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](DEPENDENCIAS-APRENDIZAJE.md)
 
 Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](EVALUACIONES-POR-MODULOS.md#módulo-1) · [Evaluación 05–09](EVALUACIONES-POR-MODULOS.md#módulo-2) · [Evaluación 10–15](EVALUACIONES-POR-MODULOS.md#módulo-3). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.
+
+**Contraprueba 3.2 (27/12/2026):** [módulo 1](EVALUACIONES-POR-MODULOS.md#módulo-1) distingue valor interior, límite, superior y ausencia dentro del grupo de música. Los dos conjuntos de datos se comprobaron literalmente y se contrastaron seis variantes incorrectas por conjunto; consulta la [rectificación y evidencia](practicas/rectifica-evaluaciones-modulos.md#módulo-1). Sin cambio de numeración ni acreditación pedagógica. También se reforzó [el repaso de 03](capitulos/03-ordena-y-filtra-resultados.md) con un valor interior, una preparación literal y tres controles negativos separados.
+
+**Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

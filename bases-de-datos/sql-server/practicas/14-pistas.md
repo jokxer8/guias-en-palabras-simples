@@ -26,7 +26,7 @@ Suma signo por pieza y usa cero para informe sin datos
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): COALESCE(SUM(m.unidades),0)
+`COALESCE(SUM(m.unidades), ___)`: completa valor mostrado si faltan movimientos, conserva la pieza mediante la combinación apropiada.
 
 </details>
 
@@ -52,7 +52,7 @@ Agrupa ambas sumas y conserva sin movimientos
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SUM(CASE WHEN unidades>0 THEN unidades ELSE 0 END)
+`SUM(CASE WHEN unidades ___ 0 THEN unidades ELSE 0 END)`: decide signo y repite separadamente para salidas.
 
 </details>
 
@@ -78,7 +78,7 @@ Cuenta IDs reales y compara netos con suma global
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): COUNT(m.id) además de SUM(unidades)
+Contrasta `COUNT(m.___)` y `SUM(m.___)`. Decide cómo distinguir ausencia de movimientos de suma neta cero.
 
 </details>
 

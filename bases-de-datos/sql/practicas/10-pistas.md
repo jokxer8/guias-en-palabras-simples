@@ -78,7 +78,7 @@ Compara n>1 sin ejecutar DELETE y total seis
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT ... FROM ranking WHERE n ___ 1
+`SELECT ..., ROW_NUMBER() OVER(PARTITION BY codigo ORDER BY id ___) AS n FROM ...`: decide dirección para conservar último. Muestra todas las filas, después usa n para identificar excluidas.
 
 </details>
 

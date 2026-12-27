@@ -26,7 +26,7 @@ Define dos CTE y une por actividad_id
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): INNER JOIN inscripciones i ON a.id=i.actividad_id
+`INNER JOIN inscripciones i ON a.id = i.___`: identifica la clave que relaciona inscripción con actividad; decide qué columnas mostrar.
 
 </details>
 

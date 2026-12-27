@@ -26,7 +26,7 @@ Compara medianoche con 04:00
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): CONVERT_TZ(momento,'+00:00','-04:00')
+`CONVERT_TZ(momento,'+00:00',___)`: completa el desplazamiento local, conserva fecha y hora.
 
 </details>
 

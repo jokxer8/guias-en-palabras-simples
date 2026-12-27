@@ -78,7 +78,7 @@ Compara resultado y CSV de encabezado únicamente
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): EXECUTE minimo_plazas_lab09(5)
+`EXECUTE minimo_plazas_lab09(___)`: elige el mínimo distinto del caso anterior; distingue cero filas de un error real.
 
 </details>
 

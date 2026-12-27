@@ -78,7 +78,7 @@ Compara tres grupos y distingue desconocido
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): WHERE abierta IS FALSE frente abierta IS NULL
+`WHERE abierta IS ___` para falso confirmado y `WHERE abierta IS ___` para desconocido; compara ambas salidas con las tres estaciones.
 
 </details>
 

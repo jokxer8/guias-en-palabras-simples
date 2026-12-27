@@ -26,7 +26,7 @@ Preserva ñ y decimal cero
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT N'Piñón', CAST(0.00 AS decimal(8,2))
+`SELECT N'___', CAST(___ AS decimal(8,2))`: completa texto Unicode e importe sin cambiar el tipo.
 
 </details>
 
@@ -78,7 +78,7 @@ Compara marca de error y resultado numérico cero
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): separa dos consultas, WHERE TRY_CONVERT(...) IS NULL y WHERE TRY_CONVERT(...)=0. La primera no representa el costo cero.
+Compara `TRY_CONVERT(...) IS ___` con `TRY_CONVERT(...)=___`: decide cuál detecta conversión inválida y cuál costo cero.
 
 </details>
 

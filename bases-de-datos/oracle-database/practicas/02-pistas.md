@@ -26,7 +26,7 @@ Usa DUAL y alias total sin crear tabla
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT 4*30 AS total FROM DUAL
+`SELECT ___ * ___ AS total FROM DUAL;`: elige los dos operandos numéricos indicados y anticipa el resultado.
 
 </details>
 
@@ -78,7 +78,7 @@ Presenta cantidad5 y0 en pruebas independientes
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): CAST(5*20 AS NUMBER(8,2)) AS subtotal
+`CAST(___ * 20 AS NUMBER(8,2)) AS subtotal` en una columna; completa el texto de la otra columna sin cambiar su tipo. Decide la cantidad en las dos pruebas.
 
 </details>
 

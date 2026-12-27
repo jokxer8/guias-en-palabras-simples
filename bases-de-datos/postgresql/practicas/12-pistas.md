@@ -26,7 +26,7 @@ Relaciona apagón con conmutación controlada y verifica límites
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): Caso apagón → mecanismo de reserva → prueba ficticia
+Ficha del apagón: servicio afectado ___ / objetivo de continuidad ___ / mecanismo ___ / evidencia ___. Elige una prueba conceptual, no reinstales.
 
 </details>
 
@@ -52,7 +52,7 @@ Relaciona pérdida y consulta remota con mecanismos distintos
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): Tabla: factura borrada / otra sede / mecanismo
+Factura borrada: objetivo ___ / mecanismo ___. Otra sede: objetivo ___ / mecanismo ___. Explica por qué no son equivalentes.
 
 </details>
 

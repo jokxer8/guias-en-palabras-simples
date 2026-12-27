@@ -52,7 +52,7 @@ Busca en nota original y conserva orden ID
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): WHERE MATCH(nota) AGAINST ('repuesto' IN NATURAL LANGUAGE MODE)
+`WHERE MATCH(nota) AGAINST (___ IN NATURAL LANGUAGE MODE) ORDER BY ___`: decide término y orden; registra qué encuentra.
 
 </details>
 

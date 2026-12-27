@@ -26,7 +26,7 @@ Lee ambos valores sin cambiar conexión
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT current_database(), current_user;
+`SELECT current_database(), ___();`: elige función que devuelve el rol, no la base otra vez.
 
 </details>
 
@@ -78,7 +78,7 @@ Lee contexto y contrasta con los datos aprobados
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT current_database(), current_user; detente si no coincide
+Antes de escribir: averigua base con `___()` y rol con `___()`; anota valor esperado, observado y decisión ___. No cambies permisos.
 
 </details>
 

@@ -26,7 +26,7 @@ Lee detalle anidado y conserva ID
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT id,detalle->'equipo'->>'tipo' FROM eventos
+`SELECT id,detalle->'equipo'->>___ FROM eventos`: decide la clave que devuelve el tipo como texto.
 
 </details>
 
@@ -78,7 +78,7 @@ Compara COUNT total y filtrado
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): WHERE detalle->'equipo'->>'tipo'='sensor'
+`WHERE detalle->'equipo'->>'tipo'=___`: elige el tipo, cuenta coincidencias y contrasta contra el recuento global.
 
 </details>
 

@@ -26,7 +26,7 @@ Diseña ID automático y comprobante único
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): id int IDENTITY PRIMARY KEY, comprobante int NOT NULL UNIQUE
+Estructura: `id int ___ PRIMARY KEY, comprobante int NOT NULL ___`. Decide cómo generar el ID y exigir comprobante único.
 
 </details>
 
@@ -78,7 +78,7 @@ Comprueba restricción y rollback en copia ficticia
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): GROUP BY comprobante HAVING COUNT(*)>1
+`GROUP BY comprobante HAVING COUNT(*) ___ 1`: elige el operador de duplicados; añade por separado un intento de inserción repetida y una reversión.
 
 </details>
 

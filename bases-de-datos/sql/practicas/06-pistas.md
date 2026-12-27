@@ -52,7 +52,7 @@ Cuenta únicamente IDs reales de solicitudes abiertas por equipo
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): LEFT JOIN solicitudes s ON e.id=s.equipo_id AND s.estado='abierta'
+`LEFT JOIN solicitudes s ON e.id=s.equipo_id AND s.estado=___`: elige estado y cuenta usando una columna del lado derecho que pueda faltar.
 
 </details>
 

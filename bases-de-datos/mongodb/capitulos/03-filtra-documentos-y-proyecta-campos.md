@@ -110,7 +110,7 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
 | Fácil | Tres fichas id/titulo/paginas: 1/Mapa/80,2/Guía/100,3/Atlas/150; muestra solo títulos de >=100. | La consulta solo selecciona el límite indicado y presenta los campos solicitados. |
-| Intermedio | Tres fichas id/titulo/paginas/disponible: 1/Mapa/50/true,2/Guía/100/true,3/Atlas/130/false; filtra rango 50–130 sin incluir 130 y proyecta título. | Combina rango con disponibilidad y excluye identificador en la proyección donde corresponda. |
+| Intermedio | Tres fichas id/titulo/paginas/disponible: 1/Mapa/50/true,2/Guía/100/true,3/Atlas/120/false; filtra las fichas disponibles con rango 50–130 sin incluir 130 y proyecta título. | Combina rango con disponibilidad y excluye identificador en la proyección donde corresponda. |
 | Difícil | Usa las tres fichas intermedias más 4/Revista/130/true. Conserva títulos de fichas disponibles con páginas desde 50 inclusive hasta 130 exclusivo; muestra campos sin _id, consulta completa después y prueba páginas >=200. | Presenta la selección, caso sin coincidencia y consulta íntegra para demostrar que conserva los cuatro documentos. |
 
 [Pistas progresivas](../practicas/03-pistas.md) · [Rectifica tus resultados](../practicas/03-rectifica-tu-solucion.md)

@@ -26,7 +26,7 @@ Consulta SUM unidades para Papel en mil filas
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): WHERE insumo=N'Papel'
+`WHERE insumo=N'___'`: completa el valor del insumo y elige agregación antes de crear índice.
 
 </details>
 

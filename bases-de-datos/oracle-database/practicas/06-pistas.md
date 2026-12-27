@@ -52,7 +52,7 @@ Agrupa por nombre y muestra tres métricas
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): GROUP BY grupo
+Construye el informe por grupo con `GROUP BY ___` y elige las tres agregaciones que explican cantidad, suma y promedio.
 
 </details>
 
@@ -78,7 +78,7 @@ Agrega ID distinto y ordena por importe,ID
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): ROW_NUMBER() OVER(PARTITION BY grupo ORDER BY importe DESC,id)
+`ROW_NUMBER() OVER(PARTITION BY grupo ORDER BY importe ___, id ___)`: decide direcciones y verifica orden con el empate.
 
 </details>
 

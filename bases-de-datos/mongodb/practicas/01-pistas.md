@@ -26,7 +26,7 @@ Compara nombre anterior y posterior sin insertar
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): use aula_lab, después db.getName()
+En mongosh: `use ___`, después consulta el nombre con `db.___()`. Elige la base que pide la ficha; no crees documentos.
 
 </details>
 
@@ -52,7 +52,7 @@ Anota nombre, versión y show collections en ambos contextos
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): db.version(), db.getName(), show collections
+Registra antes: nombre ___, versión ___, colecciones ___. Después cambia la selección y repite esas lecturas; explica qué valor debe permanecer.
 
 </details>
 
@@ -78,7 +78,7 @@ Registra dos bases vacías y límites sin inferir existencia física
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): use biblioteca_lab; show collections
+`use ___` para cada ficha; tabla: base / versión / colecciones / afirmación que no puedes deducir ___. Escoge los dos nombres y conserva el laboratorio sin escrituras.
 
 </details>
 

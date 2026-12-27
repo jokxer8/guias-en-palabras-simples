@@ -12,16 +12,25 @@ Estas evaluaciones no son capítulos nuevos ni reemplazan las tres prácticas in
 
 **Datos y condiciones adicionales:** Para no exigir DDL antes de su capítulo, usa esta preparación auxiliar en SQLite en memoria. Copia solo este bloque o trabaja con la tabla en papel; no hace falta comprender CREATE/INSERT todavía. Se estudiarán en el capítulo 08. Registramos el ID sin PRIMARY KEY y presentamos las filas empatadas fuera de orden deliberadamente; en esta práctica los IDs de entrada son distintos.
 
+<!-- datos-modulo-1-original -->
 ~~~sql
 CREATE TEMP TABLE becas(id INTEGER, area TEXT, horas INTEGER);
-INSERT INTO becas VALUES(4,'música',3),(1,'arte',0),(2,'música',3),(3,'arte',NULL),(5,'arte',2),(6,'música',4);
+INSERT INTO becas VALUES(4,'música',3),(1,'arte',0),(2,'música',3),(3,'arte',NULL),(5,'arte',2),(6,'música',4),(12,'música',1),(13,'música',NULL);
 ~~~
 
 **Reto y entregables:** Entrega (1) listado de área y horas ordenado por horas e ID, explicando ausencia; (2) IDs de música con hasta 3 horas; (3) resumen por área con filas, mediciones numéricas y suma. Predice y comprueba el empate, el cero y NULL.
 
-**Aceptación:** Además del bloque anterior, conserva la fila 6 música/4. Incluye el identificador para comprobar el desempate; no uses un criterio de orden implícito. Contrasta 2 y 4 (3 horas) con 6 (4 horas). Comprueba código de orden, no solo salida: el empate debe resolverse por ID. Registra 0 y NULL distintos; en el resumen coteja COUNT(*) frente a COUNT(horas).
+**Aceptación:** Conserva todas las filas. Incluye el identificador para comprobar el desempate; no uses un criterio de orden implícito. Verifica el valor interior, los dos empatados en el límite, el valor superior y la ausencia de horas dentro de música. Comprueba código de orden, no solo salida: el empate debe resolverse por ID. Registra 0 y NULL distintos; en el resumen coteja COUNT(*) frente a COUNT(horas).
 
-**Nueva oportunidad (después de rectificar):** usa filas 8/arte/NULL,7/arte/0,10/música/2,9/música/2,11/música/3; cambia umbral a 2 horas. Entrega listado ordenado, filtro y resumen.
+**Nueva oportunidad (después de rectificar):** en otra conexión en memoria, usa este bloque de datos auxiliar. No hace falta conocer todavía CREATE TABLE ni INSERT.
+
+<!-- datos-modulo-1-segundo-intento -->
+~~~sql
+CREATE TEMP TABLE becas(id INTEGER, area TEXT, horas INTEGER);
+INSERT INTO becas VALUES(8,'arte',NULL),(7,'arte',0),(10,'música',2),(9,'música',2),(11,'música',3),(14,'música',1),(15,'música',NULL);
+~~~
+
+Cambia el umbral a 2 horas. Entrega listado ordenado, filtro, resumen y una explicación de por qué cada fila de música cruza o no el filtro. El registro de ausencia no equivale a cero.
 
 **Antes de continuar:** intenta sin ayuda. Si necesitas pistas, regístralo aparte; tras consultar la solución, repite una variante independiente.\
 [Rectificación del módulo (solo después del intento)](practicas/rectifica-evaluaciones-modulos.md#módulo-1) · [Rúbrica de 100 puntos](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 04](capitulos/04-agrupa-y-filtra-grupos.md) · [Refuerzo desde el capítulo 01](capitulos/01-elige-columnas-de-una-tabla.md) · [Siguiente capítulo 05](capitulos/05-combina-conjuntos.md)

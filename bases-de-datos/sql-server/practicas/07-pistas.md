@@ -26,7 +26,7 @@ Mapea id y total a tipos numéricos
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): OPENJSON(@json) WITH(id int '$.id', total decimal(8,2) '$.total')
+`OPENJSON(@json) WITH(id int '$.___', total decimal(8,2) '$.___')`: elige las claves según la ficha y comprueba la suma.
 
 </details>
 

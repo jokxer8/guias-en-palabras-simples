@@ -26,7 +26,7 @@ Agrupa tres entradas por material
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): GROUP BY material; SUM(unidades)
+`GROUP BY ___` y `SUM(___)`: decide campos del lote A.
 
 </details>
 
@@ -78,7 +78,7 @@ Suma cantidades de entrada y grupos separados
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SELECT SUM(unidades) FROM @lote
+`SELECT SUM(___) FROM @lote`: completa el importe a comparar; ejecuta cada lote independiente y comprueba que no se arrastran resultados.
 
 </details>
 

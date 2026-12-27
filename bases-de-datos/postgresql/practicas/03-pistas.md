@@ -78,7 +78,7 @@ Contrasta local y UTC del mismo valor sin duplicar préstamo
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): ... AT TIME ZONE 'America/Santo_Domingo' y 'UTC'
+`retirada AT TIME ZONE ___` para ambas presentaciones. Decide las zonas y compara fecha/hora; no alteres el instante.
 
 </details>
 

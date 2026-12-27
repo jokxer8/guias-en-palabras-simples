@@ -26,7 +26,7 @@ Agrupa y ordena a partir de hora truncada
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): GROUP BY date_trunc('hour',momento)
+`GROUP BY date_trunc(___,momento)`: elige la unidad temporal y construye el total de demanda.
 
 </details>
 
@@ -78,7 +78,7 @@ Suma ambos tramos, compara total y fila restante
 
 <details><summary>Pista 4 · Estructura parcial</summary>
 
-Modelo incompleto (adáptalo al caso): SUM(demanda) para 09–10 y 10–11
+Define dos ventanas contiguas con `momento >= ___ AND momento < ___`; calcula su demanda por separado y comprueba qué queda fuera del global.
 
 </details>
 
