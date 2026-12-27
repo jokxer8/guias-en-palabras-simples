@@ -4,6 +4,8 @@
 
 **Estado:** Completa · 13 capítulos publicados.
 
+[Preparación auxiliar](../PREPARA-TU-ENTORNO.md) · No cuenta como capítulo.
+
 ## Disponibles
 
 - [01 · Tu primer historial local](01-primer-historial-local.md)

@@ -4,6 +4,12 @@
 
 En el capítulo anterior escribiste `cantidad = 3` dentro del archivo. Si otra persona llega con cinco cuadernos, tendría que editar el código. Hoy no: el programa le hará una pregunta y tú podrás probar distintas respuestas sin cambiar el archivo.
 
+## Punto de partida
+
+Necesitas las variables, `=` y multiplicación del [capítulo 02](02-guarda-datos-y-calcula-un-resultado.md).
+
+**Recupera lo aprendido:** Explica por qué `"3"` y `3` no representan el mismo tipo de dato. Qué muestra `print()` cuando separas argumentos con comas?
+
 ## Las piezas que vas a usar
 
 - **Leer con `input()`.** Una entrada es un dato que llega al programa. `input("Cantidad: ")` muestra el aviso y espera que escribas en la terminal y pulses Enter. Aunque teclees **5**, Python recibe texto: es como si le hubiera llegado `"5"`. No escribas las comillas cuando te pregunte.
@@ -34,6 +40,8 @@ total = cantidad * 4
 print("Total:", total, "pesos")
 ~~~
 
+Las llamadas también pueden anidarse: `int(input("Cantidad: "))` ejecuta primero la pregunta interior y entrega el texto a `int`. Ambas formas son válidas; separar variables ayuda a observar cada paso.
+
 Guarda el archivo. En la carpeta de práctica, ejecuta `py compra.py` o `python compra.py` en Windows, según el comando que comprobaste en el capítulo 01. En Linux o macOS, `python3 compra.py`. Al responder 5 se ve:
 
 ~~~text
@@ -47,11 +55,54 @@ Vuelve a ejecutar y responde 0: debe salir `Total: 0 pesos`. Si escribes `cinco`
 
 Cuando alguien debe aportar un número entero que vas a usar para contar o calcular. Si lo que pides es un nombre o un código como `007`, conserva el texto: convertirlo eliminaría sus ceros iniciales.
 
-### Práctica
+### Modifica y comprueba
 
-Cada paquete de lápices trae 6 unidades. Escribe otro programa que pregunte **cuántos paquetes** hay y muestre **cuántos lápices** hay en total. Elige nombres para los datos. Calcula a mano las salidas para 4 y 0 paquetes antes de ejecutar.
+En el ejemplo guiado cambia el precio fijo a siete. Escoge una cantidad y predice antes de responder en la terminal.
 
-[Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
+**Límite:** `int()` solo convierte textos compatibles con enteros. El capítulo 09 enseñará a capturar errores; no simules que las letras están validadas.
+
+## Prácticas independientes
+
+Trabaja en archivos de práctica nuevos, con datos ficticios. Antes de ejecutar, registra tu predicción; después anota lo observado y explica cualquier diferencia. No consultes la solución hasta haber intentado cada reto. Usa las instrucciones de ejecución de este capítulo y del capítulo 01.
+
+### Fácil · Paquetes de lápices
+
+Cada paquete trae seis lápices. Pregunta cuántos paquetes hay. Prueba con cuatro y cero.
+
+**Entrega y aceptación:** Un archivo ejecutable; las salidas deben coincidir con las cuentas hechas antes de ejecutar. No edites el código entre entradas.
+
+### Intermedia · Tarjetas para mesas
+
+Pregunta cuántas mesas hay y cuántas tarjetas necesita cada una. Calcula el total. Prueba 3/4 y 5/2 (mesa/tarjetas).
+
+**Entrega y aceptación:** Dos preguntas claras, dos conversiones y mensaje con resultado numérico; captura de ambos casos.
+
+### Difícil · Informe de bolsas
+
+El archivo siguiente da una salida inesperada al responder 5. Decide dónde ocurre el primer error y corrige el programa. Después prueba el texto `cinco` y registra qué problema sigue sin resolver, sin añadir herramientas nuevas.
+
+~~~python
+bolsas = input("Bolsas: ")
+total = bolsas * 3
+print("Objetos:", total)
+~~~
+
+**Entrega y aceptación:** Resultado numérico con 5, evidencia del comportamiento con texto no convertible y explicación breve de ambos casos; no ocultes el error.
+
+
+[Abre pistas progresivas](../practicas/03-pistas.md) cuando lo necesites. [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md) solo después de intentar resolver. Los resultados y el código completo están separados.
+
+### Autoevaluación y repaso
+
+- Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
+- Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
+- Al día siguiente: Pide una cantidad entera y muéstrala sin cambiar el archivo.
+- En siete días: Pregunta anchura y largo enteros y calcula un área.
+- En treinta días: Lee el último renglón de un error provocado por una entrada no entera y distingue dónde falló.
+
+Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
+
+**Validación 3.0 (27/12/2026):** 6 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente.
 
 **Verificación:** ejemplo y solución ejecutados en Linux con Python 3.12.16 (6 casos, incluidos dos errores de conversión).
 

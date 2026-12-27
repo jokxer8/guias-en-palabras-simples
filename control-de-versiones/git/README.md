@@ -10,7 +10,7 @@ Guarda, compara y recupera.
 
 ## Antes de empezar
 
-Git instalado y una carpeta de práctica. Los primeros pasos no necesitan cuenta ni internet.
+[Preparación desde cero: carpeta, editor, terminal y Git](PREPARA-TU-ENTORNO.md). Los primeros pasos no necesitan cuenta ni internet.
 
 ## Empieza aquí
 

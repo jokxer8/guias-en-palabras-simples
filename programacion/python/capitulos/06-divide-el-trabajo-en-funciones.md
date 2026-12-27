@@ -4,6 +4,12 @@
 
 Ya sabes repetir la cuenta para todos los pedidos juntos. Ahora imagina que primero quieres mostrar el precio de tres cuadernos y más tarde usar el precio de cinco para otro informe. Una función te permite guardar la regla del precio, pedirle el resultado cuando lo necesites y decidir después si lo muestras.
 
+## Punto de partida
+
+Repasa la repetición del [capítulo 05](05-repite-instrucciones-con-for.md) y el cálculo del capítulo 02.
+
+**Recupera lo aprendido:** Qué gana un programa al escribir una regla una sola vez? Dónde tiene que estar el mensaje para que se ejecute después del ciclo?
+
 ## Las piezas que vas a usar
 
 - **Definición (`def`).** Escribe `def costo_pedido(cantidad):` para crear una función llamada `costo_pedido`. El guion bajo forma parte del nombre y separa sus dos palabras. Los paréntesis en esa línea rodean el dato que la función espera. `cantidad` es un parámetro: el nombre que ese dato tiene dentro de la función.
@@ -52,11 +58,57 @@ Cambia 5 por 0: el segundo precio debe ser 0. Sin `print()` no verás nada, aunq
 
 Cuando la misma regla se necesita en distintos lugares o cuando quieres usar el valor que calcula sin mezclarlo con el mensaje en pantalla. Aquí usamos cantidades ya válidas; no añadimos validación nueva.
 
-### Práctica
+### Modifica y comprueba
 
-Una caja lleva 6 lápices. Escribe una función que reciba cuántas cajas hay y devuelva la cantidad de lápices. Comprueba 2 cajas y 7 cajas, y luego 0. Elige un nombre que indique lo que devuelve. Deja los mensajes fuera de la función.
+Llama a la función guiada con cinco y con cero; decide qué se muestra si guardas el resultado pero todavía no llamas a `print`.
 
-[Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
+**Límite:** Una función con cantidad válida no comprueba automáticamente una entrada inválida. Aquí no introducimos valores globales, argumentos opcionales ni clases.
+
+## Prácticas independientes
+
+Trabaja en archivos de práctica nuevos, con datos ficticios. Antes de ejecutar, registra tu predicción; después anota lo observado y explica cualquier diferencia. No consultes la solución hasta haber intentado cada reto. Usa las instrucciones de ejecución de este capítulo y del capítulo 01.
+
+### Fácil · Lápices por cajas
+
+Define una función para contar seis lápices por caja. Usa 2, 7 y 0 cajas; deja los mensajes fuera.
+
+**Entrega y aceptación:** Función con resultado reutilizable, tres llamadas e informe comprobable sin multiplicaciones repetidas fuera de la función.
+
+### Intermedia · Precio de varias bolsas
+
+Una bolsa cuesta cinco pesos. Crea una función que calcule el precio para una cantidad y recorre los pedidos [2,0,4] usando esa función. Presenta un total por pedido y un cierre.
+
+**Entrega y aceptación:** La fórmula solo debe aparecer en la función; informe por pedido en orden, cierre una vez y caso vacío comprobado.
+
+### Difícil · Una cuenta que no puede reutilizarse
+
+El siguiente archivo muestra un precio pero el segundo cálculo falla. Encuentra por qué no puedes aumentar el resultado en dos pesos; usa una función con resultado reutilizable.
+
+~~~python
+def costo(cantidad):
+    print(cantidad * 3)
+
+importe = costo(4)
+print("Con envio:", importe + 2)
+~~~
+Comprueba con cuatro y cero unidades.
+
+**Entrega y aceptación:** Entrega código corregido; una sola salida final por prueba, registro del síntoma anterior y explicación de la diferencia entre mostrar y devolver.
+
+
+[Abre pistas progresivas](../practicas/06-pistas.md) cuando lo necesites. [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md) solo después de intentar resolver. Los resultados y el código completo están separados.
+
+### Autoevaluación y repaso
+
+- Sin mirar, explica la regla aplicada, cómo la comprobaste y cuándo no sirve.
+- Registra por cada reto tu nivel de ayuda: sin ayuda / una pista / varias pistas / consulté solución / repetí después de consultar. No es una nota, sino una evidencia para elegir qué reforzar.
+- Al día siguiente: Escribe una función que reciba cajas y devuelva unidades.
+- En siete días: Usa una función de conversión de paquetes dentro de un ciclo sin reescribir su fórmula.
+- En treinta días: Recibe una función existente que solo muestra resultados; modifica su contrato para que pueda utilizarse en otro cálculo.
+
+Los plazos son orientativos; cambia de contexto y revisa la solución solo después de probar.
+
+**Validación 3.0 (27/12/2026):** 6 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente.
 
 **Verificación:** 4 casos ejecutados en Linux con Python 3.12.16.
 

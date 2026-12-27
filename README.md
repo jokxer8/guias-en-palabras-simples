@@ -2,9 +2,11 @@
 
 # En palabras simples
 
-Guías gratuitas en español para aprender tecnología desde cero. Aquí aprendes con ejemplos, haces una práctica y compruebas si funcionó.
+Guías gratuitas en español para aprender tecnología desde cero. Aquí comprendes, predices, practicas y construyes una solución propia; el propósito es lograr autonomía, no acumular capítulos.
 
-**326 capítulos en 24 guías.** Quince rutas completas, ocho en desarrollo y el recorrido independiente de PlayStation Vita.
+**En palabras simples 3.0** · [Metodología educativa](docs/educacion/METODOLOGIA-EDUCATIVA.md) · [Niveles de competencia](docs/educacion/NIVELES-DE-COMPETENCIA.md) · [Auditoría y seguimiento](docs/educacion/AUDITORIA-PEDAGOGICA.md). La transición es progresiva; Python es el piloto.
+
+**326 capítulos en 24 guías.** Quince rutas editorialmente completas, ocho en desarrollo y el recorrido independiente de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -80,7 +82,11 @@ Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por
 
 ## Cómo leer el estado de una práctica
 
-**Publicada** indica que puedes leerla. **Ejecutada** significa que el ejemplo se probó en el entorno anotado. Una práctica **revisada documentalmente** todavía no tiene una ejecución confirmada. Por ejemplo, el primer ejercicio de SQL se ejecutó en SQLite; eso no valida las prácticas de MySQL, PostgreSQL ni SQL Server. Consulta el [registro de comprobaciones](PLAN-MAESTRO.md) y compara el resultado del capítulo con el que obtienes en tu entorno.
+**Publicada** indica que puedes leerla. Un recorrido completo editorialmente no demuestra que una persona haya alcanzado un nivel profesional. **Ejecutada** significa que el ejemplo se probó en el entorno anotado. Una práctica **revisada documentalmente** todavía no tiene una ejecución confirmada. Por ejemplo, el primer ejercicio de SQL se ejecutó en SQLite; eso no valida las prácticas de MySQL, PostgreSQL ni SQL Server. Consulta el [registro de comprobaciones](PLAN-MAESTRO.md) y compara el resultado del capítulo con el que obtienes en tu entorno.
+
+## Comprueba tu autonomía
+
+La metodología 3.0 incorpora prácticas graduadas, pistas y soluciones separadas, autoevaluación, recuperación posterior y evaluación por módulos. [Comienza con el piloto de Python](programacion/python/EVALUACIONES-ACUMULATIVAS.md) cuando hayas estudiado los capítulos asociados. La [validación pedagógica](docs/educacion/VALIDACION-PEDAGOGICA.md) todavía está pendiente; no se han medido resultados de estudiantes.
 
 ## Cómo encontrar lo que sigue
 

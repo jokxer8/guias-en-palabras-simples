@@ -10,7 +10,7 @@ Consulta datos con el lenguaje SQL.
 
 ## Antes de empezar
 
-Una sesión desechable de SQLite para el primer ejemplo. No hace falta un servidor de producción.
+[Prepara desde cero tu sesión desechable de SQLite y la tabla ficticia](PREPARA-TU-ENTORNO.md). No hace falta un servidor de producción.
 
 ## Empieza aquí
 
@@ -36,9 +36,7 @@ Tres libros tienen código, título y disponibilidad. Muestra título y disponib
 
 ## Qué comprobarás en el primer capítulo
 
-**Resultado esperado:** En orden: Aves del barrio/Sí, El río cercano/Sí, Mapa de lluvia/No.
-
-**Práctica:** Invierte el orden de las columnas en SELECT y luego usa ORDER BY id DESC. Comprueba por separado qué cambia.
+**Antes de consultar soluciones:** predice los encabezados y el primer título. Tres prácticas diferenciadas con criterios de aceptación esperan en el capítulo 01.
 
 [Pistas](practicas/01-pistas.md) · [Rectifica tu solución](practicas/01-rectifica-tu-solucion.md)
 

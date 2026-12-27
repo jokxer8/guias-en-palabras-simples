@@ -27,3 +27,10 @@ class PruebasCajas(unittest.TestCase):
 ~~~
 
 Ejecuta desde la carpeta de práctica `python3 -B -m unittest -v prueba_cajas` o `py -B -m unittest -v prueba_cajas`. Las tres pruebas deben pasar. Si cambias 6 por 5 en la función, recibirás 10 y 20 en lugar de 12 y 24; las dos primeras pruebas fallarán pero cero seguirá pasando. Corrige la función y vuelve a ejecutar. Así muestras que las pruebas aportan información distinta: el caso cero no detecta el multiplicador erróneo.
+
+
+## Rectificación de las actividades fácil y difícil
+
+Fácil: calcula 0 × 8 y 3 × 8 en papel. La función puede retornar cajas * 8, con expectativas 0 y 24 en dos métodos separados (mismo esquema del ejemplo). Difícil: contrato de 7 pesos por pase: expectativas 0, 21 y 35. Una función con factor 6 falla en los casos positivos; una expectativa de 20 para tres falla aunque la regla sea correcta. No cambies ambos archivos a la vez: compara primero con el contrato y corrige solo el elemento incoherente. La prueba cero no distingue ambos factores.
+
+Las actividades nuevas están revisadas documentalmente; aún no se han ejecutado como escenarios independientes ni observado con estudiantes. La evidencia técnica histórica corresponde a los ejemplos y práctica original.

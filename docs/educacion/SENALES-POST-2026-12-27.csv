@@ -1,0 +1,254 @@
+tipo,archivo,linea,senal
+AVISO,assets/interfaz/17-1-resuelve-un-conflicto.svg,0,SVG sin título o descripción
+AVISO,assets/interfaz/17-2-resuelve-un-conflicto.svg,0,SVG sin título o descripción
+AVISO,assets/interfaz/18-1-comprueba-antes-de-fusionar.svg,0,SVG sin título o descripción
+AVISO,assets/interfaz/18-2-comprueba-antes-de-fusionar.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/mysql/assets/01-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/mysql/assets/02-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/mysql/assets/03-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/mysql/assets/06-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/mysql/assets/07-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/mysql/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/postgresql/assets/01-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/postgresql/assets/06-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/postgresql/assets/07-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/postgresql/assets/10-limita-un-rol-a-los-datos-que-necesita.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/postgresql/assets/11-restaura-una-copia-en-una-base-aislada.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/postgresql/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql/assets/01-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql/assets/02-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql/assets/03-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql/assets/06-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql/assets/07-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql-server/assets/01-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql-server/assets/06-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql-server/assets/07-recorrido.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql-server/assets/10-agrupa-cambios-con-una-transaccion.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql-server/assets/11-comprueba-una-copia-antes-de-restaurar.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/sql-server/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,control-de-versiones/git/assets/13-esquema.svg,0,SVG sin título o descripción
+AVISO,control-de-versiones/git/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,control-de-versiones/github/assets/29-esquema.svg,0,SVG sin título o descripción
+AVISO,control-de-versiones/github/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,documentacion-tecnica/latex/assets/01-recorrido.svg,0,SVG sin título o descripción
+AVISO,documentacion-tecnica/latex/assets/06-recorrido.svg,0,SVG sin título o descripción
+AVISO,documentacion-tecnica/latex/assets/07-recorrido.svg,0,SVG sin título o descripción
+AVISO,documentacion-tecnica/latex/assets/10-recorrido.svg,0,SVG sin título o descripción
+AVISO,documentacion-tecnica/latex/assets/11-recorrido.svg,0,SVG sin título o descripción
+AVISO,documentacion-tecnica/latex/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,programacion/algoritmia/assets/13-recorrido.svg,0,SVG sin título o descripción
+AVISO,programacion/algoritmia/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,programacion/c/assets/13-recorrido.svg,0,SVG sin título o descripción
+AVISO,programacion/c/assets/14-recorrido.svg,0,SVG sin título o descripción
+AVISO,programacion/c/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,programacion/cpp/assets/13-recorrido.svg,0,SVG sin título o descripción
+AVISO,programacion/cpp/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,programacion/csharp/assets/13-recorrido.svg,0,SVG sin título o descripción
+AVISO,programacion/csharp/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/bash/assets/13-esquema.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/bash/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/linux/assets/09-1-lee-registros.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/linux/assets/09-2-lee-registros.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/linux/assets/10-1-instala-y-retira-un-paquete.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/linux/assets/10-2-instala-y-retira-un-paquete.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/linux/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/powershell/assets/01-recorrido.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/powershell/assets/06-recorrido.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/powershell/assets/07-recorrido.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/powershell/assets/10-recorrido.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/powershell/assets/11-recorrido.svg,0,SVG sin título o descripción
+AVISO,sistemas-operativos/powershell/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/12-antes-de-cambiar-la-consola.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/13-apps-y-carpetas.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/14-retroarch-primera-prueba.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/15-nes-y-super-nintendo.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/16-game-boy-gbc-gba.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/17-sega-mega-drive.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/18-vita-db-y-dependencias.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/19-nintendo-64-daedalusx64.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/20-psp-adrenaline.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/21-ps1-eboot.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/22-paquetes-licencias.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/23-neo-geo-finalburn-neo.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/24-retroflow-biblioteca.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/25-imagen-y-respaldo-nas.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/26-verifica-y-manten.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/portada-en-palabras-simples.svg,0,SVG sin título o descripción
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/assets/portada.svg,0,SVG sin título o descripción
+AVISO,bases-de-datos/mysql/capitulos/02-elige-tipos-para-precios-texto-y-datos-ausentes.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/mysql/capitulos/03-consulta-ordena-y-pagina.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/mysql/capitulos/08-consulta-un-catalogo-con-vistas-e-indices.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/mysql/capitulos/09-reutiliza-consultas-y-lee-json.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/postgresql/capitulos/12-distingue-disponibilidad-respaldo-y-acceso-remoto.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/postgresql/capitulos/14-practica-intermedia-demanda-por-horario-y-mantenimiento.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/postgresql/capitulos/15-practica-avanzada-recupera-el-catalogo-y-verificalo.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/sql/capitulos/02-nombra-columnas-tipos-y-null.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/sql/capitulos/03-ordena-y-filtra-resultados.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/sql/capitulos/08-crea-y-puebla-tablas-de-practica.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/sql/capitulos/09-edita-y-revierte-en-una-transaccion.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/sql-server/capitulos/02-tipos-conversiones-y-texto-unicode.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/sql-server/capitulos/03-consultas-alias-orden-y-paginacion.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/sql-server/capitulos/12-separa-roles-privacidad-y-operacion.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/sql-server/capitulos/13-practica-facil-consulta-el-catalogo.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/sql-server/capitulos/14-practica-intermedia-reporte-de-movimientos.md,0,fuentes no detectadas por heurística
+AVISO,bases-de-datos/sql-server/capitulos/15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md,0,fuentes no detectadas por heurística
+AVISO,control-de-versiones/git/capitulos/01-primer-historial-local.md,0,sin imagen local enlazada
+AVISO,control-de-versiones/git/capitulos/02-compara-tus-cambios.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada; estado de comprobación no detectado
+AVISO,control-de-versiones/git/capitulos/03-ignora-archivos-generados.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada; estado de comprobación no detectado
+AVISO,control-de-versiones/git/capitulos/04-crea-una-rama-local.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada; estado de comprobación no detectado
+AVISO,control-de-versiones/git/capitulos/05-integra-una-rama-y-comprueba-que-llego.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,control-de-versiones/git/capitulos/06-revierte-un-cambio-ya-registrado.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,control-de-versiones/git/capitulos/07-conecta-tu-repositorio-con-un-remoto-privado.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,control-de-versiones/git/capitulos/08-trae-cambios-remotos-sin-integrarlos-a-ciegas.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,control-de-versiones/git/capitulos/09-resuelve-un-conflicto-de-texto.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,control-de-versiones/git/capitulos/10-entrega-y-recupera-una-version.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,control-de-versiones/git/capitulos/11-practicas-faciles-reconoce-que-guardo-git.md,0,estado de comprobación no detectado
+AVISO,control-de-versiones/git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md,0,estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/01-repositorio-y-readme.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/02-primer-issue.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/03-primer-commit.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/04-ramas-y-pull-requests.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/05-github-projects.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,control-de-versiones/github/capitulos/06-tu-primera-release.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/07-github-packages.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,control-de-versiones/github/capitulos/08-github-actions.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/09-leer-un-error-en-actions.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,control-de-versiones/github/capitulos/10-respuestas-en-discussions.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/11-reportar-un-enlace-roto.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,control-de-versiones/github/capitulos/12-revisar-un-cambio-pequeno.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,control-de-versiones/github/capitulos/13-enlace-permanente.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/14-revertir-un-cambio.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/15-compara-dos-versiones.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/16-plantilla-para-reportar-errores.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/17-resuelve-un-conflicto.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,control-de-versiones/github/capitulos/18-comprueba-antes-de-fusionar.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,control-de-versiones/github/capitulos/19-prepara-instrucciones-para-colaborar.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada; estado de comprobación no detectado
+AVISO,control-de-versiones/github/capitulos/20-integra-y-demuestra-tu-entrega.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,control-de-versiones/github/capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,control-de-versiones/github/capitulos/22-crea-una-plantilla-para-propuestas-de-cambio.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,control-de-versiones/github/capitulos/23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,control-de-versiones/github/capitulos/24-comprueba-documentacion-al-abrir-una-propuesta.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,control-de-versiones/github/capitulos/25-escribe-notas-de-version-verificables.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,control-de-versiones/github/capitulos/26-manten-una-entrega-despues-de-publicarla.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,documentacion-tecnica/latex/capitulos/02-prepara-la-portada-de-tu-primer-informe.md,0,fuentes no detectadas por heurística
+AVISO,documentacion-tecnica/latex/capitulos/03-anade-encabezado-y-pie.md,0,fuentes no detectadas por heurística
+AVISO,documentacion-tecnica/latex/capitulos/04-organiza-secciones-y-tipografia.md,0,fuentes no detectadas por heurística
+AVISO,plataformas-y-frameworks/dotnet-framework/capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md,0,encabezado repetido: las piezas que vas a usar; prosa repetida: una aplicación de inventario necesita reconocer códigos de material. el código aceptado empieza con dos letras mayúscula
+AVISO,programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md,0,fuentes no detectadas por heurística
+AVISO,programacion/algoritmia/capitulos/02-toma-decisiones-y-prueba-los-limites.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/algoritmia/capitulos/03-repite-pasos-con-un-contador.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/algoritmia/capitulos/04-encuentra-el-mayor-valor-de-una-lista.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/algoritmia/capitulos/05-divide-un-problema-en-funciones.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,programacion/algoritmia/capitulos/06-busca-un-elemento-y-explica-si-no-aparece.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/algoritmia/capitulos/07-ordena-una-lista-pequena-paso-a-paso.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/algoritmia/capitulos/08-prueba-la-busqueda-binaria-con-datos-ordenados.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/algoritmia/capitulos/09-cuenta-operaciones.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/algoritmia/capitulos/10-elige-una-estrategia.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/algoritmia/capitulos/11-practicas-faciles-comprueba-pasos-y-resultados.md,0,fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/algoritmia/capitulos/12-practicas-intermedias-combina-busqueda-orden-y-pruebas.md,0,fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/algoritmia/capitulos/13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md,0,estado de comprobación no detectado
+AVISO,programacion/c/capitulos/01-compila-y-ejecuta-tu-primer-programa.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/c/capitulos/02-guarda-numeros-y-muestra-un-total.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/c/capitulos/03-toma-decisiones-con-if-y-else.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/c/capitulos/04-repite-tareas-y-revisa-sus-limites.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,programacion/c/capitulos/05-divide-el-programa-en-funciones.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/c/capitulos/06-guarda-datos-con-arreglos-y-cadenas.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/c/capitulos/07-lee-y-valida-texto-con-fgets.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/c/capitulos/08-entiende-direcciones-punteros-y-duracion.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,programacion/c/capitulos/09-agrupa-datos-y-separa-archivos.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/c/capitulos/10-maneja-memoria-dinamica.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/c/capitulos/11-lee-y-escribe-archivos-y-comprueba-errores.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,programacion/c/capitulos/12-practicas-faciles-calcula-decide-y-repite.md,0,fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/c/capitulos/13-practicas-intermedias-valida-y-organiza-registros.md,0,fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/c/capitulos/14-practicas-dificiles-construye-y-comprueba-un-inventario.md,0,fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/01-compila-y-ejecuta-tu-primer-programa.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/02-guarda-texto-y-numeros.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/03-toma-decisiones-y-repite-operaciones.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/04-divide-tareas-en-funciones-y-usa-referencias.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/05-guarda-una-coleccion-con-vector.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/06-busca-y-ordena-con-la-biblioteca-estandar.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/07-modela-una-ficha-con-struct-y-class.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/08-cuida-la-duracion-de-tus-objetos-con-raii.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/09-separa-el-programa-en-archivos.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/10-lee-archivos-y-trata-errores.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/11-practicas-faciles-explica-y-modifica-un-programa.md,0,fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/12-practicas-intermedias-resuelve-busquedas-y-cambios-de-datos.md,0,fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/cpp/capitulos/13-practicas-dificiles-construye-un-catalogo-de-lecturas.md,0,fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/csharp/capitulos/01-crea-y-ejecuta-una-aplicacion-de-consola.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/csharp/capitulos/02-guarda-datos-y-calcula-un-resultado.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/csharp/capitulos/03-toma-decisiones-y-valida-texto-con-tryparse.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,programacion/csharp/capitulos/04-recorre-datos-con-bucles.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,programacion/csharp/capitulos/05-divide-una-tarea-en-metodos.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,programacion/csharp/capitulos/06-trabaja-con-listas-y-diccionarios.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/csharp/capitulos/07-representa-tareas-con-clases.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/csharp/capitulos/08-filtra-y-ordena-datos-con-linq.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,programacion/csharp/capitulos/09-guarda-y-recupera-json.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,programacion/csharp/capitulos/10-prueba-reglas-del-programa.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,programacion/csharp/capitulos/11-practicas-faciles-calcula-valida-y-muestra-resultados.md,0,fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,programacion/csharp/capitulos/12-practicas-intermedias-combina-listas-clases-y-archivos.md,0,fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,sistemas-operativos/bash/capitulos/01-que-es-bash.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada; estado de comprobación no detectado
+AVISO,sistemas-operativos/bash/capitulos/02-argumentos-y-comillas.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada; estado de comprobación no detectado
+AVISO,sistemas-operativos/bash/capitulos/03-guarda-un-valor-en-una-variable.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada; estado de comprobación no detectado
+AVISO,sistemas-operativos/bash/capitulos/04-conecta-comandos-con-tuberias.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada; estado de comprobación no detectado
+AVISO,sistemas-operativos/bash/capitulos/05-lee-el-codigo-de-salida.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,sistemas-operativos/bash/capitulos/06-escribe-tu-primer-guion-con-una-decision.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,sistemas-operativos/bash/capitulos/07-recorre-una-lista-sin-romper-nombres-con-espacios.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,sistemas-operativos/bash/capitulos/08-reutiliza-una-comprobacion-con-funciones.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,sistemas-operativos/bash/capitulos/09-valida-argumentos-y-evita-sobrescribir.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,sistemas-operativos/bash/capitulos/10-genera-un-informe-repetible.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,sistemas-operativos/bash/capitulos/11-practicas-faciles-predice-que-hara-cada-orden.md,0,estado de comprobación no detectado
+AVISO,sistemas-operativos/linux/capitulos/01-que-es-linux.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,sistemas-operativos/linux/capitulos/02-elige-y-prueba-linux.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,sistemas-operativos/linux/capitulos/03-descarga-y-verifica-la-iso.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,sistemas-operativos/linux/capitulos/04-instala-linux-en-una-maquina-virtual.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,sistemas-operativos/linux/capitulos/05-identifica-un-dispositivo.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,sistemas-operativos/linux/capitulos/06-archivos-y-actualizaciones.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,sistemas-operativos/linux/capitulos/07-permisos-de-un-archivo.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,sistemas-operativos/linux/capitulos/08-procesos-y-servicios.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,sistemas-operativos/linux/capitulos/09-lee-registros.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,sistemas-operativos/linux/capitulos/10-instala-y-retira-un-paquete.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,sistemas-operativos/linux/capitulos/11-comprueba-espacio-y-recupera-una-copia.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,sistemas-operativos/linux/capitulos/12-entiende-la-red-de-tu-maquina-virtual.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada; estado de comprobación no detectado
+AVISO,sistemas-operativos/linux/capitulos/13-gestiona-usuarios-y-permisos-compartidos.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,sistemas-operativos/linux/capitulos/14-configura-y-comprueba-un-servicio-de-laboratorio.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,sistemas-operativos/linux/capitulos/15-programa-y-verifica-un-respaldo-pequeno.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,sistemas-operativos/linux/capitulos/16-opera-y-recupera-tu-laboratorio.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; sin imagen local enlazada
+AVISO,sistemas-operativos/linux/capitulos/17-aisla-la-causa-de-un-servicio-local.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,sistemas-operativos/linux/capitulos/18-documenta-y-comprueba-la-recuperacion.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,sistemas-operativos/linux/capitulos/19-practicas-faciles-reconoce-y-revisa-tu-entorno.md,0,estado de comprobación no detectado
+AVISO,sistemas-operativos/powershell/capitulos/02-guarda-datos-en-variables-tipadas.md,0,fuentes no detectadas por heurística
+AVISO,sistemas-operativos/powershell/capitulos/03-compara-colecciones-y-toma-decisiones.md,0,fuentes no detectadas por heurística
+AVISO,sistemas-operativos/powershell/capitulos/04-forma-registros-con-cadenas-y-objetos.md,0,fuentes no detectadas por heurística
+AVISO,sistemas-operativos/powershell/capitulos/05-filtra-objetos-y-exporta-csv.md,0,fuentes no detectadas por heurística
+AVISO,sistemas-operativos/powershell/capitulos/14-practica-avanzada-comando-de-revision-auditable.md,0,fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/01-introduccion.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/02-requisitos.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/03-consola-y-firmware.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/04-almacenamiento.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/05-prepara-microsd-en-windows.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/06-google-drive-y-win32-disk-imager.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/07-migra-tu-instalacion.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/08-transferencia-ftp.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/09-validacion-final.md,0,sin enlace identificable a pistas; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/10-solucion-de-problemas.md,0,sin enlace identificable a pistas; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/11-preguntas-frecuentes.md,0,sin enlace identificable a pistas
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/13-apps-y-carpetas.md,0,sin enlace identificable a pistas; estado de comprobación no detectado
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/14-retroarch-primera-prueba.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/15-nes-y-super-nintendo.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/16-game-boy-gbc-gba.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/17-sega-mega-drive.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/18-vita-db-y-dependencias.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/19-nintendo-64-daedalusx64.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/20-psp-adrenaline.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística; estado de comprobación no detectado
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/21-ps1-eboot.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/22-paquetes-licencias.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/23-neo-geo-finalburn-neo.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/24-retroflow-biblioteca.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/25-imagen-y-respaldo-nas.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; estado de comprobación no detectado
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/26-verifica-y-manten.md,0,sin enlace identificable a pistas; sin enlace identificable a rectificación; fuentes no detectadas por heurística
+AVISO,documentacion-tecnica/latex/capitulos/05-presenta-datos-en-tablas.md,0,vecino no enlazado: documentacion-tecnica/latex/capitulos/06-escribe-formulas-que-se-puedan-leer.md
+AVISO,sistemas-operativos/powershell/capitulos/05-filtra-objetos-y-exporta-csv.md,0,vecino no enlazado: sistemas-operativos/powershell/capitulos/06-reutiliza-un-calculo-con-un-modulo.md
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/11-preguntas-frecuentes.md,0,vecino no enlazado: videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md
+AVISO,videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md,0,vecino no enlazado: videojuegos-y-consolas/ps-vita-sd2vita/capitulos/11-preguntas-frecuentes.md

@@ -49,4 +49,6 @@ Las tres prácticas finales incluyen enunciados, pistas y soluciones separados. 
 
 **Prueba:** cambia de 3 a 5 cuadernos. Antes de ejecutar, anota el total esperado. Guarda el programa y la salida para comparar.
 
+**Piloto 3.0:** 18 capítulos revisados con tres prácticas por capítulo y [evaluaciones acumulativas](EVALUACIONES-ACUMULATIVAS.md). La ruta aspira a autonomía en scripts pequeños (nivel 2), no a una formación profesional completa. [Niveles de competencia](../../docs/educacion/NIVELES-DE-COMPETENCIA.md).
+
 **Comprobación:** los capítulos indican sus pruebas y el entorno donde se ejecutaron. La finalización editorial no equivale a la validación en todos los sistemas; revisa el estado indicado en cada capítulo.

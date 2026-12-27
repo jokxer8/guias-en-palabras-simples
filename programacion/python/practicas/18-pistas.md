@@ -2,11 +2,26 @@
 
 [← Volver a la práctica](../capitulos/18-practicas-avanzadas.md)
 
-1. Lee el primer registro para comparar el encabezado completo. No confundas un CSV vacío con uno que tiene encabezado sin datos.
-2. Usa una lista de códigos aceptados y otra de errores. Antes de leer posiciones, compara la longitud de la fila con dos.
-3. Limpia el código, convierte el segundo campo a una cantidad entera en otra variable, y comprueba que sea positiva. Si una fila falla, añade posición y motivo a la lista de errores; continúa el ciclo.
-4. Comprueba duplicados solo al final de las demás reglas. Agrega el código a la lista únicamente al aceptar la fila.
-5. Devuelve el informe al terminar; en el bloque principal, captura las excepciones de lectura antes de imprimir el resultado. Comprueba estados 0, 1 y 2.
-6. Para una prueba de unidad, crea un archivo en memoria con dos filas. Comprueba el diccionario devuelto. Para comprobar la ejecución completa, crea archivos físicos en una carpeta de práctica y observa el estado y la salida.
+## Fácil · Contrato
+
+1. Recuerda que una fila tiene campos y un encabezado establece sus nombres.
+2. ¿Qué ocurre si hay menos de dos campos?
+3. Haz una columna por condición; aplica el primer motivo que corresponda.
+4. Recorre los registros sin sumar los rechazados; anota posición y motivo.
+
+## Intermedia · Implementación
+
+1. Recupera funciones, listas y excepciones.
+2. ¿En qué momento debe considerarse aceptado un código?
+3. Ordena lectura, verificación de encabezado, recorrido, informe y estado.
+4. Usa `csv.reader`, una lista de códigos aceptados, otra de errores y devuelve el informe cuando termine el recorrido; usa pruebas de unidad para separar la regla de la lectura física.
+
+## Difícil · Reproducibilidad
+
+1. Un programa reproducible mantiene reglas y entrada constantes.
+2. ¿Qué evidencia distingue una repetición del mismo resultado de un cambio en el archivo?
+3. Conserva una copia y registra salida y estado de cada ejecución.
+4. Repite con el mismo CSV, compara ambos JSON, estados y contenidos; luego añade un caso que demuestre que un código inicialmente rechazado aún puede aceptarse.
+
 
 [Rectifica tu solución](18-rectifica-tu-solucion.md)

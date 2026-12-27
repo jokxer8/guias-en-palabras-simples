@@ -4,6 +4,8 @@
 
 Imagina que tienes dos proyectos de Python: uno funciona con una biblioteca antigua y el otro necesita una versión nueva. Si ambos usan las mismas bibliotecas instaladas para toda la computadora, un cambio puede romper el proyecto anterior. Hoy prepararás un espacio independiente para ejecutar programas de práctica sin cambiar la instalación habitual de Python.
 
+**Antes de empezar:** Capítulos 01 y 12: abre una terminal en una carpeta nueva y explica qué sucede al importar un módulo. Antes de leer: ¿cuál es la diferencia entre un archivo .py y el programa que lo ejecuta? ¿Qué ventaja tiene conservar archivos de código fuera de una carpeta de herramientas?
+
 ## Las piezas que vas a usar
 
 - El intérprete es el programa que lee y ejecuta tus instrucciones Python. Hasta ahora has llamado al que ya tienes instalado.
@@ -81,13 +83,27 @@ Un mismo archivo produjo dos respuestas porque fue ejecutado con intérpretes de
 
 Al iniciar un proyecto que tendrá dependencias propias o cuando quieras reproducir una práctica sin mezclar bibliotecas. Para scripts pequeños que solo usan bibliotecas estándar aún puede ser útil, aunque no siempre es necesario.
 
-### Práctica
+### Prácticas independientes
 
-Una compañera quiere practicar con un programa de conversión de horas a minutos sin interferir con otro proyecto. Crea una segunda carpeta vacía y un entorno independiente llamado `.venv`. Escribe un archivo que indique si está en un entorno virtual y muestre los minutos de dos horas usando una multiplicación por 60. Predice la salida antes de ejecutar con el intérprete de ese entorno. Después compara con el intérprete base. Explica qué parte cambia y por qué, sin modificar la instalación del sistema.
+Trabaja en carpetas de prueba y registra tu predicción antes de ejecutar. Los casos no requieren instalaciones nuevas ni datos reales.
+
+**Fácil · Inventario del entorno.** Una biblioteca necesita preparar un espacio de trabajo para un ejemplo de texto. En una carpeta nueva, crea un entorno llamado `.venv` sin descargar paquetes. Predice qué archivo de configuración encontrarás; registra la ruta elegida y comprueba que existe. Entrega captura o descripción de la comprobación, sin mostrar rutas personales. Se acepta si distingues carpeta de código e intérprete y explicas qué verifica el archivo, sin ejecutar nada global.
+
+**Intermedia · Conversión en dos entornos.** Una compañera quiere practicar con un programa de conversión de horas a minutos sin interferir con otro proyecto. Crea una segunda carpeta vacía y un entorno independiente llamado `.venv`. Escribe un archivo que indique si está en un entorno virtual y muestre los minutos de dos horas usando una multiplicación por 60. Predice la salida antes de ejecutar con el intérprete de ese entorno. Después compara con el intérprete base. Explica qué parte cambia y por qué, sin modificar la instalación del sistema.
+
+Entrega el archivo fuente y la comparación de ambos intérpretes. Se acepta si los minutos coinciden, registras rutas relativas y explicas la diferencia en el indicador.
+
+**Difícil · Diagnóstico de una guía de trabajo.** Una ficha anónima dice que el mismo programa devuelve valores distintos sobre aislamiento. En una segunda carpeta de práctica reproduce una comparación de dos intérpretes, elige cómo comprobar cuál se usó, registra ambos resultados y redacta una hipótesis y su prueba. No alteres el Python base, no instales pip ni cambies políticas. Entrega procedimiento, evidencia y explicación; se acepta si identificas dos entornos mediante sus prefijos y distingues un error de ruta de un resultado de aislamiento.
+
+**Autoevaluación:** indica si resolviste sin ayuda, con una pista, con varias, consultando solución o después de repetir. Explica qué regla te costó y a qué aprendizaje volverás.
+
+**Repaso posterior:** 24 h: explica qué demuestra `pyvenv.cfg`. 7 días: prepara una carpeta nueva y reconoce su intérprete sin copiar la guía. 30 días: documenta una reproducción de un programa usando dos intérpretes y justifica qué guardarías en Git.
 
 [Pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 
-**Verificación:** Python 3.12.16 en Linux: se crearon dos entornos físicos desechables sin pip; el ejemplo y la práctica mostraron `False` con el intérprete base y `True` con el del entorno (cuatro ejecuciones). Se comprobó el archivo `pyvenv.cfg` y que la práctica mantiene 120 minutos. Windows y macOS siguen pendientes. Sintaxis contrastada con documentación oficial.
+**Verificación de ejemplos y práctica original:** Python 3.12.16 en Linux: se crearon dos entornos físicos desechables sin pip; el ejemplo y la práctica mostraron `False` con el intérprete base y `True` con el del entorno (cuatro ejecuciones). Se comprobó el archivo `pyvenv.cfg` y que la práctica mantiene 120 minutos. Windows y macOS siguen pendientes. Sintaxis contrastada con documentación oficial.
+
+Las nuevas actividades se revisaron documentalmente; ejecución y validación con estudiantes pendientes.
 
 Fuente: [Documentación oficial del módulo venv](https://docs.python.org/3/library/venv.html) · [Entornos virtuales de Python](https://docs.python.org/3/tutorial/venv.html).
 

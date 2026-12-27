@@ -4,6 +4,12 @@
 
 Imagina que el programa de pedidos y el de inventario necesitan calcular etiquetas. Si ambos repiten la misma fórmula y mañana cambia, deberías corregir dos archivos. Puedes poner la fórmula en un archivo propio y utilizarla desde distintos programas. Hoy aprenderás a separar una función reutilizable de las instrucciones que muestran resultados, y a decidir cuándo se ejecutan estas últimas.
 
+## Antes de avanzar
+
+[Capítulo 06](06-divide-el-trabajo-en-funciones.md), [10](10-lee-una-tabla-csv.md) y [11](11-guarda-datos-en-json.md): ¿qué diferencia devolver un número y mostrarlo? ¿Qué indica `import`? ¿En qué carpeta guardas un programa de práctica?
+
+Intenta responder sin mirar la solución. Si no puedes, vuelve a la referencia y practica otro ejemplo.
+
 ## Las piezas que vas a usar
 
 - Un módulo es un archivo Python que reúne instrucciones y definiciones reutilizables. Ya empleaste los módulos `csv` y `json`. Ahora crearás uno propio, sin instalar nada.
@@ -12,6 +18,8 @@ Imagina que el programa de pedidos y el de inventario necesitan calcular etiquet
 - `calculos.etiquetas(4)` llama la función del módulo. El punto conecta el nombre del módulo con el de su función y el 4 dentro de los paréntesis es el argumento que le enviamos. Como en capítulos anteriores, `print("Etiquetas:", calculos.etiquetas(4))` recibe dos argumentos separados por una coma; primero un texto entre comillas y luego el resultado de la función. Los paréntesis internos corresponden a la función y los externos al mensaje.
 - Python crea un nombre especial `__name__` (dos guiones bajos a cada lado). Si ejecutas un archivo directamente, su valor es el texto `"__main__"`. Cuando lo importas desde otro archivo, en este caso su valor es `"calculos"`. No inventamos ni asignamos ese nombre; Python lo establece.
 - `if __name__ == "__main__":` pregunta si el archivo está siendo ejecutado directamente. `==` compara, no asigna, las dos cadenas. Los dos puntos abren un bloque y sus cuatro espacios de sangría indican qué instrucciones dependen de la condición. La función está fuera de ese bloque para que pueda existir en ambos casos. El bloque permite mostrar una prueba solo cuando ejecutamos directamente el módulo.
+
+- Usa siempre nombres de módulos propios que no coincidan con herramientas de Python (por ejemplo `csv.py`, `json.py`). No importes código desconocido: Python ejecuta instrucciones de nivel superior cuando lo carga. Para estas prácticas `from` no es necesario; mantenemos los nombres completos con `import` y punto. `>=` significa mayor o igual; `except ValueError` atiende la conversión fallida. `+=` actualiza un acumulador con la suma.
 
 ![Ejecutar calculos.py muestra su prueba; importarlo desde prepara_etiquetas.py deja disponible la función sin mostrar esa prueba.](../assets/mapa-12.svg)
 
@@ -53,7 +61,7 @@ import calculos
 print("Etiquetas:", calculos.etiquetas(4))
 ~~~
 
-Ejecuta `py prepara_etiquetas.py` o `python3 prepara_etiquetas.py`. Anticipa si aparecerá la línea de prueba del primer archivo.
+Antes de ejecutar, anticipa si aparecerá la línea de prueba del primer archivo. Ejecuta `py prepara_etiquetas.py` o `python3 prepara_etiquetas.py` y compara.
 
 ~~~text
 Etiquetas: 12
@@ -61,7 +69,15 @@ Etiquetas: 12
 
 Al importar `calculos`, Python prepara la función pero no ejecuta el bloque de prueba porque `__name__` vale `"calculos"`. Luego el programa principal llama la función y muestra 12, sin imprimir `Prueba: 6`. Si ambas líneas aparecen, comprueba que la instrucción de prueba tenga cuatro espacios dentro del bloque `if`, no a su mismo nivel.
 
-**Paso 3.** Cambia solo el número 4 por 0 en el segundo programa. Predice la salida: `Etiquetas: 0`. Después imagina que se requieren cuatro etiquetas por caja y modifica la fórmula únicamente en `calculos.py`. Recupera cuatro cajas en el programa principal y vuelve a ejecutarlo; debería devolver 16. No hay que copiar la fórmula.
+**Paso 3.** Cambia solo el número 4 por 0 en el segundo programa. Anota tu predicción antes de ejecutar. Después compara:
+
+<details><summary>Comprueba el caso cero</summary>
+
+`Etiquetas: 0`
+
+</details>
+
+Después imagina que se requieren cuatro etiquetas por caja y modifica la fórmula únicamente en `calculos.py`. Recupera cuatro cajas en el programa principal y vuelve a ejecutarlo; debería devolver 16. No hay que copiar la fórmula.
 
 Si aparece `ModuleNotFoundError`, comprueba el nombre real del archivo y que los dos programas estén juntos. Si aparece `AttributeError`, revisa si el módulo define una función con exactamente el nombre usado. En este ejemplo trabajamos con enteros no negativos; la función no verifica entradas negativas ni texto (puedes aplicar la validación del capítulo 09).
 
@@ -69,11 +85,37 @@ Si aparece `ModuleNotFoundError`, comprueba el nombre real del archivo y que los
 
 Cuando varias partes del programa comparten una regla o una tarea, o cuando separar responsabilidades facilita entender y comprobar el código. Un módulo sencillo no exige estructura complicada: empieza con archivos en la misma carpeta.
 
-### Práctica
+### Prácticas independientes
 
-Para una actividad escolar, cada participante necesita dos hojas. Escribe el módulo `materiales.py` con una función que calcule las hojas según participantes, y una prueba que muestre el resultado de tres participantes solo al ejecutar directamente el módulo. Escribe otro programa `prepara_clase.py` que importe el módulo, solicite el cálculo para cinco participantes y muestre el total. Anota las dos salidas esperadas antes de ejecutar. Verifica también cero participantes y demuestra que importar el módulo no muestra la prueba.
+Realiza cada reto en una carpeta de práctica nueva. Antes de ejecutar, escribe tu predicción; guarda el código y una tabla con caso, predicción, salida observada y decisión. Las soluciones y pistas están aparte: no las abras hasta intentar resolver.
 
-[Pistas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md)
+#### Fácil · Reutiliza una fórmula
+
+Una clase necesita dos hojas por participante. Construye `materiales.py` con una función; una prueba de 3 participantes aparece únicamente al ejecutarlo directamente. `prepara_clase.py` importa la función para 5 participantes.
+
+**Criterio de aceptación:** Entrega ambos archivos y salidas directa e importada, incluida la prueba con cero; no se debe imprimir la prueba directa al importar.
+
+#### Intermedia · Mantén una regla compartida
+
+Dos programas de salas calculan capacidad: cuatro personas por mesa. Escribe `capacidad.py` y dos consumidores independientes para 3 y 7 mesas; cambia el número por mesa a 5 solo en la función.
+
+**Criterio de aceptación:** Entrega los tres archivos, salidas antes/después y confirma que el módulo no imprime nada al ser importado. La fórmula no aparece en los consumidores.
+
+#### Difícil · Entrega un pequeño lector modular
+
+Un cliente ficticio quiere sumar cantidades positivas de un CSV de dos campos. Crea `reglas_pedidos.py` con una función que recibe una cantidad de texto y devuelve un entero no negativo o cero para texto incorrecto/negativo. `informe_pedidos.py` leerá `pedidos.csv` con `Pan,3`, `Vaso,mal`, `Taza,-1`, `Lápiz`, `Agua,2`; omite filas sin dos campos. El módulo no imprime al importar.
+
+**Criterio de aceptación:** Entrega los dos archivos, CSV y tabla de pruebas para 5 filas, archivo vacío y consulta de la función con cero. Declara que un valor inválido y cero no se distinguen bajo este contrato; no es apto para auditoría de errores.
+
+[Pistas progresivas](../practicas/12-pistas.md) · [Rectifica tu solución](../practicas/12-rectifica-tu-solucion.md)
+
+### Comprueba tu aprendizaje
+
+¿Puedes explicar la regla, anticipar una salida, modificar un dato, corregir un error y justificar por qué el resultado cumple el encargo? Registra si lo resolviste sin ayuda, con una pista conceptual, varias pistas, solución o después de repetir. Si no coincide, observa el síntoma, formula dos causas posibles, revisa la línea o dato correspondiente, cambia una cosa y prueba de nuevo. Si necesitas copiar el procedimiento, vuelve a practicar con otros datos.
+
+**Repaso acumulativo (propuesta):** En 24 h escribe un módulo y una llamada sin consultar. En 7 días separa entrada/salida de una regla de validación. En 30 días modifica una regla compartida en un pequeño proyecto y prueba ambos consumidores.
+
+**Validación 3.0 (27/12/2026):** 9 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente. Se conserva la comprobación histórica separada.
 
 **Verificación:** 10 comprobaciones satisfactorias con Python 3.12.16 en Linux, ejecutando los fragmentos con nombres de módulo simulados y usando importaciones de módulos en memoria (ejemplo, cero, modificación, práctica). No se verificó el descubrimiento físico de archivos ni Windows/macOS.
 

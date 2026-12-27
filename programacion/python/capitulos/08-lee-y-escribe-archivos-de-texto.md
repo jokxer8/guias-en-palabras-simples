@@ -4,6 +4,12 @@
 
 Hasta ahora el resultado se mostraba en la terminal. Si cierras la ventana, puedes perderlo. Hoy guardarás una nota con acentos y comprobarás que puedes recuperar su contenido. Crea una carpeta nueva de práctica y conserva allí el programa y su archivo de prueba; no utilices documentos reales.
 
+## Antes de avanzar
+
+[Capítulo 01](01-ejecuta-tu-primer-programa.md) (editor y terminal), [02](02-guarda-datos-y-calcula-un-resultado.md) (valores) y [06](06-divide-el-trabajo-en-funciones.md): predice qué queda al cerrar una terminal y qué diferencia hay entre mostrar una cadena y devolverla.
+
+Intenta responder sin mirar la solución. Si no puedes, vuelve a la referencia y practica otro ejemplo.
+
 ## Las piezas que vas a usar
 
 - `open("nota-practica.txt", "w", encoding="utf-8")` abre un archivo. Las comas separan nombre, modo y codificación. El punto en `.txt` forma parte del nombre del archivo. Sin ruta completa, Python busca desde la carpeta actual de la terminal.
@@ -11,6 +17,8 @@ Hasta ahora el resultado se mostraba en la terminal. Si cierras la ventana, pued
 - `encoding="utf-8"` indica por nombre la opción de codificación; aquí el signo igual no está asignando una variable. UTF-8 permite conservar letras como «á».
 - `with ... as archivo:` da al archivo abierto el nombre temporal `archivo` y lo cierra automáticamente al terminar el bloque. Los puntos suspensivos son una explicación abreviada; en el programa los sustituiremos por la llamada a `open()`. Los dos puntos abren el bloque y sus instrucciones llevan cuatro espacios.
 - El punto en `archivo.write()` o `archivo.read()` permite acceder a una acción del archivo. `write()` recibe el texto que va a guardar; `read()` no requiere argumentos y devuelve el contenido. `=` guarda ese resultado en una variable y `print()` lo muestra.
+
+- Una carpeta es un contenedor de archivos; la ruta señala dónde está guardado cada uno y la extensión `.txt` identifica normalmente texto. `\n` en una cadena representa un salto de línea, no dos caracteres visibles. `+` entre cadenas une textos. Para comparar texto puedes usar `==` y para convertir un número en texto, `str(numero)`. El modo `w` no agrega al final: siempre reemplaza. Crea una carpeta vacía distinta por reto.
 
 ![Escribe texto UTF-8 en una nota de prueba, cierra y vuelve a leer para comparar.](../assets/mapa-08.svg)
 
@@ -52,11 +60,37 @@ Abre la nota también en tu editor y compara el texto. Si aparece `FileNotFoundE
 
 Para conservar notas o informes pequeños. Nunca uses el modo `w` sobre un archivo original que quieras conservar.
 
-### Práctica
+### Prácticas independientes
 
-Guarda y recupera la frase «Préstamos: 7» en un archivo nuevo llamado `prestamos-practica.txt`. Abre la nota en tu editor y predice qué ocurrirá al cambiar 7 por 3 y ejecutar nuevamente en la misma carpeta. Compara con lo que contiene el archivo. Explica la diferencia entre reemplazar y agregar texto.
+Realiza cada reto en una carpeta de práctica nueva. Antes de ejecutar, escribe tu predicción; guarda el código y una tabla con caso, predicción, salida observada y decisión. Las soluciones y pistas están aparte: no las abras hasta intentar resolver.
 
-[Pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
+#### Fácil · Guarda una nota
+
+Escribe y recupera una nota nueva `visita.txt` con «Visita: miércoles». Entrega el archivo, el programa y la salida. Usa solo datos ficticios y una carpeta vacía.
+
+**Criterio de aceptación:** Comprueba la coincidencia exacta y que los acentos se conservan al abrir la nota en el editor.
+
+#### Intermedia · Guarda un informe de dos líneas
+
+Una actividad recibió 3 grupos de 4 personas. Calcula el total, guarda en `actividad.txt` dos líneas con número de grupos y total, y relee. Cambia solo el número de grupos a 2 y vuelve a ejecutar en la carpeta de prueba.
+
+**Criterio de aceptación:** Entrega dos observaciones, demuestra que no se duplican líneas y que el informe refleja el nuevo total.
+
+#### Difícil · Comprueba una entrega
+
+Un cliente ficticio pide conservar el texto «Ruta A: revisión» en `entrega.txt`. Crea una función que lo escriba, lea y compruebe la coincidencia exacta, devolviendo un resultado lógico. Ensaya «Ruta B: acción» con el mismo archivo de práctica.
+
+**Criterio de aceptación:** Entrega código y evidencia de dos comprobaciones, y explica por qué no reutilizarías este nombre en una carpeta de documentos reales.
+
+[Pistas progresivas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
+
+### Comprueba tu aprendizaje
+
+¿Puedes explicar la regla, anticipar una salida, modificar un dato, corregir un error y justificar por qué el resultado cumple el encargo? Registra si lo resolviste sin ayuda, con una pista conceptual, varias pistas, solución o después de repetir. Si no coincide, observa el síntoma, formula dos causas posibles, revisa la línea o dato correspondiente, cambia una cosa y prueba de nuevo. Si necesitas copiar el procedimiento, vuelve a practicar con otros datos.
+
+**Repaso acumulativo (propuesta):** En 24 h guarda una frase diferente sin mirar el ejemplo. En 7 días genera un resumen de una lista de pequeñas cantidades. En 30 días guarda, cierra, abre y compara una nota de otro contexto.
+
+**Validación 3.0 (27/12/2026):** 4 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente. Se conserva la comprobación histórica separada.
 
 **Verificación:** cinco comprobaciones de salida y contenido UTF-8, incluida la sustitución, ejecutadas en Linux con Python 3.12.16.
 

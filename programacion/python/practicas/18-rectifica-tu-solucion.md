@@ -112,3 +112,35 @@ class Pruebas(unittest.TestCase):
 El texto entre comillas simples se usa para que la comilla doble de CSV forme parte del contenido, sin cerrar la cadena Python. El caso de cantidades demuestra que un código inicialmente rechazado todavía puede aceptarse más tarde. Las pruebas no llaman a `principal` porque importan `revisar`; comprueban la regla. Para verificar el programa completo, ejecuta los siete casos físicos de la tabla, consulta el estado y guarda las salidas. Si cambia la regla de duplicados, cambia primero su caso de prueba.
 
 Verificación: cinco pruebas unitarias y diez ejecuciones físicas de la aplicación pasaron en Linux con Python 3.12.16. Se comprobó la repetición del caso mixto y la conservación exacta de los archivos CSV; Windows y macOS pendientes. Comprueba los resultados en tu propio entorno.
+
+
+## Criterios de rectificación y respuestas después de predecir
+
+Informe mixto:
+
+~~~json
+{
+  "validas": 2,
+  "invalidas": 5,
+  "total": 8,
+  "errores": [
+    {"registro": 4, "motivo": "duplicado"},
+    {"registro": 5, "motivo": "cantidad"},
+    {"registro": 6, "motivo": "codigo"},
+    {"registro": 7, "motivo": "cantidad"},
+    {"registro": 8, "motivo": "estructura"}
+  ]
+}
+~~~
+
+| Caso | Válidas | Inválidas | Total | Estado |
+|---|---:|---:|---:|---:|
+| Ejemplo mixto | 2 | 5 | 8 | 1 |
+| Encabezado y filas A01,3 / B02,5 | 2 | 0 | 8 | 0 |
+| Encabezado sin filas | 0 | 0 | 0 | 1 |
+| Archivo vacío | sin informe | | | 2 |
+| Encabezado `id,cantidad` | sin informe | | | 2 |
+| Archivo ausente | sin informe | | | 2 |
+| Encabezado correcto y comillas sin cerrar | sin informe | | | 2 |
+
+Caso de código inicialmente inválido: si luego aparece con cantidad válida, puede aceptarse; no debe entrar a la lista de códigos aceptados antes de cumplir todas las condiciones. Para verificar igualdad de informes conserva los dos resultados y compara las salidas y estados; compara también la copia del CSV y el original. El código de este archivo conserva la comprobación técnica anterior; los cambios de enunciado no constituyen una prueba pedagógica nueva.

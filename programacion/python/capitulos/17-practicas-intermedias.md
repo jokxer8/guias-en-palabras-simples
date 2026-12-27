@@ -4,6 +4,8 @@
 
 Ya sabes que un programa puede trabajar con varios datos, no solo con uno. En este capítulo vas a revisar listas de minutos de lectura, agrupar materiales por categoría y revisar un archivo de pedidos de práctica. La diferencia con las prácticas fáciles es que cada solución debe separar una regla del resto del programa mediante una función, y seguir trabajando cuando un dato individual no sea válido.
 
+**Antes de empezar:** Capítulos 05–09 y 12: explica qué conserva una lista, qué representa una clave de diccionario y cuándo usar una función. Antes de resolver, distingue un dato inválido dentro de una lista de un error de lectura que impide recorrerla.
+
 ## Las piezas que vas a usar
 
 - Una lista, escrita entre corchetes `[]`, guarda valores en orden. Sus elementos se separan con comas. Una lista vacía no es un error. Recupera el [capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md).
@@ -27,33 +29,33 @@ Para combinar decisiones, ciclos, estructuras de datos y manejo de errores en pe
 
 Prepara una carpeta nueva de práctica. Guarda cada reto en su propio archivo `reto1.py`, `reto2.py` o `reto3.py`. Anota los resultados esperados antes de ejecutar. Escribe en el editor y ejecuta desde la terminal de esa carpeta con `python3 -B reto1.py` en Linux/macOS o `py -B reto1.py` en Windows con iniciador configurado; cambia el nombre para los demás. La opción `-B` evita crear archivos de código compilado.
 
-#### Reto 1 · Minutos de lectura
+#### Fácil · Reto 1 · Minutos de lectura
 
 Una lista contiene textos que representan minutos diarios. Suma únicamente enteros mayores que cero y cuenta como inválido todo texto no convertible, cero o negativo. Devuelve ambos totales desde una función; no pidas una entrada interactiva. Cambia los datos de prueba, no la regla.
 
-| Datos | Suma | Inválidos |
-|---|---:|---:|
-| `["20", "15", "tres", "-5", "0"]` | 35 | 3 |
-| `["10", "5"]` | 15 | 0 |
-| `[]` | 0 | 0 |
-| `["mal", "7"]` | 7 | 1 |
+| Datos | Mi predicción | Resultado observado | Explicación |
+|---|---|---|---|
+| `["20", "15", "tres", "-5", "0"]` | | | |
+| `["10", "5"]` | | | |
+| `[]` | | | |
+| `["mal", "7"]` | | | |
 
-En el último caso, explica por qué el error de la primera vuelta no debe impedir sumar el siete.
+En el último caso, explica qué ocurre con el dato posterior al error y por qué el ciclo puede continuar.
 
-#### Reto 2 · Materiales por categoría
+#### Intermedia · Reto 2 · Materiales por categoría
 
 Recibes esta lista de categorías de materiales: `[" Papel ", "tinta", "papel", "", "TINTA"]`. Normaliza texto con espacios y mayúsculas; cuenta categorías en un diccionario, y cuenta textos vacíos por separado. Devuelve ambos resultados desde una función, sin modificar la lista inicial.
 
-| Datos | Grupos | Vacíos |
-|---|---|---:|
-| Lista indicada | papel: 2, tinta: 2 | 1 |
-| `["grapas", "GRAPAS"]` | grapas: 2 | 0 |
-| `[" ", ""]` | ninguno | 2 |
-| `[]` | ninguno | 0 |
+| Datos | Mi predicción | Resultado observado | Explicación |
+|---|---|---|---|
+| Lista indicada | | | |
+| `["grapas", "GRAPAS"]` | | | |
+| `[" ", ""]` | | | |
+| `[]` | | | |
 
 Antes de ejecutar, anota qué clave representa las dos formas de escribir una misma categoría. La salida de cada grupo debe mostrar su nombre y cantidad.
 
-#### Reto 3 · Pedidos de una actividad
+#### Difícil · Reto 3 · Pedidos de una actividad
 
 Crea un archivo `pedidos.txt` en la misma carpeta. Cada línea contiene la cantidad de materiales solicitados. Construye una función con este objetivo: recibe un grupo de líneas, acepta solo enteros mayores que cero y devuelve el número de pedidos válidos, el total de materiales y las líneas inválidas. La función principal debe distinguir archivo ausente o no legible, sin inventar resultados.
 
@@ -64,12 +66,12 @@ cinco
 0
 ~~~
 
-| Archivo de práctica | Pedidos | Total | Inválidos |
-|---|---:|---:|---:|
-| Ejemplo indicado | 2 | 5 | 2 |
-| Dos líneas: 1 y 4 | 2 | 5 | 0 |
-| Archivo vacío | 0 | 0 | 0 |
-| No existe | No hay totales; muestra «No pude leer pedidos.txt» | | |
+| Archivo de práctica | Mi predicción | Resultado observado | Explicación |
+|---|---|---|---|
+| Ejemplo indicado | | | |
+| Dos líneas: 1 y 4 | | | |
+| Archivo vacío | | | |
+| No existe | | | |
 
 No uses documentos reales. Si el archivo existe pero está vacío, eso es distinto de no poder abrirlo. Escribe una regla que permita demostrarlo.
 
@@ -77,13 +79,21 @@ No uses documentos reales. Si el archivo existe pero está vacío, eso es distin
 
 Cuando los datos llegan en grupos y necesitas revisar todos, incluso si ocurre un error en uno de ellos. Si una operación necesita ser indivisible, como un pago, no debes aplicar automáticamente esta regla de continuar.
 
-### Práctica
+### Entregables y criterios de aceptación
+
+Para cada reto entrega el archivo Python, las entradas de la tabla (y un caso nuevo), la predicción y las salidas observadas, con una explicación. No copies la solución ni uses datos reales. Se acepta si reproduce la regla indicada, contempla el límite y no trata una entrada inválida como válida. Completa una actividad antes de pasar a la siguiente.
 
 Los tres retos constituyen la práctica. Guarda tu código y una tabla de casos con el resultado esperado, observado y su explicación. Añade al menos un caso propio por reto. Si no coinciden, modifica una sola regla, vuelve a ejecutar y explica por qué cambió.
+
+**Autoevaluación:** indica si resolviste sin ayuda, con una pista, con varias, consultando solución o después de repetir. Explica qué regla te costó y a qué aprendizaje volverás.
+
+**Repaso posterior:** 24 h: predice qué sucede con una lista vacía. 7 días: agrupa categorías diferentes y recupera el caso de mayúsculas. 30 días: diseña una revisión de archivo con otra regla y explica por qué registrar errores separados mejora la decisión.
 
 [Pistas por reto](../practicas/17-pistas.md) · [Rectifica tu solución](../practicas/17-rectifica-tu-solucion.md)
 
 **Verificación (27 de diciembre):** 12 de 12 ejecuciones desde archivos de práctica físicos con Python 3.12.16 en Linux; cuatro casos por reto, incluida ausencia de archivo. En Windows y macOS la ejecución sigue pendiente.
+
+**Validación pedagógica:** pendiente de observación con estudiantes. Las comprobaciones técnicas conservadas corresponden al código de la solución, que no fue modificado en esta revisión.
 
 Fuentes: [Control de flujo](https://docs.python.org/3/tutorial/controlflow.html) · [Estructuras de datos](https://docs.python.org/3/tutorial/datastructures.html) · [Errores y excepciones](https://docs.python.org/3/tutorial/errors.html).
 

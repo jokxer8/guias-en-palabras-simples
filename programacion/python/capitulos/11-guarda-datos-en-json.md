@@ -4,6 +4,12 @@
 
 En el capítulo anterior leíste una tabla. Pero no todos los datos encajan cómodamente en filas: un pedido contiene un producto, su cantidad y quizás más adelante una lista de artículos. Si quieres guardar esos datos y recuperarlos en otro momento, JSON permite representar listas y campos con nombre en un archivo de texto. Hoy crearás un archivo de pedidos de una papelería ficticia, lo leerás y distinguirás una lista sin pedidos de un documento que no se puede leer.
 
+## Antes de avanzar
+
+[Capítulo 07](07-organiza-datos-con-listas-y-diccionarios.md), [09](09-entiende-los-errores-y-valida-entradas.md), [10](10-lee-una-tabla-csv.md): ¿qué diferencia hay entre una lista y un diccionario? ¿Qué revisas antes de convertir una cadena? ¿Por qué un registro de forma válida puede contener un dato incorrecto?
+
+Intenta responder sin mirar la solución. Si no puedes, vuelve a la referencia y practica otro ejemplo.
+
 ## Las piezas que vas a usar
 
 - JSON (notación de objetos de JavaScript) es un formato de texto, no un programa. Puedes usarlo desde Python sin aprender JavaScript. Un objeto JSON se encierra en llaves y tiene pares de nombre y valor; corresponde a un diccionario de Python. Una lista JSON se encierra en corchetes. En ambos casos la coma separa elementos y los dos puntos separan nombre y valor. Los textos JSON usan comillas dobles; los números no necesitan comillas. No pongas coma después del último elemento del documento JSON.
@@ -13,6 +19,8 @@ En el capítulo anterior leíste una tabla. Pero no todos los datos encajan cóm
 - `json.load(archivo)` hace el recorrido contrario: lee JSON y devuelve datos de Python. Guardamos ese resultado en la variable `datos` con `=`. Recuerda que `print("Pedidos:", len(datos))` muestra un texto y el número de elementos obtenido con `len`. La coma separa los dos argumentos que recibe `print`, no concatena cadenas.
 - `isinstance(datos, list)` pregunta si los datos son una lista. `list` es el nombre del tipo de dato, sin comillas; `isinstance` devuelve verdadero o falso. El `if` usa ese resultado para decidir si podemos contar pedidos; `else` atiende otras estructuras, como un diccionario. Esta comprobación solo reconoce el tipo de lista, no valida los campos internos.
 - `try` y `except` recuperan el capítulo 09. El primero delimita operaciones que pueden fallar; el segundo distingue el tipo de problema. `json.JSONDecodeError` es el error del módulo cuando el contenido no sigue la sintaxis JSON; `FileNotFoundError` indica un archivo ausente. Los dos puntos abren bloques y las líneas de cada bloque se desplazan cuatro espacios. El nombre con un punto indica que el error pertenece al módulo `json`.
+
+- `isinstance(registro, dict)` comprueba si un elemento es un diccionario. `in` comprueba claves; `and` exige las dos condiciones, por eso primero se comprueba el tipo y después la existencia de la clave. Un archivo JSON válido no garantiza datos correctos. Usa documentos ficticios y modo `x` para crearlos sin reemplazar otros. `+= 1` incrementa un contador.
 
 ![Una lista de Python se convierte en un archivo JSON y se recupera con load; una lectura puede encontrar una lista vacía o texto inválido.](../assets/mapa-11.svg)
 
@@ -87,11 +95,37 @@ Otros errores de acceso o codificación pueden detener el programa: no hay una c
 
 Al guardar pequeñas configuraciones sin secretos, preferencias o intercambiar datos conocidos con otra herramienta. No interpretes datos desconocidos como código; trabaja con documentos de tamaño limitado y valida los campos antes de usarlos para cálculos reales.
 
-### Práctica
+### Prácticas independientes
 
-Una biblioteca desea guardar sus estantes. Cada registro tendrá un nombre y una cantidad de libros. Crea dos registros ficticios en un documento nuevo `estantes.json`. Diseña dos programas: uno que solo pueda crear el documento una vez, y otro que muestre cuántos estantes hay. Antes de probar, anota las salidas esperadas para dos registros, una lista vacía y un documento cortado. Explica por qué un diccionario vacío no significa cero estantes en este diseño.
+Realiza cada reto en una carpeta de práctica nueva. Antes de ejecutar, escribe tu predicción; guarda el código y una tabla con caso, predicción, salida observada y decisión. Las soluciones y pistas están aparte: no las abras hasta intentar resolver.
 
-[Pistas](../practicas/11-pistas.md) · [Rectifica tu solución](../practicas/11-rectifica-tu-solucion.md)
+#### Fácil · Guarda un catálogo
+
+Crea un documento nuevo `salas.json` que guarde dos salas (Norte: 6 sillas y Sur: 4) como lista de registros con campos nombre y sillas. Entrega código de creación y lectura, y número de registros.
+
+**Criterio de aceptación:** Comprueba que el archivo conserva la estructura y no se sobrescribe al repetir.
+
+#### Intermedia · Distingue documentos
+
+Construye un lector de `inventario.json` que informe cuántos registros contiene si es una lista; distingue otro tipo, JSON inválido y archivo ausente. Ensaya `[1,2]`, `[]`, `{}`, `[` y sin archivo.
+
+**Criterio de aceptación:** Entrega tabla con los cinco casos, no tratarás un documento incorrecto como cero inventario.
+
+#### Difícil · Valida la estructura de un informe
+
+Una tienda recibe un JSON con `[{"producto":"A"},{"cantidad":3},"texto",{"producto":"B"}]` (JSON utiliza comillas dobles). El cliente solo quiere contar registros que sean diccionarios con la clave producto, no validar precios ni cantidades todavía. Rechaza documentos que no sean listas o no se puedan leer.
+
+**Criterio de aceptación:** Entrega un código de lectura, contadores y casos lista inicial, vacía, objeto e incompleto; explica qué no verifica el informe.
+
+[Pistas progresivas](../practicas/11-pistas.md) · [Rectifica tu solución](../practicas/11-rectifica-tu-solucion.md)
+
+### Comprueba tu aprendizaje
+
+¿Puedes explicar la regla, anticipar una salida, modificar un dato, corregir un error y justificar por qué el resultado cumple el encargo? Registra si lo resolviste sin ayuda, con una pista conceptual, varias pistas, solución o después de repetir. Si no coincide, observa el síntoma, formula dos causas posibles, revisa la línea o dato correspondiente, cambia una cosa y prueba de nuevo. Si necesitas copiar el procedimiento, vuelve a practicar con otros datos.
+
+**Repaso acumulativo (propuesta):** En 24 h describe dump y load sin ver el código. En 7 días revisa un JSON válido con campos ausentes. En 30 días recibe un formato estructurado distinto, define su contrato y comprueba los límites.
+
+**Validación 3.0 (27/12/2026):** 12 comprobaciones de proceso correctas con Python 3.12.16 en Linux a partir de los archivos de solución en carpetas temporales; se contrastaron las salidas y, cuando correspondía, errores deliberados o archivos. No certifica todas las variantes ni Windows/macOS. Observación pedagógica pendiente. Se conserva la comprobación histórica separada.
 
 **Verificación:** 16 comprobaciones satisfactorias con Python 3.12.16 en Linux, usando archivos simulados en memoria (ejemplo y práctica, UTF-8, modo x, lista vacía, JSON inválido, objeto y errores de archivo). No se verificó la escritura física ni Windows/macOS.
 

@@ -4,6 +4,8 @@
 
 Si un programa calcula cuántas etiquetas hacen falta para preparar paquetes, un número correcto en pantalla no garantiza que todas las cantidades funcionen. Hoy vas a escribir una prueba automática que compara lo que esperas con lo que devuelve tu función. Verás también una prueba fallida a propósito para aprender a localizar el error. No instalaremos ninguna biblioteca adicional.
 
+**Antes de empezar:** Capítulos 06, 12 y 13: define una función con return, descríbela sin ejecutarla, e identifica la carpeta donde se guardan el módulo y su prueba. ¿Qué diferencia hay entre imprimir y devolver un valor? ¿Por qué importar no debería ejecutar un programa completo?
+
 ## Las piezas que vas a usar
 
 - Una prueba es una comprobación con datos y un resultado esperado. En una prueba unitaria se comprueba una parte pequeña del programa, por ejemplo una función, sin depender de la entrada por teclado.
@@ -77,13 +79,27 @@ El informe debe mostrar una prueba con `FAIL`, una comparación que incluye `12 
 
 Cuando una regla de cálculo, validación o procesamiento de datos tiene resultados previsibles. Es útil repetir las pruebas después de cada modificación. Si más adelante necesitas rechazar números negativos, añade una regla de validación y una prueba explícita para ese caso.
 
-### Práctica
+### Prácticas independientes
 
-Cada caja contiene seis botellas. Escribe una función que devuelva el número de botellas de una cantidad de cajas y un archivo separado de pruebas. Comprueba dos cajas, cuatro cajas y ninguna. Calcula los valores esperados antes de escribir el código. Cambia después la fórmula a cinco botellas por error, ejecuta las pruebas y explica qué casos detectan el problema y cuál no. Corrige la fórmula y repite hasta obtener tres pruebas que pasan.
+Trabaja en carpetas de prueba y registra tu predicción antes de ejecutar. Los casos no requieren instalaciones nuevas ni datos reales.
+
+**Fácil · Cuadernos.** Una caja contiene ocho cuadernos. Escribe una función que calcule la cantidad de cuadernos para un número entero no negativo de cajas y una prueba separada para 0 y 3 cajas. Predice antes de ejecutar. Entrega ambos archivos y el informe; se acepta si ejecutaste exactamente dos pruebas y comparaste resultados sin escribir el cálculo en la expectativa.
+
+**Intermedia · Prueba de botellas.** Cada caja contiene seis botellas. Escribe una función que devuelva el número de botellas de una cantidad de cajas y un archivo separado de pruebas. Comprueba dos cajas, cuatro cajas y ninguna. Calcula los valores esperados antes de escribir el código. Cambia después la fórmula a cinco botellas por error, ejecuta las pruebas y explica qué casos detectan el problema y cuál no. Corrige la fórmula y repite hasta obtener tres pruebas que pasan.
+
+Entrega ambos archivos, los resultados de tres pruebas y la evidencia del fallo deliberado y su corrección. Se acepta si el caso cero y los positivos se interpretan correctamente.
+
+**Difícil · Diagnóstico independiente.** Una función de reparto debe devolver el costo de una cantidad de pases a 7 pesos cada uno. Recibes un informe de otro equipo: un caso de cero pases pasó, otro de tres pases falló, pero no consta si la regla o la expectativa era incorrecta. En una carpeta nueva construye tu propia función y tres pruebas (0, 3, 5), coteja en papel la regla y reproduce una discrepancia deliberada en un archivo auxiliar. Documenta qué comprobación distingue una regla errónea de una expectativa incorrecta, y deja el original intacto. Se acepta si el registro muestra un fallo detectado y la corrección comprobada.
+
+**Autoevaluación:** indica si resolviste sin ayuda, con una pista, con varias, consultando solución o después de repetir. Explica qué regla te costó y a qué aprendizaje volverás.
+
+**Repaso posterior:** 24 h: distingue FAIL, ERROR y cero pruebas. 7 días: crea dos pruebas de otra multiplicación y añade un límite. 30 días: diagnostica una discrepancia de una regla nueva sin consultar la solución.
 
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
-**Verificación:** Python 3.12.16 en Linux: se ejecutaron los seis grupos desde archivos físicos, con `-B` en carpeta nueva. De 15 casos, 12 pasaron y 3 fallaron deliberadamente con los resultados previstos; se repitieron después de corregir. También se comprobó la lógica en memoria. Durante el ensayo rápido inicial, el código compilado almacenado podía ocultar un cambio inmediato; se repitió sin generarlo. Windows/macOS pendientes.
+**Verificación de ejemplos y práctica original:** Python 3.12.16 en Linux: se ejecutaron los seis grupos desde archivos físicos, con `-B` en carpeta nueva. De 15 casos, 12 pasaron y 3 fallaron deliberadamente con los resultados previstos; se repitieron después de corregir. También se comprobó la lógica en memoria. Durante el ensayo rápido inicial, el código compilado almacenado podía ocultar un cambio inmediato; se repitió sin generarlo. Windows/macOS pendientes.
+
+Las nuevas actividades se revisaron documentalmente; ejecución y validación con estudiantes pendientes.
 
 Fuente: [unittest: documentación oficial de Python](https://docs.python.org/3/library/unittest.html).
 

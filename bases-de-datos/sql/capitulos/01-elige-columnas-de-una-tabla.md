@@ -2,51 +2,63 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## Elegir qué mostrar, sin borrar el resto
+## Elegir qué mostrar sin borrar el resto
 
-Imagina que preparas un cartel para el mostrador: cada libro necesita el título y si se presta, no el código interno. Las tres partes de la consulta son `SELECT` (qué columnas mostrar), `FROM` (en qué tabla buscarlas) y `ORDER BY` (cómo ordenar). La tabla sigue guardando todos sus datos.
+Imagina el cartel de una biblioteca: por cada libro quieres mostrar el título y si se puede prestar, no el código interno. Hoy aprenderás a elegir columnas sin cambiar los datos. **Antes:** prepara una sesión y una tabla ficticia en [la preparación de SQLite](../PREPARA-TU-ENTORNO.md). Recuerda: una fila es un libro; una columna es un atributo de ese libro.
 
-## ¿Por qué?
+| id | titulo | disponible |
+|---|---|---|
+| 3 | Mapa de lluvia | No |
+| 1 | Aves del barrio | Sí |
+| 2 | El río cercano | Sí |
 
-Una biblioteca necesita mostrar el título y si se puede prestar, sin mostrar sus códigos internos.
+SELECT indica qué columnas quieres recibir; FROM indica la tabla de origen; ORDER BY pide un orden según una columna. Si no indicas dirección, se usa ASC (ascendente); DESC invierte la dirección. Una coma separa nombres de columnas y el punto y coma termina la instrucción. El orden de las columnas de SELECT es independiente del orden de las filas.
 
-## ¿Para qué?
+## ¿Por qué y para qué?
 
-Entender que una fila representa un libro y que elegir columnas no elimina filas ni modifica los datos.
+Exponer solo lo necesario reduce información innecesaria. Elegir columnas no elimina filas ni modifica la tabla. Si quieres esconder ciertas filas, necesitarás un filtro: lo estudiaremos después.
 
 ## ¿Cómo?
 
 ![Tabla → columnas elegidas → lista ordenada](../assets/01-recorrido.svg)
 
-**Antes de ejecutar:** Lee primero la última línea: muestra `titulo` y `disponible`, pero ordena por `id`. Con los IDs 3, 1 y 2 de la preparación, señala en el papel qué libro saldrá primero y qué dos datos verás de él. `CREATE TEMPORARY TABLE` prepara un espacio para la sesión; `INSERT` carga los tres libros ficticios.
+Predice qué dos encabezados verás y qué título aparecerá primero. Luego escribe en SQLite (no en la terminal del sistema):
 
-En una sesión de práctica de SQLite, ejecuta la preparación una sola vez. Luego ejecuta la consulta final y compara su salida con tu predicción.
-
-```sql
-CREATE TEMPORARY TABLE libros (
-  id INTEGER PRIMARY KEY, titulo VARCHAR(60), disponible VARCHAR(2)
-);
-INSERT INTO libros (id, titulo, disponible) VALUES
-  (3, 'Mapa de lluvia', 'No'),
-  (1, 'Aves del barrio', 'Sí'),
-  (2, 'El río cercano', 'Sí');
+~~~sql
 SELECT titulo, disponible FROM libros ORDER BY id;
-```
+~~~
 
-**Resultado esperado:** En orden: Aves del barrio/Sí, El río cercano/Sí, Mapa de lluvia/No.
+El resultado debe contener tres filas, dos columnas y orden de id 1, 2, 3. Puedes ordenar por id sin mostrarlo. Si no coincide, revisa una cosa a la vez: si aparece «no such table», comprueba que preparaste la tabla en esta misma sesión; si dice «no such column», revisa el nombre de la columna, no crees otra tabla. El indicador ...> suele señalar una instrucción incompleta; añade el punto y coma después de comprobarla.
+
+Modifica únicamente el orden de las columnas en la selección y repite: predice qué cambia y qué no antes de ejecutarla.
 
 ## ¿Cuándo usarlo?
 
-Cuando necesitas un listado con lo necesario, sin pedir todas las columnas. Más adelante aprenderás a elegir filas con WHERE.
+Cuando necesitas un listado con solo los atributos pertinentes. No uses SELECT para borrar o editar; tampoco prometas orden si no incluyes ORDER BY.
 
-### Practica y comprueba
+## Prácticas independientes
 
-Invierte el orden de las columnas en SELECT y luego usa ORDER BY id DESC. Comprueba por separado qué cambia.
+Para las tres, trabaja en la misma sesión ficticia. Escribe la consulta, predice el resultado (encabezados, cantidad de filas y primer título si es posible), ejecuta y conserva consulta + salida en un archivo de texto o en papel. No modifiques filas ni uses conceptos aún no enseñados. Si estás en lectura, indica ese modo.
 
-[Pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
+| Nivel | Situación y objetivo | Criterio de aceptación |
+|---|---|---|
+| Fácil | Prepara el cartel de títulos: pide solo el título, en orden creciente de identificador. | Una columna, tres filas; no se muestran id ni disponibilidad. |
+| Intermedia | El préstamo requiere ver disponibilidad y título en ese orden, empezando por el identificador mayor. | Dos columnas, tres filas, orden de id descendente. |
+| Difícil | La persona encargada necesita dos informes: uno con códigos y títulos, otro con títulos y disponibilidad. Deben recorrer los libros en el mismo orden descendente. Explica cómo demostrar que la selección no cambió la base. | Dos consultas, mismo número y orden de filas; una evidencia adicional sin cambios de datos, explicación del porqué. |
 
-**Validación:** Ejecutado en SQLite 3.55.0: se comprobaron las filas y ambos órdenes.
+[Pistas progresivas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
+
+### Autoevaluación y repaso
+
+Marca si pudiste predecir los encabezados y el orden, resolver sin copiar y explicar por qué se conserva la tabla. Registra ayuda usada (sin ayuda / una pista / varias / solución / después de repetir).
+- 24 h: escribe una consulta que muestre solo id; predice el orden.
+- 7 días: vuelve a elaborar el cartel con columnas invertidas, sin mirar tu ejercicio; identifica cuál orden modifica qué.
+- 30 días: recibe una tabla distinta con tres columnas; formula una pregunta, decide qué mostrar y explica qué conocimientos posteriores necesitarías si quisieras omitir filas.
+
+**Validación:** ejemplo de la edición anterior ejecutado en SQLite 3.55.0 (filas y ambos órdenes); modificación editorial 3.0 contrastada con documentación oficial, ejecución de consultas documentada al cierre de este capítulo. Validación pedagógica pendiente.
 
 [Referencia oficial](https://www.sqlite.org/lang_select.html) · [Ver qué sigue](../PLAN-MAESTRO.md)
 
 **Siguiente:** [02 · Nombra columnas y entiende los tipos y NULL](02-nombra-columnas-tipos-y-null.md).
+
+**Comprobación 3.0 (27/12/2026):** SQLite 3.55.0 en Linux, cinco consultas de la rectificación ejecutadas sobre la preparación exacta en memoria; cinco resultados correctos y los tres registros originales intactos. Las órdenes de consola no se ejecutaron en esta comprobación. Validación pedagógica pendiente.

@@ -53,3 +53,36 @@ except ValueError:
 Repite las 13 entradas de las tablas y anota los resultados observados. Prueba un dato nuevo por reto. Si una comparación falla, cambia una sola regla a la vez y repite.
 
 Verificación: 13/13 entradas coincidieron en procesos independientes de Python 3.12.16 en Linux, tanto con código en memoria como desde los tres archivos físicos.
+
+
+## Resultados de las tablas (consulta después de predecir)
+
+### Reto 1
+
+| Entrada (escrita por el lector) | Resultado esperado |
+|---|---|
+| Ana | Hola, Ana |
+| Luis con dos espacios al inicio | Hola, Luis |
+| Solo espacios | Falta el nombre |
+
+### Reto 2
+
+| Meriendas | Bebidas | Resultado esperado |
+|---:|---:|---|
+| 2 | 3 | Total: 115 |
+| 0 | 0 | Total: 0 |
+| -1 | 2 | Cantidad inválida |
+| dos | 1 | Escribe números enteros |
+
+### Reto 3
+
+| Solicitud | Resultado esperado |
+|---:|---|
+| 3 | Restan: 9 |
+| 12 | Restan: 0 |
+| 13 | No hay suficientes turnos |
+| 0 | Cantidad inválida |
+| -2 | Cantidad inválida |
+| tres | Escribe un número entero |
+
+Si no coinciden, registra la primera discrepancia, comprueba la regla y repite el caso. La evidencia histórica sigue correspondiendo al código y casos originales, no a una observación de estudiantes.

@@ -87,3 +87,35 @@ else:
 El `else` del `try` solo se ejecuta cuando su bloque termina sin excepción. Así una lectura que falla después de varias líneas no imprime totales parciales. El archivo vacío sí se puede abrir y produce ceros. 
 
 Comprueba los doce casos de las tablas, incluye tus propios casos y explica las diferencias. Verificación: 12 de 12 procesos ejecutados en Linux con Python 3.12.16; Windows y macOS pendientes.
+
+
+## Resultados de las tablas (consulta después de predecir)
+
+### Reto 1
+
+| Datos | Suma | Inválidos |
+|---|---:|---:|
+| `["20", "15", "tres", "-5", "0"]` | 35 | 3 |
+| `["10", "5"]` | 15 | 0 |
+| `[]` | 0 | 0 |
+| `["mal", "7"]` | 7 | 1 |
+
+### Reto 2
+
+| Datos | Grupos | Vacíos |
+|---|---|---:|
+| Lista indicada | papel: 2, tinta: 2 | 1 |
+| `["grapas", "GRAPAS"]` | grapas: 2 | 0 |
+| `[" ", ""]` | ninguno | 2 |
+| `[]` | ninguno | 0 |
+
+### Reto 3
+
+| Archivo de práctica | Pedidos | Total | Inválidos |
+|---|---:|---:|---:|
+| Ejemplo indicado | 2 | 5 | 2 |
+| Dos líneas: 1 y 4 | 2 | 5 | 0 |
+| Archivo vacío | 0 | 0 | 0 |
+| No existe | No hay totales; muestra «No pude leer pedidos.txt» | | |
+
+Si no coinciden, registra la primera discrepancia, comprueba la regla y repite el caso. La evidencia histórica sigue correspondiendo al código y casos originales, no a una observación de estudiantes.

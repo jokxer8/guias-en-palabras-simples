@@ -47,3 +47,10 @@ Guarda como `verificador.py` junto a `etiquetas.txt` en una carpeta nueva.
 Si obtienes tres válidas, puede que aceptes cualquier texto no vacío. Primero limpia, después mide. Cuatro caracteres no significan que una etiqueta exista en un inventario real.
 
 Verificación: cuatro casos en procesos independientes con lectura simulada en Linux y cuatro ejecuciones adicionales desde archivos físicos; resultados y estados coincidieron.
+
+
+## Rectificación de las actividades fácil y difícil
+
+Fácil: tres líneas con nombres producen tres válidas, cero inválidas y estado 0; una línea de espacios produce cero válidas, una inválida y estado 1. Difícil: una lista legible con `AB12` y `ZZ99` pasa; con `Q1` sola, se rechaza; una lista vacía da cero y cero con estado 1; falta de archivo da diagnóstico sin totales y estado 2. Compara con el contrato y revisa nombre, ubicación y codificación antes de considerar cambios.
+
+Las actividades nuevas están revisadas documentalmente; aún no se han ejecutado como escenarios independientes ni observado con estudiantes. La evidencia técnica histórica corresponde a los ejemplos y práctica original.
