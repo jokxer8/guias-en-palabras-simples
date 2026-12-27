@@ -39,7 +39,7 @@ La coma dentro de las comillas es parte del saludo. El JavaScript generado se pa
 
 **3. Ruta local opcional.** Si tienes Node.js y el compilador TypeScript disponibles, crea una carpeta vacía de práctica y guarda el código en `hola.ts`. Consulta las [opciones oficiales de instalación](https://www.typescriptlang.org/download/) si te faltan; el Playground evita instalar. En una terminal situada en esa carpeta, escribe `tsc --version` para ver la versión del compilador y `node --version` para la del ejecutor. Dos guiones introducen una opción; `version` solicita la versión de la herramienta. Si el comando no se reconoce, no continúes por la ruta local; vuelve al Playground.
 
-Escribe `tsc hola.ts`, que solicita al compilador traducir el archivo. En una carpeta sin configuración adicional, aparecerá `hola.js`. Ejecuta `node hola.js`; la terminal muestra el saludo. No ejecutes un JavaScript anterior después de un fallo de compilación.
+Escribe `tsc --noEmitOnError hola.ts`. `--noEmitOnError` significa que el compilador no genera archivos nuevos si detecta errores. Si la orden termina correctamente, en esta carpeta aparecerá `hola.js`. Ejecuta `node hola.js` solo después de una compilación correcta; la terminal muestra el saludo. Si falla la compilación, no ejecutes un JavaScript anterior aunque siga en la carpeta.
 
 **4. Reconoce errores.** En el Playground quita temporalmente la comilla final, sin pulsar Run. Debe marcar el problema de escritura. Reponla y comprueba que desaparezca. Cambiar el saludo a otro texto válido no genera error, pero sí modifica el resultado.
 
@@ -53,8 +53,8 @@ Escribe un mensaje que diga `Listo para practicar`. Antes de ejecutar, indica qu
 
 [Ver pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 
-**Comprobación:** Node.js 24.24.0 mostró el saludo y las dos variantes de la práctica en memoria (3 comprobaciones de salida). No se ejecutó el compilador tsc ni el Playground; el diagnóstico y la generación del archivo están pendientes de comprobación.
+**Validación técnica parcial (comportamiento):** Node.js 24.24.0 mostró el saludo y las dos variantes de la práctica en memoria (3 comprobaciones de salida JavaScript). El ejemplo no contiene anotaciones de tipo. No se ejecutó el compilador tsc ni el Playground; la comprobación estática, el diagnóstico de escritura y la generación del archivo siguen pendientes.
 
-Fuentes: [TypeScript para principiantes](https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html) · [Primeros pasos con TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-tooling-in-5-minutes.html) · [Playground](https://www.typescriptlang.org/play).
+Fuentes: [TypeScript para principiantes](https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html) · [Primeros pasos con TypeScript](https://www.typescriptlang.org/docs/handbook/typescript-tooling-in-5-minutes.html) · [Playground](https://www.typescriptlang.org/play) · [noEmitOnError](https://www.typescriptlang.org/tsconfig/noEmitOnError.html).
 
 [← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-y-tipos-basicos.md)

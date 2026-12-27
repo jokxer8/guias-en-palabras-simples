@@ -28,3 +28,19 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 | 18 | Prácticas avanzadas | Organizar proyecto, comprobar tipos y probar comportamiento. | Pendiente | Síntesis 13–15 |
 
 Las prácticas finales serán distintas entre sí y tendrán pistas y soluciones en archivos separados. Las pendientes indican el orden de aprendizaje, no una fecha.
+
+## Registro de validación
+
+Revisión documental del 27 de diciembre de 2026 sobre los ocho capítulos publicados, sus 16 archivos de pistas y rectificación, nueve SVG, portada e índice. Los siguientes resultados corresponden a pruebas registradas en las publicaciones anteriores; no son nuevas ejecuciones de `tsc` ni evidencias de aprendizaje observado.
+
+| Tramo | Comportamiento ejecutado anteriormente | Compilación, diagnósticos estáticos y Playground |
+|---|---|---|
+| 01 | 3 salidas JavaScript en memoria, Node.js 24.24.0 | Pendientes |
+| 02 | 4 salidas con evaluación TypeScript sin comprobación de tipos, Node.js 24.24.0 | Pendientes |
+| 03–04 | 14 resultados equivalentes JavaScript en V8; total compartido | Pendientes |
+| 05–06 | 12 resultados equivalentes JavaScript en V8; total compartido | Pendientes |
+| 07–08 | 7 y 9 resultados equivalentes JavaScript en V8 | Pendientes |
+
+Antes de afirmar validación estática, registra la versión instalada de `tsc`, el archivo exacto probado, los casos válidos y los diagnósticos de los casos inválidos, con su estado de salida. Una ejecución de JavaScript solo demuestra el comportamiento bajo los datos comprobados. Node.js puede eliminar tipos durante su ejecución sin comprobarlos: [documentación oficial de Node.js 24](https://nodejs.org/docs/latest-v24.x/api/typescript.html). Para impedir emitir un archivo nuevo si hay errores, usa [`--noEmitOnError`](https://www.typescriptlang.org/tsconfig/noEmitOnError.html); no ejecutes un archivo antiguo tras un fallo.
+
+**Validación pedagógica:** pendiente. Los ocho capítulos contienen ejemplos, actividades y pistas/rectificación separadas. Todavía no se han establecido tres actividades independientes por capítulo con ayuda graduada, recuperación espaciada y evaluación acumulativa. La publicación y las pruebas registradas no demuestran una competencia profesional.
