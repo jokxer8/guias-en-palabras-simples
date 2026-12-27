@@ -4,6 +4,22 @@
 
 **Meta:** Señalar cuáles códigos están repetidos y distinguirlos de datos ausentes, manteniendo todas las filas de origen.
 
+## Antes de empezar: recupera y anticipa
+
+Usa Excel de escritorio para Windows y una copia propia .xlsm sin información real. No habilites macros ajenas ni modifiques configuración de seguridad; Excel web no ejecuta VBA.
+
+Sin consultar el capítulo anterior: Cómo recorres filas y manejas celdas vacías? Qué es igualdad de códigos? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** Trim comprueba si el código está vacío; CountIf cuenta coincidencias de códigos alfanuméricos sin distinguir mayúsculas y minúsculas; cuenta coincidencias antes de marcar, no borres filas; una celda vacía no representa código duplicado válido.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Antes de escribir
 
 Una recepción registra códigos de paquetes. Repetir un código puede significar que llegó dos veces o que se registró por error. No debemos decidir qué fila borrar sin saberlo. La macro contará coincidencias y escribirá un aviso en una columna reservada exclusivamente para la práctica.
@@ -24,7 +40,12 @@ Borrar coincidencias automáticamente puede perder datos válidos; distinguir un
 
 Para una auditoría inicial de códigos, mientras conservamos los valores originales para revisión humana.
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Rango original: códigos intactos → Vacío aparte; si hay más de 1, revisar → Salida separada: revisar coincidencias](../assets/mapa-08.svg)
+
+</details>
 
 ### ¿Cómo?
 
@@ -65,13 +86,34 @@ Sub MarcarCoincidencias()
 End Sub
 ~~~
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 Ejecuta desde el editor. En B2:B6 espera Revisar, Unico, Revisar, Sin codigo, Unico. Verifica que los cinco valores o huecos originales siguen en A2:A6. Cambia P01 de A4 por P04 y repite: A2 y A4 pasan a Unico. Solo sobrescribimos el resultado previo de la columna de salida de este libro de práctica; no hay eliminación de registros. La tabla tiene límite fijo para aprender el mecanismo: no supone detectar filas fuera de ese intervalo.
+
+</details>
 
 Si aparece error 9, comprueba el nombre Revision. Si una fila tiene caracteres especiales, no uses el conteo anterior como prueba de igualdad exacta; deberías definir otra comparación y validarla.
 
 ### ¿Cuándo usarlo?
 
 Al revisar un conjunto de identificadores bajo una regla de coincidencia conocida. Antes de retirar filas, hace falta confirmar qué define un duplicado real y preservar la evidencia.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | Códigos A1,A1,B2,vacío: marca coincidencias y vacío en columna libre. | Marca todas las coincidencias y clasifica vacío por separado, conservando columna fuente. |
+| Intermedio | Códigos M1,M2,M1,M3,M2,vacío: marca todos los miembros repetidos y únicos. | Los miembros de cada grupo se marcan y se distingue código único de ausencia. |
+| Difícil | En otra hoja ficticia escribe los códigos alfanuméricos A7, a7, B8 y una celda vacía. Comprueba qué coincidencias reconoce CountIf y registra cómo se diferencia el vacío; conserva intactos los datos originales. | Registra las coincidencias entre A7 y a7, el caso de B8 y la celda vacía por separado; demuestra que los valores originales permanecen iguales. |
+
+[Pistas progresivas](../practicas/08-pistas.md) · [Rectifica tus resultados](../practicas/08-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. Trim comprueba si el código está vacío; CountIf cuenta coincidencias de códigos alfanuméricos sin distinguir mayúsculas y minúsculas. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Práctica
 
@@ -85,3 +127,16 @@ En una hoja Matriculas ficticia registra A2:A7 con M11, M22, M11, M33, M22 y una
 Fuentes: [CountIf](https://learn.microsoft.com/en-us/office/vba/api/excel.worksheetfunction.countif) · [Range.Offset](https://learn.microsoft.com/en-us/office/vba/api/excel.range.offset) · [Índice](https://goalkicker.com/ExcelVBABook/). Se consultó el índice de GoalKicker como orientación editorial; ejemplos y diagramas originales.
 
 [← Capítulo 07](07-tablas-filtros-y-validacion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Formato condicional y rangos combinados
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.

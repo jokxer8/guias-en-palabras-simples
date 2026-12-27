@@ -4,6 +4,22 @@
 
 **Meta:** Leer dos celdas de una hoja propia, acceder por posición o dirección y reconocer un rango con nombre.
 
+## Antes de empezar: recupera y anticipa
+
+Usa Excel de escritorio para Windows y una copia propia .xlsm sin información real. No habilites macros ajenas ni modifiques configuración de seguridad; Excel web no ejecuta VBA.
+
+Sin consultar el capítulo anterior: Qué distingue dato texto y número? Dónde se escribe el procedimiento? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+
+**Piezas que necesitas reconocer.** Range("A1") identifica celda por dirección, Cells(fila,columna) por números empezando en 1; .Value lee valor. ThisWorkbook identifica libro con macro.
+
+Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
+
+| Entrada o condición | Mi predicción | Observado después | Explicación de la diferencia |
+|---|---|---|---|
+| Caso inicial |  |  |  |
+| Una condición distinta |  |  |  |
+| Caso límite o fallo |  |  |  |
+
 ## Antes de escribir
 
 En casa llevas una lista de cajas de archivadores. En Excel tienes una cantidad en A1 y otra en A2. Hasta ahora habíamos guardado los datos directamente en VBA. Hoy aprenderás a leer esos valores desde la hoja, sin modificarlos. Así podrás cambiar las cifras en Excel sin volver a redactar la macro.
@@ -25,7 +41,12 @@ Una macro debe saber de qué hoja toma los datos. Depender de la selección acti
 
 Para consultar datos de una hoja concreta y usar sus valores en un cálculo.
 
+<details>
+<summary>Abre el recorrido visual después de anotar tu predicción</summary>
+
 ![Hoja Prueba → A1 y A2 → rango con nombre → leer sin escribir](../assets/mapa-03.svg)
+
+</details>
 
 ### ¿Cómo?
 
@@ -52,13 +73,34 @@ Sub LeerCajas()
 End Sub
 ~~~
 
+<details>
+<summary>Abre después de registrar tu predicción</summary>
+
 Sitúa el cursor en LeerCajas y ejecuta. Espera dos mensajes: A1 más A2: 12, y Primera por nombre: 7. Antes de ejecutar otra vez, cambia A1 manualmente a 9 y predice la salida: 14 y 9. La macro no cambia celdas.
+
+</details>
 
 Si el editor indica «Subíndice fuera del intervalo» al buscar Prueba, revisa el nombre de la pestaña; si señala Range al buscar PrimeraCaja, revisa el nombre y su referencia. Si una celda contiene texto no convertible, CLng puede producir un error de tipo; devuelve los enteros de práctica. No cambies la seguridad de macros para resolver errores.
 
 ### ¿Cuándo usarlo?
 
 Cuando quieras leer parámetros de una hoja de cálculo, usar referencias claras y evitar que una macro dependa de qué hoja tienes abierta.
+
+## Tres retos independientes
+
+Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No leas las soluciones hasta haber documentado tu predicción. Para cada actividad conserva instrucciones propias, datos de entrada, resultado observado y una breve explicación. Evalúa tanto el caso normal como la condición indicada; no uses datos reales.
+
+| Reto | Situación, datos y restricciones | Entregable y aceptación |
+|---|---|---|
+| Fácil | En hoja propia, escribe 2 en A1 y 6 en A2; lee y muestra suma. | Suma los valores de ambas celdas y registra dirección de origen. |
+| Intermedio | En B1=7,B2=5, nombra B1 como Inicio; lee por nombre y B2 por Cells. | La referencia nombrada y Cells apuntan a los datos indicados y permiten comprobar suma. |
+| Difícil | En copia nueva compara A1=1 y B1=4; cambia solo B1 por 9 y verifica que lectura de A1 no cambia ni se alteran celdas. | Al variar B1, el resultado de A1 permanece igual y ninguna celda se modifica mediante código. |
+
+[Pistas progresivas](../practicas/03-pistas.md) · [Rectifica tus resultados](../practicas/03-rectifica-tu-solucion.md)
+
+**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
+
+**Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. Range("A1") identifica celda por dirección, Cells(fila,columna) por números empezando en 1. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
 ### Práctica
 
@@ -72,3 +114,16 @@ En tu hoja propia coloca 4 en B1 y 8 en B2, llama SegundaLista al rango B1 y cre
 Fuentes: [Worksheet.Range](https://learn.microsoft.com/en-us/office/vba/api/excel.worksheet.range) · [Worksheet.Cells](https://learn.microsoft.com/en-us/office/vba/api/excel.worksheet.cells) · [ThisWorkbook](https://learn.microsoft.com/en-us/office/vba/api/excel.application.thisworkbook) · [Set](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/set-statement). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; los ejemplos y diagramas son originales.
 
 [← Capítulo 02](02-variables-y-funciones-sencillas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 04](04-decisiones-y-arreglos.md)
+
+
+## Cierre y seguimiento
+
+- Explica con tus palabras el motivo de la decisión que tomaste.
+- Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
+- Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
+- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
+- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
+- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
+
+La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
