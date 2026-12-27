@@ -28,7 +28,7 @@ Papel y lápiz o un editor. No necesitas instalar un lenguaje.
 
 ## Una prueba para aterrizarlo
 
-Con 11 cuadernos y paquetes de 4, escribe primero la entrada y luego las dos preguntas: cuántos paquetes salen y cuántos cuadernos sobran. Deben salir 2 paquetes y sobrar 3.
+Con 11 cuadernos y paquetes de 4, escribe primero la entrada y luego las dos preguntas: cuántos paquetes salen y cuántos cuadernos sobran. Predice el resultado y comprueba tu regla en el capítulo 01, sin consultar la solución antes.
 
 **Evidencia que puedes guardar al terminar:** Una traza con entradas, pasos y salida; luego dos estrategias de búsqueda comparadas con el mismo conjunto de datos.
 
