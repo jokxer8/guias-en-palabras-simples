@@ -2,30 +2,79 @@
 
 [← Capítulo](../capitulos/10-lee-una-tabla-csv.md) · [Pistas](10-pistas.md)
 
-Archivo `prestamos.csv`:
+Consulta después de intentar el reto. No se exige copiar este código: compara las reglas, las pruebas y la explicación. Si cambias un dato, anticipa primero el resultado y vuelve a probar.
 
-~~~csv
-Atlas,1
-Mapa,
-Libro,5
-~~~
+## Fácil · Revisa préstamos
 
 ~~~python
 import csv
-
-correctas = 0
-incompletas = 0
-
-with open("prestamos.csv", "r", encoding="utf-8", newline="") as archivo:
-    lector = csv.reader(archivo)
-    for fila in lector:
-        if len(fila) == 2 and fila[0] != "" and fila[1] != "":
-            correctas = correctas + 1
+bien = 0
+mal = 0
+with open('prestamos.csv', 'r', encoding='utf-8', newline='') as archivo:
+    for fila in csv.reader(archivo):
+        if len(fila) == 2 and fila[0] != '' and fila[1] != '':
+            bien += 1
         else:
-            incompletas = incompletas + 1
-
-print("Correctas:", correctas)
-print("Incompletas:", incompletas)
+            mal += 1
+print(bien, mal)
 ~~~
 
-Resultado: dos correctas y una incompleta. La suma es tres. Si agregas `Diccionario,3,otra`, la salida será dos y dos porque hay tres campos en la última fila. Una coma entre comillas no separa campos: `"Historia, tomo 2",1` se interpretaría como dos campos y aumentaría el contador de correctas. La condición verifica estructura y ausencia de campos vacíos, no el valor numérico de los préstamos.
+**Comparación:** 2 1; al añadir tres campos, 2 2; al añadir `"Historia, tomo 2",1`, 3 2.
+
+## Intermedia · Suma cantidades
+
+~~~python
+import csv
+total = 0
+rechazos = 0
+with open('comedor.csv', 'r', encoding='utf-8', newline='') as archivo:
+    for fila in csv.reader(archivo):
+        if len(fila) != 2 or fila[0].strip() == '':
+            rechazos += 1
+        else:
+            try:
+                cantidad = int(fila[1])
+                if cantidad > 0:
+                    total += cantidad
+                else:
+                    rechazos += 1
+            except ValueError:
+                rechazos += 1
+print(total, rechazos)
+~~~
+
+**Comparación:** 6 4; archivo vacío 0 0. No convertir antes de comprobar evita IndexError.
+
+## Difícil · Conserva un registro de revisión
+
+~~~python
+import csv
+def resumen(nombre):
+    estructura = 0
+    invalidas = 0
+    validas = 0
+    with open(nombre, 'r', encoding='utf-8', newline='') as archivo:
+        for fila in csv.reader(archivo):
+            if len(fila) != 2 or fila[0].strip() == '':
+                estructura += 1
+            else:
+                try:
+                    cantidad = int(fila[1])
+                    if cantidad < 0:
+                        invalidas += 1
+                    else:
+                        validas += 1
+                except ValueError:
+                    invalidas += 1
+    return estructura, invalidas, validas
+try:
+    print(resumen('libros.csv'))
+except FileNotFoundError:
+    print('Archivo ausente')
+~~~
+
+**Comparación:** (1, 1, 3); una fila de tres campos produce (2, 1, 3). El archivo ausente solo muestra el aviso.
+
+Si el resultado difiere, revisa qué paso no satisface el criterio y prueba nuevamente con los mismos datos. Una alternativa es válida si respeta los mismos casos, límites y restricciones.
+
+**Verificación (27/12/2026):** 8 comprobaciones de proceso correctas en Linux con Python 3.12.16; otras variantes y pedagogía pendientes.

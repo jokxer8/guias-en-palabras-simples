@@ -1,10 +1,97 @@
-# Pistas · Capítulo 11
+# Pistas progresivas · Capítulo 11
 
-[← Volver al capítulo](../capitulos/11-guarda-datos-en-json.md) · [Rectifica tu solución](11-rectifica-tu-solucion.md)
+[← Capítulo](../capitulos/11-guarda-datos-en-json.md)
 
-1. Una lista contiene los registros; cada registro es un diccionario con dos campos.
-2. Usa el modo x para una primera escritura, no para modificar archivos existentes.
-3. Lee el documento en un segundo programa y verifica que el tipo sea lista antes de contar.
-4. La lista vacía es válida. El texto cortado no lo es. Un diccionario vacío tiene otro tipo.
+Abre una pista a la vez y vuelve a intentarlo antes de pasar a la siguiente. Registra la ayuda utilizada.
 
-Antes de mirar la solución, anota el mensaje previsto para cada caso.
+## Fácil · Guarda un catálogo
+
+<details>
+<summary>Pista 1</summary>
+
+Una lista agrupa registros.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+¿Qué tipo representa cada sala?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Crea una lista de dos diccionarios, escribe y luego lee.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+`json.dump` en modo x; `json.load` en modo r.
+
+</details>
+
+## Intermedia · Distingue documentos
+
+<details>
+<summary>Pista 1</summary>
+
+Validez sintáctica y tipo son distintos.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+¿Qué error produce un JSON cortado?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Comprueba el tipo tras la lectura; separa los errores.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+`json.load`, `isinstance(datos, list)`, excepciones concretas.
+
+</details>
+
+## Difícil · Valida la estructura de un informe
+
+<details>
+<summary>Pista 1</summary>
+
+Una lista válida puede contener distintos tipos.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+¿Antes de buscar una clave qué tipo necesitas?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Cuenta elementos aceptados/rechazados solo cuando el documento sea una lista.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Dentro del recorrido prueba `isinstance(registro, dict) and 'producto' in registro`.
+
+</details>
+
+[Rectifica tu solución](11-rectifica-tu-solucion.md)

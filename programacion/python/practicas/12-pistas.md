@@ -1,8 +1,97 @@
-# Pistas · Capítulo 12
+# Pistas progresivas · Capítulo 12
 
-[← Volver al capítulo](../capitulos/12-separa-un-programa-en-modulos.md) · [Rectifica tu solución](12-rectifica-tu-solucion.md)
+[← Capítulo](../capitulos/12-separa-un-programa-en-modulos.md)
 
-1. La regla recibe el número de participantes y devuelve el doble.
-2. Define la función fuera del bloque que comprueba __name__.
-3. La prueba de tres participantes se muestra solo en el modo principal.
-4. El segundo programa importa materiales (sin extensión) y llama la función mediante un punto. Cambia el argumento a cero para verificar que el cálculo no depende de un valor fijo.
+Abre una pista a la vez y vuelve a intentarlo antes de pasar a la siguiente. Registra la ayuda utilizada.
+
+## Fácil · Reutiliza una fórmula
+
+<details>
+<summary>Pista 1</summary>
+
+Una función devuelve el valor al que la llama.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+¿Cómo distingue Python el archivo ejecutado directamente?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Mantén la función fuera del bloque de prueba.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+`if __name__ == '__main__'` condiciona la impresión.
+
+</details>
+
+## Intermedia · Mantén una regla compartida
+
+<details>
+<summary>Pista 1</summary>
+
+Compartir reglas evita copias divergentes.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+¿Qué archivo debe modificarse cuando cambie la regla?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Define la función una vez, llama desde dos programas.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+`import capacidad`, luego usa punto para llamar a la función.
+
+</details>
+
+## Difícil · Entrega un pequeño lector modular
+
+<details>
+<summary>Pista 1</summary>
+
+Combina funciones, archivos y conversión.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+¿Qué responsabilidad tiene cada archivo?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Regla numérica aislada; lector solo maneja registros de dos campos.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+`import csv` y `import reglas_pedidos`; llama a la regla dentro del recorrido.
+
+</details>
+
+[Rectifica tu solución](12-rectifica-tu-solucion.md)
