@@ -1,16 +1,35 @@
 # 07 · Rectifica tu solución
 
-[Volver al capítulo](../capitulos/07-distingue-una-salida-de-un-error.md) · [Pistas](./07-pistas.md)
+[Capítulo](../capitulos/07-distingue-una-salida-de-un-error.md) · [Pistas](07-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Existencia</summary>
+
+Ruta existente con «Hola» devuelve Hola; ausente da excepción capturada. No diagnostiques únicamente por ausencia de texto; registra entrada.
+
+</details>
+
+<details>
+<summary>Intermedia · Vacío</summary>
+
+Vacío existe y produce cero texto; ausente no existe y produce error al leer. Si ambos se clasifican ausencia, separa Test-Path y lectura.
+
+</details>
+
+<details>
+<summary>Difícil · Tres estados</summary>
+
+n: OK, v: existe vacío, x: error capturado/no existe. Si v no produce salida, no lo marques como error. Coteja archivos conservados.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
 
 `$estado = Get-EstadoLectura -Ruta $ausente -Verbose; $estado` muestra mensajes del flujo detallado y el estado «no legible». No dependas del idioma del mensaje de error.
 
+</details>
 
-## Rectificación de los tres retos 3.0
-
-Lectura de nota y vacío puede tener éxito; ausente falla. Estado no depende de que texto sea vacío. -ErrorAction Stop permite catch; cada ruta temporal es independiente.
-
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
-
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
-
-[Regresa al enunciado](../capitulos/07-distingue-una-salida-de-un-error.md)
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

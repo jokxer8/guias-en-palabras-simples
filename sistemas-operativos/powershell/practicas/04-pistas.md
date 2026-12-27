@@ -1,38 +1,98 @@
-# 04 · Pistas
+# 04 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/04-forma-registros-con-cadenas-y-objetos.md) · [Rectificación](04-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Nombre
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué diferencia hay entre variable texto y objeto con varias propiedades?
+Trim elimina espacios en los extremos.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Comillas simples evitan interpolar $, dobles la permiten. .Trim() quita extremos. [pscustomobject] y @{ } construyen un objeto; el punto accede a propiedades, -lt compara menor.
+Norte 4 llega al mínimo 5?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Separa original, nombre limpio, cantidad y estado.
 
 </details>
 
-No consultes la [rectificación](./04-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Crea objeto con nombre.Trim() y condición $cantidad -lt $minimo.
+
+</details>
+
+## Intermedia · Igualdad
+
+<details>
+<summary>Pista 1</summary>
+
+Llegar al mínimo no es estar debajo.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Taller con 5 y mínimo 5 cumple?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Compara registros 5 y 4 manteniendo zona Centro.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Evalúa -lt 5 y etiqueta resultado; modifica solo cantidad en copia.
+
+</details>
+
+## Difícil · Dos fichas
+
+<details>
+<summary>Pista 1</summary>
+
+Nombre igual no implica cantidad igual.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué pasa con 0 y 9 si el mínimo es 3?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Dibuja dos filas con mismos nombres y zona, marcas distintas.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Construye objetos de salida con marca por fila a partir de su cantidad.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

@@ -1,38 +1,98 @@
-# 07 · Pistas
+# 07 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/07-distingue-una-salida-de-un-error.md) · [Rectificación](07-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Existencia
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué resultado puede devolver una función? Cuándo aparece un error?
+Test-Path consulta presencia; Get-Content lee.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. try/catch trata errores terminantes; -ErrorAction Stop convierte error no terminante en terminante para poder capturarlo; Test-Path verifica existencia y Get-Content intenta leer el contenido; son comprobaciones distintas.
+Una nota de texto y ruta inexistente tienen la misma salida?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Primero comprueba existencia y luego registra lectura y error.
 
 </details>
 
-No consultes la [rectificación](./07-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Usa Get-Content -LiteralPath ruta -ErrorAction Stop dentro de try; recoge $_ en catch.
+
+</details>
+
+## Intermedia · Vacío
+
+<details>
+<summary>Pista 1</summary>
+
+Archivo vacío no implica ruta ausente.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Test-Path en archivo vacío devuelve qué estado?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza tabla existe, contenido observado, error capturado.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Prueba ambas rutas individualmente, no reutilices salida de una en otra.
+
+</details>
+
+## Difícil · Tres estados
+
+<details>
+<summary>Pista 1</summary>
+
+La observación debe distinguir resultado de diagnóstico.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+n.txt contiene OK, v.txt vacío y x.txt ausente: cómo se clasifican?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Reserva una fila para cada caso, separa texto y error.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Ejecuta tres lecturas con Stop/catch, registra contenido o mensaje de error.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

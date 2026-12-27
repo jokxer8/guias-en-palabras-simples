@@ -1,38 +1,98 @@
-# Pistas · Reconoce la consola y sus objetos
+# 01 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/01-reconoce-la-consola-y-sus-objetos.md) · [Rectificación](01-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Tamaños
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué es archivo y carpeta? En qué se distingue texto de propiedad?
+Length mide bytes, no letras ni caracteres.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. $ introduce variable, el punto representa carpeta actual, -LiteralPath no interpreta comodines, coma separa propiedades; la barra vertical entrega objetos al siguiente cmdlet.
+Cuántos bytes hay en vacio.txt y nota.txt del ejercicio?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Anota dos filas nombre y longitud esperada antes de usar la consola.
 
 </details>
 
-No consultes la [rectificación](./01-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Une Get-ChildItem -LiteralPath . -File con Sort-Object Name y Select-Object Name,Length mediante tuberías.
+
+</details>
+
+## Intermedia · Proyección
+
+<details>
+<summary>Pista 1</summary>
+
+Select-Object elige propiedades, no cambia el fichero.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Al agregar z.txt, cuál queda último al ordenar por Name?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Predice tres nombres y compara con tabla que incluye Length.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Cambia únicamente Select-Object Name,Length a Select-Object Name.
+
+</details>
+
+## Difícil · Inventario
+
+<details>
+<summary>Pista 1</summary>
+
+PSVersionTable registra versión; longitud no acredita contenido.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Define a.txt con AB, b.txt con XYZ y c.txt vacío.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Conserva dos evidencias: versión y filas del inventario.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Consulta PSVersionTable y después lista propiedades; contrasta manualmente cada nombre.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

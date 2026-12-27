@@ -1,16 +1,35 @@
 # 05 · Rectifica tu solución
 
-[Volver al capítulo](../capitulos/05-filtra-objetos-y-exporta-csv.md)
+[Capítulo](../capitulos/05-filtra-objetos-y-exporta-csv.md) · [Pistas](05-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Tope</summary>
+
+X y Z, dos elementos. Si solo X, usaste -lt; si incluye Y, revisa la dirección de comparación.
+
+</details>
+
+<details>
+<summary>Intermedia · Exportación</summary>
+
+CSV tiene A, B y dos filas de datos; C excluido. No cuentes encabezado como fila. Registra ruta, y no fuerces sobreescritura.
+
+</details>
+
+<details>
+<summary>Difícil · Comparación</summary>
+
+Dos y cuatro filas. Una comparación textual puede colocar 10 antes de 5; convierte y contrasta simultáneamente el origen (cuatro registros).
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
 
 Usa `Where-Object { $_.Cantidad -le 5 }` y añade `$releidos.Nombre` al final. Verifica `Filas: 2`; la lista de nombres debe mostrar Papel y Tijeras, en ese orden. Lápices no se exporta.
 
+</details>
 
-## Rectificación de los tres retos 3.0
-
-X/Z pasan; A/B pasan. Con 0,5,6,10, tope5 devuelve 2, tope10 devuelve 4. Import-Csv lee texto; convierte cantidad al comparar numéricamente. No sobrescribas archivos.
-
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
-
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
-
-[Regresa al enunciado](../capitulos/05-filtra-objetos-y-exporta-csv.md)
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

@@ -1,12 +1,14 @@
 # 01 · Reconoce la consola y sus objetos
 
+[Preparación inicial: lectura o laboratorio](../PREPARA-TU-ENTORNO.md)
+
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## Antes de empezar: recupera y anticipa
+## Antes de empezar: observa y anticipa
 
 Abre PowerShell 7 en una carpeta temporal propia. No uses archivos reales, privilegios adicionales ni cambios de perfil. Si falta un módulo, deja la ejecución pendiente.
 
-Sin consultar el capítulo anterior: Qué es archivo y carpeta? En qué se distingue texto de propiedad? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+Antes de conocer la herramienta, piensa en una situación cotidiana: Un archivo tiene propiedades; seleccionar qué mostrar no lo modifica. No necesitas recordar ninguna lección técnica previa. Escribe qué sabes y qué preguntas tienes.
 
 **Piezas que necesitas reconocer.** $ introduce variable, el punto representa carpeta actual, -LiteralPath no interpreta comodines, coma separa propiedades; la barra vertical entrega objetos al siguiente cmdlet.
 
@@ -89,7 +91,6 @@ Predice el tamaño de un archivo vacío antes de mirar la tabla y explica por qu
 
 [Referencia oficial](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.management/get-childitem) · [Ver qué sigue](../PLAN-MAESTRO.md)
 
-**Siguiente:** [02 · Guarda datos en variables tipadas](02-guarda-datos-en-variables-tipadas.md).
 
 
 ## Cierre y seguimiento
@@ -97,9 +98,14 @@ Predice el tamaño de un archivo vacío antes de mirar la tabla y explica por qu
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** En una carpeta propia con a.txt vacío y b.txt de 4 bytes ASCII, predice Name y Length; luego predice salida si solo seleccionas Name.
+- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a Objetos, cmdlets y tubería.
+- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente:** [Siguiente · capítulo 02](02-guarda-datos-en-variables-tipadas.md) cuando hayas terminado las prácticas.

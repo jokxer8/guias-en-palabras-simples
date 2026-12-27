@@ -94,7 +94,7 @@ Diseña un archivo de estado ficticio de una biblioteca con nombre y disponibili
 
 [Referencia técnica](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.utility/convertfrom-json) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/), capítulos 30–31,46,54.
 
-[← Anterior](07-distingue-una-salida-de-un-error.md) · [Siguiente →](09-ejecuta-y-revisa-trabajos-de-prueba.md)
+[← Anterior](07-distingue-una-salida-de-un-error.md)
 
 
 ## Cierre y seguimiento
@@ -102,9 +102,14 @@ Diseña un archivo de estado ficticio de una biblioteca con nombre y disponibili
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Analiza {"abierta":true,"plazas":0} frente a {"abierta":"true","plazas":0}, compara tipo y valor.
+- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a ConvertFrom-Json y tipos.
+- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente:** [Siguiente · capítulo 09](09-ejecuta-y-revisa-trabajos-de-prueba.md) cuando hayas terminado las prácticas.

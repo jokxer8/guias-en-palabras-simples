@@ -99,7 +99,7 @@ Antes de probar cantidad 0, explica por qué ese caso no equivale a un total vá
 
 [Referencia técnica](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.core/about/about_modules) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/), capítulos 12–15, 21, 27, 40–44 y 53.
 
-[← Anterior](05-filtra-objetos-y-exporta-csv.md) · [Siguiente →](07-distingue-una-salida-de-un-error.md)
+[← Anterior](05-filtra-objetos-y-exporta-csv.md)
 
 
 ## Cierre y seguimiento
@@ -107,9 +107,14 @@ Antes de probar cantidad 0, explica por qué ese caso no equivale a un total vá
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Con función del ejemplo registra llamadas 2×0 y 0×2, justifica cuál se admite y cuál no.
+- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a Función, módulo y validación de parámetros.
+- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente:** [Siguiente · capítulo 07](07-distingue-una-salida-de-un-error.md) cuando hayas terminado las prácticas.

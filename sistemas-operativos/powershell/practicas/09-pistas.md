@@ -1,38 +1,98 @@
-# 09 · Pistas
+# 09 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/09-ejecuta-y-revisa-trabajos-de-prueba.md) · [Rectificación](09-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Identidad
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué diferencia existe entre resultado y estado? Cómo compruebas una cantidad?
+Start-Job devuelve referencia al trabajo, no cantidad.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Start-Job crea trabajo aparte; ScriptBlock son instrucciones entre llaves. Wait-Job espera, Receive-Job recoge, Remove-Job retira solo el trabajo propio; Name/State son propiedades.
+Cuál salida espera el enunciado tras contar dos?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Registra el Id del trabajo creado.
 
 </details>
 
-No consultes la [rectificación](./09-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Guarda $job; Wait-Job -Job $job; Receive-Job -Job $job.
+
+</details>
+
+## Intermedia · Tiempo
+
+<details>
+<summary>Pista 1</summary>
+
+Estado inicial puede variar por velocidad; no se exige Running.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué cantidad produce contar cinco salas?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra una captura de estado inicial y final, y salida aparte.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Consulta $job.State antes/después de esperar y recibe resultado.
+
+</details>
+
+## Difícil · Separación
+
+<details>
+<summary>Pista 1</summary>
+
+Cada Id identifica su propia ejecución.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Tres y cero elementos tienen ambos salida numérica?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Crea dos referencias $j1,$j2; registra cada resultado.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Espera y recibe por referencia; Remove-Job solo para esas dos.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

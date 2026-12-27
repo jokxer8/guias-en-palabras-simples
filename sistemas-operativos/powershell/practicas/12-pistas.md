@@ -1,38 +1,98 @@
-# 12 · Pistas
+# 12 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/12-practica-facil-inventaria-archivos.md) · [Rectificación](12-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Archivos
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Recuerda pipeline, variables, comparaciones y CSV.
+Archivo vacío ocupa cero bytes de contenido y cuenta como archivo.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Length es bytes; recuento de objetos no es tamaño; filtro solo recorta vista. Exporta a ubicación nueva para evitar contaminar el propio inventario.
+Define a=AB y b=Z, v vacío.
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Tabla nombres/bytes y recuento independiente.
 
 </details>
 
-No consultes la [rectificación](./12-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Lista -File y propiedades; cuenta cantidad después.
+
+</details>
+
+## Intermedia · Filtro
+
+<details>
+<summary>Pista 1</summary>
+
+No vacío significa Length >0.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Define a=1,b=0,c=2,d=0; qué filas quedan?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Separa total de fuente y selección.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Obtén listado original, crea selección con Length -gt 0 y cuenta.
+
+</details>
+
+## Difícil · Destino
+
+<details>
+<summary>Pista 1</summary>
+
+CSV generado en fuente altera el próximo inventario.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Define origen a1,b0; añade c2 y d0.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Anota 2→4 filas y versión; elige carpeta externa para CSV.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Exporta lista a destino nuevo fuera de fuente y reimporta para contar.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

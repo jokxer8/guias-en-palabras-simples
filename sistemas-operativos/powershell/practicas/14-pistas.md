@@ -1,38 +1,98 @@
-# Pistas · 14
+# 14 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/14-practica-avanzada-comando-de-revision-auditable.md) · [Rectificación](14-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Plan
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Recuerda WhatIf, CSV y detección de errores.
+WhatIf no debe crear CSV; destino debe estar fuera de origen.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. CmdletBinding(SupportsShouldProcess) habilita previsualización; ShouldProcess protege escritura; Pester describe casos de prueba, no valida por tener instalación; destino ya existente se protege.
+Qué debe ocurrir con dos archivos y destino nuevo?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Define comprobaciones existencia de destino y origen intacto.
 
 </details>
 
-No consultes la [rectificación](./14-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Primero simula con WhatIf; luego caso normal distinto y verifica CSV.
+
+</details>
+
+## Intermedia · Extensión
+
+<details>
+<summary>Pista 1</summary>
+
+La columna Extension proviene de FileInfo.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Define a.txt,b.csv,c.log, qué extensiones se leen?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Prepara tabla Name,Length,Extension y destino nuevo.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Añade Extension a Select-Object antes de exportación y conserva ShouldProcess.
+
+</details>
+
+## Difícil · Tres casos
+
+<details>
+<summary>Pista 1</summary>
+
+La ruta ocupada exige rechazo antes de exportar.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Distingue destino libre en WhatIf, ocupado y nuevo válido.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Anota contenido centinela del destino ocupado y archivos fuente.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Ejecuta en copias separadas; compara contenido antes/después y solo registra Pester si lo ejecutaste.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

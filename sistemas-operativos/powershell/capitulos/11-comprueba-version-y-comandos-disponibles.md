@@ -79,7 +79,7 @@ Escribe una ficha para alguien que va a usar `Get-Date` y una herramienta hipot�
 
 [Referencia técnica](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command) · [Referencia complementaria](https://learn.microsoft.com/en-us/powershell/scripting/whats-new/differences-from-windows-powershell) · [Índice GoalKicker](https://goalkicker.com/PowerShellBook/), capítulos 23, 49–52, 60, 70–72.
 
-[← Anterior](10-previsualiza-cambios-y-cuida-credenciales.md) · [Siguiente →](12-practica-facil-inventaria-archivos.md)
+[← Anterior](10-previsualiza-cambios-y-cuida-credenciales.md)
 
 
 ## Cierre y seguimiento
@@ -87,9 +87,18 @@ Escribe una ficha para alguien que va a usar `Get-Date` y una herramienta hipot�
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Comprueba Get-Location y Get-FichasInexistente2027 sin ejecutarlos; registra presencia.
+- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a Get-Command, versión y procedencia.
+- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+## Antes de continuar: evaluación del módulo 2
+
+Acabas de practicar Get-Command, versión y procedencia. Comprueba que puedes explicar y aplicar esa idea y resolver las demás capacidades del módulo sin copiar. [Realiza la evaluación](../evaluaciones/EVALUACIONES.md#modulo-2) y aplica la [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Las pistas pueden consultarse después del primer intento, registrando el grado de ayuda; la solución se reserva para rectificar. Si no puedes justificar una respuesta, revisa [este capítulo de refuerzo](11-comprueba-version-y-comandos-disponibles.md) y repite la [recuperación del módulo](../evaluaciones/EVALUACIONES.md#recuperacion-2).
+
+**Siguiente:** [Siguiente · capítulo 12](12-practica-facil-inventaria-archivos.md) cuando hayas terminado las prácticas.

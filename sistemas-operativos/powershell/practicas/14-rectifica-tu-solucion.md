@@ -1,6 +1,32 @@
-# Rectifica tu solución · 14
+# 14 · Rectifica tu solución
 
-[Volver al enunciado](../capitulos/14-practica-avanzada-comando-de-revision-auditable.md)
+[Capítulo](../capitulos/14-practica-avanzada-comando-de-revision-auditable.md) · [Pistas](14-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Plan</summary>
+
+WhatIf deja destino ausente; ejecución normal genera dos filas. Reimporta, coteja nombres y tamaños. Sin entorno, solo diseño, no prueba.
+
+</details>
+
+<details>
+<summary>Intermedia · Extensión</summary>
+
+CSV tiene .txt,.csv,.log y tres filas. WhatIf no crea archivo; si lo crea, verifica que Export-Csv esté dentro de la rama ShouldProcess.
+
+</details>
+
+<details>
+<summary>Difícil · Tres casos</summary>
+
+WhatIf: no CSV; ocupado: mantiene centinela sin reemplazo; nuevo: tres columnas y filas según inventario. Si se sobreescribe, prueba falla: agrega comprobación de existencia previa. No ejecutar sobre originales.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
 
 Conserva inventario.ps1 del capítulo y cambia `Select-Object Name,Length` por `Select-Object Name,Length,Extension`. Guarda un archivo inventario.Tests.ps1 al lado. `BeforeAll` carga la función; Join-Path une las rutas; `New-Item -ItemType Directory` crea la carpeta; `Set-Content` escribe únicamente archivos ficticios dentro de TestDrive:. `Out-Null` descarta la salida del comando, no sus efectos. El directorio temporal $TestDrive es administrado por Pester. Para comprobar error, pasa un bloque entre llaves a Should -Throw; `Get-Content -Raw` lee el archivo completo como texto.
 
@@ -47,13 +73,6 @@ Describe 'Inventario de mantenimiento' {
 
 `[0]` selecciona el primer objeto de la colección (orden por nombre, avisos.txt primero), `-Raw` conserva el contenido completo y su salto final. Ejecuta `Invoke-Pester -Path ./inventario.Tests.ps1` únicamente si Pester 5 está disponible. Esperas cuatro casos aprobados, pero no son resultados ejecutados. Para el acta escribe caso, comando, esperado, observado y estado; cualquier prueba no ejecutada queda pendiente. Mantén la entrada intacta y no extrapoles al almacenamiento de producción.
 
+</details>
 
-## Rectificación de los tres retos 3.0
-
-WhatIf no escribe; destino existente no cambia; caso válido produce filas de cada archivo (no cuenta su CSV si queda fuera). Comprueba mensajes, número y contenido; Pester pendiente sin instalación.
-
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
-
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
-
-[Regresa al enunciado](../capitulos/14-practica-avanzada-comando-de-revision-auditable.md)
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.
