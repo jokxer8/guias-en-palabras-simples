@@ -47,3 +47,5 @@ Escribe una observación de lluvia en un `.tex`. Cambia solo «por la mañana» 
 La ruta editorial tiene todos sus capítulos publicados. Completa las prácticas fácil, intermedia y avanzada, y consulta las comprobaciones pendientes en el [Plan Maestro](PLAN-MAESTRO.md). Publicación no equivale a ejecución de todos los ejemplos.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://www.latex-project.org/help/documentation/)
+
+**Evalúa tu autonomía:** [Encargos acumulativos](EVALUACIONES-ACUMULATIVAS.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Compilación y observación pedagógica pendientes.

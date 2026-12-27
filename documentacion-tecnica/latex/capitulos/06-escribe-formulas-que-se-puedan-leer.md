@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda tabla y datos. Explica qué diferencia hay entre un cálculo y escribir su expresión. Responde antes de consultar el ejemplo.
+
+`\overline{x}` dibuja una barra sobre x; no calcula el promedio. `x_1` y `a^{2}` colocan índices dentro del modo matemático.
+
 ## De qué trata este capítulo
 
 El promedio de 4 y 6 es 5. En un informe quieres que el lector vea, sin adivinar, que toda la suma se divide entre 2. `\( ... \)` deja la expresión en la frase y `\[ ... \]` la lleva a su propio renglón. En `\frac{4+6}{2}`, el primer grupo de llaves contiene el numerador y el segundo el denominador. `_` baja un subíndice y `^` levanta un exponente.
@@ -35,21 +41,51 @@ Un cuadrado se escribe \(a^{2}\).
 \end{document}
 ```
 
-**Resultado esperado:** Un PDF con x₁ en línea, una fracción con numerador 4 + 6 y denominador 2, y a² en línea.
+<details><summary>Resultado del ejemplo guiado (abre después de predecir)</summary>
+
+Un PDF con x₁ en línea, una fracción con numerador 4 + 6 y denominador 2, y a² en línea.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 Cuando la notación debe verse igual en todo el documento. No uses el modo matemático para un párrafo; reserva las fórmulas para las expresiones.
 
-## Practica y comprueba
+## Ensayo guiado: modifica y comprueba
 
 Agrega un tercer dato `x_3=8` y muestra el promedio correcto.
 
 Con un tercer dato, calcula primero el resultado a mano y explica por qué cambia también el denominador. Comprueba que el PDF muestre el grupo completo.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Fracción del taller
+
+Representa 3+9 dividido por 2 como fracción en bloque y un subíndice en texto. Entrega fuente y calcula antes.
+
+### Intermedia · Tres observaciones
+
+Datos 2, 7 y 9. Presenta promedio como fracción y área a² dentro de una frase. Entrega fuente y cálculo coherente.
+
+### Difícil · Fórmula desactualizada
+
+Una ficha cambia un dato de 6 a 10 pero conserva denominador 2 y resultado 5 de 4,6. Determina qué valores cambian y por qué; prueba también una tercera observación 7.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Numerador y denominador. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar tres observaciones con otro tema y compara dos resultados.
+- 30 días: practica fórmula desactualizada con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
 
-**Validación:** Revisado con la referencia técnica. Ejecución de este ejemplo en LaTeX pendiente.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisado con la referencia técnica. Ejecución de este ejemplo en LaTeX pendiente.
 
 [Referencia técnica](https://www.latex-project.org/help/documentation/) · [Índice GoalKicker](https://goalkicker.com/LaTeXBook/), capítulos 6.
 

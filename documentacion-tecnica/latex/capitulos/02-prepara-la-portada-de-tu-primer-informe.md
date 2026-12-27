@@ -2,6 +2,12 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Anterior](01-compila-tu-primer-pdf.md) · [Siguiente](03-anade-encabezado-y-pie.md)
 
+## Recupera y prepara
+
+Recuerda clase, contenido y el archivo de salida; explica qué información se verá al principio. Responde antes de consultar el ejemplo.
+
+La parte anterior a `\begin{document}` prepara el documento. En `\date{...}` una fecha literal no cambia cuando recompilas. `[titlepage]` es una opción de clase.
+
 ## De qué trata este capítulo
 
 Tu informe necesita un nombre para que no se confunda con el de otro grupo. `\title`, `\author` y `\date` preparan por separado el título, el autor y la fecha. Las llaves contienen el dato de cada instrucción. `\maketitle` reúne y muestra esos datos, por eso se ejecuta dentro de `document`. La opción `[titlepage]` cambia el lugar de la portada sin cambiar su contenido.
@@ -34,18 +40,48 @@ Plantamos seis lechugas y registramos su crecimiento.
 \end{document}
 ```
 
-**Resultado esperado:** Con `article` sin opciones, el título, el equipo y la fecha aparecen antes del resumen. Con `[titlepage]`, la portada queda en una hoja propia y el resumen comienza en otra.
+<details><summary>Resultado del ejemplo guiado (abre después de predecir)</summary>
+
+Con `article` sin opciones, el título, el equipo y la fecha aparecen antes del resumen. Con `[titlepage]`, la portada queda en una hoja propia y el resumen comienza en otra.
+
+</details>
 
 ## ¿Cuándo usarlo?
 Cuando entregues informes con datos de identificación. No uses `\today` si necesitas conservar la fecha de entrega al recompilar.
 
-### Practica y comprueba
+### Ensayo guiado: modifica y comprueba
 Pon «Huerta escolar: seguimiento de diciembre», «Grupo B» y una fecha fija. Activa `titlepage`. Comprueba dos páginas: portada y resumen.
 
 Dibuja antes dónde quedará el resumen con y sin titlepage; luego compila cada versión y explica por qué no tuviste que duplicar el título.
 
+## Tres prácticas independientes
+
+Trabaja solo en carpetas de práctica con datos inventados. Antes de escribir, dibuja o describe la salida esperada; luego registra fuente, resultado observado y decisión. Si no tienes la distribución o el paquete, entrega fuente/boceto y deja la ejecución pendiente; no inventes PDF ni cambies instalaciones.
+
+### Fácil · Portada de taller
+
+Prepara portada de un taller de lectura: título, Equipo A, fecha 3 de marzo de 2027. Entrega fuente; la fecha debe permanecer fija.
+
+### Intermedia · Dos diseños
+
+Con el mismo contenido de una feria, compara article normal y titlepage. Inserta una sección Contexto. Entrega esquema/página de cada variante; no dupliques título.
+
+### Difícil · Portada vacía
+
+Una ficha define tres metadatos pero el PDF solo muestra Resumen. Otra fuente muestra la fecha actual cuando debiera conservar 7 de julio. Diagnostica por separado; entrega correcciones y prueba.
+
+### Autoevaluación y recuperación
+
+Anota si trabajaste sin ayuda, con una pista, varias, consulta de solución o repetición. Explica qué decidiste, qué comprobaste y dónde falló. Si hay error, inspecciona la primera línea del registro y cambia una sola causa.
+
+- 24 h: explica sin consultar: Identifica metadatos. Repite el caso fácil con datos propios.
+- 7 días: vuelve a intentar dos diseños con otro tema y compara dos resultados.
+- 30 días: practica portada vacía con un documento nuevo, conserva fuentes y registra limitaciones.
+
 [Pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 
-**Validación:** Revisión documental; compilación de los ejemplos pendiente.
+**Revisión 3.0:** se añadieron actividades, pistas graduadas y criterios de rectificación. Comprobación por lectura y cotejo estructural; compilación y observación con estudiantes pendientes.
+
+**Validación anterior:** Revisión documental; compilación de los ejemplos pendiente.
 
 [Clases estándar de LaTeX](https://ctan.org/pkg/classes) · [Documentación de LaTeX](https://www.latex-project.org/help/documentation/) · [GoalKicker: temario, capítulo 2](https://goalkicker.com/LaTeXBook/)

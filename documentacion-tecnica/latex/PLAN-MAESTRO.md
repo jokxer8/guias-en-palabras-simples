@@ -11,8 +11,8 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 | 03 | [Añade encabezado y pie](capitulos/03-anade-encabezado-y-pie.md) (3) | Publicado |
 | 04 | [Organiza secciones y tipografía](capitulos/04-organiza-secciones-y-tipografia.md) (4) | Publicado |
 | 05 | [Presenta datos en tablas](capitulos/05-presenta-datos-en-tablas.md) (5) | Publicado |
-| 06 | [Escribe fórmulas que se puedan leer](capitulos/06-escribe-formulas-que-se-puedan-leer.md) (['Expresión en texto', 'Agrupa con llaves', 'Comprueba el PDF']) | Publicado |
-| 07 | [Cita y comprueba tus referencias](capitulos/07-cita-y-comprueba-referencias.md) (['Llave en el texto', 'Entrada bibliográfica', 'Dos compilaciones']) | Publicado |
+| 06 | [Escribe fórmulas que se puedan leer](capitulos/06-escribe-formulas-que-se-puedan-leer.md) (6) | Publicado |
+| 07 | [Cita y comprueba tus referencias](capitulos/07-cita-y-comprueba-referencias.md) (7–8) | Publicado |
 | 08 | [Reutiliza formato y numera fichas](capitulos/08-reutiliza-formato-y-numera-fichas.md) (9–10,13) | Publicado |
 | 09 | [Dibuja una gráfica con tus datos](capitulos/09-dibuja-una-grafica-con-tus-datos.md) (11) | Publicado |
 | 10 | [Crea una diapositiva y planea un póster](capitulos/10-crea-una-diapositiva-y-planea-un-poster.md) (12, 16) | Publicado |
@@ -41,3 +41,7 @@ El [índice del libro de referencia](https://goalkicker.com/LaTeXBook/) orienta 
 **Capítulo 14:** Revisión documental. Compilación pendiente en una distribución TeX.
 
 **Capítulo 15:** Revisión documental. Compilación pendiente en una distribución TeX.
+
+## Evaluaciones acumulativas
+
+[Encargos y criterios 3.0](EVALUACIONES-ACUMULATIVAS.md); el cierre editorial no certifica compilación ni competencia.
