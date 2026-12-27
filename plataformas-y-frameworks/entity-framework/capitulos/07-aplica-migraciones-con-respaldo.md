@@ -128,8 +128,6 @@ Añade Console.WriteLine(db.Fichas.Single().Nota == null); en Main, después de 
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Para evolucionar un esquema existente con cambios explicables y comprobables; producción requiere una revisión y restauración comprobada independientes.

@@ -41,7 +41,7 @@ Reconocer la versión y pedir propiedades concretas de archivos de prueba.
 
 </details>
 
-Abre PowerShell en una carpeta de prueba que tenga dos archivos de ejemplo. `pwsh` es PowerShell moderno y funciona en Windows, macOS y Linux; Windows PowerShell 5.1 es distinto. El ejemplo solo lee el directorio actual.
+Abre PowerShell en una carpeta de prueba que tenga únicamente los dos primeros [archivos preparados](../practicas/datos/01/README.md): vacio.txt (vacío) y nota.txt (AB). Copia los originales siguiendo la preparación para no agregar saltos de línea ni bytes de codificación. `pwsh` es PowerShell moderno y funciona en Windows, macOS y Linux; Windows PowerShell 5.1 es distinto. El ejemplo solo lee el directorio actual.
 
 **Antes de probarlo:** El primer comando consulta la versión. Para el segundo, imagina tres pasos: listar, ordenar y elegir qué ver. Predice qué pasaría si escogieras solo Name.
 
@@ -69,13 +69,11 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
-| Fácil | En carpeta nueva con vacio.txt vacío y nota.txt de dos bytes ASCII sin salto, lista nombre y bytes. | Lista exactamente ambos nombres y tamaños en bytes, sin modificar archivos. |
-| Intermedio | Agrega z.txt de tres bytes, ordena y muestra solo nombre; compara antes y después. | La proyección omite Length de la salida, ordena nombres y conserva los tres archivos. |
-| Difícil | Prepara tres archivos de distinto nombre y tamaño, lista propiedades y versión; explica qué no se puede concluir del tamaño sobre el contenido y no cambies archivos. | Registra la versión y tamaño de cada elemento; distingue tamaño de contenido sin tocar el origen. |
+| Fácil | Con los archivos preparados vacio.txt y nota.txt en carpeta nueva, lista nombre y bytes. | Lista exactamente ambos nombres y tamaños en bytes, sin modificar archivos. |
+| Intermedio | Agrega el archivo preparado z.txt de tres bytes, ordena y muestra solo nombre; compara antes y después. | La proyección omite Length de la salida, ordena nombres y conserva los tres archivos. |
+| Difícil | En otra carpeta nueva copia los tres archivos preparados; lista propiedades y versión; explica qué no se puede concluir del tamaño sobre el contenido y no cambies archivos. | Registra la versión y tamaño de cada elemento; distingue tamaño de contenido sin tocar el origen. |
 
 [Pistas progresivas](../practicas/01-pistas.md) · [Rectifica tus resultados](../practicas/01-rectifica-tu-solucion.md)
-
-**Investiga, modifica y crea.** Señala en el ejemplo qué pieza recibe los datos, qué regla los transforma o selecciona, y qué parte muestra el resultado. Conserva primero el ejemplo; modifica una sola entrada en una copia y explica las diferencias. Construye después el caso difícil sin mirar el código anterior.
 
 **Si no coincide:** identifica el primer paso donde cambió lo esperado. Anota el mensaje exacto sin datos privados; comprueba el nombre, tipo o condición pertinente antes de tocar otros datos. $ introduce variable, el punto representa carpeta actual, -LiteralPath no interpreta comodines, coma separa propiedades. Vuelve a ejecutar solo el caso seguro; no conviertas una salida ausente en éxito.
 
@@ -101,7 +99,7 @@ Predice el tamaño de un archivo vacío antes de mirar la tabla y explica por qu
 
 **Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
 
-- **24 h:** En una carpeta propia con a.txt vacío y b.txt de 4 bytes ASCII, predice Name y Length; luego predice salida si solo seleccionas Name.
+- **24 h:** En papel, usa dos nuevas fichas: a.txt vacío y b.txt con texto ABCD (4 bytes ASCII, sin salto). Predice Name y Length; luego anticipa la salida con solo Name. Si quieres repetir en laboratorio, conserva solo los archivos de prueba y verifica sus tamaños; si no coinciden, declara la diferencia.
 - **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a Objetos, cmdlets y tubería.
 - **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.

@@ -100,8 +100,6 @@ Si EF informa que no encontró una clave, revisa [Key] y la referencia a DataAnn
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando una convención no expresa las reglas de almacenamiento o cuando quieres que el límite quede cerca de la propiedad. En bases reutilizadas, las modificaciones de modelo requieren migraciones planificadas, no regeneración automática.

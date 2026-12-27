@@ -14,14 +14,35 @@ En un módulo del .xlsm escribe `Sub Aviso()`, `MsgBox "Biblioteca lista"` y `En
 <details>
 <summary>Intermedia · Dos avisos</summary>
 
-Usa Entrada para «Comienza» y Salida para «Termina»; cada bloque se cierra con End Sub. Invoca ambos por separado. Si siempre sale el mismo mensaje, verifica el nombre de macro seleccionado, no cambies la seguridad. Comprueba la hoja intacta.
+Una solución son dos procedimientos en el mismo módulo estándar:
+~~~vb
+Sub Entrada()
+    MsgBox "Comienza"
+End Sub
+Sub Salida()
+    MsgBox "Termina"
+End Sub
+~~~
+Coloca el cursor dentro de Entrada y ejecuta; después dentro de Salida. Cada bloque se cierra con End Sub, y el cursor indica qué procedimiento ejecutar. Invoca ambos por separado. Si siempre sale el mismo mensaje, verifica el nombre de macro seleccionado, no cambies la seguridad. Comprueba la hoja intacta.
 
 </details>
 
 <details>
 <summary>Difícil · Conservación</summary>
 
-Ejemplo: Sub Uno, Dos, Tres con mensajes Inicio, Revisión, Fin. Guarda Laboratorio.xlsm, ciérralo y reabre esa ruta; comprueba los tres nombres, mensajes y A1. Si faltan módulos, confirma ruta/extensión y recupera tu copia; si la política bloquea macros, deja ejecución pendiente.
+Una respuesta completa puede guardar estas tres macros en el mismo módulo:
+~~~vb
+Sub Uno()
+    MsgBox "Inicio"
+End Sub
+Sub Dos()
+    MsgBox "Revisión"
+End Sub
+Sub Tres()
+    MsgBox "Fin"
+End Sub
+~~~
+Antes de ejecutar, anota qué mensaje corresponde a cada nombre y observa una celda vacía A1. Guarda Laboratorio.xlsm, ciérralo y reabre esa ruta; comprueba los tres nombres, mensajes y A1. Si faltan módulos, confirma ruta/extensión y recupera tu copia; si la política bloquea macros, deja ejecución pendiente.
 
 </details>
 

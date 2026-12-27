@@ -75,8 +75,6 @@ Esperamos Papel: 4, True y una ruta temporal variable. El ZIP no vive dentro de 
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando necesitas conservar una entrega ficticia y comprobar que su copia contiene el mismo texto. Una extracción local no certifica una copia de seguridad de producción.

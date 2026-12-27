@@ -63,8 +63,6 @@ En el próximo capítulo construiremos ese recorrido con C# y un entorno local d
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Al construir o mantener aplicaciones que trabajan con modelos de datos en EF6. Aún debes conocer claves, consultas, transacciones y restricciones; EF6 no es una garantía automática de integridad.
@@ -87,7 +85,7 @@ Una sala de herramientas lleva un inventario ficticio. Define en papel una entid
 
 #### 3 · Difícil — creación y diagnóstico
 
-Dibuja catálogo con tres objetos y dos guardados; explica qué observar nuevo contexto y qué falta verificar.
+Dibuja catálogo con tres objetos ficticios: Id 1 Atlas, Id 2 Sol, Id 3 Mar. Supón que únicamente 1 y 2 se guardaron correctamente; el 3 permanece en memoria. Explica qué observaría un nuevo contexto sobre la misma base y qué falta verificar en un entorno real.
 
 **Incidencia sin causa revelada:** Una ficha visible en pantalla desaparece al reabrir. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
 

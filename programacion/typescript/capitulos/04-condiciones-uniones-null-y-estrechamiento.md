@@ -74,8 +74,6 @@ El valor específico de una variable puede estrecharse también por su asignaci�
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando una entrada admite alternativas conocidas, y cada alternativa requiere una respuesta diferente. Una comprobación de tipo no garantiza que un precio sea válido: después podrás aplicar reglas adicionales.
@@ -107,7 +105,7 @@ Un contador acepta número, «cerrado» o null: suma 5 solo a números, deja tex
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba distingue número cero, texto y null. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Distingue el cero numérico, una cadena y null antes de decidir qué operación corresponde. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Comprueba 0 y null con mensajes de existencia.
 - En 7 días: Para distancia 3,0,null,"Pendiente", muestra triple solo a número y aviso a null.
 - En 30 días: Un registro de minutos acepta 0,7,"cerrado",null; añade 2 solo a números, verifica mensajes.

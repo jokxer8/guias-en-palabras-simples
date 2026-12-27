@@ -65,8 +65,6 @@ Escribe `tsc --noEmitOnError hola.ts`. `--noEmitOnError` significa que el compil
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Utiliza el Playground para probar conceptos sin preparar proyectos. Usa editor y terminal cuando necesites conservar, compilar y ejecutar tus archivos en tu propia carpeta.
@@ -97,7 +95,7 @@ Prepara dos instrucciones que muestran la recepción de un pedido y su cierre; i
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba distingue fuente TS, JS y salida; diagnóstico pendiente si no hay tsc. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Distingue el archivo TypeScript, el JavaScript generado y la salida. Si no tienes tsc, deja el diagnóstico estático pendiente. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Muestra «Prueba 6» en un archivo .ts nuevo.
 - En 7 días: Muestra «Entrada confirmada» y luego añade signo de exclamación dentro de comillas; compara mensajes.
 - En 30 días: Un pedido dice «Pendiente» aunque cambiaste a «En curso»; guarda dos variantes y registra dónde ves fuentes, JavaScript y salida.

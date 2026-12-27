@@ -80,8 +80,6 @@ Cambia el precio a 3m: predice las dos últimas líneas. Después cambia el día
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Al preparar informes, recibir datos de distintas regiones o generar una representación técnica de fechas. No alteres la cultura global del equipo para corregir una sola salida.

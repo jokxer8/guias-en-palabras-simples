@@ -95,7 +95,7 @@ Cambia solo el saludo por otro mensaje de tu elección. Antes de ejecutar, predi
 
 ## Prácticas independientes
 
-Trabaja en archivos de práctica nuevos, con datos ficticios. Antes de ejecutar, registra tu predicción; después anota lo observado y explica cualquier diferencia. No consultes la solución hasta haber intentado cada reto. Usa las instrucciones de ejecución de este capítulo y del capítulo 01.
+Trabaja en archivos de práctica nuevos, con datos ficticios. Antes de ejecutar, registra tu predicción; después anota lo observado y explica cualquier diferencia. No consultes la solución hasta haber intentado cada reto. Usa las instrucciones de ejecución que acabas de aprender.
 
 ### Fácil · Cartel de bienvenida
 

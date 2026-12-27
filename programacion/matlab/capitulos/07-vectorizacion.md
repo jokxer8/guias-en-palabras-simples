@@ -67,8 +67,6 @@ Esperas dos vectores [12 30 16] y un verdadero (1). La multiplicación escalar d
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando cada registro puede calcularse independientemente. Si un paso depende del resultado anterior, el ciclo puede ser más natural.
@@ -99,7 +97,7 @@ Dos vectores [2 4 0] y [5 3 8] producen ingresos por posición; resta 1 a cada r
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba igualdad entre cálculo por ciclo y vector, incluido cero. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Compara el resultado del ciclo y el vector, también con cantidad cero. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Convierte [3 0 7] cm a mm con ciclo y vector.
 - En 7 días: Convierte [2 5 0] y [1 3 4] a mm y añade 3 mm; comprueba equivalencia de ambas estrategias.
 - En 30 días: Con cantidades [4 0 3] y precios [2 8 5], resta 2 a ingresos por posición; cambia solo precio de cantidad cero y registra invariancia.

@@ -77,9 +77,9 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 **Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
 
-**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.
+**Punto de entrada de la guía:** conserva esta primera ficha; todavía no necesitas haber estudiado ningún otro capítulo. Continúa con 01–04 para relacionar identificación, modelo y almacenamiento; al terminar el 04 realiza la evaluación acumulativa del módulo 01. Si llegaste desde 11, utilízala también como comprobación antes de continuar el mantenimiento documental.
 
-[Anterior](11-preguntas-frecuentes.md).
+[Volver a preguntas frecuentes (solo si ya recorriste 01–11)](11-preguntas-frecuentes.md).
 
 
 **Después de tus actividades:** Recorrido documental; mantén sin intervenir los medios reales. [Siguiente lectura →](01-introduccion.md).

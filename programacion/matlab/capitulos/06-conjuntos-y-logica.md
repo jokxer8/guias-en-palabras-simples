@@ -75,8 +75,6 @@ Esperas 7 y 9. La negación selecciona las no entregadas. Cambia `&` por `|` en 
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Usa operaciones de conjuntos para comparar identificadores únicos y máscaras cuando necesitas conservar la posición de cada registro.
@@ -107,7 +105,7 @@ Con solicitudes [3 7 7 9] y listas [7 9 4], extrae pendientes y solicitudes list
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba coincidencia única no se confunde con máscara. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Explica por qué una máscara conserva posiciones y una intersección única no conserva repeticiones. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Para [4 4 7] y [4 8], identifica coincidencia única y máscara.
 - En 7 días: Solicitudes [1 9 1 5], listas [9 1 6]; recupera pendientes, coincidencias y solicitudes >=5 listas.
 - En 30 días: Solicitudes [2 5 5 8], listas [5 8 9]; agrega 2, vuelve a obtener pendientes y selecciona solicitudes listas >5.

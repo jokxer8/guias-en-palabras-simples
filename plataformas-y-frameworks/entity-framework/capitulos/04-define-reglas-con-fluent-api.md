@@ -123,8 +123,6 @@ Los registros inválidos se quitaron antes de solicitar guardar. Si la salida di
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando una regla de almacenamiento necesita configuración explícita desde el contexto, o al agrupar reglas de varias entidades. No cambies un esquema existente con este ejemplo; las migraciones vendrán más adelante.

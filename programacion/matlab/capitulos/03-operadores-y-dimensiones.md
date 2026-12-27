@@ -67,8 +67,6 @@ Ahora las filas esperadas son 28 y 38; 26 y 36. No son los ingresos individuales
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Usa operaciones por parejas para datos que representan posiciones equivalentes, y el producto matricial cuando tengas un modelo de combinaciones (sistemas lineales, transformaciones).
@@ -99,7 +97,7 @@ Una fila de cantidades [2 5] y columna de pesos [3;4] representan una suma ponde
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba contrasta dos productos y sus dimensiones. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Contrasta el producto matricial con el producto por elementos y justifica las dimensiones. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Compara [3 4].*[2 5] con sus dos productos manuales.
 - En 7 días: Con A=[1 2;3 4], B=[2 1;3 2], compara .* y *, cambia B(2,2) a 0.
 - En 30 días: Una fila [3 0] se pondera con [5;2], contrasta resultado escalar y versión por posición con [5 2].

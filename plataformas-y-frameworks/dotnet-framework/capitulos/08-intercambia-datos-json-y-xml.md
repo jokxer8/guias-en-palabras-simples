@@ -104,8 +104,6 @@ Esperamos una línea JSON con los dos valores, seguida de Papel, 4, Papel y 4. U
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando necesitas interoperar con un sistema que exige uno de estos formatos. DataContractJsonSerializer y XmlSerializer son alternativas disponibles sin nuevos paquetes en el Framework clásico; no se afirma que sean las únicas ni que exista equivalencia exacta entre todos los formatos.

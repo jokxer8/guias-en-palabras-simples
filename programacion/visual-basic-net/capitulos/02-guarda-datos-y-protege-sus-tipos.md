@@ -74,8 +74,6 @@ Predice el resultado antes de cambiar paquetes a 4. Después verifica que el pro
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Usa Integer para cantidades pequeñas que no admiten fracciones y String cuando el dato sea texto. Prefiere tipos explícitos cuando ayuden a entender el significado del dato; usa inferencia local cuando el valor haga evidente su tipo.
@@ -106,7 +104,7 @@ Calcula un pedido de 4 paquetes por 6 y otro de 3 por 2; valida que asignar «cu
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba comprueba inferencia y rechazo de texto con Strict On. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Comprueba la inferencia y explica qué asignación rechaza Option Strict On. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Declara 4 cajas de 5, calcula total con tipo inferido.
 - En 7 días: Prueba 3 hojas de 9 y 0 hojas; no escribas total fijo.
 - En 30 días: Con 3 paquetes de 8 y 2 de 4, totaliza; prueba asignación de "tres" a Integer con Strict On.

@@ -79,8 +79,6 @@ Esperas 29. El constructor de Pedido guarda el objeto tarifa; total usa las dos 
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando cada entidad necesita conservar su estado y realizar operaciones; usa composición cuando una entidad debe colaborar con otra sin ser una variante de ella.
@@ -111,7 +109,7 @@ Una clase `TarifaHora` guarda precio y `Turno` combina duración con tarifa; cre
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba dos instancias comparten tarifa, no duración. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Explica qué propiedad comparten las dos instancias y cuál permanece independiente. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Crea tarifa 3 y prueba 5 unidades y 0.
 - En 7 días: Dos órdenes de 5 páginas a 4 y 0 páginas a 4; tercera de 2 a 9, compón clase tarifa.
 - En 30 días: Dos turnos comparten tarifa 6, horas 4 y 0; cambia solo segundo a 2 y compara ambos importes.

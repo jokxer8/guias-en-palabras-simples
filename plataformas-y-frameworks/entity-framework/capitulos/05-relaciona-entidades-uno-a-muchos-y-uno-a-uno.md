@@ -126,8 +126,6 @@ Esperamos 2, 1 y False después del nombre variable. EF6 conserva las referencia
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando una entidad tiene registros dependientes. Define primero la cantidad permitida en cada dirección; una clave compartida es una forma de representar una relación singular en EF6. No asumas que un estante debe tener ficha: este modelo permite que todavía no exista.

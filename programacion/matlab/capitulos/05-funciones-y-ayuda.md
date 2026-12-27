@@ -70,8 +70,6 @@ Esperas 24, 40 y el texto descriptivo de ayuda. La segunda llamada no necesita c
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando varios cálculos siguen una regla común, separa la regla de los datos que cambian.
@@ -102,7 +100,7 @@ Diseña una función para convertir unidades por cajas y piezas; documenta ayuda
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba retorno calculado para tres entradas, help y archivo. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Prueba tu función con los tres valores solicitados; identifica nombre de archivo y texto de ayuda. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Guarda triple.m con entrada y salida; prueba 4 y 0.
 - En 7 días: Función areaRectangulo: prueba 6x2, 4x5 y 0x3; verifica ayuda de entradas.
 - En 30 días: Una función unidades calcula cajas de 4, 2 y 0 por 7, 3 y 8; otro archivo mismo nombre está en otra carpeta: registra ruta y verifica la función correcta.

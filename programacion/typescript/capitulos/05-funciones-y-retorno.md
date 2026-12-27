@@ -63,8 +63,6 @@ En local guarda como `costo.ts`. El comando `tsc --strict --noEmitOnError costo.
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Cuando necesitas repetir una regla con distintos datos, devolver un total o separar una operación de la interfaz.
@@ -95,7 +93,7 @@ Una reserva combina dos sesiones: calcula minutos de una sesión con una funció
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba retorna y combina dos resultados. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Recupera y combina los valores devueltos por las dos llamadas, sin modificar la función. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Escribe función importe y prueba (3,4),(0,4).
 - En 7 días: Calcula minutos 12×3, 5×6 y 0×2 utilizando una función.
 - En 30 días: Suma sesiones (2,14),(3,10); prueba segunda cero y explica por qué un log en vez de return no permite sumarlas.

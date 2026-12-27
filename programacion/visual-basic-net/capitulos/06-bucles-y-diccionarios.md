@@ -82,8 +82,6 @@ Guarda y ejecuta `dotnet run`. Espera Total: 11, P02: 0 y P99: no existe. Cambia
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 For Each es útil si necesitas cada valor; For con índice si también necesitas la posición. Un diccionario es apropiado cuando cada clave identifica un dato único.
@@ -114,7 +112,7 @@ Registra códigos X=5,Y=2,Z=0; suma cupos con For Each y prueba añadir W=3 y co
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: comprueba diferencia cero existente de ausencia. Explica tu decisión antes de mirar la respuesta.
+- Ahora: Distingue una clave con valor cero de otra clave que no existe. Explica tu decisión antes de mirar la respuesta.
 - En 24 h: Diccionario X=4,Y=0; consulta Y y Z y distingue Boolean de valor.
 - En 7 días: Aulas 5,0,7, añade otra de 2, recalcula suma y consulta ausente.
 - En 30 días: Lista códigos P=6,Q=0,R=1; añade S=4, compara sumas y prueba acceso inexistente seguro.

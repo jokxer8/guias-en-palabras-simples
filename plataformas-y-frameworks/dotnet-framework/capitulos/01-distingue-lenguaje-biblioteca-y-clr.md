@@ -60,8 +60,6 @@ Si falta una herramienta o el sistema no es Windows compatible, registra qué fa
 
 </details>
 
-**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
-
 ### ¿Cuándo usarlo?
 
 Antes de mantener programas heredados o decidir una plataforma. Microsoft recomienda .NET moderno para desarrollos nuevos, aunque las aplicaciones existentes de .NET Framework pueden seguir mantenidas conforme a sus dependencias y sistemas compatibles.
