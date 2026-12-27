@@ -24,3 +24,8 @@
 | 16 | Prácticas avanzadas | Entregar un modelo verificable, consultas, pruebas y documentación. | Síntesis 11–13 | Pendiente |
 
 El recorrido se inspira en el [índice público de GoalKicker](https://goalkicker.com/EntityFrameworkBook/), con temas reorganizados por prerrequisitos y ejemplos propios. Se consulta la [documentación oficial](https://learn.microsoft.com/en-us/ef/ef6/) por capítulo; los apartados históricos se marcan como panorama y no se enseñan como recomendaciones actuales. Las tres prácticas finales tendrán enunciados, pistas y soluciones en archivos separados. Las pendientes indican el orden del aprendizaje, no una fecha. La validación documental es distinta de la ejecución.
+
+
+## Aprendizaje acumulativo 3.0
+
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.

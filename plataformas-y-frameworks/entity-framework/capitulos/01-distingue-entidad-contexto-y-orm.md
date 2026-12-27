@@ -4,6 +4,15 @@
 
 Imagina que una biblioteca pequeña registra libros. En su aplicación, cada libro tiene un identificador y un título; en la base existen filas con esos datos. ¿Cómo pasa la información de una clase escrita en C# a una fila? EF6 es una biblioteca que nos ayuda a relacionar esas dos formas sin eliminar la necesidad de entender la base de datos.
 
+
+### Antes de continuar
+
+**Requisitos:** Papel y lápiz; no necesitas instalar un servidor ni dar datos de conexión. La primera ejecución se prepara en 02.
+
+**Recupera sin mirar:** Distingue un registro, identificador y tabla; empieza en papel sin conexión. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** ORM relaciona clases y tablas; contexto gestiona operaciones; motor persiste.
+
 ## Las piezas que vas a usar
 
 - **Tabla y fila:** una tabla reúne registros de una misma clase de información. Cada fila representa un registro concreto. Una columna representa un atributo, como título.
@@ -15,7 +24,6 @@ Imagina que una biblioteca pequeña registra libros. En su aplicación, cada lib
 - **Code First** significa que describimos el modelo mediante clases y configuración. Database First comienza desde una base existente; estudiaremos ambos caminos sin usar bases reales.
 - **EF6 y EF Core** son productos diferentes. Para EF6 usaremos el paquete EntityFramework y el espacio de nombres System.Data.Entity; para EF Core son distintos. En este recorrido no los mezclaremos.
 
-![La aplicación trabaja con objetos y el contexto comunica con el proveedor y el motor.](../assets/mapa-01.svg)
 
 ### ¿Por qué?
 
@@ -25,7 +33,13 @@ Sin un mapa del proceso, resulta fácil pensar que crear un objeto equivale a gu
 
 Para distinguir cuál pieza tiene una responsabilidad concreta al consultar, guardar o diagnosticar un dato.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Dibuja objeto libro con Id 1; predice dónde existe antes y después de guardar. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 Diseña primero una ficha de un libro ficticio: identificador 1, título «Viaje al faro». En esta ocasión no escribiremos código ni conectaremos un motor.
 
@@ -41,17 +55,55 @@ Si cierras el programa después del paso 2, no puedes afirmar que el libro qued�
 
 En el próximo capítulo construiremos ese recorrido con C# y un entorno local desechable. Si no tienes herramientas, puedes realizar completamente la ficha y la práctica conceptual. No instales paquetes por iniciativa propia en proyectos existentes. Si lees una guía que usa Microsoft.EntityFrameworkCore, identifica que se refiere a EF Core, no al EF6 de este recorrido.
 
+
+![La aplicación trabaja con objetos y el contexto comunica con el proveedor y el motor.](../assets/mapa-01.svg)
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Al construir o mantener aplicaciones que trabajan con modelos de datos en EF6. Aún debes conocer claves, consultas, transacciones y restricciones; EF6 no es una garantía automática de integridad.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Representa dos entidades Libro con nombre igual y claves diferentes.
+
+**Aceptación:** Entrega dos entidades y filas con claves únicas; explica por qué nombre repetido no significa misma entidad.
+
+#### 2 · Intermedia — transferencia
 
 Una sala de herramientas lleva un inventario ficticio. Define en papel una entidad Herramienta con identificador y nombre. Dos herramientas pueden llamarse «Martillo». Asigna claves distintas, representa sus filas y describe qué debería pasar si creas un objeto sin guardar, y qué deberías comprobar después de guardarlo en otra sesión.
+
+**Aceptación:** Dibuja fichas en memoria y filas de tabla, predice vistas antes y después de guardar y qué evidencia falta.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Dibuja catálogo con tres objetos y dos guardados; explica qué observar nuevo contexto y qué falta verificar.
+
+**Incidencia sin causa revelada:** Una ficha visible en pantalla desaparece al reabrir. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Entrega esquema de tres objetos, distingue los persistidos de los no guardados y explica qué confirmaría consultar desde otro contexto.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea de esta introducción; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental con referencias oficiales. Actividad conceptual; no se ejecutó código.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Documentación EF6](https://learn.microsoft.com/en-us/ef/ef6/) · [Code First con una base nueva](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/workflows/new-database).
 

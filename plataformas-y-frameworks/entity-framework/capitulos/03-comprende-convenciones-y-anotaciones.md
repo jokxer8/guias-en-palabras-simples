@@ -4,6 +4,15 @@
 
 Queremos guardar fichas de inventario. La clase contiene una propiedad llamada Codigo en vez de Id y una descripción llamada Nombre. EF6 no sabe que Codigo debe distinguir cada ficha solo por su nombre. Ahora le explicaremos el modelo con anotaciones, sin modificar una base existente.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto aislado de .NET Framework 4.8, EF6 y LocalDB según 02, exclusivamente un catálogo nuevo de prueba. Para ejercicios en papel no hace falta instalar nada.
+
+**Recupera sin mirar:** Recuerda clave, propiedad, tabla y SaveChanges. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Data annotations expresan mapeo/validación sobre clase; esquema efectivo requiere comprobar motor.
+
 ## Las piezas que vas a usar
 
 - En el capítulo 02 usamos Code First: EF6 obtiene el modelo a partir de clases. Una **convención** es una regla predeterminada; por ejemplo, Id o el nombre de la clase seguido de Id se reconoce como clave. Una **clave primaria** distingue una fila de todas las demás.
@@ -20,7 +29,13 @@ Distinguir los nombres de las propiedades de los nombres en la base facilita man
 
 Para señalar la clave y los nombres de tabla/columna explícitamente y comprobar una consulta con datos ficticios.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Predice cómo se reconoce clave personalizada y nombre de columna al mapear. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 Crea un proyecto nuevo de consola C# .NET Framework 4.8, con EF6 estable compatible y LocalDB local ya autorizados como en el capítulo 02. No reutilices el contexto ni la base del tema anterior. La nueva base tendrá un nombre único con prefijo EF6Anotaciones_. Antes de ejecutar, predice cuál será la clave y cómo se llamará la columna de texto.
 
@@ -82,17 +97,52 @@ Si EF informa que no encontró una clave, revisa [Key] y la referencia a DataAnn
 
 ![Recorrido: Clase y propiedades, Anotaciones, Tabla de práctica.](../assets/mapa-03.svg)
 
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando una convención no expresa las reglas de almacenamiento o cuando quieres que el límite quede cerca de la propiedad. En bases reutilizadas, las modificaciones de modelo requieren migraciones planificadas, no regeneración automática.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Diseña entidad con clave Codigo marcada Key y tabla EquipoLab; dibuja mapeo.
+
+**Aceptación:** Presenta nombre de tabla, clave explícita y mapeo con anotaciones; distingue diseño de esquema verificado.
+
+#### 2 · Intermedia — transferencia
 
 Diseña una entidad de material de laboratorio con una clave entera Numero, una propiedad Etiqueta de hasta 15 caracteres y una columna que se llame Rotulo. Elige explícitamente el nombre de tabla Materiales. Predice cómo se verá su estructura y registra una ficha ficticia «Regla», usando una nueva base desechable. Comprueba la lectura y, si el entorno lo permite, la estructura.
+
+**Aceptación:** Entrega clase anotada y ficha ficticia recuperada; si puedes, confirma nombre de columna y restricción sin tocar base real.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Crea entidad Etiqueta con clave Numero, propiedad Texto limitada a 10 y columna Rotulo; guarda «Aula» y coteja esquema o deja pendiente.
+
+**Incidencia sin causa revelada:** El modelo no detecta la clave personalizada. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Coteja clave, límite y nombre de columna del modelo; registra lectura de ficha y verificación de esquema o pendiente, sin inventar clave alternativa.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental con documentación oficial; compilación y ejecución en Windows de laboratorio pendientes. Los resultados son esperados, no pruebas ejecutadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Convenciones Code First](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/conventions/built-in) · [Anotaciones Code First](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/data-annotations).
 
