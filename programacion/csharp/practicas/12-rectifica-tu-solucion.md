@@ -11,12 +11,20 @@ Localiza con `SingleOrDefault` después de validar IDs únicos. Al escribir y re
 `[]` es un catálogo válido sin tareas. Cero bytes y `{` no son JSON válido. Un ID duplicado es un error de los datos, aunque el JSON sea correcto. Si se deserializa `null`, recházalo también. No guardes en ninguno de estos casos de error.
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-Solo cambia ID 12. ID 999 no produce escritura. [] es lista válida, vacío y { no son JSON válido, IDs repetidos pueden ser JSON válido pero violan la regla; no los confundas.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+Para IDs 11 y 12 ambos Revisar pendientes, comprueba que encontrar 12 no devuelve 11. El estado de 12 va de false a true; el de 11 permanece false. Una búsqueda por título puede marcar el primero. Variante solicita 11.
 
-[Regresa al enunciado](../capitulos/12-practicas-intermedias-combina-listas-clases-y-archivos.md)
+### Intermedio
+
+Reutiliza el modelo de lectura y cambio por ID que se describe abajo. La copia de IDs 11,12,13 debe quedar false,true,true; con 999 no hay salida. Cambia solo después de validar y encontrar. Si el archivo fuente cambió, escribiste en su ruta, no en candidato. Variante ID13 ya hecho; documenta que no hay cambio.
+
+### Difícil
+
+La clasificación es []: JSON válido con lista vacía, ningún ID que actualizar; cero bytes y {: JSON inválido; dos IDs 11: JSON válido, datos inválidos. No crees candidato en los cuatro casos. Si una captura genérica devuelve lista vacía, confunde errores con catálogo real; separa el diagnóstico. Variante documento null.
+
+[Regresa al enunciado](../capitulos/12-practicas-intermedias-combina-listas-clases-y-archivos.md).

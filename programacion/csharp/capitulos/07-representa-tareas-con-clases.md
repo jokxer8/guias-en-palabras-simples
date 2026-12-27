@@ -1,6 +1,6 @@
 # 07 · Representa tareas con clases
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-trabaja-con-listas-y-diccionarios.md) · [Siguiente →](08-filtra-y-ordena-datos-con-linq.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-trabaja-con-listas-y-diccionarios.md)
 
 En tu lista, cada tarea tiene título y estado. Queremos completar «Leer la guía» sin completar también «Probar el ejemplo».
 
@@ -82,7 +82,7 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 |---|---|---|
 | Fácil | Crea dos tareas «Abrir» y «Cerrar» y completa únicamente Cerrar. | Los dos objetos mantienen estados independientes y solo recibe Completar el elegido. |
 | Intermedio | Tres instancias con títulos A,B,A; completa primera y tercera y muestra estados por posición. | Los estados coinciden con las instancias seleccionadas, incluso cuando dos títulos son iguales. |
-| Difícil | Modela tres paquetes con mismo título para dos y estado de envío; llama al método solo al segundo, comprueba los demás; en una nota explica el riesgo de copiar la referencia en lugar de crear un objeto. | Solo cambia el segundo objeto; una explicación diferencia asignar una referencia de crear una nueva instancia. |
+| Difícil | Modela tres paquetes, títulos Caja, Caja, Sobre, todos pendientes de envío; llama al método solo al segundo, comprueba los demás; en una nota explica el riesgo de copiar la referencia en lugar de crear un objeto. | Solo cambia el segundo objeto; una explicación diferencia asignar una referencia de crear una nueva instancia. |
 
 [Pistas progresivas](../practicas/07-pistas.md) · [Rectifica tus resultados](../practicas/07-rectifica-tu-solucion.md)
 
@@ -113,9 +113,13 @@ Asignar `var copia = lectura;` no fabrica otra tarea: ambas variables se refiere
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Crea dos objetos «Leer»; completa solo el segundo, imprime los estados.
+- **7 días:** Instancias de tareas (A,B,A), completa primera y segunda y después imprime en el mismo orden.
+- **30 días:** Una aplicación copia la referencia de tarea «Leer» a una nueva variable; al completarla cambia la original. Reproduce con datos ficticios y crea dos objetos independientes.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 08](08-filtra-y-ordena-datos-con-linq.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../evaluaciones/EVALUACIONES.md#evaluacion-2).

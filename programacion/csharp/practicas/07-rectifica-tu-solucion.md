@@ -3,12 +3,20 @@
 [Volver al capítulo](../capitulos/07-representa-tareas-con-clases.md)
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-Estados esperados: false,true; true,false,true; false,true,false. Cada new crea una instancia; si haces var copia = original, ambos nombres señalan la misma instancia. Compara cada propiedad de estado.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+Utiliza la clase Tarea del ejemplo. `var a = new Tarea("Abrir"); var b = new Tarea("Cerrar"); b.Completar(); Console.WriteLine(a.Completada); Console.WriteLine(b.Completada);`. False, True. Si cambian ambas, comprueba que usaste dos new. Repite completando solo Abrir.
 
-[Regresa al enunciado](../capitulos/07-representa-tareas-con-clases.md)
+### Intermedio
+
+Crea a=new Tarea("A"), b=new Tarea("B"), c=new Tarea("A"). Ejecuta a.Completar() y c.Completar(); estados True, False, True. Buscar por título puede seleccionar las dos A sin intención; aquí eliges variables distintas. Variante completa únicamente B.
+
+### Difícil
+
+Con tres objetos Caja, Caja, Sobre, llama Completar sobre la segunda Caja; estados False, True, False. Para observar el error, en una copia declara segunda=primera en vez de new, y llama al mismo método: las dos variables apuntan al primer objeto. La corrección es crear la segunda instancia. Variante con dos Sobre.
+
+[Regresa al enunciado](../capitulos/07-representa-tareas-con-clases.md).

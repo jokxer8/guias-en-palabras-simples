@@ -1,6 +1,6 @@
 # 06 · Trabaja con listas y diccionarios
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-una-tarea-en-metodos.md) · [Siguiente →](07-representa-tareas-con-clases.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-divide-una-tarea-en-metodos.md)
 
 Necesitas mostrar tareas en el orden en que llegaron y consultar una duración estimada por nombre.
 
@@ -110,9 +110,13 @@ En una aplicación real, dos tareas pueden tener el mismo título. Usa un identi
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Lista B,A,C; diccionario B=0,C=6. Presenta las tres duraciones.
+- **7 días:** Lista C,A,B,C; diccionario A=2,C=0. Cuenta ocurrencias y distingue B ausente.
+- **30 días:** Añade D=4 a lista [A,B,C], diccionario A=0,C=8. Demuestra que no cambiaste el estado de B y explica por qué el orden de la lista no depende del diccionario.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 07](07-representa-tareas-con-clases.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../evaluaciones/EVALUACIONES.md#evaluacion-2).

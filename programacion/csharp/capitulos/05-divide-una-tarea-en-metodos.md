@@ -1,6 +1,6 @@
 # 05 · Divide una tarea en métodos
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-recorre-datos-con-bucles.md) · [Siguiente](06-trabaja-con-listas-y-diccionarios.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-recorre-datos-con-bucles.md)
 
 Un gestor de tareas necesita saber cuántas faltan. El cálculo no tiene por qué depender de la consola.
 
@@ -106,9 +106,18 @@ Decide qué hará el programa si alguien informa más completadas que el total. 
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Método Saldo(12,5) devuelve la diferencia y muestra fuera de él.
+- **7 días:** Método Importe(unidades, precio) con (0,8),(2,8),(3,5); compara sin repetir fórmula.
+- **30 días:** Un método Importe(3,7) imprime 21 pero otro cálculo necesita sumar 2 de envío. Redefine retorno y verifica también 0 unidades.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+
+## Antes del siguiente módulo · evaluación acumulativa
+
+Ya trabajaste conversión y decisiones, resta de meta y métodos separados del mensaje. Demuestra estas capacidades sin mirar la rectificación antes de continuar: [resuelve la evaluación de los capítulos 01–05](../evaluaciones/EVALUACIONES.md#evaluacion-1). Usa la [rúbrica general](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Puedes utilizar apuntes de lecciones, pero anota toda ayuda; consultar la solución no cuenta como intento autónomo. Si no logras resolver, [refuerza el capítulo 03](03-toma-decisiones-y-valida-texto-con-tryparse.md) y vuelve a intentar. No necesitas bloquear la navegación.
+
+Cuando estés listo, [continúa con el capítulo 06](06-trabaja-con-listas-y-diccionarios.md).

@@ -1,38 +1,86 @@
-# Pistas · Tareas con el mismo título
+# Pistas por reto · C# 13
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/13-practicas-dificiles-construye-y-prueba-un-gestor-de-tareas.md) · [Rectificación](./13-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué diferencia hay entre leer, validar y escribir? Por qué no se usa el título como ID?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+Una tarea queda identificada por su ID aunque el título coincida.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. CreateNew crea un archivo que debe no existir; un candidato previo es motivo de rechazo, no permiso para sobrescribir. Distingue archivo fuente y candidato; verifica cada intento en una carpeta nueva.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué cambia al buscar 2 y qué pasa al buscar 9?
 
 </details>
 
-No consultes la [rectificación](./13-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Prepara dos entradas y una tabla con ambos estados antes/después.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Busca solo t.Id == solicitado; valida existencia antes de guardar copia.
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+Releer candidato verifica lo que se guardó, no solo lo que quedó en memoria.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué estados deben conservar 22 y 24?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Prepara tres registros, compara fuente contra vuelta después de completar 23.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Usa el modelo de lectura validada y CreateNew con un nombre candidato distinto.
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+FileMode.CreateNew exige que el archivo no exista.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué casos permiten crear candidato y cuáles deben dejarlo intacto?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Crea carpetas por separado para duplicado, roto, candidato previo y caso válido; guarda sus textos antes.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Verifica fuente antes/después; intenta escribir únicamente tras datos válidos e ID encontrado; captura IOException para candidato previo.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

@@ -3,12 +3,20 @@
 [Volver al capítulo](../capitulos/10-prueba-reglas-del-programa.md)
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-Vacío es inválido; Sol y 20 caracteres son válidos. Tras Trim 19/20 pasan y 21 no. Con límite 4, 3 y 4 válidos, 5 no; <4 rompe solo el borde cuando los demás casos conservan su expectativa. No cambies el verificador original.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+Aplica el método del ejemplo a vacío, '  Sol  ' y 20 letras. Tras Trim: longitud 0 (rechazo),3 (admitido),20 (admitido). Si Sol se rechaza por espacios, verifica que comparaste el tamaño tras Trim. Variante solo espacios.
 
-[Regresa al enunciado](../capitulos/10-prueba-reglas-del-programa.md)
+### Intermedio
+
+Usa cadenas literales de 19,20 y 21 caracteres como casos, añade espacios a cada lado. Expectativas true,true,false. Compara cada una con el resultado del mismo método. Si 20 falla, revisa <= frente a <. Variante 18 y 22.
+
+### Difícil
+
+Crea una copia del verificador con máximo 4; casos aaa, aaaa, aaaaa con true,true,false. Muta <=4 por <4: aaaa falla, los demás aún pasan. Restaura <=4 y repite. Si mutas expectativa y regla a la vez, puedes ocultar el fallo; conserva la tabla antes de cambiar. Variante límite 6 y tamaños 5,6,7.
+
+[Regresa al enunciado](../capitulos/10-prueba-reglas-del-programa.md).

@@ -1,38 +1,86 @@
-# Pistas · 06
+# Pistas por reto · C# 06
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/06-trabaja-con-listas-y-diccionarios.md) · [Rectificación](./06-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Cuándo recorres un conjunto y cuándo buscas por nombre?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+TryGetValue devuelve un booleano que distingue clave ausente de cero.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. < > delimitan tipos genéricos; var deja inferir el tipo, no lo vuelve dinámico; new crea objetos; Add añade un dato; [clave] identifica un valor del diccionario. out recibe el dato solo si existe la clave.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué mensaje corresponde a Ana y qué otro a Luis?
 
 </details>
 
-No consultes la [rectificación](./06-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Recorre la lista de nombres, no las claves del diccionario.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+if (minutos.TryGetValue(nombre,out int dato)) … else …; no evalúes solo dato==0.
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+El orden de la lista no depende del diccionario.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué valor vas a buscar primero para C?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Escribe la lista C,A,B y el diccionario A=8,C=2 por separado.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+foreach (var nombre in lista) { if (tiempos.TryGetValue(nombre,out int valor)) … }
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+Agregar una clave de duración no implica añadir automáticamente el nombre al recorrido.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué debes actualizar para que A4 aparezca, además de su duración?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Guarda salida antes de añadir; añade una vez a lista y a diccionario.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Usa lista.Add(…) y diccionario[clave] = …; repite el mismo foreach y compara A1,A2,A3.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

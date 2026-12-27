@@ -1,6 +1,6 @@
 # 10 · Escribe pruebas para las reglas del programa
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-guarda-y-recupera-json.md) · [Siguiente →](11-practicas-faciles-calcula-valida-y-muestra-resultados.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-guarda-y-recupera-json.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -129,9 +129,18 @@ Cambia `<= 20` por `< 20` y vuelve a ejecutar. Identifica la prueba que se rompe
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Predice aceptación de '   ', ' A ' y un texto de exactamente 20 caracteres después de Trim.
+- **7 días:** Verificador de límite 20: prueba textos de 19,20,21 con dos espacios en los extremos; calcula esperado antes de ejecutar.
+- **30 días:** En una copia cambia la regla de longitud de <=5 a <5; construye pruebas de longitudes 4,5,6 y demuestra qué caso delata la mutación.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+
+## Antes del siguiente módulo · evaluación acumulativa
+
+Ya trabajaste IDs, cero frente a ausencia, filtros, empate, persistencia y pruebas. Demuestra estas capacidades sin mirar la rectificación antes de continuar: [resuelve la evaluación de los capítulos 06–10](../evaluaciones/EVALUACIONES.md#evaluacion-2). Usa la [rúbrica general](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Puedes utilizar apuntes de lecciones, pero anota toda ayuda; consultar la solución no cuenta como intento autónomo. Si no logras resolver, [refuerza el capítulo 08](08-filtra-y-ordena-datos-con-linq.md) y vuelve a intentar. No necesitas bloquear la navegación.
+
+Cuando estés listo, [continúa con el capítulo 11](11-practicas-faciles-calcula-valida-y-muestra-resultados.md).

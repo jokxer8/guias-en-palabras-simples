@@ -11,12 +11,20 @@
 Con (1, Leer, pendiente), (2, Leer, hecha), (3, Probar, pendiente), al buscar ID 2 obtienes la hecha y la consulta devuelve [1,3]. Serializa con `JsonSerializer.Serialize` y recupera con `JsonSerializer.Deserialize<List<Tarea>>`; verifica IDs y estados, no el formato exacto del JSON. Cubre capítulos 06–09.
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-11 espera; 12/13 autorizan; abc y -2 se rechazan. Claves 4,5,6 independientes pese a título igual. Valida cantidades primero, conserva identificadores y escribe solo admitidos en la copia.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+Un método puede devolver texto: si !TryParse o n<0 devuelve «Inválida»; si n<12 «Espera»; caso contrario «Despacho». Los cinco casos: espera, despacho, despacho, inválida, inválida. Si 12 no despacha, revisa límite inclusivo. Variante 0 y 14.
 
-[Regresa al enunciado](../capitulos/11-practicas-faciles-calcula-valida-y-muestra-resultados.md)
+### Intermedio
+
+Crea lista de record con ID/título/estado y los tres registros definidos. Usa Where para filtrar pendientes 4 y 6; guarda fuente completa en una carpeta nueva y vuelve a leer. ID 5 sigue hecho aunque el título coincida. Si guardas vista en vez de lista fuente, perderás 5. Variante completar 4 y conservar dos Leer.
+
+### Difícil
+
+Recorre los seis pares ID/texto: P1 espera, P2=12 y P3=13 admitidos, P4 error de conversión, P5 negativo, P6 espera. Reusa la función de clasificación anterior por cada entrada y agrega solo admitidos a una lista nueva manteniendo su ID; el informe conserva los motivos de los demás. Si el informe solo tiene cantidades, no permite identificar pedidos descartados. Variante P3=11.
+
+[Regresa al enunciado](../capitulos/11-practicas-faciles-calcula-valida-y-muestra-resultados.md).

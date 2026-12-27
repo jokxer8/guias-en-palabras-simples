@@ -3,12 +3,20 @@
 [Volver al capítulo](../capitulos/03-toma-decisiones-y-valida-texto-con-tryparse.md)
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-TryParse convierte 7 y 0, no x. Aplica primero la conversión, luego los límites (incluidos). Para 5/6 y 1/9 los bordes correctos son 5 y 1,9; fuera de esos límites se rechaza. No dependas del valor out cuando la conversión falla.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+Pasa cada texto a `int.TryParse(texto, out int cantidad)`; solo si devuelve true comprueba `cantidad < 0`. 7 y 0 se convierten y son no negativos, x no se convierte (no utilices el valor out). Un error común es hacer la comparación incluso cuando TryParse es false; distingue x de 0. Variante -3.
 
-[Regresa al enunciado](../capitulos/03-toma-decisiones-y-valida-texto-con-tryparse.md)
+### Intermedio
+
+Dentro de Main usa `string? texto = Console.ReadLine(); if (!int.TryParse(texto,out int n)) Console.WriteLine("Texto inválido"); else if (n < 0 || n > 5) Console.WriteLine("Fuera de rango"); else Console.WriteLine("Préstamo disponible");`. 5 se admite, 6 y -1 quedan fuera, texto falla conversión. Cambiar >5 por >=5 rechazaría el límite. Variante 0 y 4.
+
+### Difícil
+
+Reutiliza la estructura anterior con n<1 y n>9. Prueba 0 (fuera), 1 y 9 (admitidos), 10 (fuera), abc y vacío (texto). No combines conversión fallida y rango bajo un único aviso: impide identificar el problema. Repite con 8 y -1.
+
+[Regresa al enunciado](../capitulos/03-toma-decisiones-y-valida-texto-con-tryparse.md).

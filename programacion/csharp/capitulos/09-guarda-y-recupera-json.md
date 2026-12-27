@@ -1,6 +1,6 @@
 # 09 · Guarda y recupera datos en JSON
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-filtra-y-ordena-datos-con-linq.md) · [Siguiente →](10-prueba-reglas-del-programa.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-filtra-y-ordena-datos-con-linq.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -8,7 +8,27 @@ Necesitas un proyecto de consola de .NET como en el capítulo 01; escribe el có
 
 Sin consultar el capítulo anterior: Qué datos guarda una lista? Qué diferencia hay entre cerrar y conservar objetos? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
 
-**Piezas que necesitas reconocer.** const fija nombre; args son argumentos; is ["guardar"] exige un único elemento; -- separa argumentos de dotnet. ?? throw exige lista no nula, try/catch separa fallos; ?: elige una etiqueta y && en Bash ejecuta el segundo comando si el primero termina con éxito.
+**Protagonista de hoy: conservar objetos entre ejecuciones.** JSON es un formato de texto que conserva datos con campos y valores. **Serializar** significa convertir objetos a ese texto; **deserializar** es reconstruir los objetos desde el texto. Vamos a entender primero esa transformación y después las piezas auxiliares para escoger el modo o atender errores.
+
+1. `const string archivo = "tareas-practica.json";` fija el nombre y no permite modificarlo después. El archivo debe estar en la carpeta de práctica actual.
+2. `JsonSerializer.Serialize(tareas)` devuelve el texto JSON; todavía no escribe un archivo. Por separado, `File.WriteAllText(archivo, texto)` guarda un texto. `File.ReadAllText(archivo)` lo recupera. En estos ejemplos usa nombres de práctica, porque WriteAllText reemplaza el archivo.
+3. `JsonSerializer.Deserialize<List<Tarea>>(texto)` reconstruye una lista del tipo indicado entre los signos `< >`. Si el texto representa `null`, no habrá una lista; `?? throw new JsonException(...)` obliga a tratar esa ausencia como error en vez de intentar recorrerla.
+4. En el ejemplo completo vas a encontrar instrucciones auxiliares de consola. `args` reúne los argumentos que escribiste después del comando; el patrón `args is ["guardar"]` pregunta si hay exactamente un argumento y si coincide con guardar. `is not` pregunta lo contrario. La expresión `condicion ? "hecha" : "pendiente"` elige **uno** de los textos, como if/else. `try/catch` permite atender una excepción concreta; `return 0` indica éxito y `return 1` o `return 2` indican un caso fallido en este programa. No se exige modificar estos auxiliares todavía.
+
+`!= null` verifica que exista una lista; Count indica el número de elementos. Antes del ejemplo largo, prueba esta pequeña versión en un proyecto nuevo. Predice el texto y explica qué sucede entre la lista original y la recuperada; no se escribe aún ningún archivo:
+
+~~~csharp
+using System.Text.Json;
+
+var nombres = new List<string> { "Leer", "Probar" };
+string texto = JsonSerializer.Serialize(nombres);
+Console.WriteLine(texto);
+var vuelta = JsonSerializer.Deserialize<List<string>>(texto);
+if (vuelta != null)
+    Console.WriteLine(vuelta.Count);
+~~~
+
+Después de comprobar solo esta transformación, pasa a guardar y recuperar el archivo en procesos separados.
 
 Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situación y el ejemplo; registra una hipótesis sin ejecutar. No se pide acertar a la primera: se pide explicar por qué cambió tu resultado.
 
@@ -20,7 +40,7 @@ Antes de abrir el recorrido visual o mirar cualquier comprobación, lee la situa
 
 ## Antes de seguir
 
-JSON es un formato de texto que conserva datos con campos y valores. **Serializar** significa pasar del objeto al texto; **deserializar** es leer ese texto para reconstruir el objeto. El ejemplo separa guardar y leer para comprobar que el dato quedó en el archivo y no solo en la memoria del primer proceso. Predice qué ocurrirá al intentar leer antes de guardar.
+El ejemplo separa guardar y leer para comprobar que el dato quedó en el archivo y no solo en la memoria del primer proceso. Predice qué ocurrirá al intentar leer antes de guardar.
 
 ## ¿Por qué?
 
@@ -89,8 +109,11 @@ record Tarea(string Titulo, bool Hecha);
 Ejecuta:
 
 ```bash
-dotnet run -- guardar && dotnet run -- leer
+dotnet run -- guardar
+dotnet run -- leer
 ```
+
+Ejecuta primero guardar. Solo si informa éxito ejecuta leer. Los dos guiones `--` separan las opciones de dotnet de los argumentos enviados a tu programa; así la misma instrucción de código recibe guardar en una ejecución y leer en otra. No necesitas usar operadores especiales de shell.
 
 <details>
 <summary>Comprueba después de predecir</summary>
@@ -104,6 +127,8 @@ Leer: pendiente
 
 </details>
 
+Si necesitas crear un archivo sin reemplazar otro, usa una ruta nueva. En la evaluación recibirás este recurso auxiliar: `using (var destino = new FileStream("copia.json", FileMode.CreateNew)) JsonSerializer.Serialize(destino, tareas);`. `FileStream` abre el archivo como flujo; `FileMode.CreateNew` exige que no exista; `using` lo cierra al terminar y la serialización que recibe un flujo escribe allí. Prueba solo con dos nombres ficticios en carpetas vacías; si repites, se produce IOException y el contenido anterior se conserva. Todavía no necesitas dominar otros modos ni concurrencia. Esta línea se proporciona para que la evaluación se concentre en conservar datos, no en construir mecanismos de almacenamiento complejos.
+
 ## ¿Cuándo usarlo?
 
 Para ejercicios y herramientas locales con pocos datos. Más adelante, agrega validación de campos, manejo de errores de disco y una estrategia para no sobrescribir datos válidos con una escritura incompleta.
@@ -115,8 +140,8 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
 | Fácil | Guarda una tarea «Bajar» pendiente y recupera en otro proceso. | Genera un archivo nuevo de práctica y recupera título y estado en otro proceso. |
-| Intermedio | Guarda tres tareas con estados distintos en archivo ficticio nuevo; reabre y compara las tres. | Se recuperan los tres registros con sus estados; compara cantidad y campos con datos originales. |
-| Difícil | En carpeta desechable separa caso válido, inexistente y JSON malformado; registra código de salida y confirma que lectura fallida no sobrescribe el archivo fuente. | Registra salida y código para los tres casos; demuestra que ningún fallo de lectura reemplaza la fuente. |
+| Intermedio | Guarda tres tareas («Leer», false), («Probar», true), («Cerrar», false) en archivo ficticio nuevo; reabre y compara las tres. | Se recuperan los tres registros con sus estados; compara cantidad y campos con datos originales. |
+| Difícil | En carpeta desechable separa caso válido con [{ "Titulo":"Leer","Hecha":false }] en archivo de práctica, archivo inexistente y JSON malformado con { sin cierre; registra código de salida y confirma que lectura fallida no sobrescribe el archivo fuente. | Registra salida y código para los tres casos; demuestra que ningún fallo de lectura reemplaza la fuente. |
 
 [Pistas progresivas](../practicas/09-pistas.md) · [Rectifica tus resultados](../practicas/09-rectifica-tu-solucion.md)
 
@@ -143,9 +168,13 @@ Vuelve a guardar después de agregar `new Tarea("Probar", true)`. Luego ejecuta 
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Guarda tarea «Revisar» pendiente en prueba nueva y recupérala desde otro proceso.
+- **7 días:** Guarda «Abrir» hecha, «Cerrar» pendiente, «Enviar» pendiente; compara tres campos y estados después de reabrir.
+- **30 días:** Prueba lectura de JSON correcto, ausente y {. Registra mensaje/código de salida y demuestra que el archivo roto conserva sus bytes.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 10](10-prueba-reglas-del-programa.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../evaluaciones/EVALUACIONES.md#evaluacion-2).

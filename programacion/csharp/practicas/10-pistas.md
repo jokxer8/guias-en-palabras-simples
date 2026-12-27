@@ -1,38 +1,86 @@
-# Pistas · 10
+# Pistas por reto · C# 10
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/10-prueba-reglas-del-programa.md) · [Rectificación](./10-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué devuelve un método? Cómo distingues una excepción de un valor válido?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+Trim quita espacios periféricos antes de medir.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. ?. evita invocar Trim si el valor es nulo, && exige ambas condiciones, <= incluye el límite; las tuplas nombran campos; ? : selecciona resultado, Console.Error escribe por canal de error; return termina con código de proceso.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué longitud queda después de retirar los espacios de Sol?
 
 </details>
 
-No consultes la [rectificación](./10-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Clasifica vacío, Sol y texto de 20; registra esperado antes del código.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Llama a la misma regla del capítulo para cada texto, con una comparación de esperado y obtenido.
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+Una prueba de frontera necesita valores a ambos lados.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué caso detecta <20 en lugar de <=20?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Escribe expectativas independientes para longitudes 19,20,21, con espacios.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+En el verificador añade tres pares entrada/esperado; comprueba el tamaño después de Trim.
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+Una mutación deliberada es un cambio en una copia para comprobar la calidad de una prueba.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Si el límite inclusivo es 4, qué entrada diferencia <4 de <=4?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Prueba aaa, aaaa, aaaaa en la versión correcta; cambia solo el comparador y vuelve.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Registra número de caso fallido y restaura <=4 antes de ejecutar otra vez.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

@@ -1,6 +1,6 @@
 # 11 · Prácticas fáciles: calcula, valida y muestra resultados
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-prueba-reglas-del-programa.md) · [Siguiente →](12-practicas-intermedias-combina-listas-clases-y-archivos.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-prueba-reglas-del-programa.md)
 
 <details>
 <summary>Abre el recorrido visual después de anotar tu predicción</summary>
@@ -45,8 +45,8 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 | Reto | Situación, datos y restricciones | Entregable y aceptación |
 |---|---|---|
 | Fácil | Despacho mínimo 12: casos 11,12,13,abc,-2; registra decisión. | Prueba los cinco valores y distingue espera, despacho y rechazo sin aceptar texto inválido. |
-| Intermedio | Tres tareas de biblioteca con IDs 4,5,6, títulos iguales para dos y estado distinto; filtra pendientes y guarda en carpeta nueva. | Los IDs se conservan, los títulos iguales no se confunden y la lista se puede leer desde JSON. |
-| Difícil | Combina ambos casos: una lista de pedidos etiquetados por ID con cantidades válidas, inválidas y de borde; crea informe de los admitidos y comprueba que los descartados no se mezclen. | El informe conserva IDs, admite únicamente cantidades válidas y documenta las decisiones rechazadas con sus entradas. |
+| Intermedio | Tres tareas de biblioteca (4, «Leer», pendiente), (5, «Leer», hecha), (6, «Ordenar», pendiente); filtra pendientes y guarda en carpeta nueva. | Los IDs se conservan, los títulos iguales no se confunden y la lista se puede leer desde JSON. |
+| Difícil | Combina ambos casos: una lista de pedidos P1=«11», P2=«12», P3=«13», P4=«abc», P5=«-2», P6=«0»; admite solo enteros de 12 o más, rechaza negativos o texto y registra espera para 0–11; crea informe de los admitidos y comprueba que los descartados no se mezclen. | El informe conserva IDs, admite únicamente cantidades válidas y documenta las decisiones rechazadas con sus entradas. |
 
 [Pistas progresivas](../practicas/11-pistas.md) · [Rectifica tus resultados](../practicas/11-rectifica-tu-solucion.md)
 
@@ -76,11 +76,15 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Despacho mínimo 8: clasifica 7,8,9,-1 y 'ocho'.
+- **7 días:** Tareas ID 40 Leer pendiente,41 Leer hecha,42 Salir pendiente; filtra y recupera desde JSON.
+- **30 días:** Pedidos P1=7, P2=8, P3=10, P4=abc, P5=-1; conserva ID y genera informe de despacho mínimo 8. Contrasta rechazados y esperas.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 Para la evaluación acumulativa, entrega además una tabla de casos nuevos de los capítulos que acabas de combinar, y una explicación de los límites del proyecto. No uses el ejemplo resuelto como prueba de autonomía.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 12](12-practicas-intermedias-combina-listas-clases-y-archivos.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../evaluaciones/EVALUACIONES.md#evaluacion-3).

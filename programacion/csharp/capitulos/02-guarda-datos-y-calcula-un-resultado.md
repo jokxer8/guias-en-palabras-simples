@@ -33,6 +33,8 @@ Imagina una tarea de ocho pasos con tres ya hechos. Quieres ver «Revisar notas:
 
 Una **variable** es un nombre para usar un dato. `int pasos = 8;` declara el nombre `pasos`, indica que es un entero y con `=` le da un valor inicial. `pasos - hechos` calcula una diferencia. Reutiliza `Console.WriteLine` del capítulo 01: con `$` y `{faltan}` escribe el valor calculado dentro de la frase. Escribe la línea que esperas ver antes de ejecutar el programa.
 
+Si necesitas calcular el importe de dos entradas a siete pesos, el operador `*` multiplica los enteros: `int importe = 2 * 7;`. Predice cómo cambia el importe si escribes cero entradas. Es diferente de la resta: la fórmula representa otra relación entre datos.
+
 ## ¿Por qué?
 Si tu programa solo muestra una frase, queda igual aunque cambien tus datos. Con variables puedes guardar el nombre de una tarea y calcular lo que falta.
 
@@ -101,11 +103,15 @@ Siguiente capítulo: [Toma decisiones y valida texto con TryParse](03-toma-decis
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+- **24 h:** Hay 18 formularios y 7 revisados. Usa dos enteros y muestra saldo.
+- **7 días:** Ficha «Manual», 25 páginas y 13 leídas; imprime título y saldo. Cambia a 25 leídas.
+- **30 días:** Un saldo se muestra como -1 tras declarar total 4 y hechos 5. Explica el problema de dominio, no cambies el signo para maquillar el resultado; registra caso 4/4 y 4/5.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
 
 [Fuente técnica: operadores aritméticos de C#](https://learn.microsoft.com/es-es/dotnet/csharp/language-reference/operators/arithmetic-operators).
+
+**Autonomía formativa:** 0 todavía no puedo resolverlo; 1 consulté la solución; 2 usé pistas; 3 sin ayuda; 4 además puedo explicar y adaptar. Registra ejecución pendiente aparte si no dispones del entorno.
+
+[Continúa con el capítulo 03](03-toma-decisiones-y-valida-texto-con-tryparse.md) · [Encargo acumulativo de este tramo (al finalizarlo)](../evaluaciones/EVALUACIONES.md#evaluacion-1).

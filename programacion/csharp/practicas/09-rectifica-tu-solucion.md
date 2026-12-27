@@ -3,12 +3,20 @@
 [Volver al capítulo](../capitulos/09-guarda-y-recupera-json.md)
 
 
-## Rectificación de los tres retos 3.0
+## Tres retos · rectificación
 
-Serializa, escribe y lee en dos procesos. Verifica estados y conteo; inexistente y malformado dan código 1 y la rama leer no escribe. JSON válido devuelve 0. No confundir resultado esperado con ejecución.
+Consulta después de intentar. Los resultados que siguen son expectativas razonadas; la ejecución de estas variantes en .NET queda pendiente.
 
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
+### Fácil
 
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
+En el ejemplo del capítulo reemplaza únicamente la lista por `new List<Tarea> {new("Bajar",false)}`. Ejecuta guardar y luego leer. El segundo proceso informa Bajar: pendiente; si no, comprueba el nombre de archivo y la carpeta. Variante Cerrar hecha.
 
-[Regresa al enunciado](../capitulos/09-guarda-y-recupera-json.md)
+### Intermedio
+
+Usa tres objetos `new("Leer",false), new("Probar",true), new("Cerrar",false)` dentro de la lista. Reabre en el segundo proceso; los tres títulos y estados deben aparecer en ese orden. Si el recuento coincide pero un estado no, revisa el archivo JSON y el valor al construir el objeto. Variante cambia Cerrar a true.
+
+### Difícil
+
+En tres carpetas crea un JSON válido con Leer pendiente, ningún archivo en otra, y { en la tercera. Solo usa leer. Válido sale 0 y Leer:pendiente; ausente sale 1 y aviso Primero guarda; roto sale 1 y aviso JSON inválido. Lee el archivo roto antes y después: sigue {. Si tras leer aparece un archivo nuevo, introdujiste escritura en una ruta de lectura, sepárala. Variante JSON null.
+
+[Regresa al enunciado](../capitulos/09-guarda-y-recupera-json.md).

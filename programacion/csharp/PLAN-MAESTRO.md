@@ -29,3 +29,15 @@ Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una 
 ## Evaluaciones acumulativas 3.0
 
 [Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–05, 06–10, 11–13. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+
+## Recorrido recomendado 3.1: evalúa antes de avanzar
+
+| Capítulos | Encargo | Refuerzo |
+|---|---|---|
+| 01–05 | [Evaluación acumulativa](evaluaciones/EVALUACIONES.md#evaluacion-1) | [Capítulo 03](capitulos/03-toma-decisiones-y-valida-texto-con-tryparse.md) |
+| 06–10 | [Evaluación acumulativa](evaluaciones/EVALUACIONES.md#evaluacion-2) | [Capítulo 08](capitulos/08-filtra-y-ordena-datos-con-linq.md) |
+| 11–13 | [Evaluación acumulativa](evaluaciones/EVALUACIONES.md#evaluacion-3) | [Capítulo 12](capitulos/12-practicas-intermedias-combina-listas-clases-y-archivos.md) |
+
+Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.md) para identificar requisitos y evidencias. La revisión editorial no certifica ejecución ni competencia de estudiantes.
+
+**Control de la edición 3.1:** se diseñaron casos que detectan omisión de desempate, pérdida de IDs repetidos por título, diferencia entre cero y ausencia, escritura indebida o pérdida de fuente. La comparación de resultados es documental; no se ejecutó compilador .NET en este corte porque no estaba disponible. La observación pedagógica permanece pendiente.

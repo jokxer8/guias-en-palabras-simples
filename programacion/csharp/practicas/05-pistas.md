@@ -1,38 +1,86 @@
-# Pistas · 05
+# Pistas por reto · C# 05
 
-## Pistas para los tres retos 3.0
+[Volver al capítulo](../capitulos/05-divide-una-tarea-en-metodos.md) · [Rectificación](./05-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una pista cada vez. Intenta el ejercicio de nuevo antes de abrir la siguiente.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué representa el acumulador? Por qué separar cálculo y salida?
+<details><summary>Pista 1</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+return entrega un dato sin imprimirlo.
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. static permite la llamada sin instancia; class agrupa miembros (no hace falta construir objetos aquí); Main es punto de entrada; void significa sin retorno; la coma separa parámetros y argumentos; return entrega el entero.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Cuáles son los dos datos que recibe PlazasLibres?
 
 </details>
 
-No consultes la [rectificación](./05-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3</summary>
+
+Escribe la firma con retorno int y dos parámetros; luego llama desde Main.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+static int PlazasLibres(int total,int ocupadas) { return total - …; }
+
+</details>
+
+## Intermedio
+
+<details><summary>Pista 1</summary>
+
+Una llamada al mismo método puede tener otros argumentos.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué par representa el aforo lleno?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Prueba los tres pares sin modificar la definición; compara sus valores.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+Console.WriteLine(PlazasLibres(…, …)); repite para (4,0), (4,4) y (8,3).
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1</summary>
+
+El importe es unidades multiplicadas por precio.
+
+</details>
+
+<details><summary>Pista 2</summary>
+
+Qué sucede al multiplicar cero unidades?
+
+</details>
+
+<details><summary>Pista 3</summary>
+
+Conserva los parámetros, sin repetir la fórmula en Main; apunta cuándo no son válidos.
+
+</details>
+
+<details><summary>Pista 4</summary>
+
+static int Importe(int unidades,int precio) { return …; } usa los tres pares del enunciado.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
