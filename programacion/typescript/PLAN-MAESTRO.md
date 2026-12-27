@@ -43,9 +43,22 @@ Revisión documental del 27 de diciembre de 2026 sobre los ocho capítulos publi
 
 Antes de afirmar validación estática, registra la versión instalada de `tsc`, el archivo exacto probado, los casos válidos y los diagnósticos de los casos inválidos, con su estado de salida. Una ejecución de JavaScript solo demuestra el comportamiento bajo los datos comprobados. Node.js puede eliminar tipos durante su ejecución sin comprobarlos: [documentación oficial de Node.js 24](https://nodejs.org/docs/latest-v24.x/api/typescript.html). Para impedir emitir un archivo nuevo si hay errores, usa [`--noEmitOnError`](https://www.typescriptlang.org/tsconfig/noEmitOnError.html); no ejecutes un archivo antiguo tras un fallo.
 
-**Validación pedagógica:** pendiente. Los ocho capítulos contienen ejemplos, actividades y pistas/rectificación separadas. Todavía no se han establecido tres actividades independientes por capítulo con ayuda graduada, recuperación espaciada y evaluación acumulativa. La publicación y las pruebas registradas no demuestran una competencia profesional.
+**Validación pedagógica:** pendiente. Los ocho capítulos contienen ejemplos, actividades y pistas/rectificación separadas. Las actividades independientes, la recuperación espaciada y evaluaciones están integradas; su eficacia observada permanece pendiente. La publicación y las pruebas registradas no demuestran una competencia profesional.
 
 
-## Aprendizaje acumulativo 3.0
+## Aprendizaje acumulativo 3.1
 
-Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Cada módulo se enlaza abajo desde su capítulo de cierre. Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
+
+## Recorrido y comprobación 3.1
+
+[Matriz de conocimientos y dependencias](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+
+| Tramo | Evaluación inicial | Para continuar |
+|---|---|---|
+| 01–04 · [cierre](capitulos/04-condiciones-uniones-null-y-estrechamiento.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-funciones-y-retorno.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-entorno-y-primer-programa.md). |
+| 05–08 · [cierre](capitulos/08-genericos.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](PLAN-MAESTRO.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-funciones-y-retorno.md). |
+
+El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
+
+[Pruebas técnicas 3.1: casos realmente ejecutados y límites](VALIDACION-3.1.md).

@@ -6,8 +6,17 @@ Consulta estas alternativas cuando tengas una predicción y un intento. No const
 
 <details><summary>Reto fácil · Respuesta y razonamiento</summary>
 
-`if (lectura === null)` distingue ausente; cero no se descarta por ser falso en contexto lógico.
+~~~typescript
+let lectura: number | null = 0;
+if (lectura === null) {
+    console.log("Sin registro");
+} else {
+    console.log("Existe:", lectura);
+}
+~~~
+Primero muestra Existe: 0. Cambia inicialización a null y recompila: Sin registro.
 
+**Si tu intento falla:** if (lectura) descartaría cero aunque es dato válido.
 </details>
 
 <details><summary>Reto intermedio · Solución orientativa</summary>
@@ -27,16 +36,28 @@ Al editar el valor inicial para cada caso, esperas 12, 0, "Sin registro" y "No r
 
 Compara con tu predicción y corrige solo lo necesario.
 
+**Si tu intento falla:** No apliques la multiplicación antes de seleccionar rama, null y texto no son cantidades.
 </details>
 
 <details><summary>Reto difícil · Contraste, corrección y límites</summary>
 
-Resultados 5,13,cerrado y aviso de ausencia; `typeof` restringe el tipo y `=== null` discrimina null.
+~~~typescript
+let contador: number | string | null = 0;
+if (typeof contador === "number") {
+    console.log(contador + 5);
+} else if (contador === null) {
+    console.log("Sin registro");
+} else {
+    console.log(contador);
+}
+~~~
+Prueba inicialización 0,8,"cerrado",null en cuatro ejecuciones independientes: espera 5,13,cerrado,Sin registro. La primera rama incluye cero; no uses una condición de verdad general.
 
 **Diagnóstico orientativo:** Aparece «Sin registro» para cero: identifica una comprobación de verdad en lugar de comparación explícita.
 
-Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
-
+**Si tu intento falla:** Si 0 no se incrementa a 5, la condición no distinguió ausencia de valor.
 </details>
 
 Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.
+
+**Un intento nuevo sin consultar:** Comprueba 0 y null con mensajes de existencia. Conserva tu predicción y registra qué ocurrió.

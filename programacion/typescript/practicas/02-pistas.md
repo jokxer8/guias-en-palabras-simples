@@ -1,37 +1,95 @@
 # 02 · Pistas graduales
 
-[← Capítulo](../capitulos/02-variables-y-tipos-basicos.md) · [Capítulos](../capitulos/README.md)
+[← Capítulo](../capitulos/02-variables-y-tipos-basicos.md) · [Rectifica tu solución](02-rectifica-tu-solucion.md)
 
-Abre una pista cada vez, después de intentar los tres retos. Escribe qué cambiaste antes de abrir otra.
+Abre una pista solo si te atascas en esa práctica; intenta primero por tu cuenta.
 
-<details><summary>Pista 1 · Recuerda una regla</summary>
+## Fácil
 
-Usa `number` para cuentas, `string` para etiquetas; `boolean` para decisiones.
+<details>
+<summary>Pista 1</summary>
 
-</details>
-
-<details><summary>Pista 2 · Haz una pregunta</summary>
-
-Compara el dato que entra y el dato que sale del reto fácil. En el intermedio, identifica primero los casos normales y de borde. En el difícil, qué dato o estado cambia y cuál debe conservarse?
+Los números no llevan comillas
 
 </details>
 
-<details><summary>Pista 3 · Organiza el problema</summary>
+<details>
+<summary>Pista 2</summary>
 
-Para el reto intermedio, separa pasos siguiendo estas ayudas originales:
-
-Intenta resolver el ejercicio por tu cuenta antes de leer estas pistas.
-
-Declara cantidad y precio de tipo `number`, el nombre de tipo `string` y disponibilidad `boolean`. Multiplica los números y muestra los tres valores.
-
-Para el reto difícil prepara tabla de casos con entrada, predicción, resultado observado y explicación; antes de corregir el problema intenta reproducirlo con una sola condición distinta.
+Qué tipo representa true?
 
 </details>
 
-<details><summary>Pista 4 · Ensaya una estructura parcial</summary>
+<details>
+<summary>Pista 3</summary>
 
-Fácil e intermedia: empieza con los datos del enunciado; aplica solo la regla central, recoge el resultado y cambia una entrada. Para la incidencia del reto difícil, revisa: Una suma da «36» en lugar de 9: comprueba tipos y evita convertir por afirmación; prueba números 3 y 6. No copies la solución; prueba una hipótesis cada vez.
+Declara precio y cantidad con number
 
 </details>
 
-[Rectifica tu solución](02-rectifica-tu-solucion.md)
+<details>
+<summary>Pista 4</summary>
+
+const importe = precio * ...
+
+</details>
+
+## Intermedia
+
+<details>
+<summary>Pista 1</summary>
+
+La anotación restringe el dato que cabe
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué diferencia hay entre 8 y "8"?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Calcula total para cantidad inicial y modificada
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+const precio: number = ...
+
+</details>
+
+## Difícil
+
+<details>
+<summary>Pista 1</summary>
+
+Cada subtotal tiene dos factores
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuál queda intacto si vasos pasan a cero?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Calcula ambos subtotales y suma
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+const total = subtotalA + ...
+
+</details>

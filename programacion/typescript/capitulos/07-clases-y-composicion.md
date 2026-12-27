@@ -1,6 +1,6 @@
 # 07 · Clases y composición
 
-[← Capítulo 06](06-objetos-e-interfaces.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-genericos.md)
+[← Capítulo 06](06-objetos-e-interfaces.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 **Meta:** Crear clases con datos y comportamiento y relacionar sus objetos mediante composición.
 
@@ -111,10 +111,10 @@ Una clase `TarifaHora` guarda precio y `Turno` combina duración con tarifa; cre
 
 ### Comprueba lo aprendido y vuelve a practicar
 
-- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
-- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
-- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
-- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Ahora: comprueba dos instancias comparten tarifa, no duración. Explica tu decisión antes de mirar la respuesta.
+- En 24 h: Crea tarifa 3 y prueba 5 unidades y 0.
+- En 7 días: Dos órdenes de 5 páginas a 4 y 0 páginas a 4; tercera de 2 a 9, compón clase tarifa.
+- En 30 días: Dos turnos comparten tarifa 6, horas 4 y 0; cambia solo segundo a 2 y compara ambos importes.
 - Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/07-pistas.md) · [Rectifica tu solución](../practicas/07-rectifica-tu-solucion.md)
@@ -125,4 +125,10 @@ Una clase `TarifaHora` guarda precio y `Turno` combina duración con tarifa; cre
 
 Fuentes: [Clases, constructores y métodos](https://www.typescriptlang.org/docs/handbook/2/classes.html).
 
-[← Capítulo 06](06-objetos-e-interfaces.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 08 →](08-genericos.md)
+[← Capítulo 06](06-objetos-e-interfaces.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 08](08-genericos.md) después de intentar las prácticas.
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.
