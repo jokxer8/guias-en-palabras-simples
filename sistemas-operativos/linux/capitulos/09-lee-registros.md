@@ -63,6 +63,8 @@ Si no ves entradas o aparecen avisos de acceso, anota qué ocurrió. Un administ
 
 ## Comprueba tu autonomía
 
+**Datos para las actividades:** Fichas: 10:14 aula.service «activo», 09:50 aula.service «aviso», 10:03 copia.service «terminó». Cinco mensajes de lectura como máximo; si sin permiso, registra bloqueo.
+
 Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
 | Nivel | Situación y tarea | Criterio de aceptación |
@@ -75,6 +77,13 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 [Abre una pista cada vez](../PISTAS-3.0.md#capítulo-09) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-09).
 
-**Recuperación activa:** mañana, vuelve a explicar la diferencia entre proceso y unidad sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+**Recuperación activa:**
 
-**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+- **24 horas:** 11:05 un aviso y 11:30 estado activo: registra dos hipótesis y una consulta que distinguiría estado de resultado.
+- **7 días:** resuelve [el caso de recuperación del módulo 04](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
+- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-04) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+
+**Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
+
+
+**Después de tus actividades:** Comprueba tu intento y registra ayuda o entorno pendiente antes de pasar. [Siguiente lectura →](10-instala-y-retira-un-paquete.md).

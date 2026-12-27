@@ -29,3 +29,18 @@
 - [19 · Prácticas fáciles: reconoce y revisa tu entorno](19-practicas-faciles-reconoce-y-revisa-tu-entorno.md)
 - [20 · Prácticas intermedias: prepara una carpeta compartida y recupera sus datos](20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md)
 - [21 · Prácticas difíciles: recupera un servicio de laboratorio](21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md)
+
+
+## Recorrido de evaluación · 3.1
+
+Comienza por la entrada indicada en la guía. Cada cierre conduce a una evaluación acumulativa con datos concretos y una segunda oportunidad de recuperación. La práctica diaria usa autonomía 0–4, y el cierre usa la rúbrica de 100; el nivel de ayuda se registra aparte. Leer no acredita ejecución.
+
+[Matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.md) · [Evaluaciones por módulo](../EVALUACIONES-ACUMULATIVAS.md)
+
+- 01–02: [evaluación 01](../EVALUACIONES-ACUMULATIVAS.md#módulo-01) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-01).
+- 03–04: [evaluación 02](../EVALUACIONES-ACUMULATIVAS.md#módulo-02) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-02).
+- 05–06: [evaluación 03](../EVALUACIONES-ACUMULATIVAS.md#módulo-03) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-03).
+- 07–10: [evaluación 04](../EVALUACIONES-ACUMULATIVAS.md#módulo-04) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-04).
+- 11–12: [evaluación 05](../EVALUACIONES-ACUMULATIVAS.md#módulo-05) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-05).
+- 13–16: [evaluación 06](../EVALUACIONES-ACUMULATIVAS.md#módulo-06) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-06).
+- 17–21: [evaluación 07](../EVALUACIONES-ACUMULATIVAS.md#módulo-07) · [recuperación](../EVALUACIONES-ACUMULATIVAS.md#recuperación-07).

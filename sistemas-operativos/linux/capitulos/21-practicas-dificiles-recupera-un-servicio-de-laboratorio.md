@@ -43,7 +43,7 @@ Partiendo del servicio guiado recuperado, conserva la página original y la refe
 
 ### C · Evaluación independiente: incidente sin causa conocida
 
-La persona instructora prepara una nueva VM de práctica y elige una variante **sin decirte cuál**, siguiendo las indicaciones del archivo de solución. No debes consultar esa preparación ni realizarla tú mismo. Si trabajas solo y no dispones de un laboratorio previamente preparado, puedes practicar A y B; marca C como **pendiente de evaluación independiente**.
+La persona instructora prepara una nueva VM de práctica y elige una variante **sin decirte cuál**, siguiendo las indicaciones del archivo de solución. No debes consultar esa preparación ni realizarla tú mismo. Si trabajas solo, conserva C operativa pendiente y resuelve C-D con los expedientes documentales de abajo. No se exige que prepares tu propia avería.
 
 **Situación:** el servicio `eps-aula21-eval.service` no entrega la respuesta requerida. Dispones de una copia de referencia en `~/eps-aula21-eval/referencia/index.html` y de archivos ficticios del laboratorio. La dirección prevista es `http://127.0.0.1:8766/`. Debe servir exactamente la referencia después de iniciar la sesión y tras reiniciar la VM.
 
@@ -69,6 +69,56 @@ La persona instructora prepara una nueva VM de práctica y elige una variante **
 
 **Criterios de aceptación:** el servicio vuelve a entregar la página correcta solo en la dirección local prevista; la referencia se mantiene intacta; la comparación coincide en ambos arranques; identificación de causa demostrada, sin cambios ajenos al alcance. Si la ejecución está bloqueada, no marques esos criterios como cumplidos.
 
+### C-D · Diagnóstico independiente documental (ruta autodidacta)
+
+No necesitas VM ni instructor para analizar estos expedientes **ficticios**, preparados con observaciones independientes. No ejecutes los comandos de la ficha ni intervengas en tu instalación. Antes de leer las evidencias adicionales, escribe al menos dos hipótesis y qué dato distinguiría cada una. Abre cada bloque por separado. El objetivo de ambos servicios es responder solo en 127.0.0.1:8766 con el texto exacto «Entrega de aula aprobada» y conservar ese resultado tras reinicio.
+
+#### Expediente D1
+
+Situación inicial: el navegador del laboratorio no recibe respuesta. La referencia contiene «Entrega de aula aprobada». Registra dos causas posibles y el orden en que consultarías estado, escucha, configuración y diario.
+
+<details><summary>D1 · Estado, escucha y diario de la maqueta</summary>
+
+- systemctl --user status: failed (Result: exit-code), status=203/EXEC.
+- ss -ltn: no hay escucha de la unidad en 127.0.0.1:8766.
+- curl: conexión rechazada.
+- Diario: Failed at step EXEC spawning /usr/bin/python3-eps: No such file or directory.
+
+</details>
+
+<details><summary>D1 · Configuración y archivos (consulta simulada)</summary>
+
+- WorkingDirectory=%h/eps-aula21-eval/web; ExecStart=/usr/bin/python3-eps -u -m http.server 8766 --bind 127.0.0.1.
+- Inventario de lectura: /usr/bin/python3 existe y es ejecutable; /usr/bin/python3-eps no existe. web/index.html y referencia/index.html contienen ambos «Entrega de aula aprobada».
+
+</details>
+
+#### Expediente D2
+
+Situación inicial: hay respuesta, pero la página muestra «Borrador sin aprobar». La referencia contiene «Entrega de aula aprobada». Escribe dos hipótesis y las observaciones que pedirías antes de abrir las fichas.
+
+<details><summary>D2 · Estado, escucha y diario de la maqueta</summary>
+
+- systemctl --user status: active (running).
+- ss -ltn: 127.0.0.1:8766 LISTEN.
+- curl: HTTP 200; respuesta «Borrador sin aprobar».
+- Diario: GET / HTTP/1.1 200.
+
+</details>
+
+<details><summary>D2 · Configuración y archivos (consulta simulada)</summary>
+
+- WorkingDirectory=%h/eps-aula21-eval/borrador; ExecStart=/usr/bin/python3 -u -m http.server 8766 --bind 127.0.0.1.
+- Inventario: borrador/index.html contiene «Borrador sin aprobar»; web/index.html y referencia/index.html contienen «Entrega de aula aprobada».
+
+</details>
+
+**Tu entrega:** para cada expediente, compara tus hipótesis con las fichas, descarta al menos una alternativa citando la evidencia y propone el cambio mínimo que resolvería el síntoma sin tocar la referencia. Especifica cómo comprobarías escucha, HTTP, comparación de bytes y un nuevo arranque en un entorno operativo autorizado. Las fichas no incluyen resultados posteriores: esos cuatro puntos son un plan de prueba, no observaciones. Una respuesta que atribuya causa al estado sin usar el diario/configuración o que cambie la referencia para que coincida no cumple.
+
+**Rúbrica documental:** conserva la distribución de 100 puntos de la rúbrica de C, pero los 25 de funcionamiento y 10 de pruebas valoran aquí únicamente el ajuste propuesto y el plan comprobable, no funcionamiento observado. Registra «C-D documental» y «C operativa pendiente»; no equipares modalidades.
+
+[Abre las soluciones de D1/D2 solo después del intento](21-practicas-dificiles-recupera-un-servicio-de-laboratorio-rectifica-tu-solucion.md#c-d--rectificación-documental).
+
 ### Rúbrica de C (100 puntos)
 
 | Criterio | Puntos | Evidencia |
@@ -91,9 +141,15 @@ La persona instructora prepara una nueva VM de práctica y elige una variante **
 
 Intenta C sin leer la preparación. Abre [Pistas](21-practicas-dificiles-recupera-un-servicio-de-laboratorio-pistas.md) una por una solo si te atoras y [Rectifica tu solución](21-practicas-dificiles-recupera-un-servicio-de-laboratorio-rectifica-tu-solucion.md) al terminar. Registra si completaste la evaluación sin ayuda, con una pista conceptual, con varias pistas, consultando la solución o después de repetir el ejercicio.
 
-- **24 horas:** explica qué evidencia distingue proceso, servicio y resultado sin repetir los comandos de memoria.
-- **7 días:** pide una variante distinta a quien prepara el laboratorio; formula hipótesis antes de consultar los registros.
-- **30 días:** revisa el informe de incidente sin mirar la solución y plantea cómo comprobarías una nueva condición, por ejemplo una página incorrecta con servicio disponible.
+- **24 horas:** en una ficha ficticia una unidad está activa, pero la respuesta HTTP contiene «Invierno» y la referencia «Verano». Distingue qué se comprobó y qué no.
+- **7 días:** [resuelve la recuperación del módulo 07](../EVALUACIONES-ACUMULATIVAS.md#recuperación-07).
+- **30 días:** [resuelve la transferencia del módulo 07](../EVALUACIONES-ACUMULATIVAS.md#transferencia-07) sin consultar la rectificación.
+
+**Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 puedo resolverlo, explicarlo y adaptarlo. Si no hay VM, marca C operativa pendiente; no conviertas ese dato en puntuación de autonomía.
+
+### Antes de cerrar el recorrido
+
+[Evaluación acumulativa 07](../EVALUACIONES-ACUMULATIVAS.md#módulo-07) · [Rúbrica general](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo en el capítulo 17](17-aisla-la-causa-de-un-servicio-local.md) · [Índice](README.md). Intenta primero el problema nuevo, registra la ayuda y revisa los criterios que no puedas demostrar.
 
 Este es el último capítulo del recorrido editorial actual. La evidencia obtenida aquí permite valorar autonomía en un caso acotado; no certifica administración profesional general.
 

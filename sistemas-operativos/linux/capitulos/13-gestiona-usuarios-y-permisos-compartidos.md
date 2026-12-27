@@ -84,6 +84,8 @@ flowchart LR
 
 ## Comprueba tu autonomía
 
+**Datos para las actividades:** Ficha inventada: rol gestor puede r/w de hoja y x de carpeta; lector r de hoja, x de carpeta, no w. Caso alternativo lector sin x de carpeta. Nombres de prueba aula-lector y aula-gestor; estado de disponibilidad: lector ocupado.
+
 Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
 | Nivel | Situación y tarea | Criterio de aceptación |
@@ -96,6 +98,13 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 [Abre una pista cada vez](../PISTAS-3.0.md#capítulo-13) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-13).
 
-**Recuperación activa:** mañana, vuelve a explicar la diferencia entre permisos de archivo y copia sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+**Recuperación activa:**
 
-**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+- **24 horas:** Lector atraviesa directorio y lee hoja, pero logra modificarla. Explica qué criterio de rol incumple y qué evidencia revisar sin ampliar permisos.
+- **7 días:** resuelve [el caso de recuperación del módulo 06](../EVALUACIONES-ACUMULATIVAS.md#recuperación-06) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
+- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-06) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+
+**Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
+
+
+**Después de tus actividades:** Comprueba tu intento y registra ayuda o entorno pendiente antes de pasar. [Siguiente lectura →](14-configura-y-comprueba-un-servicio-de-laboratorio.md).

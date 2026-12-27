@@ -32,7 +32,7 @@ La barra `/` final en la dirección pide la raíz de la página; `&&` ejecuta la
 
 ## B · Comprobación de persistencia
 
-Repite el bloque anterior tras reiniciar **solo la VM** e iniciar sesión. Comprueba que el identificador cambió; consulta `journalctl --user -b -u eps-aula21.service`: `-b` limita al arranque actual. La coincidencia de bytes bajo ambos arranques es una prueba más fuerte que el estado del servicio. Al terminar A y B, `systemctl --user disable --now eps-aula21.service` retira la activación y detiene exclusivamente esta unidad.
+Repite el bloque anterior tras reiniciar **solo la VM** e iniciar sesión. El modelo de registro tiene dos columnas: ID A/ID B (distintos, sin publicar valores), unidad activa, escucha 127.0.0.1:8765, HTTP correcto y cmp=0 en ambas. Si A=B, la prueba no demuestra nuevo arranque aunque los bytes coincidan. Si el estado era activo y la segunda respuesta difiere, no se considera persistencia correcta. Comprueba que el identificador cambió; consulta `journalctl --user -b -u eps-aula21.service`: `-b` limita al arranque actual. La coincidencia de bytes bajo ambos arranques es una prueba más fuerte que el estado del servicio. Al terminar A y B, `systemctl --user disable --now eps-aula21.service` retira la activación y detiene exclusivamente esta unidad.
 
 <details><summary>C · Preparación reservada a quien administra el laboratorio (contiene la causa)</summary>
 
@@ -90,3 +90,17 @@ Una explicación distinta es aceptable si aporta una evidencia equivalente y pre
 ## A2 · Contrasta la ficha independiente
 
 Activo demuestra un estado reconocido por el gestor; una respuesta HTTP demuestra que un proceso respondió; contenido distinto indica que los bytes no coinciden con la referencia. Ninguna observación aislada acredita recuperación. Una lectura del archivo de referencia y comparación de los bytes recibidos permite contrastar el objetivo sin tocar el servicio. No se conoce todavía la causa; conserva esa limitación.
+
+## C-D · Rectificación documental
+
+<details><summary>D1 · Razonamiento y comprobación prevista</summary>
+
+Hay fallo de inicio y conexión rechazada. Una hipótesis era que el puerto no es el previsto; otra, que el proceso no se inició. La ausencia de escucha en 8766 por sí sola no distingue ambas alternativas. El diario 203/EXEC y la ruta inexistente en el inventario, junto con la disponibilidad de python3, sí apoyan un ejecutable incorrecto. El directorio web y la referencia coinciden, pero aún no se sirvió nada. El ajuste mínimo previsto es corregir exclusivamente el ejecutable de la unidad de práctica, conservando una copia de la configuración. No ampliar escucha ni modificar archivos. La verificación requeriría respuesta HTTP 200, escucha en 127.0.0.1:8766, bytes iguales y un segundo arranque distinto. El expediente no contiene esas observaciones: permanecen pendientes.
+
+</details>
+
+<details><summary>D2 · Razonamiento y comprobación prevista</summary>
+
+La escucha local, el estado activo y HTTP 200 descartan que no se iniciara el servicio en ese instante. Una hipótesis era contenido equivocado en web; otra, origen de contenido incorrecto. La ficha muestra que web y referencia coinciden, mientras WorkingDirectory apunta a borrador y su texto coincide con lo recibido. Esa evidencia apoya corregir la ruta de trabajo, no reescribir la referencia. La corrección prevista conserva ejecutable y puerto. Tras aplicar en VM autorizada habría que verificar estado, escucha, HTTP, bytes y nuevo arranque. No se ha realizado ninguna de esas acciones; diagnóstico documental únicamente.
+
+</details>

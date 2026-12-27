@@ -2,324 +2,488 @@
 
 [Volver a la guía](README.md) · [Pistas](PISTAS-3.0.md)
 
-Consulta después de escribir tu respuesta. Las respuestas son criterios razonados, no constancias de ejecución o de aprendizaje. Si falla la comprobación, registra qué observaste, qué explicación propones y qué prueba faltaría.
+Resuelve antes de abrir la respuesta correspondiente. Las fichas y los resultados previstos son modelos razonados, no pruebas de ejecución ni de aprendizaje. Cada respuesta contiene una comprobación y un error que sería necesario corregir.
 
 ## Capítulo 01
 
 [Volver al capítulo](capitulos/01-que-es-linux.md)
 
-**Qué debe demostrar tu respuesta:** El editor y el escritorio son aplicaciones/interfaz; el núcleo administra recursos; Ubuntu es distribución. Las distribuciones pueden usar Linux con diferentes versiones y aplicaciones.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Editor = aplicación, núcleo = intermediario entre programas y hardware, Ubuntu = distribución que reúne el sistema. La flecha editor→núcleo→disco representa una solicitud simplificada. No confundir la interfaz con todo el sistema.
 
-- Fácil: Clasifica editor, núcleo y Ubuntu en un esquema de tres capas. Debe aparecer una predicción razonada.
-- Intermedia: Compara dos distribuciones para un equipo con uso de notas: separa qué cambia y qué se conserva. Debe poder distinguirse la condición modificada.
-- Difícil: Explica a otra persona por qué cambiar el escritorio no equivale a cambiar todo Linux. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa núcleo y escritorio; guardar una nota. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** No requiere instalación. Una foto del escritorio no identifica por sí sola el núcleo ni la distribución. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Ambas permiten usar editores de notas; Ubuntu Desktop ofrece una edición de escritorio integrada y Debian ofrece varias opciones. Documentación oficial de ambas en capítulo. La foto no acredita versión ni compatibilidad concreta.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Cambian ventanas, menús y paneles; la distribución puede permanecer y el núcleo coordinar los mismos recursos. Para identificar versión se requiere información del sistema, no una captura. No se instaló ni ejecutó nada.
+
+</details>
+
+**Reintento sin ayuda (24 h):** En una tablet ves una aplicación de notas y un menú distinto. Escribe qué puede observarse y qué datos serían necesarios para afirmar que cambió el núcleo.
 
 ## Capítulo 02
 
 [Volver al capítulo](capitulos/02-elige-y-prueba-linux.md)
 
-**Qué debe demostrar tu respuesta:** La RAM y el espacio se comprueban por separado; compatibilidad de aplicaciones y periféricos puede pesar más que el escritorio; no se instala sin confirmación.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Escribir notas y usar impresora; la RAM de 4 GB puede limitar edición y VM y la impresora no está verificada. No sumar 4+40 ni asumir compatibilidad por espacio.
 
-- Fácil: En una ficha ficticia de 4 GB RAM y 40 GB libres, lista dos necesidades y una limitación. Debe aparecer una predicción razonada.
-- Intermedia: Compara dos ediciones con requisitos oficiales y predice si sirven para las mismas tareas. Debe poder distinguirse la condición modificada.
-- Difícil: Un equipo necesita un programa exclusivo de otro sistema: decide entre VM, USB de prueba o no migrar, justificando el riesgo. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa distribución y escritorio. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Nada de grabar USB sin identificar su contenido y haber completado el capítulo 03. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+A cumple mínimos simulados; B falla RAM aun con disco suficiente. En caso real consulta fuentes oficiales de cada edición e indica fecha/arquitectura; cumplir mínimos no garantiza impresora.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Mantener el sistema habitual hasta comprobar alternativa; VM o sesión de prueba solo si condiciones y autorización lo permiten, sin instalar ni tocar discos. El error sería recomendar migración por escritorio atractivo.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Equipo ficticio con 8 GB RAM, 12 GB libres y requisito A de 4/20: identifica qué umbral falla y qué dato de la impresora falta.
 
 ## Capítulo 03
 
 [Volver al capítulo](capitulos/03-descarga-y-verifica-la-iso.md)
 
-**Qué debe demostrar tu respuesta:** amd64 Desktop corresponde al escenario; solo firma comprobada y huella coincidente permiten seguir; si falta una prueba, no arrancar.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Desktop amd64 corresponde al equipo x86-64 de oficina. ARM no corresponde; servidor amd64 comparte arquitectura pero otro propósito/edición. No concluyas por tamaño de fichero.
 
-- Fácil: Clasifica tres fichas: amd64, ARM y servidor; selecciona la adecuada para un equipo x86-64 de escritorio. Debe aparecer una predicción razonada.
-- Intermedia: En una tabla ficticia, compara firma válida/huella igual frente a firma válida/huella distinta y decide qué hacer. Debe poder distinguirse la condición modificada.
-- Difícil: Diseña un registro para una ISO con firma ausente, sin arrancarla; expón cómo conseguir una referencia fiable. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa arquitectura y elección de edición. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Comprobar nombre completo, firma y huella; no confundir la integridad con autenticidad. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+A supera ambas comprobaciones del ejemplo; B no debe usarse. Cambiar solo el criterio de firma permitiría aceptar una descarga dañada. Registra procedencia y nombre exacto.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Registrar nombre exacto; obtener lista firmada y clave oficial según documentación, verificar firma y huella. Si falta firma o procedencia confiable, no arrancar. No sustituir referencia por otra de origen desconocido.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Una ISO ficticia tiene hash igual pero clave no confirmada. Explica qué condición falta y qué autorización no puedes dar.
 
 ## Capítulo 04
 
 [Volver al capítulo](capitulos/04-instala-linux-en-una-maquina-virtual.md)
 
-**Qué debe demostrar tu respuesta:** La ISO es fuente; destino es solo el disco virtual; escritorio y nota conservada son dos evidencias.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Las escrituras de instalación van al disco virtual 32 GB; disco físico del anfitrión no se selecciona. Si el destino no está identificado, cancela. No confundas capacidad con identidad del disco.
 
-- Fácil: Dibuja ISO, disco virtual nuevo y disco físico; marca qué medio recibe escrituras. Debe aparecer una predicción razonada.
-- Intermedia: Con una maqueta de arranque, predice qué cambia cuando retiras la ISO. Debe poder distinguirse la condición modificada.
-- Difícil: Diseña una ficha de persistencia para una nota creada en la VM antes y después de reiniciar; si falta capacidad o permisos, documenta bloqueo. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa ISO y disco virtual. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** No conectar discos físicos, no cambiar particiones del anfitrión; lectura es válida pero no implica instalación. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Con disco instalado, reinicio sin ISO debe llevar al escritorio del invitado. Si no arranca, evidencia de instalación pendiente; no conectar discos físicos para resolver.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Después de iniciar desde disco virtual, abrir nota y verificar «aula» en el mismo directorio. Si no hay VM o permiso, solo maqueta y ejecución pendiente. Un escritorio sin nota no prueba persistencia.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Una VM ficticia arranca sin ISO pero nota vacía. Explica qué prueba pasó y cuál falló.
 
 ## Capítulo 05
 
 [Volver al capítulo](capitulos/05-identifica-un-dispositivo.md)
 
-**Qué debe demostrar tu respuesta:** Ethernet virtual no valida Wi-Fi físico; detectar es distinguir presencia; funcionalidad requiere prueba apropiada.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Wi-Fi pertenece al anfitrión y Ethernet virtual al invitado. La detección dentro de VM no confirma Wi-Fi físico ni periféricos; tampoco conexión externa.
 
-- Fácil: En una VM con Ethernet virtual y anfitrión Wi-Fi, anota dos observaciones sin inferir conexión física. Debe aparecer una predicción razonada.
-- Intermedia: Compara dos fichas: un adaptador enumerado sin prueba y otro funcional; marca evidencias diferentes. Debe poder distinguirse la condición modificada.
-- Difícil: Elabora una nota de diagnóstico para un periférico sin detectar, con siguiente consulta no invasiva. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa anfitrión y adaptación de red. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** No instales controladores ni pruebes dispositivos físicos sin entorno autorizado. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+A detectado, funcionalidad sin probar. B detectado y funcional para esa recepción específica, no para todos los escenarios. No convertir «enumerado» en «correcto».
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Registra que no figura en inventario virtual; puede no estar compartida o detectada en anfitrión. Consultar ficha del anfitrión y configuración autorizada de VM, sin instalar controladores. Si datos no accesibles, pendiente.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Un USB aparece en anfitrión pero no en invitado. Explica qué observación falta antes de afirmar que el dispositivo está dañado.
 
 ## Capítulo 06
 
 [Volver al capítulo](capitulos/06-archivos-y-actualizaciones.md)
 
-**Qué debe demostrar tu respuesta:** La ruta de `pwd` debe ser la de Documentos; un nombre igual no garantiza mismo archivo; cambio de versión y fallos de red no justifican agregar repositorios.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+En Documentos, pwd termina en Documentos y ls lista prueba.txt. Si aparece /home/alumno, estás en otra carpeta; no crees un archivo nuevo por confusión.
 
-- Fácil: Predice dónde aparecerá `prueba.txt` al abrir Documentos y usar `pwd` y `ls`. Guarda ambas observaciones. Debe aparecer una predicción razonada.
-- Intermedia: Compara dos directorios con un archivo homónimo: diseña cómo distinguirlos por ruta. Debe poder distinguirse la condición modificada.
-- Difícil: Clasifica tres avisos ficticios: actualización de paquete, cambio de versión y error de red; decide qué posponer. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa disco virtual y carpeta de prueba. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Usa solamente VM propia; no hay que actualizar para demostrar lectura de ruta. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Son dos ubicaciones diferentes. No borres una por homonimia; para confirmar identidad de contenido habría que compararlo. Si no hay VM, el ejemplo es documental.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Editor: paquete; nueva Ubuntu: migración con plan y copia; error conexión: investigar acceso sin añadir repositorios. No apruebes migración o fuentes ajenas para corregir aviso.
+
+</details>
+
+**Reintento sin ayuda (24 h):** En /home/alumno hay lista.txt y en Documentos otro con el mismo nombre: qué consulta distingue ambas rutas sin tocar los datos?
 
 ## Capítulo 07
 
 [Volver al capítulo](capitulos/07-permisos-de-un-archivo.md)
 
-**Qué debe demostrar tu respuesta:** Solo cambia el bit w del propietario; grupo y otros igual; acceso al directorio también importa.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+De -rw-r--r-- a -r--r--r-- al retirar escritura del propietario. Cambiar todos los permisos no aísla la regla; observa ls -l en la copia.
 
-- Fácil: Dibuja los tres grupos de bits y predice cuál cambia al quitar escritura de propietario. Debe aparecer una predicción razonada.
-- Intermedia: Crea otra copia ficticia y registra permisos antes/después/restaurados mediante la práctica guiada. Debe poder distinguirse la condición modificada.
-- Difícil: Una cuenta puede leer un archivo pero no acceder a su carpeta: redacta la verificación y qué queda pendiente según reglas de acceso. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa ruta y propietario. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Nunca chmod 777, recursividad ni sudo; una prueba como root no representa usuario normal. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Inicial -rw-------; modificación -r--------; restauración -rw-------. Conserva bytes y nombre. La lectura documental no acredita chmod ejecutado.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+La falta de x puede impedir acceso pese a r del archivo; confirma identidad/grupo y permisos de la ruta. No basta ver el archivo solo, ni otorgar permisos globales; si ACL u otro factor no se observó, pendiente.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Carpeta ficticia permite atravesar pero archivo niega lectura: distingue la prueba que hay que revisar de la del caso anterior.
 
 ## Capítulo 08
 
 [Volver al capítulo](capitulos/08-procesos-y-servicios.md)
 
-**Qué debe demostrar tu respuesta:** PID identifica proceso; unidad activa no demuestra servicio funcional; la consulta no inicia ni detiene.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+410 y 512 son procesos distintos; 120 y 300 son identificadores de sus padres. Los PIDs pueden cambiar, así que no uses números de otra sesión.
 
-- Fácil: Con dos sesiones de ejemplo, distingue PID y PPID antes de ejecutar `ps`. Debe aparecer una predicción razonada.
-- Intermedia: Consulta una unidad permitida y compara la lectura extensa con `is-active`, sin cambios. Debe poder distinguirse la condición modificada.
-- Difícil: Una unidad aparece activa pero no sabes si entrega datos: formula dos preguntas separadas y anota qué aún no se sabe. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa usuario y permisos. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** No reiniciar servicios ni publicar datos de registros. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Ambos muestran activo; status aporta más detalle (running en ficha). No garantiza que la aplicación atienda. Si la consulta no está autorizada, conserva la maqueta.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Pregunta 1: ¿está activa la unidad? status/is-active. Pregunta 2: ¿entrega el dato esperado? observar respuesta local autorizada o ficha. No reiniciar para averiguarlo; si no hay respuesta probada, pendiente.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Un proceso tiene PID 900 y unidad activa. Qué falta para comprobar que una página local contiene el texto esperado?
 
 ## Capítulo 09
 
 [Volver al capítulo](capitulos/09-lee-registros.md)
 
-**Qué debe demostrar tu respuesta:** Mensajes describen eventos en un tiempo; estado actual es otra observación; sin acceso no es ausencia de fallo.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+09:50 aula aviso; 10:03 copia terminó; 10:14 aula activo. No atribuir el mensaje de copia al aula ni diagnosticar por proximidad temporal.
 
-- Fácil: Ordena tres mensajes ficticios por hora y señala la unidad. Debe aparecer una predicción razonada.
-- Intermedia: Consulta hasta cinco mensajes y registra hora, síntoma, límite; si no hay permisos, no cambies nada. Debe poder distinguirse la condición modificada.
-- Difícil: Un aviso antiguo y estado activo actual: plantea hipótesis y una evidencia adicional, sin diagnosticar por el aviso aislado. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa proceso y unidad. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Protege hora sensible, equipos y usuarios; consulta autorizada solo en VM. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Dos entradas de aula y ninguna de copia. Si journalctl no tiene permisos, no elevar ni modificar configuración; marca lectura limitada.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+El estado activo posterior no confirma resolución; posible recuperación o problema persistente. Probar resultado esperado mediante consulta segura y leer mensaje contemporáneo. No adjudicar causa por aviso aislado.
+
+</details>
+
+**Reintento sin ayuda (24 h):** 11:05 un aviso y 11:30 estado activo: registra dos hipótesis y una consulta que distinguiría estado de resultado.
 
 ## Capítulo 10
 
 [Volver al capítulo](capitulos/10-instala-y-retira-un-paquete.md)
 
-**Qué debe demostrar tu respuesta:** Una candidata no es instalación; una simulación no aplica cambio; si ya estaba presente o aparecen retiros adicionales no se modifica.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+La ruta indica orden localizable; candidata 2.1 es versión que podría seleccionarse. No equivale a versión instalada ni prueba funcionamiento. Con ruta ausente, no concluir paquete por una sola consulta.
 
-- Fácil: Distingue salida de `command -v` de versión candidata en una ficha simulada. Debe aparecer una predicción razonada.
-- Intermedia: Revisa una simulación sin aprobar instalación: lista cambios previstos y detecta dependencias. Debe poder distinguirse la condición modificada.
-- Difícil: Caso: tree ya estaba presente o simulación propone quitar dos paquetes ajenos. Decide qué no tocar y qué evidencia guardar. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa actualización y permisos. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** No aplicar instalación fuera de VM; nunca autoremove ni retirar herramientas previas. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Lee advertencias: ejemplo y dependencia previstos, auxiliar-ajeno se retiraría. Detente: no es un plan aceptable sin autorización. No confundas simulación con instalación.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+No retirar tree preexistente; no aprobar plan con retiradas ajenas. Guarda las salidas como evidencia y revisa alternativa de solo lectura. No informes cambio ejecutado.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Una simulación instala dos paquetes y retira la biblioteca de otra aplicación: explica qué evidencia necesitas antes de autorizarla.
 
 ## Capítulo 11
 
 [Volver al capítulo](capitulos/11-comprueba-espacio-y-recupera-una-copia.md)
 
-**Qué debe demostrar tu respuesta:** Nombre igual no prueba igualdad; verificar bytes o huellas, dejar original intacto; tamaño libre no asegura restauración.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+10 GB es libre del sistema y 2 GB corresponde al directorio. Para copiar consulta libre del destino (no solo origen) y tamaño previsto. El margen no acredita integridad ni permisos.
 
-- Fácil: En una ficha de 10 GB libres y carpeta 2 GB, distingue ambas medidas y qué dato se necesita para una copia. Debe aparecer una predicción razonada.
-- Intermedia: Usa datos ficticios de dos notas para planear copia y recuperación en directorio nuevo. Debe poder distinguirse la condición modificada.
-- Difícil: Un archivo restaurado se llama igual pero difiere del original: diseña una ficha de comparación y decisión. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa ruta y permisos. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Solo destinos vacíos y archivos de prueba; no sudo ni copias ajenas. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+En carpeta restaurada ambos archivos deben comparar idénticos; coteja bytes y deja fuente intacta. Si alguno no coincide, no sobrescribir original para arreglar.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Coincide nombre, difiere contenido; restauración no confirmada. Mantén original y copia, revisa cuál entrada produjo la discrepancia en otro destino. No declares recuperación válida.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Copia ficticia con dos nombres iguales al original pero una huella distinta: qué demuestra y qué sigue pendiente?
 
 ## Capítulo 12
 
 [Volver al capítulo](capitulos/12-entiende-la-red-de-tu-maquina-virtual.md)
 
-**Qué debe demostrar tu respuesta:** Interfaz, dirección y ruta son tres datos; lo solo es local; una ruta no prueba conectividad.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+enp0s3; 10.0.2.15/24; default via 10.0.2.2. No confundir dirección del invitado con enlace físico ni acreditar Internet.
 
-- Fácil: En una hoja identifica adaptador, IPv4 y salida prevista. Debe aparecer una predicción razonada.
-- Intermedia: Consulta solo `ip` dentro de la VM; si no hay ruta, marca dato ausente. Debe poder distinguirse la condición modificada.
-- Difícil: Dibuja una topología hipotética anfitrión Wi-Fi e invitado Ethernet sin hacer cambios ni afirmar conexión a Internet. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa dispositivo virtual y detección. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** No ajustes de red, DNS, puentes ni tráfico externo. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Segunda ficha: ruta por defecto ausente de la salida. No afirma que se dañó red ni altera ajustes. Si no dispones de VM, ambas son lectura documental.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+La topología separa interfaces; la ruta virtual puede pasar por anfitrión según configuración. Falta prueba de conectividad autorizada, no deducir Internet. No diagnosticar por nombres solos.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Una dirección IPv4 aparece pero no hay ruta default: escribe qué se conoce y qué no, sin cambiar DNS.
 
 ## Capítulo 13
 
 [Volver al capítulo](capitulos/13-gestiona-usuarios-y-permisos-compartidos.md)
 
-**Qué debe demostrar tu respuesta:** Lectura de archivo no basta sin atravesar ruta; comprobar identidad y grupo; no ampliar a todos.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Gestor lee/escribe y atraviesa; lector lee y atraviesa sin escribir. Eliminar x impide alcanzar archivo aunque r permanezca.
 
-- Fácil: En una matriz ficticia, separa lectura de hoja y paso a carpeta. Debe aparecer una predicción razonada.
-- Intermedia: Antes de preparar roles de laboratorio, verifica nombres libres y predice pruebas de ambos roles. Debe poder distinguirse la condición modificada.
-- Difícil: Una cuenta lectora no puede atravesar la carpeta: explica el diagnóstico y el cambio mínimo permitido sin otorgar privilegios generales. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa permisos de archivo y copia. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Solo VM desechable, no cuentas reales; si nombres existen, detenerse. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Detente ante nombre ocupado y planea otro laboratorio descartable autorizado. El gestor debería leer/escribir; lector solo leer. No atribuyas una cuenta real al laboratorio.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Verifica grupo e identidad y acceso de carpeta; si esos datos confirman la falta, permitir atravesar solo a grupo correspondiente en laboratorio, sin privilegios globales. Prueba lectura y denegación de escritura por separado.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Lector atraviesa directorio y lee hoja, pero logra modificarla. Explica qué criterio de rol incumple y qué evidencia revisar sin ampliar permisos.
 
 ## Capítulo 14
 
 [Volver al capítulo](capitulos/14-configura-y-comprueba-un-servicio-de-laboratorio.md)
 
-**Qué debe demostrar tu respuesta:** Un oneshot puede terminar correctamente sin quedar activo; diario y resultado verifican la tarea.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Estado inactive puede ser normal; el diario y resultado confirman ejecución de la tarea breve. No equivale a un servicio permanente.
 
-- Fácil: Predice el estado al terminar una tarea de una sola ejecución y qué más revisar. Debe aparecer una predicción razonada.
-- Intermedia: En una VM preparada, compara estado y diario de la tarea ficticia sin abrir puertos. Debe poder distinguirse la condición modificada.
-- Difícil: Diseña una evidencia de fallo de la tarea y una decisión de reversión si la unidad no se ejecutó. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa proceso, unidad y diario. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** No editar unidad ajena ni levantar un servidor externo. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Registra inactive, ejecución exitosa y mensaje «tarea de aula» en la ficha; si VM no disponible, no afirmar ejecución. No abrir puertos.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Fallo: exit-code y mensaje ausente. Primero registra evidencia, revisa solo unidad de práctica y revierte ese cambio si no puede ejecutarse. No atribuyas causa sin diario/configuración.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Estado inactive y diario sin entrada reciente: qué evidencia distinguiría tarea finalizada de tarea nunca iniciada?
 
 ## Capítulo 15
 
 [Volver al capítulo](capitulos/15-programa-y-verifica-un-respaldo-pequeno.md)
 
-**Qué debe demostrar tu respuesta:** Programación no asegura ejecución; diario y archivo producido se cotejan; restaurar en destino nuevo y comparar.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Programación, ejecución y restauración separadas; diario solo confirma lo registrado, comparación en otro destino confirma recuperación de esa muestra.
 
-- Fácil: En una línea de tiempo ficticia separa programación, ejecución y restauración. Debe aparecer una predicción razonada.
-- Intermedia: Con carpeta nueva, comprueba si se produjo una copia y extrae el resultado del diario. Debe poder distinguirse la condición modificada.
-- Difícil: Caso: temporizador aparece, archivo no existe. Formula dos hipótesis y decide qué observar antes de reprogramar. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa archivo restaurado y unidad. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** No usar reloj del sistema, cuentas reales ni respaldo de producción. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Ficha documental: diario 09:01 y archivo presente según maqueta, restaurado en carpeta nueva a 09:03; comparación de bytes necesaria. Una marca del diario no es comprobación de contenido.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+A: comprobar última activación; B: leer diario de unidad y ruta esperada. También puede haberse escrito en otro destino; no reprogramar hasta discriminar. Si entorno no disponible, marcas pendientes.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Temporizador a 12:00, diario a 12:00 con error y archivo ausente: qué comprobación corresponde a cada etapa?
 
 ## Capítulo 16
 
 [Volver al capítulo](capitulos/16-opera-y-recupera-tu-laboratorio.md)
 
-**Qué debe demostrar tu respuesta:** Ausencia simulada es solo en carpeta nueva; recopilar copia existente y comparar contra referencia; fallos se registran.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Unidad activa prueba estado, fichero presente acredita copia en esa ruta, azul en recuperado permite comparar con azul original. No usar una sola evidencia para las tres capacidades.
 
-- Fácil: Lista qué evidencia corresponde a servicio, copia y recuperación. Debe aparecer una predicción razonada.
-- Intermedia: En un escenario ficticio, documenta la ausencia y restauración separando ambas observaciones. Debe poder distinguirse la condición modificada.
-- Difícil: Prepara bitácora de un fallo de restauración con hipótesis y nueva comprobación, sin destruir datos. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa estado del servicio y respaldo probado. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Punto acumulativo 11–15; ningún fichero original debe alterarse. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Antes falta en destino ficticio; después recuperado azul; fuente sigue intacta. Solo documental si no hay VM. No borres original para simular pérdida.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Verifica procedencia de copia y compara sus bytes con referencia. Mantén ambos y crea otro destino si repites. Repetir una copia sin saber origen no corrige la causa.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Servicio activo y archivo recuperado de nombre correcto pero texto distinto: prepara una ficha de resultado parcial y comprobaciones pendientes.
 
 ## Capítulo 17
 
 [Volver al capítulo](capitulos/17-aisla-la-causa-de-un-servicio-local.md)
 
-**Qué debe demostrar tu respuesta:** Estado, puerto, respuesta y diario se comprueban de forma distinta; el error conocido es práctica guiada, no diagnóstico independiente.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Estado muestra si unidad inició; escucha si atiende dirección prevista; curl si responde; diario ayuda a explicar fallo conocido. La hipótesis de carpeta debe contrastarse con configuración/registro, no inferirse del estado.
 
-- Fácil: Ordena cuatro observaciones del caso guiado en una tabla de síntoma e hipótesis. Debe aparecer una predicción razonada.
-- Intermedia: Compara un servicio activo que no escucha en la dirección esperada y otro que entrega contenido incorrecto, usando solo lecturas. Debe poder distinguirse la condición modificada.
-- Difícil: En el caso guiado, redacta una alternativa plausible antes de leer registros y explica qué la descartaría. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa estado, escucha, respuesta y registro. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** No abrir cortafuegos, no reiniciar antes de observar ni usar producción. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+A: dirección/puerto incorrectos o sin escucha prevista, revisar configuración y salida de consulta. B: posible carpeta/documento incorrecto, cotejo de respuesta y referencia. No cambiar puerto al azar.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Hipótesis alternativa: proceso escucha otro puerto; prueba de escucha y registro. Si diario confirma que no arrancó por WorkingDirectory y no hay proceso, no es evidencia de puerto alternativo. No presentar la hipótesis como causa demostrada.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Ficha nueva: unidad activa, HTTP responde «Hola B» y referencia «Hola A». Formula dos hipótesis y qué consultas documentales las distinguen.
 
 ## Capítulo 18
 
 [Volver al capítulo](capitulos/18-documenta-y-comprueba-la-recuperacion.md)
 
-**Qué debe demostrar tu respuesta:** Respuesta posterior no basta para persistencia; comprobar sesión sin inicio manual y cotejar IDs de arranque; si no se hizo, pendiente.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Diario previo indica ruta inexistente; tras corregir esa ruta, respuesta igual a referencia. Persistencia no confirmada sin nuevo arranque. No implica disponibilidad antes de iniciar sesión.
 
-- Fácil: Redacta un antes/después de una causa conocida sin afirmar que el servicio persiste. Debe aparecer una predicción razonada.
-- Intermedia: Predice qué comprobar en sesión nueva si la anterior respondía, guarda dos IDs de arranque privados. Debe poder distinguirse la condición modificada.
-- Difícil: Completa una bitácora con causa, evidencia anterior/posterior y límite si no pudiste reiniciar. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa causa conocida, unidad y verificación. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Reinicio permitido solo en VM aislada, nunca anfitrión. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+A1 y B2 distintos según maqueta; después de reiniciar repetir estado, respuesta y bytes. Sin reinicio, estado parcial. No publicar los IDs reales.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Documenta causa apoyada en diario, corrección de ruta y coincidencia de bytes una vez. Marca persistencia pendiente si no hubo reinicio. Si alguien afirma recuperado tras reiniciar, pide segunda evidencia.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Tras corregir una carpeta se restablece respuesta, pero mismo ID de arranque. Explica qué conclusión sería prematura y por qué.
 
 ## Capítulo 19
 
 [Volver al capítulo](capitulos/19-practicas-faciles-reconoce-y-revisa-tu-entorno.md)
 
-**Qué debe demostrar tu respuesta:** Cada fila da pregunta, herramienta, resultado y límite; no hay instalaciones ni cambios.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+pwd indica ruta; ls lista el archivo; ps identifica PID/PPID. No afirmar ejecución si solo ficha, ni instalar software para obtener dato.
 
-- Fácil: Elige tres consultas de identificación sin modificar. Debe aparecer una predicción razonada.
-- Intermedia: Compara archivo, proceso y espacio de la VM, con una fila por observación. Debe poder distinguirse la condición modificada.
-- Difícil: Entrega ficha del estado de red y registros, con al menos una conclusión que aún no puedas hacer. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa distribución, permisos y registros. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Evaluación acumulativa 01–18; registra las pistas usadas. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Archivo: aparece y modo registrado, no bytes completos. Proceso: PID 230 según ficha, no servicio funcional. Espacio: 15 GB libres; no tamaño de nota. Cada evidencia tiene límite.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+La interfaz está listada, no se observó ruta default; aviso antiguo no prueba estado actual. Pendiente respuesta local/diagnóstico en entorno autorizado. No modificar red.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Ficha con 4 GB libres, archivo modo solo lectura y servicio activo: redacta tres conclusiones acotadas y una afirmación que no se puede hacer.
 
 ## Capítulo 20
 
 [Volver al capítulo](capitulos/20-practicas-intermedias-prepara-una-carpeta-compartida-y-recupera-sus-datos.md)
 
-**Qué debe demostrar tu respuesta:** No otorgar permisos generales; diario demuestra ejecución; comparar bytes y conservar original.
+<details><summary>Fácil · resolución razonada</summary>
 
-**Coteja las tres entregas:**
+Gestor L/E sí; lector L sí E no; ambos deben poder atravesar según tarea. No confundir denegación prevista con fallo ni modificar permisos globales.
 
-- Fácil: Predice permisos de ambos roles antes de probarlos. Debe aparecer una predicción razonada.
-- Intermedia: Compara diario de copia y resultado restaurado en otra carpeta. Debe poder distinguirse la condición modificada.
-- Difícil: Entrega matriz de roles y evidencia de recuperación, incluyendo caso de entrada negada o prueba pendiente. Debe quedar explícita la decisión y qué no se comprobó.
+</details>
 
-**Por qué:** el caso evalúa grupos, temporizadores y recuperación. Compara lo que predijiste con el resultado, no solo con el nombre de la herramienta. Una respuesta alternativa es válida si conserva los datos, justifica las diferencias y reconoce los límites.
+<details><summary>Intermedia · resolución razonada</summary>
 
-**Rectifica:** Evaluación acumulativa 07–16; solo VM descartable. Repite con un dato ficticio distinto. Si no ejecutaste la práctica, conserva la ficha de lectura y deja la ejecución pendiente.
+Diario indica copia completa; restaurado curso coincide con referencia según ficha, pero requiere comparación real si se ejecuta. Original no se toca.
+
+</details>
+
+<details><summary>Difícil · resolución razonada</summary>
+
+Escritura denegada al gestor incumple el rol; al lector es esperado. Revisar identidad, grupo y acceso directorio/archivo en VM. Recuperación de texto es prueba diferente; pendiente en equipos sin entorno. No declarar aprobado por una sola evidencia.
+
+</details>
+
+**Reintento sin ayuda (24 h):** Lector lee y escribe, gestor también; copia verificada. Qué criterio esencial sigue fallando pese a tener recuperación correcta?
+
+## Capítulo 21
+
+[Rectificación específica del laboratorio](capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio-rectifica-tu-solucion.md). No abras la variante de instructor antes de resolver. Los expedientes de lectura tienen su propia rectificación separada.

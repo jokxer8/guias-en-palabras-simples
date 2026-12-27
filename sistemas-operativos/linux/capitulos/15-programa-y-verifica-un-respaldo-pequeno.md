@@ -86,6 +86,8 @@ flowchart LR
 
 ## Comprueba tu autonomía
 
+**Datos para las actividades:** Cronología ficticia: 09:00 temporizador previsto; 09:01 diario «copia creada»; 09:03 verificación restaurada en carpeta nueva. Segunda variante: 09:00 temporizador visible, copia esperada ausente.
+
 Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
 | Nivel | Situación y tarea | Criterio de aceptación |
@@ -98,6 +100,13 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 [Abre una pista cada vez](../PISTAS-3.0.md#capítulo-15) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-15).
 
-**Recuperación activa:** mañana, vuelve a explicar la diferencia entre archivo restaurado y unidad sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+**Recuperación activa:**
 
-**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+- **24 horas:** Temporizador a 12:00, diario a 12:00 con error y archivo ausente: qué comprobación corresponde a cada etapa?
+- **7 días:** resuelve [el caso de recuperación del módulo 06](../EVALUACIONES-ACUMULATIVAS.md#recuperación-06) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
+- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-06) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
+
+**Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
+
+
+**Después de tus actividades:** Comprueba tu intento y registra ayuda o entorno pendiente antes de pasar. [Siguiente lectura →](16-opera-y-recupera-tu-laboratorio.md).

@@ -87,6 +87,8 @@ flowchart LR
 
 ## Comprueba tu autonomía
 
+**Datos para las actividades:** Maqueta de aula: unidad activa; copia contiene ficha azul; restaurado en carpeta vacía dice azul. Variantes: archivo esperado ausente antes, recuperado azul después; otro recuperado rojo.
+
 Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
 | Nivel | Situación y tarea | Criterio de aceptación |
@@ -99,8 +101,16 @@ Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones
 
 [Abre una pista cada vez](../PISTAS-3.0.md#capítulo-16) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-16).
 
-**Recuperación activa:** mañana, vuelve a explicar la diferencia entre estado del servicio y respaldo probado sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+**Recuperación activa:**
 
-**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+- **24 horas:** Servicio activo y archivo recuperado de nombre correcto pero texto distinto: prepara una ficha de resultado parcial y comprobaciones pendientes.
+- **7 días:** resuelve [el caso de recuperación del módulo 06](../EVALUACIONES-ACUMULATIVAS.md#recuperación-06) cuando hayas terminado el tramo (si aún no, repite primero la actividad de 24 horas).
+- **30 días:** aborda [la transferencia del mismo módulo](../EVALUACIONES-ACUMULATIVAS.md#transferencia-06) cuando tengas sus requisitos; antes de terminar el tramo, conserva el repaso de 24 horas. Los intervalos son orientativos.
 
-**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.
+**Autoevaluación formativa:** 0 aún no resuelvo; 1 consulté solución; 2 utilicé pistas; 3 resolví sin ayuda; 4 lo resolví, expliqué y adapté. Si falta entorno, registra aparte «ejecución pendiente»; no equivale a nivel 0. Repite el caso sin ayuda después de corregir.
+
+
+
+### Antes de continuar
+
+Ya recorriste las competencias del módulo 06. Intenta [la evaluación acumulativa del módulo 06](../EVALUACIONES-ACUMULATIVAS.md#módulo-06) sin solución; usa pistas solo si hacen falta y registra ayuda. Contrasta con [la rúbrica general](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) y vuelve a [los capítulos del tramo](../EVALUACIONES-ACUMULATIVAS.md#módulo-06) si falta evidencia. No bloquea tu acceso a otros capítulos. [Siguiente tramo →](17-aisla-la-causa-de-un-servicio-local.md).
