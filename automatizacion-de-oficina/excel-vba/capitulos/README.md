@@ -15,4 +15,6 @@
 
 7. [Tablas, filtros y validación](07-tablas-filtros-y-validacion.md)
 
-**Siguiente (pendiente):** 08 · Detecta duplicados sin eliminar.
+8. [Detecta duplicados sin eliminar](08-detecta-duplicados-sin-eliminar.md)
+
+**Siguiente (pendiente):** 09 · Formato condicional y rangos combinados.

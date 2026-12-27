@@ -1,6 +1,6 @@
 # 07 · Tablas, filtros y validación
 
-[← Capítulo 06](06-hojas-libros-y-referencias-explicitas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Detecta duplicados sin eliminar
+[← Capítulo 06](06-hojas-libros-y-referencias-explicitas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 08](./08-detecta-duplicados-sin-eliminar.md)
 
 **Meta:** Filtrar una tabla ficticia y limitar la entrada de cantidades mediante una regla de validación.
 
@@ -84,4 +84,4 @@ Crea otra hoja ficticia Inscripciones con tabla Taller, columnas Nombre, Estado 
 
 Fuentes: [ListObject](https://learn.microsoft.com/en-us/office/vba/api/excel.listobject) · [AutoFilter](https://learn.microsoft.com/en-us/office/vba/api/excel.range.autofilter) · [Validation.Add](https://learn.microsoft.com/en-us/office/vba/api/excel.validation.add) · [Índice](https://goalkicker.com/ExcelVBABook/). Se consultó el índice de GoalKicker como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 06](06-hojas-libros-y-referencias-explicitas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Detecta duplicados sin eliminar
+[← Capítulo 06](06-hojas-libros-y-referencias-explicitas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 08](./08-detecta-duplicados-sin-eliminar.md)
