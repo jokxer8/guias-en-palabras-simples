@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **montaje validado y respaldo** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Un VPK es paquete de aplicación; origen y licencia importan, y una carpeta no convierte el contenido en autorizado.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 **Antes de empezar:** Consola ya preparada, montaje comprobado, administrador de archivos disponible y una copia fuera de la tarjeta. Si faltan iconos, lee antes el [diagnóstico](10-solucion-de-problemas.md).
 
 ![Carpeta → Instalador → Aplicación](../assets/13-apps-y-carpetas.svg)
@@ -36,3 +46,21 @@ ux0:vpk/
 **Comprueba:** abre solo la aplicación recién instalada. Si no aparece, revisa la ruta y el mensaje de instalación antes de mover otros archivos. Fuentes: [VitaShell](https://github.com/TheOfficialFloW/VitaShell), [VitaDeploy](https://github.com/SKGleba/VitaDeploy).
 
 [← Capítulo 12](12-antes-de-cambiar-la-consola.md) · [Capítulo 14 →](14-retroarch-primera-prueba.md)
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Diseña inventario ficticio con paquete, versión y licencia. | Inventario con cuatro campos: paquete, autor, versión y licencia, usando nombres inventados. |
+| Intermedia · transfiere | Clasifica instalador, datos y material de prueba en carpetas de ejemplo. | Tres clases de material separadas por carpeta y propósito; no incluye descarga ni ejecución. |
+| Difícil · decide | Evalúa una ficha de un VPK sin origen conocido y decide qué no instalar. | Ficha que evalúa procedencia y licencia, declara incertidumbre y justifica decisión de instalación o aplazamiento sin ejecutarla. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-13) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-13).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre montaje validado y respaldo sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

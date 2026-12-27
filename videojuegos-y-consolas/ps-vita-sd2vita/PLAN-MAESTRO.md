@@ -88,3 +88,11 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 **Cierre práctico · 30–32.** Estos son los últimos capítulos de la ruta. Cada nivel presenta problemas distintos y trae dos documentos separados: **Pistas** y **Rectifica tu solución**. Los enunciados incluyen el resultado que se espera, pero no los pasos de la solución. Intenta resolver primero el ejercicio, consulta las pistas solo si te hacen falta y luego compara tu evidencia con la solución explicada. [Formato de las prácticas](../../PLAN-MAESTRO.md#cierre-práctico-de-cada-guía).
 
 La etapa de aplicaciones es modular: puedes saltar una plataforma que no uses. Haz la primera prueba directamente en el emulador antes de incorporarla a RetroFlow. El cierre exige marcar qué verificaste, no completar todas las plataformas.
+
+## Apoyo para cada capítulo
+
+Los ejercicios complementarios de la ruta incluyen [pistas progresivas](PISTAS-3.0.md) y [rectificación](RECTIFICA-TU-SOLUCION-3.0.md). No son nuevos capítulos. Registra la diferencia entre lectura, ejecución y autonomía; los cierres prácticos conservan sus documentos originales.
+
+## Evaluaciones acumulativas
+
+Al cerrar cada módulo, resuelve un caso nuevo que combina los capítulos anteriores. [Evaluaciones por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](RECTIFICA-EVALUACIONES-ACUMULATIVAS.md). No se agregan capítulos ni se altera el recorrido. Las evaluaciones no certifican dominio profesional ni ejecución real sin evidencia.

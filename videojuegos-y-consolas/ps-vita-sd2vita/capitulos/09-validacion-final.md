@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **migración y respaldo** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Arranque, capacidad, apertura y persistencia son pruebas separadas.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 Que abra el menú dice que el sistema arrancó; no dice si tu progreso de un juego llegó a la tarjeta nueva. Distingue tres evidencias: **arranque** (llegas al menú), **lectura** (abres contenido propio) y **persistencia** (todavía lo encuentras después de reiniciar). Vas a comprobarlas por separado sin borrar la original.
@@ -34,3 +44,25 @@ Puedes llevar una nota con **fecha, modelo, firmware, controlador, capacidad y r
 En papel: la consola muestra la capacidad esperada y abre una aplicación, pero todavía no cargaste una partida ni reiniciaste. ¿Qué marcarías como comprobado y qué dejarías pendiente? Para la prueba real, anota por separado la partida y la lectura tras reiniciar.
 
 [← Anterior: 08](08-transferencia-ftp.md) · [Siguiente: 10 →](10-solucion-de-problemas.md)
+
+**Referencia oficial:** [Guía del usuario de Sony](https://manuals.playstation.net/document/en/psvita/cm/content_mc.html) para el sistema original. No certifica configuraciones de terceros ni autoriza contenido comercial.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Completa una lista simulada de arranque y capacidad. | Lista de arranque y capacidad con resultados ficticios claramente etiquetados. |
+| Intermedia · transfiere | Distingue una partida abierta de otra cuya persistencia no se probó. | Dos fichas de partida que distinguen apertura y persistencia, marcando prueba no realizada. |
+| Difícil · decide | Diseña ficha de aceptación si arranque funciona pero faltan dos comprobaciones. | Criterios de aceptación por arranque, capacidad, aplicación y partida; deja explícito estado de lo pendiente y conservación original. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-09) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-09).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre migración y respaldo sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **núcleo y rutas** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Mega Drive y Genesis son nombres regionales; un catálogo y un motor cumplen trabajos distintos.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 Si ves dos estantes rotulados «Genesis» y «Mega Drive», eso no demuestra que necesites dos copias del mismo juego. Son nombres regionales de la misma familia. RetroArch con un **núcleo** ejecuta una muestra autorizada; un **lanzador** la organiza en el catálogo. Vas a comprobar primero si abre y después si aparece una sola vez.
@@ -33,3 +43,23 @@ Si ves dos estantes rotulados «Genesis» y «Mega Drive», eso no demuestra que
 Una muestra abre con sonido en el emulador y aparece dos veces en el catálogo. Predice si mover el archivo es necesario: ¿qué revisarías en la vista de biblioteca antes de tocar la carpeta del juego?
 
 [← Capítulo 16](16-game-boy-gbc-gba.md) · [Capítulo 18 →](18-vita-db-y-dependencias.md)
+
+**Referencia documental:** consulta los enlaces del fabricante o proyecto indicados arriba, según el equipo y la versión.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Clasifica dos etiquetas de plataforma del mismo origen. | Dos etiquetas comparadas por plataforma y contexto regional, con referencia documental. |
+| Intermedia · transfiere | Compara fichas de un contenido que abre directamente pero falta en biblioteca. | Dos fichas: contenido funcional y biblioteca incompleta; identifica qué capa presenta el problema. |
+| Difícil · decide | Diseña un registro de duplicados lógicos que no requiera borrar archivos. | Inventario de rutas o referencias duplicadas y criterio para investigar sin eliminar archivos. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-17) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-17).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre núcleo y rutas sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

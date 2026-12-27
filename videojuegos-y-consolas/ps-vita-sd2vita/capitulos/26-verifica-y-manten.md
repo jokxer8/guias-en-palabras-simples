@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **conservación, pruebas y límites** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Una matriz agrupa evidencias; publicación histórica no certifica todos los equipos.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 Imagina una foto de una biblioteca llena: prueba que se ven portadas, pero no que puedes abrir lo que aparece allí. Una **bitácora** es una nota que deja juntos el síntoma, la única comprobación realizada y su resultado. Vas a usarla para separar hechos observados de pruebas pendientes, sin convertir una captura en una garantía.
@@ -47,3 +57,25 @@ Imagina una foto de una biblioteca llena: prueba que se ven portadas, pero no qu
 Registra este caso ficticio: la herramienta abrió, la copia se interrumpió y la tarjeta original sigue intacta. Anota un hecho verificado, una comprobación pendiente y la decisión de no usar el respaldo incompleto. No hace falta repetir la operación para resolver el ejercicio.
 
 [← Capítulo 25](25-imagen-y-respaldo-nas.md) · [Volver al índice →](../README.md)
+
+**Referencia oficial:** [Guía del usuario de Sony](https://manuals.playstation.net/document/en/psvita/cm/livearea.html) para el sistema original. No certifica configuraciones de terceros ni autoriza contenido comercial.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Clasifica resultados detectado, abierto y comprobado en una ficha. | Tres niveles de prueba ordenados en una ficha, cada uno con evidencia propia o falta de ella. |
+| Intermedia · transfiere | Compara dos plataformas ficticias y marca las pendientes por separado. | Dos plataformas comparadas, identificando de forma independiente el alcance y las comprobaciones pendientes. |
+| Difícil · decide | Crea un plan de revisión mensual con inventario, respaldo y criterios de detener cambios. | Plan mensual con inventario, copia, límites de prueba y criterio de parada, sin intervenir en el dispositivo. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-26) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-26).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre conservación, pruebas y límites sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

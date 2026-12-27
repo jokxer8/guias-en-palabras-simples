@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **nueva identificada y herramienta** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Error en el arranque del programa y error de acceso al medio son síntomas distintos; no demuestran una causa universal.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 Antes de reparar nada, separa tres momentos: **abrió la herramienta**, **reconoció la tarjeta** y **terminó la lectura**. Si falla el primero, todavía no sabes nada de los otros dos. Una **unidad virtual** puede aparecer en Windows con su propia letra aunque no sea la microSD del lector. Esta prueba compara el arranque de la aplicación con una sola diferencia y no escribe en la tarjeta.
@@ -43,3 +53,23 @@ En papel: la aplicación no abría; después de cerrar Drive, abre pero no muest
 **Vuelve a la práctica:** si el programa ya abre y estás usando el método de Windows, vuelve a [preparar la nueva](05-prepara-microsd-en-windows.md#ruta-de-windows-con-win32-disk-imager). Si no abre, conserva la original y no repitas el formateo.
 
 **Lectura por número:** [← Anterior: 05](05-prepara-microsd-en-windows.md) · [Siguiente: 07 →](07-migra-tu-instalacion.md)
+
+**Referencia documental:** consulta los enlaces del fabricante o proyecto indicados arriba, según el equipo y la versión.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Clasifica «no abre» y «dispositivo no listo». | Dos síntomas clasificados según programa o dispositivo, sin atribuir una causa comprobada. |
+| Intermedia · transfiere | Diseña una comparación de estado antes y después de cerrar una aplicación sin cambiar datos. | Diseño antes/después con una sola variable reversible y observación prevista para ambas etapas. |
+| Difícil · decide | Si sigue el error, propone una nota de diagnóstico del lector y definición de pendiente. | Nota con síntoma exacto, comprobación del lector no invasiva y declaración de incertidumbre si persiste. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-06) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-06).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre nueva identificada y herramienta sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

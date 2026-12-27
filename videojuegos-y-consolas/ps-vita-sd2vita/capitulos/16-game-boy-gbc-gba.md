@@ -2,6 +2,16 @@
 
 [← Catálogo](../../../README.md) · [Índice de PS Vita](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **plataforma y núcleo** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+GB, GBC y GBA no son la misma plataforma; una dependencia de firmware no autoriza conseguir archivos de terceros.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y modifica solo la ficha o el escenario ficticio de la práctica intermedia.
+
+**Límite de la actividad:** Solo fichas ficticias de lectura o planificación; no intervengas en el equipo ni en los archivos reales. La actividad nueva es de lectura o planificación; no instala, formatea, restaura ni descarga contenido.
+
 ## Lo que vas a entender
 
 Los nombres Game Boy, Game Boy Color y Game Boy Advance se parecen, pero no representan exactamente la misma máquina. El **núcleo** interpreta la plataforma; la **BIOS** contiene datos de inicio de una máquina y se distingue del archivo de juego. Vas a separar «elegí el núcleo correcto», «abrió» y «recuperó un guardado» como comprobaciones distintas.
@@ -39,3 +49,23 @@ Los nombres Game Boy, Game Boy Color y Game Boy Advance se parecen, pero no repr
 Si GB y GBC abren con Gambatte, pero una muestra GBA sigue en la lista sin abrir, ¿qué comprobarías primero? Identifica la plataforma y el núcleo seleccionado antes de atribuir el fallo a todos los archivos o reemplazar RetroArch.
 
 [← Capítulo 15](15-nes-y-super-nintendo.md) · [Capítulo 17 →](17-sega-mega-drive.md)
+
+**Referencia documental:** consulta los enlaces del fabricante o proyecto indicados arriba, según el equipo y la versión.
+
+## Comprueba tu autonomía
+
+Resuelve sobre las fichas ficticias descritas; no se requiere consola, cuenta, archivos comerciales ni acceso al hardware. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Construye matriz de tres plataformas con columnas de prueba autorizada. | Matriz GB/GBC/GBA con columnas separadas para plataforma, muestra y estado de comprobación. |
+| Intermedia · transfiere | Identifica qué falta cuando una plataforma presenta dependencia ausente. | Nota de dependencia ausente que identifica fuente de documentación y deja sin confirmar la solución. |
+| Difícil · decide | Diseña verificación de guardado y recuperación por plataforma en papel, sin conseguir firmware. | Plan escrito con guardado y reapertura por plataforma, autorización requerida y ninguna descarga de firmware. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-16) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-16).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre plataforma y núcleo sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
