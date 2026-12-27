@@ -13,4 +13,6 @@
 
 6. [Conjuntos y lógica](06-conjuntos-y-logica.md)
 
-**Siguiente (pendiente):** 07 · Vectorización.
+7. [Vectorización](07-vectorizacion.md)
+
+**Siguiente (pendiente):** 08 · Gráficas 2D y subgráficas.
