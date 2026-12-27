@@ -40,3 +40,8 @@ Usa MATLAB de escritorio si ya tienes licencia o MATLAB Online. El acceso instit
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
 **Comprobación:** Sintaxis cotejada con documentación oficial de MATLAB R2026b; ejecución en MATLAB pendiente. Las salidas son predicciones calculadas.
+
+
+## Aprendizaje acumulativo 3.0
+
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.

@@ -4,6 +4,15 @@
 
 **Meta:** Seleccionar una celda por fila y columna.
 
+
+### Antes de continuar
+
+**Requisitos:** MATLAB ya disponible, una carpeta de práctica y el editor o ventana de comandos. Si no tienes acceso, realiza la predicción en papel y deja la ejecución pendiente; no contrates acceso.
+
+**Recupera sin mirar:** Recuerda asignación, `disp` y el uso de corchetes para agrupar. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** El primer índice es fila y el segundo columna. Dos puntos `:` seleccionan todas las posiciones de esa dimensión; `datos(:,2)` significa todas las filas de la columna 2.
+
 ## Antes de escribir: organiza una tabla pequeña
 
 Una tienda cuenta cuadernos y agendas en dos estantes. El primero tiene 8 cuadernos y 3 agendas; el segundo, 5 cuadernos y 7 agendas. Queremos consultar las agendas del segundo estante sin buscar a mano cada vez.
@@ -22,11 +31,15 @@ Con la estructura de filas y columnas conservas la relación entre estantes y pr
 
 Para guardar cuatro números relacionados y consultar exactamente el que necesitas.
 
-![Fila 1: 8 | 3; Fila 2: 5 | 7; (2, 2) devuelve 7.](../assets/mapa-02.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Dibuja dos filas y dos columnas; en la tabla del ejemplo, comprueba que fila y columna no se invierten. Guarda tu hipótesis antes de abrir el ejemplo.
 
-**1. Identifica las posiciones antes del código.** Estante 1 corresponde a fila 1 y estante 2 a fila 2. Cuaderno es columna 1 y agenda es columna 2. ¿Qué número está en la fila 2, columna 2? Predice 7.
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
+
+**1. Identifica las posiciones antes del código.** Estante 1 corresponde a fila 1 y estante 2 a fila 2. Cuaderno es columna 1 y agenda es columna 2. ¿Qué número está en la fila 2, columna 2? Haz tu predicción.
 
 **2. Crea `estantes.m` en el editor, dentro de tu carpeta de práctica.** Primero construye la matriz y guárdala; luego muestra el dato seleccionado.
 
@@ -39,17 +52,56 @@ Ejecuta Run. Deberías ver `7`. Si escribes `disp(inventario(1, 2))` en lugar de
 
 **3. Prueba un índice inválido.** Sustituye el primer índice por 0. MATLAB debe indicar un error de índice. No intentes arreglarlo cambiando el valor de la matriz; vuelve a poner 2. Si intentas construir una matriz con filas de longitudes distintas, no obtendrás la tabla rectangular planeada: revisa que cada fila tenga dos elementos.
 
+
+![Fila 1: 8 | 3; Fila 2: 5 | 7; (2, 2) devuelve 7.](../assets/mapa-02.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando tienes números que puedes organizar en tabla (por ejemplo medidas por día y estación). El próximo capítulo distinguirá operaciones sobre matrices de operaciones sobre cada elemento.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Registra dos días, filas [6 2; 9 3]; consulta fila 2 columna 1.
+
+**Aceptación:** Construye la matriz con dos filas de igual tamaño; selecciona una posición por coordenadas y explica ambas.
+
+#### 2 · Intermedia — transferencia
 
 En una tabla distinta, fila 1 representa lunes y fila 2 martes. La primera columna registra llamadas (10 y 14); la segunda, visitas (4 y 6). Construye la matriz y consulta las llamadas del martes. Predice y luego consulta las visitas del lunes.
+
+**Aceptación:** Dibuja qué significa cada fila y columna, y coteja las dos celdas solicitadas evitando invertir coordenadas.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Representa tres días con dos medidas [2 7;5 0;6 4]; extrae segunda columna y cambia el dato de martes sin cambiar el lunes.
+
+**Incidencia sin causa revelada:** Una consulta de celda devuelve un mensaje de índice inválido. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Entrega matriz, columna extraída y cambio localizado; verifica que los datos de lunes se conservan y diagnostica una coordenada inválida.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Ver pistas](../practicas/02-pistas.md) · [Rectifica tu solución](../practicas/02-rectifica-tu-solucion.md)
 
 **Comprobación editorial:** se cotejó la sintaxis con las fuentes oficiales. No hay MATLAB disponible en el entorno de revisión: ejecución pendiente. Las salidas son resultados esperados, no un registro de pruebas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Matrices y arreglos](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html) · [Indexación](https://www.mathworks.com/help/matlab/math/array-indexing.html).
 
