@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](11-reportar-un-enlace-roto.md) · [Siguiente →](13-enlace-permanente.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras reporte, diff y propuesta.
+
+Diff indica líneas añadidas/retiradas; revisión comprueba alcance; cierre de issue requiere criterio, no solo cambio de texto.
+
+**Predice antes de comprobar:** Predice si corregir ruta resuelve el fallo; abre enlace exacto.
+
 **Antes de empezar:** Ten a mano el reporte y reproduce el fallo antes de tocar el enlace. Consulta: [11](11-reportar-un-enlace-roto.md).
 
 **Meta:** corregir el enlace de «Guía rápida» y verificar que la propuesta no toca nada más. Necesitas el issue del capítulo 11 y tu repositorio privado de práctica. **Tiempo estimado:** 12 minutos.
@@ -34,6 +42,40 @@ La ficha del capítulo 11 describe el fallo. Tu rama permite cambiar un solo enl
 
 **Ponlo a prueba:** Sin cambiar nada más, predice qué línea saldrá como eliminada y cuál como añadida. Si también cambiara «Preguntas frecuentes», explica qué decisión tomarías antes de fusionar.
 
+<details>
+<summary>Compara con el resultado guiado</summary>
+
 **Comprueba:** puedes mostrar el issue, el PR y la página que abre el enlace. «Preguntas frecuentes» queda intacto deliberadamente: es una segunda práctica, no un arreglo que deba colarse en este cambio.
 
+</details>
+
 [GitHub Docs: revisar cambios](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request) · [Vincular un PR a un issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Revisa propuesta que solo cambia ruta de guía. **Aceptación:** Muestra el fragmento de diff y el resultado de abrir la ruta propuesta, con alcance explícito.
+
+### Intermedia · transfiere
+
+Redacta comentario con hallazgo concreto y prueba repetible. **Aceptación:** Redacta un comentario localizado y un paso de reproducción que permita distinguir la versión anterior de la corrección.
+
+### Difícil · decide
+
+PR arregla enlace e introduce cambios sin relación; decide. **Aceptación:** Clasifica los cambios pertinentes y los ajenos al criterio; explica qué debe resolverse antes de recomendar la integración.
+
+**Diagnóstico:** Si diff incluye modificaciones no relacionadas, detén y separa.
+
+[Pistas graduales](../practicas/12-pistas-3-0.md) · [Rectifica tu solución](../practicas/12-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con reporte, diff y propuesta.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

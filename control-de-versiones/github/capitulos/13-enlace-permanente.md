@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](12-revisar-un-cambio-pequeno.md) · [Siguiente →](14-revertir-un-cambio.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras commit y referencia.
+
+Permalink fija identificador de commit; URL de rama cambia con nuevos registros; enlace no modifica permisos.
+
+**Predice antes de comprobar:** Predice qué enlace conserva texto después de editar rama.
+
 **Antes de empezar:** Reconoce un commit y la rama predeterminada. La práctica de lectura usa la guía pública. Consulta: [03](03-primer-commit.md), [12](12-revisar-un-cambio-pequeno.md).
 
 **Meta:** Compartir una revisión concreta de un archivo desde el navegador. No necesitas permisos de edición. **Tiempo estimado:** 8 minutos.
@@ -34,6 +42,40 @@ El nombre `main` señala lo que haya ahora en una rama; un identificador de comm
 
 **Ponlo a prueba:** Si tienes que citar las instrucciones que otra persona revisó hoy, decide qué URL compartirías y cómo explicarías el motivo sin usar el atajo como justificación.
 
+<details>
+<summary>Compara con el resultado guiado</summary>
+
 **Comprueba:** Entrega dos enlaces para el mismo archivo y explica cuál usarías para una entrega y cuál para consultar la versión vigente.
 
+</details>
+
 [GitHub Docs: enlaces permanentes](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Distingue dos URLs ficticias con rama main y hash. **Aceptación:** Señala qué parte variable o fija identifica la revisión de cada dirección y qué evidencia conserva.
+
+### Intermedia · transfiere
+
+Guarda ruta con revisión inicial y otra posterior; identifica cuál prueba cambio. **Aceptación:** Documenta los dos enlaces y sus contenidos, indicando cuál se asocia con cada revisión.
+
+### Difícil · decide
+
+Informe de error referencia main que ya cambió; reconstruye evidencia sin exponer datos. **Aceptación:** Sustituye la referencia mutable por una referencia comprobable y explica qué acceso se necesita preservarse.
+
+**Diagnóstico:** Si link permanente falla para otro lector, verifica permisos.
+
+[Pistas graduales](../practicas/13-pistas-3-0.md) · [Rectifica tu solución](../practicas/13-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con commit y referencia.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

@@ -2,6 +2,14 @@
 
 [Anterior](27-practicas-faciles-sigue-el-rastro-de-un-cambio.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](29-practicas-dificiles-entrega-y-corrige-una-version.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras reporte, propuesta y revisión.
+
+Una contribución revisable tiene alcance pequeño, criterios y evidencia; comentario propio no equivale a revisión externa.
+
+**Predice antes de comprobar:** Predice qué prueba detecta encabezado incorrecto.
+
 Una guía de práctica tiene un enlace «Ejemplos» que apunta a un archivo inexistente. Deja una corrección que otra persona pueda revisar en minutos.
 
 Antes de crear nada, decide qué evidencia va en cada lugar: qué falla en el reporte, qué línea cambia en la propuesta y qué observaste en la prueba. El hito indica a qué entrega se dirige el trabajo; no confirma por sí solo que el enlace funciona.
@@ -53,3 +61,32 @@ Intenta primero las tres actividades. Luego consulta [Pistas](28-practicas-inter
 Si el repositorio no tiene revisión ajena, decir «auto-revisión» evita confundir evidencia con aprobación.
 
 [Referencia técnica oficial](https://docs.github.com/es/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates).
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Redacta ficha para sección ausente. **Aceptación:** Describe la sección ausente con ruta, comportamiento observado y criterio de cierre.
+
+### Intermedia · transfiere
+
+Propón solo corrección de enlace y anota prueba concreta. **Aceptación:** Delimita las líneas del cambio y registra una comprobación de ruta, ancla y contenido esperado.
+
+### Difícil · decide
+
+Comentario pide agregar pantallas fuera de objetivo; responde sin alterar plan. **Aceptación:** Redacta respuesta que conserva el alcance original y ubica la solicitud adicional como trabajo separado.
+
+**Diagnóstico:** Si el enlace abre pero sección no coincide, comprueba ancla y contenido.
+
+[Pistas graduales](../practicas/28-pistas-3-0.md) · [Rectifica tu solución](../practicas/28-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con reporte, propuesta y revisión.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

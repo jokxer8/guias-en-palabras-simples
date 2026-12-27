@@ -2,6 +2,14 @@
 
 [Anterior](25-escribe-notas-de-version-verificables.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](27-practicas-faciles-sigue-el-rastro-de-un-cambio.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras reporte, propuesta y mantenimiento.
+
+Versión de mantenimiento corrige una entrega previa; problema, cambio, prueba y etiqueta deben enlazarse; revisión no sustituye ejecución.
+
+**Predice antes de comprobar:** Predice qué pasa si etiqueta apunta a antes del arreglo.
+
 Entregaste una guía. Después una lectora te avisó de que el botón «Empezar» abre el archivo equivocado. Tu tarea no es solo corregir el enlace: es dejar claro cuál entrega contiene la corrección.
 
 Publicar un arreglo en `main` y entregar una versión con ese arreglo son momentos distintos. Vas a unir la ficha del problema, la propuesta revisada, el resultado de la prueba y la etiqueta que permite recuperar el contenido exacto con el enlace corregido.
@@ -40,3 +48,32 @@ Desde el commit inicial, el enlace todavía va al destino equivocado. Desde la c
 En un repositorio real, distingue «fusionado» de «entregado». Si las notas están en borrador, aún no tienes una nueva entrega accesible para tus lectores.
 
 **Fuentes:** [Vincular una propuesta a un reporte](https://docs.github.com/es/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue) y [gestionar publicaciones](https://docs.github.com/es/repositories/releasing-projects-on-github/managing-releases-in-a-repository), GitHub Docs.
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Plantea fix para errata y prueba de texto. **Aceptación:** Redacta la errata, su arreglo y un criterio que permita comprobar el texto corregido.
+
+### Intermedia · transfiere
+
+Ordena reporte, cambio, prueba y borrador de entrega. **Aceptación:** Ordena las cuatro piezas de evidencia y explica cómo se sigue cada enlace o referencia.
+
+### Difícil · decide
+
+Revisión verde pero etiqueta antigua; decide si publicas. **Aceptación:** Contrasta revisión de la comprobación y destino de la etiqueta antes de decidir si la entrega está lista.
+
+**Diagnóstico:** Si issue se cerró pero archivo de Release es antiguo, revisa referencia.
+
+[Pistas graduales](../practicas/26-pistas-3-0.md) · [Rectifica tu solución](../practicas/26-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con reporte, propuesta y mantenimiento.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

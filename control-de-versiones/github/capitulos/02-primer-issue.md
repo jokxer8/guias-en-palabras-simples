@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](01-repositorio-y-readme.md) · [Siguiente →](03-primer-commit.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras README y repositorio privado.
+
+Issue es ficha numerada para problema o tarea; título describe propósito; criterio de cierre dice cómo verificar; estado abierto no significa en curso.
+
+**Predice antes de comprobar:** Predice si una ficha con solo «arreglar» permite verificar cierre; reescribe.
+
 **Antes de empezar:** Usa el repositorio privado del capítulo 01. Consulta: [01](01-repositorio-y-readme.md).
 
 **Meta:** registrar una mejora para tu propio proyecto y saber cuándo cerrarla. **Tiempo estimado:** 5 minutos.
@@ -41,3 +49,32 @@ Un criterio de cierre es una prueba que puedes expresar sin depender de quién h
 Vuelve a **Issues**. La ficha debe aparecer abierta, con un número como `#1`. Ábrela y revisa que otra persona pueda entender qué hacer y cómo comprobar que quedó listo.
 
 **¿No aparece Issues?** Revisa que la función esté habilitada en el repositorio de práctica. No abras tareas ficticias en repositorios de otras personas. En un repositorio público, tampoco pongas datos privados o secretos en la ficha.
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Redacta tarea para corregir enlace a agenda. **Aceptación:** Escribe título, situación que se quiere corregir y criterio explícito que permita comprobarla.
+
+### Intermedia · transfiere
+
+Distingue dos reportes, uno para enlace roto y otro para agregar ejemplos. **Aceptación:** Formula dos fichas diferenciadas con objetivo y criterio de cierre propio, sin confundir los alcances.
+
+### Difícil · decide
+
+Recibes «no funciona». Escribe preguntas y criterio sin afirmar causa. **Aceptación:** Presenta preguntas para obtener el contexto faltante y un criterio de reproducción, sin atribuir una causa sin comprobar.
+
+**Diagnóstico:** Si ya hay una ficha del mismo problema, revisa antes de duplicarla.
+
+[Pistas graduales](../practicas/02-pistas-3-0.md) · [Rectifica tu solución](../practicas/02-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con README y repositorio privado.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

@@ -2,6 +2,16 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-github-actions.md) · [Siguiente →](10-respuestas-en-discussions.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras workflow, job y step.
+
+Primer error causal no siempre es última línea; código de salida distinto de cero suele indicar fallo; estado omitido no se ejecutó.
+
+`inputs.resultado` representa lo que elegiste en el formulario; `${{ ... }}` hace que Actions lea esa opción. `env` la pone en la variable `RESULTADO` del ejecutor. `run: |` conserva varias líneas; el shell `if [ "$RESULTADO" = "falla" ]; then` comprueba igualdad de texto, `fi` cierra la condición, `>&2` envía mensaje a salida de errores, `exit 1` termina con fallo. `printf` escribe el mensaje y `>>` lo añade a Summary; no hace falta dominar Bash para interpretar el log.
+
+**Predice antes de comprobar:** Predice qué línea explica fallo Intenta abrir ruta y compara mensaje.
+
 **Antes de empezar:** Entiende qué es un flujo manual. Si no ejecutaste el anterior, completa este con las maquetas. Consulta: [08](08-github-actions.md).
 
 Un círculo rojo te avisa que algo falló. El registro del paso te dice dónde empezar. **Meta:** encontrar el nombre del paso y la línea que explica un fallo. **Tiempo estimado:** 12 minutos. Usa el repositorio privado de la [guía 08](08-github-actions.md).
@@ -70,3 +80,32 @@ El flujo se inicia a mano. No usa secretos, acciones externas ni despliegues. An
 Si no ves **Run workflow**, comprueba que el archivo llegó a la rama predeterminada y que tienes permiso de escritura. No publiques registros de proyectos reales sin revisar si contienen datos sensibles.
 
 [GitHub: ejecutar a mano](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow) · [GitHub: consultar los registros](https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs) · [GitHub: facturación de Actions](https://docs.github.com/en/billing/concepts/product-billing/github-actions)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Registro ficticio «archivo no existe», paso posterior omitido; identifica causa. **Aceptación:** Cita el primer mensaje relevante y el estado de los pasos posteriores, distinguiendo causa y consecuencia.
+
+### Intermedia · transfiere
+
+Registro «permiso denegado» en preparación y prueba no iniciada; explica qué comprobar. **Aceptación:** Indica en qué fase ocurrió el problema de acceso y qué prueba no llegó a producir evidencia.
+
+### Difícil · decide
+
+Dos ejecuciones: una falla antes de validar; otra falla por dato vacío. Redacta informe preciso. **Aceptación:** Separa las dos ejecuciones por su causa y su paso, indicando para cada una qué se llegó a comprobar.
+
+**Diagnóstico:** Si aparece código 1 genérico, busca primer mensaje útil del paso.
+
+[Pistas graduales](../practicas/09-pistas-3-0.md) · [Rectifica tu solución](../practicas/09-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con workflow, job y step.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

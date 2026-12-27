@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](10-respuestas-en-discussions.md) · [Siguiente →](12-revisar-un-cambio-pequeno.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras issue y reproducción.
+
+Enlace roto puede ser ruta incorrecta o destino inaccesible; reproducir es repetir mismos pasos; criterio cita ruta y resultado.
+
+**Predice antes de comprobar:** Predice qué comprobación descarta falta de permiso; cambia referencia ficticia.
+
 **Antes de empezar:** Usa el repositorio privado. El enlace de esta práctica se prepara aparte del ejemplo anterior. Consulta: [02](02-primer-issue.md), [04](04-ramas-y-pull-requests.md).
 
 **Meta:** dejar una descripción que otra persona pueda seguir sin preguntarte dónde está el error. Usa tu repositorio privado de práctica, `mi-primer-proyecto`. **Tiempo estimado:** 12 minutos.
@@ -47,6 +55,40 @@ Alcance: este issue cubre solo ese enlace; el de preguntas frecuentes queda apar
 
 **Ponlo a prueba:** Inventa un título para el reporte que mencione el lugar y el problema. Si solo ves una página que no abre, explica qué comprobarías para distinguir una ruta equivocada de un problema de acceso.
 
+<details>
+<summary>Compara con el resultado guiado</summary>
+
 **Comprueba:** desde el README puedes reproducir el fallo; desde la carpeta correcta puedes abrir el archivo; y el issue permite repetir ambas comprobaciones. Deja el issue abierto para el capítulo 12.
 
+</details>
+
 [GitHub Docs: crear un issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Redacta reporte para archivo guía.zip ausente en proyecto propio. **Aceptación:** Incluye ruta, pasos, resultado observado y esperado para permitir la reproducción por otra persona.
+
+### Intermedia · transfiere
+
+Compara enlace relativo en rama inicial y rama de trabajo. **Aceptación:** Identifica las dos ramas y sus rutas, conservando evidencia separada de lo que abre y lo que no.
+
+### Difícil · decide
+
+Un enlace privado funciona para dueño pero no invitado; separa diagnóstico y criterio. **Aceptación:** Presenta una comprobación que distinga acceso restringido de destino ausente y una decisión que preserve los permisos.
+
+**Diagnóstico:** Si enlace abre para autor pero no lector, revisa visibilidad sin hacer público.
+
+[Pistas graduales](../practicas/11-pistas-3-0.md) · [Rectifica tu solución](../practicas/11-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con issue y reproducción.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

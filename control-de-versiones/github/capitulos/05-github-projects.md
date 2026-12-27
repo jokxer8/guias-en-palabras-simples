@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-ramas-y-pull-requests.md) · [Siguiente →](06-tu-primera-release.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras tarea y estado.
+
+Project agrupa fichas; vista de tablero muestra columnas de estado; mover tarjeta no demuestra cierre del issue.
+
+**Predice antes de comprobar:** Predice diferencia entre tarjeta Hecho e issue abierto; comprueba la ficha.
+
 **Antes de empezar:** Confirma que el enlace a `ejemplo.md` ya funciona. El tablero también debe ser privado. Consulta: [04](04-ramas-y-pull-requests.md).
 
 **Meta:** organizar una tarea de comprobación en tu repositorio privado `mi-primer-proyecto` y comprobar en el tablero y en el issue que terminó. **Tiempo estimado:** 10–15 minutos. En la guía anterior confirmaste que el enlace del README abre `ejemplo.md`. Aquí comprobarás algo distinto: cómo se ven las casillas dentro del archivo.
@@ -54,3 +62,32 @@ El **issue** dice qué hay que hacer y guarda la conversación. El **tablero** m
 **¿No encuentras el issue al pegar el enlace?** Verifica que puedes abrir su URL con tu cuenta, que el tablero es tuyo y que el issue está en tu repositorio. Si el tablero no se actualiza al cerrar el issue, revisa **Workflows** y el campo **Status**; no hace falta activar automatizaciones para practicar.
 
 [Crear un proyecto](https://docs.github.com/en/issues/planning-and-tracking-with-projects/creating-projects/creating-a-project) · [Añadir elementos](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project) · [Automatizaciones del tablero](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-built-in-automations)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Clasifica fichas ficticias pendiente y en curso. **Aceptación:** Coloca cada ficha en un estado y escribe en qué condición puede cambiarlo.
+
+### Intermedia · transfiere
+
+Diseña tablero con tres tareas, mueve solo la comprobada a Hecho. **Aceptación:** Justifica el movimiento de la ficha comprobada con evidencia y conserva explícitamente las otras dos tareas pendientes.
+
+### Difícil · decide
+
+Tarjeta Hecho, issue abierto y prueba ausente: identifica incoherencia. **Aceptación:** Explica qué inconsistencia hay entre la tarjeta, la ficha y la prueba; propone una corrección sin dar el trabajo por acabado.
+
+**Diagnóstico:** Si no puedes editar tablero, revisa permiso; usa maqueta privada en papel.
+
+[Pistas graduales](../practicas/05-pistas-3-0.md) · [Rectifica tu solución](../practicas/05-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con tarea y estado.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

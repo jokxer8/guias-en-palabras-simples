@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente →](02-primer-issue.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras archivos, carpetas y propósito.
+
+Repositorio privado limita acceso; README.md es un archivo Markdown; # y ## son niveles de título; Commit changes registra la edición.
+
+**Predice antes de comprobar:** Predice cómo se verá # antes de abrir Preview y cambia título.
+
 **Antes de empezar:** Navegador y cuenta para la práctica. Si solo quieres leer, no abras una cuenta todavía.
 
 **Meta:** crear `mi-primer-proyecto` en GitHub y dejar una presentación que se lea al entrar. **Tiempo estimado:** 5–8 minutos.
@@ -55,3 +63,32 @@ En la pestaña **Code**, debes ver `README.md` en la lista y el título que escr
 **Antes de compartir:** guardar un archivo no cambia la visibilidad del repositorio. Si quieres hacerlo público más adelante, revisa los archivos y su historial; no subas secretos, datos privados ni material ajeno sin permiso.
 
 [GitHub: crear un repositorio](https://docs.github.com/es/repositories/creating-and-managing-repositories/creating-a-new-repository) · [GitHub: editar un archivo](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Presenta un catálogo ficticio en README con título y sección. **Aceptación:** La portada tiene un título principal y una sección subordinada con propósito explícito y se distingue su jerarquía en vista previa.
+
+### Intermedia · transfiere
+
+Crea repositorio privado propio y una portada con cómo iniciar, solo datos ficticios. **Aceptación:** Identifica el proyecto privado, su README, el apartado que explica cómo iniciar y el registro del cambio con mensaje propio.
+
+### Difícil · decide
+
+Una portada cambió en otra rama; identifica revisión y privacidad antes de compartir. **Aceptación:** Identifica la referencia donde quedó la edición y documenta qué revisión y visibilidad deben comprobarse antes de compartir.
+
+**Diagnóstico:** Si portada no cambia, revisa rama, archivo y si guardaste.
+
+[Pistas graduales](../practicas/01-pistas-3-0.md) · [Rectifica tu solución](../practicas/01-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con archivos, carpetas y propósito.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

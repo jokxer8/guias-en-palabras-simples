@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-github-projects.md) · [Siguiente →](07-github-packages.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras historial y entrega.
+
+Tag o etiqueta señala commit; Release presenta esa versión y notas; borrador no publicado; adjuntos no prueban validez.
+
+**Predice antes de comprobar:** Predice qué revision debe señalar entrega y cambia descripción antes de guardar borrador.
+
 **Antes de empezar:** Comprueba el ejemplo del README y el estado de la práctica anterior antes de marcar la entrega. Consulta: [04](04-ramas-y-pull-requests.md), [05](05-github-projects.md).
 
 **Meta:** guardar una versión de tu lista de estudio como `v0.1.0` y comprobar qué contiene. **Tiempo estimado:** 10 minutos. Usa tu repositorio privado `mi-primer-proyecto`. Si aún no verificaste el enlace de la portada, hazlo antes de publicar.
@@ -63,3 +71,32 @@ En Code, abre la etiqueta v0.1.0 y sigue el enlace del README a la lista.
 **¿La etiqueta ya existe?** Revisa a qué contenido apunta antes de reutilizarla. Si corresponde a una versión anterior, no la muevas para este ejercicio; elige una etiqueta nueva y usa ese mismo nombre en las notas. Si no aparece el botón de publicar, comprueba que tienes acceso de escritura al repositorio.
 
 [GitHub: gestionar Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) · [GitHub: sobre Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Redacta notas de v0.1.0 para cambio ficticio. **Aceptación:** Redacta qué se entregaría y la comprobación concreta que respaldaría la nota de versión.
+
+### Intermedia · transfiere
+
+Identifica commit que contiene archivo y etiqueta de borrador. **Aceptación:** Identifica el destino propuesto de la etiqueta y contrasta que el archivo solicitado está en esa revisión.
+
+### Difícil · decide
+
+Notas prometen soporte móvil sin prueba; corrige borrador y justifica. **Aceptación:** Distingue la plataforma probada de la no probada y reformula las notas con un alcance que pueda justificarse.
+
+**Diagnóstico:** Si etiqueta apunta a revisión previa, detén publicación.
+
+[Pistas graduales](../practicas/06-pistas-3-0.md) · [Rectifica tu solución](../practicas/06-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con historial y entrega.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](13-enlace-permanente.md) · [Siguiente →](15-compara-dos-versiones.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras historial y PR.
+
+Revertir crea cambio inverso; revert PR suele abrir nueva propuesta; no equivale a eliminar commit.
+
+**Predice antes de comprobar:** Predice qué ocurre con historial y texto tras revertir.
+
 **Antes de empezar:** Prepara el cambio descartable que indica el capítulo; no reviertas el arreglo real del 12. Consulta: [04](04-ramas-y-pull-requests.md), [12](12-revisar-un-cambio-pequeno.md).
 
 **Meta:** Revertir un pull request de práctica y comprobar qué se deshizo. Usa solo tu repositorio privado `mi-primer-proyecto`. **Tiempo estimado:** 15 minutos.
@@ -34,6 +42,40 @@ Cerrar una propuesta sin fusionarla impide que llegue a la rama de destino. Reve
 
 **Ponlo a prueba:** Antes de abrir la segunda propuesta, anota qué línea debería salir y cuál volver. Si ves otro archivo además de `aviso-practica.md`, explica por qué no seguirías aunque la propuesta diga «Revert».
 
+<details>
+<summary>Compara con el resultado guiado</summary>
+
 **Comprueba:** La rama predeterminada vuelve a mostrar `Aviso: en revisión.`. El historial conserva la introducción del cambio y su reversión; los archivos de los capítulos 11 y 12 quedan intactos.
 
+</details>
+
 [GitHub Docs: revertir un pull request](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/reverting-a-pull-request)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Describe revertir agregado «Fecha errónea». **Aceptación:** Identifica el cambio incorrecto, la corrección propuesta y qué elementos debe conservar el historial.
+
+### Intermedia · transfiere
+
+Revisión incluye dos cambios, solo uno incorrecto; propone modificación puntual. **Aceptación:** Delimita la modificación puntual y ofrece una comprobación que asegure que el otro cambio permanece.
+
+### Difícil · decide
+
+Una reversión genera conflicto con corrección posterior. Decide. **Aceptación:** Explica qué corrección posterior está en riesgo y qué evidencia necesitas contrastar antes de completar la reversión.
+
+**Diagnóstico:** Si cambio afecta líneas modificadas después, puede haber conflicto; detente.
+
+[Pistas graduales](../practicas/14-pistas-3-0.md) · [Rectifica tu solución](../practicas/14-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con historial y PR.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

@@ -2,6 +2,16 @@
 
 [Anterior](23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](25-escribe-notas-de-version-verificables.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras workflow y código de salida.
+
+YAML usa sangría; `test -s` comprueba existencia con contenido; `$?` lee salida anterior; `permissions` limita acceso.
+
+`uses: actions/checkout@v7` indica acción y versión, `with` configura opciones, `persist-credentials: false` evita conservar credenciales, `shell: bash` indica intérprete, `run: |` conserva varias líneas. `if test -s ...; then` pregunta si existe con tamaño positivo; `else` se toma si falla y `fi` cierra; `printf` escribe texto, `>&2` lo envía a errores, `exit 1` señala fallo. En la alternativa local `;` separa órdenes y `$?` muestra el código de la anterior.
+
+**Predice antes de comprobar:** Predice archivo ausente, vacío y con contenido; contrasta paso, no color global.
+
 En el capítulo anterior comprobaste una corrección a mano. Ahora quieres que GitHub avise si desaparece un archivo que el README promete.
 
 Antes de usar el flujo, distingue dos partes: el evento `pull_request` decide cuándo se intenta ejecutar y el paso de comprobación decide si `ejemplos/datos.txt` existe con contenido. Archivo ausente y archivo vacío son casos distintos con el mismo resultado esperado para esta regla.
@@ -77,3 +87,41 @@ Este control no revisa enlaces externos ni la calidad del contenido. Antes de ad
 **Fuentes:** [GitHub: sintaxis de flujos](https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions) y [acción oficial checkout](https://github.com/actions/checkout).
 
 **Verificación editorial:** El 7 de diciembre de 2026 se ejecutó el flujo del ejemplo en una propuesta de un repositorio privado de prueba: pasó con el archivo de ejemplo, falló en la comprobación prevista al dejarlo vacío (código 1) y volvió a pasar al restaurar el contenido. No se fusionó la propuesta ni se activó el flujo en este repositorio.
+
+### Mapa de la idea · Comprobación automatizada
+
+Lee el recorrido sin asumir un resultado: Propuesta abierta → Ejecución o bloqueo → Resultado identificado → Decisión con evidencia.
+
+~~~mermaid
+flowchart LR
+ A["Propuesta abierta"] --> B["Ejecución o bloqueo"] --> C["Resultado identificado"] --> D["Decisión con evidencia"]
+~~~
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Clasifica tres casos de test -s en papel. **Aceptación:** Presenta una tabla de los tres escenarios, predicción del código y significado de cada resultado.
+
+### Intermedia · transfiere
+
+Interpreta log con checkout correcto y test 1. **Aceptación:** Identifica qué paso llegó a ejecutarse, cuál fue su código y qué regla evalúa, sin atribuir éxito a todo el flujo.
+
+### Difícil · decide
+
+Log falla antes de test por permisos. Explica estado y medida sin elevar permisos. **Aceptación:** Indica qué paso impidió ejecutar la prueba y una forma segura de comprobar localmente sin elevar permisos.
+
+**Diagnóstico:** Si falla checkout, la prueba de archivo no se ejecutó; revisar causa.
+
+[Pistas graduales](../practicas/24-pistas-3-0.md) · [Rectifica tu solución](../practicas/24-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con workflow y código de salida.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

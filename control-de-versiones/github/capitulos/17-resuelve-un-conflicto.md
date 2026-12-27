@@ -2,6 +2,14 @@
 
 [← Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras ramas, diff y acuerdo.
+
+Conflicto surge cuando Git no combina cambios automáticamente; marcadores delimitan versiones; resolución exige acuerdo de contenido.
+
+**Predice antes de comprobar:** Predice qué conservar cuando datos se complementan.
+
 **Antes de empezar:** [04: ramas y pull requests](04-ramas-y-pull-requests.md) y [14: revertir](14-revertir-un-cambio.md).
 
 **Meta:** Comparar dos cambios sobre la misma línea sin tocar la rama principal. **Tiempo estimado:** 15 minutos.
@@ -40,10 +48,44 @@ Dos ramas pueden partir del mismo texto, hacer ediciones válidas por separado y
 
 **Ponlo a prueba:** Antes de abrir el editor, apunta qué color corresponde a cada rama y cuál acordaste conservar. Explica por qué guardar la resolución en la rama de la propuesta no cambia por sí solo `main`.
 
+<details>
+<summary>Compara con el resultado guiado</summary>
+
 **Comprueba:** el aviso de conflicto se resolvió, la comparación refleja el texto acordado y `main` no recibió ningún cambio. Si solo leíste, explica en qué rama se guardaría la resolución.
+
+</details>
 
 [GitHub Docs: resolver conflictos de texto en el navegador](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-on-github)
 
 [← Capítulo 16](16-plantilla-para-reportar-errores.md) · [Volver al índice](../README.md)
 
 [Siguiente: capítulo 18 →](18-comprueba-antes-de-fusionar.md)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Dos listas cambian hora a la misma acordada. **Aceptación:** Representa ambas propuestas y el contenido acordado, sin conservar marcadores de edición.
+
+### Intermedia · transfiere
+
+Combina sala B y hora 13 de ramas distintas según acuerdo. **Aceptación:** Muestra la sala y la hora en el contenido final y verifica cada aportación frente al acuerdo.
+
+### Difícil · decide
+
+Dos horarios incompatibles sin acuerdo; explica por qué estado no basta. **Aceptación:** Identifica los valores incompatibles y la decisión pendiente; explica por qué todavía no hay condición válida de fusión.
+
+**Diagnóstico:** Si quedan marcadores visibles o acuerdo ambiguo, no fusionar.
+
+[Pistas graduales](../practicas/17-pistas-3-0.md) · [Rectifica tu solución](../practicas/17-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con ramas, diff y acuerdo.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

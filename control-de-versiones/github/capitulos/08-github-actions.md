@@ -2,6 +2,16 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](07-github-packages.md) · [Siguiente →](09-leer-un-error-en-actions.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras propuesta y comprobación.
+
+Workflow es flujo definido en YAML; evento activa; job agrupa steps; runner ejecuta; indentación agrupa claves; logs muestran salida.
+
+En YAML `:` separa clave y valor, y `-` introduce un elemento de una lista. `permissions: {}` usa un mapa vacío para no conceder permisos de token. `runs-on` selecciona el ejecutor; `run` contiene lo que interpreta su terminal. `printf '%s\n'` escribe texto seguido de salto; `>>` lo añade y `$GITHUB_STEP_SUMMARY` indica el archivo de resumen. Las comillas mantienen ese nombre como un solo argumento. Si no sabes shell, esta es preparación auxiliar, no una lección de Bash.
+
+**Predice antes de comprobar:** Predice diferencia entre flujo no iniciado y paso correcto.
+
 **Antes de empezar:** Usa el repositorio privado. Si no tienes cuota o permiso, lee las maquetas sin ejecutar. Consulta: [04](04-ramas-y-pull-requests.md).
 
 **Meta:** pedirle a GitHub que ejecute una tarea corta y encontrar su resultado. **Tiempo estimado:** 10 minutos. Usa un repositorio privado de práctica con permiso de escritura. No necesitas instalar nada, añadir secretos ni desplegar una web. Los ejecutores de GitHub pueden consumir minutos de tu cuota: revisa tu disponibilidad antes de correr el ejemplo. Si no puedes ejecutarlo, haz solo la lectura de las maquetas.
@@ -53,3 +63,32 @@ jobs:
 **¿No aparece «Run workflow»?** Confirma que elegiste el flujo en el menú lateral, que el archivo está en la rama predeterminada y que conserva `workflow_dispatch`. Si Actions está restringido, no cambies la configuración de un repositorio ajeno: usa tu repositorio de práctica o quédate con la lectura guiada.
 
 [GitHub: ejecución manual](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow) · [GitHub: resúmenes de trabajos](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-commands#adding-a-job-summary) · [GitHub: uso y facturación de Actions](https://docs.github.com/en/billing/concepts/product-billing/github-actions)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Identifica evento, job y paso en maqueta. **Aceptación:** Identifica en el flujo presentado el evento, el trabajo y un paso concreto, y explica su relación.
+
+### Intermedia · transfiere
+
+Interpreta flujo ficticio con dos pasos correctos y uno omitido. **Aceptación:** Clasifica por separado los tres pasos y distingue qué evidencia respalda los que se ejecutaron frente al omitido.
+
+### Difícil · decide
+
+Una ejecución no inicia por cuota; registra qué puede afirmarse y cómo comprobar localmente. **Aceptación:** Describe la evidencia del impedimento, el estado real de la ejecución y una alternativa local sin cargo; no la equipares a Actions.
+
+**Diagnóstico:** Si no aparece ejecución, revisa evento, cuota y permisos, no afirmes prueba.
+
+[Pistas graduales](../practicas/08-pistas-3-0.md) · [Rectifica tu solución](../practicas/08-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con propuesta y comprobación.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

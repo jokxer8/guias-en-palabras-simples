@@ -2,6 +2,16 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](15-compara-dos-versiones.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras issue reproducible.
+
+Plantilla Markdown define preguntas y estructura; .github/ISSUE_TEMPLATE aloja plantillas; `---` delimita metadatos YAML si se usan.
+
+`name:` y `about:` son claves seguidas de su valor; `---` abre y cierra metadatos. En Markdown `##` es encabezado de segundo nivel y `1.` inicia lista numerada. No son instrucciones para la terminal.
+
+**Predice antes de comprobar:** Predice campos que faltan en un reporte; modifica una pregunta.
+
 **Antes de empezar:** Parte del reporte reproducible del 11; usa una rama y el repositorio privado. Consulta: [04](04-ramas-y-pull-requests.md), [11](11-reportar-un-enlace-roto.md), [12](12-revisar-un-cambio-pequeno.md).
 
 **Meta:** Convertir el ejemplo del capítulo 11 en una plantilla reutilizable en tu repositorio privado `mi-primer-proyecto`. **Tiempo estimado:** 12 minutos.
@@ -53,8 +63,42 @@ about: Explica cómo reproducir un fallo y qué debería pasar.
 
 **Ponlo a prueba:** Imagina un botón «Imprimir» que abre la pantalla equivocada. Sin publicar nada, decide qué escribirías en cada campo y qué eliminarías si el formulario pidiera información innecesaria.
 
+<details>
+<summary>Compara con el resultado guiado</summary>
+
 **Comprueba:** Otra persona podría escribir un reporte concreto con la plantilla. La práctica se verifica en el editor sin publicar un issue de relleno.
+
+</details>
 
 [GitHub Docs: configurar plantillas de issues](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
 
 [Siguiente: capítulo 17 →](17-resuelve-un-conflicto.md)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Redacta tres preguntas para enlace roto. **Aceptación:** Redacta tres campos que permitan reconstruir una incidencia e identificar su resultado observado y esperado.
+
+### Intermedia · transfiere
+
+Diseña plantilla que pida revisión y versión, sin datos personales. **Aceptación:** Formula, además, cómo obtener versión y revisión sin pedir información innecesaria o privada.
+
+### Difícil · decide
+
+Plantilla pide contraseña para diagnosticar; corrige. **Aceptación:** Elimina cualquier campo de credencial y reemplázalo por datos de diagnóstico no sensibles, suficientes para reproducir.
+
+**Diagnóstico:** Si plantilla no aparece, comprueba ubicación/ramas y formato.
+
+[Pistas graduales](../practicas/16-pistas-3-0.md) · [Rectifica tu solución](../practicas/16-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con issue reproducible.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

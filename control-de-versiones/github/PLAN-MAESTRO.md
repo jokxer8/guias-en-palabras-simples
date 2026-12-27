@@ -8,7 +8,7 @@ Solo necesitas un navegador para leer. Para practicar, inicia sesión con tu cue
 
 **Objetivo:** Podrás organizar un proyecto, seguir un cambio desde el reporte hasta la entrega y demostrar qué cambió usando el historial.
 
-Sigue 01 → 16. Si llegaste por un tema, consulta «De dónde vienes» antes de hacer su práctica.
+Sigue 01 → 29. Si llegaste por un tema, consulta «De dónde vienes» antes de hacer su práctica.
 
 ## Etapas y señales para avanzar
 
@@ -65,3 +65,7 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 ## Verifica la ruta con un lector nuevo
 
 **Prueba de continuidad:** si el lector se pierde al pasar del issue a una rama, del PR a su historial o de la etiqueta a la entrega, se corrige ese paso antes de ampliar la ruta.
+
+## Evaluación acumulativa 3.0
+
+Al terminar cada tramo utiliza la [evaluación acumulativa](EVALUACION-ACUMULATIVA.md). Los nuevos retos de cada capítulo incluyen ayuda gradual y rectificación separadas. La secuencia y total de capítulos se mantienen; publicación, ejecución técnica y validación pedagógica son estados distintos.

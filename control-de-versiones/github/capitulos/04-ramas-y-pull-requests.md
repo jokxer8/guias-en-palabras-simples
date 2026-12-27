@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](03-primer-commit.md) · [Siguiente →](05-github-projects.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras issue y commit.
+
+Rama separa cambios; pull request propone integrar origen en destino; base es destino; compare origen; fusión incorpora cambios.
+
+**Predice antes de comprobar:** Predice qué rama muestra cambio antes de fusionar; abre diff.
+
 **Antes de empezar:** Ten a mano el número del issue abierto y el archivo `ejemplo.md`. Consulta: [02](02-primer-issue.md), [03](03-primer-commit.md).
 
 **Meta:** completar «Agregar un ejemplo al README» sin editar primero la versión principal. **Tiempo estimado:** 10–15 minutos. Usa tu repositorio privado `mi-primer-proyecto`, el issue abierto de la guía 02 y `ejemplo.md` de la guía 03.
@@ -73,3 +81,32 @@ Marca una tarea con [x] cuando la termines. Deja [ ] para las pendientes.
 **¿Sigue abierto?** Revisa que `Closes #` lleva el número real, sin espacio entre `#` y el número, que lo escribiste en la descripción y que el PR se fusionó a la rama predeterminada. Cerrar un PR sin fusionarlo no completa el ejercicio.
 
 [GitHub: crear un pull request](https://docs.github.com/es/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) · [GitHub: vincularlo a un issue](https://docs.github.com/es/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Describe propuesta para agregar horario ficticio. **Aceptación:** Representa base y origen y redacta un título que delimite el cambio ficticio.
+
+### Intermedia · transfiere
+
+Relación issue/propuesta y prueba de un vínculo. **Aceptación:** Enlaza o asocia la ficha con la propuesta; muestra qué líneas cambian y cuál es el criterio de comprobación.
+
+### Difícil · decide
+
+Propuesta apunta en sentido contrario; explica corrección sin publicar. **Aceptación:** Identifica el sentido incorrecto de la propuesta y los controles que deben revisarse antes de integrarla.
+
+**Diagnóstico:** Si destino no es el previsto, no fusiones: revisa base/compare.
+
+[Pistas graduales](../practicas/04-pistas-3-0.md) · [Rectifica tu solución](../practicas/04-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con issue y commit.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.

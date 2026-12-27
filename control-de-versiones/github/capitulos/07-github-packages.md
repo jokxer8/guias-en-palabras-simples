@@ -2,6 +2,14 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](06-tu-primera-release.md) · [Siguiente →](08-github-actions.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras revisión y Release.
+
+Paquete es artefacto distribuible, versión identifica edición, visibilidad indica quién accede; registro aloja paquete; no requiere instalar.
+
+**Predice antes de comprobar:** Predice si un Release implica paquete instalable; consulta metadatos.
+
 **Antes de empezar:** Lee primero qué diferencia una Release de una etiqueta; aquí solo vas a observar. Consulta: [06](06-tu-primera-release.md).
 
 **Meta:** encontrar un paquete real y reconocer qué dato necesitarías para usarlo. **Tiempo estimado:** 8 minutos. Solo necesitas un navegador. No vas a instalar ni publicar nada.
@@ -43,3 +51,32 @@ Completa esta ficha de lectura con lo que viste, sin crear nada en GitHub:
 **Resultado esperado:** las novedades se consultan en **Releases**; el paquete es `home-assistant`, su registro es `ghcr.io` y su ficha es pública. La etiqueta que anotes puede cambiar según cuándo hagas el ejercicio. Si no encuentras **Packages** en otro repositorio, puede que no tenga paquetes asociados o que tu cuenta no tenga acceso.
 
 [GitHub: ver paquetes](https://docs.github.com/en/packages/learn-github-packages/viewing-packages) · [GitHub: registro de contenedores](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry)
+
+## Tres retos independientes
+
+Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Clasifica nota de versión frente a paquete. **Aceptación:** Clasifica cada artefacto por función, identificando cuál describe una entrega y cuál está preparado para uso por una herramienta.
+
+### Intermedia · transfiere
+
+Localiza nombre, versión y licencia en ficha oficial o maqueta. **Aceptación:** Registra nombre, versión, licencia visible o no encontrada y procedencia, sin ejecutar ni instalar.
+
+### Difícil · decide
+
+Un paquete no coincide con propietario esperado y pide credenciales: decide. **Aceptación:** Describe cómo comprobar propietario, fuente y permisos, sin facilitar credenciales ni adoptar el paquete sin revisión.
+
+**Diagnóstico:** Si nombre similar pertenece a otro autor, verifica propietario y origen antes de instalar.
+
+[Pistas graduales](../practicas/07-pistas-3-0.md) · [Rectifica tu solución](../practicas/07-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con revisión y Release.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
