@@ -1,43 +1,88 @@
-# 03 · Pistas
+# Pistas · 03 · Fechas, texto y NULL
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/03-fechas-texto-y-null.md) · [Rectifica después del intento](03-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Cómo diferencias número y texto? Qué papel tiene DUAL?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+DATE + n suma días
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. DATE literal exige formato YYYY-MM-DD; + suma días; TO_CHAR formatea; el operador de dos barras verticales conecta textos; NVL devuelve el primer texto si no es nulo, o la alternativa; NULL indica ausencia.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+2027-01-30 +2 cruza mes?
 
 </details>
 
-No consultes la [rectificación](./03-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Presenta resultado formateado ISO
 
-[Volver al capítulo](../capitulos/03-fechas-texto-y-null.md)
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): TO_CHAR(DATE '2027-01-30'+2,'YYYY-MM-DD')
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+NVL cambia presentación si NULL
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué fecha resulta 27 febrero +3?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Combina fecha y aula sin alterar datos
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT TO_CHAR(...), NVL('Aula B','sin aula') FROM DUAL
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Concatenación compone etiqueta
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué campo debe cambiar si aula es NULL?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara fecha/actividad antes y después de sustituir aula
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): NVL(CAST(NULL AS VARCHAR2(20)),'sin aula')
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. Utiliza un literal DATE y suma 3 días; enero tiene 31 días.
 2. Combina el texto con espacio mediante ||.

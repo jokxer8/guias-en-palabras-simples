@@ -1,43 +1,88 @@
-# Pistas · Instancia, servicio, esquema y conexión
+# Pistas · 01 · Instancia, servicio, esquema y conexión
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/01-instancia-servicio-esquema-y-conexion.md) · [Rectifica después del intento](01-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué diferencia hay entre programa cliente y base? Qué identifica una sesión?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+SYS_CONTEXT lee valor de sesión
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. SELECT elige columnas; FROM DUAL proporciona una fila auxiliar; SYS_CONTEXT consulta contexto y argumentos entre comillas simples; AS da alias.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué dato identifica esquema?
 
 </details>
 
-No consultes la [rectificación](./01-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Pide solo atributo de esquema con encabezado
 
-[Volver al capítulo](../capitulos/01-instancia-servicio-esquema-y-conexion.md)
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT SYS_CONTEXT('USERENV','CURRENT_SCHEMA') AS esquema FROM DUAL
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+DUAL devuelve una fila
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué dos campos pide intermedio?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Solicita SESSION_USER y SERVICE_NAME separados
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT SYS_CONTEXT(...), SYS_CONTEXT(...) FROM DUAL
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Usuario y esquema no garantizan instancia
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué cambia si dos conexiones tienen mismo servicio?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara ambas fichas autorizadas y registra dato faltante
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): Tabla: esquema / servicio / usuario / alcance
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. DUAL aporta una sola fila.
 2. Reduce las expresiones de SELECT a dos y deja una coma entre ellas.

@@ -1,6 +1,6 @@
 # 06 · Funciones, estadísticas y ventanas
 
-[← Capítulo 05](05-combinaciones-paginacion-y-cte.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-operaciones-de-filas-y-transacciones.md)
+[← Capítulo 05](05-combinaciones-paginacion-y-cte.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -124,7 +124,7 @@ Empieza cada caso de cero en un archivo, sesión o conjunto de prueba nuevo. No 
 |---|---|---|
 | Fácil | Calcula total y promedio para 10,20 de un grupo. | Cantidad, suma y promedio corresponden a los dos valores de entrada. |
 | Intermedio | Dos grupos A:3,5 y B:2,8; resume cantidad, total y promedio. | Entrega las tres métricas por grupo y contrasta los dos grupos sin mezclar categorías. |
-| Difícil | Agrega empate de importe en un grupo y ordena ventana por importe e ID; compara detalle original contra resumen. | El ranking resuelve empate por ID, el detalle conserva filas y el resumen se reduce por grupos. |
+| Difícil | Asigna IDs 1/3 y 2/5 al grupo A, 3/2 y4/8 al B. Añade ID5/A/5, ordena ventana por importe descendente e ID ascendente; compara detalle original contra resumen. | El ranking resuelve empate por ID, el detalle conserva filas y el resumen se reduce por grupos. |
 
 [Pistas progresivas](../practicas/06-pistas.md) · [Rectifica tus resultados](../practicas/06-rectifica-tu-solucion.md)
 
@@ -142,7 +142,7 @@ Añade a la CTE una venta 5 del área Arte por 30. Sin ejecutar, calcula el cont
 
 [Funciones de agregación](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Aggregate-Functions.html) · [Funciones analíticas](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/Analytic-Functions.html) · [ROW_NUMBER](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/ROW_NUMBER.html)
 
-[← Capítulo 05](05-combinaciones-paginacion-y-cte.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 07](07-operaciones-de-filas-y-transacciones.md)
+[← Capítulo 05](05-combinaciones-paginacion-y-cte.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
 
 ## Cierre y seguimiento
@@ -150,9 +150,15 @@ Añade a la CTE una venta 5 del área Arte por 30. Sin ejecutar, calcula el cont
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Grupo A importes 0,8: calcula cantidad, suma y promedio.
+- **7 días:** Grupo B 4,4; compara métricas por grupo.
+- **30 días:** Añade A ID3 importe8 y usa ranking con desempate ID. Explica por qué detalle conserva tres de A aunque resumen da una fila.
+
+Cuando completes los capítulos 05–08, usa también la [evaluación acumulativa del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente, después de practicar:** [Capítulo 07](07-operaciones-de-filas-y-transacciones.md).

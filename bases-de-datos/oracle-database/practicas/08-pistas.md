@@ -1,41 +1,88 @@
-# 08 · Pistas
+# Pistas · 08 · Bloques PL/SQL y variables
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/08-bloques-plsql-y-variables.md) · [Rectifica después del intento](08-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué diferencias hay entre SQL y un programa de pasos? Qué hace *?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+:= asigna valor a variable
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. DECLARE introduce variables, := asigna, BEGIN/END delimitan bloque, DBMS_OUTPUT.PUT_LINE muestra texto cuando salida habilitada, ; termina sentencia; / ejecuta bloque en ciertos clientes, no parte de PL/SQL.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Cuánto subtotal da2×4?
 
 </details>
 
-No consultes la [rectificación](./08-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Declara y muestra subtotal mediante DBMS_OUTPUT
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): subtotal := cantidad*tamano
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Extra no reemplaza subtotal
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué total resulta 3×7+2?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Conserva subtotal y usa variable total separada
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): total := subtotal + extra
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Cero no elimina extras
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué total da0×4+3?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Prueba 0 y5 con mismo bloque y registra cada salida
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): DBMS_OUTPUT.PUT_LINE('Subtotal: ' ...); imprime total aparte
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [← Volver al capítulo](../capitulos/08-bloques-plsql-y-variables.md)
 

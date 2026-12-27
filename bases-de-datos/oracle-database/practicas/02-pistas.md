@@ -1,43 +1,88 @@
-# Pistas · Primera consulta: DUAL y tipos
+# Pistas · 02 · Primera consulta: DUAL y tipos
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/02-consulta-inicial-dual-y-tipos.md) · [Rectifica después del intento](02-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué devuelve DUAL? Qué diferencia hay entre etiqueta y valor?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+* multiplica valores numéricos
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. * multiplica aquí, CAST convierte a tipo solicitado, VARCHAR2 representa texto, NUMBER número; alias AS cambia encabezado no valor.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Cuánto cuesta4×30?
 
 </details>
 
-No consultes la [rectificación](./02-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Usa DUAL y alias total sin crear tabla
 
-[Volver al capítulo](../capitulos/02-consulta-inicial-dual-y-tipos.md)
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT 4*30 AS total FROM DUAL
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Alias no modifica texto
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué cambia al pasar de2 a3 visitas?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Calcula ambos y conserva etiqueta
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT ___*75 AS importe,'Visitas' AS actividad FROM DUAL
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+CAST mantiene tipo
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué subtotal corresponde a factor cero?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Presenta cantidad5 y0 en pruebas independientes
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): CAST(5*20 AS NUMBER(8,2)) AS subtotal
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. Multiplica cantidad por precio; no pongas comillas a los números.
 2. Usa CAST con NUMBER y VARCHAR2, y nombra las columnas con AS.

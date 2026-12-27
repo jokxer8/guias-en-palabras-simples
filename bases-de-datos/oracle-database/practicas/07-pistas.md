@@ -1,41 +1,88 @@
-# 07 · Pistas
+# Pistas · 07 · Operaciones de filas y transacciones
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/07-operaciones-de-filas-y-transacciones.md) · [Rectifica después del intento](07-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué conserva COMMIT? Cómo limitas actualización a ID?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+ROLLBACK vuelve último commit
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. UPDATE cambia filas, DELETE retira filas, SAVEPOINT crea marca, ROLLBACK TO vuelve a marca y ROLLBACK revierte transacción no confirmada. Desactiva autocommit en laboratorio; DDL puede confirmar.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Qué valor cambia solo en fila1?
 
 </details>
 
-No consultes la [rectificación](./07-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Confirma dos filas, actualiza y revierte
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): UPDATE ... SET cantidad=... WHERE id=1; ROLLBACK
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+SAVEPOINT marca estado
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué cambio ocurrió antes de crear marca?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Anota estados tras cambio, marca y eliminación
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SAVEPOINT marca; DELETE ... WHERE id=2; ROLLBACK TO marca
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Reversión parcial distingue cambios
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué permanece tras volver a marca?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara filas tras rollback a marca y total, sin DDL
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): ROLLBACK TO marca; SELECT ...; ROLLBACK
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [← Volver al capítulo](../capitulos/07-operaciones-de-filas-y-transacciones.md)
 

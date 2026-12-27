@@ -1,43 +1,88 @@
-# 04 · Pistas
+# Pistas · 04 · Tablas, claves, restricciones y secuencias
 
-## Pistas para los tres retos 3.0
+[Regresa al enunciado](../capitulos/04-tablas-claves-restricciones-y-secuencias.md) · [Rectifica después del intento](04-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
 
-<details>
-<summary>Pista 1 · recupera lo conocido</summary>
+## Fácil
 
-Qué diferencia hay entre consulta y dato persistente? Qué identifica una fila?
+<details><summary>Pista 1 · Recuerda la regla</summary>
 
-</details>
-
-<details>
-<summary>Pista 2 · formula las preguntas</summary>
-
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
+CHECK limita dominio
 
 </details>
 
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
+<details><summary>Pista 2 · Pregunta orientadora</summary>
 
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. CREATE TABLE define estructura; PRIMARY KEY exige identidad única no nula; CHECK limita valores, NOT NULL exige dato; sequence.NEXTVAL obtiene siguiente valor no necesariamente consecutivo; COMMIT confirma.
-
-</details>
-
-<details>
-<summary>Pista 4 · estructura parcial</summary>
-
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Cantidad0 es válida?
 
 </details>
 
-No consultes la [rectificación](./04-rectifica-tu-solucion.md) antes de tu intento.
+<details><summary>Pista 3 · Organiza la comprobación</summary>
 
-<details>
-<summary>Pistas de la actividad guiada anterior (tras intentar)</summary>
+Diseña PK y restricción no negativa, inserta una fila
 
-[Volver al capítulo](../capitulos/04-tablas-claves-restricciones-y-secuencias.md)
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): CHECK (cantidad >= ___)
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+NEXTVAL genera identificador
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué IDs reales devuelve secuencia?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Inserta reservas 0 y4 y comprueba ambas
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): INSERT INTO reservas VALUES(seq.NEXTVAL, ...)
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Cada restricción debe probarse por separado
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué caso viola PK y cuál NOT NULL?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Intenta tres entradas inválidas en copia y coteja válidas
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): INSERT ... cantidad=-1; otro ID repetido; otro actividad NULL
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. Usa NEXTVAL para el identificador nuevo.
 2. Confirma la fila válida antes de probar el error.

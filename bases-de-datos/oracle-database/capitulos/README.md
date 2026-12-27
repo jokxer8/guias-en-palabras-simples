@@ -8,9 +8,17 @@
 2. [Primera consulta: DUAL y tipos](./02-consulta-inicial-dual-y-tipos.md)
 3. [Fechas, texto y NULL](./03-fechas-texto-y-null.md)
 4. [Tablas, claves, restricciones y secuencias](./04-tablas-claves-restricciones-y-secuencias.md)
+   - [Pausa de evaluación del módulo 1](../evaluaciones/EVALUACIONES.md#módulo-1)
 5. [Combinaciones, paginación y CTE](./05-combinaciones-paginacion-y-cte.md)
 6. [Funciones, estadísticas y ventanas](./06-funciones-estadisticas-y-ventanas.md)
 7. [Operaciones de filas y transacciones](./07-operaciones-de-filas-y-transacciones.md)
 8. [Bloques PL/SQL y variables](./08-bloques-plsql-y-variables.md)
+   - [Pausa de evaluación del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2)
 
 Consulta la [ruta completa pendiente](../PLAN-MAESTRO.md).
+
+## Recorrido recomendado de aprendizaje 3.1
+
+[Preparación desde cero](../PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](../DEPENDENCIAS-APRENDIZAJE.md)
+
+Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](../evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](../evaluaciones/EVALUACIONES.md#módulo-2). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.

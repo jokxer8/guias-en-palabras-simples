@@ -121,9 +121,19 @@ Un taller organiza 4 grupos de 6 sillas y reserva 3 sillas adicionales. Declara 
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Calcula 5 grupos de 2 sillas y muestra subtotal.
+- **7 días:** 3 cajas de 6 y 4 extra, imprime subtotal y total.
+- **30 días:** Cero cajas y cinco cajas con 3 elementos y 2 extras; conserva subtotal y total separados, no crea tabla.
+
+Cuando completes los capítulos 05–08, usa también la [evaluación acumulativa del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+## Comprueba el módulo 2 antes de seguir
+
+Ya exploraste CTE, LEFT JOIN y paginación; COUNT, SUM, AVG y ventana; UPDATE, SAVEPOINT y ROLLBACK; Bloque PL/SQL, variables y DBMS_OUTPUT. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 05–08](../evaluaciones/EVALUACIONES.md#módulo-2) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](05-combinaciones-paginacion-y-cte.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)

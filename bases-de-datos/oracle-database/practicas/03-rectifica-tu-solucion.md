@@ -23,3 +23,22 @@ La respuesta muestra la lógica y resultados esperados, no una medición nueva. 
 Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
 
 [Regresa al enunciado](../capitulos/03-fechas-texto-y-null.md)
+
+## Diagnóstico de la regla y repetición breve
+
+DATE + número suma días; TO_CHAR fecha con YYYY-MM-DD; NVL sustituye ausencia en resultado, no cambia origen. dos barras verticales concatenan.
+
+Para recuperarla después de un intervalo, utiliza los datos de repaso de 24 h del capítulo. Predice primero la salida, aplica la regla que acabas de comprobar y anota la diferencia; si careces de entorno, distingue diseño de prueba.
+
+## Desarrollo de cada reto
+
+Reproduce en una base o esquema de laboratorio nuevo y vacío únicamente si lo tienes autorizado. La siguiente solución es un modelo razonado, no una salida ejecutada; para lectura utiliza los datos ficticios del enunciado.
+
+~~~sql
+SELECT TO_CHAR(DATE '2027-01-30'+2,'YYYY-MM-DD') AS fecha FROM DUAL;
+SELECT TO_CHAR(DATE '2027-02-27'+3,'YYYY-MM-DD') AS fecha,NVL('B2','sin aula') AS aula FROM DUAL;
+SELECT TO_CHAR(DATE '2027-12-31'+1,'YYYY-MM-DD') AS fecha,'Actividad: ' || 'Danza' AS actividad,CAST(NULL AS VARCHAR2(20)) AS aula FROM DUAL;
+SELECT TO_CHAR(DATE '2027-12-31'+1,'YYYY-MM-DD') AS fecha,'Actividad: ' || 'Danza' AS actividad,NVL(CAST(NULL AS VARCHAR2(20)),'sin aula') AS aula FROM DUAL;
+~~~
+
+Fechas esperadas 2027-02-01, 2027-03-02, 2028-01-01 en los dos últimos. El aula pasa de NULL a 'sin aula' solo en resultado y la etiqueta Danza no cambia. Si sumas días al texto ya formateado, podrías provocar conversión implícita; opera DATE y formatea después.
