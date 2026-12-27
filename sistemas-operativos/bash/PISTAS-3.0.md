@@ -24,13 +24,13 @@ El formato incluye un marcador y un salto al final.
 
 <details><summary>Pista 3 · organiza</summary>
 
-Separa el marcador %s del salto \\n: cuenta las veces que se aplica.
+Separa el marcador %s del salto \n: cuenta las veces que se aplica.
 
 </details>
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`printf '%s\\n' '...' ; deja un solo argumento.`
+`printf '%s\n' '...' ; deja un solo argumento.`
 
 </details>
 
@@ -50,13 +50,13 @@ Mantén el formato, cambia el dato.
 
 <details><summary>Pista 3 · organiza</summary>
 
-Compara ambas líneas sin cambiar \\n.
+Compara ambas líneas sin cambiar \n.
 
 </details>
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`printf '%s\\n' 'Aula ...'`
+`printf '%s\n' 'Aula ...'`
 
 </details>
 
@@ -82,7 +82,7 @@ Pon espacios dentro de una misma cadena y evita redirección.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`printf '%s\\n' 'Revisar ...'`
+`printf '%s\n' 'Revisar ...'`
 
 </details>
 
@@ -112,7 +112,7 @@ Cuenta marcadores aplicados, uno por argumento.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`printf '[%s]\\n' Sala Norte frente a ... 'Sala Norte'`
+`printf '[%s]\n' Sala Norte` frente a la misma orden con la frase completa entre comillas.
 
 </details>
 
@@ -138,7 +138,7 @@ Repite una vez con comillas y una sin ellas, usando el mismo formato.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`printf '[%s]\\n' 'Plan ...'`
+`printf '[%s]\n' 'Plan ...'`
 
 </details>
 
@@ -164,7 +164,7 @@ Cuenta dos argumentos después del formato, no tres palabras.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`printf '%s\\n' 'Aula ...' ...`
+`printf '%s\n' 'Aula ...' ...`
 
 </details>
 
@@ -194,7 +194,7 @@ Conserva el formato de printf y cambia únicamente el tipo de comilla.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`printf '%s\\n' "$titulo" frente a ... '$titulo'`
+`printf '%s\n' "$titulo"` frente a una invocación con comillas simples.
 
 </details>
 
@@ -220,7 +220,7 @@ Busca si la frase aparece solo en la asignación y usa el mismo nombre dos veces
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`titulo='Informe mensual'; printf '%s\\n' "$titulo" ...`
+`titulo='Informe mensual'; printf '%s\n' "$titulo" ...`
 
 </details>
 
@@ -246,7 +246,7 @@ Conserva espacios con dobles comillas y predice las líneas en ese orden.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`aula='Sala 3'; tarea='Revisar notas'; printf '%s\\n' ... ...`
+`aula='Sala 3'; tarea='Revisar notas'; printf '%s\n' ... ...`
 
 </details>
 
@@ -276,7 +276,7 @@ Compara con el prefijo pendiente: antes de decidir.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`printf '%s\\n' 'hecho: pendiente' | grep '^pendiente:'`
+`printf '%s\n' 'hecho: pendiente' | grep '^pendiente:'`
 
 </details>
 
@@ -302,7 +302,7 @@ Enumera cada línea admitida antes y después, no incluyas las rechazadas.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`printf '%s\\n' 'pendiente: leer' ... | grep '^pendiente:' | wc -l`
+`printf '%s\n' 'pendiente: leer' ... | grep '^pendiente:' | wc -l`
 
 </details>
 
@@ -328,7 +328,7 @@ Primero mira la salida de grep, después conecta wc -l.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`printf '%s\\n' 'pendiente: llamar' 'hecho: pendiente' ... | grep '^pendiente:'`
+`printf '%s\n' 'pendiente: llamar' 'hecho: pendiente' ... | grep '^pendiente:'`
 
 </details>
 
@@ -440,7 +440,7 @@ Distingue mensaje normal y aviso >&2, y anticipa el estado.
 
 <details><summary>Pista 4 · estructura parcial</summary>
 
-`bash saluda.sh ''; printf 'Estado: %s\\n' "$?"`
+`bash saluda.sh ''; printf 'Estado: %s\n' "$?"`
 
 </details>
 

@@ -10,7 +10,7 @@ Resuelve antes de abrir la respuesta correspondiente. Las fichas y los resultado
 
 <details><summary>Fácil · resolución razonada</summary>
 
-Una frase produce una línea: printf '%s\\n' 'Hola, Bash'. Si confundes el formato con el mensaje, verás caracteres como %s sin sustituir. Vuelve a usar un marcador y un argumento.
+Una frase produce una línea: `printf '%s\n' 'Hola, Bash'`. Si confundes el formato con el mensaje, verás caracteres como %s sin sustituir. Vuelve a usar un marcador y un argumento.
 
 </details>
 
@@ -22,7 +22,11 @@ Solo cambia el texto: «Hola, Bash» pasa a «Aula de práctica», ambas una lí
 
 <details><summary>Difícil · resolución razonada</summary>
 
-`printf '%s\\n' 'Revisar acta' imprime Revisar acta y no crea archivos. Una segunda cadena produciría otra línea; comprueba la salida sin redirigirla.`
+<!-- modelo-bash-critico:01 -->
+~~~bash
+printf '%s\n' 'Revisar acta'
+~~~
+Imprime Revisar acta seguido de un salto y no crea archivos. Una segunda cadena produciría otra línea; comprueba la salida sin redirigirla.
 
 </details>
 
@@ -46,7 +50,11 @@ Sin comillas aparecen [Sala] y [Norte] (dos líneas); con comillas [Sala Norte] 
 
 <details><summary>Difícil · resolución razonada</summary>
 
-`printf '%s\\n' 'Aula Sur' listo produce dos líneas. Encerrar ambas etiquetas juntas produce una sola; deshaz esa unión y contrasta.`
+<!-- modelo-bash-critico:02 -->
+~~~bash
+printf '[%s]\n' 'Aula Sur' listo
+~~~
+Produce dos líneas, [Aula Sur] y [listo], con sus delimitadores. Encerrar ambas etiquetas juntas produce una sola; deshaz esa unión y contrasta.
 
 </details>
 
@@ -64,17 +72,22 @@ Con dobles obtienes Informe de práctica; con simples, $titulo. Si esperabas el 
 
 <details><summary>Intermedia · resolución razonada</summary>
 
-`titulo='Informe mensual'; printf '%s\\n' "$titulo" "$titulo" imprime dos líneas iguales; al cambiar la asignación se actualizan ambas. Evita duplicar el texto fijo.`
+<!-- modelo-bash-critico:03 -->
+~~~bash
+titulo='Informe mensual'
+printf '%s\n' "$titulo" "$titulo"
+~~~
+Imprime dos líneas iguales; al cambiar la asignación se actualizan ambas. Evita duplicar el texto fijo.
 
 </details>
 
 <details><summary>Difícil · resolución razonada</summary>
 
-`printf '%s\\n' "$aula" "$tarea" imprime Sala 3 y Revisar notas. Usar $aula dos veces ocultaría el segundo dato; prueba valores distintos.`
+`aula='Sala 3'; tarea='Revisar notas'; printf '%s\n' "$aula" "$tarea"` imprime Sala 3 y Revisar notas, cada uno en su línea. Usar $aula dos veces ocultaría el segundo dato; prueba valores distintos.
 
 </details>
 
-**Reintento sin ayuda (24 h):** Con titulo='Acta general', predice las salidas de printf '%s\\n' "$titulo" y printf '%s\\n' '$titulo'.
+**Reintento sin ayuda (24 h):** Con titulo='Acta general', predice las salidas de printf '%s\n' "$titulo" y printf '%s\n' '$titulo'.
 
 ## Capítulo 04
 
@@ -142,7 +155,18 @@ Con nombre: Hola, Ana Peña, stdout y estado 0. Sin argumentos: aviso stderr y 2
 
 <details><summary>Difícil · resolución razonada</summary>
 
-Modelo: aula="${1-}"; if [[ -n "$aula" ]]; then printf 'Aula: %s\\n' "$aula"; else printf 'Falta el aula.\\n' >&2; exit 2; fi. Sala Norte da una línea y 0; sin datos, aviso y 2. Prueba ambas ramas.
+Guarda el siguiente modelo de aula.sh en una carpeta de prueba:
+<!-- modelo-bash-critico:06 -->
+~~~bash
+aula="${1-}"
+if [[ -n "$aula" ]]; then
+    printf 'Aula: %s\n' "$aula"
+else
+    printf 'Falta el aula.\n' >&2
+    exit 2
+fi
+~~~
+`bash aula.sh 'Sala Norte'` da una línea y estado 0; `bash aula.sh` escribe aviso en stderr y devuelve 2. Prueba ambas ramas y el argumento vacío (también 2).
 
 </details>
 
@@ -166,7 +190,18 @@ Cuatro vueltas y total 4; cinco líneas si se imprime total. Si la expansión no
 
 <details><summary>Difícil · resolución razonada</summary>
 
-Modelo: for nombre in "${nombres[@]}"; do printf '%s\\n' "$nombre"; total=$((total+1)); done; printf 'Total: %s\\n' "$total". Cuatro puestos, total 4. Si inicializas dentro del bucle, siempre verías 1.
+Guarda en otro archivo de prueba:
+<!-- modelo-bash-critico:07 -->
+~~~bash
+nombres=('Puesto A' 'Puesto B' 'Puesto C' 'Puesto D')
+total=0
+for nombre in "${nombres[@]}"; do
+    printf '%s\n' "$nombre"
+    total=$((total+1))
+done
+printf 'Total: %s\n' "$total"
+~~~
+Cuatro puestos, total 4, cinco líneas en total. Si inicializas dentro del bucle, siempre verías 1. Sin las comillas alrededor de ${nombres[@]}, los espacios separarían etiquetas.
 
 </details>
 

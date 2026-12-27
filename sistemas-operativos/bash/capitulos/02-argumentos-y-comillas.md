@@ -54,7 +54,7 @@ flowchart LR
 
 ## Comprueba tu autonomía
 
-**Datos para las actividades:** Compara «Sala Norte», «Plan anual» y últimamente las dos etiquetas «Aula Sur» y «listo», con printf '[%s]\\n'.
+**Datos para las actividades:** Compara «Sala Norte», «Plan anual» y últimamente las dos etiquetas «Aula Sur» y «listo», con printf '[%s]\n'.
 
 Usa únicamente textos y archivos ficticios, en una carpeta desechable si hay escritura. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
 
