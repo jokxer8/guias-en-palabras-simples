@@ -4,6 +4,15 @@
 
 En una librería, un precio debe conservar su valor aunque cambie el separador decimal que usamos al mostrarlo. También queremos limpiar espacios de un título y representar la fecha de una entrega sin ambigüedad. Hoy aprenderás a separar el dato de su presentación.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto aislado en Windows con .NET Framework 4.8, referencias de desarrollo y el editor indicado en 01–02; un SDK .NET moderno no sustituye esta prueba.
+
+**Recupera sin mirar:** Recuerda valores y salida de consola; no confundir dato con formato. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** `Trim` elimina extremos; `DateTime` representa fecha; `ToString` representa sin cambiar dato.
+
 ## Las piezas que vas a usar
 
 - Conservamos `class Program`, `static void Main()`, `using`, las llaves, el signo de asignación `=`, las comillas, el punto y coma y `Console.WriteLine` del [capítulo anterior](02-crea-y-ejecuta-un-proyecto-framework.md).
@@ -22,7 +31,13 @@ La fecha «06/01/2027» podría entenderse como enero o junio. Un número presen
 
 Para mostrar un mismo valor según una cultura elegida, crear fechas sin ambigüedad y conservar el dato original.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Un texto contiene espacios al principio y final. Predice qué cambia al limpiar y al formatear un precio. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 Crea una aplicación de consola nueva de C# con destino .NET Framework 4.8 como en el capítulo 02. Escribe el siguiente programa en Program.cs, no en la consola. Antes de compilar, predice qué espacios se eliminan, qué cambia con la cultura y qué se mantiene.
 
@@ -62,17 +77,52 @@ Cambia el precio a 3m: predice las dos últimas líneas. Después cambia el día
 
 ![Recorrido: Dato original, Tipo y formato, Salida verificable.](../assets/mapa-03.svg)
 
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Al preparar informes, recibir datos de distintas regiones o generar una representación técnica de fechas. No alteres la cultura global del equipo para corregir una sola salida.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Limpia «  Mesa  » y presenta decimal 7.5 con dos culturas.
+
+**Aceptación:** Entrega texto limpio y dos representaciones del mismo decimal; comprueba que el dato no cambió.
+
+#### 2 · Intermedia — transferencia
 
 Una papelería de prueba tiene la descripción «  Papel blanco  », una entrega del 14 de febrero de 2027 y un precio de 4.25. Crea tu propia salida con texto limpio, fecha fija y ambos formatos decimales. Cambia el precio a cero y verifica que las dos representaciones conservan el mismo valor. Explica por qué mostrar un precio no cambia la variable decimal.
+
+**Aceptación:** Coteja descripción, fecha fija y dos culturas para precio normal y cero.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Un insumo «  Cinta  » vence el 3 de marzo de 2027 y vale 12.30; presenta fecha fija y precio en dos culturas; prueba precio 0.
+
+**Incidencia sin causa revelada:** El precio aparece con coma. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Prueba descripción, fecha y precio en ambos formatos previstos; registra el dato decimal original y explica diferencias de formato, no de valor.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental con documentación oficial; compilación y ejecución en Windows de laboratorio pendientes. Los resultados son esperados, no pruebas ejecutadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Formato de fechas](https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings) · [Formatos personalizados de números](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-numeric-format-strings).
 

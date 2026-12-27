@@ -4,6 +4,15 @@
 
 Imagina dos notas que indican la misma caja de materiales. Si tiras una nota, todavía puedes abrir la caja con la otra. En un programa, las referencias se comportan de forma parecida. Aprenderás cómo una lista puede seguir accesible aunque deje de estar asociada a una variable y qué funciones cumplen CLR, JIT y GC.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto aislado en Windows con .NET Framework 4.8, referencias de desarrollo y el editor indicado en 01–02; un SDK .NET moderno no sustituye esta prueba.
+
+**Recupera sin mirar:** Recuerda objetos, listas y referencias. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Una referencia alcanza un objeto; alias no copia; GC y JIT tienen funciones distintas.
+
 ## Las piezas que vas a usar
 
 - El compilador de C# produce lenguaje intermedio (CIL) y metadatos. El CLR administra la ejecución. El compilador JIT (justo a tiempo) traduce métodos de CIL a instrucciones nativas cuando se necesitan, en la ejecución habitual. Eso no es lo mismo que liberar objetos.
@@ -20,7 +29,13 @@ Al diagnosticar una aplicación, conviene comprender qué mantiene viva una estr
 
 Para comprobar cómo dos referencias comparten una lista y separar ejecución del programa y administración de memoria.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Dos variables apuntan a una misma lista. Predice su recuento si una agrega un elemento. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 En un proyecto nuevo de consola .NET Framework 4.8, escribe Program.cs. Antes de ejecutar, predice las cantidades de las dos salidas. No medirás memoria ni obligarás al GC a intervenir.
 
@@ -53,17 +68,52 @@ Primero la lista nace con dos elementos; después dos variables alcanzan el mism
 
 ![Código y método → Referencia al objeto → GC: alcance](../assets/mapa-05.svg)
 
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando investigues por qué un objeto sigue disponible, distinguiendo la memoria administrada de recursos externos como archivos abiertos. Un objeto sin referencias alcanzables puede recuperarse, pero no sabes en qué momento. No uses GC.Collect para «mejorar» un programa sin una medición justificada.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Dibuja dos referencias a una lista con 1 elemento; añade un segundo por la otra.
+
+**Aceptación:** Entrega diagrama de referencias y los recuentos observados; explica que alias no crea copia.
+
+#### 2 · Intermedia — transferencia
 
 Una lista contiene «Rojo». Crea una segunda referencia a esa lista y después asigna null a la primera. Agrega «Azul» por medio de la segunda y escribe su recuento. Antes de ejecutar, dibuja las referencias y predice el resultado. Explica qué ocurriría si la segunda referencia también dejara de alcanzar la lista.
+
+**Aceptación:** Dibuja estado antes/después de asignar null y comprueba acceso por segunda referencia; no atribuyas momento de GC.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Crea dos listas independientes y alias de primera; agrega 3 por alias y asigna null a referencia inicial; compara recuentos.
+
+**Incidencia sin causa revelada:** Se afirma que null libera memoria inmediatamente. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Compara recuentos de dos listas y alias tras cambios; distingue alcanzabilidad, liberación no garantizada y función del JIT.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/05-pistas.md) · [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental con documentación oficial; compilación y ejecución en Windows de laboratorio pendientes. Las salidas son esperadas, no pruebas ejecutadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Recolección de memoria](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamentals) · [Proceso de ejecución administrada](https://learn.microsoft.com/en-us/dotnet/standard/managed-execution-process).
 

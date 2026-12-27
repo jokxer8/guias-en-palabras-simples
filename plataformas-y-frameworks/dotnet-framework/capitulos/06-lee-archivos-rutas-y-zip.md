@@ -4,6 +4,15 @@
 
 Un taller necesita conservar una lista pequeña de materiales en un archivo y comprobar que puede recuperar el contenido desde un ZIP. Construirás una carpeta de prueba con un nombre irrepetible, guardarás un texto ficticio y lo leerás de nuevo después de extraer el ZIP.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto aislado en Windows con .NET Framework 4.8, referencias de desarrollo y el editor indicado en 01–02; un SDK .NET moderno no sustituye esta prueba.
+
+**Recupera sin mirar:** Recuerda texto, rutas y no usar datos reales. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** `Path.Combine`, `File.WriteAllText`, `ReadAllText` y ZipFile; comparar contenido no solo nombres.
+
 ## Las piezas que vas a usar
 
 - `using System.IO;` permite trabajar con archivos y rutas. `Path.GetTempPath()` devuelve la ubicación temporal del usuario; `Path.Combine` une segmentos de ruta con el separador correcto. Sus argumentos se separan por comas.
@@ -22,7 +31,13 @@ Una copia no tiene valor si no sabes recuperarla.
 
 Para comprobar escritura, lectura, compresión y extracción sin tocar un documento existente.
 
-### ¿Cómo?
+## Del ejemplo a una hipótesis
+
+**Predice primero:** Predice si una copia recuperada desde ZIP debe tener exactamente el mismo texto. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 En otro proyecto de consola .NET Framework 4.8, con las referencias anteriores, usa Program.cs. Predice el texto y la igualdad final. Conserva el nombre de la carpeta para revisar, sin borrar nada automáticamente.
 
@@ -57,17 +72,52 @@ Esperamos Papel: 4, True y una ruta temporal variable. El ZIP no vive dentro de 
 
 ![Carpeta nueva → Archivo de texto → ZIP y copia](../assets/mapa-06.svg)
 
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando necesitas conservar una entrega ficticia y comprobar que su copia contiene el mismo texto. Una extracción local no certifica una copia de seguridad de producción.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+En carpeta única guarda `nota.txt` con «Prueba» y lee su contenido.
+
+**Aceptación:** Registra carpeta de laboratorio y contenido escrito/leído; conserva originales sin sobrescribir.
+
+#### 2 · Intermedia — transferencia
 
 En otra carpeta temporal única, crea dos archivos: inventario.txt con «Mesa: 2» y notas.txt con «Revisado». Comprime ambos, extrae en un destino nuevo y compara los dos textos recuperados. Cambia únicamente la copia de notas y explica por qué deja de coincidir.
+
+**Aceptación:** Compara contenido de ambos archivos extraídos con originales y registra la diferencia tras modificar solo copia.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Guarda dos notas originales ficticias, comprime en ZIP fuera de origen y extrae a carpeta nueva; altera copia de una nota y compara.
+
+**Incidencia sin causa revelada:** ZIP falla porque destino existe o está dentro del origen. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Entrega rutas de origen/ZIP/extracción, cotejo de contenido antes y después, y diagnóstico de un destino conflictivo sin borrar archivos automáticamente.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 [Pistas](../practicas/06-pistas.md) · [Rectifica tu solución](../practicas/06-rectifica-tu-solucion.md)
 
 **Verificación:** revisión documental con documentación oficial; compilación y ejecución en Windows de laboratorio pendientes. Las salidas son esperadas, no pruebas ejecutadas.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Path.Combine](https://learn.microsoft.com/en-us/dotnet/api/system.io.path.combine?view=netframework-4.8) · [File.WriteAllText](https://learn.microsoft.com/en-us/dotnet/api/system.io.file.writealltext?view=netframework-4.8) · [ZipFile](https://learn.microsoft.com/en-us/dotnet/api/system.io.compression.zipfile?view=netframework-4.8).
 

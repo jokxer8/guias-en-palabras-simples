@@ -16,3 +16,8 @@
 8. [Intercambia datos JSON y XML](08-intercambia-datos-json-y-xml.md)
 
 **Siguiente (pendiente):** 09 · Gestiona dependencias con NuGet.
+
+
+## Aprendizaje acumulativo 3.0
+
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](../practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
