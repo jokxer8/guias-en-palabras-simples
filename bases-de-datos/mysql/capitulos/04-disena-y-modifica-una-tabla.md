@@ -78,15 +78,19 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 |---|---|
 | Fácil | Crea la estructura y verifica ambas filas. |
 | Intermedia | Añade cupos con DEFAULT 1; comprueba las filas antiguas. |
-| Difícil | Añade nota opcional y una tercera fila; distingue default y valor ausente, sin intentar revertir DDL. |
+| Difícil | Añade nota opcional (VARCHAR(60) admite NULL) y fila 3 Sala C con cupos2 y nota omitida; distingue default y valor ausente, sin intentar revertir DDL. |
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Plan tabla reserva(id,nombre,estado DEFAULT solicitado): 5 Sala C y 6 Sala D confirmada.
+- **7 días:** Añade cupos DEFAULT 1 y comprueba ambas existentes.
+- **30 días:** Agrega nota opcional y fila 7 Sala E sin nota; distingue nota NULL y cupo 1. No prometas rollback DDL.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
@@ -96,4 +100,10 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia técnica](https://dev.mysql.com/doc/refman/8.4/en/alter-table.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/), capítulos 7, 25–27 y 40.
 
-[← Anterior](03-consulta-ordena-y-pagina.md) · [Siguiente →](05-cambia-filas-y-verifica.md)
+[← Anterior](03-consulta-ordena-y-pagina.md)
+
+## Comprueba el módulo 1 antes de seguir
+
+Ya exploraste Cliente, versión y base activa; DECIMAL, DATETIME y NULL; LIKE, orden y paginación; DDL y valores por defecto. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 01–04](../EVALUACIONES-POR-MODULOS.md#módulo-1) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](01-identifica-tu-servidor-y-tu-base.md) · [Continuar después: capítulo 05](05-cambia-filas-y-verifica.md)

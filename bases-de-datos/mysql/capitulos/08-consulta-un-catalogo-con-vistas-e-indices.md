@@ -92,11 +92,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Fichas 1/Puerta/«bisagra nueva»,2/Luz/«lámpara repuesto»,3/Mesa/«pata repuesto»: diseña vista privada sin nota.
+- **7 días:** Busca repuesto en texto de prueba y ordena IDs.
+- **30 días:** Una palabra «de» no devuelve resultados. Usa diagnóstico de término, configuración y datos sin alterar servidor.
+
+Cuando completes los capítulos 05–09, usa también la [evaluación acumulativa del módulo 2](../EVALUACIONES-POR-MODULOS.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/08-pistas.md) · [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
 
@@ -106,4 +110,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Vistas (MySQL 8.4)](https://dev.mysql.com/doc/refman/8.4/en/create-view.html) · [Índices (MySQL 8.4)](https://dev.mysql.com/doc/refman/8.4/en/create-index.html) · [Búsqueda de texto (MySQL 8.4)](https://dev.mysql.com/doc/refman/8.4/en/fulltext-natural-language.html) · [Índice GoalKicker](https://goalkicker.com/MySQLBook/), capítulos 24,31–32.
 
-[← Anterior](07-limpia-texto-y-convierte-una-hora.md) · [Reutiliza consultas y lee JSON →](09-reutiliza-consultas-y-lee-json.md)
+[← Anterior](07-limpia-texto-y-convierte-una-hora.md)
+
+**Siguiente, después de practicar:** [Capítulo 09](09-reutiliza-consultas-y-lee-json.md).

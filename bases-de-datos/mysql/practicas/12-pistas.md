@@ -1,38 +1,93 @@
-# 12 · Pistas
+# Pistas · 12 · Crea una cuenta con acceso de lectura
+
+[Regresa al enunciado](../capitulos/12-crea-una-cuenta-con-acceso-de-lectura.md) · [Rectifica después del intento](12-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+GRANT SELECT admite permiso de objeto
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Necesita lector ver pedidos?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Define cuenta restringida y permiso solo catálogo
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): GRANT SELECT ON cafeteria_lab_permiso.___ TO ...
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Cuentas separadas evitan privilegios sobrantes
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Quién consulta facturas?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Traza matriz cuenta/objeto, prepara prueba denegada
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): GRANT SELECT ON ...facturas TO segunda cuenta
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Prueba desde identidad limitada
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué evidencias prueban TLS y acceso mínimo?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Comprueba identidad, dos consultas y cifrado sin secretos
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SHOW GRANTS de cuenta autorizada, SELECT positivo y negativo
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [← Capítulo](../capitulos/12-crea-una-cuenta-con-acceso-de-lectura.md)
 
 La cuenta y los permisos son diferentes. El objeto pertenece a una base concreta. Una conexión cifrada no concede acceso a tablas.
 
-Intenta escribir primero tu decisión y el resultado esperado. [Rectifica tu solución](12-rectifica-tu-solucion.md).
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-GRANT SELECT ON base.tabla TO cuenta limita lectura al objeto; REQUIRE SSL exige transporte cifrado pero no verifica solo identidad; SHOW GRANTS muestra concesiones.
+Intenta escribir primero tu decisión y el resultado esperado.
 
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Una cuenta de informes puede consultar inventario interno si solo tiene permiso de catálogo? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Describe el permiso mínimo para catálogo y prueba positiva. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: GRANT SELECT ON base.tabla. Completa solo los nombres y valores del caso.
-- Intermedia: Cuenta segunda separada. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Pruebas positiva y negativa no administrativas. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

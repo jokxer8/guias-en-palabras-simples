@@ -1,36 +1,91 @@
-# 09 · Pistas
+# Pistas · 09 · Reutiliza consultas y lee JSON
+
+[Regresa al enunciado](../capitulos/09-reutiliza-consultas-y-lee-json.md) · [Rectifica después del intento](09-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Procedimiento recibe ID
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué banco tiene 3?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Invoca procedimiento existente solo para 3
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): CALL ver_banco_09(___)
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+PREPARE conserva texto SQL
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué cambia entre IDs 2 y3?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Reutiliza nombre de sentencia, cambia parámetro
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SET @ficha = ___; EXECUTE ... USING @ficha
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+COALESCE sustituye valor de fila existente
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué pasa con ID9?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara conteos de resultado 2 y9
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): DEALLOCATE PREPARE ___
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 Vuelve a preparar la consulta del ejemplo porque ya la liberaste. Cambia `@ficha` antes de cada `EXECUTE`, no el texto del `SELECT`.
 
-[Volver al capítulo](../capitulos/09-reutiliza-consultas-y-lee-json.md) · [Rectifica tu solución](09-rectifica-tu-solucion.md)
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-JSON_EXTRACT obtiene una ruta $.campo; JSON_UNQUOTE quita comillas del texto JSON; PREPARE fija SQL, EXECUTE USING enlaza variable y DEALLOCATE libera la consulta.
+ ·
 
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué valor devuelve el campo banco cuando no existe? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Devuelve el banco de ficha 3 mediante el procedimiento. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: CALL con ID. Completa solo los nombres y valores del caso.
-- Intermedia: SET de variable y EXECUTE USING. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Diferenciar fila vacía y campo ausente. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

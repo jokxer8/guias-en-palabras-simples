@@ -1,37 +1,90 @@
-# Pistas · Identifica tu servidor y la base seleccionada
+# Pistas · 01 · Identifica tu servidor y la base seleccionada
 
-[Volver al capítulo](../capitulos/01-identifica-tu-servidor-y-tu-base.md)
+[Regresa al enunciado](../capitulos/01-identifica-tu-servidor-y-tu-base.md) · [Rectifica después del intento](01-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+VERSION() lee servidor
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cómo saber si A tiene base elegida?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Pregunta ambos datos por separado sin USE
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT VERSION(), ___();
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+DATABASE() lee contexto
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cuál columna debe variar entre A y B?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara fichas misma versión, bases distintas
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): Tabla: versión y base actual
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Base no reconocida no se toca
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué consulta te permite confirmar sospecha?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Lee contexto, confirma nombre autorizado y detente
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT DATABASE(); decisión: coincide/no coincide
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. Anota qué esperas que cambie y qué debe quedar igual.
 2. Cambia una cosa a la vez. Comprueba el contexto en la misma sesión en la que hiciste USE.
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-VERSION() lee servidor; DATABASE() devuelve contexto y USE selecciona base existente autorizada.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué puede devolver DATABASE() si no seleccionaste ninguna? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: En lectura, escribe qué consulta permite conocer versión y base de A. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: SELECT de dos funciones informativas. Completa solo los nombres y valores del caso.
-- Intermedia: Comparar nombre base y versión. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Detener si contexto no corresponde. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

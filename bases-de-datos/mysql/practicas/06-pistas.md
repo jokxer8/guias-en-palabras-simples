@@ -1,40 +1,91 @@
-# 06 · Pistas
+# Pistas · 06 · Resume pedidos sin ocultar clientes
 
-[Volver al capítulo](../capitulos/06-resume-pedidos-y-clientes.md)
+[Regresa al enunciado](../capitulos/06-resume-pedidos-y-clientes.md) · [Rectifica después del intento](06-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+LEFT JOIN conserva clientes
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Noa tiene pedido?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Cuenta p.id por cliente, no fila de relleno
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): COUNT(p.id) ... GROUP BY cliente
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+HAVING cuenta grupo
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué clientes llegan a dos pedidos?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Suma importes y cuenta las filas reales por cada uno
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): HAVING COUNT(p.id) >= ___
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+COUNT(*) puede contar una fila sin pedido
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué valor correcto tienen Ana y Noa?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara total de pedidos con suma agrupada, no de clientes
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): COUNT(*) y COUNT(p.id) en columnas separadas
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 Muestra únicamente clientes con al menos dos pedidos.
 
 **Pista:** La condición compara un total por grupo, así que va en HAVING.
 
-[Rectifica tu solución](./06-rectifica-tu-solucion.md)
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-LEFT JOIN conserva el cliente sin pedidos; COUNT(p.id) omite coincidencias ausentes; COALESCE toma el primer valor no nulo.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué debe aparecer para Ana, que no hizo pedidos? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Cuenta pedidos por cliente, incluidos ceros. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: LEFT JOIN y COUNT(p.id). Completa solo los nombres y valores del caso.
-- Intermedia: HAVING y SUM con COALESCE. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Contrastar conteo directo con suma agrupada. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

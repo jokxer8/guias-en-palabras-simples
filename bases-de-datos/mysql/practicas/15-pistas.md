@@ -1,4 +1,88 @@
-# 15 · Pistas
+# Pistas · 15 · Práctica avanzada: restauración verificada con InnoDB
+
+[Regresa al enunciado](../capitulos/15-practica-avanzada-restauracion-verificada-con-innodb.md) · [Rectifica después del intento](15-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+InnoDB mantiene transacción y FK
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cuántas unidades de producto1?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Cuenta filas y suma por producto antes de copia
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): mysqldump --single-transaction ... origen > archivo-nuevo.sql
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Restaurar es prueba separada
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué destino no contiene registros previos?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Importa a nuevo destino autorizado y compara esquema/filas
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): mysql ... destino < archivo-nuevo.sql
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+FK exige producto existente
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué producto tiene el movimiento inválido?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Ensaya solo copia, registra rechazo y tres filas intactas
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): INSERT INTO movimientos VALUES(...,id inexistente,...)
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [← Capítulo](../capitulos/15-practica-avanzada-restauracion-verificada-con-innodb.md)
 
@@ -6,35 +90,4 @@ Crea las bases vacías antes de importar y usa un archivo nuevo. El producto nue
 
 Escribe primero tu predicción, intenta resolverlo y compara por separado cada resultado.
 
-[Rectifica tu solución](15-rectifica-tu-solucion.md).
-
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
---single-transaction obtiene una vista coherente de tablas transaccionales; --no-tablespaces limita metadatos; clave externa impide referencias inválidas.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Una restauración con mismo conteo pero datos distintos es suficiente? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Calcula conteos y unidades y exporta con los parámetros enseñados si hay entorno autorizado. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: JOIN y SUM/COUNT por producto. Completa solo los nombres y valores del caso.
-- Intermedia: Restaurar a base nueva y SHOW CREATE TABLE. Comprueba que el primer caso sigue siendo válido.
-- Difícil: Prueba externa inválida y alcance de respaldo. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.
