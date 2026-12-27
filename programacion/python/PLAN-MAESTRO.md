@@ -45,3 +45,5 @@ Verificación de esta revisión: en Linux con Python 3.12.16, 88 procesos de sol
 Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.md) para identificar requisitos y evidencias. La revisión editorial no certifica ejecución ni competencia de estudiantes.
 
 **Control de la edición 3.1:** 56 comprobaciones del [verificador directo](practicas/verificar_evaluaciones_3_1.py) en Linux/Python 3.12.16, incluidas cuatro mutaciones detectadas. Las comprobaciones históricas de 88 procesos (01–12) y 64 controles (13–18) se repitieron sin fallos; no se suman como casos distintos automáticamente. Windows/macOS, nuevas variantes de repaso y observación de estudiantes pendientes.
+
+**Contraprueba puntual del repaso 04 (27/12/2026):** [ocho procesos](practicas/verificar_repaso_04.py) desde el programa defectuoso publicado y su rectificación separada, en Python 3.12.16/Linux. El caso de cuatro vehículos distingue ambas versiones; no cambia el recorrido ni certifica otros repasos.
