@@ -17,3 +17,14 @@ WHERE momento >= '2026-12-24 07:00' AND momento < '2026-12-24 08:00';
 Totales esperados: 2, 6 y 4. Entre las horas observadas, 07:00–08:00 tiene menor demanda (2); la fila de las 08:00 queda fuera. La decisión real exigiría registros completos de esa hora y otros días, disponibilidad de estaciones alternativas, cobertura del servicio y zona horaria consistente.
 
 Compara primero con tu predicción. Los resultados son esperados, no pruebas realizadas.
+
+
+## Rectificación de los tres retos independientes
+
+Contrasta estas respuestas con tu hipótesis, no con la forma exacta de escribir el SQL. Una consulta distinta es válida si respeta las restricciones, devuelve lo mismo y conserva los datos cuando corresponde. Los resultados nuevos son esperados por análisis, no nuevas ejecuciones.
+
+- **Fácil:** 08:00 2,09:00 7,10:00 5.
+- **Intermedia:** WHERE momento>='2026-12-24 09:00' AND momento<'2026-12-24 10:00' da 7.
+- **Difícil:** 10–11 da 5; ambas 12, global14; 08:59 aporta2.
+
+Si no coincide, reconstruye los datos originales en una sesión desechable, comprueba cada condición por separado y repite. Conserva la evidencia de lo que cambiaste y qué no cambió; una solución leída no demuestra autonomía.

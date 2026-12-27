@@ -4,6 +4,12 @@
 
 Imagina que conservas una copia del catálogo de estaciones, pero no sabes si puede reconstruirse. Terminar la guía significa aprender a demostrarlo, no solo tener un archivo. La recuperación se hará exclusivamente entre dos bases nuevas de laboratorio, con datos ficticios y una copia creada por ti.
 
+## Recupera y prepara
+
+Recuerda catálogo, respaldo y controles separados. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. pg_restore --list muestra objetos, --exit-on-error detiene ante error; --no-owner y --no-privileges omiten propietarios y concesiones de origen.
+
+**Predice antes de ejecutar:** El mismo total basta si se cambió un nombre de estación? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Antes de escribir
 
 Necesitas psql, pg_dump, pg_restore y createdb de una versión compatible con el servidor, acceso local de laboratorio autorizado para crear bases y una carpeta de práctica vacía. Si no tienes esos permisos, documenta el procedimiento y detente. Los comandos de creación y copia se ejecutan en la terminal, no dentro de psql. `createdb` crea una base nueva; no restaures sobre otra ya existente. `psql -d nombre` conecta a esa base (`-d` especifica el destino). `SELECT current_database()` devuelve el nombre activo; paréntesis vacíos indican una función sin argumentos. `CREATE TABLE` crea una tabla persistente en la base de práctica, `PRIMARY KEY` impide repetir el identificador. `text` e `integer` guardan texto y enteros. Comas separan columnas y valores; comillas simples delimitan texto; punto y coma termina instrucciones. `ORDER BY` ordena, `COUNT(*)` cuenta filas y `SUM` suma cantidades. `\q` sale de psql. `pg_dump -Fc` crea un archivo personalizado, `-f` nombra el archivo. `pg_restore --list` inspecciona el índice del archivo, no restaura. `--exit-on-error` detiene la restauración ante el primer error; `--no-owner --no-privileges` no reproduce propiedad ni permisos del origen, por lo que la autorización se comprueba aparte. Usa exclusivamente archivos creados por ti; restaurar copias ajenas puede ejecutar código.
@@ -58,13 +64,41 @@ Ambos listados deben contener exactamente las tres filas ordenadas, con sus mism
 
 Cuando quieres ensayar recuperación sin poner en riesgo una base en funcionamiento. Esto demuestra solo la recuperación ensayada del catálogo ficticio, no roles, otros servicios ni disponibilidad.
 
-## Práctica
+## Ensayo guiado
 
 Repite con otro par de bases nuevas, estaciones Museo 1, Parque 0, Puerto 5 y Jardín 3, identificadores 11 a 14. Verifica catálogo y total, y genera un segundo listado de estaciones con más de una bicicleta en ambas bases. Explica qué permisos no se copiaron y qué prueba adicional necesitarías para acreditar un rol de lectura. No borres bases ni cambies permisos reales.
 
+### Investiga y modifica
+
+Compara fila por fila y no solo el total; explica un fallo simulado. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Dos bases de laboratorio nuevas; estaciones 1 Plaza 2, 2 Parque 3, 3 Río 0.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Respalda el origen a archivo nuevo y registra el inventario si hay entorno. |
+| Intermedia | Restaura a destino vacío y comprueba contexto, filas, conteo y suma. |
+| Difícil | Diseña evidencia de restauración y describe qué falta validar respecto a permisos y otros objetos; no conectes producción. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/15-pistas.md) · [Rectifica tu solución](../practicas/15-rectifica-tu-solucion.md)
 
-**Validación:** revisión documental; ejecución en el motor y verificación del entorno pendientes. Los resultados descritos son esperados, no medidos.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** revisión documental; ejecución en el motor y verificación del entorno pendientes. Los resultados descritos son esperados, no medidos.
 
 [pg_dump](https://www.postgresql.org/docs/18/app-pgdump.html) · [pg_restore](https://www.postgresql.org/docs/18/app-pgrestore.html) · [createdb](https://www.postgresql.org/docs/18/app-createdb.html).
 

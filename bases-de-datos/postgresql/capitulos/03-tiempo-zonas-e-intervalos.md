@@ -2,6 +2,12 @@
 
 [← Anterior](02-elige-tipos-exactos-y-booleanos.md) · [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Recupera y prepara
+
+Recuerda tipos y valores de fecha. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. TIMESTAMPTZ representa un instante; AT TIME ZONE presenta su hora local; INTERVAL suma duración.
+
+**Predice antes de ejecutar:** Al representar 09:00−04 en UTC qué hora cambia? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## El mismo retiro visto en dos relojes
 
 Una bicicleta se retira a las 9:00 de Santo Domingo. El reloj de otro lugar puede marcar una hora distinta sin que se trate de otro retiro. También calcularás la devolución después de 90 minutos.
@@ -35,19 +41,52 @@ SELECT retirada AT TIME ZONE 'UTC' AS hora_utc,
 FROM reserva;
 ```
 
+<details>
+<summary>Contrasta después de anotar tu predicción</summary>
+
 **Resultado esperado:** 2026-12-17 13:00:00 en UTC, 2026-12-17 09:00:00 en Santo Domingo y 2026-12-17 10:30:00 de devolución local. La conversión explícita evita depender de la zona elegida en la sesión.
+
+</details>
 
 ## ¿Cuándo usarlo?
 
 En reservas, registros y eventos que ocurren en un instante real. Si necesitas recordar la zona elegida por la persona para eventos futuros, guárdala aparte.
 
-### Practica y comprueba
+## Ensayo guiado
 
 Añade 45 minutos, no 90, y devuelve solo la hora de devolución en UTC.
 
+### Investiga y modifica
+
+Cambia solo la duración de la reserva y compara la hora de devolución en ambas zonas. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Retirada 2026-12-18 23:30:00-04:00; duración 90 min.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Muestra hora UTC y Santo Domingo. |
+| Intermedia | Calcula retorno local sumando la duración. |
+| Difícil | Compara con otra presentación UTC y explica por qué atraviesa medianoche local; conserva el instante original. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 
-**Validación:** contraste documental; ejecución pendiente en un servidor PostgreSQL.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** contraste documental; ejecución pendiente en un servidor PostgreSQL.
 
 [Tipos de fecha y hora](https://www.postgresql.org/docs/18/datatype-datetime.html) · [AT TIME ZONE](https://www.postgresql.org/docs/18/functions-datetime.html#FUNCTIONS-DATETIME-ZONECONVERT) · [Índice de referencia GoalKicker, capítulo 3](https://goalkicker.com/PostgreSQLBook/)
 

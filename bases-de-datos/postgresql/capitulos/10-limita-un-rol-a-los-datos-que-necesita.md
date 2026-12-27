@@ -4,6 +4,12 @@
 
 La biblioteca ficticia quiere mostrar el título de los materiales sin mostrar el contacto. Un rol es una identidad a la que PostgreSQL asigna permisos; no es una tabla ni un dato guardado. Aquí crearemos uno sin inicio de sesión para simular a un lector.
 
+## Recupera y prepara
+
+Recuerda usuario, rol y columna. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. NOLOGIN no permite entrar directamente; GRANT SELECT (titulo) concede columna específica; SET LOCAL ROLE simula permisos durando la transacción.
+
+**Predice antes de ejecutar:** Qué resultado esperas al pedir contacto con rol limitado? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
+
 ## Antes de escribir
 
 En psql, como dueño de una base desechable con permiso de crear roles, escribe SQL y ciérralo con punto y coma. `BEGIN` inicia una transacción y `ROLLBACK` deshace los cambios. `CREATE ROLE … NOLOGIN` crea un rol que no entra por sí mismo. `GRANT SELECT (titulo) ON TABLE … TO …` concede lectura solo de la columna entre paréntesis; `TO` indica a quién. `SET LOCAL ROLE` simula el rol dentro de esa transacción y `RESET ROLE` vuelve a tu rol inicial. `INSERT INTO … VALUES` agrega la fila; las comillas simples marcan texto y las comas separan valores o columnas. `text` es el tipo para palabras y frases. `FROM` indica la tabla. El símbolo `…` de la explicación representa nombres que debes completar; no se escribe. Usa el esquema predeterminado del laboratorio, al que el rol pueda acceder.
@@ -40,13 +46,41 @@ Predice qué verá el lector antes de ejecutar: una fila con `Atlas` y ninguna c
 
 Cuando un informe necesita parte de la información y no debe recibir acceso completo. Esta práctica no cubre protección criptográfica.
 
-## Práctica
+## Ensayo guiado
 
 Un centro vecinal necesita mostrar `actividad` pero no `telefono`. Rediseña la tabla y el permiso; predice qué pasa al pedir cada columna.
 
+### Investiga y modifica
+
+Ensaya la prueba negativa en una transacción separada; tras el error usa ROLLBACK. Comprueba el efecto de ese único cambio y conserva el original. Si el resultado contradice tu predicción, revisa primero conexión, datos y mensaje de error; no cambies permisos ni borres objetos para hacerlo funcionar.
+
+## Tres prácticas independientes
+
+Contexto y datos ficticios: Caso ficticio materiales con codigo, titulo y contacto; rol lector sin inicio de sesión.
+
+**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+
+Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
+
+| Nivel | Situación, objetivo y criterio de aceptación |
+|---|---|
+| Fácil | Diseña permiso de lectura de titulo únicamente. |
+| Intermedia | Agrega codigo a los permisos del rol; plantea pruebas por columna. |
+| Difícil | Comprueba de manera separada que contacto se deniega, que consultas permitidas funcionan y que al revertir se elimina el rol de laboratorio; no uses un servidor real. |
+
+### Autoevaluación y recuperación
+
+Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+
+- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
+- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
+- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+
 [Pistas](../practicas/10-pistas.md) · [Rectifica tu solución](../practicas/10-rectifica-tu-solucion.md)
 
-**Validación:** revisión documental. No se ejecutó en PostgreSQL; los resultados indicados son los esperados.
+**Revisión 3.0:** nuevas actividades y respuestas contrastadas por lectura editorial; no se añadieron pruebas de motor. Evaluación del aprendizaje con estudiantes pendiente.
+
+**Validación anterior:** revisión documental. No se ejecutó en PostgreSQL; los resultados indicados son los esperados.
 
 [Referencia oficial](https://www.postgresql.org/docs/current/sql-grant.html) · [Índice GoalKicker](https://goalkicker.com/PostgreSQLBook/): 20–21.
 

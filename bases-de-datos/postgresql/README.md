@@ -47,3 +47,7 @@ Puedes tener una tabla `estaciones` en dos bases. Antes de contar bicicletas, co
 La ruta editorial está completa. Practica de forma progresiva: [fácil](capitulos/13-practica-facil-consulta-una-estacion.md), [intermedia](capitulos/14-practica-intermedia-demanda-por-horario-y-mantenimiento.md) y [avanzada](capitulos/15-practica-avanzada-recupera-el-catalogo-y-verificalo.md). Guarda evidencia de cada ejecución real; las pruebas de motor aún están pendientes.
 
 [Libro de referencia y secuencia](PLAN-MAESTRO.md) · [Referencia oficial del primer capítulo](https://www.postgresql.org/docs/18/app-psql.html)
+
+## Evaluación acumulativa por módulos
+
+[Abre los tres retos de evaluación (01–04, 05–09 y 10–15)](EVALUACIONES-POR-MODULOS.md) · [Rectifica después de tu intento](practicas/rectifica-evaluaciones-modulos.md). Son controles de aprendizaje separados de los capítulos y no cambian su numeración.
