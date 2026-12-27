@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 7 de 19 capítulos publicados.
+**Estado:** En desarrollo · 8 de 19 capítulos publicados.
 
 Consulta y construye con el motor Oracle.
 
@@ -16,7 +16,7 @@ Utiliza Oracle Database Free de laboratorio ya configurado y una cuenta autoriza
 
 [Abre el primer capítulo](capitulos/01-instancia-servicio-esquema-y-conexion.md).
 
-**Último capítulo:** [07 · Operaciones de filas y transacciones](capitulos/07-operaciones-de-filas-y-transacciones.md).
+**Último capítulo:** [08 · Bloques PL/SQL y variables](capitulos/08-bloques-plsql-y-variables.md).
 
 ## Tu ruta de aprendizaje
 
@@ -44,6 +44,6 @@ Diferenciar instancia, base, servicio y esquema; aprender dónde introducir una 
 
 ## Qué viene después
 
-Bloques PL/SQL y variables. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
+Decisiones, bucles y colecciones. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
 
 [Libro y recorrido](PLAN-MAESTRO.md) · [Documentación oficial](https://docs.oracle.com/en/database/)

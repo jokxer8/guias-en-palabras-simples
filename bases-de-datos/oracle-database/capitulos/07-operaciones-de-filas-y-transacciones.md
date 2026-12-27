@@ -1,6 +1,6 @@
 # 07 · Operaciones de filas y transacciones
 
-[← Capítulo 06](06-funciones-estadisticas-y-ventanas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Bloques PL/SQL y variables
+[← Capítulo 06](06-funciones-estadisticas-y-ventanas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-bloques-plsql-y-variables.md)
 
 ## Empieza por la idea
 
@@ -93,4 +93,4 @@ En una tabla nueva de reservas ficticias, con id y plazas no negativas, confirma
 
 [COMMIT](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/COMMIT.html) · [SAVEPOINT](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/SAVEPOINT.html) · [ROLLBACK](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/ROLLBACK.html)
 
-[← Capítulo 06](06-funciones-estadisticas-y-ventanas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 08 · Bloques PL/SQL y variables
+[← Capítulo 06](06-funciones-estadisticas-y-ventanas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 08](08-bloques-plsql-y-variables.md)
