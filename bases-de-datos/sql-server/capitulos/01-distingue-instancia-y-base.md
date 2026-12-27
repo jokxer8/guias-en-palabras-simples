@@ -2,9 +2,9 @@
 
 [Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
-## Recupera y prepara
+## Antes de comenzar
 
-Recuerda que abrir una ventana de consulta no garantiza la base correcta. Responde sin mirar el capítulo anterior; si necesitas refrescar una idea, vuelve a su enlace. SERVERPROPERTY('ProductVersion') lee versión de instancia, DB_NAME() identifica base activa; AS etiqueta resultados.
+Ficha A instancia LAB, base taller_lab; B misma instancia, base inventario_lab; C base master. Explica dónde puedes trabajar y por qué. Puedes responder en papel, sin saber comandos. Si dispones de laboratorio, sigue la [preparación desde cero](../PREPARA-TU-ENTORNO.md). SERVERPROPERTY('ProductVersion') lee versión de instancia, DB_NAME() identifica base activa; AS etiqueta resultados.
 
 **Predice antes de ejecutar:** Qué nombre puede variar entre dos ventanas de la misma instancia? Escribe tu hipótesis y compárala con el ejemplo posterior. Usa únicamente una sesión de laboratorio desechable y datos inventados; si no tienes el entorno autorizado, registra el diseño como lectura, no como una ejecución.
 
@@ -57,7 +57,7 @@ Compara dos ventanas de laboratorio, sin editar tablas ni usar master. Comprueba
 
 Contexto y datos ficticios: Fichas ficticias: ventana A taller_lab, ventana B inventario_lab, misma instancia.
 
-**Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
+**Preparación de la práctica:** usa las fichas ficticias del contexto. Si cuentas con laboratorio autorizado, consulta únicamente la identidad y base actual con el comando que acabas de estudiar. No necesitas crear tablas ni escribir datos en este capítulo.
 
 Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipótesis previa y evidencia del resultado (o anotación «solo lectura»). Comprueba tanto los casos que cumplen como los que quedan fuera. Trabaja sin datos ni credenciales reales, y detente ante una conexión, objeto o archivo no reconocido. No consultes soluciones hasta dejar escrito tu intento.
 
@@ -69,11 +69,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Ficha A instancia LAB, version 17.x, taller_lab; B misma instancia inventario_lab: consulta de solo lectura para identificar contexto.
+- **7 días:** Compara versión idéntica y base distinta, explica qué identifica DB_NAME.
+- **30 días:** Ficha C master: escribe plan de detención y reconexión autorizada, sin probar DDL.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/01-pistas.md) · [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 
@@ -83,4 +87,4 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia oficial](https://learn.microsoft.com/en-us/sql/t-sql/functions/serverproperty-transact-sql) · [Ver qué sigue](../PLAN-MAESTRO.md)
 
-**Siguiente:** [02 · Trabaja con tipos, conversiones y texto Unicode](02-tipos-conversiones-y-texto-unicode.md).
+**Siguiente, después de practicar:** [Capítulo 02](02-tipos-conversiones-y-texto-unicode.md).

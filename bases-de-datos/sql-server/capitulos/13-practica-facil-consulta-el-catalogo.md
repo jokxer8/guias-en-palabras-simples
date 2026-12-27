@@ -1,6 +1,6 @@
 # 13 · Práctica fácil: consulta el catálogo
 
-[Inicio](../README.md) · [← Anterior](12-separa-roles-privacidad-y-operacion.md) · [Índice](README.md) · [Siguiente →](14-practica-intermedia-reporte-de-movimientos.md)
+[Inicio](../README.md) · [← Anterior](12-separa-roles-privacidad-y-operacion.md) · [Índice](README.md)
 
 Un taller ficticio necesita identificar qué piezas están por agotarse. Pondrás a prueba tus consultas sin tocar inventarios de verdad. También repasarás decisiones de almacenamiento, mantenimiento y protección.
 
@@ -66,11 +66,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Piezas cable 5,tuerca 1,soporte 0,clavo 8: lista <5.
+- **7 días:** Cuenta piezas y suma unidades.
+- **30 días:** Agrupa <5 y >=5 con nuevo perno 5; verifica cinco registros sin solapamiento.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 
@@ -80,4 +84,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [SELECT T-SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql) · [CREATE TABLE](https://learn.microsoft.com/en-us/sql/t-sql/statements/create-table-transact-sql) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/).
 
-[← Anterior](12-separa-roles-privacidad-y-operacion.md) · [Índice](README.md) · [Siguiente →](14-practica-intermedia-reporte-de-movimientos.md)
+[← Anterior](12-separa-roles-privacidad-y-operacion.md) · [Índice](README.md)
+
+**Siguiente, después de practicar:** [Capítulo 14](14-practica-intermedia-reporte-de-movimientos.md).

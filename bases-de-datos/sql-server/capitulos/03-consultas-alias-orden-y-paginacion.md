@@ -71,11 +71,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Piezas 9/Tapa/15,2/Piñón/10,7/Arandela/10,4/Cable/30: hasta 25 por precio e ID.
+- **7 días:** Páginas consecutivas de tamaño 2, con filtro/orden iguales.
+- **30 días:** Añade 1/Eje/10 y repite; verifica que no desaparece ningún ID por empates.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/03-pistas.md) · [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 
@@ -83,4 +87,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 **Validación anterior:** revisión documental; ejecución pendiente en SQL Server.
 
-[ORDER BY, OFFSET y FETCH en T-SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-order-by-clause-transact-sql) · [Orden lógico de SELECT](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql) · [04 · Guarda una fecha y clasifica un plazo →](04-variables-fechas-y-decisiones.md)
+[ORDER BY, OFFSET y FETCH en T-SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-order-by-clause-transact-sql) · [Orden lógico de SELECT](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql) · [04
+
+**Siguiente, después de practicar:** [Capítulo 04](04-variables-fechas-y-decisiones.md).

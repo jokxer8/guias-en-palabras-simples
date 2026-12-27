@@ -1,6 +1,6 @@
 # 14 · Práctica intermedia: reporte de movimientos
 
-[Inicio](../README.md) · [← Anterior](13-practica-facil-consulta-el-catalogo.md) · [Índice](README.md) · [Siguiente →](15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md)
+[Inicio](../README.md) · [← Anterior](13-practica-facil-consulta-el-catalogo.md) · [Índice](README.md)
 
 Un taller necesita entender cuántas unidades entraron y salieron de cada pieza. Ver solo el saldo no permite comprobar cómo se obtuvo. Vamos a construir un informe que conserva incluso las piezas sin movimientos y compara el detalle con el total.
 
@@ -72,11 +72,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Piezas A,B,C; movimientos A+8,A−3,B+2,B−2: neto por pieza.
+- **7 días:** Calcula entradas/salidas por separado y conserva C sin movimientos.
+- **30 días:** B y C tienen neto 0. Distingue actividad registrada de ausencia y reconcilia neto global cinco.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
@@ -86,4 +90,6 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [GROUP BY](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-group-by-transact-sql) · [CASE](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/case-transact-sql).
 
-[← Anterior](13-practica-facil-consulta-el-catalogo.md) · [Índice](README.md) · [Siguiente →](15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md)
+[← Anterior](13-practica-facil-consulta-el-catalogo.md) · [Índice](README.md)
+
+**Siguiente, después de practicar:** [Capítulo 15](15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md).

@@ -1,38 +1,91 @@
-# Pistas · 02
+# Pistas · 02 · Trabaja con tipos, conversiones y texto Unicode
 
-[Volver al capítulo](../capitulos/02-tipos-conversiones-y-texto-unicode.md)
+[Regresa al enunciado](../capitulos/02-tipos-conversiones-y-texto-unicode.md) · [Rectifica después del intento](02-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+N marca texto Unicode
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué precio tiene Piñón?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Preserva ñ y decimal cero
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT N'Piñón', CAST(0.00 AS decimal(8,2))
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+TRY_CONVERT tolera valor inválido
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué ocurre con 'por revisar'?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Muestra texto y conversión para tres entradas
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): TRY_CONVERT(decimal(8,2), ___)
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+NULL no es cero
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué cifra confirma un precio registrado?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Compara marca de error y resultado numérico cero
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): separa dos consultas, WHERE TRY_CONVERT(...) IS NULL y WHERE TRY_CONVERT(...)=0. La primera no representa el costo cero.
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 1. Puedes crear dos filas con `VALUES` y ponerle un alias a la columna.
 2. Usa `TRY_CONVERT` con el tipo de destino `decimal(8,2)`.
 3. Deja el texto de origen en la primera columna. ¿Qué te dice si la segunda queda en `NULL`?
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-N delante de comillas indica Unicode; CAST fuerza un tipo; TRY_CONVERT retorna NULL si una conversión admitida falla.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Qué diferencia hay entre el literal con ñ y una cifra que no se puede convertir? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Presenta Piñón con texto Unicode y decimal exacto. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: N para Unicode y CAST decimal. Completa solo los nombres y valores del caso.
-- Intermedia: TRY_CONVERT de cada entrada. Comprueba que el primer caso sigue siendo válido.
-- Difícil: IS NULL distinto de cero confirmado. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

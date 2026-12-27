@@ -100,11 +100,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Tabla temporal 1000 filas, Papel 20 y resto Cartón, unidades 1: resultado consulta Papel.
+- **7 días:** Misma consulta con índice, guarda logical reads reales si entorno autorizado.
+- **30 días:** Repite Cartón: resultado 980, índice podría no ayudar; separa resultado de costo y no afirmes mejora sin medición.
+
+Cuando completes los capítulos 05–09, usa también la [evaluación acumulativa del módulo 2](../EVALUACIONES-POR-MODULOS.md#módulo-2). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/09-pistas.md) · [Rectifica tu solución](../practicas/09-rectifica-tu-solucion.md)
 
@@ -114,4 +118,10 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [SET STATISTICS IO](https://learn.microsoft.com/en-us/sql/t-sql/statements/set-statistics-io-transact-sql) · [Query Store](https://learn.microsoft.com/en-us/sql/relational-databases/performance/monitoring-performance-by-using-the-query-store) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/), 59 y 84–86 para medir y distinguir plan e historia. Particiones (49), texto completo (60), columnstore (81) y DBCC (98) son herramientas distintas; no se usan ni configuran en este caso.
 
-[← Anterior](08-recibe-un-lote-en-un-procedimiento.md) · [Siguiente →](10-agrupa-cambios-con-una-transaccion.md)
+[← Anterior](08-recibe-un-lote-en-un-procedimiento.md)
+
+## Comprueba el módulo 2 antes de seguir
+
+Ya exploraste Esquema, IDENTITY y SEQUENCE; LEFT JOIN y conteo de tickets; OPENJSON y nodes; Parámetro tabla y procedimiento; Índice, estadísticas IO y plan. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 05–09](../EVALUACIONES-POR-MODULOS.md#módulo-2) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](05-esquemas-claves-y-numeracion.md) · [Continuar después: capítulo 10](10-agrupa-cambios-con-una-transaccion.md)

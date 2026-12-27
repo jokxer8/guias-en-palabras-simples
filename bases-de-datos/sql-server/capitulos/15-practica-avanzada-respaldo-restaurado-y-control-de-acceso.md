@@ -66,7 +66,7 @@ Separa prueba de lectura y prueba negativa de modificación usando usuario de la
 
 ## Tres prácticas independientes
 
-Contexto y datos ficticios: Bases de papel origen y destino aislado con piezas 1 Cable 5,2 Fusible 2,3 Soporte 0.
+Contexto y datos ficticios: Caso de papel: origen ficticio de piezas 1 Cable 5,2 Fusible 2,3 Soporte 0. El destino comienza vacío y, si existe laboratorio autorizado, recibe únicamente esa copia.
 
 **Preparación de la práctica:** si la actividad dice «usa» o «añade», reproduce primero las tablas del ejemplo en una sesión nueva. Conserva sus columnas y tipos; introduce solo las filas nuevas con el mismo patrón de INSERT del ejemplo (comillas simples para texto, números sin comillas, NULL sin comillas). Las listas separadas por barras o comas del enunciado representan datos, no SQL que se pega literalmente. Si el enunciado propone otra tabla, reutiliza la definición del ejemplo con sus nuevos nombres; si pide un diseño de papel, no ejecutes comandos.
 
@@ -80,11 +80,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Base de papel tiene A/5,B/2,C/0: inventario anterior al respaldo.
+- **7 días:** Diseña restauración a nueva base y verifica 3 filas y total siete.
+- **30 días:** Si falta C el total permanece siete; coteja identidad/filas. Diseña SELECT permitido y UPDATE denegado desde cuenta limitada.
+
+Cuando completes los capítulos 10–15, usa también la [evaluación acumulativa del módulo 3](../EVALUACIONES-POR-MODULOS.md#módulo-3). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/15-pistas.md) · [Rectifica tu solución](../practicas/15-rectifica-tu-solucion.md)
 
@@ -95,3 +99,9 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 [Restaurar una base a una ubicación nueva](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/restore-a-database-to-a-new-location-sql-server) · [HAS_PERMS_BY_NAME](https://learn.microsoft.com/en-us/sql/t-sql/functions/has-perms-by-name-transact-sql) · [EXECUTE AS](https://learn.microsoft.com/en-us/sql/t-sql/statements/execute-as-transact-sql).
 
 [← Anterior](14-practica-intermedia-reporte-de-movimientos.md) · [Índice](README.md) · [Fin del recorrido](../PLAN-MAESTRO.md)
+
+## Comprueba el módulo 3 antes de seguir
+
+Ya exploraste Transacción y distribución; BACKUP y recuperación; Vista y acceso; Filtro y total; Movimientos, neto y ausencia; Restauración y acceso comprobado. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 10–15](../EVALUACIONES-POR-MODULOS.md#módulo-3) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](10-agrupa-cambios-con-una-transaccion.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)

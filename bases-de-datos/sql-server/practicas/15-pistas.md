@@ -1,4 +1,88 @@
-# 15 · Pistas
+# Pistas · 15 · Práctica avanzada: respaldo restaurado y control de acceso con datos ficticios
+
+[Regresa al enunciado](../capitulos/15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md) · [Rectifica después del intento](15-rectifica-tu-solucion.md)
+
+Abre una sola ayuda, intenta y registra si necesitaste otra. La última contiene una estructura parcial; no la copies sin completar tus decisiones. Los marcadores ___ o ... indican piezas que debes completar, no texto que se ejecuta.
+
+## Fácil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Inventario antes de respaldo
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Cuántas filas y unidades de origen?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Ordena por id y registra total siete
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT COUNT(*),SUM(unidades) FROM dbo.Piezas
+
+</details>
+
+## Intermedia
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Restauración debe ser destino nuevo
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué filas/definiciones deben aparecer?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Coteja tanto filas como suma y contexto
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): SELECT DB_NAME(); SELECT ... FROM dbo.Piezas ORDER BY id
+
+</details>
+
+## Difícil
+
+<details><summary>Pista 1 · Recuerda la regla</summary>
+
+Rol sin UPDATE no es admin
+
+</details>
+
+<details><summary>Pista 2 · Pregunta orientadora</summary>
+
+Qué evidencia confirma SELECT sí y UPDATE no?
+
+</details>
+
+<details><summary>Pista 3 · Organiza la comprobación</summary>
+
+Evalúa permisos efectivos del usuario ficticio, devuelve identidad
+
+</details>
+
+<details><summary>Pista 4 · Estructura parcial</summary>
+
+Modelo incompleto (adáptalo al caso): EXECUTE AS USER=...; HAS_PERMS_BY_NAME(...); REVERT
+
+</details>
+
+<details><summary>Ayuda de la actividad guiada original (no sustituye los retos)</summary>
 
 [Capítulo](../capitulos/15-practica-avanzada-respaldo-restaurado-y-control-de-acceso.md)
 
@@ -6,33 +90,4 @@ Usa un .bak y rutas de archivos nuevos; el nombre del destino por sí solo no ev
 
 Anota las decisiones y la predicción antes de consultar la [solución](15-rectifica-tu-solucion.md).
 
-
-## Pistas de los tres retos independientes
-
-<details><summary>1 · Recuerda la regla</summary>
-
-Una copia restaurada debe compararse valor a valor; EXECUTE AS USER simula usuario, REVERT vuelve a original; HAS_PERMS_BY_NAME consulta permiso efectivo.
-
 </details>
-
-<details><summary>2 · Pregunta antes de actuar</summary>
-
-Que un usuario pueda leer demuestra que no puede modificar? Traslada esa pregunta a los datos nuevos y señala qué caso podría contradecir tu hipótesis.
-
-</details>
-
-<details><summary>3 · Organiza la comprobación</summary>
-
-Primero resuelve: Diseña comprobación de filas y total antes del respaldo. Luego combina con el criterio de la práctica intermedia y contrasta el caso excluido.
-
-</details>
-
-<details><summary>4 · Estructura parcial, por nivel</summary>
-
-- Fácil: SELECT ordenado y SUM de origen. Completa solo los nombres y valores del caso.
-- Intermedia: Destino nuevo y cotejo. Comprueba que el primer caso sigue siendo válido.
-- Difícil: EXECUTE AS y REVERT, permisos efectivos. Conserva el resultado inicial y prueba el criterio adicional.
-
-</details>
-
-Tras agotar la ayuda, vuelve a intentar el ejercicio; registra la ayuda usada antes de abrir la rectificación.

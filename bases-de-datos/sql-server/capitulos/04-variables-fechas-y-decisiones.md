@@ -76,11 +76,15 @@ Para cada reto, entrega la consulta, diseño o procedimiento solicitado, hipóte
 
 ### Autoevaluación y recuperación
 
-Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar la rectificación. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
+Registra tu autonomía: 0 todavía no; 1 consultando la solución; 2 con pistas; 3 sin ayuda; 4 si puedes explicar y adaptar. Falta de entorno: comprobación técnica pendiente, no un cero de aprendizaje. Explica una decisión y una causa posible de un resultado incorrecto. Si todavía no puedes justificarla, vuelve al ejemplo y repite con otra entrada.
 
-- 24 h: resuelve el reto fácil con un dato cambiado y predice el efecto.
-- 7 días: reconstruye la práctica intermedia desde una sesión vacía; explica cómo utilizaste la regla anterior.
-- 30 días: repite el reto difícil con otro contexto ficticio y añade un caso límite; compara tu evidencia con los criterios, no solo con una captura.
+Los tres repasos usan el conjunto ficticio de 24 h como base, salvo los datos adicionales indicados en cada intervalo. Usa una copia nueva para operaciones que escriben.
+
+- **24 h:** Recepción 2027-01-30, plazo 2 días: calcula vencimiento.
+- **7 días:** Clasifica 31 enero,1 y 2 febrero en plazo/vence hoy/vencido.
+- **30 días:** Un programa marca vencido el 1 febrero. Distingue = de > comparando las tres fechas y fija texto esperado.
+
+Cuando completes los capítulos 01–04, usa también la [evaluación acumulativa del módulo 1](../EVALUACIONES-POR-MODULOS.md#módulo-1). Si aún no llegaste al cierre, realiza el repaso de arriba sin adelantar la solución.
 
 [Pistas](../practicas/04-pistas.md) · [Rectifica tu solución](../practicas/04-rectifica-tu-solucion.md)
 
@@ -90,4 +94,10 @@ Registra si lo resolviste sin ayuda, con una pista, con varias o tras consultar 
 
 [Referencia técnica](https://learn.microsoft.com/en-us/sql/t-sql/functions/dateadd-transact-sql) · [Índice GoalKicker](https://goalkicker.com/MicrosoftSQLServerBook/), capítulos 8–10, 12–14, 20–21 y 42.
 
-[← Anterior](03-consultas-alias-orden-y-paginacion.md) · [Siguiente →](05-esquemas-claves-y-numeracion.md)
+[← Anterior](03-consultas-alias-orden-y-paginacion.md)
+
+## Comprueba el módulo 1 antes de seguir
+
+Ya exploraste Instancia, cliente y base activa; Unicode, decimal y TRY_CONVERT; ORDER BY, OFFSET y FETCH; DATEADD y CASE. Ahora demuestra que puedes aplicar las piezas a datos distintos. Intenta la evaluación sin pistas inicialmente; si consultas una solución, registra el nivel de ayuda y repite con datos de refuerzo.
+
+[Resuelve la evaluación acumulativa 01–04](../EVALUACIONES-POR-MODULOS.md#módulo-1) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo del módulo](01-distingue-instancia-y-base.md) · [Continuar después: capítulo 05](05-esquemas-claves-y-numeracion.md)
