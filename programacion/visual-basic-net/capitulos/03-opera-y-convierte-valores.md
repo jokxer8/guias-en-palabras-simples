@@ -4,6 +4,15 @@
 
 **Meta:** Distinguir una división con fracciones de un reparto de unidades enteras y elegir una conversión explícita.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto de consola Visual Basic .NET de práctica con SDK .NET y `Option Strict On`, en el entorno explicado en el capítulo 01; no exige Framework clásico. Si solo puedes leer, registra predicciones y deja ejecución pendiente.
+
+**Recupera sin mirar:** Recuerda Integer, inferencia y resultado calculado. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** `\` cociente entero, `Mod` residuo; `/` división no entera.
+
 ## Antes de escribir
 
 Una biblioteca dispone de 17 separadores y quiere repartirlos en paquetes de 3. Hay dos preguntas distintas: cuántos paquetes completos se forman y cuánto correspondería a cada grupo si el reparto pudiera tener fracciones. Ahora aprenderás a elegir la operación y el tipo que responden a cada pregunta.
@@ -25,11 +34,15 @@ Una cuenta correcta puede producir una respuesta inapropiada si elegimos el tipo
 
 Para diferenciar paquetes completos y sobrantes de un promedio, sin confundir números y texto.
 
-![17 piezas → división entera → cinco paquetes y dos sobrantes → división decimal](../assets/mapa-03.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Hay 17 unidades en paquetes de 3; predice paquetes completos y resto. Guarda tu hipótesis antes de abrir el ejemplo.
 
-Abre el proyecto Saludo del capítulo 01 y reemplaza Program.vb. Primero calcula el número de paquetes y las piezas sobrantes. Luego calcula la cantidad media de piezas si dividieras entre dos grupos usando Decimal. Verifica mentalmente la reconstrucción 5 × 3 + 2 = 17.
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
+
+Abre el proyecto Saludo del capítulo 01 y reemplaza Program.vb. Primero calcula el número de paquetes y las piezas sobrantes. Luego calcula la cantidad media de piezas si dividieras entre dos grupos usando Decimal. Verifica mentalmente que el cociente y el residuo reconstruyen 17.
 
 ~~~vb
 Option Strict On
@@ -54,18 +67,57 @@ Guarda y ejecuta `dotnet run` en la carpeta Saludo. Espera 5 completos, 2 sobran
 
 Para reconocer el error de tipo, cambia únicamente la expresión del cociente entero a `piezas / capacidad`. Option Strict On impide la conversión implícita de Double a Integer. Vuelve a usar la barra invertida y confirma. Si cambias capacidad a cero obtendrías una división por cero en el reparto entero; no lo uses como dato real. En el próximo capítulo aprenderás a proteger esa operación.
 
+
+![17 piezas → división entera → cinco paquetes y dos sobrantes → división decimal](../assets/mapa-03.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Usa reparto entero y Mod para agrupar objetos que no pueden dividirse. Usa Decimal cuando la regla admite decimales y un tipo exacto sea conveniente. Las conversiones que redondean requieren una decisión explícita.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Divide 17 unidades en paquetes de 5: cociente entero y residuo; calcula promedio de 5 y 6.
+
+**Aceptación:** Entrega cociente entero, residuo y promedio decimal con operadores adecuados y explica qué representa cada uno.
+
+#### 2 · Intermedia — transferencia
 
 Una tienda prepara 26 sobres en paquetes de 4 y quiere saber el promedio entre dos estantes. Escribe variables, cociente entero, residuo y promedio decimal. Predice los tres resultados. Haz una segunda prueba con 28 sobres. No copies la frase de salida: redacta una propia y explica qué dato es un promedio y qué dato no puede tener fracciones.
+
+**Aceptación:** Coteja cálculos para 26 y 28 sobres y verifica que cociente y residuo reconstruyen la cantidad.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Compara 18 y 21 sobres en cajas de 4; informa paquetes completos y sobrantes; usa una salida decimal para promedio de ambos.
+
+**Incidencia sin causa revelada:** Aparecen 4.25 paquetes completos. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Comprueba los dos repartos y promedio, conservando la distinción de división entera y decimal; explica el síntoma de paquetes fraccionarios.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 - [Pistas](../practicas/03-pistas.md)
 - [Rectifica tu solución](../practicas/03-rectifica-tu-solucion.md)
 
 **Comprobación:** revisión documental con las fuentes oficiales; ejecución en el entorno indicado pendiente. Los resultados mostrados son esperados, no mediciones.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Operadores aritméticos](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operators/arithmetic-operators) · [Conversiones](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/functions/type-conversion-functions). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; los ejemplos y diagramas son originales.
 

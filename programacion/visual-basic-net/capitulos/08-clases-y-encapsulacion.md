@@ -4,6 +4,15 @@
 
 **Meta:** Crear objetos independientes y proteger un dato de cambios inválidos.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto de consola Visual Basic .NET de práctica con SDK .NET y `Option Strict On`, en el entorno explicado en el capítulo 01; no exige Framework clásico. Si solo puedes leer, registra predicciones y deja ejecución pendiente.
+
+**Recupera sin mirar:** Recuerda función, retorno Boolean y estado de variable. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Campos privados guardan estado; propiedad de lectura expone sin permitir modificar.
+
 ## Antes de escribir
 
 Dos estantes guardan libros. Cada uno tiene su propio número de libros; al devolver uno no queremos modificar el otro ni aceptar cantidades negativas. Una clase reúne los datos de un estante y las acciones permitidas.
@@ -24,9 +33,13 @@ Si cada parte del programa modifica cantidad libremente, puede romper la regla d
 
 Para inventarios, agendas y reservas con un estado propio. Aquí limitaremos cada estante a diez libros para mantener el ejemplo pequeño y evitar desbordamientos.
 
-![Clase: datos privados y reglas → Método: acepta o rechaza → Propiedad: consulta sin modificar](../assets/mapa-08.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Un estante admite un primer ingreso de 3. Predice qué ocurrirá al exceder su capacidad y al usar otra instancia. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 En Program.vb coloca la clase fuera del Module, dentro del mismo archivo. Antes de ejecutar, predice qué ocurrirá cuando agreguemos 3, después 9 y luego una cantidad negativa a a. El segundo estante empieza vacío.
 
@@ -69,18 +82,61 @@ End Module
 
 Con `dotnet run` espera True, False, False, True, A: 3, B: 2. Cambia la segunda llamada a siete y espera True y A: 10. Si escribes a.Libros = -1, el compilador indica que la propiedad es de solo lectura; no quites ReadOnly para ocultar el error. Dos variables creadas con New son independientes; si escribieras b = a compartirían el mismo objeto, no una copia nueva.
 
+
+![Clase: datos privados y reglas → Método: acepta o rechaza → Propiedad: consulta sin modificar](../assets/mapa-08.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cuando varias entidades comparten comportamiento pero tienen valores independientes, y cuando debemos conservar condiciones válidas después de cada operación. No toda función necesita una clase; para cálculos sin estado basta una función.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Crea una caja con capacidad 3, lectura Ocupados y método agregar; prueba añadir 2 y luego 2.
+
+**Aceptación:** Entrega estado privado y propiedad de lectura; registra una petición válida y una que no debe alterar el estado.
+
+#### 2 · Intermedia — transferencia
 
 Crea una clase Casillero con máximo seis espacios ocupados. Agrega una propiedad de lectura Ocupados y un método Ocupar que retorne Boolean. Crea dos casilleros. Intenta ocupar cuatro, tres y cero espacios en el primero y uno en el segundo. Comprueba que los rechazos no cambian el estado y que los dos casilleros no se mezclan.
+
+**Aceptación:** Coteja las cuatro peticiones e informa estado final de ambos objetos, sin permitir estado inválido.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Dos estantes independientes capacidad 5; solicita 0,4,1,2 en primero y 3 en segundo; registra estado antes/después.
+
+**Incidencia sin causa revelada:** Una petición rechazada cambia cantidad. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Registra estado y Boolean tras cada petición de dos instancias; demuestra que el rechazo conserva estado y no afecta a la otra.
+
+### Evaluación acumulativa
+
+Completa [el desafío del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) sin consultar los ejemplos. No adelantes el siguiente módulo hasta poder explicar los conceptos que no dominaste.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 - [Pistas](../practicas/08-pistas.md)
 - [Rectifica tu solución](../practicas/08-rectifica-tu-solucion.md)
 
 **Comprobación:** revisión documental con fuentes oficiales; ejecución con .NET SDK pendiente. Las salidas son esperadas, no mediciones.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Objetos y clases](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/objects-and-classes/) · [Propiedades](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/property-statement) · [Índice](https://goalkicker.com/VisualBasic_NETBook/). Se consultó el índice de GoalKicker como orientación editorial; ejemplos y diagramas originales.
 

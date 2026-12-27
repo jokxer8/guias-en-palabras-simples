@@ -1,6 +1,16 @@
 # 08 · Rectifica tu solución
 
-[← Volver al capítulo](../capitulos/08-clases-y-encapsulacion.md) · [Pistas](08-pistas.md)
+[← Capítulo](../capitulos/08-clases-y-encapsulacion.md) · [Capítulos](../capitulos/README.md)
+
+Consulta estas alternativas cuando tengas una predicción y un intento. No constituyen nuevas pruebas de ejecución.
+
+<details><summary>Reto fácil · Respuesta y razonamiento</summary>
+
+Primero true y 2, segundo false y sigue 2.
+
+</details>
+
+<details><summary>Reto intermedio · Solución orientativa</summary>
 
 ~~~vb
 Option Strict On
@@ -37,3 +47,17 @@ End Module
 Espera True, False, False, True, 4 y 1. Cambia 3 por 2: a termina lleno (6), b sigue en 1.
 
 **Comprobación:** revisión documental con fuentes oficiales; ejecución con .NET SDK pendiente. Las salidas son esperadas, no mediciones.
+
+</details>
+
+<details><summary>Reto difícil · Contraste, corrección y límites</summary>
+
+False,True,True,False; primero 5, segundo 3. No aceptar cero ni exceder límite.
+
+**Diagnóstico orientativo:** Una petición rechazada cambia cantidad: localiza asignación antes de validación y mueve el cambio tras condiciones.
+
+Repite con otra entrada que preserve la misma regla. Si hay una alternativa equivalente, compárala usando los mismos casos antes de elegir.
+
+</details>
+
+Registra qué ayuda necesitaste y qué comprobarás mañana. Una consulta de la solución no acredita autonomía.

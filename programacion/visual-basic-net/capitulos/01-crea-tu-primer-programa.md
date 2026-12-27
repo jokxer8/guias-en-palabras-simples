@@ -4,6 +4,15 @@
 
 **Meta:** Crear un proyecto de consola, mostrar un saludo y corregir un error de escritura.
 
+
+### Antes de continuar
+
+**Requisitos:** Un proyecto de consola VB.NET como se explica en esta lección; si no puedes crearlo, comienza con predicciones en papel.
+
+**Recupera sin mirar:** Distingue editor, archivo, consola y ejecución. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** `Sub Main` es entrada; `WriteLine` muestra una línea y comillas delimitan texto.
+
 ## Antes de escribir
 
 Imagina que quieres mostrar un aviso al iniciar tu programa. Antes de construir ventanas o bases de datos, vamos a comprobar qué ocurre entre escribir una instrucción y verla ejecutada.
@@ -25,9 +34,13 @@ Si el saludo no aparece, una práctica mínima permite distinguir error de compi
 
 Para comprobar que el editor, el compilador y la consola cumplen tareas diferentes.
 
-![Editor: Program.vb → Compilador .NET → Consola → Mensaje](../assets/mapa-01.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Escribe qué esperas de `Console.WriteLine` con un texto entre comillas. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 **1. Comprueba tu entorno.** Abre PowerShell en Windows o Terminal en Linux/macOS. La terminal recibe órdenes de texto; escribe y presiona Enter. `dotnet` es el comando del SDK, `--list-sdks` una opción para listar las versiones instaladas (los dos guiones marcan la opción). Escribe `dotnet --list-sdks`. Si aparece una lista de versiones, puedes continuar. Si no, consulta la [descarga oficial de .NET](https://dotnet.microsoft.com/download) y selecciona un SDK compatible que puedas instalar con permiso. No basta el entorno de ejecución (runtime).
 
@@ -60,18 +73,57 @@ Si hay mensajes de restauración o compilación, busca al final el saludo. Si fa
 
 Si prefieres Visual Studio, crea un proyecto del tipo Console App en Visual Basic, no el de .NET Framework. El editor abre Program.vb; puedes ejecutar desde el menú Depurar. Consulta los requisitos de la edición que ya tengas.
 
+
+![Editor: Program.vb → Compilador .NET → Consola → Mensaje](../assets/mapa-01.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Cada vez que quieras comprobar una idea pequeña sin desarrollar todavía toda una interfaz.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+En nuevo programa muestra «Turno abierto» y registra la línea antes y después de ejecutar.
+
+**Aceptación:** Entrega código con una instrucción de consola válida y registro escrito de la línea observada.
+
+#### 2 · Intermedia — transferencia
 
 En el mismo proyecto cambia el saludo para que diga `Revisión de inventario`. Predice la línea, ejecuta y verifica. Luego introduce un error de comillas, lee la ubicación y corrígelo.
+
+**Aceptación:** Compara el mensaje previsto y ejecutado, registra el error de comillas y la compilación tras restaurarlas.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Crea dos mensajes de recepción y cierre; invierte el orden, localiza una comilla ausente y corrige sin alterar los textos.
+
+**Incidencia sin causa revelada:** El programa viejo sigue apareciendo. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Registra ambos órdenes de mensajes y el diagnóstico de literal incompleto; confirma proyecto de inicio y compilación tras corregir.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea de esta introducción; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 - [Pistas](../practicas/01-pistas.md)
 - [Rectifica tu solución](../practicas/01-rectifica-tu-solucion.md)
 
 **Comprobación:** revisión documental con las fuentes oficiales; ejecución en el entorno indicado pendiente. Los resultados mostrados son esperados, no mediciones.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Visual Basic](https://learn.microsoft.com/en-us/dotnet/visual-basic/) · [dotnet new](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-new) · [proyecto de consola](https://learn.microsoft.com/en-us/dotnet/core/tutorials/create-console-app?pivots=vs). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; los ejemplos y diagramas son originales.
 

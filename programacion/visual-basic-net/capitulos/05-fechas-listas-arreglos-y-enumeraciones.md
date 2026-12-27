@@ -4,6 +4,15 @@
 
 **Meta:** Representar días, cupos fijos, citas variables y estados con tipos claros.
 
+
+### Antes de continuar
+
+**Requisitos:** Proyecto de consola Visual Basic .NET de práctica con SDK .NET y `Option Strict On`, en el entorno explicado en el capítulo 01; no exige Framework clásico. Si solo puedes leer, registra predicciones y deja ejecución pendiente.
+
+**Recupera sin mirar:** Recuerda tipos, índices y decisiones. Escribe una respuesta breve y compárala con las ideas anteriores antes de avanzar.
+
+**La regla que vamos a investigar:** Date.AddDays retorna otra fecha; índices empiezan en 0; Enum representa estados.
+
 ## Antes de escribir
 
 Una biblioteca reserva salas para dos turnos. Los minutos disponibles por turno son fijos, pero la lista de reservas crece. Una reserva puede estar pendiente o confirmada. Acertar con el tipo de cada dato evita mezclar el día con texto o los estados con números sin significado.
@@ -24,9 +33,13 @@ El programa debe recordar datos que cambian y otros que tienen una cantidad fija
 
 Para representar un calendario sencillo sin instalar una base de datos.
 
-![Fecha: 6 de enero + un día → Arreglo fijo: minutos por turno → Lista variable y estado de reserva](../assets/mapa-05.svg)
+## Del ejemplo a una hipótesis
 
-### ¿Cómo?
+**Predice primero:** Distingue índice de arreglo y número de elementos de una lista; predice el efecto de AddDays. Guarda tu hipótesis antes de abrir el ejemplo.
+
+<details>
+<summary>Ejemplo guiado: ejecutar u observar, investigar y modificar</summary>
+
 
 Sustituye Program.vb del proyecto de práctica. Primero prepara los turnos, luego crea dos reservas y consulta sus cantidades. La enumeración se declara fuera de Main, dentro del módulo.
 
@@ -63,18 +76,57 @@ End Module
 
 Antes de guardar y ejecutar `dotnet run`, anota: día siguiente 7, primer turno 40, turnos 2, reservas 2 y el mensaje Confirmada. Agrega una tercera reserva: el número de turnos no debe variar. Cambia el estado a Pendiente y comprueba que desaparece el último mensaje. No uses el índice 2 en un arreglo de dos elementos: produciría un error de ejecución. Si el compilador rechaza un número que se agrega a la lista, revisa el tipo String en vez de quitar Option Strict.
 
+
+![Fecha: 6 de enero + un día → Arreglo fijo: minutos por turno → Lista variable y estado de reserva](../assets/mapa-05.svg)
+
+
+
+</details>
+
+**Investiga:** identifica la instrucción que controla el resultado, la que lo muestra y la condición que podría fallar. **Modifica:** cambia solo uno de los datos del ejemplo; predice, compara y conserva ambas observaciones.
+
 ### ¿Cuándo usarlo?
 
 Usa Date para cálculos de calendario, arreglos para grupos de tamaño fijo, listas para grupos que crecen y Enum para nombres de estados. Los estados pueden requerir otras validaciones si proceden de datos externos.
 
-### Práctica
+### Prácticas independientes
+
+Trabaja en archivos/copias nuevas con los datos ficticios indicados. No copies el ejemplo completo. Antes de abrir pistas escribe tu predicción y cómo comprobarás el resultado. Si no dispones del entorno, entrega razonamiento y marca ejecución pendiente.
+
+#### 1 · Fácil — comprensión
+
+Define fecha 10 octubre 2027 y arreglo [15,30]; muestra fecha siguiente y segundo turno.
+
+**Aceptación:** Usa fecha y arreglo con índices correctos; compara la fecha nueva con la original.
+
+#### 2 · Intermedia — transferencia
 
 Una sala de ensayo abre el 12 de febrero de 2027 con dos turnos de 25 y 45 minutos. Registra tres grupos y un estado Disponible u Ocupada. Muestra el día posterior, la duración del segundo turno y el total de grupos. Cambia el estado para que el mensaje final aparezca solo cuando esté ocupada.
+
+**Aceptación:** Entrega fecha siguiente, segundo turno, recuento de lista y mensaje tras cambiar la enumeración.
+
+#### 3 · Difícil — creación y diagnóstico
+
+Registra 2 turnos [20,40], lista de 2 nombres y enum Disponible/Ocupada; añade un tercero y cambia estado.
+
+**Incidencia sin causa revelada:** Se usa Count en arreglo como si fuera lista. Antes de consultar las pistas, escribe una hipótesis, el mensaje observado (si existe), un cambio aislado y una forma de comprobar que la corrección conserva los otros casos.
+
+**Aceptación:** Comprueba recuento antes/después de agregar nombre e índice del turno; muestra que estado se representa mediante Enum y no texto libre.
+
+### Comprueba lo aprendido y vuelve a practicar
+
+- Ahora: explica sin leer la regla de esta lección y una situación en la que no conviene aplicarla. Si una comprobación falla, identifica la condición que no entendiste.
+- En 24 h: resuelve de nuevo el reto fácil con un dato distinto; registra en qué te equivocaste sin mirar código anterior.
+- En 7 días: combina el reto difícil con una idea recuperada de la lección anterior; compara casos normales y de límite.
+- En 30 días: crea un caso nuevo usando esta regla, prueba al menos dos entradas y explica si otra solución sería válida.
+- Registra ayuda: ninguna, pista 1–4 o solución consultada. Si consultaste la solución, repite con datos nuevos antes de reclamar autonomía.
 
 - [Pistas](../practicas/05-pistas.md)
 - [Rectifica tu solución](../practicas/05-rectifica-tu-solucion.md)
 
 **Comprobación:** revisión documental con las fuentes oficiales; ejecución con .NET SDK pendiente. Las salidas son esperadas, no mediciones.
+
+**Revisión educativa 3.0:** retos y respuestas revisados editorialmente; nuevas prácticas no ejecutadas en su entorno específico y validación de aprendizaje pendiente. Se conservan las comprobaciones históricas indicadas arriba.
 
 Fuentes: [Arrays](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/arrays/index) · [Collections](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/concepts/collections) · [Enum](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/constants-enums/how-to-declare-enumerations) · [DateTime](https://learn.microsoft.com/en-us/dotnet/api/system.datetime). Se consultó el [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/) como orientación editorial; ejemplos y diagramas originales.
 

@@ -18,3 +18,8 @@
 8. [Clases y encapsulación](08-clases-y-encapsulacion.md)
 
 **Siguiente (pendiente):** 09 · Genéricos y LINQ.
+
+
+## Aprendizaje acumulativo 3.0
+
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](../practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
