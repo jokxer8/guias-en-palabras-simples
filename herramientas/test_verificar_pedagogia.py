@@ -42,6 +42,11 @@ class PedagogiaTest(unittest.TestCase):
         self.put("practicas/01-pistas.md",body*3)
         rows,_=inspect(self.root)
         self.assertIn("PISTA",{r[0] for r in rows})
+    def test_dependencia_declarada_tardia(self):
+        self.put("capitulos/01-inicio.md","# Inicio\n")
+        self.put("MATRIZ-CONOCIMIENTOS.csv","concepto,introduccion,explicacion,primera practica\nconcepto X,01,02,01\n")
+        rows,_=inspect(self.root)
+        self.assertIn("DEPENDENCIAS_ORDEN",{r[0] for r in rows})
     def test_codigo_no_es_indicacion(self):
         self.put("capitulos/01-inicio.md","# Inicio\n```txt\nRecuerda el capítulo anterior.\n```\n")
         rows,_=inspect(self.root)

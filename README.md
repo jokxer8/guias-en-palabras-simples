@@ -4,7 +4,7 @@
 
 Guías gratuitas en español para aprender tecnología desde cero. Aquí comprendes, predices, practicas y construyes una solución propia; el propósito es lograr autonomía, no acumular capítulos.
 
-**En palabras simples 3.0** · [Metodología educativa](docs/educacion/METODOLOGIA-EDUCATIVA.md) · [Niveles de competencia](docs/educacion/NIVELES-DE-COMPETENCIA.md) · [Auditoría y seguimiento](docs/educacion/AUDITORIA-PEDAGOGICA.md). El catálogo existente fue revisado editorialmente con 3.0. [Registro por capítulo](docs/educacion/revision-integral-2026-12-27/README.md) · [Evaluaciones por guía](docs/educacion/INDICE-EVALUACIONES.md).
+**En palabras simples 3.1** · [Metodología educativa](docs/educacion/METODOLOGIA-EDUCATIVA.md) · [Niveles de competencia](docs/educacion/NIVELES-DE-COMPETENCIA.md) · [Auditoría y seguimiento](docs/educacion/AUDITORIA-PEDAGOGICA.md). El catálogo fue adaptado editorialmente a 3.0; la revisión 3.1 centra la calidad en dependencias, ayudas específicas, problemas resolubles y evaluación útil. [Documentación educativa](docs/educacion/README.md). [Registro por capítulo](docs/educacion/revision-integral-2026-12-27/README.md) · [Evaluaciones por guía](docs/educacion/INDICE-EVALUACIONES.md).
 
 **326 capítulos en 24 guías.** Quince rutas editorialmente completas, ocho en desarrollo y el recorrido independiente de PlayStation Vita.
 
@@ -86,7 +86,7 @@ Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por
 
 ## Comprueba tu autonomía
 
-La metodología 3.0 incorpora prácticas graduadas, pistas y soluciones separadas, autoevaluación, recuperación posterior y evaluación por módulos. [Elige la evaluación de tu guía](docs/educacion/INDICE-EVALUACIONES.md) cuando hayas estudiado los capítulos asociados. Hay 76 encargos acumulativos en las 24 rutas; las soluciones están separadas. La [validación pedagógica](docs/educacion/VALIDACION-PEDAGOGICA.md) todavía está pendiente; no se han medido resultados de estudiantes.
+La metodología 3.1 mantiene las prácticas graduadas y exige pistas específicas, rectificaciones razonadas, recuperación con datos definidos y evaluación acumulativa conectada a cada módulo. Escala formativa 0–4 de autonomía y rúbrica de evaluación sobre 100 puntos se registran por separado. [Elige la evaluación de tu guía](docs/educacion/INDICE-EVALUACIONES.md) cuando hayas estudiado los capítulos asociados. Hay 76 encargos acumulativos en las 24 rutas; las soluciones están separadas. La [validación pedagógica](docs/educacion/VALIDACION-PEDAGOGICA.md) todavía está pendiente; no se han medido resultados de estudiantes.
 
 ## Cómo encontrar lo que sigue
 

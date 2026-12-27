@@ -71,6 +71,10 @@ def inspect(root):
             if re.search(r"[a-záéíóúñ]\.{2}(?!\.)",line) and not line.startswith(("|","[")):
                 mark("PUNTUACION",p,n,"doble punto final; comprobar si es frase o literal")
         # Nav al principio puede servir de atajo; el aviso no lo prohíbe.
+        prediction=next((n for n,line in visible if re.search(r"\b(?:predice|predicción|anticipa)\b",line,re.I)),None)
+        result=next((n for n,line in visible if re.search(r"^\s*(?:\*\*|#{1,6}\s*)(?:resultado esperado|salida esperada|comprueba:)\b",line,re.I)),None)
+        if prediction and result and result<prediction:
+            mark("PREDICCION",p,result,"posible resultado presentado antes de la primera predicción")
         practice=next((n for n,line in visible if PRACTICE_HEADING.search(line)),None)
         after=[n for n,line in visible if NAV.search(line)]
         if practice and after and not any(n>practice for n in after):
@@ -110,6 +114,9 @@ def inspect(root):
             mark("EVALUACION",route,0,"no se detecta archivo de evaluación acumulativa; revisar plan")
         for eval_file in evaluations:
             items=list(modules(eval_file))
+            raw_eval=read(eval_file)
+            if re.search(r"(?:(?:/|sobre|máximo(?: de)?)\s*(?:8|10)\b|cuatro criterios.{0,40}0.{0,8}2)",raw_eval,re.I) and not re.search(r"(?:100 puntos|/100|rúbrica común|proporción)",raw_eval,re.I):
+                mark("RUBRICA",eval_file,0,"escala local detectada sin correspondencia explícita con rúbrica común")
             if not items:
                 mark("EVALUACION",eval_file,0,"no se reconocen rangos de módulos; cotejar manualmente")
             for name,start,end,segment,anchors in items:
@@ -128,11 +135,28 @@ def inspect(root):
                         mark("RUBRICA",eval_file,0,f"{name}: comprobar acceso local a rúbrica y escala")
                 else:
                     mark("EVALUACION",eval_file,0,f"{name}: cierre aún no publicado o rango por revisar")
-        matrices=[p for p in route.rglob("*") if p.is_file() and "matriz" in p.name.casefold() and any(term in p.name.casefold() for term in ("conocimiento","dependencia","competencia"))]
+        matrices=[p for p in route.rglob("*") if p.is_file() and ((("matriz" in p.name.casefold()) and any(term in p.name.casefold() for term in ("conocimiento","dependencia","competencia"))) or p.name.casefold()=="dependencias-aprendizaje.md")]
         if not matrices:
             mark("DEPENDENCIAS",route,0,"no se encuentra matriz de conocimientos; revisar cada requisito y orden")
         else:
             metrics["guias_con_matriz_detectada"]+=1
+            # Solo inferimos orden a partir de columnas explícitas; nunca decimos que hemos
+            # reconocido toda la sintaxis de una tecnología.
+            for matrix in matrices:
+                if matrix.suffix.lower()!=".csv":
+                    continue
+                with matrix.open(encoding="utf-8-sig",newline="") as handle:
+                    for line,row in enumerate(csv.DictReader(handle),2):
+                        fields={normalize(k):v for k,v in row.items() if k and isinstance(v,str)}
+                        intro=next((v for k,v in fields.items() if "introduc" in k),"")
+                        explanation=next((v for k,v in fields.items() if "explicaci" in k),"")
+                        first=next((v for k,v in fields.items() if "primera pr" in k),"")
+                        def chapter(value):
+                            m=re.match(r"^\s*(\d{2})\b",value)
+                            return int(m.group(1)) if m else None
+                        a,b,c=chapter(intro),chapter(explanation),chapter(first)
+                        if c is not None and any(n is not None and n>c for n in (a,b)):
+                            mark("DEPENDENCIAS_ORDEN",matrix,line,"el requisito declarado aparece después de su primera práctica; comprobar secuencia")
         for p in route.rglob("*.md"):
             raw_text=read(p)
             vis="\n".join(line for _,line in visible_lines(raw_text))
