@@ -67,17 +67,21 @@ def chapter_row(root, path):
     dup_p = [p[:120] for p, c in Counter(prose).items() if c > 1]
     refs = [dest for _, _, _, _, dest, _ in links_in(root, path) if dest and dest.exists() and (dest == root or root in dest.parents)]
     hints = [p for p in refs if "pistas" in p.name.lower()]
-    solutions = [p for p in refs if "solucion" in p.name.lower() or "solución" in p.name.lower()]
+    solutions = [p for p in refs if "solucion" in p.name.lower() or "solución" in p.name.lower() or "rectifica" in p.name.lower()]
     imgs = [p for p in refs if p.suffix.lower() in {".svg", ".png", ".jpg", ".webp", ".jpeg"}]
     body = "\n".join(line for _, line in ls)
-    has_source = bool(re.search(r"fuentes?|referencias?|documentación oficial", body, re.I) and re.search(r"https?://", body))
+    # A Mermaid code block is a diagram embedded in Markdown, not a missing local SVG.
+    has_mermaid = bool(re.search(r"^\s*(?:```|~~~)mermaid\s*$",txt,re.M))
+    # A source is a link, even where the author labels it by project rather than "Fuente".
+    # This is detection only; the human review must judge whether the source is reliable.
+    has_source = bool(re.search(r"https?://", body))
     has_validation = bool(re.search(r"verificaci[oó]n|validaci[oó]n|comprobaci[oó]n|no (se )?ejecut", body, re.I))
     issues = []
     if dup_h: issues.append("encabezado repetido: " + "; ".join(dup_h))
     if dup_p: issues.append("prosa repetida: " + "; ".join(dup_p))
     if not hints: issues.append("sin enlace identificable a pistas")
     if not solutions: issues.append("sin enlace identificable a rectificación")
-    if not imgs: issues.append("sin imagen local enlazada")
+    if not imgs and not has_mermaid: issues.append("sin imagen local ni diagrama Mermaid detectados")
     if not has_source: issues.append("fuentes no detectadas por heurística")
     if not has_validation: issues.append("estado de comprobación no detectado")
     for index in [route / "capitulos/README.md", route / "PLAN-MAESTRO.md"]:
@@ -88,7 +92,7 @@ def chapter_row(root, path):
         "guia": route.relative_to(root).as_posix(), "capitulo": number,
         "archivo": rel, "pistas": "; ".join(p.relative_to(root).as_posix() for p in sorted(set(hints))),
         "soluciones": "; ".join(p.relative_to(root).as_posix() for p in sorted(set(solutions))),
-        "diagramas": "; ".join(p.relative_to(root).as_posix() for p in sorted(set(imgs))),
+        "diagramas": "; ".join([p.relative_to(root).as_posix() for p in sorted(set(imgs))] + (["Mermaid integrado"] if has_mermaid else [])),
         "senal_automatica": "; ".join(issues) or "sin señales estructurales detectadas",
         "revision_pedagogica": "pendiente de revisión humana/semántica",
     }
@@ -147,7 +151,7 @@ def check(root):
                     findings.append(("AVISO", row["archivo"], 0, "vecino no enlazado: "+group[neighbor]["archivo"]))
         for supplement in (root/guide).rglob("*.md"):
             if "pistas" not in supplement.name.lower() and "rectifica" not in supplement.name.lower(): continue
-            if not any((d.relative_to(root).as_posix() in all_chapters or d.name == "EVALUACIONES-ACUMULATIVAS.md") and d.exists() for _, _, _, _, d, _ in links_in(root,supplement) if d and (d == root or root in d.parents)):
+            if not any((d.relative_to(root).as_posix() in all_chapters or d.name.upper() in {"EVALUACIONES-ACUMULATIVAS.MD","EVALUACIONES.MD","EVALUACIONES-POR-MODULOS.MD","EVALUACION-ACUMULATIVA.MD"}) and d.exists() for _, _, _, _, d, _ in links_in(root,supplement) if d and (d == root or root in d.parents)):
                 findings.append(("AVISO", supplement.relative_to(root).as_posix(), 0, "pista o rectificación sin enlace a capítulo; revisar"))
         plan=root/guide/"PLAN-MAESTRO.md"
         if plan.exists():
