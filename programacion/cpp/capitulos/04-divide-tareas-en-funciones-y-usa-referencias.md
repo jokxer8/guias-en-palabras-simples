@@ -109,10 +109,20 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** El acumulador no cambia, inspecciona firma de función, llamadas y valores antes/después. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Define una función cuádruple y prueba 2 y 0.
+- En 7 días: Suma por referencia 4 a contador 6; luego prueba incremento 0 con contador inicial igual.
+- En 30 días: Compara función que resta 2 a valor 9 por copia y otra por referencia; registra originales después.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html) · [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+## Antes de pasar al siguiente módulo
+
+Comprueba estas capacidades: Verifica binarios con textos distintos; Resta datos sin codificar resultado y reconoce negativo anómalo; Prueba umbral exacto y bucle vacío; Distingue copia de modificación por referencia.
+
+[Evaluación del módulo 1](../EVALUACIONES-ACUMULATIVAS.md#modulo-1) · [Rúbrica acumulativa (100 puntos)](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo de este módulo](01-compila-y-ejecuta-tu-primer-programa.md) · [Rectificación después de intentar](../practicas/evaluaciones-acumulativas-rectificacion.md#modulo-1). Intenta sin ayuda; anota pistas o solución consultadas. Puedes continuar libremente, pero si faltan requisitos esenciales vuelve al tramo de refuerzo y repite con sus nuevos datos antes de declarar autonomía.
+
+[Continuar al capítulo 05](05-guarda-una-coleccion-con-vector.md) después de intentar las prácticas.

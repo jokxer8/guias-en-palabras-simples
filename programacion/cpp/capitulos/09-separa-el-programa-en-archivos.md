@@ -1,6 +1,6 @@
 # 09 · Separa el programa en archivos y comprueba que compila
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-cuida-la-duracion-de-tus-objetos-con-raii.md) · [Siguiente →](10-lee-archivos-y-trata-errores.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](08-cuida-la-duracion-de-tus-objetos-con-raii.md)
 
 ## Prepara el terreno
 
@@ -109,7 +109,7 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Fácil
 
-**Situación y objetivo:** Usa conteo del ejemplo con tres títulos nuevos y con vector vacío.
+**Situación y objetivo:** Usa conteo del ejemplo con tres títulos "Sol","Norte","Mar" y con vector vacío.
 
 **Entregable, restricciones y aceptación:** entrega fuentes y resultados. Registra predicción y comprobación de cada caso.
 
@@ -121,7 +121,7 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Difícil
 
-**Situación y objetivo:** Crea función de conteo con nombre distinto y dos llamadas desde main.
+**Situación y objetivo:** Crea función de conteo con nombre distinto y dos llamadas desde main con colecciones de dos y cuatro títulos ficticios.
 
 **Entregable, restricciones y aceptación:** conserva los archivos del ejercicio anterior y registra una compilación incompleta y su reparación. Registra predicción y comprobación de cada caso.
 
@@ -132,10 +132,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Ante símbolo no encontrado, contrasta firma y comando sin modificar varios sitios a la vez. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Usa función conteo con cuatro títulos y vacío, conserva los dos .cpp.
+- En 7 días: Crea bool vacia para lista de 2 y 0 elementos, con declaración y cuerpo separados.
+- En 30 días: Usa nombre cuentaLecturas y vector [«A»] y [«A»,«B»]; documenta orden que falla por omitir implementación y corrección.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html) · [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 10](10-lee-archivos-y-trata-errores.md) después de intentar las prácticas.

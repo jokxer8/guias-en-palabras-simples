@@ -10,6 +10,12 @@
 
 **Piezas que debes reconocer:** ID es clave, no título; validación de duplicados antecede modificación; carga, cambio, escritura y comprobación son etapas separadas; jamás uses archivo original como salida.
 
+## Puente: identidad y formato de archivo
+
+Puedes trabajar con el vector de fichas del capítulo 12; un mapa también es una representación opcional. `std::map<int, std::string>` de <map> relaciona una clave entera con un título. La clave debe ser única; los valores pueden repetirse. `emplace(id, titulo)` intenta agregar el par y su resultado tiene `.second` verdadero si lo insertó. Por ejemplo, insertar (7,"Río"), (8,"Río"), (7,"Mar") acepta los dos primeros y rechaza el tercero; no es válido reemplazar el primero silenciosamente. `find(id)` busca la clave y `end()` señala ausencia. Si usas vector, recorre para comprobar que no exista ese ID antes de añadir. Ambas representaciones son aceptables.
+
+Un archivo de catálogo ficticio utiliza una fila por ID y título, separados por tabulador (`\t`). La carga histórica es una herramienta auxiliar de la rectificación: usa flujo de texto, validación de formato y `throw std::runtime_error(...)` para comunicar un dato inválido; puedes sustituir excepción por un retorno de estado comprobable que detenga escritura. El nombre de la excepción significa error de ejecución; no es requisito aprender manejo de excepciones para demostrar identidad y rechazo íntegro. Prueba tres filas separadas con los pares anteriores antes de intentar el cambio.
+
 ## Antes de seguir
 
 El título describe el libro; el ID señala exactamente cuál registro cambiar. Valida primero lo que llegó, modifica el ID solicitado solo si existe y escribe el resultado en otra ruta. Diseña una prueba donde dos títulos coincidan y otra donde coincidan los IDs: solo una debe rechazarse al cargar.
@@ -66,13 +72,13 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Intermedia
 
-**Situación y objetivo:** Prepara lote con mismo ID 11 para dos títulos y lote con distintos IDs pero títulos iguales.
+**Situación y objetivo:** Prepara lote (11,Sol),(11,Mar) y otro (11,Sol),(12,Sol).
 
 **Entregable, restricciones y aceptación:** registra aceptación y candidatos. Registra predicción y comprobación de cada caso.
 
 ### Difícil
 
-**Situación y objetivo:** Con dos libros válidos, pide modificar ID ausente y después uno existente en pruebas separadas.
+**Situación y objetivo:** Con libros (11,Sol),(12,Mar), solicita cambiar ID 99 y luego ID 12 a "Costa", en pruebas separadas.
 
 **Entregable, restricciones y aceptación:** conserva fuente y comprueba candidato reabierto en la segunda. Registra predicción y comprobación de cada caso.
 
@@ -83,10 +89,14 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Si un candidato tiene registro incorrecto, verifica carga, ID objetivo y salida; no reemplaces fuente. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Con IDs 6 y 9 llamados «Cielo», cambia ID6 a «Nube», conserva ID9.
+- En 7 días: Prueba dos filas ID7 iguales y dos IDs distintos con título «Sol» repetido.
+- En 30 días: Desde catálogo 3 Mar y 4 Costa cambia ID8 ausente y luego ID4, usa candidato nuevo y verifica que el origen no se alteró.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html) · [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Volver al índice de la guía](README.md).

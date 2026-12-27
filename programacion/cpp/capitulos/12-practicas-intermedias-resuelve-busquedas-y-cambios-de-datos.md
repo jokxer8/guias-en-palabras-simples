@@ -1,6 +1,6 @@
 # 12 · Prácticas intermedias: resuelve búsquedas y cambios de datos
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](11-practicas-faciles-explica-y-modifica-un-programa.md) · Siguiente: capítulo 13 en el [Plan Maestro](../PLAN-MAESTRO.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](11-practicas-faciles-explica-y-modifica-un-programa.md)
 
 <details>
 <summary>Recorrido visual: abre después de anticipar el resultado</summary>
@@ -15,7 +15,11 @@
 
 **Recupera sin mirar:** Distingue ID, índice y cantidad. Escribe tu respuesta antes de avanzar.
 
-**Piezas que debes reconocer:** ID identifica registro y no posición; las comparaciones del orden deben resolver empates; conserva original y ordena una copia; si usas comparador específico, consulta sus reglas en la rectificación previa.
+**Piezas que debes reconocer:** ID identifica registro y no posición; las comparaciones del orden deben resolver empates; conserva original y ordena una copia; si usas un comparador específico, estudia primero el puente siguiente.
+
+## Puente: dos criterios para ordenar
+
+Si dos registros tienen cantidades 4 y 2, el primero precede al segundo. Si ambos tienen 4, mira los IDs: el ID 3 debe aparecer antes del 5. La función comparadora puede recibir dos fichas por referencia constante y devolver `true` si la primera debe aparecer antes que la segunda. Primero compara cantidades distintas; solo en igualdad compara ID ascendente. Para trabajar con `sort`, puedes usar una función con nombre que devuelva bool, definida antes de main. El tercer argumento de sort es esa regla. No devuelve un número; devuelve una decisión estricta (si las dos claves son iguales, false). Comprueba casos (ID5,4) frente a (ID3,4) y (ID7,2).
 
 ## Antes de seguir
 
@@ -48,7 +52,7 @@ Conserva entradas, salidas y una frase sobre qué cambió entre casos. Prueba el
 
 [C++ Core Guidelines: recursos y duración](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rr-raii)
 
-[Siguiente: Prácticas difíciles: construye un catálogo de lecturas](13-practicas-dificiles-construye-un-catalogo-de-lecturas.md)
+
 
 ## Evaluación acumulativa 3.0: tres casos nuevos
 
@@ -68,7 +72,7 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Difícil
 
-**Situación y objetivo:** Con los IDs 3,7,5 y cantidades 4,2,4, construye vista descendente por cantidad, desempata ascendente ID.
+**Situación y objetivo:** Con los IDs 5,7,3 y cantidades 4,2,4, construye vista descendente por cantidad, desempata ascendente ID.
 
 **Entregable, restricciones y aceptación:** verifica original. Registra predicción y comprobación de cada caso.
 
@@ -79,10 +83,16 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Una actualización afecta otra fila: revisa ID solicitado y datos antes/después. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Con IDs 1 y 5, cantidades 1 y 2, cambia ID5 a 9 y prueba 8 ausente.
+- En 7 días: Intenta actualizar ID5 a -2 y luego a 0; registra ambos bool y cantidades.
+- En 30 días: Con IDs 9,2,5 y cantidades 3,3,5, ordena copia por cantidad descendente e ID ascendente, no cambies original.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html) · [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+[Continuar al capítulo 13](13-practicas-dificiles-construye-un-catalogo-de-lecturas.md) después de intentar las prácticas.
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.

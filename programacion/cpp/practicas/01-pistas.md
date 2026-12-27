@@ -30,14 +30,7 @@ escribe main con una llamada
 <details>
 <summary>Pista 4</summary>
 
-std::cout << ... << '\n'
-
-</details>
-
-<details>
-<summary>Pista 5</summary>
-
-.
+std::cout << ... << '\n'; .
 
 </details>
 

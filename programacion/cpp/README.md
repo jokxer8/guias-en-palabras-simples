@@ -53,3 +53,19 @@ Escribe programas en C++ moderno y organiza datos con las herramientas del propi
 Los ejemplos son propios. Para ampliar: [C++ Notes for Professionals (GoalKicker)](https://goalkicker.com/CPlusPlusBook/) y [Manual de GCC para C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html).
 
 [Evaluaciones acumulativas por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](practicas/evaluaciones-acumulativas-rectificacion.md)
+
+## Recorrido y comprobación 3.1
+
+Puedes empezar dibujando y prediciendo. Para ejecutar necesitas editor, terminal y G++ autorizado. Si g++ --version no devuelve una versión, marca la práctica como documental; no necesitas instalar software ni aprender C primero.
+
+[Matriz de conocimientos y dependencias](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+
+| Tramo | Evaluación inicial | Para continuar |
+|---|---|---|
+| 01–04 · [cierre](capitulos/04-divide-tareas-en-funciones-y-usa-referencias.md) | [Módulo 1](EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-guarda-una-coleccion-con-vector.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-compila-y-ejecuta-tu-primer-programa.md). |
+| 05–07 · [cierre](capitulos/07-modela-una-ficha-con-struct-y-class.md) | [Módulo 2](EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/08-cuida-la-duracion-de-tus-objetos-con-raii.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-guarda-una-coleccion-con-vector.md). |
+| 08–10 · [cierre](capitulos/10-lee-archivos-y-trata-errores.md) | [Módulo 3](EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Siguiente tramo](capitulos/11-practicas-faciles-explica-y-modifica-un-programa.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 08](capitulos/08-cuida-la-duracion-de-tus-objetos-con-raii.md). |
+
+El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
+
+[Resultados de verificación 3.1](VALIDACION-3.1.md).

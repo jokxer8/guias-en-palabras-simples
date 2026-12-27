@@ -1,6 +1,6 @@
 # 10 · Lee archivos y trata los errores
 
-[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-separa-el-programa-en-archivos.md) · [Siguiente →](11-practicas-faciles-explica-y-modifica-un-programa.md)
+[↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](09-separa-el-programa-en-archivos.md)
 
 ## Prepara el terreno
 
@@ -111,19 +111,19 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 
 ### Fácil
 
-**Situación y objetivo:** Lee dos títulos y una línea vacía.
+**Situación y objetivo:** Lee un archivo con "Mar", línea vacía y "Costa".
 
 **Entregable, restricciones y aceptación:** entrega salida y total. Registra predicción y comprobación de cada caso.
 
 ### Intermedia
 
-**Situación y objetivo:** Prueba archivo vacío y archivo inexistente, registra estado y salida de error..
+**Situación y objetivo:** Prueba archivo vacío y archivo inexistente, registra estado y salida de error.
 
-**Entregable, restricciones y aceptación:** . Registra predicción y comprobación de cada caso.
+**Entrega:** Registra los casos solicitados por separado, sus predicciones y resultados.
 
 ### Difícil
 
-**Situación y objetivo:** Crea texto con una última línea sin salto final y otra vacía.
+**Situación y objetivo:** Crea texto con "Norte", una línea vacía y "Sur" sin salto final.
 
 **Entregable, restricciones y aceptación:** prueba llamada sin argumento y con archivo; entrega estado y justificación de línea final. Registra predicción y comprobación de cada caso.
 
@@ -134,10 +134,22 @@ Registra una predicción para cada caso. Entrega los resultados y la explicació
 **Diagnóstico:** Una lectura muestra total parcial: contrasta apertura, líneas, fin y estado de retorno. Formula dos hipótesis, revisa el mensaje o el dato real, cambia una sola cosa y repite. No uses una solución previa como evidencia de autonomía.
 
 - Al cerrar: explica en tus propias palabras la primera decisión y qué dato haría variar el resultado. Anota qué ayuda necesitaste: ninguna, una pista, varias, solución o repetición.
-- En 24 h: rehace el reto fácil con datos distintos, sin mirar.
-- En 7 días: combina la práctica intermedia con el concepto recuperado al inicio.
-- En 30 días: resuelve un caso análogo al difícil, con otro contexto, y conserva la comparación.
+- En 24 h: Lee «Luna», línea vacía, «Mar»; entrega dos títulos.
+- En 7 días: Compara archivo de cero bytes con ruta inexistente en carpeta de prueba; registra salida y código.
+- En 30 días: Crea «Sol» y «Viento» sin salto final en segunda línea, prueba también llamada sin ruta y explica diferencia.
 
 **Estado:** revisión editorial y técnica de los nuevos enunciados; ejecución y validación pedagógica de las nuevas actividades pendientes salvo evidencia separada. Los resultados previos se conservan como antecedentes, no certifican esta ampliación.
 
 **Fuente de consulta:** [Manual oficial GCC, opciones de C++](https://gcc.gnu.org/onlinedocs/gcc/C_002b_002b-Dialect-Options.html) · [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+
+**Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
+
+## Antes de pasar al siguiente módulo
+
+Comprueba estas capacidades: Cierra por alcance y comprueba estado de flujo; Detecta error de enlace y recupera fuentes separadas; Distingue línea vacía, ausente y última línea.
+
+[Evaluación del módulo 3](../EVALUACIONES-ACUMULATIVAS.md#modulo-3) · [Rúbrica acumulativa (100 puntos)](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Refuerzo de este módulo](08-cuida-la-duracion-de-tus-objetos-con-raii.md) · [Rectificación después de intentar](../practicas/evaluaciones-acumulativas-rectificacion.md#modulo-3). Intenta sin ayuda; anota pistas o solución consultadas. Puedes continuar libremente, pero si faltan requisitos esenciales vuelve al tramo de refuerzo y repite con sus nuevos datos antes de declarar autonomía.
+
+[Continuar al capítulo 11](11-practicas-faciles-explica-y-modifica-un-programa.md) después de intentar las prácticas.
+
+[Comprobaciones técnicas 3.1 de este alcance](../VALIDACION-3.1.md). Consulta el caso exacto ejecutado y sus límites.
