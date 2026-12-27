@@ -13,4 +13,6 @@
 
 6. [Hojas, libros y referencias explícitas](06-hojas-libros-y-referencias-explicitas.md)
 
-**Siguiente (pendiente):** 07 · Tablas, filtros y validación.
+7. [Tablas, filtros y validación](07-tablas-filtros-y-validacion.md)
+
+**Siguiente (pendiente):** 08 · Detecta duplicados sin eliminar.

@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**6 publicados · 11 pendientes.** No necesitas conocimientos previos.
+**7 publicados · 10 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
@@ -12,7 +12,7 @@
 | 04 | [Decisiones y arreglos](capitulos/04-decisiones-y-arreglos.md) | Separar registros según una condición. | Publicado | 2–3 |
 | 05 | [Recorre filas y detecta la última fila](capitulos/05-recorre-filas-y-detecta-la-ultima-fila.md) | Contar datos sin asumir un tamaño fijo. | Publicado | 14 |
 | 06 | [Hojas, libros y referencias explícitas](capitulos/06-hojas-libros-y-referencias-explicitas.md) | Identificar el libro y hoja correctos. | Publicado | 10, 12–13, 20 |
-| 07 | Tablas, filtros y validación | Filtrar una tabla y comprobar filas. | Pendiente | 11, 15, 19 |
+| 07 | [Tablas, filtros y validación](capitulos/07-tablas-filtros-y-validacion.md) | Filtrar una tabla y comprobar filas. | Publicado | 11, 15, 19 |
 | 08 | Detecta duplicados sin eliminar | Marcar coincidencias conservando los datos. | Pendiente | 7 |
 | 09 | Formato condicional y rangos combinados | Aplicar formato sin perder registros. | Pendiente | 6, 9 |
 | 10 | Funciones propias y controles | Calcular un valor y seleccionar una opción. | Pendiente | 8, 15 |
