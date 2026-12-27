@@ -1,83 +1,95 @@
-# Pistas del capítulo 20 · revisión 3.0
+# Pistas · Capítulo 20
 
 [Volver al capítulo](../capitulos/20-integra-y-demuestra-tu-entrega.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Trazabilidad enlaza problema, cambio y revisión exacta; cierre es distinto de entrega; evidencia de prueba incluye resultado observado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Cada referencia representa una cosa distinta.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuál identificador describe necesidad y cuál cambio propuesto?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Dibuja issue1 → PR2 → commit A.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Issue1: problema; PR2: ...; commit A: ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Trazabilidad enlaza problema, cambio y revisión exacta; cierre es distinto de entrega; evidencia de prueba incluye resultado observado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Una evidencia necesita revisión exacta y salida observada.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué contenido esperaba abrir el lector?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos: revisión B, ruta docs/agenda.md, contenido «Lunes 9»; redacta informe.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Revisión B; pasos ...; observado ...; esperado ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Trazabilidad enlaza problema, cambio y revisión exacta; cierre es distinto de entrega; evidencia de prueba incluye resultado observado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Merge incorpora cambio a base; Release puede señalar otro commit.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué hash tiene la etiqueta anterior?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si informe refiere etiqueta antigua, verifica commit de entrega.
+Dibuja tag v1→A y main→B con PR fusionado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Integración: sí; entrega v1 ...; revisar etiqueta ...
 
 </details>

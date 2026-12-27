@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 05
+# Rectifica tu solución · Capítulo 05
 
 [Volver al capítulo](../capitulos/05-github-projects.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** cada estado con criterio..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Project agrupa fichas; vista de tablero muestra columnas de estado; mover tarjeta no demuestra cierre del issue. Si tu resultado difiere, localiza la primera decisión distinta. Si no puedes editar tablero, revisa permiso; usa maqueta privada en papel.
+A pendiente, B en curso; ninguna es Hecho sin prueba. Repite con tarea C no iniciada.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** evidencia de tarea terminada y dos pendientes..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Project agrupa fichas; vista de tablero muestra columnas de estado; mover tarjeta no demuestra cierre del issue. Si tu resultado difiere, localiza la primera decisión distinta. Si no puedes editar tablero, revisa permiso; usa maqueta privada en papel.
+C→Hecho; A pendiente y B en curso. Si marcas B Hecho por existir borrador, omites comprobación. Repite A probada, C pendiente.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** estado no es prueba; revisar ficha, resultados y alinear sin cerrar prematuramente..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Project agrupa fichas; vista de tablero muestra columnas de estado; mover tarjeta no demuestra cierre del issue. Si tu resultado difiere, localiza la primera decisión distinta. Si no puedes editar tablero, revisa permiso; usa maqueta privada en papel.
+Hay desalineación: issue abierto y prueba ausente; no se acredita solución. Solicita comprobación antes de cerrar o ajustar tablero. Repite issue cerrado sin prueba.
+
+</details>

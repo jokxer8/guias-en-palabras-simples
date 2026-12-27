@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 17
+# Rectifica tu solución · Capítulo 17
 
 [Volver al capítulo](../capitulos/17-resuelve-un-conflicto.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** dejar una sola línea acordada..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Conflicto surge cuando Git no combina cambios automáticamente; marcadores delimitan versiones; resolución exige acuerdo de contenido. Si tu resultado difiere, localiza la primera decisión distinta. Si quedan marcadores visibles o acuerdo ambiguo, no fusionar.
+Hora 12:00 en ambas; conserva solo la línea acordada. Duplicar texto no es necesario. Repite 14:00.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** ambos datos y sin marcadores..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Conflicto surge cuando Git no combina cambios automáticamente; marcadores delimitan versiones; resolución exige acuerdo de contenido. Si tu resultado difiere, localiza la primera decisión distinta. Si quedan marcadores visibles o acuerdo ambiguo, no fusionar.
+Resultado Sala B, Hora 13; comprobar ambos aportes. Elegir rama completa pierde uno. Repite Sala D, Hora 15.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** no inventar; obtener criterio y conservar ramas..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Conflicto surge cuando Git no combina cambios automáticamente; marcadores delimitan versiones; resolución exige acuerdo de contenido. Si tu resultado difiere, localiza la primera decisión distinta. Si quedan marcadores visibles o acuerdo ambiguo, no fusionar.
+No fusionar; solicitar acuerdo de hora y después verificar texto. Quitar conflicto sintáctico no decide cuál es correcta. Repite Sala 1/2 sin acuerdo.
+
+</details>

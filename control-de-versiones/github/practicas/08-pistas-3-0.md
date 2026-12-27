@@ -1,83 +1,95 @@
-# Pistas del capítulo 08 · revisión 3.0
+# Pistas · Capítulo 08
 
 [Volver al capítulo](../capitulos/08-github-actions.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Workflow es flujo definido en YAML; evento activa; job agrupa steps; runner ejecuta; indentación agrupa claves; logs muestran salida.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Evento inicia una ejecución; job agrupa pasos.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué dispara el flujo del ejemplo?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Relaciona workflow_dispatch con job practica y paso Mostrar el resultado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+evento ... → job ... → paso ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Workflow es flujo definido en YAML; evento activa; job agrupa steps; runner ejecuta; indentación agrupa claves; logs muestran salida.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Skipped no significa success ni failure.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué evidencia produjo el paso Publicar informe?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Usa tabla de tres filas y mira estado y salida antes de concluir.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Preparar: Success; comprobar: Success; publicar: ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Workflow es flujo definido en YAML; evento activa; job agrupa steps; runner ejecuta; indentación agrupa claves; logs muestran salida.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Una ejecución bloqueada por cuota no equivale a flujo fallido durante un paso.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Se observan registros de pasos o solo aviso?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si no aparece ejecución, revisa evento, cuota y permisos, no afirmes prueba.
+Anota aviso, ausencia de run y prueba local propuesta separadamente.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«No inició por ...; comprobación local propuesta ...»
 
 </details>

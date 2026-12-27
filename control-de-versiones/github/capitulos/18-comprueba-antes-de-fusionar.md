@@ -60,9 +60,9 @@ Son tres preguntas distintas: qué rama recibirá el cambio, si el cambio en el 
 
 [← Capítulo 17](17-resuelve-un-conflicto.md) · [Volver al índice](../README.md)
 
-[Siguiente: capítulo 19](19-prepara-instrucciones-para-colaborar.md)
-
 ## Tres retos independientes
+
+Prueba de enlace: Success; comprobación móvil no realizada. En intermedia, check de formato Markdown correcto y enlace docs/ejemplo.md ausente. Difícil: regla de revisión pendiente pese a check Success.
 
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
@@ -84,9 +84,12 @@ Merge está bloqueado por regla de revisión. Decide sin desactivar seguridad. *
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con Actions, conflicto y revisión.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Maqueta: prueba de enlace verde, formato móvil no probado. Separa resultados.
+- 7 días: Check README OK, enlace docs/ejemplo.md apunta a archivo ausente; redacta comentario.
+- 30 días: Revisión obligatoria no existe aunque check verde; decide estado sin tocar protecciones.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 17–18](../EVALUACION-ACUMULATIVA.md#tramo-17-18). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar check, revisión, regla de protección y evidencia faltante y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](17-resuelve-un-conflicto.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 19](19-prepara-instrucciones-para-colaborar.md).

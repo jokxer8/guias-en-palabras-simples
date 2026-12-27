@@ -66,6 +66,21 @@ La tabla combina capítulos disponibles y próximos capítulos en el orden de ap
 
 **Prueba de continuidad:** si el lector se pierde al pasar del issue a una rama, del PR a su historial o de la etiqueta a la entrega, se corrige ese paso antes de ampliar la ruta.
 
-## Evaluación acumulativa 3.0
+## Evaluación acumulativa 3.1
 
 Al terminar cada tramo utiliza la [evaluación acumulativa](EVALUACION-ACUMULATIVA.md). Los nuevos retos de cada capítulo incluyen ayuda gradual y rectificación separadas. La secuencia y total de capítulos se mantienen; publicación, ejecución técnica y validación pedagógica son estados distintos.
+
+
+## Recorrido de comprobación 3.1
+
+Completa el encargo al cerrar cada módulo. Si no puedes resolverlo sin ayuda, vuelve al capítulo correspondiente e intenta el caso alternativo. No se bloquea el acceso a capítulos posteriores.
+
+- [01–04 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-01-04); [inicio del tramo](capitulos/01-repositorio-y-readme.md).
+- [05–06 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-05-06); [inicio del tramo](capitulos/05-github-projects.md).
+- [07–10 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-07-10); [inicio del tramo](capitulos/07-github-packages.md).
+- [11–16 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-11-16); [inicio del tramo](capitulos/11-reportar-un-enlace-roto.md).
+- [17–18 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-17-18); [inicio del tramo](capitulos/17-resuelve-un-conflicto.md).
+- [19–20 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-19-20); [inicio del tramo](capitulos/19-prepara-instrucciones-para-colaborar.md).
+- [21–26 · evaluación](EVALUACION-ACUMULATIVA.md#tramo-21-26); [inicio del tramo](capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md).
+
+[Matriz de conocimientos](MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).

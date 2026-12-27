@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 01
+# Rectifica tu solución · Capítulo 01
 
 [Volver al capítulo](../capitulos/01-repositorio-y-readme.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** dos encabezados muestran niveles distintos..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Repositorio privado limita acceso; README.md es un archivo Markdown; # y ## son niveles de título; Commit changes registra la edición. Si tu resultado difiere, localiza la primera decisión distinta. Si portada no cambia, revisa rama, archivo y si guardaste.
+Un ejemplo válido: # Catálogo de libros; ## Qué encontrarás; «Fichas de préstamos ficticios». Si ambos llevan #, la jerarquía no distingue sección subordinada. Repite catálogo de plantas.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** README visible y commit con mensaje..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Repositorio privado limita acceso; README.md es un archivo Markdown; # y ## son niveles de título; Commit changes registra la edición. Si tu resultado difiere, localiza la primera decisión distinta. Si portada no cambia, revisa rama, archivo y si guardaste.
+Modelo en papel: biblioteca-practica, privado, README explica abrir notas, mensaje «Añade instrucciones de inicio». Si no tienes cuenta, no digas que fue creado. Repite taller ficticio.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** comprobar rama, historial y acceso; no hacer público automáticamente..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Repositorio privado limita acceso; README.md es un archivo Markdown; # y ## son niveles de título; Commit changes registra la edición. Si tu resultado difiere, localiza la primera decisión distinta. Si portada no cambia, revisa rama, archivo y si guardaste.
+La edición está en ensayo, main aún Catálogo. Selecciona ensayo para leerla; comprueba permisos antes de compartir. No cambies visibilidad por ver edición. Repite portada A/B.
+
+</details>

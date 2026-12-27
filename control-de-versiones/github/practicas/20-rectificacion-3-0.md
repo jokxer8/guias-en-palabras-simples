@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 20
+# Rectifica tu solución · Capítulo 20
 
 [Volver al capítulo](../capitulos/20-integra-y-demuestra-tu-entrega.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** tres vínculos y función..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Trazabilidad enlaza problema, cambio y revisión exacta; cierre es distinto de entrega; evidencia de prueba incluye resultado observado. Si tu resultado difiere, localiza la primera decisión distinta. Si informe refiere etiqueta antigua, verifica commit de entrega.
+Issue 1 problema de enlace, PR2 propone solución, A registra modificación. No equivalen a prueba. Repite issue 6, PR7, commit B.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** observado/esperado y enlace fijo..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Trazabilidad enlaza problema, cambio y revisión exacta; cierre es distinto de entrega; evidencia de prueba incluye resultado observado. Si tu resultado difiere, localiza la primera decisión distinta. Si informe refiere etiqueta antigua, verifica commit de entrega.
+Abrir docs/agenda.md desde README B; observado «Lunes 9», esperado igual, resultado correcto en maqueta; no afirmar ejecución real. Repite mapa.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** cambio integrado, entrega no confirmada..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Trazabilidad enlaza problema, cambio y revisión exacta; cierre es distinto de entrega; evidencia de prueba incluye resultado observado. Si tu resultado difiere, localiza la primera decisión distinta. Si informe refiere etiqueta antigua, verifica commit de entrega.
+Cambio integrado B; v1 aún A, no entrega arreglo salvo que etiqueta y archivos lo incluyan. Repite PR2 fusionada C y v2 B.
+
+</details>

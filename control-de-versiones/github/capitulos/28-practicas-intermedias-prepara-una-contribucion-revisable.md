@@ -64,6 +64,8 @@ Si el repositorio no tiene revisión ajena, decir «auto-revisión» evita confu
 
 ## Tres retos independientes
 
+README revisión A sin sección «Uso». En propuesta, docs/guia.md#viejo cambia a docs/guia.md#uso (encabezado Uso existe). El comentario pide pantallas adicionales al PR de enlace.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -84,9 +86,12 @@ Comentario pide agregar pantallas fuera de objetivo; responde sin alterar plan. 
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con reporte, propuesta y revisión.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Ficha para sección de instalación ausente del README de maqueta; redacta criterio y ruta.
+- 7 días: Propuesta cambia enlace mapa.md→docs/mapa.md y ancla #uso; registra comprobación.
+- 30 días: Comentario solicita tres pantallas fuera de alcance; redacta respuesta respetando autorización.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluaciones por tramos](../EVALUACION-ACUMULATIVA.md). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 29](29-practicas-dificiles-entrega-y-corrige-una-version.md).

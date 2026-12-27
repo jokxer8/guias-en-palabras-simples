@@ -74,6 +74,8 @@ En Code, abre la etiqueta v0.1.0 y sigue el enlace del README a la lista.
 
 ## Tres retos independientes
 
+Maqueta revisión A corrige enlace de agenda. Para la intermedia A tiene README y B añade manual.md. Para la difícil solo hay constancia de prueba en escritorio, ninguna en móvil.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -94,9 +96,12 @@ Notas prometen soporte móvil sin prueba; corrige borrador y justifica. **Acepta
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con historial y entrega.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Redacta nota v0.2 para «Corrige enlace a mapa» indicando prueba.
+- 7 días: A contiene lista; B agrega manual.md; selecciona revisión que debería recibir etiqueta para incluir manual.
+- 30 días: Notas anuncian «probado en móvil» pero solo existe prueba de escritorio. Reescribe la limitación.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 05–06](../EVALUACION-ACUMULATIVA.md#tramo-05-06). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar release, etiqueta, revisión exacta y notas verificables y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](05-github-projects.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 07](07-github-packages.md).

@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 24
+# Rectifica tu solución · Capítulo 24
 
 [Volver al capítulo](../capitulos/24-comprueba-documentacion-al-abrir-una-propuesta.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** contenido pasa, vacío y ausente fallan..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** YAML usa sangría; `test -s` comprueba existencia con contenido; `$?` lee salida anterior; `permissions` limita acceso. Si tu resultado difiere, localiza la primera decisión distinta. Si falla checkout, la prueba de archivo no se ejecutó; revisar causa.
+Ausente y vacío→1; no vacío→0. Código 0 no indica contenido correcto, solo regla tamaño. Repite archivo de 10 bytes.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** comprobación de contenido falló..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** YAML usa sangría; `test -s` comprueba existencia con contenido; `$?` lee salida anterior; `permissions` limita acceso. Si tu resultado difiere, localiza la primera decisión distinta. Si falla checkout, la prueba de archivo no se ejecutó; revisar causa.
+Se ejecutó y falló regla de archivo no vacío; revisar existencia y tamaño para distinguir causas. No afirmar ambas a la vez. Repite archivo ausente.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** test pendiente; diagnosticar checkout con mínimo acceso y prueba local separada..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** YAML usa sangría; `test -s` comprueba existencia con contenido; `$?` lee salida anterior; `permissions` limita acceso. Si tu resultado difiere, localiza la primera decisión distinta. Si falla checkout, la prueba de archivo no se ejecutó; revisar causa.
+Test no ejecutado. No afirmar tamaño; usa carpeta de práctica propia, compara ruta/tamaño y registra prueba local aparte. No eleves permisos. Repite checkout fallo de red.
+
+</details>

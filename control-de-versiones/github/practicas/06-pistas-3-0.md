@@ -1,83 +1,95 @@
-# Pistas del capítulo 06 · revisión 3.0
+# Pistas · Capítulo 06
 
 [Volver al capítulo](../capitulos/06-tu-primera-release.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Tag o etiqueta señala commit; Release presenta esa versión y notas; borrador no publicado; adjuntos no prueban validez.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Notas describen qué entrega una versión.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué cambio ficticio comprobaría el lector?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Datos: revisión A, arreglo de enlace a agenda; expresa evidencia.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+v0.1.0: corrige enlace a agenda; prueba ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Tag o etiqueta señala commit; Release presenta esa versión y notas; borrador no publicado; adjuntos no prueban validez.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Etiqueta debe apuntar al registro que contiene el contenido anunciado.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+A no tiene manual y B sí; cuál necesitas?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Compara lista de archivos de A y B; apunta borrador al elegido.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+revisión A: README; B: README y manual.md; etiqueta ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Tag o etiqueta señala commit; Release presenta esa versión y notas; borrador no publicado; adjuntos no prueban validez.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Las notas no sustituyen una prueba real.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Hay evidencia de móvil o solo de escritorio?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si etiqueta apunta a revisión previa, detén publicación.
+Separa cambio realizado, prueba efectuada y pendiente.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Revisado en escritorio; móvil ...»
 
 </details>

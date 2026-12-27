@@ -53,6 +53,8 @@ La ficha del capítulo 11 describe el fallo. Tu rama permite cambiar un solo enl
 
 ## Tres retos independientes
 
+Diff ficticio: README cambia guia.md (ausente) a docs/guia.md (existente). Para comentar, README línea 8 apunta agenda.md, pero la lista tiene docs/agenda.md. En el difícil hay además dos archivos de estilo modificados no mencionados en el issue.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -73,9 +75,12 @@ PR arregla enlace e introduce cambios sin relación; decide. **Aceptación:** Cl
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con reporte, diff y propuesta.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: PR cambia docs/a.md por docs/b.md; comprueba qué destino existe.
+- 7 días: Escribe comentario si la ruta apunta a mapa.md, pero archivo está en docs/mapa.md.
+- 30 días: PR corrige enlace y cambia estilo de 5 archivos no solicitados. Decide sin aprobación ficticia.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 11–16](../EVALUACION-ACUMULATIVA.md#tramo-11-16). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 13](13-enlace-permanente.md).

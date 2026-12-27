@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 12
+# Rectifica tu solución · Capítulo 12
 
 [Volver al capítulo](../capitulos/12-revisar-un-cambio-pequeno.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** comprobar enlace y diferencia..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Diff indica líneas añadidas/retiradas; revisión comprueba alcance; cierre de issue requiere criterio, no solo cambio de texto. Si tu resultado difiere, localiza la primera decisión distinta. Si diff incluye modificaciones no relacionadas, detén y separa.
+Aceptar alcance de ruta solo tras comprobar docs/guia.md en revisión propuesta. No basta diff si destino no existe. Repite docs/mapa.md.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** cita archivo, línea y resultado..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Diff indica líneas añadidas/retiradas; revisión comprueba alcance; cierre de issue requiere criterio, no solo cambio de texto. Si tu resultado difiere, localiza la primera decisión distinta. Si diff incluye modificaciones no relacionadas, detén y separa.
+«README línea 8: agenda.md no existe en revisión; docs/agenda.md sí. Abre enlace para reproducir; esperado agenda». No afirmes revisar todo. Repite otro destino.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** separar alcance, repetir prueba y no afirmar revisión externa..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Diff indica líneas añadidas/retiradas; revisión comprueba alcance; cierre de issue requiere criterio, no solo cambio de texto. Si tu resultado difiere, localiza la primera decisión distinta. Si diff incluye modificaciones no relacionadas, detén y separa.
+Pide retirar o separar estilos de la PR de enlace; documenta ruta verificada y alcance pendiente. No apruebes por un cambio correcto. Repite cambio de licencia no relacionado.
+
+</details>

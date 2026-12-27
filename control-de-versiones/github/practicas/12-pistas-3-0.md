@@ -1,83 +1,95 @@
-# Pistas del capítulo 12 · revisión 3.0
+# Pistas · Capítulo 12
 
 [Volver al capítulo](../capitulos/12-revisar-un-cambio-pequeno.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Diff indica líneas añadidas/retiradas; revisión comprueba alcance; cierre de issue requiere criterio, no solo cambio de texto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Diff muestra qué línea cambia y qué no.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Existe destino nuevo docs/guia.md?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Maqueta: antes enlace guia.md ausente; después docs/guia.md existe.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+− enlace anterior; + enlace ...; prueba abrir...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Diff indica líneas añadidas/retiradas; revisión comprueba alcance; cierre de issue requiere criterio, no solo cambio de texto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Comentario localiza hallazgo y propone comprobación repetible.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuál línea trae un destino incorrecto?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Modelo: README línea 8, apunta agenda.md, archivo docs/agenda.md.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Línea 8: ...; reproduce desde ...; esperado ...»
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Diff indica líneas añadidas/retiradas; revisión comprueba alcance; cierre de issue requiere criterio, no solo cambio de texto.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Cambios ajenos dificultan revisar y aislar errores.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué modificaciones no satisfacen el issue de enlace?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si diff incluye modificaciones no relacionadas, detén y separa.
+Ficha diff: README enlace corregido, dos estilos cambiados.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Mantener ...; separar cambios de ...
 
 </details>

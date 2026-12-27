@@ -83,6 +83,8 @@ Si no ves **Run workflow**, comprueba que el archivo llegó a la rama predetermi
 
 ## Tres retos independientes
 
+Registro fácil: localizar guía.md → Failure «archivo no existe»; resumen posterior Skipped. Intermedia: preparación Failure «permiso denegado» y prueba Skipped. Difícil: run A checkout Failure, test Skipped; run B checkout Success, test Failure «dato vacío».
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -103,9 +105,12 @@ Dos ejecuciones: una falla antes de validar; otra falla por dato vacío. Redacta
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con workflow, job y step.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Interpreta log «docs/mapa.md no existe», paso final omitido.
+- 7 días: Registro checkout OK, preparación «permission denied», prueba Skipped; localiza el primer fallo.
+- 30 días: Dos ejecuciones: A checkout falla sin prueba, B checkout OK test -s falla archivo vacío. Escribe informes separados.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 07–10](../EVALUACION-ACUMULATIVA.md#tramo-07-10). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 10](10-respuestas-en-discussions.md).

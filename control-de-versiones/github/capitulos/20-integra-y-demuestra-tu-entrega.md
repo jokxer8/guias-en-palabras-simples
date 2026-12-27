@@ -49,9 +49,9 @@ Una versión referencia una revisión; no prueba por sí sola que el enlace func
 
 **Fuente de consulta:** [Documentación de GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
 
-[Siguiente: 21 · Agrupa trabajo para una entrega con hitos](21-agrupa-trabajo-para-una-entrega-con-hitos.md)
-
 ## Tres retos independientes
+
+Issue 1 describe enlace; PR2 propone; commit A lo registra. Para el informe revisión B, ruta docs/agenda.md, contenido esperado «Lunes 9»; la maqueta muestra ese mismo texto. Release v1 apunta A, PR fusionado en B.
 
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
@@ -73,9 +73,12 @@ PR fusionado pero Release anterior; decide estado. **Aceptación:** Clasifica po
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con issue, PR y permalink.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Relaciona issue 4, PR5 y commit C en una ficha de corrección de mapa.
+- 7 días: Informe de prueba: revisión abc y enlace docs/mapa.md abre contenido «Ruta». Escribe observado/esperado.
+- 30 días: PR fusionado en B, Release v1 apunta A. Determina qué versión está entregada.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 19–20](../EVALUACION-ACUMULATIVA.md#tramo-19-20). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar trazabilidad issue, pr, commit, prueba y release y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](19-prepara-instrucciones-para-colaborar.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 21](21-agrupa-trabajo-para-una-entrega-con-hitos.md).

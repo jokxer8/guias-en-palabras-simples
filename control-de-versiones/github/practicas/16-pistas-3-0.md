@@ -1,83 +1,95 @@
-# Pistas del capítulo 16 · revisión 3.0
+# Pistas · Capítulo 16
 
 [Volver al capítulo](../capitulos/16-plantilla-para-reportar-errores.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Plantilla Markdown define preguntas y estructura; .github/ISSUE_TEMPLATE aloja plantillas; `---` delimita metadatos YAML si se usan.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Tres campos permiten recuperar contexto mínimo.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué necesita reproducir quien no vio el fallo?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Escribe lugar/revisión, pasos/observado, esperado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+1. Ruta y revisión; 2. pasos y resultado; 3. ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Plantilla Markdown define preguntas y estructura; .github/ISSUE_TEMPLATE aloja plantillas; `---` delimita metadatos YAML si se usan.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+La versión publicada y revisión de código pueden diferir.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Dónde buscarías el número de versión y hash sin credencial?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Ejemplo: versión v1.0, revisión abc, ruta README#agenda; pide esos campos.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+versión ...; revisión ...; pasos ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Plantilla Markdown define preguntas y estructura; .github/ISSUE_TEMPLATE aloja plantillas; `---` delimita metadatos YAML si se usan.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Contraseña no es dato de diagnóstico válido.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué mensaje de error se puede conservar sin clave?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si plantilla no aparece, comprueba ubicación/ramas y formato.
+Sustituye campo secreto por versión, operación y texto sin token.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Eliminar contraseña; agregar «mensaje sanitizado ...»
 
 </details>

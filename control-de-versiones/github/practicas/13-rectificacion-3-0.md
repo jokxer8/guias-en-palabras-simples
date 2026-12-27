@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 13
+# Rectifica tu solución · Capítulo 13
 
 [Volver al capítulo](../capitulos/13-enlace-permanente.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** hash fija revisión..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Permalink fija identificador de commit; URL de rama cambia con nuevos registros; enlace no modifica permisos. Si tu resultado difiere, localiza la primera decisión distinta. Si link permanente falla para otro lector, verifica permisos.
+main referencia actual; abc123 identifica revisión concreta en maqueta. No garantiza acceso de otra persona. Repite hash def456.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** dos versiones visibles y permiso comprobado..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Permalink fija identificador de commit; URL de rama cambia con nuevos registros; enlace no modifica permisos. Si tu resultado difiere, localiza la primera decisión distinta. Si link permanente falla para otro lector, verifica permisos.
+En maqueta, A conserva Sala 1, B Sala 2; evidencia de cambio dialogada. Si ambas apuntan main, no conservan antes. Repite Hora 7→8.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** usar permalink y contexto; acceso privado se conserva..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Permalink fija identificador de commit; URL de rama cambia con nuevos registros; enlace no modifica permisos. Si tu resultado difiere, localiza la primera decisión distinta. Si link permanente falla para otro lector, verifica permisos.
+Ubicar commit de error y enlace permanente autorizado, conservar pasos y revisión; si no hay hash, declararlo pendiente. No publicar archivo privado. Repite error no reproducible.
+
+</details>

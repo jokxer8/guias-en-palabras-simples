@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 27
+# Rectifica tu solución · Capítulo 27
 
 [Volver al capítulo](../capitulos/27-practicas-faciles-sigue-el-rastro-de-un-cambio.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** comprobar criterio del issue..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Ficha abierta y cambio fusionado son estados diferentes; Release señala versión; paquete puede no existir. Si tu resultado difiere, localiza la primera decisión distinta. Si estados parecen contradictorios, verifica revisiones en vez de inferir.
+Comprueba ruta en revisión integrada y registra resultado antes de cierre. No confundir integración con validación. Repite issue 9.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** archivo no está en Release 1..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Ficha abierta y cambio fusionado son estados diferentes; Release señala versión; paquete puede no existir. Si tu resultado difiere, localiza la primera decisión distinta. Si estados parecen contradictorios, verifica revisiones en vez de inferir.
+Release v1 entrega A sin manual; B integrado no lo añade retroactivamente. Comprueba destino de etiqueta. Repite v2 y apéndice.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** organización no prueba entrega; contrastar tag y contenido..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Ficha abierta y cambio fusionado son estados diferentes; Release señala versión; paquete puede no existir. Si tu resultado difiere, localiza la primera decisión distinta. Si estados parecen contradictorios, verifica revisiones en vez de inferir.
+Gestión marcada completa; versión v1 A no prueba B. Leer lista y contenido de etiqueta antes de anunciar. Repite tag ausente.
+
+</details>

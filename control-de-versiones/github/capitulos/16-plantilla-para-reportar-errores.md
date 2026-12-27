@@ -72,9 +72,9 @@ about: Explica cómo reproducir un fallo y qué debería pasar.
 
 [GitHub Docs: configurar plantillas de issues](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
 
-[Siguiente: capítulo 17 →](17-resuelve-un-conflicto.md)
-
 ## Tres retos independientes
+
+Maqueta README#agenda ausente en versión v1.0 revisión abc. El formulario incluye un campo contraseña; no introduzcas credenciales reales.
 
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
@@ -96,9 +96,12 @@ Plantilla pide contraseña para diagnosticar; corrige. **Aceptación:** Elimina 
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con issue reproducible.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Diseña tres campos para reportar enlace de calendario roto con versión y esperado.
+- 7 días: Plantilla pide revisión y versión del manual sin datos personales; rellena ejemplo A, v1.
+- 30 días: Formulario pide contraseña, URL privada y captura con token. Sustituye por datos sanitizados útiles.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 11–16](../EVALUACION-ACUMULATIVA.md#tramo-11-16). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar plantilla de issue, campos no sensibles y criterio y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](11-reportar-un-enlace-roto.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 17](17-resuelve-un-conflicto.md).

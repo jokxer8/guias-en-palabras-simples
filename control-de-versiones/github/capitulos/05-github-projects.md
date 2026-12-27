@@ -65,6 +65,8 @@ El **issue** dice qué hay que hacer y guarda la conversación. El **tablero** m
 
 ## Tres retos independientes
 
+Datos: A sin iniciar, B ya se trabaja, C enlace comprobado. En la difícil hay tarjeta Hecho, issue abierto y ninguna evidencia de prueba.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -85,9 +87,12 @@ Tarjeta Hecho, issue abierto y prueba ausente: identifica incoherencia. **Acepta
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con tarea y estado.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Clasifica tres tarjetas: informe sin empezar, nota en revisión y enlace verificado.
+- 7 días: Tablero: issue 8 abierto sin prueba, issue 9 cerrado probado, issue 10 en curso. Decide estados y documenta criterio.
+- 30 días: Tarjeta «Hecho» muestra captura vieja y prueba nueva falla. Explica qué estado corregirías y por qué.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 05–06](../EVALUACION-ACUMULATIVA.md#tramo-05-06). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 06](06-tu-primera-release.md).

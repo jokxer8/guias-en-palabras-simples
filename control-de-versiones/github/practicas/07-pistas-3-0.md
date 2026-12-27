@@ -1,83 +1,95 @@
-# Pistas del capítulo 07 · revisión 3.0
+# Pistas · Capítulo 07
 
 [Volver al capítulo](../capitulos/07-github-packages.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Paquete es artefacto distribuible, versión identifica edición, visibilidad indica quién accede; registro aloja paquete; no requiere instalar.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Package es artefacto distribuible, Release agrupa versión y notas.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué ficha contiene un paquete instalable y cuál texto de entrega?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Separa datos: paquete libreta 1.0 y notas v1.0.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Ficha paquete: nombre, versión; Release: ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Paquete es artefacto distribuible, versión identifica edición, visibilidad indica quién accede; registro aloja paquete; no requiere instalar.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Nombre y versión no bastan si propietario o licencia difieren.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué licencia y versión están declaradas?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Maqueta: fichas, 0.2, EquipoA, MIT; compara con 0.1 EquipoA.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+nombre ...; versión ...; propietario ...; licencia ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Paquete es artefacto distribuible, versión identifica edición, visibilidad indica quién accede; registro aloja paquete; no requiere instalar.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Un token nunca se comparte en comentario.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+El propietario coincide con EquipoA esperado?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si nombre similar pertenece a otro autor, verifica propietario y origen antes de instalar.
+Confirma origen y documentación; detén instalación si nombre parecido.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Esperado EquipoA; observado EquipoX; petición credencial ...
 
 </details>

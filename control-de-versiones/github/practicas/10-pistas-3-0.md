@@ -1,83 +1,95 @@
-# Pistas del capítulo 10 · revisión 3.0
+# Pistas · Capítulo 10
 
 [Volver al capítulo](../capitulos/10-respuestas-en-discussions.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Discussion conversación comunitaria; respuesta marcada indica elección del hilo, no garantía técnica; cita versión y fuente.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Una solución marcada pertenece a una pregunta y contexto.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Quién formuló duda y cuál comentario fue marcado?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Maqueta Ana pregunta sobre log; Beto sugiere revisión; Carla propone Summary y aparece aceptada.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Pregunta: Ana; comentario ...; marcada ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Discussion conversación comunitaria; respuesta marcada indica elección del hilo, no garantía técnica; cita versión y fuente.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Las versiones pueden cambiar procedimientos.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué respuesta se refiere a tu versión concreta?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos: A versión 1; B versión 2; consulta documentación versionada, no solo fecha.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+respuesta compatible: ...; fuente pertinente: documentación de versión...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Discussion conversación comunitaria; respuesta marcada indica elección del hilo, no garantía técnica; cita versión y fuente.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+La aceptación no vuelve segura una instrucción.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué perjuicio tendría compartir token?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si respuesta contradice documentación, verifica contexto/versión antes de aplicar.
+Redacta pregunta con redacción y mensaje de error sin credenciales.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Tengo error de permisos al ...; oculté credenciales; cómo revisar ...?»
 
 </details>

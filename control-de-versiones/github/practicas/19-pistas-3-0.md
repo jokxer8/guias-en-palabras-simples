@@ -1,83 +1,95 @@
-# Pistas del capítulo 19 · revisión 3.0
+# Pistas · Capítulo 19
 
 [Volver al capítulo](../capitulos/19-prepara-instrucciones-para-colaborar.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-CONTRIBUTING explica contribuciones; requisitos, pasos y pruebas orientan; no concede permisos ni garantiza aceptación.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Guía indica ruta y criterio de reporte.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué datos mínimos ayudan al mantenedor?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Modelo ruta, revisión, pasos, esperado; excluye credenciales.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Abre issue con ...; no compartas ...»
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-CONTRIBUTING explica contribuciones; requisitos, pasos y pruebas orientan; no concede permisos ni garantiza aceptación.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Una prueba repetible identifica revisión y condición observada.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué debe ver otra persona al abrir ruta?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Maqueta enlace docs/guia.md en PR 4; conserva ruta y resultado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Prueba: abrir README; seleccionar ...; esperado ...; evidencia ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-CONTRIBUTING explica contribuciones; requisitos, pasos y pruebas orientan; no concede permisos ni garantiza aceptación.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+No ejecutar por plataforma significa limitación, no error automático.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué sí pudo comprobar la persona?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si no puede probar, documenta alternativa y estado pendiente.
+Registra revisión documental, Windows pendiente y alternativa autorizada.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Documento revisado en ...; ejecución ... pendiente»
 
 </details>

@@ -1,83 +1,95 @@
-# Pistas del capítulo 22 · revisión 3.0
+# Pistas · Capítulo 22
 
 [Volver al capítulo](../capitulos/22-crea-una-plantilla-para-propuestas-de-cambio.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`.github/pull_request_template.md` es ruta convencional; Markdown agrupa preguntas con encabezados; rellenar no implica ejecutar prueba.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+PR debe permitir valorar alcance y reproducibilidad.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué tres cosas preguntaría el revisor?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Organiza campos motivo, cambio y prueba.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Propósito: ...; modificación ...; prueba ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`.github/pull_request_template.md` es ruta convencional; Markdown agrupa preguntas con encabezados; rellenar no implica ejecutar prueba.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Referencia y resultado indican si es plan o comprobación.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué issue y revisión ficticia corresponden?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos issue 2, revisión abc, corrección agenda→docs/agenda; prueba solo prevista.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Issue 2; revisión abc; prueba prevista: ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-`.github/pull_request_template.md` es ruta convencional; Markdown agrupa preguntas con encabezados; rellenar no implica ejecutar prueba.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Una casilla marcada sin ejecución confunde evidencia.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Cómo debe informar quien no pudo ejecutar?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si formulario no carga, comprueba ruta y rama predeterminada.
+Propón estados «realizada, no realizada y motivo», revisión y entorno.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Prueba ...; estado ...; motivo ...
 
 </details>

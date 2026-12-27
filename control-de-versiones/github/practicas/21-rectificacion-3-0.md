@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 21
+# Rectifica tu solución · Capítulo 21
 
 [Volver al capítulo](../capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** alcance diferenciado..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Milestone agrupa issues/PR para objetivo; progreso depende de fichas cerradas; no crea etiqueta ni publicación. Si tu resultado difiere, localiza la primera decisión distinta. Si hito 100% y prueba pendiente, revisar criterio y estado.
+0.1 portada y enlace, 0.2 búsqueda, según objetivos indicados; no inventes fechas. Repite hito 1 documentación y 2 rendimiento.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** dos de tres cerradas; restante identificada..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Milestone agrupa issues/PR para objetivo; progreso depende de fichas cerradas; no crea etiqueta ni publicación. Si tu resultado difiere, localiza la primera decisión distinta. Si hito 100% y prueba pendiente, revisar criterio y estado.
+2/3 cerradas; queda probar enlace de ficha 3. No afirmar que ya se publicó. Repite una cerrada y dos abiertas.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** tareas cerradas; Release pendiente de comprobar..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Milestone agrupa issues/PR para objetivo; progreso depende de fichas cerradas; no crea etiqueta ni publicación. Si tu resultado difiere, localiza la primera decisión distinta. Si hito 100% y prueba pendiente, revisar criterio y estado.
+Trabajo del hito cerrado, entrega no comprobada; verificar etiqueta/Release y contenido antes de anunciar. Repite etiqueta antigua.
+
+</details>

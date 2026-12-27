@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 10
+# Rectifica tu solución · Capítulo 10
 
 [Volver al capítulo](../capitulos/10-respuestas-en-discussions.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** identifica marcado sin inferir exactitud..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Discussion conversación comunitaria; respuesta marcada indica elección del hilo, no garantía técnica; cita versión y fuente. Si tu resultado difiere, localiza la primera decisión distinta. Si respuesta contradice documentación, verifica contexto/versión antes de aplicar.
+Ana pregunta; Beto comentario sin aceptación; Carla marcada, no prueba que funcione en cualquier revisión. Repite otra pregunta.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** distingue versión y evidencia..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Discussion conversación comunitaria; respuesta marcada indica elección del hilo, no garantía técnica; cita versión y fuente. Si tu resultado difiere, localiza la primera decisión distinta. Si respuesta contradice documentación, verifica contexto/versión antes de aplicar.
+Si se trabaja en versión 2, B es candidata; comprueba documentación oficial específica (no afirmar éxito por aceptación). Repite versión 3 sin respuesta.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** no seguir; protege credencial y consulta guía oficial..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Discussion conversación comunitaria; respuesta marcada indica elección del hilo, no garantía técnica; cita versión y fuente. Si tu resultado difiere, localiza la primera decisión distinta. Si respuesta contradice documentación, verifica contexto/versión antes de aplicar.
+No publiques token. Reporta alcance, versión y mensaje sanitizado; consulta docs oficiales de credenciales. Si ya expuesto, sigue procedimiento autorizado de revocación. Repite clave de acceso.
+
+</details>

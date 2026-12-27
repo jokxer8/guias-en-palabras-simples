@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 29
+# Rectifica tu solución · Capítulo 29
 
 [Volver al capítulo](../capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** paso ejecutado, fallo real..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Código de salida, ejecución y commit son diferentes; resultado verde no certifica otra revisión; borrador no publicado. Si tu resultado difiere, localiza la primera decisión distinta. Si ejecución verde pertenece a otro commit, no usarla como evidencia.
+Se ejecutó test y falló por vacío, no por checkout. No atribuyas a otros pasos. Repite fichero ausente.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** nuevo commit y check correspondiente..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Código de salida, ejecución y commit son diferentes; resultado verde no certifica otra revisión; borrador no publicado. Si tu resultado difiere, localiza la primera decisión distinta. Si ejecución verde pertenece a otro commit, no usarla como evidencia.
+Agrega contenido acordado, prueba B y registra salida, además de leer texto esperado; test tamaño no comprueba significado. No simular run. Repite «Sala 4».
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** trazabilidad completa, referencias coherentes y pendientes explícitos..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Código de salida, ejecución y commit son diferentes; resultado verde no certifica otra revisión; borrador no publicado. Si tu resultado difiere, localiza la primera decisión distinta. Si ejecución verde pertenece a otro commit, no usarla como evidencia.
+A falló; B corrige y tiene prueba de maqueta/real según evidencia; tag A aún no incluye B. No publicar ni afirmar entrega sin autorización y comprobación. Repite nueva tag C con pruebas pendientes.
+
+</details>

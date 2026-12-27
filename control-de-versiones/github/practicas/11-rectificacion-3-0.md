@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 11
+# Rectifica tu solución · Capítulo 11
 
 [Volver al capítulo](../capitulos/11-reportar-un-enlace-roto.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** ruta, observado, esperado y paso reproducible..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Enlace roto puede ser ruta incorrecta o destino inaccesible; reproducir es repetir mismos pasos; criterio cita ruta y resultado. Si tu resultado difiere, localiza la primera decisión distinta. Si enlace abre para autor pero no lector, revisa visibilidad sin hacer público.
+«En A, abrir guía.zip desde README → no encontrado; esperado descargar guía ficticia». Sin revisión se dificulta reproducir. Repite mapa.zip.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** registrar rama y ruta concreta..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Enlace roto puede ser ruta incorrecta o destino inaccesible; reproducir es repetir mismos pasos; criterio cita ruta y resultado. Si tu resultado difiere, localiza la primera decisión distinta. Si enlace abre para autor pero no lector, revisa visibilidad sin hacer público.
+Main falla (destino ausente), ensayo abre; cita ambas referencias. No declares arreglado main. Repite notas.md.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** permiso no equivale a archivo roto; solicitar acceso según política..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Enlace roto puede ser ruta incorrecta o destino inaccesible; reproducir es repetir mismos pasos; criterio cita ruta y resultado. Si tu resultado difiere, localiza la primera decisión distinta. Si enlace abre para autor pero no lector, revisa visibilidad sin hacer público.
+Candidato: diferencia de permisos, no borrar ni hacer público. El propietario autorizado puede revisar acceso; el invitado no debe evadirlo. Repite enlace de manuscrito.
+
+</details>

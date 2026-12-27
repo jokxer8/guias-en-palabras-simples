@@ -60,6 +60,8 @@ flowchart LR
 
 ## Tres retos independientes
 
+En fácil, README línea 5 enlaza guia.pdf y archivo real se llama guia.md. En intermedia el directorio raíz tiene docs/guia.md y la segunda ubicación es docs/. En difícil se pide aumentar pantallas a un PR de enlace.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -80,9 +82,12 @@ Observación pide cambio fuera de alcance. Decide respuesta. **Aceptación:** Re
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con diff y comentario.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Diff README línea 5 dice mapa.pdf; archivo mapa.md. Redacta comentario preciso.
+- 7 días: Referencia ruta relativa: desde raíz docs/manual.md; desde docs/ manual.md. Compara dónde funciona.
+- 30 días: Comentario pide rediseñar toda portada mientras PR solo corrige enlace. Responde preservando alcance.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 21–26](../EVALUACION-ACUMULATIVA.md#tramo-21-26). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 24](24-comprueba-documentacion-al-abrir-una-propuesta.md).

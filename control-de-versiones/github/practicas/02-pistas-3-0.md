@@ -1,83 +1,95 @@
-# Pistas del capítulo 02 · revisión 3.0
+# Pistas · Capítulo 02
 
 [Volver al capítulo](../capitulos/02-primer-issue.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Issue es ficha numerada para problema o tarea; título describe propósito; criterio de cierre dice cómo verificar; estado abierto no significa en curso.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Un issue describe una necesidad, no prueba que esté arreglada.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuál ruta esperabas abrir desde README?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Ficha: ubicación, pasos, observado, esperado.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Título «Enlace a agenda no abre»; pasos: desde portada abrir ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Issue es ficha numerada para problema o tarea; título describe propósito; criterio de cierre dice cómo verificar; estado abierto no significa en curso.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Corregir y ampliar son necesidades diferentes.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué reporte restablece algo existente y cuál agrega algo nuevo?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Escribe dos fichas con criterios independientes.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Error: enlace agenda→...; Mejora: agregar ejemplos→...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Issue es ficha numerada para problema o tarea; título describe propósito; criterio de cierre dice cómo verificar; estado abierto no significa en curso.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+La frase «no funciona» no explica causa.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué intentó la persona y en qué versión?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si ya hay una ficha del mismo problema, revisa antes de duplicarla.
+Pide ruta, pasos, salida, esperado y entorno sin credenciales.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+¿Desde dónde abriste? ¿Qué viste? ¿Qué esperabas? después criterio...
 
 </details>

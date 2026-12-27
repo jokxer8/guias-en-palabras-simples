@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 18
+# Rectifica tu solución · Capítulo 18
 
 [Volver al capítulo](../capitulos/18-comprueba-antes-de-fusionar.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** solo enlace comprobado..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Comprobación verde confirma solo su prueba; revisión evalúa diff; protección de rama impone reglas; no desactivarlas. Si tu resultado difiere, localiza la primera decisión distinta. Si check no aparece, diferencia no ejecutado, omitido y fallo.
+Enlace comprobado; móvil pendiente, no falla ni éxito registrado. No infieras compatibilidad móvil. Repite escritorio verde y Linux no probado.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** comentario específico y no afirmar todo validado..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Comprobación verde confirma solo su prueba; revisión evalúa diff; protección de rama impone reglas; no desactivarlas. Si tu resultado difiere, localiza la primera decisión distinta. Si check no aparece, diferencia no ejecutado, omitido y fallo.
+Reporta enlace roto en revisión propuesta, comprobación distinta del formato. No recomiendes integración hasta resolver criterio. Repite ancla ausente.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** respetar permiso, solicitar revisión real o dejar pendiente..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Comprobación verde confirma solo su prueba; revisión evalúa diff; protección de rama impone reglas; no desactivarlas. Si tu resultado difiere, localiza la primera decisión distinta. Si check no aparece, diferencia no ejecutado, omitido y fallo.
+No fusionar ni desactivar regla; espera revisión autorizada. Un check positivo no equivale a revisiones. Repite check no iniciado.
+
+</details>

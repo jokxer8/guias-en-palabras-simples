@@ -1,83 +1,95 @@
-# Pistas del capítulo 23 · revisión 3.0
+# Pistas · Capítulo 23
 
 [Volver al capítulo](../capitulos/23-revisa-una-linea-y-responde-con-un-cambio-comprobable.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Comentario en línea se vincula a ubicación; propuesta actualiza diff; comentario resuelto no demuestra aceptación técnica.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Comentario localizado indica línea, problema y prueba.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuál nombre observado no coincide con archivo existente?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Datos README línea 5 «guia.pdf»; lista contiene «guia.md».
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Línea 5: ...; verificar ...»
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Comentario en línea se vincula a ubicación; propuesta actualiza diff; comentario resuelto no demuestra aceptación técnica.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+La ruta relativa depende del punto de inicio.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué referencia funciona desde raíz y cuál desde docs?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Maqueta raíz/docs/guia.md; ruta docs/guia.md desde raíz, guia.md desde docs.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Ubicación raíz + ruta ...; docs + ruta ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Comentario en línea se vincula a ubicación; propuesta actualiza diff; comentario resuelto no demuestra aceptación técnica.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Una solicitud puede quedar fuera del propósito del PR.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Pedir más pantallas satisface la corrección de enlace?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si línea desaparece tras cambio, revisa diff actual y nuevo resultado.
+Anota requisito original y solicitud adicional.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Gracias por observación; este cambio ...; propongo tratar ...»
 
 </details>

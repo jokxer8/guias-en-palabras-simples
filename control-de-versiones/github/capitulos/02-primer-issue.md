@@ -52,6 +52,8 @@ Vuelve a **Issues**. La ficha debe aparecer abierta, con un número como `#1`. �
 
 ## Tres retos independientes
 
+Para el reto fácil, revisión A: README enlaza agenda.md, que no existe. El segundo reporte pide añadir dos ejemplos; no describe el mismo fallo.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -72,9 +74,12 @@ Recibes «no funciona». Escribe preguntas y criterio sin afirmar causa. **Acept
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con README y repositorio privado.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Redacta issue para enlace ficticio a normas.md que devuelve «no encontrado».
+- 7 días: Clasifica issue 5 para enlace roto e issue 6 para nueva sección de ejemplos; redacta criterios distintos.
+- 30 días: Un reporte dice «No abre» al acceder a docs/guia.md, versión A; formula preguntas y una prueba sin inventar causa.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 01–04](../EVALUACION-ACUMULATIVA.md#tramo-01-04). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). [Continuar al capítulo 03](03-primer-commit.md).

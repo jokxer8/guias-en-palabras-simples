@@ -84,6 +84,8 @@ Marca una tarea con [x] cuando la termines. Deja [ ] para las pendientes.
 
 ## Tres retos independientes
 
+En la maqueta base main, rama horario propone «Lunes 9:00». Issue 2: agenda.md no existe, docs/agenda.md sí. PR 4 cambia la ruta. En el difícil, el formulario muestra base ensayo y compare main, pero se quiere entregar a main.
+
 Usa papel o maqueta; si ya tienes acceso y permiso, un repositorio privado propio. No uses servicios de pago, proyectos ajenos ni datos privados. Entrega ficha, maqueta o evidencia de práctica. Registra tu predicción y contrástala con el resultado; justifica la decisión.
 
 ### Fácil · reconoce
@@ -104,9 +106,12 @@ Propuesta apunta en sentido contrario; explica corrección sin publicar. **Acept
 
 ### Autoevaluación y repaso
 
-- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
-- 24 horas: repite el reto fácil con un dato o nombre distinto.
-- 7 días: combina el caso intermedio con issue y commit.
-- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+- Hoy: registra autonomía 0 (todavía no), 1 (con solución), 2 (con pistas), 3 (sin ayuda) o 4 (resuelve, explica y adapta). Si faltó herramienta, anota por separado la práctica no ejecutada.
+- 24 horas: Dibuja PR ensayo→main que agrega Sala 2, incluyendo los dos nombres.
+- 7 días: Issue 4 pide corregir docs/notas.md; liga propuesta 9 y comprueba destino en maqueta.
+- 30 días: PR muestra base ensayo y compare main cuando se quiere entregar a main. Corrige dirección en papel y explica qué evidencia cambia.
 
 **Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
+
+
+**Recorrido de comprobación:** [Evaluación 01–04](../EVALUACION-ACUMULATIVA.md#tramo-01-04). [Rúbrica de evaluación](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Antes de continuar, demuestra que puedes aplicar rama de origen, base, pr y prueba de cambio y recuperar lo aprendido en este tramo sin abrir primero la respuesta. Si necesitas refuerzo, vuelve al [inicio del tramo](01-repositorio-y-readme.md) y repite el caso de recuperación; registra la ayuda. [Continuar al capítulo 05](05-github-projects.md).

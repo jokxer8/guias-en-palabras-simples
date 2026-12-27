@@ -1,23 +1,32 @@
-# Rectifica los retos del capítulo 15
+# Rectifica tu solución · Capítulo 15
 
 [Volver al capítulo](../capitulos/15-compara-dos-versiones.md)
 
-Consulta después de intentar y compara tu evidencia; no equivale a resolver sin ayuda.
+Consulta después de intentar. Las comprobaciones descritas son resultados modelo; no representan ejecución individual.
 
 ## Fácil · reconoce
 
-**Resultado:** B añadido..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Comparar base y compare muestra diferencias entre dos revisiones; invertirlas invierte sentido; revisión identifica punto. Si tu resultado difiere, localiza la primera decisión distinta. Si lista de archivos parece inversa, verifica orden base/compare.
+B añadido; A conservado (si contenido igual); nada retirado. No etiquetes A modificado solo por existir en ambos. Repite v1 {C}, v2 {B,C}.
+
+</details>
 
 ## Intermedia · transfiere
 
-**Resultado:** anota cada tipo de diferencia..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Comparar base y compare muestra diferencias entre dos revisiones; invertirlas invierte sentido; revisión identifica punto. Si tu resultado difiere, localiza la primera decisión distinta. Si lista de archivos parece inversa, verifica orden base/compare.
+Nota modificada, mapa añadido; identifica base A y compare B. Si inviertes dirección, añadido pasa a retirado; revisa sentido. Repite nueva ruta.
+
+</details>
 
 ## Difícil · decide
 
-**Resultado:** comprobar etiqueta y ruta; no afirmar entrega hasta verificar..
+<details>
+<summary>Ver razonamiento, error y comprobación</summary>
 
-**Razón y comprobación:** Comparar base y compare muestra diferencias entre dos revisiones; invertirlas invierte sentido; revisión identifica punto. Si tu resultado difiere, localiza la primera decisión distinta. Si lista de archivos parece inversa, verifica orden base/compare.
+No afirmar manual entregado. Puede existir desde versión previa, pero no se sabe sin leer destino; comprueba etiqueta y contenido. Repite «nuevo catálogo».
+
+</details>

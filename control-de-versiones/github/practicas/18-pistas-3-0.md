@@ -1,83 +1,95 @@
-# Pistas del capítulo 18 · revisión 3.0
+# Pistas · Capítulo 18
 
 [Volver al capítulo](../capitulos/18-comprueba-antes-de-fusionar.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Comprobación verde confirma solo su prueba; revisión evalúa diff; protección de rama impone reglas; no desactivarlas.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Un check confirma lo que realmente ejecutó.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Qué prueba está verde y cuál no existe?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Ficha enlace Success, móvil sin ejecución; dos filas.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Enlace: correcto; móvil: ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Comprobación verde confirma solo su prueba; revisión evalúa diff; protección de rama impone reglas; no desactivarlas.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Un check puede comprobar una regla diferente al fallo que ves.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué ruta demuestra problema aunque el check esté verde?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos: formato Markdown correcto, docs/ejemplo.md ausente; reproduce en PR.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Check de formato OK; abrir ... devuelve ...»
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Comprobación verde confirma solo su prueba; revisión evalúa diff; protección de rama impone reglas; no desactivarlas.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Protección exige revisión válida; no es un fallo del contenido.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué requisito sigue pendiente pese al check?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si check no aparece, diferencia no ejecutado, omitido y fallo.
+Registra check, revisión y política sin hacer cambios.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+check: Success; revisión: pendiente; integración ...
 
 </details>

@@ -1,83 +1,95 @@
-# Pistas del capítulo 21 · revisión 3.0
+# Pistas · Capítulo 21
 
 [Volver al capítulo](../capitulos/21-agrupa-trabajo-para-una-entrega-con-hitos.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Milestone agrupa issues/PR para objetivo; progreso depende de fichas cerradas; no crea etiqueta ni publicación.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Hito agrupa por objetivo de versión.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuáles fichas corresponden a primera entrega?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Datos: 1 portada,2 enlace 0.1; 3 búsqueda 0.2.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+0.1 = ...; 0.2 = ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Milestone agrupa issues/PR para objetivo; progreso depende de fichas cerradas; no crea etiqueta ni publicación.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Porcentaje de cierre no certifica publicación.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Cuál ficha sigue abierta?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Datos: cerradas 1 y 2, abierta 3 (prueba de enlace).
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+cerradas .../3; pendiente ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Milestone agrupa issues/PR para objetivo; progreso depende de fichas cerradas; no crea etiqueta ni publicación.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Un hito puede estar cerrado aunque etiqueta no exista.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué referencia distinguiría entrega publicada de planificación acabada?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si hito 100% y prueba pendiente, revisar criterio y estado.
+Consulta en maqueta estado hito, existencia de etiqueta y destino.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+Hito: 100%; etiqueta ...; versión ...
 
 </details>

@@ -1,83 +1,95 @@
-# Pistas del capítulo 29 · revisión 3.0
+# Pistas · Capítulo 29
 
 [Volver al capítulo](../capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md)
 
-Abre una pista a la vez. Registra cuánta ayuda necesitaste.
+Intenta cada reto antes de abrir su primera pista. Si necesitas más, abre una a la vez y anota la ayuda utilizada.
 
 ## Fácil · reconoce
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Código de salida, ejecución y commit son diferentes; resultado verde no certifica otra revisión; borrador no publicado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué dato o estado distingue la situación?
+Archivo vacío es condición falsa para test -s aunque exista.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Anota dato, decisión y salida.
+Cuál paso se ejecutó y cuál código muestra?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Dato → regla → salida.
+Datos checkout Success, test Failure código 1, notas.md 0 bytes.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+checkout OK; prueba ...; causa ...
 
 </details>
 
 ## Intermedia · transfiere
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Código de salida, ejecución y commit son diferentes; resultado verde no certifica otra revisión; borrador no publicado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué regla se conserva cuando cambian los datos?
+Una corrección requiere nueva revisión probada.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Separa preparación, acción y comprobación con sus resultados.
+Qué contenido debería existir y qué ID se verifica?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Caso A y B → misma regla → comparación.
+Maqueta notas.md vacío A; B contiene «Hora 9»; repetir test -s en B.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+cambio B: agrega texto; comprobación revisión ...
 
 </details>
 
 ## Difícil · decide
 
-<details><summary>Pista 1 · Regla</summary>
+<details>
+<summary>Pista 1 · Regla</summary>
 
-Código de salida, ejecución y commit son diferentes; resultado verde no certifica otra revisión; borrador no publicado.
-
-</details>
-
-<details><summary>Pista 2 · Pregunta</summary>
-
-Qué evidencia demostraría que la decisión es incorrecta?
+Entrega exige coincidencia de etiqueta y revisión comprobada.
 
 </details>
 
-<details><summary>Pista 3 · Organización</summary>
+<details>
+<summary>Pista 2 · Pregunta</summary>
 
-Escribe criterio, caso límite y primera evidencia.
+Qué versión contiene B frente a etiqueta A?
 
 </details>
 
-<details><summary>Pista 4 · Estructura parcial</summary>
+<details>
+<summary>Pista 3 · Organización</summary>
 
-Hipótesis → prueba mínima → decisión. Si ejecución verde pertenece a otro commit, no usarla como evidencia.
+Ficha fallo A, corrección B, estado prueba B, tag v1 A.
+
+</details>
+
+<details>
+<summary>Pista 4 · Estructura parcial</summary>
+
+«Arreglo ...; prueba ...; entrega ...»
 
 </details>
