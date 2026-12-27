@@ -1,6 +1,6 @@
 # 04 · Decisiones y arreglos
 
-[← Capítulo 03](03-celdas-rangos-y-nombres.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-recorre-filas-y-detecta-la-ultima-fila.md)
+[← Capítulo 03](03-celdas-rangos-y-nombres.md)
 
 **Meta:** Guardar varias cantidades en una sola estructura y clasificar registros según una condición.
 
@@ -127,7 +127,7 @@ Imagina tres existencias de lápices: 6, 1 y 3, con mínimo 3. Guarda los datos 
 
 Fuentes: [Arreglos en VBA](https://learn.microsoft.com/en-us/office/vba/language/concepts/getting-started/using-arrays) · [If...Then...Else](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/ifthenelse-statement) · [LBound](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/lbound-function) · [UBound](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/ubound-function). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Capítulo 03](03-celdas-rangos-y-nombres.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 05 →](05-recorre-filas-y-detecta-la-ultima-fila.md)
+[← Capítulo 03](03-celdas-rangos-y-nombres.md)
 
 
 ## Cierre y seguimiento
@@ -135,9 +135,18 @@ Fuentes: [Arreglos en VBA](https://learn.microsoft.com/en-us/office/vba/language
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** En arreglo 3,1,8 con mínimo 3, clasifica posiciones 1,2,3 y 4 sin leer la inválida.
+- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a If, Else y límites de arreglo.
+- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+## Antes de continuar: evaluación del módulo 1
+
+Acabas de practicar If, Else y límites de arreglo. Comprueba que puedes explicar y aplicar esa idea y resolver las demás capacidades del módulo sin copiar. [Realiza la evaluación](../evaluaciones/EVALUACIONES.md#modulo-1) y aplica la [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Las pistas pueden consultarse después del primer intento, registrando el grado de ayuda; la solución se reserva para rectificar. Si no puedes justificar una respuesta, revisa [este capítulo de refuerzo](04-decisiones-y-arreglos.md) y repite la [recuperación del módulo](../evaluaciones/EVALUACIONES.md#recuperacion-1).
+
+**Siguiente:** [Siguiente · capítulo 05](05-recorre-filas-y-detecta-la-ultima-fila.md) cuando hayas terminado las prácticas.

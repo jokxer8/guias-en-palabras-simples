@@ -134,9 +134,14 @@ Fuentes: [ListObject](https://learn.microsoft.com/en-us/office/vba/api/excel.lis
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Tres filas X/Pendiente/1,Y/Hecho/5,Z/Pendiente/0: predice visibles, total y qué cantidad rechazaría validación 1–5.
+- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a ListObject, AutoFilter y validación de datos.
+- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente:** [Siguiente · capítulo 08](08-detecta-duplicados-sin-eliminar.md) cuando hayas terminado las prácticas.

@@ -1,6 +1,6 @@
 # 05 · Recorre filas y detecta la última fila
 
-[← Capítulo 04](04-decisiones-y-arreglos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-hojas-libros-y-referencias-explicitas.md)
+[← Capítulo 04](04-decisiones-y-arreglos.md)
 
 **Meta:** Contar registros de una columna aunque existan espacios vacíos.
 
@@ -116,7 +116,7 @@ Crea la hoja Entregas con A1 Código, A2 E01, A3 E02, A4 y A5 vacías, A6 E03. E
 
 Fuentes: [Range.End](https://learn.microsoft.com/en-us/office/vba/api/excel.range.end) · [Worksheet.Cells](https://learn.microsoft.com/en-us/office/vba/api/excel.worksheet.cells) · [IsEmpty](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/isempty-function) · [For...Next](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/fornext-statement). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 04](04-decisiones-y-arreglos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 06 →](06-hojas-libros-y-referencias-explicitas.md)
+[← Capítulo 04](04-decisiones-y-arreglos.md)
 
 
 ## Cierre y seguimiento
@@ -124,9 +124,14 @@ Fuentes: [Range.End](https://learn.microsoft.com/en-us/office/vba/api/excel.rang
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** Coloca encabezado A1 y códigos K en A3, L en A7; calcula última fila y recuento antes y después de vaciar A7.
+- **7 días:** resuelve la recuperación de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2), indicando qué parte aplica a For, End(xlUp), última fila y huecos.
+- **30 días:** completa la transferencia de [módulo 2](../evaluaciones/EVALUACIONES.md#recuperacion-2); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente:** [Siguiente · capítulo 06](06-hojas-libros-y-referencias-explicitas.md) cuando hayas terminado las prácticas.

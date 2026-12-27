@@ -1,5 +1,33 @@
 # 08 · Rectifica tu solución
 
+[Capítulo](../capitulos/08-detecta-duplicados-sin-eliminar.md) · [Pistas](08-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Coincidencias</summary>
+
+Marcas A1 Repetido dos veces, B2 Único, Vacío. Escribe señales en columna libre, no sustituyas códigos. No uses una búsqueda que marque solo la segunda aparición.
+
+</details>
+
+<details>
+<summary>Intermedia · Dos grupos</summary>
+
+Repetido, Repetido, Repetido, Único, Repetido, Vacío. Si marca una sola fila por grupo, recuenta mediante CountIf en toda la fuente.
+
+</details>
+
+<details>
+<summary>Difícil · Caso</summary>
+
+A7 y a7 quedan Repetido; B8 Único; vacío separado. No prometas detección sensible a mayúsculas con CountIf. Si esa política se necesitara, sería otra regla que no se ha enseñado. Revisa valores intactos.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
+
 [← Volver al capítulo](../capitulos/08-detecta-duplicados-sin-eliminar.md) · [Pistas](08-pistas.md)
 
 ~~~vb
@@ -27,13 +55,6 @@ Espera cuatro Consultar, un Valido y un Falta dato. Después de cambiar A4 a M44
 
 **Comprobación:** revisión documental con fuentes oficiales; ejecución en Excel de escritorio pendiente. Las salidas son esperadas, no mediciones.
 
+</details>
 
-## Rectificación de los tres retos 3.0
-
-A1 dos candidatos; B2 único; vacío separado. M1 y M2 repetidos; M3 único. A7 y a7 son candidatos a duplicado porque CountIf no distingue mayúsculas y minúsculas; B8 es único y el vacío se registra aparte. Conserva la columna original. Trim solo detecta el vacío, no normaliza la comparación.
-
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
-
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
-
-[Regresa al enunciado](../capitulos/08-detecta-duplicados-sin-eliminar.md)
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

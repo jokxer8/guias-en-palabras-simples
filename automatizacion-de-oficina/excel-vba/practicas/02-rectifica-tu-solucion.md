@@ -1,18 +1,37 @@
-# 02 · Variables y funciones sencillas · Rectifica tu solución
+# 02 · Rectifica tu solución
 
-[← Capítulo](../capitulos/02-variables-y-funciones-sencillas.md) · [Pistas](./02-pistas.md)
+[Capítulo](../capitulos/02-variables-y-funciones-sencillas.md) · [Pistas](02-pistas.md)
+
+Contrasta una práctica a la vez después de resolverla. Los resultados que siguen son modelos razonados; una prueba técnica necesita ejecución en el entorno indicado.
+
+<details>
+<summary>Fácil · Libro</summary>
+
+Len("Libro")=5. Ejemplo: Dim texto As String, Dim longitud As Long, texto = "Libro", longitud = Len(texto), MsgBox "Longitud: " & longitud. No cambies una celda para guardar el número.
+
+</details>
+
+<details>
+<summary>Intermedia · Espacio</summary>
+
+Primero Len("AB 42")=5; luego Len("")=0. Si sigue apareciendo 5 revisa si recalculaste longitud después de la asignación; usa dos mensajes y verifica el nuevo valor.
+
+</details>
+
+<details>
+<summary>Difícil · Comparación</summary>
+
+La primera longitud es 7 y la segunda 3. No se necesita reescribir el origen: usa texto = "  Ana  " y limpio = "Ana", muestra ambos Len. Si sale 3 para ambos, verifica que no hayas sustituido la primera cadena.
+
+</details>
+
+<details>
+<summary>Solución de la actividad guiada original</summary>
 
 En el módulo con Option Explicit, escribe `Sub ContarCodigo()` y, dentro: `Dim codigo As String`, `Dim longitud As Long`, `codigo = "AB 42"`, `longitud = Len(codigo)`, `MsgBox "Longitud: " & CStr(longitud)`. Cierra con `End Sub`. Debe aparecer Longitud: 5; con `codigo = ""` aparece Longitud: 0. No se escribe en ninguna celda.
 
 Compara tu predicción, tus instrucciones y el resultado observado. Si no coinciden, cambia una sola cosa a la vez y vuelve a comprobar.
 
+</details>
 
-## Rectificación de los tres retos 3.0
-
-Libro 5; AB 42 tiene 5 caracteres y la cadena vacía 0. Len cuenta los espacios; Ana tiene 3 caracteres sin espacios frente a 7 con espacios. No confundas & con suma.
-
-La respuesta muestra la lógica y resultados esperados, no una medición nueva. Si tu resultado difiere, localiza el primer criterio incumplido; repite con un dato nuevo. Una alternativa es válida cuando satisface todos los criterios del enunciado y no altera información que se debía conservar.
-
-Registra qué condición falló, qué verificaste y qué cambiaste; repite sin mirar esta página. Si la herramienta necesaria no está disponible, marca la ejecución pendiente y escribe la predicción por separado.
-
-[Regresa al enunciado](../capitulos/02-variables-y-funciones-sencillas.md)
+Registra tu grado de autonomía (0–4) y repite con la recuperación del capítulo.

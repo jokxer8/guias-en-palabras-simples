@@ -1,13 +1,15 @@
-# Evaluaciones acumulativas · En palabras simples 3.0
+# Evaluaciones acumulativas · En palabras simples 3.1
 
 [Portada](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulos](../capitulos/README.md)
 
-Resuelve al final de cada tramo, sin copiar ejemplos. Prepara datos ficticios diferentes; anota predicción y obtén evidencia propia. Si no tienes el entorno, registra solo revisión de diseño y ejecución pendiente. No marques como aprobado un caso que no ejecutaste.
+Resuelve al final de cada tramo, sin copiar ejemplos. Parte de los datos ficticios indicados; utiliza las variaciones propuestas y anota predicción y obtén evidencia propia. Si no tienes el entorno, registra solo revisión de diseño y ejecución pendiente. No marques como aprobado un caso que no ejecutaste.
 
 | Módulo | Capacidad observada |
 |---|---|
 | 01–04 | [Módulo 1](#módulo-1) · Etiquetas de una biblioteca |
 | 05–08 | [Módulo 2](#módulo-2) · Revisión de solicitudes de taller |
+
+<a id="modulo-1"></a>
 
 ## Módulo 1
 **Capítulos 01–04 · Etiquetas de una biblioteca**
@@ -24,6 +26,23 @@ En libro de práctica .xlsm con hoja Etiquetas, A1=4 y A2=7, crea Sub con saludo
 
 [Rectificación del módulo (abre después)](RECTIFICA-EVALUACIONES.md)
 
+**Recorrido:** [cierre del módulo](../capitulos/04-decisiones-y-arreglos.md) · [refuerzo desde capítulo 01](../capitulos/01-crea-una-macro-de-practica-segura.md) · [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [rectificación](RECTIFICA-EVALUACIONES.md#modulo-1). Continúa con [capítulo 05](../capitulos/05-recorre-filas-y-detecta-la-ultima-fila.md) cuando puedas resolverlo sin instrucciones completas.
+
+**Segunda prueba discriminante (después del caso original):** Usa un arreglo declarado (1 To 3), no un Array de base supuesta. Añade posición 4 además de 0. Conserva A1/A2 y compara longitud también con "Libro15" sin espacio. Evalúa la respuesta por criterios observables; una operación omitida o un resultado sin evidencia no satisface el requisito correspondiente.
+
+<a id="recuperacion-1"></a>
+
+### Recuperación del módulo 1
+
+Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+
+- **7 días:** En hoja Etiquetas de copia nueva A1=3, A2=9, etiqueta "A 7"; calcula suma/longitud y clasifica arreglo 3,4,0 con mínimo 3; prueba posición 0 y 3.
+- **30 días:** Un colega entrega etiqueta "Caja 4", celdas 5 y 6 y arreglo 1,5,8 con mínimo 5. Diagnostica por qué el segundo valor sale insuficiente, prueba posición 4 y conserva celdas.
+
+[Rectifica luego de intentar ambas](RECTIFICA-EVALUACIONES.md#recuperacion-1).
+
+<a id="modulo-2"></a>
+
 ## Módulo 2
 **Capítulos 05–08 · Revisión de solicitudes de taller**
 
@@ -39,8 +58,28 @@ En hoja propia Gestion crea tabla Taller con columnas Código/Estado/Cupos y cin
 
 [Rectificación del módulo (abre después)](RECTIFICA-EVALUACIONES.md)
 
+
+**Recorrido:** [cierre del módulo](../capitulos/08-detecta-duplicados-sin-eliminar.md) · [refuerzo desde capítulo 05](../capitulos/05-recorre-filas-y-detecta-la-ultima-fila.md) · [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [rectificación](RECTIFICA-EVALUACIONES.md#modulo-2). Regresa a la portada y revisa los requisitos del próximo tramo previsto en el Plan Maestro.
+
+**Segunda prueba discriminante (después del caso original):** Añade T1 minúsculo como t1/Pendiente/5 al final y cambia código único T3 a T4. Prueba manualmente 0, 5 y 6 en una copia. Las filas se cuentan tras limpiar el filtro. Evalúa la respuesta por criterios observables; una operación omitida o un resultado sin evidencia no satisface el requisito correspondiente.
+
+<a id="recuperacion-2"></a>
+
+### Recuperación del módulo 2
+
+Haz estas actividades después de aprender todos los capítulos del tramo, no como requisito de una lección anterior.
+
+- **7 días:** Nueva tabla R1/Pendiente/1, R2/Hecho/4, r1/Pendiente/5, vacío/Pendiente/2. Hoja auxiliar códigos en A2 y A5. Registra recuento y marcas; prueba 0/1/5/6.
+- **30 días:** Un filtro deja dos filas visibles de cinco, códigos A,B,B,C,vacío; hoja auxiliar tiene códigos en A2/A6. Elige comprobaciones que distingan ocultar de borrar, duplicados y fila final; documenta sin escribir en origen.
+
+[Rectifica luego de intentar ambas](RECTIFICA-EVALUACIONES.md#recuperacion-2).
+
+
 ## Cómo valorar el resultado
 
-Asigna 0 (pendiente o incorrecto), 1 (parcial/con ayuda) o 2 (correcto, autónomo y verificable) en comprensión, resolución, comprobaciones y explicación. Conserva las cuatro notas y la evidencia que justifica cada una; revisa cualquier criterio de seguridad antes de continuar. No equivale a certificación profesional. Repite una variante a las 24 horas, otra a los 7 días y una transferencia a los 30 días.
+La escala local antigua de cuatro criterios (0–2, total 8) puede servir como diagnóstico orientativo, no como calificación de competencia. Aplica la rúbrica general de 100 puntos por separado. En cada práctica registra autonomía 0–4: 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta.
 
 [Guía de rúbricas](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Metodología](../../../docs/educacion/METODOLOGIA-EDUCATIVA.md)
+
+
+**Evaluación acumulativa:** [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) con criterios esenciales de funcionamiento, protección de datos y seguridad; 80/100 orientativo, no se aprueba sin cumplirlos. Registra grado de ayuda 0–4 aparte y repite caso equivalente si falta dominio.

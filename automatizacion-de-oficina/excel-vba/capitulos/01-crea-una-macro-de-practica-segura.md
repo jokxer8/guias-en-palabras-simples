@@ -1,14 +1,16 @@
 # 01 · Crea una macro de práctica segura
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-y-funciones-sencillas.md)
+[Preparación inicial: lectura o laboratorio](../PREPARA-TU-ENTORNO.md)
+
+[← Portada](../README.md)
 
 **Meta:** Guardar un libro de prueba que admite macros, reconocer el editor VBA y mostrar un aviso.
 
-## Antes de empezar: recupera y anticipa
+## Antes de empezar: observa y anticipa
 
 Usa Excel de escritorio para Windows y una copia propia .xlsm sin información real. No habilites macros ajenas ni modifiques configuración de seguridad; Excel web no ejecuta VBA.
 
-Sin consultar el capítulo anterior: Qué es hoja, libro y editor? Qué esperas que cambie una macro? Anota una respuesta y vuelve al requisito solo si no puedes explicarlo.
+Antes de conocer la herramienta, piensa en una situación cotidiana: Un procedimiento agrupa instrucciones dentro de un libro de práctica. No necesitas recordar ninguna lección técnica previa. Escribe qué sabes y qué preguntas tienes.
 
 **Piezas que necesitas reconocer.** Sub abre procedimiento y End Sub lo cierra; MsgBox muestra mensaje, comillas delimitan texto; F5 ejecuta desde editor. .xlsm conserva macro; solo libro propio y nunca habilites macros desconocidas.
 
@@ -99,7 +101,7 @@ Cambia el mensaje de Saludo a `Inicia la revisión de tareas`. Antes de ejecutar
 
 Fuentes: [Excel VBA](https://learn.microsoft.com/en-us/office/vba/api/overview/excel) · [MsgBox](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/msgbox-function) · [Excel web y macros](https://support.microsoft.com/en-us/excel/work-with-vba-macros-in-excel-for-the-web) · [Mostrar pestaña Programador](https://support.microsoft.com/en-us/office/show-the-developer-tab-e1192344-5e56-4d45-931b-e5fd9bea2d45). Se consultó el [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/) como orientación editorial; los ejemplos y diagramas son originales.
 
-[← Portada](../README.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 02 →](02-variables-y-funciones-sencillas.md)
+[← Portada](../README.md)
 
 
 ## Cierre y seguimiento
@@ -107,9 +109,14 @@ Fuentes: [Excel VBA](https://learn.microsoft.com/en-us/office/vba/api/overview/e
 - Explica con tus palabras el motivo de la decisión que tomaste.
 - Comprueba que puedes reproducir el resultado sin consultar la solución; guarda evidencia solo de pruebas realmente ejecutadas.
 - Registra tu autonomía: ninguna ayuda, una pista, varias pistas o solución consultada. Si necesitaste solución, vuelve a resolver con otros datos.
-- **24 h:** resuelve el reto fácil con datos nuevos, sin mirar notas.
-- **7 días:** combina el reto intermedio con la operación del capítulo anterior (en el primero, repite desde preparación).
-- **30 días:** plantea un caso diferente que requiera la misma regla; justifica por qué es adecuada y qué no resuelve.
+
+**Autonomía formativa (no es una nota):** 0 sin resolver; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explica y adapta. Registra por separado si no dispusiste de entorno.
+
+- **24 h:** En libro ficticio, predice qué muestra una macro llamada Inicio que contiene MsgBox "Aula lista"; cambia solo el mensaje a "Fin".
+- **7 días:** resuelve la recuperación de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1), indicando qué parte aplica a Macro, libro y módulo.
+- **30 días:** completa la transferencia de [módulo 1](../evaluaciones/EVALUACIONES.md#recuperacion-1); compara con tu intento inicial y explica cómo se aplica el concepto del capítulo.
 - Continúa según el [Plan Maestro](../PLAN-MAESTRO.md) solo cuando puedas explicar la diferencia entre caso normal y límite.
 
 La revisión 3.0 de esta edición es documental; no implica nueva ejecución ni resultados de estudiantes. Conserva la evidencia técnica previa y las verificaciones pendientes indicadas en la guía.
+
+**Siguiente:** [Siguiente · capítulo 02](02-variables-y-funciones-sencillas.md) cuando hayas terminado las prácticas.

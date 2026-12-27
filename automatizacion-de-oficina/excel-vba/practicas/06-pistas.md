@@ -1,38 +1,98 @@
-# 06 · Pistas
+# 06 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/06-hojas-libros-y-referencias-explicitas.md) · [Rectificación](06-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Hoja explícita
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué distingue dirección de celda y referencia de hoja? Por qué importa el libro?
+ThisWorkbook identifica libro que contiene el código.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Workbook representa archivo, Worksheet hoja; Set asigna objeto, ThisWorkbook señala libro de código, ActiveWorkbook puede cambiar; califica referencias de Cells/Range.
+A1 de qué hoja debe consultarse?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Escribe en tu ficha libro→Datos→A1.
 
 </details>
 
-No consultes la [rectificación](./06-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Usa ThisWorkbook.Worksheets("Datos").Range("A1").Value y muestra.
+
+</details>
+
+## Intermedia · Hoja activa
+
+<details>
+<summary>Pista 1</summary>
+
+ActiveSheet puede cambiar al hacer clic; hoja nombrada no.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Si Datos=7 y Otra=20, cuál requiere el enunciado?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Activa Otra y conserva el valor de Datos en una ficha.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+No uses Range sin calificar; fija Worksheets("Datos").
+
+</details>
+
+## Difícil · Copia activa
+
+<details>
+<summary>Pista 1</summary>
+
+ThisWorkbook y ActiveWorkbook pueden ser diferentes.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Dónde vive el código y de cuál debe salir el valor?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra copia A: Datos=15, B: Datos=99, luego activa B.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Invoca desde editor el procedimiento de A; conserva la referencia completa.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

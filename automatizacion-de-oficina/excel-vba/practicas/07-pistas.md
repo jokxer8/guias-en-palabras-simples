@@ -1,38 +1,98 @@
-# 07 · Pistas
+# 07 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/07-tablas-filtros-y-validacion.md) · [Rectificación](07-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Filtro
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué diferencia hay entre contar filas y leer valores? Qué es referencia explícita?
+Estado y cantidad son columnas distintas.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. ListObject representa tabla, AutoFilter oculta, Field es posición dentro de tabla y Criteria1 regla; := pasa argumento por nombre; DataBodyRange excluye encabezado. Validación no garantiza integridad al pegar.
+Qué filas contienen Pendiente?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Identifica índice de columna Estado y total de filas.
 
 </details>
 
-No consultes la [rectificación](./07-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Usa AutoFilter sobre la columna Estado con criterio Pendiente.
+
+</details>
+
+## Intermedia · Validación
+
+<details>
+<summary>Pista 1</summary>
+
+El límite de 1 a 5 es inclusivo.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+0 y 5 son prueba de extremos.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Separa dos columnas de registro: visibles y resultado de entrada.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Aplica filtro Confirmado y validación entera a Cupos; prueba en copia manualmente.
+
+</details>
+
+## Difícil · Conservación
+
+<details>
+<summary>Pista 1</summary>
+
+Retirar filtro no es eliminar filas.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Define cinco estados P,H,P,H,P y cantidades 1,2,3,4,1.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra 5 totales, luego visibles y prueba de entrada 6.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Filtra P, aplica validación, prueba 6 manualmente y retira filtro.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

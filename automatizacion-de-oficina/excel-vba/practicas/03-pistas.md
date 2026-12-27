@@ -1,38 +1,98 @@
-# 03 · Celdas, rangos y nombres · Pistas
+# 03 · Pistas progresivas
 
-## Pistas para los tres retos 3.0
+[Capítulo](../capitulos/03-celdas-rangos-y-nombres.md) · [Rectificación](03-rectifica-tu-solucion.md)
 
-Abre una sola pista, intenta de nuevo y registra el nivel de ayuda utilizado.
+Abre únicamente una ayuda del reto que estás intentando. Vuelve a probar antes de abrir la siguiente.
+
+## Fácil · Suma
 
 <details>
-<summary>Pista 1 · recupera lo conocido</summary>
+<summary>Pista 1</summary>
 
-Qué distingue dato texto y número? Dónde se escribe el procedimiento?
+Range("A1").Value lee el contenido.
 
 </details>
 
 <details>
-<summary>Pista 2 · formula las preguntas</summary>
+<summary>Pista 2</summary>
 
-Para el reto fácil, identifica qué datos son entradas, qué parte debe permanecer igual y qué condición determina el resultado. Para el intermedio, qué comparación entre dos casos te permitirá comprobarlo? Para el difícil, qué caso límite debes rechazar o distinguir del normal?
-
-</details>
-
-<details>
-<summary>Pista 3 · organiza las piezas</summary>
-
-Separa en tu hoja de trabajo las entradas de los tres retos, la regla y la observación; marca los requisitos antes de actuar. Range("A1") identifica celda por dirección, Cells(fila,columna) por números empezando en 1; .Value lee valor. ThisWorkbook identifica libro con macro.
+Qué datos aporta A1 y A2?
 
 </details>
 
 <details>
-<summary>Pista 4 · estructura parcial</summary>
+<summary>Pista 3</summary>
 
-Pseudocódigo o plan: preparar datos ficticios → registrar predicción → aplicar solo la regla del capítulo → leer estado/salida → comparar con la evidencia anterior. Para fácil, una sola ejecución; para intermedio, repite cambiando una condición; para difícil, añade el caso límite y comprueba el dato que no debe cambiar.
+Traza lectura 2 y 6, luego suma.
 
 </details>
 
-No consultes la [rectificación](./03-rectifica-tu-solucion.md) antes de tu intento.
+<details>
+<summary>Pista 4</summary>
+
+Usa dos variables o suma los dos .Value dentro de MsgBox.
+
+</details>
+
+## Intermedia · Nombre
+
+<details>
+<summary>Pista 1</summary>
+
+Un nombre de rango apunta a una celda; Cells(fila,columna).
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Inicio nombra B1; qué par identifica B2?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra Inicio→7 y Cells(2,2)→5.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Combina Range("Inicio").Value y Cells(2,2).Value.
+
+</details>
+
+## Difícil · Control
+
+<details>
+<summary>Pista 1</summary>
+
+Cambiar B1 no modifica A1.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué lectura debe conservar el 1?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra ambos pares antes/después: 1,4 y 1,9.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Lee A1 y B1 sin asignar a .Value; cambia manualmente solo B1.
+
+</details>
 
 <details>
 <summary>Pistas de la actividad guiada anterior (tras intentar)</summary>

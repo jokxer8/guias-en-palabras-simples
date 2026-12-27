@@ -2,14 +2,61 @@
 
 [Volver a las evaluaciones](EVALUACIONES.md)
 
-Abre solo después de un intento propio. Las respuestas son expectativas razonadas, no resultados de ejecuciones nuevas. Si la ruta no se pudo ejecutar, conserva pendiente la comprobación técnica.
+Abre solo después de un intento propio. Las respuestas iniciales corresponden al caso original; consulta abajo las ampliaciones 3.1. Las respuestas son expectativas razonadas, no resultados de ejecuciones nuevas. Si la ruta no se pudo ejecutar, conserva pendiente la comprobación técnica.
 
 ## Módulo 1 · Etiquetas de una biblioteca
-**Resolución razonada:** A1+A2=11; Len("Libro 15")=8. Posiciones 1 y 3 suficientes, 2 requiere reposición, 0 inválida. Antes de acceder al arreglo comprueba posición, luego condición de cantidad. MsgBox solo muestra; contenidos mantienen 4 y 7.
+**Resolución del caso original:** A1+A2=11; Len("Libro 15")=8. Posiciones 1 y 3 suficientes, 2 requiere reposición, 0 inválida. Antes de acceder al arreglo comprueba posición, luego condición de cantidad. MsgBox solo muestra; contenidos mantienen 4 y 7.
 
 Si tu solución difiere, compara cada caso con el criterio del enunciado. Corrige el primer desvío y repite con datos distintos antes de pasar al siguiente módulo.
 
 ## Módulo 2 · Revisión de solicitudes de taller
-**Resolución razonada:** Hoja aparte: última fila 4, dos códigos; filtrando Taller hay 3 visibles y 5 totales. 0 se rechaza en entrada manual y 5 se admite; no garantiza integridad por pegado. Dos T1 marcados para revisar, T2/T3 únicos y vacío separado. Retira filtro: reaparecen cinco filas; duplicados no se borran.
+**Resolución del caso original:** Hoja aparte: última fila 4, dos códigos; filtrando Taller hay 3 visibles y 5 totales. 0 se rechaza en entrada manual y 5 se admite; no garantiza integridad por pegado. Dos T1 marcados para revisar, T2/T3 únicos y vacío separado. Retira filtro: reaparecen cinco filas; duplicados no se borran.
 
 Si tu solución difiere, compara cada caso con el criterio del enunciado. Corrige el primer desvío y repite con datos distintos antes de pasar al siguiente módulo.
+
+
+## Comprobaciones discriminantes y recuperación 3.1
+
+<a id="modulo-1"></a>
+
+<details>
+<summary>Módulo 1 · Comprueba la competencia concreta</summary>
+
+La posición 4 y la 0 deben rechazarse antes del acceso; una prueba que omite ese control falla. "Libro15" tiene 7 caracteres frente a 8 de "Libro 15", por lo que cuenta espacios. Si usa > en vez de >=, cantidad 4 queda mal clasificada.
+
+[Regresa al enunciado](EVALUACIONES.md#modulo-1).
+
+</details>
+
+<a id="recuperacion-1"></a>
+
+<details>
+<summary>Módulo 1 · Rectificación de recuperación</summary>
+
+7 días: suma 12, longitud 3, suficiente/suficiente/insuficiente; 0 inválida. 30 días: longitud 6, suma 11, el valor 5 debe ser suficiente; 4 inválida. Una comparación estricta confunde igualdad.
+
+[Regresa a las actividades](EVALUACIONES.md#recuperacion-1).
+
+</details>
+
+<a id="modulo-2"></a>
+
+<details>
+<summary>Módulo 2 · Comprueba la competencia concreta</summary>
+
+Ahora hay seis filas, cuatro pendientes y grupo duplicado T1/t1 de tres miembros porque CountIf no distingue caso. T2/T4 únicos; vacío separado. Error de contar hasta primer hueco pierde A4; error de marcar solo segunda aparición pierde primera. Detecta > o límite superior mal puesto con 0,5,6. Conserva las seis filas.
+
+[Regresa al enunciado](EVALUACIONES.md#modulo-2).
+
+</details>
+
+<a id="recuperacion-2"></a>
+
+<details>
+<summary>Módulo 2 · Rectificación de recuperación</summary>
+
+7 días: última fila 5, dos códigos, 3 visibles de 4, R1/r1 repetidos, vacío separado; 0/6 rechaza 1/5 admite. 30 días: recuento 2, última 6; B dos veces, vacío separado; retirar filtro recupera cinco.
+
+[Regresa a las actividades](EVALUACIONES.md#recuperacion-2).
+
+</details>
