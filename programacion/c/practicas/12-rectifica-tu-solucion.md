@@ -1,3 +1,29 @@
+# 12 · Rectifica tus prácticas independientes
+
+[Capítulo](../capitulos/12-practicas-faciles-calcula-decide-y-repite.md) · [Pistas](12-pistas.md)
+
+Compara tu entrega solo después de intentar el problema. No copies: identifica el primer punto de diferencia, corrige y repite cada caso. Las propuestas son referencias de revisión, no ejecuciones certificadas.
+
+## Fácil
+
+int total=0; recorre los tres datos y retorna total. 15; con cero añadido sigue 15.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Intermedia
+
+Con int *p=&fichas[1].cantidad y *p=7, primera queda 2 y segunda 7. Respeta longitud de nombre.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Difícil
+
+Resultado 7; archivo nuevo con 7 y salto; existente se conserva y la apertura falla.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Rectificación del ejercicio anterior (archivo conservado)
+
 # 12 · Rectifica tu solución
 
 [Volver al capítulo](../capitulos/12-practicas-faciles-calcula-decide-y-repite.md)

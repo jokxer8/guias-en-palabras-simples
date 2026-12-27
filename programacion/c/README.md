@@ -52,3 +52,5 @@ Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 14. [Prácticas difíciles: construye y comprueba un inventario](capitulos/14-practicas-dificiles-construye-y-comprueba-un-inventario.md)
 
 Los ejemplos son propios. Para ampliar: [C Notes for Professionals (GoalKicker)](https://goalkicker.com/CBook/) y [Manual de GCC para C](https://gcc.gnu.org/onlinedocs/gcc/C-Dialect-Options.html).
+
+[Evaluaciones acumulativas por módulo](EVALUACIONES-ACUMULATIVAS.md) · [Rectificación separada](practicas/evaluaciones-acumulativas-rectificacion.md)

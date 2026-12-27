@@ -1,3 +1,29 @@
+# 13 · Rectifica tus prácticas independientes
+
+[Capítulo](../capitulos/13-practicas-intermedias-valida-y-organiza-registros.md) · [Pistas](13-pistas.md)
+
+Compara tu entrega solo después de intentar el problema. No copies: identifica el primer punto de diferencia, corrige y repite cada caso. Las propuestas son referencias de revisión, no ejecuciones certificadas.
+
+## Fácil
+
+4 y 0 válidos; vacío rechazado. Orden ascendente 0,4. Usa strtol y endptr como en capítulo.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Intermedia
+
+1000 y 2 válidos; orden 2,1000; tres rechazos. Revisa errno y endptr.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Difícil
+
+Primer lote 1,3,3 sin rechazo; segundo 1,3 con un rechazo; conserva entradas originales.
+
+Si tu respuesta es distinta, compara primero los datos y después la decisión. Una alternativa que cumple todos los casos y restricciones es válida.
+
+## Rectificación del ejercicio anterior (archivo conservado)
+
 # Rectifica tu solución · Registros de un taller
 
 [Volver al enunciado](../capitulos/13-practicas-intermedias-valida-y-organiza-registros.md) · [Volver a las pistas](./13-pistas.md)
