@@ -2,6 +2,16 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](03-descarga-y-verifica-la-iso.md) · [Siguiente →](05-identifica-un-dispositivo.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **ISO y disco virtual** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Anfitrión es el equipo real, invitado el sistema dentro de la VM; una instantánea no es copia independiente.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** No conectar discos físicos, no cambiar particiones del anfitrión; lectura es válida pero no implica instalación.
+
 ## Antes de seguir
 
 En el capítulo anterior verificaste un disco de instalación en forma de archivo. Ahora VirtualBox lo conectará a la **máquina virtual** como una unidad de instalación. La ISO es el medio de entrada; el **disco virtual**, un archivo separado que la VM trata como un disco, es el destino. Imagina que quitas la ISO después de instalar: si aparece el escritorio y conserva tu nota tras reiniciar, arrancaste desde el destino correcto.
@@ -41,3 +51,25 @@ En el capítulo anterior verificaste un disco de instalación en forma de archiv
 **Comprueba:** la ISO está retirada, Ubuntu abre el escritorio desde el disco virtual y `prueba.txt` sigue ahí. Si no arranca, registra qué pantalla apareció. No cambies particiones ni ajustes del equipo anfitrión para resolverlo.
 
 [Ubuntu: asistente de instalación](https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/) · [VirtualBox: crear una VM](https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/Introduction.html) · [VirtualBox: almacenamiento virtual](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/working-with-vms.html)
+
+**Referencia documental:** los enlaces de consulta anteriores remiten a documentación de los proyectos o manuales técnicos; revisa la edición de tu VM.
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Dibuja ISO, disco virtual nuevo y disco físico; marca qué medio recibe escrituras. | Diagrama que identifica medio de instalación, destino y medio que debe permanecer fuera de la operación. |
+| Intermedia · transfiere | Con una maqueta de arranque, predice qué cambia cuando retiras la ISO. | Predicción de pantalla antes/después de retirar la ISO y distinción entre el arranque y la instalación. |
+| Difícil · decide | Diseña una ficha de persistencia para una nota creada en la VM antes y después de reiniciar; si falta capacidad o permisos, documenta bloqueo. | Ficha con estado de arranque, prueba del archivo antes y después, y bloqueo explícito si la VM no está disponible. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-04) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-04).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre ISO y disco virtual sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

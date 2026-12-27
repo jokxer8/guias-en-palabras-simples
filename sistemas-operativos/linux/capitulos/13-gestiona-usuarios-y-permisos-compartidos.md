@@ -2,6 +2,16 @@
 
 [Anterior](12-entiende-la-red-de-tu-maquina-virtual.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](14-configura-y-comprueba-un-servicio-de-laboratorio.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **permisos de archivo y copia** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+En directorio `x` permite atravesarlo; grupo y propietario son roles; `getent` consulta registros y los nombres reservados no deben reutilizarse.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Solo VM desechable, no cuentas reales; si nombres existen, detenerse.
+
 ## Antes de seguir
 
 El capítulo 07 separaba lectura de escritura. Ahora imagina una puerta y una hoja: el permiso de paso permite llegar a la hoja; el de lectura permite ver su contenido. `getent` confirma si los nombres de práctica están libres, `chgrp` asigna el grupo y `chmod` fija los permisos. Antes de ejecutar, predice qué pasaría si la cuenta pudiera leer la hoja pero no atravesar la carpeta.
@@ -62,3 +72,30 @@ Un archivo `0640` puede seguir inaccesible si falta permiso de paso en una carpe
 **Referencia:** [documentación oficial](https://manpages.debian.org/bookworm/passwd/groupadd.8.en.html).
 
 **Verificación editorial:** bloques revisados; práctica completa pendiente de reproducir en una máquina virtual.
+
+### Mapa de la idea · Permisos en laboratorio
+
+Lee el recorrido sin asumir un resultado: Identidad y grupo → Carpeta de prueba → Permisos efectivos → Comprobación por usuario.
+
+~~~mermaid
+flowchart LR
+ A["Identidad y grupo"] --> B["Carpeta de prueba"] --> C["Permisos efectivos"] --> D["Comprobación por usuario"]
+~~~
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | En una matriz ficticia, separa lectura de hoja y paso a carpeta. | Matriz de permisos por rol que diferencia atravesar directorio de leer su contenido. |
+| Intermedia · transfiere | Antes de preparar roles de laboratorio, verifica nombres libres y predice pruebas de ambos roles. | Registro de disponibilidad de los nombres de práctica, predicción del acceso de cada cuenta y condición de parada. |
+| Difícil · decide | Una cuenta lectora no puede atravesar la carpeta: explica el diagnóstico y el cambio mínimo permitido sin otorgar privilegios generales. | Diagnóstico con identidad, grupo, permiso de directorio y prueba mínima prevista; evita permisos globales y cuentas reales. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-13) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-13).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre permisos de archivo y copia sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

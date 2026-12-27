@@ -2,6 +2,16 @@
 
 [Anterior](16-opera-y-recupera-tu-laboratorio.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](18-documenta-y-comprueba-la-recuperacion.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **estado, escucha, respuesta y registro** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`ss` consulta puertos locales, `curl` consulta contenido HTTP; un mensaje de error en el diario es evidencia, no una orden de reparación.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** No abrir cortafuegos, no reiniciar antes de observar ni usar producción.
+
 ## Antes de seguir
 
 Una dirección local como `127.0.0.1` apunta a la misma VM. Un **puerto** distingue puntos de conexión dentro de ella. `systemctl` indica si arrancó la unidad, `ss` si hay una escucha y `curl` si responde la página; `journalctl` aporta mensajes del arranque. Si `curl` falla, todavía no sabes cuál de las comprobaciones anteriores explica el síntoma.
@@ -73,3 +83,21 @@ Puedes señalar la línea que explica este fallo: la unidad intenta arrancar en 
 No interpretes «activo» como «funciona». Si el puerto responde, confirma también el texto esperado. Si el puerto aparece ocupado por otra aplicación, no cierres esa aplicación para forzar el ejercicio.
 
 **Fuentes:** [systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html), [journalctl](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) y [servidor de Python](https://docs.python.org/es/3/library/http.server.html).
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Ordena cuatro observaciones del caso guiado en una tabla de síntoma e hipótesis. | Tabla de cuatro observaciones (estado, escucha, respuesta, registros) con una hipótesis por comprobar, sin confundir dato y causa. |
+| Intermedia · transfiere | Compara un servicio activo que no escucha en la dirección esperada y otro que entrega contenido incorrecto, usando solo lecturas. | Contrasta dos escenarios y nombra una consulta de solo lectura que diferencia respuesta y escucha. |
+| Difícil · decide | En el caso guiado, redacta una alternativa plausible antes de leer registros y explica qué la descartaría. | Otra hipótesis plausible con su predicción y evidencia de descarte; marca el caso guiado y no lo presenta como diagnóstico independiente. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-17) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-17).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre estado, escucha, respuesta y registro sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

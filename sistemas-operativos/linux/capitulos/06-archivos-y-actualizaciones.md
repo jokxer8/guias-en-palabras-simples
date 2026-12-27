@@ -2,6 +2,16 @@
 
 [Catálogo](../../../README.md) · [Índice de la serie](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](05-identifica-un-dispositivo.md) · [Siguiente →](07-permisos-de-un-archivo.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **disco virtual y carpeta de prueba** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`cd` cambia la carpeta; `$(...)` sustituye salida de un comando; las comillas mantienen un nombre con espacios.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Usa solamente VM propia; no hay que actualizar para demostrar lectura de ruta.
+
 ## Antes de seguir
 
 Encontrarás el mismo archivo por dos caminos. El explorador muestra carpetas con ventanas; la **terminal** trabaja desde una carpeta actual y recibe órdenes de texto. `pwd` te dice en qué carpeta estás y `ls` te dice qué contiene. Si `prueba.txt` no sale en la lista, primero contrasta la ruta, no borres ni reinstales nada. Luego distinguirás actualizar paquetes de pasar a otra versión de Ubuntu.
@@ -39,3 +49,25 @@ Encontrarás el mismo archivo por dos caminos. El explorador muestra carpetas co
 **Comprueba:** Puedes señalar `prueba.txt` desde Archivos y desde la terminal y explicar qué actualizaste. Si solo comprobaste la lista, registra «revisado, no instalado».
 
 [Canonical: instala y actualiza Ubuntu Desktop](https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/) · [Canonical: cambiar de versión de Ubuntu](https://ubuntu.com/desktop/docs/en/latest/how-to/upgrade-ubuntu-desktop/)
+
+**Referencia documental:** los enlaces de consulta anteriores remiten a documentación de los proyectos o manuales técnicos; revisa la edición de tu VM.
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Predice dónde aparecerá `prueba.txt` al abrir Documentos y usar `pwd` y `ls`. Guarda ambas observaciones. | Ruta esperada de Documentos y resultado de las dos consultas, o ficha de lectura si no hay VM. |
+| Intermedia · transfiere | Compara dos directorios con un archivo homónimo: diseña cómo distinguirlos por ruta. | Dos rutas completas anotadas para distinguir archivos homónimos; justificación que no depende solo del nombre. |
+| Difícil · decide | Clasifica tres avisos ficticios: actualización de paquete, cambio de versión y error de red; decide qué posponer. | Tres avisos clasificados por tipo y decisión motivada para cada uno sin agregar fuentes de paquetes. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-06) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-06).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre disco virtual y carpeta de prueba sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

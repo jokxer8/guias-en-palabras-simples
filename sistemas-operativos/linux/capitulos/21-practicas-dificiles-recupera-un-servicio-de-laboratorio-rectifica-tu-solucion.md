@@ -86,3 +86,7 @@ Una explicación distinta es aceptable si aporta una evidencia equivalente y pre
 </details>
 
 **Validación:** contraste con documentación oficial de systemd y Python. La ejecución de los nuevos escenarios y la evaluación con estudiantes reales permanecen pendientes.
+
+## A2 · Contrasta la ficha independiente
+
+Activo demuestra un estado reconocido por el gestor; una respuesta HTTP demuestra que un proceso respondió; contenido distinto indica que los bytes no coinciden con la referencia. Ninguna observación aislada acredita recuperación. Una lectura del archivo de referencia y comparación de los bytes recibidos permite contrastar el objetivo sin tocar el servicio. No se conoce todavía la causa; conserva esa limitación.

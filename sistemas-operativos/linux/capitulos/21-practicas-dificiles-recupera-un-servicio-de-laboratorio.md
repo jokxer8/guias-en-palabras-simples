@@ -21,13 +21,19 @@ Un aula necesita recuperar su página local. El responsable te informa que el se
 
 Un estado «activo» no garantiza una página correcta; una reparación que funciona una vez no demuestra que sobreviva al reinicio. Practicar con una avería conocida ayuda a entender las herramientas. Diagnosticar sin conocer la causa permite comprobar si puedes elegir las herramientas sin seguir instrucciones completas.
 
-## ¿Cómo? Tres actividades progresivas
+## ¿Cómo? De una reparación guiada a tres actividades
 
 ### A · Laboratorio guiado: aprende una reparación conocida
 
 En una VM desechable con instantánea, realiza la preparación **A** del documento [Rectifica tu solución](21-practicas-dificiles-recupera-un-servicio-de-laboratorio-rectifica-tu-solucion.md#a--laboratorio-guiado). Este ejemplo **revela intencionalmente la causa**: antes de observar, predice qué pasará si systemd intenta iniciar un servicio desde una carpeta que no existe. Luego comprueba el registro, corrige únicamente esa carpeta y contrasta la respuesta con la referencia.
 
 **Entrega:** predicción, primer mensaje de error, cambio preciso, verificación del servicio y comparación de bytes. Explica qué prueba aporta cada dato. No reutilices este incidente como evidencia de diagnóstico autónomo.
+
+### A2 · Práctica fácil independiente: separa las evidencias
+
+Con una ficha ficticia de tres observaciones —unidad marcada como activa, respuesta HTTP recibida y contenido distinto de una copia de referencia— escribe qué demuestra cada una y qué no. No cambies ningún servicio. Propón una cuarta lectura segura para distinguir disponibilidad y contenido.
+
+**Entrega y aceptación:** ficha con tres evidencias, sus límites y una hipótesis comprobable; no concluye que el servicio es correcto únicamente por estar activo ni presenta una comprobación documental como ejecución real.
 
 ### B · Práctica intermedia: decide qué medir
 

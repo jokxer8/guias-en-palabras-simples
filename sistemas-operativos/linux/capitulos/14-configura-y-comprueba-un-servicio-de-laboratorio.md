@@ -2,6 +2,16 @@
 
 [Anterior](13-gestiona-usuarios-y-permisos-compartidos.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](15-programa-y-verifica-un-respaldo-pequeno.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **proceso, unidad y diario** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`Type=oneshot` termina tras ejecutar; `ExecStart` nombra la orden; `daemon-reload` vuelve a leer la definición.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** No editar unidad ajena ni levantar un servidor externo.
+
 ## Antes de seguir
 
 Recupera la distinción del capítulo 08: una **unidad** dice a systemd qué ejecutar, y el **registro** conserva lo que pasó. `ExecStart` apunta a una orden que escribe una frase y termina; `daemon-reload` hace que el gestor lea la nueva definición. Si una tarea termina sin error, predice qué deberías buscar además de `ActiveState` para comprobarla.
@@ -68,3 +78,30 @@ El resultado dice `success`, el estado habitual al terminar es `inactive` y el r
 **Referencia:** [documentación oficial](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html).
 
 **Verificación editorial:** bloques revisados; práctica completa pendiente de reproducir en una máquina virtual.
+
+### Mapa de la idea · Servicio aislado
+
+Lee el recorrido sin asumir un resultado: Unidad de laboratorio → Estado observado → Registro de servicio → Comprobación local.
+
+~~~mermaid
+flowchart LR
+ A["Unidad de laboratorio"] --> B["Estado observado"] --> C["Registro de servicio"] --> D["Comprobación local"]
+~~~
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Predice el estado al terminar una tarea de una sola ejecución y qué más revisar. | Predicción justificada de estado y señal complementaria para evaluar ejecución de tarea breve. |
+| Intermedia · transfiere | En una VM preparada, compara estado y diario de la tarea ficticia sin abrir puertos. | Registro de estado y mensaje del diario dentro de VM, o ausencia de entorno anotada; sin puertos abiertos. |
+| Difícil · decide | Diseña una evidencia de fallo de la tarea y una decisión de reversión si la unidad no se ejecutó. | Describe una señal de fallo, una consulta para corroborarla y el criterio para revertir exclusivamente la unidad de práctica. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-14) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-14).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre proceso, unidad y diario sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.

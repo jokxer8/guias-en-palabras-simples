@@ -2,6 +2,16 @@
 
 [Anterior](15-programa-y-verifica-un-respaldo-pequeno.md) · [Índice](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente](17-aisla-la-causa-de-un-servicio-local.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **estado del servicio y respaldo probado** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+Simular ausencia consiste en apartar una copia de trabajo, no eliminar el original; la copia de referencia da una segunda comparación.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** Punto acumulativo 11–15; ningún fichero original debe alterarse.
+
 ## Antes de seguir
 
 El respaldo del capítulo 15 conserva un archivo ficticio. Aquí `mv` aparta una copia de trabajo dentro de un escenario nuevo, `test` comprueba que dejó de estar en ese lugar y `cmp` compara lo restaurado con la referencia apartada. Antes de probar, explica qué evidencia faltaría si solo compararas dos archivos y no hubieras comprobado que el destino estaba vacío.
@@ -65,3 +75,32 @@ Si la copia no existe o no coincide, detente. Conserva el origen y la evidencia;
 **Fuentes:** [journalctl](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) y [GNU Diffutils: comparación con cmp](https://www.gnu.org/software/diffutils/manual/html_node/Invoking-cmp.html).
 
 **Verificación editorial:** Probado el 7 de diciembre de 2026 en una VM desechable de Ubuntu 24.04 LTS con systemd 255. Después de verificar el respaldo programado, se simuló la ausencia del archivo de trabajo, se restauró desde la copia y se comprobó con `cmp` que el contenido era idéntico a la referencia. Se usó un archivo ficticio en el mismo disco; no se probó recuperación ante pérdida del disco.
+
+### Mapa de la idea · Diagnóstico de laboratorio
+
+Lee el recorrido sin asumir un resultado: Síntoma → Hipótesis → Comprobación segura → Verificación y registro.
+
+~~~mermaid
+flowchart LR
+ A["Síntoma"] --> B["Hipótesis"] --> C["Comprobación segura"] --> D["Verificación y registro"]
+~~~
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | Lista qué evidencia corresponde a servicio, copia y recuperación. | Tres evidencias etiquetadas por función, con referencia o límite de prueba. |
+| Intermedia · transfiere | En un escenario ficticio, documenta la ausencia y restauración separando ambas observaciones. | Registro de estado antes/después en escenario descartable; deja clara la ausencia simulada y el origen preservado. |
+| Difícil · decide | Prepara bitácora de un fallo de restauración con hipótesis y nueva comprobación, sin destruir datos. | Bitácora del fallo de recuperación con observación, hipótesis, criterio de comparación y acción no destructiva. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-16) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-16).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre estado del servicio y respaldo probado sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.

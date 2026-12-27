@@ -2,6 +2,16 @@
 
 [← Capítulo 11](11-comprueba-espacio-y-recupera-una-copia.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md)
 
+## Antes del ejemplo: recuerda y prepara
+
+Sin mirar las respuestas, explica con tus palabras qué relación tienen **dispositivo virtual y detección** con la tarea de hoy. Si recién comienzas, escribe qué crees que significan y corrige tu idea después de leer.
+
+`lo` es la interfaz de retorno local; IPv4 y ruta por defecto corresponden al invitado, no afirman acceso a Internet.
+
+Primero escribe una predicción sobre el ejemplo: qué observarás, qué debería permanecer igual y cómo reconocerías un resultado que no coincide. Después contrasta con la explicación y cambia solo la condición indicada en la práctica intermedia.
+
+**Límite de la actividad:** No ajustes de red, DNS, puentes ni tráfico externo.
+
 ## Antes de seguir
 
 Piensa en tres datos separados. La **interfaz** es el adaptador que Ubuntu puede usar; la **dirección** IPv4 identifica un extremo en la red; la **ruta por defecto** dice por dónde intentará salir el tráfico sin ruta más concreta. Consultar esos datos con `ip` no envía una prueba a Internet. Si ves adaptador pero no IPv4, registra ambas observaciones por separado.
@@ -53,3 +63,23 @@ NAT permite que el invitado use una salida intermediada por la virtualización. 
 **Fuente de consulta:** [Documentación de redes de Ubuntu](https://ubuntu.com/server/docs/explanation/networking/configuring-networks/).
 
 [Siguiente: 13 · Gestiona usuarios y permisos compartidos](13-gestiona-usuarios-y-permisos-compartidos.md)
+
+## Comprueba tu autonomía
+
+Trabaja solo en la VM indicada o con las fichas ficticias. Si un requisito no está disponible, registra «solo lectura» y no actúes en otro equipo. Para cada actividad, entrega una breve ficha con predicción, procedimiento elegido, observación, explicación y límite. No mires las soluciones hasta hacer tu intento.
+
+| Nivel | Situación y tarea | Criterio de aceptación |
+|---|---|---|
+| Fácil · reconoce | En una hoja identifica adaptador, IPv4 y salida prevista. | Ficha con tres campos: interfaz, dirección y ruta sin mezclar redes físicas. |
+| Intermedia · transfiere | Consulta solo `ip` dentro de la VM; si no hay ruta, marca dato ausente. | Resultados de consultas en el invitado (incluida ausencia de dato, si procede), sin ajustes de red. |
+| Difícil · decide | Dibuja una topología hipotética anfitrión Wi-Fi e invitado Ethernet sin hacer cambios ni afirmar conexión a Internet. | Diagrama que distingue adaptadores y enlaces físicos/virtuales y lista qué prueba de conectividad sigue pendiente. |
+
+Si un resultado contradice tu predicción, anota el síntoma y dos explicaciones posibles; vuelve a la definición anterior y selecciona una comprobación segura. No confundas el mensaje de una herramienta con la causa. Registra el estado final y si la práctica fue lectura o ejecución.
+
+[Abre una pista cada vez](../PISTAS-3.0.md#capítulo-12) · [Rectifica después de intentar](../RECTIFICA-TU-SOLUCION-3.0.md#capítulo-12).
+
+**Recuperación activa:** mañana, vuelve a explicar la diferencia entre dispositivo virtual y detección sin mirar. En siete días, modifica la ficha intermedia con otro dato y justifica el cambio. En treinta días, plantea un caso nuevo sobre esta tarea y comprueba si puedes decidir sin consultar la solución. Ajusta los intervalos a tu disponibilidad.
+
+**Autoevaluación:** marca «sin ayuda», «una pista», «varias pistas», «consulté solución» o «solo lectura»; repite si todavía no puedes explicar el resultado.
+
+**Cierre del tramo:** reúne la ficha de este capítulo con las de los capítulos anteriores. Cambia los datos ficticios y explica qué conocimientos necesitas combinar. Conserva evidencia y un límite de verificación para cada comprobación; no avances por cantidad de páginas leídas.
