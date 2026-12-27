@@ -23,3 +23,7 @@ Cambia el estado de cada fila cuando se publique el capítulo. **Pendiente** sig
 | 13 | [Prácticas difíciles: diseña y defiende una solución completa](capitulos/13-practicas-dificiles-disena-y-defiende-una-solucion-completa.md) | Publicado |
 
 Las tres últimas prácticas van de lo más fácil a lo más difícil. Cada una tendrá enunciados, pistas y una solución comprobable en archivos separados.
+
+## Evaluación acumulativa 3.0
+
+Al terminar cada tramo utiliza la [evaluación acumulativa](EVALUACION-ACUMULATIVA.md). Los nuevos retos de cada capítulo incluyen ayuda gradual y rectificación separadas. La secuencia y total de capítulos se mantienen; publicación, ejecución técnica y validación pedagógica son estados distintos.

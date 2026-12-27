@@ -2,6 +2,14 @@
 
 [↑ Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [← Anterior](04-encuentra-el-mayor-valor-de-una-lista.md) · [Siguiente](06-busca-un-elemento-y-explica-si-no-aparece.md)
 
+## Antes de entrar en el ejemplo
+
+**Recupera:** explica con tus palabras entrada y salida, recorrer un conjunto.
+
+Una función es una tarea con nombre; paréntesis contienen parámetros y coma los separa; `DEVOLVER` entrega el resultado a quien llama. `×` multiplica.
+
+**Predice antes de comprobar:** Calcula antes de leer el resultado y cambia solo precioPorUnidad.
+
 En una feria, el precio de una impresión es el mismo para todos, pero cada pedido tiene una cantidad distinta.
 
 ## Antes de seguir
@@ -53,3 +61,32 @@ Los resultados son 28 y 0. La misma regla también produce 15 para el pedido de 
 Decide por separado qué hacer con cantidades negativas. Aquí las entradas son enteros no negativos; la regla de validación no está implementada.
 
 **Fuente de consulta:** [Diccionario de algoritmos del NIST](https://xlinux.nist.gov/dads/HTML/algorithm.html).
+
+## Tres retos independientes
+
+Trabaja en papel; no necesitas programar. Usa datos indicados y registra entradas, pasos y salida. Registra tu predicción y contrástala con el resultado; justifica la decisión.
+
+### Fácil · reconoce
+
+Calcula costo de 4 carpetas a 9 en papel. **Aceptación:** Indica los dos argumentos, la operación y el valor que devuelve la función.
+
+### Intermedia · transfiere
+
+Escribe función minutosDeViaje(viajes,minutosPorViaje) y prueba 3,12 y 0,12. **Aceptación:** Escribe la función reutilizable y una tabla de argumentos y salidas para los dos casos.
+
+### Difícil · decide
+
+Un programa imprime el costo pero lo necesita luego para sumar dos pedidos; corrige el diseño y prueba 2×6 y 5×6. **Aceptación:** Separa cálculo de presentación y comprueba que la llamada entrega valores reutilizables al paso que realiza la suma.
+
+**Diagnóstico:** Si un resultado no se puede reutilizar, separa mostrar de devolver.
+
+[Pistas graduales](../practicas/05-pistas-3-0.md) · [Rectifica tu solución](../practicas/05-rectificacion-3-0.md)
+
+### Autoevaluación y repaso
+
+- Hoy: explica qué decisión tomaste; registra ninguna ayuda, una pista, varias o solución consultada.
+- 24 horas: repite el reto fácil con un dato o nombre distinto.
+- 7 días: combina el caso intermedio con entrada y salida, recorrer un conjunto.
+- 30 días: resuelve otro caso difícil con datos ficticios y explica los límites del método.
+
+**Validación 3.0 de los nuevos retos:** revisión editorial; ejecución y validación pedagógica pendientes. Las evidencias históricas del ejemplo se mantienen por separado.
