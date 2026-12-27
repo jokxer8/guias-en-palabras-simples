@@ -6,13 +6,18 @@
 |---|---|---|
 | Publicación / cierre editorial | Archivo en main, texto, navegación, plan y revisión. | Dominio de un lector. |
 | Revisión documental | Contraste con fuente oficial y versiones pertinentes. | Que el código corra. |
-| Validación técnica | Ejecución real identificada, casos, salida y resultado; o simulación claramente marcada como tal. | Aprendizaje. |
+| Comprobación sintáctica | Analizador o intérprete en modo de revisión; versión y diagnóstico. | Compilación, funcionamiento y aprendizaje. |
+| Compilación | Herramienta, versión y código exacto compilado sin errores. | Comportamiento bajo entradas distintas. |
+| Ejecución y comprobación de resultado | Proceso real, casos normales/límite, salida y resultado cotejados; si es simulación, identificarla por separado. | Aprendizaje; tampoco certifica casos no ensayados. |
+| Comprobación de solución incorrecta | Variante deliberadamente errónea y caso que detecta la omisión. | Cobertura total de todos los defectos posibles. |
 | Validación pedagógica | Actividad con participantes reales, consentimiento y observaciones documentadas. | Competencia general sin eval. independiente. |
 | Competencia individual | Entregable, criterios esenciales cumplidos, rúbrica y nivel de ayuda. | Certificación profesional universal. |
 
 Para ejecución registra fecha, versión, sistema, entorno (simulado/físico/virtual), comando o procedimiento, casos, resultados y limitaciones. Si se verificó JavaScript equivalente, **no** equivale a compilación de TypeScript, ni a sus diagnósticos estáticos. Del mismo modo, SQLite no valida otros motores.
 
-## Piloto de observación (pendiente)
+## Piloto de observación (material preparado, participantes pendientes)
+
+Usa el [instrumento de observación](PILOTO-OBSERVACION.md) sin nombres ni contactos. Se completa únicamente con participantes voluntarios después de autorización. No crea cuentas, no envía invitaciones y no es una evaluación ya realizada.
 
 1. Selecciona voluntarios reales que hayan aceptado participar, sin requerir información identificable; invita solo con autorización. No uses a un estudiante para calificar toda una guía.
 2. Antes de comenzar, explica el objetivo, que puede retirarse y que se recogerán notas mínimas; registra consentimiento, experiencia previa por categorías y contexto, sin nombres, contraseñas o archivos personales.

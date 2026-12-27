@@ -15,9 +15,13 @@ Ejemplo: «La consulta del capítulo 03 no devuelve las filas en el orden espera
 
 ## Propón una corrección
 
+Lee el [estándar 3.1](docs/educacion/ESTANDAR-EDITORIAL.md) y utiliza la [lista de verificación](docs/educacion/LISTA-DE-VERIFICACION-EDITORIAL.md). La propuesta debe resolver una dificultad de aprendizaje real, no únicamente añadir secciones. Si corriges una evaluación, explica cuál competencia comprueba el caso y qué solución incompleta detectaría. Un dato ausente, una pista genérica o una rectificación que repite la pregunta son hallazgos relevantes aunque la sintaxis funcione.
+
+
 - Limita la propuesta a un problema identificable. Si cambia un enlace o nombre de archivo, revisa la ida y la vuelta desde el índice del capítulo.
 - Conserva el lenguaje sencillo y las cuatro preguntas: **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?**
 - Explica en la introducción cada término, herramienta y signo necesario para leer el ejemplo. Si ya se enseñó, recuérdalo o enlaza la explicación. Antes de publicar, lee el primer bloque como principiante: debes poder explicar qué hace y para qué está cada pieza. Construye el ejemplo por pasos y deja que el lector prediga el resultado. La práctica debe plantear un caso que pueda resolver sin copiar el ejemplo. [Python 02](programacion/python/capitulos/02-guarda-datos-y-calcula-un-resultado.md) muestra cómo hacerlo.
+- Revisa el punto de entrada y la matriz de conocimientos de la guía; integra evaluación exacta, refuerzo y retorno al cerrar un módulo.
 - Para cambios técnicos, adjunta el comando o pasos que ejecutaste, la versión y el resultado. Distingue **probado** de **revisado en documentación**. No presentes una comprobación de un motor como válida para otro.
 - Usa datos ficticios y gráficos propios. No adjuntes credenciales, información privada, libros completos ni materiales ajenos sin autorización. Si usas un fragmento permitido, identifica la fuente y su licencia.
 

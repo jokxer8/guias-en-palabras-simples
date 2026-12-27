@@ -1,18 +1,24 @@
-# Lista de verificación antes de publicar
+# Lista de verificación 3.1 antes de publicar
 
 [Estándar](ESTANDAR-EDITORIAL.md) · [Auditoría](AUDITORIA-PEDAGOGICA.md)
 
 Marca cada casilla con evidencia, no por presencia de un encabezado.
 
 - [ ] Objetivo observable, lector desde cero y requisitos cubiertos.
-- [ ] Recuperación de aprendizajes previos y situación comprensible.
-- [ ] Conceptos, símbolos, entorno y instrucciones nuevas explicados antes de usarlos (o enlace específico).
+- [ ] Recuperación pertinente; en capítulo 01, exploración cotidiana sin presuponer otra lección.
+- [ ] Matriz de dependencias actualizada: concepto, primer ejemplo, primera práctica y evaluación, requisitos, nivel y evidencia; clasificación A/B/C/D.
+- [ ] Conceptos, símbolos, entorno e instrucciones nuevas explicados antes de usarlos (o enlace específico); carga cognitiva controlada, protagonista y herramientas auxiliares diferenciados.
+- [ ] Enunciado resoluble con los datos, recursos y conocimientos que proporciona; no hay requisitos futuros ni resultados adelantados.
 - [ ] Ejemplo original correcto y progresivo, predicción anterior al resultado; resultados no visibles de antemano.
 - [ ] Explicación de decisiones, cambio de condición y limitaciones.
 - [ ] Errores frecuentes, comprobación y reparación; fallo conocido distinto de evaluación desconocida.
 - [ ] Tres prácticas diferenciadas y criterios de aceptación explícitos; no exigen contenido no enseñado.
-- [ ] Cuatro pistas graduales y solución/rectificación separadas; registro de autonomía y autoevaluación.
-- [ ] Repaso 24 h / 7 d / 30 d ajustable y conexión con el siguiente tema; evaluación acumulativa por módulo si corresponde.
+- [ ] Cuatro pistas ocultas, específicas y progresivas para cada reto; ninguna frase genérica sustituye la orientación necesaria.
+- [ ] Rectificación con resultado, desarrollo, causa, detección, reparación, comprobación, alternativas y repetición pertinente; no se limita a copiar la aceptación.
+- [ ] Registro de autonomía 0–4, separado de la disponibilidad de entorno y de la puntuación.
+- [ ] Repaso 24 h / 7 d / 30 d con datos definidos o actividad de módulo enlazada; no exige inventar un problema.
+- [ ] En cierre de módulo, enlace directo a su evaluación, rúbrica, refuerzo y retorno; navegación recomendada después de las prácticas.
+- [ ] La evaluación comprueba cada competencia: datos normales, límite y error pertinente; prueba de una variante incorrecta cuando es posible (o justificación documentada de casos discriminantes).
 - [ ] Fuentes fiables y vigentes; datos originales/ficticios, no secretos ni instrucciones inseguras.
 - [ ] Estados de publicación, documental, técnico y pedagógico indicados sin mezclar.
 - [ ] Navegación, índice, Plan Maestro, catálogo, imágenes y etiquetas accesibles cotejados.
@@ -20,4 +26,4 @@ Marca cada casilla con evidencia, no por presencia de un encabezado.
 - [ ] Dificultad y rúbrica coherentes con nivel objetivo y requisitos esenciales.
 - [ ] Revisión del cambio, pruebas pertinentes y verificación posterior de main.
 
-Para comprobaciones estructurales: desde la raíz, `python3 herramientas/verificar_catalogo.py`. Puede usar `--inventario` y `--hallazgos` con archivos locales de salida. Los avisos son candidatos a revisar; incluso cero errores técnicos no prueba aprendizaje.
+Para señales de revisión pedagógica: `python3 herramientas/verificar_pedagogia.py --hallazgos archivo.csv`. No sustituye resolver los ejercicios individualmente. Para comprobaciones estructurales: desde la raíz, `python3 herramientas/verificar_catalogo.py`. Puede usar `--inventario` y `--hallazgos` con archivos locales de salida. Los avisos son candidatos a revisar; incluso cero errores técnicos no prueba aprendizaje.

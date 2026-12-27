@@ -1,4 +1,4 @@
-# En palabras simples 3.0 · Instrucciones de trabajo
+# En palabras simples 3.1 · Instrucciones de trabajo
 
 Lee primero [Metodología](docs/educacion/METODOLOGIA-EDUCATIVA.md), [Estándar editorial](docs/educacion/ESTANDAR-EDITORIAL.md), [Lista de verificación](docs/educacion/LISTA-DE-VERIFICACION-EDITORIAL.md), [Plan Maestro](PLAN-MAESTRO.md) y el plan de la guía que vas a modificar. Esta es la fuente única del estándar educativo; no dupliques sus reglas en plantillas ni cambies la secuencia sin justificación.
 
@@ -7,3 +7,11 @@ Lee primero [Metodología](docs/educacion/METODOLOGIA-EDUCATIVA.md), [Estándar 
 - Usa ejemplos propios, datos ficticios y fuentes oficiales. No publiques libros privados, secretos, datos reales ni dependencias inseguras. No realices acciones en equipos o infraestructura del autor sin autorización.
 - Las evidencias son independientes: editorial, documental, técnica y pedagógica. No inventes ejecuciones, alumnos ni resultados. Mantén pendientes las pruebas no realizadas.
 - Ejecuta el [control estructural](herramientas/verificar_catalogo.py) y la lista de verificación; registra hallazgos y revisión humana en [Auditoría pedagógica](docs/educacion/AUDITORIA-PEDAGOGICA.md).
+
+## Puerta de calidad 3.1
+
+- Una estructura presente no equivale a contenido adecuado. Antes de editar un capítulo lee su práctica, pistas y solución; comprueba que puede resolverse únicamente con lo enseñado y con datos suficientes. No llenes plantillas repetitivas.
+- Comprueba la matriz de conocimientos de la ruta; cada concepto indispensable tiene explicación y ejemplo previos. Si se necesita una herramienta auxiliar, declárala y explica su uso mínimo. Los primeros capítulos parten de cero con una situación cotidiana y preparación conceptual o laboratorio seguro.
+- Diseña pistas progresivas específicas, rectificaciones que enseñen a corregir y repasos con datos concretos. En cada cierre enlaza evaluación exacta, rúbrica, retorno, refuerzo y continuación. Prueba que una solución deliberadamente incompleta no pasa por coincidencia de datos.
+- Mantén la evaluación formativa 0–4 separada de la puntuación acumulativa sobre 100 y del estado de entorno. Actualiza portadas, índices y planes. Ejecuta tanto el control estructural como [las señales pedagógicas](herramientas/verificar_pedagogia.py); revisa los candidatos y documenta los que permanecen. Una señal automática no sustituye una lectura ni una prueba real.
+- Protocolo editorial diario: leer el capítulo y dependencias -> diseñar un caso entero -> resolverlo sin la solución -> verificar datos y límites -> probar implementación y variante errónea si existe entorno -> revisar claridad y navegación -> publicar solo cuando cumple. Mantener las autorizaciones, límites y ritmo del Plan Maestro, sin crear tecnologías, capítulos o proyectos fuera del alcance acordado.

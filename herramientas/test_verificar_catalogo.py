@@ -52,6 +52,14 @@ class VerificadorTest(unittest.TestCase):
         self.add("programacion/prueba/practicas/rectifica-evaluaciones.md",
                  "[Volver](../EVALUACIONES-POR-MODULOS.md)\n")
         self.assertFalse(any("pista o rectificación sin enlace" in msg for _,_,_,msg in check(self.root)[1]))
+    def test_ancla_numerica_no_se_acepta_sin_existir(self):
+        self.add("README.md","[Mal](programacion/prueba/capitulos/01-ejemplo.md#criterio-1)\n")
+        self.add("programacion/prueba/capitulos/01-ejemplo.md","# Título\n## Criterio\n")
+        self.assertTrue(any("ancla no reconocida" in e[3] for e in check(self.root)[1]))
+    def test_ancla_duplicada_real(self):
+        self.add("README.md","[Bien](programacion/prueba/capitulos/01-ejemplo.md#criterio-1)\n")
+        self.add("programacion/prueba/capitulos/01-ejemplo.md","# Título\n## Criterio\n## Criterio\n")
+        self.assertFalse(any("ancla no reconocida" in e[3] for e in check(self.root)[1]))
     def test_recuento_global(self):
         self.add("README.md","2 capítulos en 1 guías\n")
         self.assertTrue(any(e[0]=="ERROR" and "recuento global" in e[3] for e in check(self.root)[1]))
