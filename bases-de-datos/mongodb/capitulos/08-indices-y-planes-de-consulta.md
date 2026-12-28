@@ -1,6 +1,6 @@
 # 08 · Índices y planes de consulta
 
-[← Capítulo 07](07-agrupa-mediante-etapas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Operaciones por lotes
+[← Capítulo 07](07-agrupa-mediante-etapas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 09 · Operaciones por lotes](09-operaciones-por-lotes.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -115,7 +115,7 @@ En una colección nueva de cuatro repuestos, dos de categoría cable y dos disti
 
 [createIndex](https://www.mongodb.com/docs/manual/reference/method/db.collection.createIndex/) · [cursor.explain](https://www.mongodb.com/docs/manual/reference/method/cursor.explain/)
 
-[← Capítulo 07](07-agrupa-mediante-etapas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Operaciones por lotes
+[← Capítulo 07](07-agrupa-mediante-etapas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 09 · Operaciones por lotes](09-operaciones-por-lotes.md)
 
 
 ## Cierre y seguimiento

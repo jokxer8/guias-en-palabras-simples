@@ -14,8 +14,8 @@ El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orient
 | 06 | [Modela colecciones e inspecciona metadatos](capitulos/06-modela-colecciones-e-inspecciona-metadatos.md) (3, 7) | Publicado |
 | 07 | [Agrupa mediante etapas](capitulos/07-agrupa-mediante-etapas.md) (8) | Publicado |
 | 08 | [Índices y planes de consulta](capitulos/08-indices-y-planes-de-consulta.md) (9) | Publicado |
-| 09 | Operaciones por lotes (10) | Pendiente |
-| 10 | Datos geográficos y motores de almacenamiento: panorama (11–12) | Pendiente |
+| 09 | [Operaciones por lotes](capitulos/09-operaciones-por-lotes.md) (10) | Publicado |
+| 10 | [Datos geográficos y motores de almacenamiento: panorama](capitulos/10-datos-geograficos-y-motores-de-almacenamiento.md) (11–12) | Publicado |
 | 11 | Conexión de aplicación: controladores y compatibilidad (13–14; Java panorámico, Python solo con base previa) | Pendiente |
 | 12 | Réplica, partición y disponibilidad (15–17) | Pendiente |
 | 13 | Autenticación, autorización y TLS (18–21) | Pendiente |
@@ -26,7 +26,7 @@ El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orient
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–08:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–10:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
 
 
 **Empieza aquí:** [preparación desde cero](PREPARA-TU-ENTORNO.md). Distingue la modalidad conceptual de un laboratorio autorizado. No necesitas instalar software para aprender los primeros conceptos; la ejecución sin entorno queda pendiente.

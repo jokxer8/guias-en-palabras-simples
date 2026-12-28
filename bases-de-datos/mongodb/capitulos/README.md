@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 8 de 17 capítulos publicados.
+**Estado:** En desarrollo · 10 de 17 capítulos publicados.
 
 1. [Documentos, colecciones y conexión local](./01-documentos-colecciones-y-conexion-local.md)
 2. [Inserta y consulta documentos](./02-inserta-y-consulta-documentos.md)
@@ -15,9 +15,13 @@
 8. [Índices y planes de consulta](./08-indices-y-planes-de-consulta.md)
    - [Pausa de evaluación del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2)
 
+9. [Operaciones por lotes](./09-operaciones-por-lotes.md)
+
+10. [Datos geográficos y motores de almacenamiento: panorama](./10-datos-geograficos-y-motores-de-almacenamiento.md)
+
 Consulta la [ruta completa pendiente](../PLAN-MAESTRO.md).
 
-## Recorrido recomendado de aprendizaje 3.1
+## Recorrido recomendado de aprendizaje 3.2
 
 [Preparación desde cero](../PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](../DEPENDENCIAS-APRENDIZAJE.md)
 
