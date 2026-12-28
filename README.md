@@ -6,7 +6,7 @@ Guías gratuitas en español para aprender tecnología desde cero. Aquí compren
 
 **En palabras simples 3.2** · [Metodología educativa](docs/educacion/METODOLOGIA-EDUCATIVA.md) · [Niveles de competencia](docs/educacion/NIVELES-DE-COMPETENCIA.md) · [Auditoría y seguimiento](docs/educacion/AUDITORIA-PEDAGOGICA.md). El catálogo evoluciona de la estructura 3.0 y la revisión 3.1 a una metodología que prueba errores plausibles, acompaña la dificultad y separa la evidencia técnica del aprendizaje. [Documentación educativa](docs/educacion/README.md). [Registro por capítulo](docs/educacion/revision-integral-2026-12-27/README.md) · [Evaluaciones por guía](docs/educacion/INDICE-EVALUACIONES.md).
 
-**326 capítulos en 24 guías.** Quince rutas editorialmente completas, ocho en desarrollo y el recorrido independiente de PlayStation Vita.
+**346 capítulos en 26 guías.** Quince rutas editorialmente completas, 10 en desarrollo y el recorrido independiente de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -24,23 +24,24 @@ Guías gratuitas en español para aprender tecnología desde cero. Aquí compren
 | Automatizar una revisión de archivos | [PowerShell: reconoce la consola y sus objetos](sistemas-operativos/powershell/capitulos/01-reconoce-la-consola-y-sus-objetos.md), o [Bash: tu primer comando](sistemas-operativos/bash/capitulos/01-que-es-bash.md). |
 | Entregar un informe con formato consistente | [LaTeX: del archivo de texto al PDF](documentacion-tecnica/latex/capitulos/01-compila-tu-primer-pdf.md). |
 | Automatizar una hoja de cálculo | [Excel VBA: primer recorrido](automatizacion-de-oficina/excel-vba/README.md). Excel de escritorio, en una copia de prueba. |
-| Entender cómo se construye una aplicación de Windows o se conecta a sus datos | [Plataformas y frameworks](plataformas-y-frameworks/README.md). Distingue plataforma y acceso a datos. |
+| Entender cómo se construye una aplicación de Windows o se conecta a sus datos | [Plataformas y frameworks](plataformas-y-frameworks/README.md). Distingue plataforma, acceso a datos y frameworks web. |
+| Comprender una pantalla web que cambia con sus datos | [Angular moderno](plataformas-y-frameworks/angular/README.md). Si mantienes una aplicación antigua, consulta la [ruta AngularJS](plataformas-y-frameworks/angularjs/README.md). |
 | Revisar una consola sin tocar todavía sus datos | [PS Vita: identifica el punto de partida](videojuegos-y-consolas/ps-vita-sd2vita/capitulos/12-antes-de-cambiar-la-consola.md). |
 
 Busca por tema. Si no sabes nada de programación, [empieza con lápiz y papel](programacion/algoritmia/capitulos/01-datos-pasos-y-resultado.md).
 
 ### [Programación](programacion/README.md)
 
-Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **95 capítulos** en ocho guías: Algoritmia 13, C 14, C++ 13, C# 13, Python 18, MATLAB 8, TypeScript 8 y Visual Basic .NET 8.
+Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **101 capítulos** en ocho guías: Algoritmia 13, C 14, C++ 13, C# 13, Python 18, MATLAB 10, TypeScript 10 y Visual Basic .NET 10.
 
 - **[Algoritmia desde cero](programacion/algoritmia/README.md):** Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 - **[C desde cero](programacion/c/README.md):** Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
 - **[C++ desde cero](programacion/cpp/README.md):** Escribe programas en C++ moderno y organiza datos con las herramientas del propio lenguaje.
 - **[C# desde cero](programacion/csharp/README.md):** Crea programas de consola con .NET y aprende a trabajar con datos paso a paso.
 - **[Python desde cero](programacion/python/README.md):** Usa Python 3 desde tu primer mensaje hasta un verificador de archivos. Completa, 18 capítulos.
-- **[MATLAB desde cero](programacion/matlab/README.md):** Aprende a calcular con matrices y visualizar datos. En desarrollo, 8 capítulos.
-- **[TypeScript desde cero](programacion/typescript/README.md):** Aprende a detectar errores de tipos antes de ejecutar JavaScript. En desarrollo, 8 capítulos.
-- **[Visual Basic .NET desde cero](programacion/visual-basic-net/README.md):** Aprende a escribir aplicaciones .NET con una sintaxis textual clara. En desarrollo, 8 capítulos.
+- **[MATLAB desde cero](programacion/matlab/README.md):** Aprende a calcular con matrices y visualizar datos. En desarrollo, 10 capítulos.
+- **[TypeScript desde cero](programacion/typescript/README.md):** Aprende a detectar errores de tipos antes de ejecutar JavaScript. En desarrollo, 10 capítulos.
+- **[Visual Basic .NET desde cero](programacion/visual-basic-net/README.md):** Aprende a escribir aplicaciones .NET con una sintaxis textual clara. En desarrollo, 10 capítulos.
 
 ### [Control de versiones](control-de-versiones/README.md)
 
@@ -55,7 +56,7 @@ Aprende a resolver problemas y a escribir tus primeros programas. Programación 
 
 ### [Bases de datos](bases-de-datos/README.md)
 
-Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Las cuatro rutas anteriores están completas, con 15 capítulos cada una. También puedes comenzar [MongoDB](bases-de-datos/mongodb/README.md) para trabajar con documentos u [Oracle Database](bases-de-datos/oracle-database/README.md) para trabajar con SQL y PL/SQL en su entorno. Las dos nuevas rutas tienen 8 capítulos publicados cada una. La ejecución de cada motor se registra por separado.
+Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Las cuatro rutas anteriores están completas, con 15 capítulos cada una. También puedes comenzar [MongoDB](bases-de-datos/mongodb/README.md) para trabajar con documentos u [Oracle Database](bases-de-datos/oracle-database/README.md) para trabajar con SQL y PL/SQL en su entorno. Las dos nuevas rutas tienen 10 capítulos publicados cada una. La ejecución de cada motor se registra por separado.
 
 ### [Documentación técnica](documentacion-tecnica/README.md)
 
@@ -67,12 +68,15 @@ Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por
 
 ### [Automatización de oficina](automatizacion-de-oficina/README.md)
 
-- **[Excel VBA](automatizacion-de-oficina/excel-vba/README.md)** · En desarrollo, 8 capítulos. Automatiza tareas repetitivas de Excel de escritorio con un libro de prueba.
+- **[Excel VBA](automatizacion-de-oficina/excel-vba/README.md)** · En desarrollo, 10 capítulos. Automatiza tareas repetitivas de Excel de escritorio con un libro de prueba.
 
 ### [Plataformas y frameworks](plataformas-y-frameworks/README.md)
 
-- **[.NET Framework](plataformas-y-frameworks/dotnet-framework/README.md)** · En desarrollo, 8 capítulos. Distingue el Framework clásico de Windows de .NET moderno y aprende a ejecutar aplicaciones en su entorno.
-- **[Entity Framework 6](plataformas-y-frameworks/entity-framework/README.md)** · En desarrollo, 8 capítulos. Aprende a representar datos con objetos, consultas y un contexto EF6, sin confundirlo con EF Core.
+- **[.NET Framework](plataformas-y-frameworks/dotnet-framework/README.md)** · En desarrollo, 10 capítulos. Distingue el Framework clásico de Windows de .NET moderno y aprende a ejecutar aplicaciones en su entorno.
+- **[Entity Framework 6](plataformas-y-frameworks/entity-framework/README.md)** · En desarrollo, 10 capítulos. Aprende a representar datos con objetos, consultas y un contexto EF6, sin confundirlo con EF Core.
+
+- **[Angular](plataformas-y-frameworks/angular/README.md)** · En desarrollo, 2 capítulos. Construye interfaces web modernas a partir de componentes y plantillas.
+- **[AngularJS](plataformas-y-frameworks/angularjs/README.md)** · En desarrollo, 2 capítulos. Comprende código heredado y prepara su mantenimiento o migración; sin soporte oficial desde enero de 2022.
 
 ## Cómo estudiar aquí
 
@@ -86,7 +90,7 @@ Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por
 
 ## Comprueba tu autonomía
 
-La metodología 3.2 mantiene las prácticas graduadas y exige pistas específicas, rectificaciones razonadas, recuperación con datos definidos y evaluación acumulativa conectada a cada módulo. Escala formativa 0–4 de autonomía y rúbrica de evaluación sobre 100 puntos se registran por separado. [Elige la evaluación de tu guía](docs/educacion/INDICE-EVALUACIONES.md) cuando hayas estudiado los capítulos asociados. Hay 76 encargos acumulativos en las 24 rutas; las soluciones están separadas. La [validación pedagógica](docs/educacion/VALIDACION-PEDAGOGICA.md) todavía está pendiente; no se han medido resultados de estudiantes.
+La metodología 3.2 mantiene las prácticas graduadas y exige pistas específicas, rectificaciones razonadas, recuperación con datos definidos y evaluación acumulativa conectada a cada módulo. Escala formativa 0–4 de autonomía y rúbrica de evaluación sobre 100 puntos se registran por separado. [Elige la evaluación de tu guía](docs/educacion/INDICE-EVALUACIONES.md) cuando hayas estudiado los capítulos asociados. Hay 77 encargos acumulativos en 25 rutas; Angular moderno todavía está en su primer módulo (01–04). Las soluciones están separadas. La [validación pedagógica](docs/educacion/VALIDACION-PEDAGOGICA.md) todavía está pendiente; no se han medido resultados de estudiantes.
 
 ## Cómo encontrar lo que sigue
 

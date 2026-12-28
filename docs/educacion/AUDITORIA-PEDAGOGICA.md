@@ -156,3 +156,7 @@ Sobre el corte de la contraprueba `1ac928ee` persistía un ejercicio de reparaci
 ## Tercera auditoría y respuesta 3.2
 
 La auditoría independiente del corte 7db4ab41 valoró el diseño con 8,9/10 (no eficacia medida). La respuesta versionada en el [informe 3.2](TERCERA-AUDITORIA-2026-12-27.md) y el [registro de revisión](revision-3.2-2026-12-27/README.md) incluye datos discriminantes, pruebas de omisiones, carga cognitiva, pistas, recuperación, enlaces, rúbrica y piloto. Se mantienen los antecedentes intactos y se separan evidencias de ejecución, revisión documental y aprendizaje pendiente.
+
+## 28 de diciembre · Primera tanda ordinaria 3.2
+
+[Registro de publicación del 28](PUBLICACION-2026-12-28.md): veinte capítulos nuevos, 60 prácticas independientes, 244 ayudas adicionales (240 individuales, cuatro acumulativas), 60 repasos individuales, matrices en las 26 rutas y un encargo acumulativo nuevo en AngularJS. Se preserva el corte histórico y se aplica el estándar desde el diseño. Quedan dos señales justificadas de PS Vita y una de Angular abierto hasta 04; no equivalen a defectos confirmados. La ejecución en entornos específicos y la observación con estudiantes se indican por separado.

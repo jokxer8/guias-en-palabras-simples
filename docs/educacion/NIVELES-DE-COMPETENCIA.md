@@ -44,6 +44,7 @@ La valoración se basa en objetivos y prácticas **planificadas**, no en resulta
 | .NET Framework | 2 · en desarrollo | Aplicación Windows con evidencia y errores. |
 | Entity Framework 6 | 2 · en desarrollo | Modelo y consultas comprobables. |
 | PS Vita | 1–2 · recorrido independiente, no certificación profesional | Identificar estado, proteger datos y verificar recuperación; prácticas específicas revisadas documentalmente; ejecución y evaluación individual pendientes. |
-| Angular / AngularJS | 2 · planificadas, no publicadas en este corte | Una aplicación ficticia moderna / evaluación de legado y migración, respectivamente. |
+| [Angular](../../plataformas-y-frameworks/angular/README.md) | 2 · en desarrollo | Aplicación ficticia moderna con rutas, formularios, datos simulados y pruebas. |
+| [AngularJS](../../plataformas-y-frameworks/angularjs/README.md) | 2 · en desarrollo, lectura de legado | Evaluación de código heredado, diagnóstico seguro y plan de migración, sin desplegarlo. |
 
 Las tecnologías sin soporte se estudian en laboratorio o lectura, nunca se recomienda exponerlas a usuarios reales. No equivale a un nivel profesional general. 
