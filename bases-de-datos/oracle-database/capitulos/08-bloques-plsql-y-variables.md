@@ -1,6 +1,6 @@
 # 08 · Bloques PL/SQL y variables
 
-[← Capítulo 07](07-operaciones-de-filas-y-transacciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Decisiones, bucles y colecciones
+[← Capítulo 07](07-operaciones-de-filas-y-transacciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 09 · Decisiones, bucles y colecciones](09-decisiones-bucles-y-colecciones.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -111,7 +111,7 @@ Un taller organiza 4 grupos de 6 sillas y reserva 3 sillas adicionales. Declara 
 
 [Bloques PL/SQL](https://docs.oracle.com/en/database/oracle/oracle-database/26/lnpls/block.html) · [DBMS_OUTPUT](https://docs.oracle.com/en/database/oracle/oracle-database/26/arpls/DBMS_OUTPUT.html)
 
-[← Capítulo 07](07-operaciones-de-filas-y-transacciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Decisiones, bucles y colecciones
+[← Capítulo 07](07-operaciones-de-filas-y-transacciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 09 · Decisiones, bucles y colecciones](09-decisiones-bucles-y-colecciones.md)
 
 
 ## Cierre y seguimiento
