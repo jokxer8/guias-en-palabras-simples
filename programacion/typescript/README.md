@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 8 de 18 capítulos publicados.
+**Estado:** En desarrollo · 10 de 18 capítulos publicados.
 
 Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder construir un programa organizado y comprobar sus reglas de tipos y comportamiento.
 
@@ -35,18 +35,22 @@ Un navegador con conexión permite usar el Playground oficial sin instalación. 
 
 8. [Genéricos](capitulos/08-genericos.md)
 
-**Siguiente:** Enumeraciones y guardas (pendiente).
+9. [Enumeraciones y guardas](capitulos/09-enumeraciones-y-guardas.md)
+
+10. [Módulos](capitulos/10-modulos.md)
+
+**Siguiente (pendiente):** 11 · Configuración tsc y tsconfig estricto.
 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
 **Validación técnica parcial:** 01: tres comprobaciones de salida JavaScript en Node.js. 02: cuatro comprobaciones de salida con eliminación de tipos en Node.js, sin comprobar tipos. 03–04: 14 verificaciones equivalentes JavaScript. 05–06: 12 comprobaciones equivalentes de valores y ramas en V8 aislado. 07–08: 16 comprobaciones equivalentes JavaScript en V8 aislado. No sumes de nuevo los casos anotados en ambos capítulos de una pareja. La documentación oficial sustenta los ejemplos; compilación con tsc, diagnósticos estáticos y Playground siguen pendientes. La eliminación de anotaciones no equivale a comprobarlas. [Consulta el registro por tramo](PLAN-MAESTRO.md#registro-de-validación).
 
 
-## Aprendizaje acumulativo 3.1
+## Aprendizaje acumulativo 3.2
 
 Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Cada módulo se enlaza abajo desde su capítulo de cierre. Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
 
-## Recorrido y comprobación 3.1
+## Recorrido y comprobación 3.2
 
 Puedes razonar en papel; para comprobar tipos usa el Playground oficial o tsc ya disponible, y para ejecución observa JavaScript generado. Una salida en Node sin comprobación de tipos no sustituye la compilación. No necesitas JavaScript previo ni instalar nada para la ruta de navegador.
 
@@ -55,8 +59,10 @@ Puedes razonar en papel; para comprobar tipos usa el Playground oficial o tsc ya
 | Tramo | Evaluación inicial | Para continuar |
 |---|---|---|
 | 01–04 · [cierre](capitulos/04-condiciones-uniones-null-y-estrechamiento.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-funciones-y-retorno.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-entorno-y-primer-programa.md). |
-| 05–08 · [cierre](capitulos/08-genericos.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](PLAN-MAESTRO.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-funciones-y-retorno.md). |
+| 05–08 · [cierre](capitulos/08-genericos.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/09-enumeraciones-y-guardas.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-funciones-y-retorno.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
 [Resultados de verificación 3.1](VALIDACION-3.1.md).
+
+[Registro de validación 09–10](VALIDACION-2026-12-28.md): comportamiento de TypeScript y JavaScript equivalente, no certificación de tipos.
