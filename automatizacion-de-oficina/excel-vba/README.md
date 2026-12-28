@@ -4,7 +4,7 @@
 
 [← Automatización de oficina](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 8 de 17 capítulos publicados.
+**Estado:** En desarrollo · 10 de 17 capítulos publicados.
 
 Aprende a automatizar acciones repetitivas dentro de Excel con Visual Basic para Aplicaciones (VBA). No es Visual Basic .NET: la macro vive en un libro de Excel y trabaja con su modelo de objetos.
 
@@ -35,7 +35,11 @@ Excel de escritorio con VBA y permiso para crear un libro de práctica .xlsm. Ex
 
 8. [Detecta duplicados sin eliminar](capitulos/08-detecta-duplicados-sin-eliminar.md)
 
-Más adelante: Formato condicional y rangos combinados.
+9. [Formato condicional y rangos combinados](capitulos/09-formato-condicional-y-rangos-combinados.md)
+
+10. [Funciones propias y controles](capitulos/10-funciones-propias-y-controles.md)
+
+Más adelante: Resúmenes, tablas dinámicas y gráficos.
 
 **Prueba:** Cambia el saludo de una macro propia, sin modificar hojas.
 
@@ -44,7 +48,7 @@ Más adelante: Formato condicional y rangos combinados.
 Referencia principal: [documentación oficial](https://learn.microsoft.com/en-us/office/vba/api/overview/excel).
 
 
-## Recorrido acumulativo 3.1
+## Recorrido acumulativo 3.2
 
 [Preparación inicial: lectura o laboratorio](PREPARA-TU-ENTORNO.md)
 

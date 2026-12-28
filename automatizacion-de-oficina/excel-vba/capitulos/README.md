@@ -17,9 +17,13 @@
 
 8. [Detecta duplicados sin eliminar](08-detecta-duplicados-sin-eliminar.md)
 
-**Siguiente (pendiente):** 09 · Formato condicional y rangos combinados.
+9. [Formato condicional y rangos combinados](09-formato-condicional-y-rangos-combinados.md)
 
-## Recorrido acumulativo 3.1
+10. [Funciones propias y controles](10-funciones-propias-y-controles.md)
+
+**Siguiente (pendiente):** 11 · Resúmenes, tablas dinámicas y gráficos.
+
+## Recorrido acumulativo 3.2
 
 [Preparación inicial: lectura o laboratorio](../PREPARA-TU-ENTORNO.md)
 

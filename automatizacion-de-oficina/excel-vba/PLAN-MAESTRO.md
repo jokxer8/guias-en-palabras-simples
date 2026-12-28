@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**8 publicados · 9 pendientes.** No necesitas conocimientos previos.
+**10 publicados · 7 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
@@ -14,8 +14,8 @@
 | 06 | [Hojas, libros y referencias explícitas](capitulos/06-hojas-libros-y-referencias-explicitas.md) | Identificar el libro y hoja correctos. | Publicado | 10, 12–13, 20 |
 | 07 | [Tablas, filtros y validación](capitulos/07-tablas-filtros-y-validacion.md) | Filtrar una tabla y comprobar filas. | Publicado | 11, 15, 19 |
 | 08 | [Detecta duplicados sin eliminar](capitulos/08-detecta-duplicados-sin-eliminar.md) | Marcar coincidencias conservando los datos. | Publicado | 7 |
-| 09 | Formato condicional y rangos combinados | Aplicar formato sin perder registros. | Pendiente | 6, 9 |
-| 10 | Funciones propias y controles | Calcular un valor y seleccionar una opción. | Pendiente | 8, 15 |
+| 09 | [Formato condicional y rangos combinados](capitulos/09-formato-condicional-y-rangos-combinados.md) | Aplicar formato sin perder registros. | Publicado | 6, 9 |
+| 10 | [Funciones propias y controles](capitulos/10-funciones-propias-y-controles.md) | Calcular un valor y seleccionar una opción. | Publicado | 8, 15 |
 | 11 | Resúmenes, tablas dinámicas y gráficos | Revisar un indicador con su origen. | Pendiente | 17, 21 |
 | 12 | Archivos y propiedades | Identificar un archivo y metadatos del documento. | Pendiente | 16, 22 |
 | 13 | Automatización entre aplicaciones y binding | Distinguir referencias tempranas y tardías. | Pendiente | 18, 23 |
@@ -39,3 +39,5 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
 
 **Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.
+
+**Corte 28/12, 3.2:** capítulos 09–10 incorporan prácticas independientes, ayudas, rectificaciones y repasos propios. El tramo 09–12 continúa abierto; su evaluación acumulativa se incorpora al cierre. Ejecución específica pendiente; no se declara aprendizaje.

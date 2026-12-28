@@ -1,6 +1,6 @@
 # 08 · Detecta duplicados sin eliminar
 
-[← Capítulo 07](07-tablas-filtros-y-validacion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Formato condicional y rangos combinados
+[← Capítulo 07](07-tablas-filtros-y-validacion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 09 · Formato condicional y rangos combinados](09-formato-condicional-y-rangos-combinados.md)
 
 **Meta:** Señalar cuáles códigos están repetidos y distinguirlos de datos ausentes, manteniendo todas las filas de origen.
 
@@ -124,7 +124,7 @@ En una hoja Matriculas ficticia registra A2:A7 con M11, M22, M11, M33, M22 y una
 
 Fuentes: [CountIf](https://learn.microsoft.com/en-us/office/vba/api/excel.worksheetfunction.countif) · [Range.Offset](https://learn.microsoft.com/en-us/office/vba/api/excel.range.offset) · [Índice](https://goalkicker.com/ExcelVBABook/). Se consultó el índice de GoalKicker como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 07](07-tablas-filtros-y-validacion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Formato condicional y rangos combinados
+[← Capítulo 07](07-tablas-filtros-y-validacion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 09 · Formato condicional y rangos combinados](09-formato-condicional-y-rangos-combinados.md)
 
 
 ## Cierre y seguimiento
