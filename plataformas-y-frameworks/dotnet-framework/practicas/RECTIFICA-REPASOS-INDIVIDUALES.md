@@ -99,3 +99,27 @@ Consulta después de intentar las actividades. Las claves son expectativas razon
 **30 días:** Añadir DataMember a Unidad si forma parte del contrato; contrastar ida y vuelta, no solo existencia del archivo.
 
 [Regresa al capítulo](../capitulos/08-intercambia-datos-json-y-xml.md).
+
+<a id="capitulo-09"></a>
+
+## Capítulo 09 · Gestiona dependencias con NuGet
+
+**24 h:** 1.0.0, no actualización.
+
+**7 días:** La primera no es compatible, la segunda incumple versión; detener.
+
+**30 días:** Proyecto original/destino, declaración de dependencias con versiones y origen aprobado, cadena indirecta y revisión; restauración/recompilación autorizadas y registro. Un ejecutable no basta.
+
+[Regresa al capítulo](../capitulos/09-gestiona-dependencias-con-nuget.md).
+
+<a id="capitulo-10"></a>
+
+## Capítulo 10 · Consulta datos con ADO.NET parametrizado
+
+**24 h:** 5 Tinta5; 6 ninguna.
+
+**7 días:** Exacta 1 devuelve Papel1; mínima 1 devuelve las tres.
+
+**30 días:** Papel una fila; Desconocido ninguna; usar WHERE Nombre = @nombre y cambiar solo valor. Si ignoras parámetro no hay filtro útil.
+
+[Regresa al capítulo](../capitulos/10-consulta-datos-con-ado-net-parametrizado.md).
