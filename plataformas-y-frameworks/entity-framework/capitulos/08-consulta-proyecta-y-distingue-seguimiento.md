@@ -1,6 +1,6 @@
 # 08 · Consulta, proyecta y distingue seguimiento
 
-[← Capítulo 07](07-aplica-migraciones-con-respaldo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Gestiona cambios, estados y transacciones
+[← Capítulo 07](07-aplica-migraciones-con-respaldo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente · 09](09-gestiona-cambios-estados-y-transacciones.md)
 
 Para consultar existencias de materiales no siempre necesitas la ficha completa. Diferenciaremos tres operaciones: seleccionar campos, leer entidades sin seguimiento y leerlas con seguimiento para una posible edición.
 
@@ -152,7 +152,7 @@ En catálogo aislado con tres fichas 0,2,6 unidades, consulta cantidad >=2 orden
 
 Fuentes: [Consultas EF6](https://learn.microsoft.com/en-us/ef/ef6/querying/) · [No-Tracking EF6](https://learn.microsoft.com/en-us/ef/ef6/querying/no-tracking).
 
-[← Capítulo 07](07-aplica-migraciones-con-respaldo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Gestiona cambios, estados y transacciones
+[← Capítulo 07](07-aplica-migraciones-con-respaldo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente · 09](09-gestiona-cambios-estados-y-transacciones.md)
 
 ## Antes de continuar: evaluación del módulo 2
 

@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 8 de 16 capítulos publicados.
+**Estado:** En desarrollo · 10 de 16 capítulos publicados.
 
 Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
@@ -30,18 +30,22 @@ Para leer no necesitas instalaciones. Para ejecutar el capítulo 02 necesitas Wi
 
 8. [Consulta, proyecta y distingue seguimiento](capitulos/08-consulta-proyecta-y-distingue-seguimiento.md).
 
+9. [Gestiona cambios, estados y transacciones](capitulos/09-gestiona-cambios-estados-y-transacciones.md).
+
+10. [Carga relaciones y evita consultas repetidas](capitulos/10-carga-relaciones-y-evita-consultas-repetidas.md).
+
 Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
 
 **Prueba:** Predice el nombre de la pieza que conecta las clases con la base y qué ocurrirá al volver a consultar desde otra sesión.
 
-**Comprobación:** los capítulos 01–08 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
+**Comprobación:** los capítulos 01–10 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
 
 ## Referencias
 
 [Documentación oficial](https://learn.microsoft.com/en-us/ef/ef6/) · [Índice de referencia consultado](https://goalkicker.com/EntityFrameworkBook/)
 
 
-## Recorrido acumulativo 3.1
+## Recorrido acumulativo 3.2
 
 [Preparación inicial: lectura o laboratorio](PREPARA-TU-ENTORNO.md)
 
@@ -49,5 +53,7 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 
 - Capítulos 01–04 → [evaluación del módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
+
+- Capítulos 09–13 → módulo 3 en desarrollo (evaluación y recuperación se publicarán al cierre; no empezar los intervalos de módulo antes).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

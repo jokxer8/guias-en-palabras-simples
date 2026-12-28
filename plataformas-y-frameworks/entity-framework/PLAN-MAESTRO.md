@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**8 publicados · 8 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
+**10 publicados · 6 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -14,8 +14,8 @@
 | 06 | [Modela muchos a muchos y herencia](capitulos/06-modela-muchos-a-muchos-y-herencia.md) | Explicar una relación múltiple y sus tablas de unión. | 6, 9 | Publicado |
 | 07 | [Aplica migraciones con respaldo](capitulos/07-aplica-migraciones-con-respaldo.md) | Inspeccionar una migración antes de aplicarla a una copia. | 5 | Publicado |
 | 08 | [Consulta, proyecta y distingue seguimiento](capitulos/08-consulta-proyecta-y-distingue-seguimiento.md) | Consultar solo los campos requeridos y distinguir seguimiento. | 13 | Publicado |
-| 09 | Gestiona cambios, estados y transacciones | Verificar una transacción en datos desechables. | 14, 15 | Pendiente |
-| 10 | Carga relaciones y evita consultas repetidas | Comparar consultas y detectar repetición evitables. | 16 | Pendiente |
+| 09 | [Gestiona cambios, estados y transacciones](capitulos/09-gestiona-cambios-estados-y-transacciones.md) | Verificar una transacción en datos desechables. | 14, 15 | Publicado |
+| 10 | [Carga relaciones y evita consultas repetidas](capitulos/10-carga-relaciones-y-evita-consultas-repetidas.md) | Comparar consultas y detectar repetición evitables. | 16 | Publicado |
 | 11 | Genera modelos desde una base y usa tipos complejos | Inspeccionar un modelo generado sin cambiar una base real. | 10–12 | Pendiente |
 | 12 | Distingue proveedores y mapeos avanzados | Verificar compatibilidad de proveedor y explicar mapeos. | 18–21 (según proveedor y compatibilidad) | Pendiente |
 | 13 | Mide rendimiento y prueba reglas | Medir una consulta de laboratorio y documentar pruebas. | 22, 23 | Pendiente |
@@ -34,6 +34,8 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 
 - Capítulos 01–04 → [evaluación del módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
+
+- Capítulos 09–13 → módulo 3 en desarrollo (evaluación y recuperación se publicarán al cierre; no empezar los intervalos de módulo antes).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
 

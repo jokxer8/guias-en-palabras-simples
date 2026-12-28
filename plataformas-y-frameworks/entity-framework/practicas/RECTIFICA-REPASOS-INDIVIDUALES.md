@@ -99,3 +99,27 @@ Consulta después de intentar las actividades. Las claves son expectativas razon
 **30 días:** Proyección o AsNoTracking para lectura, verificar contexto limpio y ChangeTracker; no sustituye permisos.
 
 [Regresa al capítulo](../capitulos/08-consulta-proyecta-y-distingue-seguimiento.md).
+
+<a id="capitulo-09"></a>
+
+## Capítulo 09 · Gestiona cambios, estados y transacciones
+
+**24 h:** Cancelar 4/5, confirmar 3/6.
+
+**7 días:** Dentro puede observarse 5/3; cancelar devuelve 6/2. El estado interno no es prueba.
+
+**30 días:** Nuevo contexto confirma persistencia; después consulta normalmente, modifica entidad seguida, detecta cambios y guarda en catálogo de prueba; relee.
+
+[Regresa al capítulo](../capitulos/09-gestiona-cambios-estados-y-transacciones.md).
+
+<a id="capitulo-10"></a>
+
+## Capítulo 10 · Carga relaciones y evita consultas repetidas
+
+**24 h:** Include A0/B3 y espera 1 SELECT, explícita 3, sin relación A0/B0.
+
+**7 días:** B1 únicamente; Where por Nombre antes de materializar, Include para libros; consulta de datos anticipada esperada una.
+
+**30 días:** No cargar Libros; Select de Nombre ordenado (A,B,C); verifica log del SELECT de etiquetas y ausencia de carga adicional.
+
+[Regresa al capítulo](../capitulos/10-carga-relaciones-y-evita-consultas-repetidas.md).
