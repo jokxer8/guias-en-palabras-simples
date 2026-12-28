@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 8 de 17 capítulos publicados.
+**Estado:** En desarrollo · 10 de 17 capítulos publicados.
 
 Organiza información en documentos.
 
@@ -19,7 +19,7 @@ Una instancia Community de laboratorio ya disponible en tu equipo, cliente mongo
 
 [Abre el primer capítulo](capitulos/01-documentos-colecciones-y-conexion-local.md).
 
-**Último capítulo:** [08 · Índices y planes de consulta](capitulos/08-indices-y-planes-de-consulta.md).
+**Último capítulo:** [10 · Datos geográficos y motores de almacenamiento: panorama](capitulos/10-datos-geograficos-y-motores-de-almacenamiento.md).
 
 ## Tu ruta de aprendizaje
 
@@ -47,7 +47,7 @@ Distinguir motor, cliente, base, colección y documento. Identificar versión y 
 
 ## Qué viene después
 
-Operaciones por lotes. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
+Conexión de aplicación. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
 
 [Libro y recorrido](PLAN-MAESTRO.md) · [Documentación oficial](https://www.mongodb.com/docs/manual/)
 
@@ -55,7 +55,7 @@ Operaciones por lotes. Completarás el recorrido con tres prácticas integradora
 
 [Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
 
-## Recorrido recomendado de aprendizaje 3.1
+## Recorrido recomendado de aprendizaje 3.2
 
 [Preparación desde cero](PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](DEPENDENCIAS-APRENDIZAJE.md)
 

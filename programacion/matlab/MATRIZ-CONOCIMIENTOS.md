@@ -15,6 +15,10 @@ Esta matriz identifica el núcleo obligatorio (A) de cada lección publicada y s
 | vectorización, ciclo y equivalencia | [07](capitulos/07-vectorizacion.md) | [Retos 07](capitulos/07-vectorizacion.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [02](capitulos/02-variables-matrices-e-indices.md), [03](capitulos/03-operadores-y-dimensiones.md), [04](capitulos/04-decisiones-y-ciclos.md) | 2 (autonomía en este alcance): Igualdad entre cálculo por ciclo y vector, incluido cero. |
 | plot, subplot, unidades y dimensiones | [08](capitulos/08-graficas-2d-y-subgraficas.md) | [Retos 08](capitulos/08-graficas-2d-y-subgraficas.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [01](capitulos/01-entorno-y-primer-calculo.md), [02](capitulos/02-variables-matrices-e-indices.md), [07](capitulos/07-vectorizacion.md) | 2 (autonomía en este alcance): Dos paneles con pares, unidades y máximo correcto. |
 
+| producto de transformación, imagesc, surf e interpretación de ejes | [09](capitulos/09-transformaciones-imagenes-y-graficos-3d.md) | [Retos 09](capitulos/09-transformaciones-imagenes-y-graficos-3d.md#prácticas-independientes) | Módulo 3 (pendiente, al cerrar 12) | [02](capitulos/02-variables-matrices-e-indices.md), [03](capitulos/03-operadores-y-dimensiones.md), [08](capitulos/08-graficas-2d-y-subgraficas.md) | 2 (autonomía en este alcance): giro con signos distintos y matriz rectangular; no disponible MATLAB, cálculo manual. |
+
+| sistema Ax=b, división izquierda, residuo y descomposición | [10](capitulos/10-sistemas-lineales-y-descomposicion.md) | [Retos 10](capitulos/10-sistemas-lineales-y-descomposicion.md#prácticas-independientes) | Módulo 3 (pendiente, al cerrar 12) | [02](capitulos/02-variables-matrices-e-indices.md), [03](capitulos/03-operadores-y-dimensiones.md), [05](capitulos/05-funciones-y-ayuda.md) | 2 (autonomía en este alcance): dos totales diferentes, dependencia y contradicción; cálculo manual, no MATLAB. |
+
 ## Límites
 
 - B: entorno autorizado, archivo de práctica y comandos de ejecución que la lección describe. Si falta entorno, conserva evidencia documental sin certificar ejecución.

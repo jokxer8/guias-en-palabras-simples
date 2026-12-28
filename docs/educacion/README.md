@@ -67,6 +67,7 @@ Estos documentos explican qué se encontró, qué se cambió y qué pudo verific
 
 | Documento complementario | Qué contiene y cómo utilizarlo |
 |---|---|
+| [PUBLICACION-2026-12-28.md](PUBLICACION-2026-12-28.md) | Primera publicación ordinaria 3.2: capacidades, casos discriminantes, pruebas técnicas y límites. |
 | [TERCERA-AUDITORIA-2026-12-27.md](TERCERA-AUDITORIA-2026-12-27.md) | Hallazgos, causas, correcciones, pruebas y límites de la tercera auditoría. |
 | [CONTRAPRUEBA-3.1-2026-12-27.md](CONTRAPRUEBA-3.1-2026-12-27.md) | Segunda comprobación del propio corte 3.1: datos de práctica, código reproducible, navegación y defectos detectados antes de pedir una nueva evaluación independiente. |
 | [AUDITORIA-PEDAGOGICA.md](AUDITORIA-PEDAGOGICA.md) | Informe de los cortes 3.0 y 3.1, problemas, correcciones, pruebas, límites y próximos pasos. Lee primero el **corte 3.2**; los cortes anteriores conservan la historia de la intervención. |

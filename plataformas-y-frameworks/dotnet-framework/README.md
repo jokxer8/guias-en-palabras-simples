@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 8 de 19 capítulos publicados.
+**Estado:** En desarrollo · 10 de 19 capítulos publicados.
 
 Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
@@ -30,18 +30,22 @@ Windows compatible, Visual Studio con herramientas de desarrollo .NET Framework 
 
 8. [Intercambia datos JSON y XML](capitulos/08-intercambia-datos-json-y-xml.md).
 
+9. [Gestiona dependencias con NuGet](capitulos/09-gestiona-dependencias-con-nuget.md).
+
+10. [Consulta datos con ADO.NET parametrizado](capitulos/10-consulta-datos-con-ado-net-parametrizado.md).
+
 Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
 
 **Prueba:** Antes de ejecutar un programa, identifica su destino. Comprueba que diga .NET Framework 4.8 y no .NET 8; son plataformas diferentes.
 
-**Comprobación:** los capítulos 01–08 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
+**Comprobación:** los capítulos 01–10 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
 
 ## Referencias
 
 [Documentación oficial](https://learn.microsoft.com/en-us/dotnet/framework/get-started/overview) · [Índice de referencia consultado](https://goalkicker.com/DotNETFrameworkBook/)
 
 
-## Recorrido acumulativo 3.1
+## Recorrido acumulativo 3.2
 
 [Preparación inicial: lectura o laboratorio](PREPARA-TU-ENTORNO.md)
 
@@ -49,5 +53,7 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 
 - Capítulos 01–04 → [evaluación del módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
+
+- Capítulos 09–12 → módulo 3 en desarrollo (evaluación y recuperación se publicarán al cierre; no empezar los intervalos de módulo antes).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

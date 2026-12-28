@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 8 de 19 capítulos publicados.
+**Estado:** En desarrollo · 10 de 19 capítulos publicados.
 
 1. [Instancia, servicio, esquema y conexión](./01-instancia-servicio-esquema-y-conexion.md)
 2. [Primera consulta: DUAL y tipos](./02-consulta-inicial-dual-y-tipos.md)
@@ -15,9 +15,13 @@
 8. [Bloques PL/SQL y variables](./08-bloques-plsql-y-variables.md)
    - [Pausa de evaluación del módulo 2](../evaluaciones/EVALUACIONES.md#módulo-2)
 
+9. [Decisiones, bucles y colecciones](./09-decisiones-bucles-y-colecciones.md)
+
+10. [Procedimientos y funciones](./10-procedimientos-y-funciones.md)
+
 Consulta la [ruta completa pendiente](../PLAN-MAESTRO.md).
 
-## Recorrido recomendado de aprendizaje 3.1
+## Recorrido recomendado de aprendizaje 3.2
 
 [Preparación desde cero](../PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](../DEPENDENCIAS-APRENDIZAJE.md)
 

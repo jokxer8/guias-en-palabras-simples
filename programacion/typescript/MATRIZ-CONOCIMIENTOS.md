@@ -15,6 +15,10 @@ Esta matriz identifica el núcleo obligatorio (A) de cada lección publicada y s
 | clases, constructor, this y composición | [07](capitulos/07-clases-y-composicion.md) | [Retos 07](capitulos/07-clases-y-composicion.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [02](capitulos/02-variables-y-tipos-basicos.md), [05](capitulos/05-funciones-y-retorno.md), [06](capitulos/06-objetos-e-interfaces.md) | 2 (autonomía en este alcance): Dos instancias comparten tarifa, no duración. |
 | genéricos y conservación del tipo | [08](capitulos/08-genericos.md) | [Retos 08](capitulos/08-genericos.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [02](capitulos/02-variables-y-tipos-basicos.md), [04](capitulos/04-condiciones-uniones-null-y-estrechamiento.md), [05](capitulos/05-funciones-y-retorno.md), [06](capitulos/06-objetos-e-interfaces.md), [07](capitulos/07-clases-y-composicion.md) | 2 (autonomía en este alcance): Mismo T se conserva por llamada, diagnóstico real o pendiente. |
 
+| enum de texto, unión, guarda de valor y predicado | [09](capitulos/09-enumeraciones-y-guardas.md) | [Retos 09](capitulos/09-enumeraciones-y-guardas.md#prácticas-independientes) | Módulo 3 (pendiente, al cerrar 12) | [02](capitulos/02-variables-y-tipos-basicos.md), [04](capitulos/04-condiciones-uniones-null-y-estrechamiento.md), [05](capitulos/05-funciones-y-retorno.md) | 2 (autonomía en este alcance): estados intermedios, ausencia y texto desconocido. |
+
+| export, import nombrado, ruta relativa y dependencia de módulos | [10](capitulos/10-modulos.md) | [Retos 10](capitulos/10-modulos.md#prácticas-independientes) | Módulo 3 (pendiente, al cerrar 12) | [02](capitulos/02-variables-y-tipos-basicos.md), [05](capitulos/05-funciones-y-retorno.md), [09](capitulos/09-enumeraciones-y-guardas.md) | 2 (autonomía en este alcance): dos consumidores, cambio común y diagnóstico de importación; tsc pendiente. |
+
 ## Límites
 
 - B: entorno autorizado, archivo de práctica y comandos de ejecución que la lección describe. Si falta entorno, conserva evidencia documental sin certificar ejecución.

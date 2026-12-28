@@ -1,6 +1,6 @@
 # 08 · Genéricos
 
-[← Capítulo 07](07-clases-y-composicion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Enumeraciones y guardas
+[← Capítulo 07](07-clases-y-composicion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 09 →](09-enumeraciones-y-guardas.md)
 
 **Meta:** Reutilizar una función conservando el tipo de sus entradas y resultado.
 
@@ -112,7 +112,7 @@ Crea `ultimoSi<T>` que devuelve segundo cuando está activo; úsala con { nombre
 
 Fuentes: [Genéricos e inferencia](https://www.typescriptlang.org/docs/handbook/2/generics.html).
 
-[← Capítulo 07](07-clases-y-composicion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Enumeraciones y guardas
+[← Capítulo 07](07-clases-y-composicion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 09 →](09-enumeraciones-y-guardas.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
 

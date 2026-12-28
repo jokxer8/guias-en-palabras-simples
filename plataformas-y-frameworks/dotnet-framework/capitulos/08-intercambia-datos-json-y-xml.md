@@ -1,6 +1,6 @@
 # 08 · Intercambia datos JSON y XML
 
-[← Capítulo 07](07-gestiona-ajustes-expresiones-regulares-y-cache.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Gestiona dependencias con NuGet
+[← Capítulo 07](07-gestiona-ajustes-expresiones-regulares-y-cache.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente · 09](09-gestiona-dependencias-con-nuget.md)
 
 Una aplicación de compras y otra de reportes necesitan compartir la misma ficha: nombre de un material y cantidad. Aprenderás a transformar un objeto de C# en JSON y XML, y a recuperar sus valores desde ambos formatos.
 
@@ -153,7 +153,7 @@ Agrega propiedad Unidad y otra ficha con 0, serializa en carpeta única y prueba
 
 Fuentes: [DataContractJsonSerializer](https://learn.microsoft.com/en-us/dotnet/framework/wcf/feature-details/how-to-serialize-and-deserialize-json-data) · [Serialización XML](https://learn.microsoft.com/en-us/dotnet/standard/serialization/introducing-xml-serialization).
 
-[← Capítulo 07](07-gestiona-ajustes-expresiones-regulares-y-cache.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Gestiona dependencias con NuGet
+[← Capítulo 07](07-gestiona-ajustes-expresiones-regulares-y-cache.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente · 09](09-gestiona-dependencias-con-nuget.md)
 
 ## Antes de continuar: evaluación del módulo 2
 

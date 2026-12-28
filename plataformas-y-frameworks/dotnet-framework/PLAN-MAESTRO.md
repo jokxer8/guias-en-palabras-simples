@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**8 publicados · 11 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
+**10 publicados · 9 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -14,8 +14,8 @@
 | 06 | [Lee archivos, rutas y ZIP](capitulos/06-lee-archivos-rutas-y-zip.md) | Leer y escribir una copia de práctica, sin afectar originales. | 16–19 | Publicado |
 | 07 | [Gestiona ajustes, expresiones regulares y caché](capitulos/07-gestiona-ajustes-expresiones-regulares-y-cache.md) | Validar ajustes y reconocer patrones sin ocultar fallos. | 14, 15, 22 | Publicado |
 | 08 | [Intercambia datos JSON y XML](capitulos/08-intercambia-datos-json-y-xml.md) | Recuperar una estructura de datos de ejemplo. | 32–34 | Publicado |
-| 09 | Gestiona dependencias con NuGet | Identificar versión y procedencia de un paquete. | 28 | Pendiente |
-| 10 | Consulta datos con ADO.NET parametrizado | Consultar una base desechable mediante parámetros. | 25 | Pendiente |
+| 09 | [Gestiona dependencias con NuGet](capitulos/09-gestiona-dependencias-con-nuget.md) | Identificar versión y procedencia de un paquete. | 28 | Publicado |
+| 10 | [Consulta datos con ADO.NET parametrizado](capitulos/10-consulta-datos-con-ado-net-parametrizado.md) | Consultar una base desechable mediante parámetros. | 25 | Publicado |
 | 11 | Separa dependencias y diseño | Sustituir una dependencia de práctica sin alterar la regla. | 26 | Pendiente |
 | 12 | Diagnostica errores y prueba reglas | Identificar un error y presentar el resultado de una prueba. | 13 (histórico), 47, 48, 51, 52 | Pendiente |
 | 13 | Coordina tareas, hilos y progreso | Mostrar progreso sin bloquear una interfaz de práctica. | 31, 38–44 | Pendiente |
@@ -37,6 +37,8 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 
 - Capítulos 01–04 → [evaluación del módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
+
+- Capítulos 09–12 → módulo 3 en desarrollo (evaluación y recuperación se publicarán al cierre; no empezar los intervalos de módulo antes).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
 

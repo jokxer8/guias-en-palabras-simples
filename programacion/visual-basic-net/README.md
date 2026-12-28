@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 8 de 18 capítulos publicados.
+**Estado:** En desarrollo · 10 de 18 capítulos publicados.
 
 Aprende a escribir programas en Visual Basic .NET desde tu primer mensaje hasta aplicaciones con datos, archivos y pruebas. El lenguaje de esta guía no es VBA: trabaja sobre .NET, no dentro de Excel.
 
@@ -35,7 +35,11 @@ Una computadora con .NET SDK y un editor de texto, o Visual Studio con la carga 
 
 8. [Clases y encapsulación](capitulos/08-clases-y-encapsulacion.md)
 
-Más adelante: Genéricos y LINQ.
+9. [Genéricos y LINQ](capitulos/09-genericos-y-linq.md)
+
+10. [Archivos, compresión y Using](capitulos/10-archivos-compresion-y-using.md)
+
+Más adelante: Errores y depuración.
 
 **Prueba:** Cambia el mensaje de bienvenida; predice qué se verá.
 
@@ -44,11 +48,11 @@ Más adelante: Genéricos y LINQ.
 Referencia principal: [documentación oficial](https://learn.microsoft.com/en-us/dotnet/visual-basic/).
 
 
-## Aprendizaje acumulativo 3.1
+## Aprendizaje acumulativo 3.2
 
 Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Cada módulo se enlaza abajo desde su capítulo de cierre. Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
 
-## Recorrido y comprobación 3.1
+## Recorrido y comprobación 3.2
 
 Puedes predecir resultados en papel. Para validar compilación y ejecución necesitas un proyecto de consola VB.NET en .NET moderno y SDK compatible ya autorizado, como explica el capítulo 01. No necesitas .NET Framework ni comprar IDE; sin SDK anota ejecución pendiente.
 
@@ -57,6 +61,6 @@ Puedes predecir resultados en papel. Para validar compilación y ejecución nece
 | Tramo | Evaluación inicial | Para continuar |
 |---|---|---|
 | 01–04 · [cierre](capitulos/04-decisiones-y-cortocircuito.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-fechas-listas-arreglos-y-enumeraciones.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-crea-tu-primer-programa.md). |
-| 05–08 · [cierre](capitulos/08-clases-y-encapsulacion.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](PLAN-MAESTRO.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-fechas-listas-arreglos-y-enumeraciones.md). |
+| 05–08 · [cierre](capitulos/08-clases-y-encapsulacion.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/09-genericos-y-linq.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-fechas-listas-arreglos-y-enumeraciones.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.

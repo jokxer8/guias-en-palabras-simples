@@ -21,7 +21,7 @@ Construye matriz de cantidades [3 0;2 4] y precios [5 6;7 2]. Recupera cantidad 
 
 ## Módulo 2
 
-[Regresar al capítulo 08](../capitulos/08-graficas-2d-y-subgraficas.md) · [Refuerzo desde 05](../capitulos/05-funciones-y-ayuda.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-2) · [Continuación recomendada](../capitulos/README.md).
+[Regresar al capítulo 08](../capitulos/08-graficas-2d-y-subgraficas.md) · [Refuerzo desde 05](../capitulos/05-funciones-y-ayuda.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-2) · [Continuación recomendada](../capitulos/09-transformaciones-imagenes-y-graficos-3d.md).
 
 
 **Asistencia de talleres · capítulos 05–08**

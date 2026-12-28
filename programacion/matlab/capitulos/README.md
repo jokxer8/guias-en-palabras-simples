@@ -17,20 +17,24 @@
 
 8. [Gráficas 2D y subgráficas](08-graficas-2d-y-subgraficas.md)
 
-**Siguiente (pendiente):** 09 · Transformaciones, imágenes y gráficos 3D.
+9. [Transformaciones, imágenes y gráficos 3D](09-transformaciones-imagenes-y-graficos-3d.md)
+
+10. [Sistemas lineales y descomposición](10-sistemas-lineales-y-descomposicion.md)
+
+**Siguiente (pendiente):** 11 · Interpolación e integración.
 
 
-## Aprendizaje acumulativo 3.1
+## Aprendizaje acumulativo 3.2
 
 Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](../practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
 
-## Recorrido y comprobación 3.1
+## Recorrido y comprobación 3.2
 
 [Matriz de conocimientos y dependencias](../MATRIZ-CONOCIMIENTOS.md) · [Rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
 
 | Tramo | Evaluación inicial | Para continuar |
 |---|---|---|
 | 01–04 · [cierre](04-decisiones-y-ciclos.md) | [Módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](05-funciones-y-ayuda.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](01-entorno-y-primer-calculo.md). |
-| 05–08 · [cierre](08-graficas-2d-y-subgraficas.md) | [Módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](../PLAN-MAESTRO.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](05-funciones-y-ayuda.md). |
+| 05–08 · [cierre](08-graficas-2d-y-subgraficas.md) | [Módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](09-transformaciones-imagenes-y-graficos-3d.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](05-funciones-y-ayuda.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.

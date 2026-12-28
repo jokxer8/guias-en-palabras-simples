@@ -21,7 +21,7 @@ Declara nombre «Guantes», cantidad 3, precio 8 y lista [3,1,0]; muestra el tot
 
 ## Módulo 2
 
-[Regresar al capítulo 08](../capitulos/08-genericos.md) · [Refuerzo desde 05](../capitulos/05-funciones-y-retorno.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-2) · [Continuación recomendada](../capitulos/README.md).
+[Regresar al capítulo 08](../capitulos/08-genericos.md) · [Refuerzo desde 05](../capitulos/05-funciones-y-retorno.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-2) · [Continuación recomendada](../capitulos/09-enumeraciones-y-guardas.md).
 
 
 **Reservas de material · capítulos 05–08**

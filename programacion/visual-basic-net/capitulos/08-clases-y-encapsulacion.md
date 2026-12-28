@@ -1,6 +1,6 @@
 # 08 · Clases y encapsulación
 
-[← Capítulo 07](07-funciones-byval-byref-y-recursion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Genéricos y LINQ
+[← Capítulo 07](07-funciones-byval-byref-y-recursion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 09 · Genéricos y LINQ](09-genericos-y-linq.md)
 
 **Meta:** Crear objetos independientes y proteger un dato de cambios inválidos.
 
@@ -135,7 +135,7 @@ Dos estantes independientes capacidad 5; solicita 0,4,1,2 en primero y 3 en segu
 
 Fuentes: [Objetos y clases](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/objects-and-classes/) · [Propiedades](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/property-statement) · [Índice](https://goalkicker.com/VisualBasic_NETBook/). Se consultó el índice de GoalKicker como orientación editorial; ejemplos y diagramas originales.
 
-[← Capítulo 07](07-funciones-byval-byref-y-recursion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Genéricos y LINQ
+[← Capítulo 07](07-funciones-byval-byref-y-recursion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 09 · Genéricos y LINQ](09-genericos-y-linq.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
 

@@ -14,10 +14,14 @@
 
 8. [Consulta, proyecta y distingue seguimiento](08-consulta-proyecta-y-distingue-seguimiento.md)
 
-**Siguiente (pendiente):** 09 · Gestiona cambios, estados y transacciones.
+9. [Gestiona cambios, estados y transacciones](09-gestiona-cambios-estados-y-transacciones.md)
+
+10. [Carga relaciones y evita consultas repetidas](10-carga-relaciones-y-evita-consultas-repetidas.md)
+
+**Siguiente (pendiente):** 11 · Genera modelos desde una base y usa tipos complejos.
 
 
-## Recorrido acumulativo 3.1
+## Recorrido acumulativo 3.2
 
 [Preparación inicial: lectura o laboratorio](../PREPARA-TU-ENTORNO.md)
 
@@ -25,5 +29,7 @@ Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.csv) para ident
 
 - Capítulos 01–04 → [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
+
+- Capítulos 09–13 → módulo 3 en desarrollo (evaluación y recuperación se publicarán al cierre; no empezar los intervalos de módulo antes).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

@@ -14,8 +14,8 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 | 06 | [Funciones, estadísticas y ventanas](capitulos/06-funciones-estadisticas-y-ventanas.md) (17–19) | Publicado |
 | 07 | [Operaciones de filas y transacciones](capitulos/07-operaciones-de-filas-y-transacciones.md) (15–16, 36 (panorama)) | Publicado |
 | 08 | [Bloques PL/SQL y variables](capitulos/08-bloques-plsql-y-variables.md) (2–3, 43) | Publicado |
-| 09 | Decisiones, bucles y colecciones (12, 22, 24) | Pendiente |
-| 10 | Procedimientos y funciones (4, 17) | Pendiente |
+| 09 | [Decisiones, bucles y colecciones](capitulos/09-decisiones-bucles-y-colecciones.md) (12, 22, 24) | Publicado |
+| 10 | [Procedimientos y funciones](capitulos/10-procedimientos-y-funciones.md) (4, 17) | Publicado |
 | 11 | Cursores y procesamiento por lotes (25, 41) | Pendiente |
 | 12 | Excepciones, registros de error y paquetes (29–31) | Pendiente |
 | 13 | Objetos, jerarquías y disparadores (23, 38–39, 44) | Pendiente |
@@ -28,7 +28,7 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–08:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–10:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
 
 
 **Empieza aquí:** [preparación desde cero](PREPARA-TU-ENTORNO.md). Distingue la modalidad conceptual de un laboratorio autorizado. No necesitas instalar software para aprender los primeros conceptos; la ejecución sin entorno queda pendiente.
