@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**8 publicados · 10 pendientes.** No necesitas conocimientos previos.
+**10 publicados · 8 pendientes.** No necesitas conocimientos previos.
 
 Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https://goalkicker.com/MATLABBook/) de 2018; números de referencia en la última columna. Se contrasta con la [documentación oficial](https://www.mathworks.com/help/matlab/). Los ejemplos y diagramas son originales; las tecnologías históricas se distinguen de las prácticas actuales.
 
@@ -16,8 +16,8 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 | 06 | [Conjuntos y lógica](capitulos/06-conjuntos-y-logica.md) | Identificar coincidencias y condiciones. | Publicado | 5, 7 |
 | 07 | [Vectorización](capitulos/07-vectorizacion.md) | Comparar solución vectorizada y bucle. | Publicado | 10 |
 | 08 | [Gráficas 2D y subgráficas](capitulos/08-graficas-2d-y-subgraficas.md) | Comparar dos series con etiquetas. | Publicado | 12, 14, 16 |
-| 09 | Transformaciones, imágenes y gráficos 3D | Transformar puntos y visualizar una matriz de imagen. | Pendiente | 13, 15, 16 |
-| 10 | Sistemas lineales y descomposición | Resolver y verificar un sistema sencillo. | Pendiente | 11 |
+| 09 | [Transformaciones, imágenes y gráficos 3D](capitulos/09-transformaciones-imagenes-y-graficos-3d.md) | Transformar puntos y visualizar una matriz de imagen. | Publicado | 13, 15, 16 |
+| 10 | [Sistemas lineales y descomposición](capitulos/10-sistemas-lineales-y-descomposicion.md) | Resolver y verificar un sistema sencillo. | Publicado | 11 |
 | 11 | Interpolación e integración | Estimar un valor y comparar áreas. | Pendiente | 20, 21 |
 | 12 | Fourier y ecuaciones diferenciales | Reconocer frecuencias y una solución numérica básica. | Pendiente | 18–19 |
 | 13 | Archivos, agrupación y datos grandes | Agrupar una tabla e inspeccionar tamaños. | Pendiente | 22–23 |
@@ -41,10 +41,12 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 | Tramo | Evaluación inicial | Para continuar |
 |---|---|---|
 | 01–04 · [cierre](capitulos/04-decisiones-y-ciclos.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-funciones-y-ayuda.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-entorno-y-primer-calculo.md). |
-| 05–08 · [cierre](capitulos/08-graficas-2d-y-subgraficas.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](PLAN-MAESTRO.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-funciones-y-ayuda.md). |
+| 05–08 · [cierre](capitulos/08-graficas-2d-y-subgraficas.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/09-transformaciones-imagenes-y-graficos-3d.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-funciones-y-ayuda.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
 **Corte 3.1:** los 8 capítulos, sus 24 prácticas independientes, 96 pistas y dos módulos tienen recuperación, rectificación y navegación revisadas. El entorno específico no estuvo disponible: la ejecución de código nuevo y la eficacia pedagógica permanecen pendientes.
 
 **Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.
+
+**28/12/2026 · 3.2:** capítulos 09–10, seis prácticas, 24 pistas y rectificaciones separados. El módulo 3 está en curso, sin evaluación acumulativa hasta su cierre. Revisión documental realizada; consulta los casos razonados de los capítulos; entorno y aprendizaje real distinguidos.

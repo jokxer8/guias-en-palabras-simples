@@ -1,6 +1,6 @@
 # 08 · Gráficas 2D y subgráficas
 
-[← Capítulo 07](07-vectorizacion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Transformaciones, imágenes y gráficos 3D
+[← Capítulo 07](07-vectorizacion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 09 →](09-transformaciones-imagenes-y-graficos-3d.md)
 
 **Meta:** Crear dos gráficas independientes en una misma figura e interpretar tendencias con etiquetas.
 
@@ -117,7 +117,7 @@ Dos equipos miden [2 3 2] y [5 1 4] en tres días. Usa dos subgráficas y justif
 
 Fuentes: [plot](https://www.mathworks.com/help/matlab/ref/plot.html) · [subplot y recomendación de tiledlayout](https://www.mathworks.com/help/matlab/ref/subplot.html).
 
-[← Capítulo 07](07-vectorizacion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Transformaciones, imágenes y gráficos 3D
+[← Capítulo 07](07-vectorizacion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 09 →](09-transformaciones-imagenes-y-graficos-3d.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta el entorno, registra la ejecución como pendiente por separado.
 
