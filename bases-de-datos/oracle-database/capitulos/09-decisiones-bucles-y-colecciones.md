@@ -97,7 +97,7 @@ Registra tu autonomía de 0 a 4: 0 aún no resuelvo; 1 necesito la solución; 2 
 - **7 días:** Colección de tres cantidades 1,4,5, umbral 4: suma y explica por qué inicializar a cero.
 - **30 días:** Para pedidos 1,2,3,4,7 admite entre 2 y 4 inclusive; entrega cuenta y suma. Contrasta una solución que solo controla mínimo.
 
-La [rectificación](../practicas/09-rectifica-tu-solucion.md) incluye claves de recuperación; no la abras hasta intentar. Estás en el módulo siguiente a 05–08; su evaluación acumulativa se habilitará al completar sus capítulos, no antes.
+La [rectificación](../practicas/09-rectifica-tu-solucion.md) incluye claves de recuperación; no la abras hasta intentar. Estás en el módulo siguiente a 05–08; su [evaluación acumulativa](../evaluaciones/EVALUACIONES.md#módulo-3) se intenta después de completar el [capítulo 12](12-excepciones-registros-de-error-y-paquetes.md), no antes.
 
 **Validación documental:** fuentes oficiales cotejadas; ejecución real en el motor pendiente. El [registro de diseño](../practicas/09-rectifica-tu-solucion.md#contraprueba-de-diseño) distingue las trazas y la contraprueba del autor de una ejecución técnica. Aprendizaje con personas no medido.
 

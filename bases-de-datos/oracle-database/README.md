@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 10 de 19 capítulos publicados.
+**Estado:** En desarrollo · 12 de 19 capítulos publicados.
 
 Consulta y construye con el motor Oracle.
 
@@ -19,7 +19,7 @@ Utiliza Oracle Database Free de laboratorio ya configurado y una cuenta autoriza
 
 [Abre el primer capítulo](capitulos/01-instancia-servicio-esquema-y-conexion.md).
 
-**Último capítulo:** [10 · Procedimientos y funciones](capitulos/10-procedimientos-y-funciones.md).
+**Último capítulo:** [12 · Excepciones, registros de error y paquetes](capitulos/12-excepciones-registros-de-error-y-paquetes.md).
 
 ## Tu ruta de aprendizaje
 
@@ -47,16 +47,16 @@ Diferenciar instancia, base, servicio y esquema; aprender dónde introducir una 
 
 ## Qué viene después
 
-Cursores y procesamiento por lotes. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
+Objetos, jerarquías y disparadores. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
 
 [Libro y recorrido](PLAN-MAESTRO.md) · [Documentación oficial](https://docs.oracle.com/en/database/)
 
 ## Evaluaciones acumulativas 3.0
 
-[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08, 09–12. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
 
 ## Recorrido recomendado de aprendizaje 3.2
 
 [Preparación desde cero](PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](DEPENDENCIAS-APRENDIZAJE.md)
 
-Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](evaluaciones/EVALUACIONES.md#módulo-2). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.
+Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](evaluaciones/EVALUACIONES.md#módulo-2) · [Evaluación 09–12](evaluaciones/EVALUACIONES.md#módulo-3). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.

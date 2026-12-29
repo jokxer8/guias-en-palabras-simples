@@ -16,8 +16,8 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 | 08 | [Bloques PL/SQL y variables](capitulos/08-bloques-plsql-y-variables.md) (2–3, 43) | Publicado |
 | 09 | [Decisiones, bucles y colecciones](capitulos/09-decisiones-bucles-y-colecciones.md) (12, 22, 24) | Publicado |
 | 10 | [Procedimientos y funciones](capitulos/10-procedimientos-y-funciones.md) (4, 17) | Publicado |
-| 11 | Cursores y procesamiento por lotes (25, 41) | Pendiente |
-| 12 | Excepciones, registros de error y paquetes (29–31) | Pendiente |
+| 11 | [Cursores y procesamiento por lotes](capitulos/11-cursores-y-procesamiento-por-lotes.md) (25, 41) | Publicado |
+| 12 | [Excepciones, registros de error y paquetes](capitulos/12-excepciones-registros-de-error-y-paquetes.md) (29–31) | Publicado |
 | 13 | Objetos, jerarquías y disparadores (23, 38–39, 44) | Pendiente |
 | 14 | Diccionario, índices, planes y particiones (5, 27–28, 33 (panorama de particiones)) | Pendiente |
 | 15 | Contexto, SQL dinámico parametrizado, enlaces y permisos (20, 32, 42, 45) | Pendiente |
@@ -28,19 +28,19 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–10:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–12:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
 
 
 **Empieza aquí:** [preparación desde cero](PREPARA-TU-ENTORNO.md). Distingue la modalidad conceptual de un laboratorio autorizado. No necesitas instalar software para aprender los primeros conceptos; la ejecución sin entorno queda pendiente.
 
 ## Evaluaciones acumulativas 3.0
 
-[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08, 09–12. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
 
 ## Recorrido recomendado de aprendizaje 3.2
 
 [Preparación desde cero](PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](DEPENDENCIAS-APRENDIZAJE.md)
 
-Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](evaluaciones/EVALUACIONES.md#módulo-2). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.
+Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](evaluaciones/EVALUACIONES.md#módulo-2) · [Evaluación 09–12](evaluaciones/EVALUACIONES.md#módulo-3). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.
 
 **Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.

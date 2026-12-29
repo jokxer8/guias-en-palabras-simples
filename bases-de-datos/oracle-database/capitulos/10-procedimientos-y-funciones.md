@@ -1,6 +1,6 @@
 # 10 · Procedimientos y funciones
 
-[← Capítulo 09](09-decisiones-bucles-y-colecciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Cursores y procesamiento por lotes
+[← Capítulo 09](09-decisiones-bucles-y-colecciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 11](11-cursores-y-procesamiento-por-lotes.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -91,10 +91,10 @@ Registra tu autonomía de 0 a 4: 0 aún no resuelvo; 1 necesito la solución; 2 
 - **7 días:** Regla: 10 por entrada más 5 si menos de 4; crea función y procedimiento para cantidades 2,4,6.
 - **30 días:** Costos 20,25,34,20: descuento 10 a partir de 25, y suma cargo 3 fuera de función. Distingue igualdad de valor superior y repetición de llamada.
 
-La [rectificación](../practicas/10-rectifica-tu-solucion.md) incluye claves de recuperación; no la abras hasta intentar. Estás en el módulo siguiente a 05–08; su evaluación acumulativa se habilitará al completar sus capítulos, no antes.
+La [rectificación](../practicas/10-rectifica-tu-solucion.md) incluye claves de recuperación; no la abras hasta intentar. Estás en el módulo siguiente a 05–08; su [evaluación acumulativa](../evaluaciones/EVALUACIONES.md#módulo-3) se intenta después de completar el [capítulo 12](12-excepciones-registros-de-error-y-paquetes.md), no antes.
 
 **Validación documental:** fuentes oficiales cotejadas; ejecución real en el motor pendiente. El [registro de diseño](../practicas/10-rectifica-tu-solucion.md#contraprueba-de-diseño) distingue las trazas y la contraprueba del autor de una ejecución técnica. Aprendizaje con personas no medido.
 
 [Subprogramas PL/SQL](https://docs.oracle.com/en/database/oracle/oracle-database/26/lnpls/plsql-subprograms.html)
 
-[← Capítulo 09](09-decisiones-bucles-y-colecciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Cursores y procesamiento por lotes
+[← Capítulo 09](09-decisiones-bucles-y-colecciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 11](11-cursores-y-procesamiento-por-lotes.md)
