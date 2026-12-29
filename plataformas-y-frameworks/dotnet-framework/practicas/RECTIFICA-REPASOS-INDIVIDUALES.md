@@ -123,3 +123,27 @@ Consulta después de intentar las actividades. Las claves son expectativas razon
 **30 días:** Papel una fila; Desconocido ninguna; usar WHERE Nombre = @nombre y cambiar solo valor. Si ignoras parámetro no hay filtro útil.
 
 [Regresa al capítulo](../capitulos/10-consulta-datos-con-ado-net-parametrizado.md).
+
+<a id="capitulo-11"></a>
+
+## Capítulo 11 · Separa dependencias y diseño
+
+**24 h:** 16 y 10 (misma cantidad 2).
+
+**7 días:** 0 y 18; no reemplazar cero.
+
+**30 días:** Resultado deseado 18 y no 8. Tras corregir 2 y 14; cambiar la composición, no Total.
+
+[Regresa al capítulo](../capitulos/11-separa-dependencias-y-diseno.md).
+
+<a id="capitulo-12"></a>
+
+## Capítulo 12 · Diagnostica errores y prueba reglas
+
+**24 h:** 1→1, 8→2, 9→excepción.
+
+**7 días:** 5→2 cajas; total 14. Si precio cambia, regla de cajas permanece.
+
+**30 días:** Revisa truncamiento cantidad/4; (cantidad+3)/4: 7→2, 8→2, 3→1.
+
+[Regresa al capítulo](../capitulos/12-diagnostica-errores-y-prueba-reglas.md).

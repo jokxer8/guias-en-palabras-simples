@@ -74,3 +74,31 @@ Alias ve 2 fichas y lista independiente 0; AB válido, A y ab inválidos; retira
 [Regresa a las actividades](EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
 </details>
+
+<a id="modulo-3"></a>
+
+## Módulo 3
+
+<details>
+<summary>Rectificación del informe de almacén</summary>
+
+Conserva P 1.2: origen aprobado y destino compatible declarado; P 2.0 se descarta, no se instala. Consulta SELECT Nombre, Cantidad FROM Material WHERE Cantidad >= @minimo ORDER BY Nombre. Parámetro Int; resultados 3: Cinta3, Tinta5; 5: Tinta5; 6: ninguna fila. La variante > pierde Cinta y Tinta respectivamente en los límites exactos. No confundir ausencia con cantidad cero. Corrige el comparador y repite límite 1: tres filas.
+
+Pedido usa el objeto entregado; 2 × 3 = 6, 8 × 3 =24. Si ambos son 6, revisa constante u origen construido dentro de la regla. Sustituye origen, no Total; prueba precio 4 cantidad 2: 8.
+
+Cajas: 0 y 9 excepción de argumento; 4→1, 5→2, 8→2. Variante >=8 rechaza 8; variante que usa cantidad/4 produce una caja para 5. Corrige comparación >8 y (cantidad+3)/4, manteniendo excepciones. Reintenta 1→1, 7→2. Cada prueba requiere una expectativa independiente; no aprobar solo por una línea «Pasa». Alternativas que dividan y usen residuo son válidas si cumplen todas las fronteras sin alterar regla de entrada.
+
+[Regresa al enunciado](EVALUACIONES-ACUMULATIVAS.md#modulo-3).
+
+</details>
+
+<a id="recuperacion-3"></a>
+
+<details>
+<summary>Módulo 3 · Rectificación de recuperación</summary>
+
+24 h: totales 10 y 18 sin cambiar Pedido; Cajas(8)→2. 7 días: mínimo 1 Cinta3,Papel1,Tinta5; mínimo 4 Tinta5; 5 piezas necesitan dos cajas, precio 3 cuesta 6. 30 días: P 2.0 incompatible según ficha, conservar 1.2; mínimo 6 debe dar ninguna fila, revisar WHERE y valor; Cajas(3)→1, revisar redondeo. Tras reparación prueba mínimo 3, cantidad 8 y 9.
+
+[Regresa a la recuperación](EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
+
+</details>

@@ -64,3 +64,33 @@ Usa las recuperaciones concretas de cada módulo, al completar el tramo correspo
 
 
 **Evaluación acumulativa:** [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) con criterios esenciales de funcionamiento, protección de datos y seguridad; 80/100 orientativo, no se aprueba sin cumplirlos. Registra grado de ayuda 0–4 aparte y repite caso equivalente si falta dominio.
+
+<a id="modulo-3"></a>
+
+## Módulo 3
+
+**Informe de almacén y diagnóstico de entrega · capítulos 09–12**
+
+Sin instalar paquetes ni conectarte a otro entorno, trabaja con este catálogo ficticio. El proyecto es Framework 4.8, referencia fija a paquete P 1.2 que documenta soporte para 4.8 desde origen aprobado. El catálogo incluye P 2.0 para .NET 8 y no contiene dependencias indirectas declaradas. Explica qué versión conservarías y por qué. No realices descargas.
+
+Tabla Material (Nombre texto de hasta 30 caracteres, Cantidad entero), filas: Papel/1, Cinta/3, Tinta/5. Prepara solo la copia descrita en capítulo 10, o traza con estos datos. Diseña consulta mínima con parámetro Int y orden por Nombre; prueba límites 3 y 5, y prueba adicional 6 sin filas. Compara con la variante estricta. No construyas el SQL concatenando valores.
+
+Usa la interfaz IPrecio de capítulo 11: proveedores 2 y 8, cantidad 3. Conserva Total y registra ambos resultados. En la regla Cajas del capítulo 12, prepara pruebas para 0, 4, 5, 8 y 9: entrada entre 1 y 8, se requieren cajas de cuatro piezas sin omitir unidades. Si una prueba falla, registra dato, síntoma, causa posible, reparación y reintento. Contrasta una implementación con comparación estricta en el extremo superior, otra que trunca la división y otra que fija el precio en 2. El enunciado no pide instalar herramientas.
+
+**Entregable:** ficha de versión/destino, texto fijo y parámetros de cada consulta, trazas, regla independiente y pruebas, diagnóstico razonado y límites de entorno. Si hay Windows/LocalDB autorizados, usa solo una base nueva de práctica; sin entorno, presenta predicciones, no salidas ejecutadas.
+
+**Rúbrica adaptada:** comprensión 15 (objetivo, datos, restricciones), planificación 15 (orden, predicciones, comparación), funcionamiento 25 (versionado, consulta, regla sustituible, pruebas), errores y límites 15 (detecta variantes), organización y calidad 10 (separa regla, dato y entorno), pruebas 10 (coteja casos y variantes), documentación y justificación 10 (explica decisiones y limitaciones) según [rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Usa sus niveles discretos, no inventes nota si no hay observación. Los requisitos esenciales son no tocar producción, consulta parametrizada, conservar regla al sustituir proveedor y distinguir error de resultado. Umbral orientativo 80/100 con esos requisitos.
+
+Ayuda: documentación y capítulos previos permitidos; registra si usaste las [pistas de evaluación](EVALUACIONES-PISTAS.md). [Rectificación específica](EVALUACIONES-RECTIFICACION.md#modulo-3) solo tras entregar. [Cierre](../capitulos/12-diagnostica-errores-y-prueba-reglas.md) · [Refuerzo 09](../capitulos/09-gestiona-dependencias-con-nuget.md) · [Próximo tramo pendiente](../PLAN-MAESTRO.md).
+
+<a id="recuperacion-3"></a>
+
+### Recuperación del módulo 3
+
+Los intervalos comienzan tras finalizar módulo y evaluación.
+
+- **24 h:** Proveedores 5 y 9, cantidad 2: predice totales y qué cambia al sustituirlos; Cajas(8) debe satisfacer regla de 12.
+- **7 días:** Material del enunciado, compara mínimo 1 y 4 usando parámetro, y costo de 5 piezas a precio 3 por caja. Indica resultados y operación independiente.
+- **30 días:** Un ejecutable destinado a Framework 4.8 necesita P 1.2 y un colega propone P 2.0 solo .NET 8. Su reporte devuelve todas las filas con mínimo 6, y Cajas(3) devuelve cero. Diseña revisión de tres causas y casos que distinguen regla correcta, sin instalar nada.
+
+[Rectifica después de intentar](EVALUACIONES-RECTIFICACION.md#recuperacion-3).

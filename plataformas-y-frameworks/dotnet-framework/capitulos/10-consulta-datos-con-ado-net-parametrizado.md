@@ -1,6 +1,6 @@
 # 10 · Consulta datos con ADO.NET parametrizado
 
-[← Capítulo 09](09-gestiona-dependencias-con-nuget.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Separa dependencias y diseño
+[← Capítulo 09](09-gestiona-dependencias-con-nuget.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 11](11-separa-dependencias-y-diseno.md)
 
 El informe de un almacén necesita buscar materiales por cantidad mínima. El número viene de una ficha, no de la instrucción SQL. Aprenderás a separar consulta y dato, abrir una conexión local, leer resultados y justificar una frontera de selección.
 
@@ -115,4 +115,4 @@ Trabaja con mismo catálogo. Busca Nombre exacto con parámetro de texto nvarcha
 
 Fuentes: [Parámetros ADO.NET](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/configuring-parameters-and-parameter-data-types) · [Recuperación con DataReader](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/retrieving-data-using-a-datareader).
 
-[← Capítulo 09](09-gestiona-dependencias-con-nuget.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Separa dependencias y diseño
+[← Capítulo 09](09-gestiona-dependencias-con-nuget.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 11](11-separa-dependencias-y-diseno.md)
