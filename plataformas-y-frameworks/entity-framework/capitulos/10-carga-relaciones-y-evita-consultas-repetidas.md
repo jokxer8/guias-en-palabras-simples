@@ -1,6 +1,6 @@
 # 10 · Carga relaciones y evita consultas repetidas
 
-[← Capítulo 09](09-gestiona-cambios-estados-y-transacciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Genera modelos desde una base y usa tipos complejos
+[← Capítulo 09](09-gestiona-cambios-estados-y-transacciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 11](11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md)
 
 El informe de una biblioteca necesita mostrar el estante y todos sus libros, incluso los estantes vacíos. Si se pregunta por cada estante uno por uno, aumenta el trabajo del motor. Aprenderás a elegir carga anticipada, explícita o diferida, y comprobar cuál evita consultas adicionales sin esconder filas vacías.
 
@@ -157,4 +157,4 @@ Datos nuevos: Estante X con libros Nube y Río, Y vacío, Z con libros Viento y 
 
 Fuentes: [Carga de entidades relacionadas EF6](https://learn.microsoft.com/en-us/ef/ef6/querying/related-data) · [Registro e interceptación EF6](https://learn.microsoft.com/en-us/ef/ef6/fundamentals/logging-and-interception).
 
-[← Capítulo 09](09-gestiona-cambios-estados-y-transacciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Genera modelos desde una base y usa tipos complejos
+[← Capítulo 09](09-gestiona-cambios-estados-y-transacciones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 11](11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md)

@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**10 publicados · 6 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
+**12 publicados · 4 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -16,8 +16,8 @@
 | 08 | [Consulta, proyecta y distingue seguimiento](capitulos/08-consulta-proyecta-y-distingue-seguimiento.md) | Consultar solo los campos requeridos y distinguir seguimiento. | 13 | Publicado |
 | 09 | [Gestiona cambios, estados y transacciones](capitulos/09-gestiona-cambios-estados-y-transacciones.md) | Verificar una transacción en datos desechables. | 14, 15 | Publicado |
 | 10 | [Carga relaciones y evita consultas repetidas](capitulos/10-carga-relaciones-y-evita-consultas-repetidas.md) | Comparar consultas y detectar repetición evitables. | 16 | Publicado |
-| 11 | Genera modelos desde una base y usa tipos complejos | Inspeccionar un modelo generado sin cambiar una base real. | 10–12 | Pendiente |
-| 12 | Distingue proveedores y mapeos avanzados | Verificar compatibilidad de proveedor y explicar mapeos. | 18–21 (según proveedor y compatibilidad) | Pendiente |
+| 11 | [Genera modelos desde una base y usa tipos complejos](capitulos/11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md) | Inspeccionar un modelo generado sin cambiar una base real. | 10–12 | Publicado |
+| 12 | [Distingue proveedores y mapeos avanzados](capitulos/12-distingue-proveedores-y-mapeos-avanzados.md) | Verificar compatibilidad de proveedor y explicar mapeos. | 18–21 (según proveedor y compatibilidad) | Publicado |
 | 13 | Mide rendimiento y prueba reglas | Medir una consulta de laboratorio y documentar pruebas. | 22, 23 | Pendiente |
 | 14 | Prácticas fáciles | Resolver casos de entidad y consulta con pistas separadas. | Síntesis 1–4 | Pendiente |
 | 15 | Prácticas intermedias | Combinar relaciones y cambios controlados. | Síntesis 5–10 | Pendiente |

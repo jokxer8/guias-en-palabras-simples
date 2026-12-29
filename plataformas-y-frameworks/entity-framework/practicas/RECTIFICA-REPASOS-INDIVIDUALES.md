@@ -123,3 +123,27 @@ Consulta después de intentar las actividades. Las claves son expectativas razon
 **30 días:** No cargar Libros; Select de Nombre ordenado (A,B,C); verifica log del SELECT de etiquetas y ausencia de carga adicional.
 
 [Regresa al capítulo](../capitulos/10-carga-relaciones-y-evita-consultas-repetidas.md).
+
+<a id="capitulo-11"></a>
+
+## Capítulo 11 · Genera modelos desde una base y usa tipos complejos
+
+**24 h:** Dos Id, dos ubicaciones propias, una tabla.
+
+**7 días:** Compara tipo de columna y propiedad en esquema de copia; no guardar en origen.
+
+**30 días:** Entidad: requiere identidad y relación; no tipo complejo sin clave.
+
+[Regresa al capítulo](../capitulos/11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md).
+
+<a id="capitulo-12"></a>
+
+## Capítulo 12 · Distingue proveedores y mapeos avanzados
+
+**24 h:** Solo segunda, aún requiere compatibilidad real.
+
+**7 días:** No: falta soporte/prueba; lectura tampoco ejecutada.
+
+**30 días:** Detalle falta 3, sobra 4; no modificar sin investigar copia y regla.
+
+[Regresa al capítulo](../capitulos/12-distingue-proveedores-y-mapeos-avanzados.md).

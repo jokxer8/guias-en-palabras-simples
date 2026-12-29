@@ -18,7 +18,11 @@
 
 10. [Carga relaciones y evita consultas repetidas](10-carga-relaciones-y-evita-consultas-repetidas.md)
 
-**Siguiente (pendiente):** 11 · Genera modelos desde una base y usa tipos complejos.
+11. [Genera modelos desde una base y usa tipos complejos](11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md)
+
+12. [Distingue proveedores y mapeos avanzados](12-distingue-proveedores-y-mapeos-avanzados.md)
+
+**Siguiente (pendiente):** 13 · Mide rendimiento y prueba reglas.
 
 
 ## Recorrido acumulativo 3.2
