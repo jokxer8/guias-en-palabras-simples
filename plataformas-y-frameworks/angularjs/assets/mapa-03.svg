@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="270" viewBox="0 0 780 270" role="img" aria-labelledby="t d">
+<title id="t">Componente y sus instancias</title><desc id="d">El mismo registro genera dos instancias; sus valores se consultan por el alias interno.</desc>
+<rect width="780" height="270" rx="16" fill="#0f2234"/>
+<g font-family="sans-serif" fill="#fff" text-anchor="middle">
+<rect x="200" y="18" width="380" height="62" rx="10" fill="#285b51"/><text x="390" y="44" font-size="22">Registro del componente</text><text x="390" y="65" font-size="16">Una plantilla</text>
+<path d="M390 80V105H190V134M390 105H590V134" stroke="#d0dedb" stroke-width="3" fill="none"/>
+<rect x="25" y="134" width="330" height="112" rx="10" fill="#24435f"/><rect x="425" y="134" width="330" height="112" rx="10" fill="#24435f"/>
+<text x="190" y="164" font-size="20">Instancia 1</text><text x="190" y="192" font-size="20">$ctrl.texto</text><text x="190" y="222" font-size="21">Cerrado</text>
+<text x="590" y="164" font-size="20">Instancia 2</text><text x="590" y="192" font-size="20">$ctrl.texto</text><text x="590" y="222" font-size="21">Abierto</text>
+</g></svg>
