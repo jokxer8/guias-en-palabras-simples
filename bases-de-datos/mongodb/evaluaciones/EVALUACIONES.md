@@ -8,6 +8,7 @@ Resuelve al final de cada tramo, sin copiar ejemplos. Prepara datos ficticios di
 |---|---|
 | 01–04 | [Módulo 1](#módulo-1) · Colección de material de arte |
 | 05–08 | [Módulo 2](#módulo-2) · Informe de reservas de salas |
+| 09–12 | [Módulo 3](#módulo-3) · Caso integrado |
 
 ## Módulo 1
 **Capítulos 01–04 · Colección de material de arte**
@@ -55,7 +56,49 @@ En colecciones nuevas registra autor ficticio (id A1) y reservas con sala/cupo/c
 **Nueva oportunidad (después de rectificar):** reservas 21/Oeste/2/true,22/Este/4/true,23/Este/9/false; nueva 24/Oeste/1/true, luego cupo3 y $setOnInsert Norte. Agrega, compara y elimina solo 24.
 
 **Antes de continuar:** intenta sin ayuda. Si necesitas pistas, regístralo aparte; tras consultar la solución, repite una variante independiente.\
-[Rectificación del módulo (solo después del intento)](RECTIFICA-EVALUACIONES.md#módulo-2) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 08](../capitulos/08-indices-y-planes-de-consulta.md) · [Refuerzo desde el capítulo 05](../capitulos/05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)
+[Rectificación del módulo (solo después del intento)](RECTIFICA-EVALUACIONES.md#módulo-2) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 08](../capitulos/08-indices-y-planes-de-consulta.md) · [Refuerzo desde el capítulo 05](../capitulos/05-crea-condicionalmente-con-upsert-y-elimina-datos-desechables.md) · [Siguiente capítulo 09](../capitulos/09-operaciones-por-lotes.md)
+
+## Módulo 3
+
+**Capítulos 09–12 · Biblioteca itinerante**
+
+En dos colecciones nuevas parte de 61/original. Diseña lote de inserciones 62/nuevo,61/duplicado,63/final; compara ordered true y false, con los mismos datos iniciales en ambas. No reutilices el estado. Después evalúa puntos 71/[4,1] y 72/[1,4] en contorno horizontal [[0,0],[6,0],[6,2],[0,2],[0,0]]; una importación invierte ambos pares. Predice los dos conjuntos de IDs. En otro catálogo ficticio 81/unidades 0,82/unidades 5,83 ausente; diseña clasificación de lectura para esos IDs y fallo tras ping correcto. Finalmente dibuja tres miembros elegibles y votantes A,B,C; A falla y B,C comunican; después solo B. Decide cuándo pueden elegir primario, y si aumentar copias permite recuperar un borrado.
+
+**Entrega y criterios esenciales:** tabla de estados y código/traza de lotes, IDs correctos e invertidos, cuatro respuestas de la aplicación y decisiones de arquitectura justificadas. No cambies infraestructura; no uses datos reales. La consulta fallida no equivale a ausencia, el conteo no sustituye identidad y el éxito parcial no es una transacción.
+
+**Recuperación del módulo después del cierre:** 24 h: repite lote con 91 inicial,92/nuevo,91/dup,93/final. 7 días: 95/0,96/3,97 ausente y fallo; predice las cuatro respuestas y la pertenencia de 95/[1,4],96/[4,1] en el contorno original. 30 días: tres nodos, uno comunicado; dos IDs con tres copias y un borrado. Decide si comprar más almacenamiento resuelve elección o recuperación histórica.
+
+**Nueva oportunidad:** cambia lote inicial a 101/x, órdenes 102/y,101/z,103/w; puntos 111/[5,1],112/[1,5]; aplicación 121/0,122/8,123 ausente y fallo; C solo tras caer A,B. Repite la entrega completa.
+
+Abre las ayudas solo si las necesitas, una a una, y registra la ayuda.
+
+<details><summary>Pista 1 · módulo 3</summary>
+
+Separa identidad, estado y cantidad de copias.
+
+</details>
+
+<details><summary>Pista 2 · módulo 3</summary>
+
+¿Qué estado queda en cada lote tras el ID que ya existe?
+
+</details>
+
+<details><summary>Pista 3 · módulo 3</summary>
+
+Compara IDs 71 y72 antes y después de invertirlos; revisa también fallo de lectura y voto único.
+
+</details>
+
+<details><summary>Pista 4 · módulo 3</summary>
+
+Completa una tabla: modo/lote/IDs; consulta/estado; votos disponibles/total. Justifica recuperación histórica aparte.
+
+</details>
+
+Antes de mirar la solución, entrega predicción y evidencia. Marca ayuda utilizada y entorno. Utiliza la rúbrica común, 80 puntos orientativos y requisitos esenciales de seguridad y funcionamiento; si falta ejecución, no emitas nota definitiva.
+
+[Rectificación del módulo](RECTIFICA-EVALUACIONES.md#módulo-3) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 12](../capitulos/12-replica-particion-y-disponibilidad.md) · [Refuerzo desde 09](../capitulos/09-operaciones-por-lotes.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Cómo valorar el resultado
 

@@ -89,7 +89,7 @@ Registra tu autonomía de 0 a 4: 0 aún no resuelvo; 1 necesito la solución; 2 
 - **7 días:** Dos copias con 61/norte y 62/sur: actualiza 61 a este, inserta duplicado 62/oeste e inserta 63/centro; compara modos.
 - **30 días:** Partiendo de 70/ini, lote de inserciones 71/a,72/b,73/c sin error. Diseña un solo cambio para distinguir modos; explica por qué el caso original no discrimina.
 
-La [rectificación](../practicas/09-rectifica-tu-solucion.md) incluye claves de recuperación; no la abras hasta intentar. Estás en el módulo siguiente a 05–08; su evaluación acumulativa se habilitará al completar sus capítulos, no antes.
+La [rectificación](../practicas/09-rectifica-tu-solucion.md) incluye claves de recuperación; no la abras hasta intentar. Estás en el módulo siguiente a 05–08; su [evaluación acumulativa](../evaluaciones/EVALUACIONES.md#módulo-3) se intenta después de completar el [capítulo 12](12-replica-particion-y-disponibilidad.md), no antes.
 
 **Validación documental:** fuentes oficiales cotejadas; ejecución real en el motor pendiente. El [registro de diseño](../practicas/09-rectifica-tu-solucion.md#contraprueba-de-diseño) distingue las trazas y la contraprueba del autor de una ejecución técnica. Aprendizaje con personas no medido.
 
