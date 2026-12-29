@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 2 de 24 capítulos publicados.
+**Estado:** En desarrollo · 4 de 24 capítulos publicados.
 
 Una página estática puede mostrar horarios. Una interfaz que controla turnos debe actualizar estados, responder a acciones y comprobar entradas. Aprenderás a construir esas piezas, entender por qué se comportan de una forma y demostrar su funcionamiento con datos ficticios. El recorrido parte de cero y avanza hacia componentes, navegación, formularios, servicios, accesibilidad y pruebas. La guía no equivale a una certificación.
 
@@ -18,14 +18,16 @@ Una página estática puede mostrar horarios. Una interfaz que controla turnos d
 
 1. [Qué es Angular, entorno y primera aplicación](capitulos/01-que-es-angular-y-primera-app.md).
 2. [Componentes, plantillas y estilos](capitulos/02-componentes-plantillas-y-estilos.md).
+3. [Estado, enlace de datos y eventos](capitulos/03-estado-datos-y-eventos.md).
+4. [Condiciones, listas e identidad estable](capitulos/04-condiciones-listas-e-identidad.md).
 
 **Prueba:** predice si cambiar el encabezado de una tarjeta cambia también el nombre de su pestaña. Después contrasta las dos piezas y conserva una ficha de decisión.
 
-**Evidencia para guardar:** predicción, código o traza, resultado, ayuda utilizada y limitaciones de entorno. Los capítulos 01–02 tienen revisión documental; ejecución Angular pendiente. No hay observación con estudiantes.
+**Evidencia para guardar:** predicción, código o traza, resultado, ayuda utilizada y limitaciones de entorno. Los capítulos 01–04 tienen revisión documental; hay [modelos contrastados de 03–04](verificacion/README.md), ejecución Angular pendiente. No hay observación con estudiantes.
 
 ## Aprendizaje por etapas
 
-El [Plan Maestro](PLAN-MAESTRO.md) reserva los tres últimos capítulos para prácticas fáciles, intermedias y avanzadas. Sigue la secuencia y consulta las ayudas únicamente después del intento. La [matriz](MATRIZ-DE-CONOCIMIENTOS.csv) separa los requisitos actuales de los futuros. El primer bloque culminará en el capítulo 04, no se anticipan sus soluciones.
+El [Plan Maestro](PLAN-MAESTRO.md) reserva los tres últimos capítulos para prácticas fáciles, intermedias y avanzadas. Sigue la secuencia y consulta las ayudas únicamente después del intento. La [matriz](MATRIZ-DE-CONOCIMIENTOS.csv) separa los requisitos actuales de los futuros. El primer bloque termina con la [evaluación específica del módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1); consulta las soluciones solo después de intentar.
 
 [Metodología 3.2](../../docs/educacion/METODOLOGIA-EDUCATIVA.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Bitácora de estudio](../../docs/educacion/BITACORA-DE-ESTUDIO.md).
 

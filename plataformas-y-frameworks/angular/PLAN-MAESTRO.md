@@ -2,14 +2,14 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**2 publicados · 22 pendientes.** La meta es construir interfaces verificables y mantenerlas con criterio, sin afirmar dominio profesional solo por completar la lectura.
+**4 publicados · 20 pendientes.** La meta es construir interfaces verificables y mantenerlas con criterio, sin afirmar dominio profesional solo por completar la lectura.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
 | 01 | [Qué es Angular, entorno y primera aplicación](capitulos/01-que-es-angular-y-primera-app.md) | Distinguir framework, HTML, CSS, JavaScript y resultado visible. | 1, 52 | Publicado |
 | 02 | [Componentes, plantillas, HTML/CSS y título](capitulos/02-componentes-plantillas-y-estilos.md) | Construir un cartel estático y corregir un selector de estilos. | 2, 5, 6 | Publicado |
-| 03 | Estado, enlace de datos y eventos | Predecir un cambio de estado, mostrarlo y responder a un evento. | 54, 3 | Pendiente |
-| 04 | Condiciones y listas predictivas, seguimiento por ID | Distinguir lista vacía, datos y seguimiento por identificador estable. | 10–12 | Pendiente |
+| 03 | [Estado, enlace de datos y eventos](capitulos/03-estado-datos-y-eventos.md) | Predecir un cambio de estado, mostrarlo y responder a un evento. | 54, 3 | Publicado |
+| 04 | [Condiciones, listas e identidad estable](capitulos/04-condiciones-listas-e-identidad.md) | Distinguir lista vacía, datos y seguimiento por identificador estable. | 10–12 | Publicado |
 | 05 | Comunicación entre componentes, entradas, salidas y vista | Comunicar un dato y una acción entre dos piezas. | 3, 8, 51 | Pendiente |
 | 06 | Directivas, host y accesibilidad | Aplicar una directiva sin perder acceso por teclado. | 4, 9 | Pendiente |
 | 07 | Pipes, filtros y ordenamiento sin mutaciones | Ordenar una copia y comprobar que los datos originales no cambian. | 7, 14, 15 | Pendiente |
@@ -37,7 +37,7 @@ El [índice público del libro Angular 2+](https://goalkicker.com/Angular2Book/)
 
 | Tramo previsto | Capacidad acumulativa | Estado |
 |---|---|---|
-| 01 a 04 | Componente, estado y lista con casos discriminantes | En desarrollo; evaluación al concluir 04 |
+| 01 a 04 | Componente, estado y lista con casos discriminantes | Publicado; [evaluación](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) |
 | 05 a 08 | Composición, directivas, pipes y servicio | Pendiente |
 | 09 a 11 | Ciclo de vida y navegación | Pendiente |
 | 12 a 15 | Formularios, datos y estados | Pendiente |
@@ -45,4 +45,4 @@ El [índice público del libro Angular 2+](https://goalkicker.com/Angular2Book/)
 | 19 a 21 | Accesibilidad, seguridad y pruebas | Pendiente |
 | 22 a 24 | Prácticas integradas por dificultad | Pendiente |
 
-Cada cierre tendrá evaluación, rectificación específica, actividad de recuperación, ruta de refuerzo y rúbrica. El reloj de recuperación acumulativa inicia al terminar el módulo, no hoy. La [matriz](MATRIZ-DE-CONOCIMIENTOS.csv) incluye lo enseñado y lo futuro. [Preparación](PREPARA-TU-ENTORNO.md) · [Estándar 3.2](../../docs/educacion/ESTANDAR-EDITORIAL.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+Cada cierre tiene o tendrá evaluación, rectificación específica, actividad de recuperación, ruta de refuerzo y rúbrica. El reloj de recuperación acumulativa inicia al terminar el módulo, no hoy. La [matriz](MATRIZ-DE-CONOCIMIENTOS.csv) incluye lo enseñado y lo futuro. [Preparación](PREPARA-TU-ENTORNO.md) · [Estándar 3.2](../../docs/educacion/ESTANDAR-EDITORIAL.md) · [Rúbrica](../../docs/educacion/RUBRICAS-DE-EVALUACION.md).

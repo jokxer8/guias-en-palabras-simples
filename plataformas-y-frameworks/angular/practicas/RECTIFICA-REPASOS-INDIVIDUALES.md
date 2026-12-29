@@ -23,3 +23,21 @@ Consulta solo después de resolver los casos. Son resultados documentales espera
 - 30 días: selector pasa a punto-info, luego cambia p por h1 en la regla CSS. Primero recupera el montaje (p azul), después corrige que solo h1 tenga la declaración azul. Mantén el resto intacto. No mezcles el diagnóstico de montaje con el de apariencia.
 
 Si fallaste, vuelve al concepto anterior y cambia un dato antes de volver a comparar. Registra ayuda y entorno.
+
+<a id="capitulo-03"></a>
+## Capítulo 03
+
+[Regresa al capítulo](../capitulos/03-estado-datos-y-eventos.md).
+
+- 24 h: después de dos clics queda 3; lee `{{ cantidad() }}` si la señal se llamó cantidad.
+- 7 días: `[disabled]="cantidad() === 2"`; desde cero, mostrar 1, 2 y 2; la pestaña Visita no cambia.
+- 30 días: defectuoso 6→5→5; repara `this.cantidad.set(this.cantidad() - 1)` si el nombre de señal es cantidad. Repite 6→5→4 y luego hasta cero, bloqueado.
+
+<a id="capitulo-04"></a>
+## Capítulo 04
+
+[Regresa al capítulo](../capitulos/04-condiciones-listas-e-identidad.md).
+
+- 24 h: una fila Reloj, clave 12, sin aviso.
+- 7 días: (8,Fotos),(1,Fotos) → (1,Fotos),(8,Fotos) → (1,Fotos),(8,Planos), claves IDs estables.
+- 30 días: cero debe mostrar aviso, uno no; el defecto hace lo contrario. Corrige a length === 0 y verifica que con dos tampoco aparece aviso.
