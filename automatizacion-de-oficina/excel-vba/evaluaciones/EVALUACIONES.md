@@ -87,3 +87,56 @@ La escala local antigua de cuatro criterios (0–2, total 8) puede servir como d
 
 
 **Evaluación acumulativa:** [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) con criterios esenciales de funcionamiento, protección de datos y seguridad; 80/100 orientativo, no se aprueba sin cumplirlos. Registra grado de ayuda 0–4 aparte y repite caso equivalente si falta dominio.
+
+<a id="modulo-3"></a>
+
+## Módulo 3
+
+[Regresar al capítulo 12](../capitulos/12-archivos-y-propiedades.md) · [Refuerzo desde 09](../capitulos/09-formato-condicional-y-rangos-combinados.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación](RECTIFICA-EVALUACIONES.md#modulo-3) · [Continuación: Plan Maestro, 13 pendiente](../PLAN-MAESTRO.md).
+
+**Entrega de feria · capítulos 09–12.** Libro propio local Feria.xlsm, hojas Datos y Resumen. En Datos A1:B6: Categoría/Importe, Azur/0, Verde/2, Azur/5, Verde/6, Azur/2. Resalta importes >=2 sin tocar los valores. Crea Function Tarifa(cantidad) que devuelve cantidad*4, con InputBox numérico en Sub, permite 0..5 inclusive y separa Cancelar; prueba 0,2,5,6,Cancelar. Crea tabla dinámica por categoría con Suma, gráfico de columnas y total, compara con SumIf; cambia Azur de última fila a 7 en copia, actualiza. Junto al libro prepara evidencia.txt de texto ASCII LISTO sin salto (5 bytes), cero.txt vacío y no crees falta.txt. Informa identidad y estado/tamaño de los tres con ruta explícita.
+**Criterios esenciales:** no borrar ni modificar origen salvo la copia indicada; formato incluye límites y no altera valores; cancelar no es cero; suma no es recuento; ausencia no es cero bytes; libro explícito. Entrega predicciones, código propio, tabla de estados y evidencia. No habilites macros ajenas; si no tienes Excel, traza conceptual y ejecución pendiente.
+
+Aplica rúbrica común: 80/100 orientativo más todos los criterios esenciales. Registra autonomía 0–4, entorno, predicción y observación separada. Si necesitas ayuda, comienza por la sección pertinente del capítulo y registra el apoyo. Consulta rectificación después del intento y repite con datos nuevos.
+
+### Ayuda del módulo 3 (solo tras intentar)
+
+<details>
+<summary>Pista 1</summary>
+
+Qué cambios son visuales y cuáles corresponden a los datos de la copia?
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué valores distinguen el límite y la cancelación?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Contrasta SumIf con tabla dinámica y estado de archivos, antes y después.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Organiza una tabla con origen, operación, suma, recuento y estado de existencia; verifica que Dir(ruta) ...
+
+</details>
+
+<a id="recuperacion-3"></a>
+
+### Recuperación del módulo 3
+
+Cuenta los intervalos desde que completes el módulo y su evaluación acumulativa.
+
+- 24 h: importes 0,2,3 con formato >=2; prueba entrada 0 y Cancelar.
+- 7 días: tabla S/0,T/5,S/4,T/5; suma por categoría, cambia último 5 a 7; archivo s.txt de 1 byte y t.txt ausente.
+- 30 días: reporte con R/3,R/2,S/5 y una nueva R/4 fuera del rango; archivo vacío propio y otro ausente. Diagnostica falta de actualización y preserva distinción de archivo.
+
+[Rectifica después](RECTIFICA-EVALUACIONES.md#recuperacion-3).

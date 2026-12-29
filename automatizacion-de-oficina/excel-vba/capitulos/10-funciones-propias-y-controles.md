@@ -1,6 +1,6 @@
 # 10 · Funciones propias y controles
 
-[← Capítulo 09](09-formato-condicional-y-rangos-combinados.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Resúmenes, tablas dinámicas y gráficos
+[← Capítulo 09](09-formato-condicional-y-rangos-combinados.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 11 · Resúmenes, tablas dinámicas y gráficos](11-resumenes-tablas-dinamicas-y-graficos.md)
 
 **Meta:** Separar una regla de cálculo de un control de entrada numérica y distinguir cancelar de introducir cero.
 
@@ -85,4 +85,4 @@ Este tramo 09–12 sigue abierto. El repaso individual se realiza desde este cap
 
 **Comprobación:** revisión documental y trazas de diseño de datos, no ejecución en Excel de escritorio con VBA; pendiente de comprobación en ese entorno y de observación con estudiantes. Fuentes oficiales consultadas el 28/12/2026: [Function](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/function-statement) · [Application.InputBox](https://learn.microsoft.com/en-us/office/vba/api/excel.application.inputbox) · [VarType](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/vartype-function).
 
-[← Capítulo 09](09-formato-condicional-y-rangos-combinados.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Resúmenes, tablas dinámicas y gráficos
+[← Capítulo 09](09-formato-condicional-y-rangos-combinados.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 11 · Resúmenes, tablas dinámicas y gráficos](11-resumenes-tablas-dinamicas-y-graficos.md)

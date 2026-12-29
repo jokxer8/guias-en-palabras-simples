@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**10 publicados · 7 pendientes.** No necesitas conocimientos previos.
+**12 publicados · 5 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
@@ -16,8 +16,8 @@
 | 08 | [Detecta duplicados sin eliminar](capitulos/08-detecta-duplicados-sin-eliminar.md) | Marcar coincidencias conservando los datos. | Publicado | 7 |
 | 09 | [Formato condicional y rangos combinados](capitulos/09-formato-condicional-y-rangos-combinados.md) | Aplicar formato sin perder registros. | Publicado | 6, 9 |
 | 10 | [Funciones propias y controles](capitulos/10-funciones-propias-y-controles.md) | Calcular un valor y seleccionar una opción. | Publicado | 8, 15 |
-| 11 | Resúmenes, tablas dinámicas y gráficos | Revisar un indicador con su origen. | Pendiente | 17, 21 |
-| 12 | Archivos y propiedades | Identificar un archivo y metadatos del documento. | Pendiente | 16, 22 |
+| 11 | [Resúmenes, tablas dinámicas y gráficos](capitulos/11-resumenes-tablas-dinamicas-y-graficos.md) | Revisar un indicador con su origen. | Publicado | 17, 21 |
+| 12 | [Archivos y propiedades](capitulos/12-archivos-y-propiedades.md) | Identificar un archivo y metadatos del documento. | Publicado | 16, 22 |
 | 13 | Automatización entre aplicaciones y binding | Distinguir referencias tempranas y tardías. | Pendiente | 18, 23 |
 | 14 | SQL local, depuración y seguridad | Consultar datos ficticios con parámetros y revisar errores. | Pendiente | 25–31 |
 | 15 | Prácticas fáciles | Crear macros de cálculo y texto. | Pendiente | 1–5, 24 |
@@ -35,9 +35,14 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 
 - Capítulos 01–04 → [evaluación del módulo 1](evaluaciones/EVALUACIONES.md#modulo-1) → [recuperación](evaluaciones/EVALUACIONES.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](evaluaciones/EVALUACIONES.md#modulo-2) → [recuperación](evaluaciones/EVALUACIONES.md#recuperacion-2).
+- Capítulos 09–12 → [evaluación del módulo 3](evaluaciones/EVALUACIONES.md#modulo-3) → [recuperación](evaluaciones/EVALUACIONES.md#recuperacion-3).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
 
 **Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.
 
-**Corte 28/12, 3.2:** capítulos 09–10 incorporan prácticas independientes, ayudas, rectificaciones y repasos propios. El tramo 09–12 continúa abierto; su evaluación acumulativa se incorpora al cierre. Ejecución específica pendiente; no se declara aprendizaje.
+**Corte 28/12, 3.2:** capítulos 09–10 incorporan prácticas independientes, ayudas, rectificaciones y repasos propios. En ese corte, el tramo 09–12 continuaba abierto. Ejecución específica pendiente; no se declara aprendizaje.
+
+**Corte 29/12, 3.2:** capítulos 11–12 y evaluación del módulo 3 publicados tras revisión documental y contrapruebas de diseño; ejecución específica y observación educativa pendientes.
+
+[Contrapruebas de diseño reproducibles 11–12](practicas/verificar_11_12.py): ejecutar con Python 3 desde la raíz de esta guía; no equivale a ejecutar el lenguaje o la aplicación de esta guía.
