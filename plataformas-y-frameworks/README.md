@@ -4,7 +4,7 @@
 
 [← Catálogo de guías](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
-**4 guías en desarrollo · 24 capítulos publicados.**
+**4 guías en desarrollo · 32 capítulos publicados.**
 
 ## El lenguaje no es toda la aplicación
 
@@ -14,7 +14,6 @@ C# y Visual Basic .NET expresan las instrucciones; una plataforma aporta el ento
 |---|---|
 | [.NET Framework](dotnet-framework/README.md) | comprender y mantener aplicaciones de Windows que utilizan el Framework clásico, diferente de .NET moderno. |
 | [Entity Framework 6](entity-framework/README.md) | modelar entidades y consultas con EF6, no con EF Core. |
-
 | [Angular](angular/README.md) | construir una interfaz web moderna, por componentes, con TypeScript. |
 | [AngularJS](angularjs/README.md) | leer, mantener y migrar una interfaz heredada, sin iniciar producción con software sin soporte. |
 
