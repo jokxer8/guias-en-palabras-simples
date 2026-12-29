@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="280" viewBox="0 0 780 280" role="img" aria-labelledby="t d">
+<title id="t">Directivas y su función</title><desc id="d">Cuatro tarjetas distinguen condición, repetición, acción y edición del dato.</desc>
+<rect width="780" height="280" rx="16" fill="#0f2234"/>
+<g font-family="sans-serif" fill="#fff" text-anchor="middle">
+<rect x="24" y="24" width="354" height="104" rx="10" fill="#285b51"/><rect x="402" y="24" width="354" height="104" rx="10" fill="#24435f"/>
+<rect x="24" y="152" width="354" height="104" rx="10" fill="#24435f"/><rect x="402" y="152" width="354" height="104" rx="10" fill="#285b51"/>
+<text x="201" y="59" font-size="24">ng-if</text><text x="201" y="91" font-size="20">Presencia por condición</text>
+<text x="579" y="59" font-size="24">ng-repeat</text><text x="579" y="91" font-size="20">Una vista por dato</text>
+<text x="201" y="187" font-size="24">ng-click</text><text x="201" y="219" font-size="20">Acción al pulsar</text>
+<text x="579" y="187" font-size="24">ng-model</text><text x="579" y="219" font-size="20">Edición de propiedad</text>
+</g></svg>

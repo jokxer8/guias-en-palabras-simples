@@ -122,6 +122,6 @@ El requisito es conservar el módulo archivo y su controlador. Entrega tabla que
 
 Fuentes: [Módulos (fuente histórica 1.8.3)](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/module.ngdoc) · [Controladores](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/controller.ngdoc) · [Enlace de datos](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/databinding.ngdoc).
 
-**Siguiente:** [Evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1); después consulta el Plan Maestro: capítulo 03 pendiente.
+**Siguiente:** [Evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1); después continúa con [03](03-reconoce-componentes-y-sus-alias.md).
 
 **Cierre del módulo:** comprueba si puedes reconocer un legado, distinguir evidencia y seguridad, y rastrear y reparar los nombres hasta la plantilla ante datos diferentes. Consulta la [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md), el [encargo independiente](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) y el [refuerzo desde capítulo 01](01-reconoce-angularjs-y-el-legado.md). Solo vocabulario de 01–02 durante el intento; registra cualquier ayuda extra. Los [repasos del módulo](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1) empiezan después de terminarlo y realizar esa evaluación.

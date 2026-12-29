@@ -33,7 +33,7 @@ Mantén el registro y los nombres de la plantilla. Localiza la incidencia y corr
 
 **Entregable:** ficha de evidencias/decisiones P y Q, comparación de traza antes/después con ambos valores, explicación de la incidencia de registro. Distingue resultado esperado de observado. Requisito esencial: no atribuir seguridad a una versión, no recomendar producción con AngularJS, no confundir el dato con la identidad del módulo; reparar la propiedad sin modificar plantilla y detectar segunda creación. Registra autonomía 0–4 aparte de la [rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Umbral orientativo 80/100 con esenciales completos; no evaluar ejecución con entorno indisponible, este encargo es conceptual.
 
-[Ayudas acumulativas](EVALUACIONES-PISTAS.md#modulo-1) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-1) · [Refuerzo 01](../capitulos/01-reconoce-angularjs-y-el-legado.md) · [Cierre 02](../capitulos/02-relaciona-modulos-controladores-y-vistas.md). Continúa con el capítulo 03 cuando esté publicado; consulta el [plan](../PLAN-MAESTRO.md).
+[Ayudas acumulativas](EVALUACIONES-PISTAS.md#modulo-1) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-1) · [Refuerzo 01](../capitulos/01-reconoce-angularjs-y-el-legado.md) · [Cierre 02](../capitulos/02-relaciona-modulos-controladores-y-vistas.md). Continúa con el [capítulo 03](../capitulos/03-reconoce-componentes-y-sus-alias.md); consulta el [plan](../PLAN-MAESTRO.md).
 
 <a id="recuperacion-1"></a>
 

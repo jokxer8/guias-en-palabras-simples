@@ -13,3 +13,16 @@ Comando de repetición: desde esta guía, `python3 -B verificacion/verificar_lec
 Referencias primarias contrastadas: [fin oficial de soporte](https://docs.angularjs.org/misc/version-support-status), fuentes históricas oficiales de [módulos](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/module.ngdoc), [controladores](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/controller.ngdoc) y [enlace de datos](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/databinding.ngdoc). Se consultó el texto fuente de la versión 1.8.3 porque el sitio de documentación muestra aviso de fin de soporte y no carga el contenido de las páginas mediante lectura textual.
 
 No se descargó AngularJS, ni se instaló software, sino que se usaron herramientas de revisión ya disponibles. Entorno de AngularJS y observaciones pedagógicas pendientes; estos objetivos son deliberadamente de lectura y razonamiento.
+
+## Corte adicional · 29 de diciembre de 2026 (03–04)
+
+| Capacidad | Defecto plausible y caso discriminante | Comprobación de autor |
+|---|---|---|
+| Alias y componente | Alias por defecto no coincide con ficha.color; valor cambiado no arregla nombre; dos instancias con estados diferentes. | Cinco fragmentos JavaScript literales de ambos capítulos pasaron sintaxis Node y se llamaron sus controladores como funciones constructoras mediante registro inerte. Se contrastó alias, plantilla, valores y objeto separado. |
+| Condición y repetición | Activa verdadera con lista vacía, condición falsa con lista no vacía. | Traza de presencia y cardinalidad independiente, tres datos discriminantes. |
+| Acción | Asignar falso siempre parece funcionar desde true una vez; falla en segunda pulsación y desde false. | Modelo lógico de transición correcta, mutante fijo y restaurada. |
+| Edición | Escribir nota donde debería cambiar título, aunque el campo parece editable. | Contraste de pares de propiedades para Nuevo y Final, mutante y reparación. |
+
+Desde esta carpeta ejecuta `python3 -B verificacion/verificar_lectura_03_04.py` **después de resolver** los retos. Resultado: 33 contrastes acotados; 5 fragmentos JavaScript literales con `node --check` y ejecución de funciones constructoras (Node 24.24.0/Linux). El registro es un objeto inerte, no AngularJS; no interpreta expresiones de plantilla, ng-model, directivas ni navegador. Los contrastes de estado son modelos de diseño, no pruebas de comportamiento del framework. No se instaló ni descargó AngularJS.
+
+Fuentes oficiales históricas: [componentes](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/component.ngdoc), [ngIf](https://github.com/angular/angular.js/blob/v1.8.3/src/ng/directive/ngIf.js), [ngRepeat](https://github.com/angular/angular.js/blob/v1.8.3/src/ng/directive/ngRepeat.js), [ngClick](https://github.com/angular/angular.js/blob/v1.8.3/src/ng/directive/ngEventDirs.js) y [ngModel](https://github.com/angular/angular.js/blob/v1.8.3/src/ng/directive/ngModel.js). Módulo 2 (03–06) todavía abierto; no procede su evaluación acumulativa hasta el cierre. Pruebas reales del framework y observación pedagógica pendientes.
