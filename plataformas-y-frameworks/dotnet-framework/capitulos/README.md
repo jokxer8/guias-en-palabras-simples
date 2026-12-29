@@ -19,7 +19,11 @@
 
 10. [Consulta datos con ADO.NET parametrizado](10-consulta-datos-con-ado-net-parametrizado.md)
 
-**Siguiente (pendiente):** 11 · Separa dependencias y diseño.
+11. [Separa dependencias y diseño](11-separa-dependencias-y-diseno.md)
+
+12. [Diagnostica errores y prueba reglas](12-diagnostica-errores-y-prueba-reglas.md)
+
+**Siguiente (pendiente):** 13 · Coordina tareas, hilos y progreso.
 
 
 ## Recorrido acumulativo 3.2
@@ -31,6 +35,6 @@ Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.csv) para ident
 - Capítulos 01–04 → [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
-- Capítulos 09–12 → módulo 3 en desarrollo (evaluación y recuperación se publicarán al cierre; no empezar los intervalos de módulo antes).
+- Capítulos 09–12 → [evaluación del módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

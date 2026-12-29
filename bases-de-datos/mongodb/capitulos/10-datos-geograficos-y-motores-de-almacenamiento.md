@@ -1,6 +1,6 @@
 # 10 · Datos geográficos y motores de almacenamiento: panorama
 
-[← Capítulo 09](09-operaciones-por-lotes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Conexión de aplicación
+[← Capítulo 09](09-operaciones-por-lotes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 11](11-conecta-una-aplicacion-y-distingue-resultados.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -87,10 +87,10 @@ Registra tu autonomía de 0 a 4: 0 aún no resuelvo; 1 necesito la solución; 2 
 - **7 días:** Puntos 51/[1,3] y 52/[3,1], contorno vertical [0,0],[2,0],[2,6],[0,6],[0,0]; predice consulta con y sin índice.
 - **30 días:** Inventario 61 longitud 4 latitud 1 y 62 longitud 1 latitud 4; misma zona horizontal, importación con pares invertidos. Decide qué evidencia detecta el problema aun con conteo correcto.
 
-La [rectificación](../practicas/10-rectifica-tu-solucion.md) incluye claves de recuperación; no la abras hasta intentar. Estás en el módulo siguiente a 05–08; su evaluación acumulativa se habilitará al completar sus capítulos, no antes.
+La [rectificación](../practicas/10-rectifica-tu-solucion.md) incluye claves de recuperación; no la abras hasta intentar. Estás en el módulo siguiente a 05–08; su [evaluación acumulativa](../evaluaciones/EVALUACIONES.md#módulo-3) se intenta después de completar el [capítulo 12](12-replica-particion-y-disponibilidad.md), no antes.
 
 **Validación documental:** fuentes oficiales cotejadas; ejecución real en el motor pendiente. El [registro de diseño](../practicas/10-rectifica-tu-solucion.md#contraprueba-de-diseño) distingue las trazas y la contraprueba del autor de una ejecución técnica. Aprendizaje con personas no medido.
 
 [GeoWithin](https://www.mongodb.com/docs/manual/reference/operator/query/geoWithin/) · [Índice 2dsphere](https://www.mongodb.com/docs/manual/core/indexes/index-types/geospatial/2dsphere/) · [WiredTiger](https://www.mongodb.com/docs/manual/core/wiredtiger/)
 
-[← Capítulo 09](09-operaciones-por-lotes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Conexión de aplicación
+[← Capítulo 09](09-operaciones-por-lotes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 11](11-conecta-una-aplicacion-y-distingue-resultados.md)

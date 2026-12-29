@@ -8,6 +8,7 @@ Resuelve al final de cada tramo, sin copiar ejemplos. Prepara datos ficticios di
 |---|---|
 | 01–04 | [Módulo 1](#módulo-1) · Registro ficticio de visitas |
 | 05–08 | [Módulo 2](#módulo-2) · Registro de inscripciones a clubes |
+| 09–12 | [Módulo 3](#módulo-3) · Caso integrado |
 
 ## Módulo 1
 **Capítulos 01–04 · Registro ficticio de visitas**
@@ -55,7 +56,49 @@ Con CTE ficticias, clubes 1=Arte, 2=Lectura, 3=Debate; inscripciones 101 en Arte
 **Nueva oportunidad (después de rectificar):** clubes 4 Arte,5 Cine,6 Teatro; inscripciones 201/4/5,202/4/5,203/6/3. Tabla transaccional 201=5,202=5: suma 2 a 201, marca, borra 202, revierte parcial y total; bloque 2 mesas de 5 más 1.
 
 **Antes de continuar:** intenta sin ayuda. Si necesitas pistas, regístralo aparte; tras consultar la solución, repite una variante independiente.\
-[Rectificación del módulo (solo después del intento)](RECTIFICA-EVALUACIONES.md#módulo-2) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 08](../capitulos/08-bloques-plsql-y-variables.md) · [Refuerzo desde el capítulo 05](../capitulos/05-combinaciones-paginacion-y-cte.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)
+[Rectificación del módulo (solo después del intento)](RECTIFICA-EVALUACIONES.md#módulo-2) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 08](../capitulos/08-bloques-plsql-y-variables.md) · [Refuerzo desde el capítulo 05](../capitulos/05-combinaciones-paginacion-y-cte.md) · [Siguiente capítulo 09](../capitulos/09-decisiones-bucles-y-colecciones.md)
+
+## Módulo 3
+
+**Capítulos 09–12 · Reparto de suministros**
+
+Cantidades 2,4,7,4: usa un bucle y decisión inclusiva para sumar solo cantidades >=4. Define función local costo(cantidad) que devuelve cantidad × 6 y un procedimiento de salida; calcula costo(4)+3 y costo(7)+3. Con filas ID/unidades 43/0,41/4,42/8, crea cursor con filtro >=4 y ORDER BY ID; luego colección con BULK COLLECT de IDs que cumplen; repite con >=9. Finalmente representa consulta SELECT INTO de regalos 51/0,52/6,52/9,53 ausente. Prepara tres tratamientos de cardinalidad, y diseña la firma de un paquete que separa lectura de presentación. No crees el paquete ni tablas permanentes; usa DUAL como en 11/12.
+
+**Entrega y criterios esenciales:** bloque o traza con suma (no cuenta), costo retornado componible, IDs y COUNT antes de acceder, clasificación de tres solicitudes, contrato del paquete, sin ocultar errores ni tocar producción. Casos normal, igualdad e interior, consulta vacía y fila válida cero.
+
+**Recuperación del módulo tras cierre:** 24 h: cantidades 3,4,5,4, suma >=4 y costo(5)+3 con costo×6. 7 días: 61/0,62/2,63/5; cursor >=2, luego >=6; qué cambia en colección. 30 días: 71/0,72/4,72/6 y 73 ausente; explica cómo una función que devuelve cero ante cualquier error impediría diagnosticar datos.
+
+**Nueva oportunidad:** cantidades 1,3,6,3, suma >=3, costo×8 para 3 y6 más 2; filas 83/0,81/3,82/8 filtro >=3 luego >=9; regalos 91/0,92/2,92/4,93 ausente. Repite la entrega.
+
+Abre las ayudas solo si las necesitas, una a una, y registra la ayuda.
+
+<details><summary>Pista 1 · módulo 3</summary>
+
+Una función retorna y el procedimiento actúa; COUNT es cardinalidad.
+
+</details>
+
+<details><summary>Pista 2 · módulo 3</summary>
+
+¿Qué cantidad interior cumple sin ser igual a 4?
+
+</details>
+
+<details><summary>Pista 3 · módulo 3</summary>
+
+Traza sumas, IDs y cardinalidad de cada solicitud antes de tratar excepciones.
+
+</details>
+
+<details><summary>Pista 4 · módulo 3</summary>
+
+Plantilla parcial: IF cantidad ___ 4 THEN suma := suma + ___; END IF;; SELECT ... BULK COLLECT INTO ...; registra excepciones según número de filas.
+
+</details>
+
+Antes de mirar la solución, entrega predicción y evidencia. Marca ayuda utilizada y entorno. Utiliza la rúbrica común, 80 puntos orientativos y requisitos esenciales de seguridad y funcionamiento; si falta ejecución, no emitas nota definitiva.
+
+[Rectificación del módulo](RECTIFICA-EVALUACIONES.md#módulo-3) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 12](../capitulos/12-excepciones-registros-de-error-y-paquetes.md) · [Refuerzo desde 09](../capitulos/09-decisiones-bucles-y-colecciones.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Cómo valorar el resultado
 

@@ -64,3 +64,29 @@ Ahora hay seis filas, cuatro pendientes y grupo duplicado T1/t1 de tres miembros
 [Regresa a las actividades](EVALUACIONES.md#recuperacion-2).
 
 </details>
+
+<a id="modulo-3"></a>
+
+## Módulo 3
+
+[Volver al enunciado](EVALUACIONES.md#modulo-3) · [Refuerzo](../capitulos/09-formato-condicional-y-rangos-combinados.md).
+
+<details>
+<summary>Resultado y diagnóstico del módulo</summary>
+
+Resaltados 2,5,6,2 (0 no): >2 omitiría límites. 0→0, 2→8, 5→20, 6 rechazo, Cancelar no calcula; compara tipo de entrada. Azur 7, Verde 8, total 15; después Azur 12, Verde 8, total 20. Contar entregaría 3 y 2 y no representa sumas. Actualiza tras cambio; si no varía revisa origen y refresco. evidencia 5, cero 0, falta no encontrado, ruta de Feria.xlsm desde ThisWorkbook. Si usas valor 0 en ausencia, falla distinción. Repite con Azur 2,3, Verde 4 y añade nuevo Verde/0, verifica ampliación de origen sin borrar.
+
+</details>
+
+<a id="recuperacion-3"></a>
+
+### Recuperación del módulo 3
+
+<details>
+<summary>Rectificación de los repasos acumulativos</summary>
+
+- 24 h: 2 y 3 resaltados; cero permitido, cancelar no calcula.
+- 7 días: S4/T10 total14; después S4/T12 total16; s existe 1, t ausente.
+- 30 días: R9/S5 total14 tras ampliar y refrescar; archivo vacío existe, ausente no.
+
+</details>

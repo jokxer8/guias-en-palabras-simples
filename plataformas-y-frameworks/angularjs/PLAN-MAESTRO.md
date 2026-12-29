@@ -2,14 +2,14 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**2 publicados · 20 pendientes.** Lectura de legado desde cero; no instalación ni nuevos sistemas públicos con AngularJS.
+**4 publicados · 18 pendientes.** Lectura de legado desde cero; no instalación ni nuevos sistemas públicos con AngularJS.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
 | 01 | [Reconoce AngularJS y el legado](capitulos/01-reconoce-angularjs-y-el-legado.md) | Distinguir tecnología histórica, evidencia de versión y entorno seguro. | 1,44 | Publicado |
 | 02 | [Relaciona módulos, controladores y vistas](capitulos/02-relaciona-modulos-controladores-y-vistas.md) | Trazar el dato desde un controlador hasta el texto; diagnosticar nombres incompatibles. | 2,7,8,14 | Publicado |
-| 03 | Componentes, controllerAs y this | Reconocer instancia, alias y plantilla de un componente. | 3,15,16 | Pendiente |
-| 04 | Directivas ng-if, ng-repeat, ng-click y ng-model | Predecir qué se muestra y qué cambia por acción. | 4,5,26 | Pendiente |
+| 03 | [Reconoce componentes y sus alias](capitulos/03-reconoce-componentes-y-sus-alias.md) | Reconocer instancia, alias y plantilla de un componente. | 3,15,16 | Publicado |
+| 04 | [Lee directivas de presentación e interacción](capitulos/04-lee-directivas-de-presentacion-e-interaccion.md) | Predecir qué se muestra y qué cambia por acción. | 4,5,26 | Publicado |
 | 05 | Clases, estilos, opciones y plantillas | Identificar estado visual y mantener legibilidad. | 4,25,27,28 | Pendiente |
 | 06 | Directivas personalizadas y ngModelController | Leer el contrato de una directiva sin cargar una dependencia externa. | 6,13 | Pendiente |
 | 07 | Filtros y funciones auxiliares | Distinguir transformación de presentación y dato original. | 9,10,12,34 | Pendiente |
@@ -32,7 +32,7 @@
 ## Recorrido acumulativo 3.2
 
 - 01–02 → [módulo 1: reconocer y rastrear](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1), [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
-- 03–06 → módulo 2 (pendiente): componentes y directivas.
+- 03–06 → módulo 2 (03–04 publicados; cierre pendiente tras 06): componentes y directivas.
 - 07–11 → módulo 3 (pendiente): estado, servicios y comunicación.
 - 12–15 → módulo 4 (pendiente): formularios, rutas y datos simulados.
 - 16–19 → módulo 5 (pendiente): mantenimiento y migración.

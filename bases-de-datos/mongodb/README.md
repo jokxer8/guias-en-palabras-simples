@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 10 de 17 capítulos publicados.
+**Estado:** En desarrollo · 12 de 17 capítulos publicados.
 
 Organiza información en documentos.
 
@@ -19,7 +19,7 @@ Una instancia Community de laboratorio ya disponible en tu equipo, cliente mongo
 
 [Abre el primer capítulo](capitulos/01-documentos-colecciones-y-conexion-local.md).
 
-**Último capítulo:** [10 · Datos geográficos y motores de almacenamiento: panorama](capitulos/10-datos-geograficos-y-motores-de-almacenamiento.md).
+**Último capítulo:** [12 · Réplica, partición y disponibilidad](capitulos/12-replica-particion-y-disponibilidad.md).
 
 ## Tu ruta de aprendizaje
 
@@ -47,16 +47,16 @@ Distinguir motor, cliente, base, colección y documento. Identificar versión y 
 
 ## Qué viene después
 
-Conexión de aplicación. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
+Autenticación, autorización y TLS. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
 
 [Libro y recorrido](PLAN-MAESTRO.md) · [Documentación oficial](https://www.mongodb.com/docs/manual/)
 
 ## Evaluaciones acumulativas 3.0
 
-[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08, 09–12. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
 
 ## Recorrido recomendado de aprendizaje 3.2
 
 [Preparación desde cero](PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](DEPENDENCIAS-APRENDIZAJE.md)
 
-Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](evaluaciones/EVALUACIONES.md#módulo-2). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.
+Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](evaluaciones/EVALUACIONES.md#módulo-2) · [Evaluación 09–12](evaluaciones/EVALUACIONES.md#módulo-3). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.

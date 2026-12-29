@@ -160,3 +160,8 @@ La auditoría independiente del corte 7db4ab41 valoró el diseño con 8,9/10 (no
 ## 28 de diciembre · Primera tanda ordinaria 3.2
 
 [Registro de publicación del 28](PUBLICACION-2026-12-28.md): veinte capítulos nuevos, 60 prácticas independientes, 244 ayudas adicionales (240 individuales, cuatro acumulativas), 60 repasos individuales, matrices en las 26 rutas y un encargo acumulativo nuevo en AngularJS. Se preserva el corte histórico y se aplica el estándar desde el diseño. Quedan dos señales justificadas de PS Vita y una de Angular abierto hasta 04; no equivalen a defectos confirmados. La ejecución en entornos específicos y la observación con estudiantes se indican por separado.
+
+
+## 29 de diciembre · Segunda tanda ordinaria 3.2
+
+[Registro de publicación](PUBLICACION-2026-12-29.md): 20 capítulos, 60 prácticas e igual número de repasos individuales, ocho evaluaciones acumulativas, 366 capítulos y 26 guías. Verificadores generales sin errores, 30 unitarias, 4.440 ayudas detectadas, 85 de 85 rectificaciones directas y dos señales justificadas de Vita. Las pruebas de entorno, los modelos y la revisión documental se registran por separado; el piloto de estudiantes sigue pendiente.

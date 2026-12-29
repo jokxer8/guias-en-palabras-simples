@@ -25,3 +25,11 @@ Abre solo después de un intento propio. Las respuestas son expectativas razonad
 **Repetición independiente:** Variante: reservas 21/Oeste/2/true,22/Este/4/true,23/Este/9/false; nueva 24/Oeste/1/true, luego cupo3 y $setOnInsert Norte. Agrega, compara y elimina solo 24.
 
 [Regresa al módulo 2](EVALUACIONES.md#módulo-2) · [Repasa el capítulo 08](../capitulos/08-indices-y-planes-de-consulta.md).
+
+## Módulo 3
+
+Lote ordenado: 61/original,62/nuevo; no ordenado añade 63/final, original no cambia. Ambos informan error; en modo ordenado no se intentó 63. Geo: correcto 71, invertido 72, una fila en ambos. Aplicación 81→0,82→5,83→ausente, fallo→no disponible. B,C 2/3 pueden elegir, B solo 1/3 no; añadir réplicas no garantiza recuperar estado previo. Necesitas respaldo histórico comprobado. El caso duplicado distingue parar de revertir; identidad geográfica distingue conteos iguales; cero distingue ausencia; el segundo escenario de votación detecta aceptar sin mayoría.
+
+24 h: ordenado 91,92; no ordenado 91,92,93. 7 días: 0,3,ausente,error; interior 96. 30 días: 1/3 sin elección; más almacenamiento no garantiza mayoría ni recuperación; dos identidades, seis copias antes del borrado. Reintento: 101,102 frente a 101,102,103; correcto 111 invertido 112; 0,8,ausente,error; C solo no elige.
+
+[Regresa al módulo 3](EVALUACIONES.md#módulo-3) · [Repasa el capítulo 12](../capitulos/12-replica-particion-y-disponibilidad.md).

@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 10 de 18 capítulos publicados.
+**Estado:** En desarrollo · 12 de 18 capítulos publicados.
 
 Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder construir un programa organizado y comprobar sus reglas de tipos y comportamiento.
 
@@ -39,7 +39,11 @@ Un navegador con conexión permite usar el Playground oficial sin instalación. 
 
 10. [Módulos](capitulos/10-modulos.md)
 
-**Siguiente (pendiente):** 11 · Configuración tsc y tsconfig estricto.
+11. [Configuración tsc y tsconfig estricto](capitulos/11-configuracion-tsc-y-tsconfig-estricto.md)
+
+12. [Dependencias y tipos declarados](capitulos/12-dependencias-y-tipos-declarados.md)
+
+**Siguiente (pendiente):** 13 · Compilación y panorama web.
 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
@@ -60,9 +64,12 @@ Puedes razonar en papel; para comprobar tipos usa el Playground oficial o tsc ya
 |---|---|---|
 | 01–04 · [cierre](capitulos/04-condiciones-uniones-null-y-estrechamiento.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-funciones-y-retorno.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-entorno-y-primer-programa.md). |
 | 05–08 · [cierre](capitulos/08-genericos.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/09-enumeraciones-y-guardas.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-funciones-y-retorno.md). |
+| 09–12 · [cierre](capitulos/12-dependencias-y-tipos-declarados.md) | [Módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | 13 pendiente; refuerza desde [09](capitulos/09-enumeraciones-y-guardas.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
 [Resultados de verificación 3.1](VALIDACION-3.1.md).
 
 [Registro de validación 09–10](VALIDACION-2026-12-28.md): comportamiento de TypeScript y JavaScript equivalente, no certificación de tipos.
+
+**29/12/2026 · 3.2:** 11–12 publicados; módulo 3 cerrado editorialmente. Consulta [evidencia de la tanda](VALIDACION-2026-12-29.md).

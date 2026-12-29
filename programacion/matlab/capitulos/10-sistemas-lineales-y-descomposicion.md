@@ -1,6 +1,6 @@
 # 10 · Sistemas lineales y descomposición
 
-[← Capítulo 09](09-transformaciones-imagenes-y-graficos-3d.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Interpolación e integración
+[← Capítulo 09](09-transformaciones-imagenes-y-graficos-3d.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente 11 · Interpolación e integración](11-interpolacion-e-integracion.md)
 
 **Meta:** Resolver un sistema de dos ecuaciones, comprobarlo por sustitución y reutilizar una descomposición cuando cambia solo el total.
 
@@ -99,6 +99,6 @@ Un colega usa A=[1 2;2 4] con b=[7;14] y luego b=[7;15]. Explica si puede garant
 
 Fuentes: [Matriz y sistemas lineales](https://www.mathworks.com/help/matlab/linear-algebra.html) · [decomposition](https://www.mathworks.com/help/matlab/ref/decomposition.html) · [mldivide](https://www.mathworks.com/help/matlab/ref/double.mldivide.html).
 
-[← Capítulo 09](09-transformaciones-imagenes-y-graficos-3d.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Interpolación e integración
+[← Capítulo 09](09-transformaciones-imagenes-y-graficos-3d.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente 11 · Interpolación e integración](11-interpolacion-e-integracion.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta entorno, registra ejecución pendiente aparte. [Rúbrica acumulativa](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) se usa al cerrar módulo, no para esta lectura.

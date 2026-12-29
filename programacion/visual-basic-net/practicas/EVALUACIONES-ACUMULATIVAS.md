@@ -33,3 +33,56 @@ Crea fecha 15 marzo 2027 (informa siguiente día), lista inicial Ana y Luis (añ
 Vuelve a resolver un caso del módulo en 7 días y uno nuevo en 30 días. No se declara dominio profesional o aprendizaje demostrado hasta evaluación real.
 
 **Evaluación acumulativa:** utiliza la [rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) de 100 puntos; 80 es un umbral orientativo solo si se cumplen los requisitos esenciales. Registra autonomía formativa por separado (0–4) y entorno pendiente; una nota no reemplaza prueba independiente.
+
+<a id="modulo-3"></a>
+
+## Módulo 3
+
+[Regresar al capítulo 12](../capitulos/12-acceso-seguro-a-datos.md) · [Refuerzo desde 09](../capitulos/09-genericos-y-linq.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-3) · [Continuación: Plan Maestro, 13 pendiente](../PLAN-MAESTRO.md).
+
+**Inventario de préstamos · capítulos 09–12.** Datos ficticios de existencias: Caja/0, Caja/3, Libro/5, Caja/3. Primero usando lista de Integer (0,3,5,3), filtra valores >=3 sin eliminar repetidos; registra el orden y valores. En una carpeta vacía módulo3, crea registro.txt con texto LISTA, registro.zip con la entrada de igual nombre; confirma ambas lecturas. Evalúa entrada de cantidad "3", "tres", "2147483648"; solo acepta entre 1 y 5 y informa triple; prueba también "1","5","6","0", siempre informa fin. En base de memoria preparada como en 12, sustituye los INSERT del ejemplo por `INSERT INTO inventario VALUES ('Caja',0),('Caja',3),('Libro',5),('Caja',3);`. Consulta por parámetro Caja, Libro y Nada; orden por saldo, informa filas y saldos sin cambiar tabla. Conserva el programa, las predicciones y la traza.
+**Criterios esenciales:** preservar fuente y nombre interno del ZIP, validar sin resultado falso, incluir repetidos y límite exacto en filtro; cero no es ausencia, todas las consultas mantienen datos y enlazan parámetros. Comprueba que el total o conteo no oculta una omisión. Si no existe proveedor/SDK, registra modelo y ejecución pendiente. No consultes soluciones hasta intentar.
+
+Aplica rúbrica común: 80/100 orientativo más todos los criterios esenciales. Registra autonomía 0–4, entorno, predicción y observación separada. Si necesitas ayuda, comienza por la sección pertinente del capítulo y registra el apoyo. Consulta rectificación después del intento y repite con datos nuevos.
+
+### Ayuda del módulo 3 (solo tras intentar)
+
+<details>
+<summary>Pista 1</summary>
+
+Qué operaciones solo leen y cuáles crean el archivo?
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué casos tienen dos valores iguales, un dato de cero y otro ausente?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Registra en hojas separadas la traza de filtro, ZIP, Try y lectura; compara con los originales.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Para el contador usa While lector.Read(); conserva el marcador del capítulo 12 y el nombre de entrada ...
+
+</details>
+
+<a id="recuperacion-3"></a>
+
+### Recuperación del módulo 3
+
+Cuenta los intervalos desde que completes el módulo y su evaluación acumulativa.
+
+- 24 h: predice filtro >=2 de (1,2,2,3) y diferencia "2" de "x".
+- 7 días: crea una copia nueva con texto SOL y ZIP sol.zip, luego consulta tabla ("Sol",0),("Sol",3),("Luna",1) por Sol y Nada.
+- 30 días: una traza muestra solo una fila para Sala en tabla ("Sala",0),("Sala",2),("Otra",4). Diagnostica y comprueba que Nada devuelve cero filas.
+
+[Rectifica después](EVALUACIONES-RECTIFICACION.md#recuperacion-3).

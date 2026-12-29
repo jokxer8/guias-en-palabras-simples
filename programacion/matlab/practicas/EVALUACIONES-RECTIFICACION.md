@@ -31,3 +31,15 @@ Coincidencias 3,7; máscara [0 1 1 1]. Importes [20 20 15], métodos iguales. La
 Para repetir, usa solicitudes [8 2 8], confirmadas [2 8], duraciones [0 5 7], costos [2 3 1]; contrasta máscara y ambos cálculos. Registra evidencia observada o deja ejecución pendiente.
 
 </details>
+
+<a id="modulo-3"></a>
+
+## Módulo 3
+
+[Regresar al enunciado](EVALUACIONES-ACUMULATIVAS.md#modulo-3) · [Revisar capítulo 12](../capitulos/12-fourier-y-ecuaciones-diferenciales.md).
+
+<details><summary>Rectificación razonada, después del intento</summary>
+
+Giros [3;2] y [-3;-2]. Resolver A\b da [2;3] para [7;11] y [4;1] para [9;7], sustituye cada fila. Estimación en 1 original 2; área 4+9=13 L. Con t=[0 1 5], instante 1 es medición 0; área 2+12=14. trapz(q) daría 5 independientemente del tiempo. FFT magnitudes [0 4 0] y [0 0 8]; índices 2 y 3, frecuencias 1 y 2 Hz. ODE 4→10 y 4→2. No basta que un giro funcione para un solo signo. Repaso: área 4+6=10; giro [-4;1]; FFT [8 0 0] componente constante, estado 2→2. Reintenta t=[0 3 5], q=[4 0 6]: área 6+6=12 y q(1)=8/3.
+
+</details>

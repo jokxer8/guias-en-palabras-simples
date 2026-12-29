@@ -33,3 +33,17 @@ Crea interfaz Reserva con nombre (texto), duracion (minutos, número entero no n
 Vuelve a resolver un caso del módulo en 7 días y uno nuevo en 30 días. No se declara dominio profesional o aprendizaje demostrado hasta evaluación real.
 
 **Evaluación acumulativa:** utiliza la [rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) de 100 puntos; 80 es un umbral orientativo solo si se cumplen los requisitos esenciales. Registra autonomía formativa por separado (0–4) y entorno pendiente; una nota no reemplaza prueba independiente.
+
+<a id="modulo-3"></a>
+
+## Módulo 3
+
+[Regresar al capítulo 12](../capitulos/12-dependencias-y-tipos-declarados.md) · [Refuerzo desde 09](../capitulos/09-enumeraciones-y-guardas.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-3) · Próximo tramo 13 pendiente: [Plan](../PLAN-MAESTRO.md).
+
+**Central de pedidos · capítulos 09–12.** En una carpeta desechable reutiliza la estructura de archivos del capítulo 12, con una dependencia lib/tarifa.js que exporta tarifa(n) y retorna 3*n+2; escribe su .d.ts numérico. En src/main.ts define enum Estado { Abierto = "abierto", Cerrado = "cerrado" } y función cobrar(n:number|null,estado:Estado):string: si cerrado devuelve "cerrado"; si abierto y n es null, "sin dato"; si abierto y número devuelve tarifa(n) como texto. Registra predicción para (0,Abierto), (4,Abierto), (null,Abierto), (4,Cerrado) y (null,Cerrado). Usa tsconfig del capítulo 12 para compilar. En copia limpia intenta tarifa("4") y registra diagnóstico previsto/real, sin ejecutar salida anterior. Restaura y prueba una versión JS que omite +2; detecta por salida. Restaura y revalida.
+
+**Entregable esencial:** archivos, reglas estrictas, contrato e importación coherentes, cinco resultados, evidencia del error de tipos y variante numérica; no aceptar cero como falta, prioridad invertida de cerrado, o tarifa duplicada. Ayuda permitida: fuentes de sintaxis y estructura del capítulo, no clave. Sin tsc, describe los diagnósticos previstos sin certificarlos. Repasos tras cierre: 24 h usa (2,Abierto); 7 días cambia tarifa a 4*n+1; contrasta 0 y 2; 30 días una dependencia retorna string en vez de number, explica qué capas revisar y prueba tipos observados.
+
+Si te atascas, usa las [pistas graduales del módulo 3](EVALUACIONES-PISTAS.md) una por una y registra la ayuda.
+
+Aplica los siete criterios discretos de la rúbrica y el umbral orientativo 80/100 además de todos los esenciales; registra autonomía 0–4 por separado, no califiques ejecución faltante.

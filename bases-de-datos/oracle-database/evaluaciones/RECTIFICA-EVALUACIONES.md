@@ -25,3 +25,11 @@ Abre solo después de un intento propio. Las respuestas son expectativas razonad
 **Repetición independiente:** Variante: clubes 4 Arte,5 Cine,6 Teatro; inscripciones 201/4/5,202/4/5,203/6/3. Tabla transaccional 201=5,202=5: suma 2 a 201, marca, borra 202, revierte parcial y total; bloque 2 mesas de 5 más 1.
 
 [Regresa al módulo 2](EVALUACIONES.md#módulo-2) · [Repasa el capítulo 08](../capitulos/08-bloques-plsql-y-variables.md).
+
+## Módulo 3
+
+Suma 15 (4+7+4); no 3 ni 4+4, porque el 7 interior cumple. Función devuelve 24 y42; +3 produce 27 y45. Procedimiento consume el resultado en lugar de reemplazar RETURN. Cursor IDs 41 y42; colección COUNT 2, elementos 41,42. Filtro >=9 da COUNT 0. Regalos 51=0;52=TOO_MANY_ROWS;53=NO_DATA_FOUND. La firma pública de función saldo(id NUMBER) RETURN NUMBER y procedimiento mostrar(valor NUMBER) expresa contrato, cuerpo implementa consulta y preserva otra excepción (RAISE). Cambiar >= por > pierde 41; usar igualdad pierde 42; contar en vez de sumar pierde el valor interior; devolver cero ante todas las excepciones oculta duplicidad y ausencia.
+
+24 h: 13 y33. 7 días: 62,63; luego ninguna, COUNT 0. 30 días: 0, ambigüedad, ausencia; no los conviertas en cero. Reintento suma 12 (3+6+3), costos 26 y50; 81,82, luego vacío; 91=0,92=ambiguo,93=ausente.
+
+[Regresa al módulo 3](EVALUACIONES.md#módulo-3) · [Repasa el capítulo 12](../capitulos/12-excepciones-registros-de-error-y-paquetes.md).

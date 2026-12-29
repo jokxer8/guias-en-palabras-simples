@@ -1,6 +1,6 @@
 # 10 · Archivos, compresión y Using
 
-[← Capítulo 09](09-genericos-y-linq.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Errores y depuración
+[← Capítulo 09](09-genericos-y-linq.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 11 · Errores y depuración](11-errores-y-depuracion.md)
 
 **Meta:** Escribir un archivo ficticio, empaquetarlo y leer su contenido dentro de un ZIP sin alterar el original.
 
@@ -93,4 +93,4 @@ Este tramo 09–12 sigue abierto. El repaso individual se realiza desde este cap
 
 **Comprobación:** revisión documental y trazas de diseño de datos, no ejecución en SDK .NET para Visual Basic; pendiente de comprobación en ese entorno y de observación con estudiantes. Fuentes oficiales consultadas el 28/12/2026: [Using](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/using-statement) · [ZipArchive](https://learn.microsoft.com/en-us/dotnet/api/system.io.compression.ziparchive) · [ZipFileExtensions.CreateEntryFromFile](https://learn.microsoft.com/en-us/dotnet/api/system.io.compression.zipfileextensions.createentryfromfile).
 
-[← Capítulo 09](09-genericos-y-linq.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Errores y depuración
+[← Capítulo 09](09-genericos-y-linq.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 11 · Errores y depuración](11-errores-y-depuracion.md)

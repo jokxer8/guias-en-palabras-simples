@@ -21,7 +21,11 @@
 
 10. [Funciones propias y controles](10-funciones-propias-y-controles.md)
 
-**Siguiente (pendiente):** 11 · Resúmenes, tablas dinámicas y gráficos.
+11. [Resúmenes, tablas dinámicas y gráficos](11-resumenes-tablas-dinamicas-y-graficos.md)
+
+12. [Archivos y propiedades](12-archivos-y-propiedades.md)
+
+**Siguiente (pendiente):** 13 · Automatización entre aplicaciones y binding.
 
 ## Recorrido acumulativo 3.2
 
@@ -31,5 +35,6 @@ Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.csv) para ident
 
 - Capítulos 01–04 → [evaluación del módulo 1](../evaluaciones/EVALUACIONES.md#modulo-1) → [recuperación](../evaluaciones/EVALUACIONES.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](../evaluaciones/EVALUACIONES.md#modulo-2) → [recuperación](../evaluaciones/EVALUACIONES.md#recuperacion-2).
+- Capítulos 09–12 → [evaluación del módulo 3](../evaluaciones/EVALUACIONES.md#modulo-3) → [recuperación](../evaluaciones/EVALUACIONES.md#recuperacion-3).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

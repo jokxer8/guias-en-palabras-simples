@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**10 publicados · 8 pendientes.** No necesitas conocimientos previos.
+**12 publicados · 6 pendientes.** No necesitas conocimientos previos.
 
 Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https://goalkicker.com/TypeScriptBook2/) de 2018; números de referencia en la última columna. Se contrasta con la [documentación oficial](https://www.typescriptlang.org/docs/handbook/intro.html). Los ejemplos y diagramas son originales; las tecnologías históricas se distinguen de las prácticas actuales.
 
@@ -18,8 +18,8 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 | 08 | [Genéricos](capitulos/08-genericos.md) | Conservar el tipo al reutilizar una función. | Publicado | 10 |
 | 09 | [Enumeraciones y guardas](capitulos/09-enumeraciones-y-guardas.md) | Limitar estados y refinar tipos. | Publicado | 5, 12 |
 | 10 | [Módulos](capitulos/10-modulos.md) | Separar y reutilizar una función importada. | Publicado | 15 |
-| 11 | Configuración tsc y tsconfig estricto | Compilar un proyecto con comprobación estricta. | Pendiente | 20–21, 28 |
-| 12 | Dependencias y tipos declarados | Leer una declaración y verificar compatibilidad. | Pendiente | 14, 16, 19 |
+| 11 | [Configuración tsc y tsconfig estricto](capitulos/11-configuracion-tsc-y-tsconfig-estricto.md) | Compilar un proyecto con comprobación estricta. | Publicado | 20–21, 28 |
+| 12 | [Dependencias y tipos declarados](capitulos/12-dependencias-y-tipos-declarados.md) | Leer una declaración y verificar compatibilidad. | Publicado | 14, 16, 19 |
 | 13 | Compilación y panorama web | Reconocer herramientas y rutas web; RequireJS, AngularJS y SystemJS como históricos. | Pendiente | 17, 22–26 |
 | 14 | Decoradores y mixins | Distinguir sintaxis histórica y moderna de decoradores y composición. | Pendiente | 8, 18 |
 | 15 | Depuración y pruebas | Distinguir fallo de tipo y de comportamiento; TSLint histórico. | Pendiente | 27, 29–30 |
@@ -58,6 +58,7 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 |---|---|---|
 | 01–04 · [cierre](capitulos/04-condiciones-uniones-null-y-estrechamiento.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-funciones-y-retorno.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-entorno-y-primer-programa.md). |
 | 05–08 · [cierre](capitulos/08-genericos.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/09-enumeraciones-y-guardas.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-funciones-y-retorno.md). |
+| 09–12 · [cierre](capitulos/12-dependencias-y-tipos-declarados.md) | [Módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | 13 pendiente; refuerza desde [09](capitulos/09-enumeraciones-y-guardas.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
@@ -66,3 +67,5 @@ El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance public
 **Estándar vigente 3.2:** consulta la [puerta de publicación](../../docs/educacion/ESTANDAR-EDITORIAL.md) y la [rúbrica común](../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Practica con casos discriminantes y ayuda gradual; los repasos de módulo comienzan al completarlo. La publicación, ejecución técnica y competencia individual se registran por separado. No cambia el número ni la secuencia de capítulos.
 
 **28/12/2026 · 3.2:** capítulos 09–10, seis prácticas, 24 pistas y rectificaciones separados. El módulo 3 está en curso, sin evaluación acumulativa hasta su cierre. Revisión documental realizada; consulta [el registro de pruebas](VALIDACION-2026-12-28.md); entorno y aprendizaje real distinguidos.
+
+**29/12/2026 · 3.2:** 11–12 publicados; módulo 3 cerrado editorialmente. Consulta [evidencia de la tanda](VALIDACION-2026-12-29.md).

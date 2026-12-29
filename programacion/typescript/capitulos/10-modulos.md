@@ -1,6 +1,6 @@
 # 10 · Módulos
 
-[← Capítulo 09](09-enumeraciones-y-guardas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Configuración tsc y tsconfig estricto
+[← Capítulo 09](09-enumeraciones-y-guardas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente 11 · Configuración tsc y tsconfig estricto](11-configuracion-tsc-y-tsconfig-estricto.md)
 
 **Meta:** Separar una operación reusable de sus consumidores y comprobar que un cambio afecta a ambos sin duplicar fórmulas.
 
@@ -65,7 +65,7 @@ Comprueba el estado de la compilación antes de ejecutar los dos programas. Si f
 
 Ahora la nueva política del taller añade 2 pesos a cada pedido. Cambia únicamente la expresión de retorno de total a `precio * cantidad + 2`. Recompila; espera 14 y 12. Si uno de los consumidores conserva una fórmula local, su salida anterior detectará la duplicación.
 
-En una copia de prueba escribe `import { suma } from "./calculos";` y observa el diagnóstico de exportación inexistente. Restaura el nombre, recompila y verifica ambos resultados. Si faltan herramientas, dibuja dependencias y predice el error; no inventes una ejecución.
+En una copia de prueba escribe `import { suma } from "./calculos";` y observa el diagnóstico de exportación inexistente. Restaura el nombre, recompila y verifica ambos resultados. Si faltan herramientas, dibuja dependencias y predice el error; no inventes una ejecución. En versiones recientes de TypeScript, la resolución node10 está obsoleta; si tu compilador informa tal diagnóstico, pasa al capítulo 11 y usa el modo nodenext, con la carpeta de práctica CommonJS y archivos incluidos, no desactives la comprobación.
 
 ![Regla calculos.ts exporta total; Importación dos consumidores misma función; Verificación compilar y probar ambas salidas](../assets/mapa-10.svg)
 
@@ -110,6 +110,6 @@ Archivo servicios.ts exporta una función llamada restante que recibe total y co
 
 Fuentes: [Módulos](https://www.typescriptlang.org/docs/handbook/2/modules.html) · [opción module](https://www.typescriptlang.org/tsconfig/module.html) · [noEmitOnError](https://www.typescriptlang.org/tsconfig/noEmitOnError.html).
 
-[← Capítulo 09](09-enumeraciones-y-guardas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Configuración tsc y tsconfig estricto
+[← Capítulo 09](09-enumeraciones-y-guardas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente 11 · Configuración tsc y tsconfig estricto](11-configuracion-tsc-y-tsconfig-estricto.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 además explico y adapto. Si falta entorno, registra ejecución pendiente aparte. [Rúbrica acumulativa](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) se usa al cerrar módulo, no para esta lectura.

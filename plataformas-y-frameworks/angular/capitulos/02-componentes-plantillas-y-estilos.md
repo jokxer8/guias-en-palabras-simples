@@ -1,6 +1,6 @@
 # 02 · Componentes, plantillas y estilos
 
-[← Capítulo 01](01-que-es-angular-y-primera-app.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 03 · Estado, enlace de datos y eventos
+[← Capítulo 01](01-que-es-angular-y-primera-app.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → Capítulo 03](03-estado-datos-y-eventos.md)
 
 Una feria coloca el nombre de cada puesto en letras grandes y el horario debajo. Cuando cambia el color del título no debería cambiar el nombre del puesto. Hoy separamos las piezas de una tarjeta de información antes de añadir datos cambiantes o botones.
 
@@ -70,6 +70,8 @@ Registra [autonomía 0–4](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#a-
 - **7 días:** un cartel usa plantilla «Taller» en h1 y «Cupo 4» en p. Pestaña «Agenda». Cambia cupo a 7 y título de pestaña a «Agenda semanal» sin cambiar el h1. Identifica exactamente los archivos y predice.
 - **30 días:** anfitrión `<punto-info></punto-info>`, selector `app-root`, plantilla `<h1>Información</h1><p>10 horas</p>`, estilo `p {color: navy;}`. No aparece nada; al montar correctamente debe verse solo el h1 azul. Propón dos cambios independientes (uno en selector, otro en styles), conserva plantilla y anfitrión, justifica el orden de diagnóstico y comprueba cada estado.
 
-[Rectifica tus repasos después del intento](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-02). El cierre del módulo tendrá lugar al completar el capítulo 04; no intentes todavía esa evaluación acumulativa.
+[Rectifica tus repasos después del intento](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-02). El cierre tiene lugar al completar 04; no intentes todavía la evaluación acumulativa.
 
 **Fuentes primarias:** [componentes de Angular](https://angular.dev/essentials/components), [estilos de componentes](https://angular.dev/guide/components/styling), [plantillas](https://angular.dev/guide/templates), consultadas 28/12/2026. **Comprobación:** revisión documental; compilación/ejecución de Angular 22 pendientes; no observación de aprendizaje real.
+
+[Continúa al capítulo 03 →](03-estado-datos-y-eventos.md)

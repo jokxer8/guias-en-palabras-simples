@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 10 de 16 capítulos publicados.
+**Estado:** En desarrollo · 12 de 16 capítulos publicados.
 
 Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
@@ -34,11 +34,15 @@ Para leer no necesitas instalaciones. Para ejecutar el capítulo 02 necesitas Wi
 
 10. [Carga relaciones y evita consultas repetidas](capitulos/10-carga-relaciones-y-evita-consultas-repetidas.md).
 
+11. [Genera modelos desde una base y usa tipos complejos](capitulos/11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md)
+
+12. [Distingue proveedores y mapeos avanzados](capitulos/12-distingue-proveedores-y-mapeos-avanzados.md)
+
 Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
 
 **Prueba:** Predice el nombre de la pieza que conecta las clases con la base y qué ocurrirá al volver a consultar desde otra sesión.
 
-**Comprobación:** los capítulos 01–10 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
+**Comprobación:** los capítulos 01–12 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
 
 ## Referencias
 
