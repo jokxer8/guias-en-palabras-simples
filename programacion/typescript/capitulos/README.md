@@ -21,12 +21,16 @@
 
 10. [Módulos](10-modulos.md)
 
-**Siguiente (pendiente):** 11 · Configuración tsc y tsconfig estricto.
+11. [Configuración tsc y tsconfig estricto](11-configuracion-tsc-y-tsconfig-estricto.md)
+
+12. [Dependencias y tipos declarados](12-dependencias-y-tipos-declarados.md)
+
+**Siguiente (pendiente):** 13 · Compilación y panorama web.
 
 
 ## Aprendizaje acumulativo 3.2
 
-Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04 y 08 resuelve las [evaluaciones del recorrido publicado](../practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04, 08 y 12 resuelve las [evaluaciones del recorrido publicado](../practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
 
 ## Recorrido y comprobación 3.2
 
@@ -36,5 +40,8 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 |---|---|---|
 | 01–04 · [cierre](04-condiciones-uniones-null-y-estrechamiento.md) | [Módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](05-funciones-y-retorno.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](01-entorno-y-primer-programa.md). |
 | 05–08 · [cierre](08-genericos.md) | [Módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](09-enumeraciones-y-guardas.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](05-funciones-y-retorno.md). |
+| 09–12 · [cierre](12-dependencias-y-tipos-declarados.md) | [Módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | 13 pendiente; refuerza desde [09](09-enumeraciones-y-guardas.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
+
+**29/12/2026 · 3.2:** 11–12 publicados; módulo 3 cerrado editorialmente. Consulta [evidencia de la tanda](../VALIDACION-2026-12-29.md).

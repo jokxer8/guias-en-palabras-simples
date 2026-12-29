@@ -91,3 +91,15 @@ El selector T conserva el tipo, por lo que puedes obtener nombre del objeto reto
 Para repetir, usa E,2,true y F,4,false con tarifa 4 y el selector en ambos estados. Registra evidencia observada o deja ejecución pendiente.
 
 </details>
+
+<a id="modulo-3"></a>
+
+## Módulo 3
+
+[Regresar al enunciado](EVALUACIONES-ACUMULATIVAS.md#modulo-3) · [Revisar capítulo 12](../capitulos/12-dependencias-y-tipos-declarados.md).
+
+<details><summary>Rectificación razonada, después del intento</summary>
+
+La firma de tarifa es export function tarifa(n:number):number;. Usa import { tarifa } from "../lib/tarifa.js"; enum Estado { Abierto = "abierto", Cerrado = "cerrado" }; en cobrar primero if (estado === Estado.Cerrado) return "cerrado"; luego if (n === null) return "sin dato"; finalmente return String(tarifa(n)). Cinco salidas: "2", "14", "sin dato", "cerrado", "cerrado". Si usas !n, pierdes cero; si pruebas null antes de Cerrado, el último caso falla. tarifa("4") contradice el contrato, no genera salida nueva; omitir +2 da "0" y "12" sin romper el tipo. Restaura y verifica. Repasos: 8, luego 1 y 9, y comprobar typeof de la salida JS frente a la firma en .d.ts. Reintenta (1,Abierto)→5 y (0,Cerrado)→cerrado.
+
+</details>
