@@ -6,28 +6,28 @@ Resuelve los encargos al finalizar cada tramo. La ruta recomendada ofrece acceso
 
 | Ruta | Capítulos publicados | Acceso a las evaluaciones |
 |---|---:|---|
-| [Excel VBA desde cero](../../automatizacion-de-oficina/excel-vba/README.md) | 12 | [Encargos](../../automatizacion-de-oficina/excel-vba/evaluaciones/EVALUACIONES.md) |
-| [MongoDB desde cero](../../bases-de-datos/mongodb/README.md) | 12 | [Encargos](../../bases-de-datos/mongodb/evaluaciones/EVALUACIONES.md) |
+| [Excel VBA desde cero](../../automatizacion-de-oficina/excel-vba/README.md) | 14 | [Encargos](../../automatizacion-de-oficina/excel-vba/evaluaciones/EVALUACIONES.md) |
+| [MongoDB desde cero](../../bases-de-datos/mongodb/README.md) | 14 | [Encargos](../../bases-de-datos/mongodb/evaluaciones/EVALUACIONES.md) |
 | [MySQL desde cero](../../bases-de-datos/mysql/README.md) | 15 | [Encargos](../../bases-de-datos/mysql/EVALUACIONES-POR-MODULOS.md) |
-| [Oracle Database desde cero](../../bases-de-datos/oracle-database/README.md) | 12 | [Encargos](../../bases-de-datos/oracle-database/evaluaciones/EVALUACIONES.md) |
+| [Oracle Database desde cero](../../bases-de-datos/oracle-database/README.md) | 14 | [Encargos](../../bases-de-datos/oracle-database/evaluaciones/EVALUACIONES.md) |
 | [PostgreSQL desde cero](../../bases-de-datos/postgresql/README.md) | 15 | [Encargos](../../bases-de-datos/postgresql/EVALUACIONES-POR-MODULOS.md) |
 | [SQL desde cero](../../bases-de-datos/sql/README.md) | 15 | [Encargos](../../bases-de-datos/sql/EVALUACIONES-POR-MODULOS.md) |
 | [SQL Server desde cero](../../bases-de-datos/sql-server/README.md) | 15 | [Encargos](../../bases-de-datos/sql-server/EVALUACIONES-POR-MODULOS.md) |
 | [Git desde cero](../../control-de-versiones/git/README.md) | 13 | [Encargos](../../control-de-versiones/git/EVALUACION-ACUMULATIVA.md) |
 | [GitHub desde cero](../../control-de-versiones/github/README.md) | 29 | [Encargos](../../control-de-versiones/github/EVALUACION-ACUMULATIVA.md) |
 | [LaTeX desde cero](../../documentacion-tecnica/latex/README.md) | 15 | [Encargos](../../documentacion-tecnica/latex/EVALUACIONES-ACUMULATIVAS.md) |
-| [.NET Framework desde cero](../../plataformas-y-frameworks/dotnet-framework/README.md) | 12 | [Encargos](../../plataformas-y-frameworks/dotnet-framework/practicas/EVALUACIONES-ACUMULATIVAS.md) |
-| [Entity Framework 6 desde cero](../../plataformas-y-frameworks/entity-framework/README.md) | 12 | [Encargos](../../plataformas-y-frameworks/entity-framework/practicas/EVALUACIONES-ACUMULATIVAS.md) |
-| [Angular desde cero](../../plataformas-y-frameworks/angular/README.md) | 4 | [Encargos](../../plataformas-y-frameworks/angular/practicas/EVALUACIONES-ACUMULATIVAS.md) |
-| [AngularJS desde cero](../../plataformas-y-frameworks/angularjs/README.md) | 4 | [Encargos](../../plataformas-y-frameworks/angularjs/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [.NET Framework desde cero](../../plataformas-y-frameworks/dotnet-framework/README.md) | 14 | [Encargos](../../plataformas-y-frameworks/dotnet-framework/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [Entity Framework 6 desde cero](../../plataformas-y-frameworks/entity-framework/README.md) | 14 | [Encargos](../../plataformas-y-frameworks/entity-framework/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [Angular desde cero](../../plataformas-y-frameworks/angular/README.md) | 6 | [Encargos](../../plataformas-y-frameworks/angular/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [AngularJS desde cero](../../plataformas-y-frameworks/angularjs/README.md) | 6 | [Encargos](../../plataformas-y-frameworks/angularjs/practicas/EVALUACIONES-ACUMULATIVAS.md) |
 | [Algoritmia desde cero](../../programacion/algoritmia/README.md) | 13 | [Encargos](../../programacion/algoritmia/EVALUACION-ACUMULATIVA.md) |
 | [C desde cero](../../programacion/c/README.md) | 14 | [Encargos](../../programacion/c/EVALUACIONES-ACUMULATIVAS.md) |
 | [C++ desde cero](../../programacion/cpp/README.md) | 13 | [Encargos](../../programacion/cpp/EVALUACIONES-ACUMULATIVAS.md) |
 | [C# desde cero](../../programacion/csharp/README.md) | 13 | [Encargos](../../programacion/csharp/evaluaciones/EVALUACIONES.md) |
-| [MATLAB desde cero](../../programacion/matlab/README.md) | 12 | [Encargos](../../programacion/matlab/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [MATLAB desde cero](../../programacion/matlab/README.md) | 14 | [Encargos](../../programacion/matlab/practicas/EVALUACIONES-ACUMULATIVAS.md) |
 | [Python desde cero](../../programacion/python/README.md) | 18 | [Encargos](../../programacion/python/EVALUACIONES-ACUMULATIVAS.md) |
-| [TypeScript desde cero](../../programacion/typescript/README.md) | 12 | [Encargos](../../programacion/typescript/practicas/EVALUACIONES-ACUMULATIVAS.md) |
-| [Visual Basic .NET desde cero](../../programacion/visual-basic-net/README.md) | 12 | [Encargos](../../programacion/visual-basic-net/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [TypeScript desde cero](../../programacion/typescript/README.md) | 14 | [Encargos](../../programacion/typescript/practicas/EVALUACIONES-ACUMULATIVAS.md) |
+| [Visual Basic .NET desde cero](../../programacion/visual-basic-net/README.md) | 14 | [Encargos](../../programacion/visual-basic-net/practicas/EVALUACIONES-ACUMULATIVAS.md) |
 | [Bash desde cero](../../sistemas-operativos/bash/README.md) | 13 | [Encargos](../../sistemas-operativos/bash/EVALUACIONES-ACUMULATIVAS.md) |
 | [Linux de 0 a profesional](../../sistemas-operativos/linux/README.md) | 21 | [Encargos](../../sistemas-operativos/linux/EVALUACIONES-ACUMULATIVAS.md) |
 | [PowerShell desde cero](../../sistemas-operativos/powershell/README.md) | 14 | [Encargos](../../sistemas-operativos/powershell/evaluaciones/EVALUACIONES.md) |
