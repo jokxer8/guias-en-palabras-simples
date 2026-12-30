@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Tres decisiones independientes</title><desc id="descripcion">La clase y el estilo cambian la apariencia, el selector modifica su propiedad y la plantilla muestra el dato.</desc>
+<rect width="760" height="440" rx="20" fill="#0e2236"/>
+<g font-family="system-ui,sans-serif" fill="#f7f4e9">
+<text x="40" y="47" font-size="28" font-weight="700">Una pantalla, tres decisiones</text>
+<rect x="40" y="75" width="680" height="96" rx="12" fill="#17463c"/>
+<text x="60" y="108" font-size="23" font-weight="700">1 · Apariencia</text>
+<text x="60" y="143" font-size="22">activa → clase</text><text x="410" y="143" font-size="22">tamano → estilo</text>
+<rect x="40" y="186" width="680" height="96" rx="12" fill="#21415b"/>
+<text x="60" y="219" font-size="23" font-weight="700">2 · Selección</text>
+<text x="60" y="254" font-size="22">codigos → opciones</text><text x="410" y="254" font-size="22">elegida ← elección</text>
+<rect x="40" y="297" width="680" height="96" rx="12" fill="#17463c"/>
+<text x="60" y="330" font-size="23" font-weight="700">3 · Contenido</text>
+<text x="60" y="365" font-size="22">ficha local → muestra elegida</text>
+<text x="40" y="424" font-size="18">Cambiar una propiedad no modifica automáticamente las demás.</text>
+</g></svg>
