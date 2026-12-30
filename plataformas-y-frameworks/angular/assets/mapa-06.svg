@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" role="img" aria-labelledby="t d">
+<title id="t">Una señal, dos estados coherentes</title><desc id="d">Un botón nativo alterna su señal. Las filas muestran coincidencia entre clase, texto y atributo aria-pressed.</desc>
+<rect width="800" height="250" rx="18" fill="#123149"/>
+<g font-family="sans-serif">
+<text x="32" y="39" font-size="25" font-weight="bold" fill="#fff">El estado se refleja en el botón</text>
+<text x="32" y="66" font-size="16" fill="#d9e9e8">Clic, Enter o Espacio → alternar la señal</text>
+<rect x="32" y="85" width="350" height="132" rx="12" fill="#f8f3e8"/>
+<rect x="418" y="85" width="350" height="132" rx="12" fill="#e8f5e9"/>
+<text x="52" y="115" font-size="19" font-weight="bold" fill="#123149">false · sin marcar</text>
+<text x="438" y="115" font-size="19" font-weight="bold" fill="#173e32">true · marcado</text>
+<text x="52" y="147" font-size="16" fill="#123149">Clase destacado: ausente</text>
+<text x="438" y="147" font-size="16" fill="#173e32">Clase destacado: presente</text>
+<text x="52" y="174" font-size="16" fill="#123149">aria-pressed="false"</text>
+<text x="438" y="174" font-size="16" fill="#173e32">aria-pressed="true"</text>
+<text x="52" y="200" font-size="15" fill="#123149">Nombre: Favorito</text>
+<text x="438" y="200" font-size="15" fill="#173e32">Nombre: Favorito</text>
+</g></svg>

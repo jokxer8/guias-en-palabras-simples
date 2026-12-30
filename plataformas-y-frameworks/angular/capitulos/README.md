@@ -8,7 +8,10 @@
 3. [Estado, enlace de datos y eventos](03-estado-datos-y-eventos.md)
 4. [Condiciones, listas e identidad estable](04-condiciones-listas-e-identidad.md)
 
-**Siguiente (pendiente):** 05 · Comunicación entre componentes.
+5. [Comunica componentes con entradas y salidas](05-comunica-componentes-con-entradas-y-salidas.md)
+6. [Directivas, host y accesibilidad](06-directivas-host-y-accesibilidad.md)
+
+**Siguiente (pendiente):** 07 · Pipes, filtros y ordenamiento sin mutaciones.
 
 [Preparación inicial](../PREPARA-TU-ENTORNO.md) · [Matriz](../MATRIZ-DE-CONOCIMIENTOS.csv)
 
