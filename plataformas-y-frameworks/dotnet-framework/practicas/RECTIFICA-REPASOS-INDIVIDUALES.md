@@ -147,3 +147,19 @@ Consulta después de intentar las actividades. Las claves son expectativas razon
 **30 días:** Revisa truncamiento cantidad/4; (cantidad+3)/4: 7→2, 8→2, 3→1.
 
 [Regresa al capítulo](../capitulos/12-diagnostica-errores-y-prueba-reglas.md).
+
+<a id="capitulo-13"></a>
+
+## Capítulo 13 · Coordina tareas, hilos y progreso
+
+- **24 h:** 2/4 y fallo, no éxito.
+- **7 días:** Cálculo delegado si necesario, espera mediante await y etiqueta en interfaz.
+- **30 días:** 0/0 y sin filas; nunca dividir entre cero.
+
+<a id="capitulo-14"></a>
+
+## Capítulo 14 · Usa HTTP y administra recursos
+
+- **24 h:** 200 éxito HTTP sin aviso; 500 error HTTP.
+- **7 días:** Cliente permanece durante las dos operaciones, ambas respuestas se liberan; dueño dispone cliente al finalizar.
+- **30 días:** 299 puede mostrar aviso; 300 no, aunque tenga texto.
