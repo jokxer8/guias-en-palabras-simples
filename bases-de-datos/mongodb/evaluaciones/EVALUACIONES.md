@@ -98,7 +98,47 @@ Completa una tabla: modo/lote/IDs; consulta/estado; votos disponibles/total. Jus
 
 Antes de mirar la solución, entrega predicción y evidencia. Marca ayuda utilizada y entorno. Utiliza la rúbrica común, 80 puntos orientativos y requisitos esenciales de seguridad y funcionamiento; si falta ejecución, no emitas nota definitiva.
 
-[Rectificación del módulo](RECTIFICA-EVALUACIONES.md#módulo-3) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 12](../capitulos/12-replica-particion-y-disponibilidad.md) · [Refuerzo desde 09](../capitulos/09-operaciones-por-lotes.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)
+[Rectificación del módulo](RECTIFICA-EVALUACIONES.md#módulo-3) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 12](../capitulos/12-replica-particion-y-disponibilidad.md) · [Refuerzo desde 09](../capitulos/09-operaciones-por-lotes.md) · [Siguiente capítulo 13](../capitulos/13-autenticacion-autorizacion-y-tls.md)
+
+## Módulo 4
+
+**Capítulos 13–14 · Recuperación segura de un catálogo**
+
+Un operador tiene read en archivo_lab, un editor readWrite solo en archivo_lab y ambos usan certificado confiable e identidad válida. Traza operador/consulta, operador/escritura, editor/escritura y editor/consulta en otra base sin permisos. Después, editor con certificado no confiable. A las 08:00 la copia inmóvil del catálogo tiene 51/3 numérico,52/7 numérico. A las 11:00 se compara el destino aislado 51/3,53/7 y luego 51/3,52/"7" texto. Propón evidencia y orden para una actualización cuya compatibilidad no está confirmada.
+
+**Entrega y criterios esenciales:** tabla por acción y barrera, comparación de identidades y tipos, revisión de metadatos/consultas y secuencia de recuperación/actualización. No desactives TLS ni restaures sobre el origen; no declares éxito por conteo.
+
+**Recuperación del módulo después del cierre:** 24 h: read en A e identidad válida, TLS confiable: escritura en A, lectura en A. 7 días: origen 71/1,72/2; destino 71/1,73/2; señala falta y sobra. 30 días: restauración no probada, versión compatible sin confirmar; ordena controles.
+
+**Nueva oportunidad:** lectura y escritura por usuario readWrite solo en B, y lectura en C; otra sesión identidad inválida, TLS confiable. Copia 81/4,82/8 numéricos frente a destino 81/4,82/"8". Repite comparación, control de metadatos y orden de actualización.
+
+<details><summary>Pista 1 · módulo 4</summary>
+
+Separa identidad, autorización y transporte.
+
+</details>
+
+<details><summary>Pista 2 · módulo 4</summary>
+
+Qué recurso tiene el rol asignado y cuál no?
+
+</details>
+
+<details><summary>Pista 3 · módulo 4</summary>
+
+Comprueba primero IDs y después tipos; detente si no hay evidencia de compatibilidad.
+
+</details>
+
+<details><summary>Pista 4 · módulo 4</summary>
+
+Tabla: acción/recurso/puerta; copia/ID/tipo; destino/controles/decisión.
+
+</details>
+
+Registra ayuda y entorno. Usa la rúbrica común y 80 puntos orientativos, superando criterios esenciales de seguridad y funcionamiento. Si falta motor, conserva pruebas técnicas pendientes y no emitas nota definitiva.
+
+[Rectificación del módulo](RECTIFICA-EVALUACIONES.md#módulo-4) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 14](../capitulos/14-copia-restauracion-y-actualizacion.md) · [Refuerzo desde 13](../capitulos/13-autenticacion-autorizacion-y-tls.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)
 
 ## Cómo valorar el resultado
 

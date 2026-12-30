@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 12 de 16 capítulos publicados.
+**Estado:** En desarrollo · 14 de 16 capítulos publicados.
 
 Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
@@ -38,11 +38,15 @@ Para leer no necesitas instalaciones. Para ejecutar el capítulo 02 necesitas Wi
 
 12. [Distingue proveedores y mapeos avanzados](capitulos/12-distingue-proveedores-y-mapeos-avanzados.md)
 
+13. [Mide rendimiento y prueba reglas](capitulos/13-mide-rendimiento-y-prueba-reglas.md)
+
+14. [Prácticas fáciles](capitulos/14-practicas-faciles.md)
+
 Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
 
 **Prueba:** Predice el nombre de la pieza que conecta las clases con la base y qué ocurrirá al volver a consultar desde otra sesión.
 
-**Comprobación:** los capítulos 01–12 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
+**Comprobación:** los capítulos 01–14 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
 
 ## Referencias
 
@@ -58,6 +62,6 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 - Capítulos 01–04 → [evaluación del módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
-- Capítulos 09–13 → módulo 3 en desarrollo (evaluación y recuperación se publicarán al cierre; no empezar los intervalos de módulo antes).
+- Capítulos 09–13 → [evaluación del módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

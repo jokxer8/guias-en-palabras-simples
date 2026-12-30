@@ -1,6 +1,6 @@
 # 12 · Réplica, partición y disponibilidad
 
-[← Capítulo 11](11-conecta-una-aplicacion-y-distingue-resultados.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Autenticación, autorización y TLS
+[← Capítulo 11](11-conecta-una-aplicacion-y-distingue-resultados.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-autenticacion-autorizacion-y-tls.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -64,4 +64,4 @@ Consulta las claves de recuperación en la rectificación solo después de tu in
 
 [Replicación](https://www.mongodb.com/docs/manual/replication/) · [Primario](https://www.mongodb.com/docs/manual/core/replica-set-primary/) · [Sharding](https://www.mongodb.com/docs/manual/sharding/)
 
-[← Capítulo 11](11-conecta-una-aplicacion-y-distingue-resultados.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Autenticación, autorización y TLS
+[← Capítulo 11](11-conecta-una-aplicacion-y-distingue-resultados.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-autenticacion-autorizacion-y-tls.md)

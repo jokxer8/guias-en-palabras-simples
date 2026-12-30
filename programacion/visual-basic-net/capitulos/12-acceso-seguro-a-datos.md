@@ -1,6 +1,6 @@
 # 12 · Acceso seguro a datos
 
-[← Capítulo 11](11-errores-y-depuracion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Windows Forms y WPF
+[← Capítulo 11](11-errores-y-depuracion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-windows-forms-y-wpf.md)
 
 **Meta:** Leer filas por un criterio usando un parámetro, distinguir ausencia de cero y conservar el origen.
 
@@ -88,8 +88,8 @@ Resuelve con casos ficticios en una copia propia nueva. Anota predicción, proce
 
 **Autonomía formativa (0–4):** 0 todavía no resuelvo; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explico y adapto. Registra el entorno y ayuda por separado.
 
-**Cierre del módulo 3 (09–12).** Intenta la [evaluación acumulativa](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) antes de avanzar, con la [rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Elige primero un plan y registra autonomía; consulta las pistas solo tras intentar y rectifica si es necesario. El 80/100 es orientativo y requiere cumplir funcionamiento y seguridad esenciales. Si no puedes explicar una decisión, vuelve al [capítulo 09](09-genericos-y-linq.md). La recuperación acumulativa empieza al terminar el módulo; capítulo 13 aún pendiente.
+**Cierre del módulo 3 (09–12).** Intenta la [evaluación acumulativa](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) antes de avanzar, con la [rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Elige primero un plan y registra autonomía; consulta las pistas solo tras intentar y rectifica si es necesario. El 80/100 es orientativo y requiere cumplir funcionamiento y seguridad esenciales. Si no puedes explicar una decisión, vuelve al [capítulo 09](09-genericos-y-linq.md). La recuperación acumulativa empieza al terminar el módulo; continúa con el [capítulo 13](13-windows-forms-y-wpf.md).
 
 **Comprobación:** revisión documental y contrapruebas de diseño, no ejecución en el SDK de VB.NET. Sin observación con estudiantes. Fuentes oficiales consultadas el 29/12/2026: [Microsoft.Data.Sqlite](https://learn.microsoft.com/en-us/dotnet/standard/data/sqlite/) · [Parámetros](https://learn.microsoft.com/en-us/dotnet/standard/data/sqlite/parameters) · [ADO.NET DbCommand](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/dbconnection-dbcommand-and-dbexception).
 
-[← Capítulo 11](11-errores-y-depuracion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Windows Forms y WPF
+[← Capítulo 11](11-errores-y-depuracion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-windows-forms-y-wpf.md)

@@ -1,6 +1,6 @@
 # 12 · Diagnostica errores y prueba reglas
 
-[← Capítulo 11 ](11-separa-dependencias-y-diseno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Coordina tareas, hilos y progreso
+[← Capítulo 11 ](11-separa-dependencias-y-diseno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente · 13](13-coordina-tareas-hilos-y-progreso.md)
 
 Una aplicación entrega cajas de cuatro piezas. Un operador escribe una cantidad fuera de rango. No queremos que un resultado parcial parezca correcto ni que un fallo quede oculto.
 
@@ -110,4 +110,4 @@ Un compañero captura cualquier error y devuelve 0. La salida para 0, 3 y 8 es 0
 
 Fuentes: [Excepciones en .NET Framework](https://learn.microsoft.com/en-us/dotnet/standard/exceptions/best-practices-for-exceptions) · [Depuración en Visual Studio](https://learn.microsoft.com/en-us/visualstudio/debugger/debugger-feature-tour).
 
-[← Capítulo 11 ](11-separa-dependencias-y-diseno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Coordina tareas, hilos y progreso
+[← Capítulo 11 ](11-separa-dependencias-y-diseno.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente · 13](13-coordina-tareas-hilos-y-progreso.md)

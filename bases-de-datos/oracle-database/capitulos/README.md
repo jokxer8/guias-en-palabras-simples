@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 12 de 19 capítulos publicados.
+**Estado:** En desarrollo · 14 de 19 capítulos publicados.
 
 1. [Instancia, servicio, esquema y conexión](./01-instancia-servicio-esquema-y-conexion.md)
 2. [Primera consulta: DUAL y tipos](./02-consulta-inicial-dual-y-tipos.md)
@@ -23,6 +23,10 @@
 
 12. [Excepciones, registros de error y paquetes](./12-excepciones-registros-de-error-y-paquetes.md)
    - [Pausa de evaluación del módulo 3](../evaluaciones/EVALUACIONES.md#módulo-3)
+
+13. [Objetos, jerarquías y disparadores](./13-objetos-jerarquias-y-disparadores.md)
+
+14. [Diccionario, índices, planes y particiones](./14-diccionario-indices-planes-y-particiones.md)
 
 Consulta la [ruta completa pendiente](../PLAN-MAESTRO.md).
 

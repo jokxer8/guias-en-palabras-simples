@@ -64,3 +64,33 @@ Usa las recuperaciones concretas de cada módulo, al completar el tramo correspo
 
 
 **Evaluación acumulativa:** [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) con criterios esenciales de funcionamiento, protección de datos y seguridad; 80/100 orientativo, no se aprueba sin cumplirlos. Registra grado de ayuda 0–4 aparte y repite caso equivalente si falta dominio.
+
+<a id="modulo-3"></a>
+
+## Módulo 3 · Cambios, relaciones y rendimiento en EF6 (09–13)
+
+**Caso de préstamo ficticio.** La base de práctica contiene salas A (Id1), B (Id2) y C (Id3); recursos R1 y R2 pertenecen a A, R3 pertenece a C. B no tiene recursos. A y C comparten ubicación valor «Norte» y B tiene «Sur». Hay artículos P1 stock 1, P2 stock 3 y P3 stock 5. El proveedor X documenta EF6/Framework 4.8 y lectura; Y documenta solo EF Core; Z EF6/4.8 con lectura y transacciones documentadas, versión real sin probar. En una transacción de prueba se intenta guardar un préstamo y bajar stock; falla el segundo guardado, y el laboratorio permite revertir. Dos trazas de consulta ficticias: A lista salas y ejecuta tres comandos posteriores de recursos; B carga anticipadamente en un comando.
+
+Sin mirar soluciones:
+
+1. Predice el resultado de revertir la transacción, y cómo comprobarlo con contexto nuevo.
+2. Representa todas las salas con sus recuentos; explica el peligro de perder una sala sin hijos.
+3. Distingue identidad de sala y valor de ubicación, sin fusionar claves.
+4. Elige el proveedor candidato para investigar lectura y transacciones, y qué falta para validarlo.
+5. Consulta stock mínimo 3, luego 6; reconoce el efecto de cambiar >= por >. Compara comandos de trazas A/B solo si conservan los mismos resultados. Diseña prueba unitaria y prueba integración, indicando qué evidencia no se obtiene sin motor.
+
+**Criterios esenciales:** la transacción no deja un cambio parcial acreditado; los tres padres y sus recuentos se conservan; la identidad no se agrupa por valor; no se acredita proveedor por nombre; la frontera igual y consulta vacía son correctas; la comparación conserva resultados y diferencia una regla en memoria de integración. Usa la [rúbrica común de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md), con 80/100 orientativo y todos los esenciales. Anota autonomía 0–4 aparte. No corresponde dar una ejecución pendiente por realizada.
+
+**Recorrido:** [cierre](../capitulos/13-mide-rendimiento-y-prueba-reglas.md) · [refuerzo 09](../capitulos/09-gestiona-cambios-estados-y-transacciones.md) · [pistas](EVALUACIONES-PISTAS.md#modulo-3) · [rectificación](EVALUACIONES-RECTIFICACION.md#modulo-3).
+
+<a id="recuperacion-3"></a>
+
+### Recuperación del módulo 3
+
+Cuenta los intervalos desde que completas todos los capítulos del módulo y su evaluación. No empieces el reloj antes.
+
+- **24 h:** Salas X con un recurso, Y con cero; dibuja ambos resultados y compara un comando contra tres comandos.
+- **7 días:** Stock 0, 4, 9 y umbral 4. Predice >= y > y explica qué debe registrar una prueba de integración para el proveedor.
+- **30 días:** En una transacción se guarda una devolución y falla la modificación de stock. Diseña reversión y consulta independiente; dos salas comparten ubicación y una no tiene recursos. Indica cómo verificar que no se pierda ninguna identidad.
+
+[Rectifica después de intentar](EVALUACIONES-RECTIFICACION.md#recuperacion-3).

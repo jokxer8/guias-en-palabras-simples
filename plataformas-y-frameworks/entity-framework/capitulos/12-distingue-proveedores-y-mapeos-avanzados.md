@@ -1,6 +1,6 @@
 # 12 · Distingue proveedores y mapeos avanzados
 
-[← Capítulo 11 ](11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Mide rendimiento y prueba reglas
+[← Capítulo 11 ](11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente · 13](13-mide-rendimiento-y-prueba-reglas.md)
 
 Un equipo evalúa abrir un catálogo de práctica en SQLite y otro en PostgreSQL. Ver una cadena de conexión conocida no significa que el modelo EF6 pueda funcionar sin más: el proveedor tiene que entender el contrato EF6.
 
@@ -82,4 +82,4 @@ El repaso acumulativo del módulo se inicia al concluir sus capítulos y evaluac
 
 Fuentes: [Proveedores EF6](https://learn.microsoft.com/en-us/ef/ef6/fundamentals/providers/) · [Modelo de proveedor EF6](https://learn.microsoft.com/en-us/ef/ef6/fundamentals/providers/provider-model) · [Npgsql EF6 legado](https://www.npgsql.org/ef6/) · [Npgsql](https://www.npgsql.org/) · [FAQ histórica de System.Data.SQLite y su paquete EF6](https://system.data.sqlite.org/home/doc/45f0cee292148b69/www/faq.wiki) · [Mapeo de tipos EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/types-and-properties) · [Comparación EF6/EF Core](https://learn.microsoft.com/en-us/ef/efcore-and-ef6/).
 
-[← Capítulo 11 ](11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Mide rendimiento y prueba reglas
+[← Capítulo 11 ](11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente · 13](13-mide-rendimiento-y-prueba-reglas.md)

@@ -74,3 +74,28 @@ A tiene dos, B cero; una ficha; cursos C1=1,C2=2, dos participantes y tres vínc
 [Regresa a las actividades](EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
 </details>
+
+<a id="modulo-3"></a>
+
+## Módulo 3 · Cambios, relaciones y rendimiento
+
+<details>
+<summary>Solución, criterio y rectificación</summary>
+
+1. Tras el fallo se revierte la transacción; el préstamo no queda confirmado y el stock conserva su valor anterior. Verifica con contexto nuevo; no uses el estado aún seguido como prueba de persistencia.
+2. A:2, B:0, C:1. Una unión que elimina B incumple la regla.
+3. A(Id1) y C(Id3) comparten Norte; la ubicación es valor, las claves siguen siendo diferentes.
+4. Z es candidato documental porque explicita familia, destino y ambas funciones. A X le falta evidencia de transacciones; Y es otra familia. Ninguno se considera ejecutado.
+5. Mínimo 3: P2 y P3; con >3 solo P3. Mínimo 6: vacío. A=4 comandos, B=1 según las trazas, sin inferir velocidad ni SQL real. Una prueba en memoria verifica regla y mutación, otra en EF6 con proveedor real registra versión, parámetros ficticios, identidades obtenidas y comandos; no sustituir integración por modelo.
+
+Si falló la transacción, repasa 09; si omitiste un padre, 10; si fusionaste identidades, 11; si confundiste familias, 12; si omitiste frontera o medición, 13. Repite tras 24 h con claves distintas, stock 2, 6, 8 y mínimo 6. Registra autonomía por separado.
+
+</details>
+
+<a id="recuperacion-3"></a>
+
+### Recuperación del módulo 3
+
+- **24 h:** X:1, Y:0; conservar ambos. Un comando frente a tres solo es comparación válida con resultados iguales y condiciones comparables.
+- **7 días:** >=4 incluye 4 y 9; >4 solo 9. Registrar proveedor EF6, versión y destino, resultados reales, datos de prueba y registro de comandos.
+- **30 días:** Revertir; verificar devolución ausente y stock inicial con contexto nuevo. Mantener claves de ambas salas aunque ubicación coincida, preservar padre con cero recursos.

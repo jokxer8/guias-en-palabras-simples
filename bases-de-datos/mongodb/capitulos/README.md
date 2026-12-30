@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 12 de 17 capítulos publicados.
+**Estado:** En desarrollo · 14 de 17 capítulos publicados.
 
 1. [Documentos, colecciones y conexión local](./01-documentos-colecciones-y-conexion-local.md)
 2. [Inserta y consulta documentos](./02-inserta-y-consulta-documentos.md)
@@ -24,10 +24,15 @@
 12. [Réplica, partición y disponibilidad](./12-replica-particion-y-disponibilidad.md)
    - [Pausa de evaluación del módulo 3](../evaluaciones/EVALUACIONES.md#módulo-3)
 
+13. [Autenticación, autorización y TLS](./13-autenticacion-autorizacion-y-tls.md)
+
+14. [Copia, restauración y actualización](./14-copia-restauracion-y-actualizacion.md)
+   - [Pausa de evaluación del módulo 4](../evaluaciones/EVALUACIONES.md#módulo-4)
+
 Consulta la [ruta completa pendiente](../PLAN-MAESTRO.md).
 
 ## Recorrido recomendado de aprendizaje 3.2
 
 [Preparación desde cero](../PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](../DEPENDENCIAS-APRENDIZAJE.md)
 
-Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](../evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](../evaluaciones/EVALUACIONES.md#módulo-2) · [Evaluación 09–12](../evaluaciones/EVALUACIONES.md#módulo-3). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.
+Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](../evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](../evaluaciones/EVALUACIONES.md#módulo-2) · [Evaluación 09–12](../evaluaciones/EVALUACIONES.md#módulo-3) · [Evaluación 13–14](../evaluaciones/EVALUACIONES.md#módulo-4). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.

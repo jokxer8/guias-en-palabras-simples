@@ -38,7 +38,7 @@ Vuelve a resolver un caso del módulo en 7 días y uno nuevo en 30 días. No se 
 
 ## Módulo 3
 
-[Regresar al capítulo 12](../capitulos/12-fourier-y-ecuaciones-diferenciales.md) · [Refuerzo desde 09](../capitulos/09-transformaciones-imagenes-y-graficos-3d.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-3) · Próximo tramo 13 pendiente: [Plan](../PLAN-MAESTRO.md).
+[Regresar al capítulo 12](../capitulos/12-fourier-y-ecuaciones-diferenciales.md) · [Refuerzo desde 09](../capitulos/09-transformaciones-imagenes-y-graficos-3d.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación del módulo](EVALUACIONES-RECTIFICACION.md#modulo-3) · [Próximo tramo 13](../capitulos/13-archivos-agrupacion-y-datos-grandes.md).
 
 **Laboratorio de flujo · capítulos 09–12.** Una estación registra puntos en un gráfico, dos contadores y una señal. Transforma el vector columna [2; -3] con matriz [0 -1;1 0]; después cambia el punto a [-2;3]. Resuelve A=[2 1;1 3], b=[7;11] y verifica ambas ecuaciones; luego b=[9;7]. Con t=[0 2 5] y caudal [4 0 6] estima en 1 y calcula litros hasta 5; repite si t=[0 1 5]. Para Fs=4 y N=4 compara [2 0 -2 0] con [2 -2 2 -2], da índice y frecuencia dominante. Para el contador y(0)=4, tasa 3 hasta minuto 2 y luego en un segundo ensayo tasa -1, da ambos estados finales (tolerancia 0.001).
 

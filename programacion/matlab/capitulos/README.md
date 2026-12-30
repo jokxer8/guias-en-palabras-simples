@@ -25,7 +25,11 @@
 
 12. [Fourier y ecuaciones diferenciales](12-fourier-y-ecuaciones-diferenciales.md)
 
-**Siguiente (pendiente):** 13 · Archivos, agrupación y datos grandes.
+13. [Archivos, agrupación y datos grandes](13-archivos-agrupacion-y-datos-grandes.md)
+
+14. [Objetos, interfaces, MEX y puertos](14-objetos-interfaces-mex-y-puertos.md)
+
+**Siguiente (pendiente):** 15 · Diagnóstico, rendimiento y buenas prácticas.
 
 
 ## Aprendizaje acumulativo 3.2
@@ -40,8 +44,10 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 |---|---|---|
 | 01–04 · [cierre](04-decisiones-y-ciclos.md) | [Módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](05-funciones-y-ayuda.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](01-entorno-y-primer-calculo.md). |
 | 05–08 · [cierre](08-graficas-2d-y-subgraficas.md) | [Módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](09-transformaciones-imagenes-y-graficos-3d.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](05-funciones-y-ayuda.md). |
-| 09–12 · [cierre](12-fourier-y-ecuaciones-diferenciales.md) | [Módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | 13 pendiente; refuerza desde [09](09-transformaciones-imagenes-y-graficos-3d.md). |
+| 09–12 · [cierre](12-fourier-y-ecuaciones-diferenciales.md) | [Módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Siguiente tramo](13-archivos-agrupacion-y-datos-grandes.md) si puedes explicar y resolver; si no, refuerza desde [09](09-transformaciones-imagenes-y-graficos-3d.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
 **29/12/2026 · 3.2:** 11–12 publicados; módulo 3 cerrado editorialmente. Consulta [evidencia de la tanda](../VALIDACION-2026-12-29.md).
+
+**30/12/2026 · 3.2:** 13–14 publicados; módulo 4 en desarrollo (cierra en 15). [Registro de evidencia](../VALIDACION-2026-12-30.md).

@@ -33,3 +33,11 @@ Lote ordenado: 61/original,62/nuevo; no ordenado añade 63/final, original no ca
 24 h: ordenado 91,92; no ordenado 91,92,93. 7 días: 0,3,ausente,error; interior 96. 30 días: 1/3 sin elección; más almacenamiento no garantiza mayoría ni recuperación; dos identidades, seis copias antes del borrado. Reintento: 101,102 frente a 101,102,103; correcto 111 invertido 112; 0,8,ausente,error; C solo no elige.
 
 [Regresa al módulo 3](EVALUACIONES.md#módulo-3) · [Repasa el capítulo 12](../capitulos/12-replica-particion-y-disponibilidad.md).
+
+## Módulo 4
+
+Operador consulta permitida, escritura denegada (autorización); editor escritura permitida en archivo_lab, lectura fuera denegada (alcance); certificado no confiable detiene sesión en TLS. Primer destino: falta 52, sobra 53; segundo: mismos IDs, pero 52 es texto en vez de número. Ambos se rechazan; índices, metadatos y consultas siguen sin comprobar. Confirmar ruta compatible y FCV, preservar copia coherente, restaurar y verificar en instancia aislada, probar actualización aislada y repetir controles. No tocar producción sin autorización. Aceptar por conteo o por identidad sin tipo no supera los criterios.
+
+24 h: escritura no autorizada, lectura permitida. 7 días: falta 72, sobra 73. 30 días: confirmar compatibilidad, probar restauración, probar actualización aislada. Reintento: lectura y escritura en B permitidas; C denegada; identidad inválida bloquea autenticación. 82 difiere en tipo; repetir verificación de metadatos y orden seguro anterior.
+
+[Regresa al módulo 4](EVALUACIONES.md#módulo-4) · [Repasa el capítulo 14](../capitulos/14-copia-restauracion-y-actualizacion.md).

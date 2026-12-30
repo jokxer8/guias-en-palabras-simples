@@ -33,3 +33,35 @@ La restricción conserva el HTML. Prueba mentalmente una asignación con distint
 Completa las celdas de una tabla con columnas «elemento», «nombre encontrado» y «nombre requerido»: módulo, controlador, propiedad. Haz otra columna «¿registro conservado?» para la segunda llamada a module. Deja la elección de la pieza que repararás para tu entrega.
 
 </details>
+
+<a id="modulo-2"></a>
+
+## Módulo 2
+
+<details>
+<summary>Pista 1</summary>
+
+Ubica el alias de instancia y las reglas que cambian cada propiedad antes de juzgar el aspecto.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Dos pulsaciones permiten distinguir una asignación fija de una alternancia, incluso si la primera coincide.
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Compara el atributo ng-model del selector con el párrafo que debe actualizar. Separa opciones, código y nota.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Usa tres tablas independientes: anterior→posterior para activa; codigo/nota al seleccionar; valor inicial y edición para transformación. Completa las reparaciones usando inversión, destino de la ficha y flecha vista→modelo; reserva otra fila para la segunda instancia.
+
+</details>

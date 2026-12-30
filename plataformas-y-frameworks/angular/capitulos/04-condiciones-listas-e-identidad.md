@@ -1,6 +1,6 @@
 # 04 · Condiciones, listas e identidad estable
 
-[← Capítulo 03](03-estado-datos-y-eventos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 05 · Comunicación entre componentes
+[← Capítulo 03](03-estado-datos-y-eventos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente → 05 · Comunicación entre componentes](05-comunica-componentes-con-entradas-y-salidas.md)
 
 Una sala muestra en pantalla los materiales disponibles. Dos cajas pueden llamarse «Mapas» aunque pertenezcan a estantes distintos. Si cambia el orden, la identidad de cada caja debe seguir siendo la misma. Y si no hay cajas, conviene mostrar un aviso comprensible.
 
@@ -85,6 +85,8 @@ Registra [autonomía 0–4](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#a-
 - **7 días:** en la lista inicial 8 «Fotos», 1 «Fotos», invierte las posiciones, cambia después el nombre de 8 a «Planos». Predice parejas clave/nombre en cada orden.
 - **30 días:** el botón Vaciar sustituye la lista por [] pero el aviso se gobierna con length === 1. Elige una comprobación que distingue fallo y corrección en cero y uno, repara y predice el comportamiento de un segundo registro.
 
-[Rectifica repasos individuales](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-04). Ahora completa la [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) sin mirar las ayudas primero. Demuestra montaje, estado y decisión vacío/identidad; usa [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#b-evaluación-acumulativa-100-puntos), corrige con [rectificación](../practicas/EVALUACIONES-RECTIFICACION.md#modulo-1) y repite antes de pasar al capítulo 05 cuando esté publicado. El reloj del repaso acumulativo empieza tras finalizar la evaluación.
+[Rectifica repasos individuales](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-04). Ahora completa la [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) sin mirar las ayudas primero. Demuestra montaje, estado y decisión vacío/identidad; usa [rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#b-evaluación-acumulativa-100-puntos), corrige con [rectificación](../practicas/EVALUACIONES-RECTIFICACION.md#modulo-1) y repite antes de pasar al [capítulo 05](05-comunica-componentes-con-entradas-y-salidas.md). El reloj del repaso acumulativo empieza tras finalizar la evaluación.
 
 **Fuentes primarias:** [control de flujo](https://angular.dev/guide/templates/control-flow), [señales](https://angular.dev/guide/signals), consultadas 29/12/2026. **Evidencia:** revisión documental y modelo lógico; Angular y observación con estudiantes pendientes.
+
+[Continúa con el capítulo 05](05-comunica-componentes-con-entradas-y-salidas.md).

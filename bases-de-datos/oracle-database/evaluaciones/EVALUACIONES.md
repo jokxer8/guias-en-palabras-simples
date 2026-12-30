@@ -98,7 +98,7 @@ Plantilla parcial: IF cantidad ___ 4 THEN suma := suma + ___; END IF;; SELECT ..
 
 Antes de mirar la solución, entrega predicción y evidencia. Marca ayuda utilizada y entorno. Utiliza la rúbrica común, 80 puntos orientativos y requisitos esenciales de seguridad y funcionamiento; si falta ejecución, no emitas nota definitiva.
 
-[Rectificación del módulo](RECTIFICA-EVALUACIONES.md#módulo-3) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 12](../capitulos/12-excepciones-registros-de-error-y-paquetes.md) · [Refuerzo desde 09](../capitulos/09-decisiones-bucles-y-colecciones.md) · [Continuidad del Plan Maestro](../PLAN-MAESTRO.md)
+[Rectificación del módulo](RECTIFICA-EVALUACIONES.md#módulo-3) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 12](../capitulos/12-excepciones-registros-de-error-y-paquetes.md) · [Refuerzo desde 09](../capitulos/09-decisiones-bucles-y-colecciones.md) · [Siguiente capítulo 13](../capitulos/13-objetos-jerarquias-y-disparadores.md)
 
 ## Cómo valorar el resultado
 

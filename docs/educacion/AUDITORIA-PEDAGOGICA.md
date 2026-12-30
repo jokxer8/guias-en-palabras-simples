@@ -165,3 +165,7 @@ La auditoría independiente del corte 7db4ab41 valoró el diseño con 8,9/10 (no
 ## 29 de diciembre · Segunda tanda ordinaria 3.2
 
 [Registro de publicación](PUBLICACION-2026-12-29.md): 20 capítulos, 60 prácticas e igual número de repasos individuales, ocho evaluaciones acumulativas, 366 capítulos y 26 guías. Verificadores generales sin errores, 30 unitarias, 4.440 ayudas detectadas, 85 de 85 rectificaciones directas y dos señales justificadas de Vita. Las pruebas de entorno, los modelos y la revisión documental se registran por separado; el piloto de estudiantes sigue pendiente.
+
+## 30 de diciembre · Tercera tanda ordinaria 3.2
+
+[Registro de publicación](PUBLICACION-2026-12-30.md): 20 capítulos, 60 prácticas, 60 repasos individuales y cuatro evaluaciones de cierre. 386 capítulos y 26 guías. Verificadores generales: 0 errores/avisos, 30 pruebas unitarias, 4.688 ayudas y 89/89 rectificaciones directas; dos señales Vita justificadas. Los 21 SVG se cotejaron visualmente. Se corrigió una práctica que repetía el ejemplo guiado en Excel VBA 14 y se repitieron las pruebas. Los contrastes de diseño, el comportamiento de bloques literales y la ejecución específica de cada tecnología se mantienen separados. No hay resultados observados en estudiantes.

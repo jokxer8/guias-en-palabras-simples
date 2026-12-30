@@ -120,4 +120,4 @@ Autonomía 0 sin resolver · 1 con solución · 2 con pistas · 3 sin ayuda · 4
 
 Fuentes históricas oficiales: [ngIf](https://github.com/angular/angular.js/blob/v1.8.3/src/ng/directive/ngIf.js) · [ngRepeat](https://github.com/angular/angular.js/blob/v1.8.3/src/ng/directive/ngRepeat.js) · [ngClick](https://github.com/angular/angular.js/blob/v1.8.3/src/ng/directive/ngEventDirs.js) · [ngModel](https://github.com/angular/angular.js/blob/v1.8.3/src/ng/directive/ngModel.js).
 
-**Siguiente (pendiente):** capítulo 05 en el [Plan Maestro](../PLAN-MAESTRO.md). El módulo 2 continúa hasta el capítulo 06; los intervalos de su evaluación aún no comienzan.
+**Siguiente:** [capítulo 05](05-clases-estilos-opciones-y-plantillas.md). El módulo 2 incluye los capítulos 03–06; su evaluación corresponde después de completar los cuatro.

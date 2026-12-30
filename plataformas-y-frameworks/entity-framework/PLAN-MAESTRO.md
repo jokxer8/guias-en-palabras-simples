@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**12 publicados · 4 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
+**14 publicados · 2 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -18,8 +18,8 @@
 | 10 | [Carga relaciones y evita consultas repetidas](capitulos/10-carga-relaciones-y-evita-consultas-repetidas.md) | Comparar consultas y detectar repetición evitables. | 16 | Publicado |
 | 11 | [Genera modelos desde una base y usa tipos complejos](capitulos/11-genera-modelos-desde-una-base-y-usa-tipos-complejos.md) | Inspeccionar un modelo generado sin cambiar una base real. | 10–12 | Publicado |
 | 12 | [Distingue proveedores y mapeos avanzados](capitulos/12-distingue-proveedores-y-mapeos-avanzados.md) | Verificar compatibilidad de proveedor y explicar mapeos. | 18–21 (según proveedor y compatibilidad) | Publicado |
-| 13 | Mide rendimiento y prueba reglas | Medir una consulta de laboratorio y documentar pruebas. | 22, 23 | Pendiente |
-| 14 | Prácticas fáciles | Resolver casos de entidad y consulta con pistas separadas. | Síntesis 1–4 | Pendiente |
+| 13 | [Mide rendimiento y prueba reglas](capitulos/13-mide-rendimiento-y-prueba-reglas.md) | Medir una consulta de laboratorio y documentar pruebas. | 22, 23 | Publicado |
+| 14 | [Prácticas fáciles](capitulos/14-practicas-faciles.md) | Resolver casos de entidad y consulta con pistas separadas. | Síntesis 1–4 | Publicado |
 | 15 | Prácticas intermedias | Combinar relaciones y cambios controlados. | Síntesis 5–10 | Pendiente |
 | 16 | Prácticas avanzadas | Entregar un modelo verificable, consultas, pruebas y documentación. | Síntesis 11–13 | Pendiente |
 
@@ -35,7 +35,7 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 - Capítulos 01–04 → [evaluación del módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
-- Capítulos 09–13 → módulo 3 en desarrollo (evaluación y recuperación se publicarán al cierre; no empezar los intervalos de módulo antes).
+- Capítulos 09–13 → [evaluación del módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
 

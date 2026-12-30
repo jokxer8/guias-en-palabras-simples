@@ -23,7 +23,11 @@
 
 12. [Diagnostica errores y prueba reglas](12-diagnostica-errores-y-prueba-reglas.md)
 
-**Siguiente (pendiente):** 13 · Coordina tareas, hilos y progreso.
+13. [Coordina tareas, hilos y progreso](13-coordina-tareas-hilos-y-progreso.md)
+
+14. [Usa HTTP y administra recursos](14-usa-http-y-administra-recursos.md)
+
+**Siguiente (pendiente):** 15 · Protege datos y gestiona secretos.
 
 
 ## Recorrido acumulativo 3.2
@@ -36,5 +40,6 @@ Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.csv) para ident
 - Capítulos 05–08 → [evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
 - Capítulos 09–12 → [evaluación del módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
+- Capítulos 13–16 → módulo 4 en desarrollo; evaluación y recuperación se publicarán al cierre. Los intervalos acumulativos todavía no comienzan.
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

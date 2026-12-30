@@ -8,6 +8,8 @@ Resuelve al final de cada tramo, sin copiar ejemplos. Parte de los datos fictici
 |---|---|
 | 01–04 | [Módulo 1](#módulo-1) · Etiquetas de una biblioteca |
 | 05–08 | [Módulo 2](#módulo-2) · Revisión de solicitudes de taller |
+| 09–12 | [Módulo 3](#modulo-3) · Entrega de feria |
+| 13–14 | [Módulo 4](#modulo-4) · Entrega de inventario |
 
 <a id="modulo-1"></a>
 
@@ -92,7 +94,7 @@ La escala local antigua de cuatro criterios (0–2, total 8) puede servir como d
 
 ## Módulo 3
 
-[Regresar al capítulo 12](../capitulos/12-archivos-y-propiedades.md) · [Refuerzo desde 09](../capitulos/09-formato-condicional-y-rangos-combinados.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación](RECTIFICA-EVALUACIONES.md#modulo-3) · [Continuación: Plan Maestro, 13 pendiente](../PLAN-MAESTRO.md).
+[Regresar al capítulo 12](../capitulos/12-archivos-y-propiedades.md) · [Refuerzo desde 09](../capitulos/09-formato-condicional-y-rangos-combinados.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación](RECTIFICA-EVALUACIONES.md#modulo-3) · [Continuación: capítulo 13](../capitulos/13-automatizacion-entre-aplicaciones-y-binding.md).
 
 **Entrega de feria · capítulos 09–12.** Libro propio local Feria.xlsm, hojas Datos y Resumen. En Datos A1:B6: Categoría/Importe, Azur/0, Verde/2, Azur/5, Verde/6, Azur/2. Resalta importes >=2 sin tocar los valores. Crea Function Tarifa(cantidad) que devuelve cantidad*4, con InputBox numérico en Sub, permite 0..5 inclusive y separa Cancelar; prueba 0,2,5,6,Cancelar. Crea tabla dinámica por categoría con Suma, gráfico de columnas y total, compara con SumIf; cambia Azur de última fila a 7 en copia, actualiza. Junto al libro prepara evidencia.txt de texto ASCII LISTO sin salto (5 bytes), cero.txt vacío y no crees falta.txt. Informa identidad y estado/tamaño de los tres con ruta explícita.
 **Criterios esenciales:** no borrar ni modificar origen salvo la copia indicada; formato incluye límites y no altera valores; cancelar no es cero; suma no es recuento; ausencia no es cero bytes; libro explícito. Entrega predicciones, código propio, tabla de estados y evidencia. No habilites macros ajenas; si no tienes Excel, traza conceptual y ejecución pendiente.
@@ -140,3 +142,55 @@ Cuenta los intervalos desde que completes el módulo y su evaluación acumulativ
 - 30 días: reporte con R/3,R/2,S/5 y una nueva R/4 fuera del rango; archivo vacío propio y otro ausente. Diagnostica falta de actualización y preserva distinción de archivo.
 
 [Rectifica después](RECTIFICA-EVALUACIONES.md#recuperacion-3).
+
+<a id="modulo-4"></a>
+
+## Módulo 4
+
+[Regresar al capítulo 14](../capitulos/14-sql-local-depuracion-y-seguridad.md) · [Refuerzo desde 13](../capitulos/13-automatizacion-entre-aplicaciones-y-binding.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación](RECTIFICA-EVALUACIONES.md#modulo-4) · [Continuación: prácticas finales, Plan Maestro](../PLAN-MAESTRO.md).
+
+**Entrega de inventario · capítulos 13–14.** En carpeta ficticia, base con filas Libro/0, Libro/6, Taza/2, D'Ana/1. Diseña consulta de lectura parametrizada para Libro, D'Ana y Nada. Traza resultados y diferencia error de apertura. Prepara nota temporal en instancia propia de Word con texto «Libro: 2 coincidencias». Decide enlace temprano o tardío y justifica qué dependencia exige. Simula fallo al crear documento y conserva una sesión ajena sin tocarla. Entrega código propio o trazas separadas de consulta y nota, predicción, comparación y explicación.
+
+**Criterios esenciales:** cero no es ausencia; dos filas Libro; apóstrofo como dato; error no equivale a cero filas; sin escritura de origen ni cierre de sesión ajena. Aplica rúbrica común: 80/100 orientativo más criterios esenciales. Registra autonomía 0–4, entorno, predicción y observación; ejecución pendiente sin Office y proveedor ACE. Reintenta tras corregir.
+
+### Ayuda del módulo 4 (solo tras intentar)
+
+<details>
+<summary>Pista 1</summary>
+
+Separa consulta y documento; cuál recurso creó tu macro y cuál ya existía?
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuenta coincidencias y saldos por separado. Qué ocurre con el apóstrofo?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Usa SQL fijo con marcador ?; protege cada referencia que podría no existir al limpiar.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Traza éxito, ausencia y error de apertura por separado; después compara creación de nota y fallo antes de crear documento.
+
+</details>
+
+<a id="recuperacion-4"></a>
+
+### Recuperación del módulo 4
+
+Cuenta desde que completes el módulo y evaluación.
+
+- 24 h: datos Sol/0, Sol/2; consulta Sol y Nada; diseña texto para la nota temporal.
+- 7 días: datos D'Hoja/0, D'Hoja/3; prueba D'Hoja y un error de conexión; decide cierre de recursos.
+- 30 días: datos Pan/0, Sal/7, Pan/5. Un programa concatena texto en SQL y cierra el Word que estaba abierto. Corrige ambos y prueba Pan, Sal y Ausente.
+
+[Rectifica después](RECTIFICA-EVALUACIONES.md#recuperacion-4).

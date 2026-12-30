@@ -41,3 +41,21 @@ Si fallaste, vuelve al concepto anterior y cambia un dato antes de volver a comp
 - 24 h: una fila Reloj, clave 12, sin aviso.
 - 7 días: (8,Fotos),(1,Fotos) → (1,Fotos),(8,Fotos) → (1,Fotos),(8,Planos), claves IDs estables.
 - 30 días: cero debe mostrar aviso, uno no; el defecto hace lo contrario. Corrige a length === 0 y verifica que con dos tampoco aparece aviso.
+
+<a id="capitulo-05"></a>
+## Capítulo 05
+
+[Regresa al capítulo](../capitulos/05-comunica-componentes-con-entradas-y-salidas.md).
+
+- 24 h: Lago baja de padre a hijo como entrada; al pulsar, Lago sube como salida. Padre cambia Ninguna a Lago.
+- 7 días: la entrada del segundo hijo pasa de 8 a 12 sin emisión. La selección anterior permanece; al pulsar la segunda, se emite 12.
+- 30 días: sustituye el argumento fijo por $event en ambas escuchas necesarias. Pulsar A no detecta el defecto, B sí; después de corregir, B produce B y A produce A.
+
+<a id="capitulo-06"></a>
+## Capítulo 06
+
+[Regresa al capítulo](../capitulos/06-directivas-host-y-accesibilidad.md).
+
+- 24 h: clase presente y aria-pressed="true"; reflejan la entrada actual.
+- 7 días: desde false, true, false, true; clase presente, ausente, presente y atributo true, false, true. Nombre Marcar constante.
+- 30 días: con false el contorno no debería aplicarse (la clase fija true lo deja). Recupera lectura de la entrada en el enlace de clase; con true la clase reaparece. El atributo representa estado en los dos casos y no sustituye el contraste visual. Comprueba ambos, no solo true.

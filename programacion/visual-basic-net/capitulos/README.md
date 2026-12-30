@@ -25,7 +25,11 @@
 
 12. [Acceso seguro a datos](12-acceso-seguro-a-datos.md)
 
-**Siguiente (pendiente):** 13 · Windows Forms y WPF.
+13. [Windows Forms y WPF](13-windows-forms-y-wpf.md)
+
+14. [Hilos, tareas y progreso](14-hilos-tareas-y-progreso.md)
+
+**Siguiente (pendiente):** 15 · Pruebas, mantenimiento y extensiones.
 
 
 ## Aprendizaje acumulativo 3.2
@@ -40,6 +44,6 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 |---|---|---|
 | 01–04 · [cierre](04-decisiones-y-cortocircuito.md) | [Módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](05-fechas-listas-arreglos-y-enumeraciones.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](01-crea-tu-primer-programa.md). |
 | 05–08 · [cierre](08-clases-y-encapsulacion.md) | [Módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](09-genericos-y-linq.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md). |
-| 09–12 · [cierre](12-acceso-seguro-a-datos.md) | [Módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Refuerzo 09](09-genericos-y-linq.md); [Plan Maestro](../PLAN-MAESTRO.md) para el capítulo 13 pendiente. |
+| 09–12 · [cierre](12-acceso-seguro-a-datos.md) | [Módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Refuerzo 09](09-genericos-y-linq.md); [Siguiente tramo](13-windows-forms-y-wpf.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.

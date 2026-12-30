@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 12 de 19 capítulos publicados.
+**Estado:** En desarrollo · 14 de 19 capítulos publicados.
 
 Consulta y construye con el motor Oracle.
 
@@ -47,7 +47,7 @@ Diferenciar instancia, base, servicio y esquema; aprender dónde introducir una 
 
 ## Qué viene después
 
-Objetos, jerarquías y disparadores. Completarás el recorrido con tres prácticas integradoras independientes, sus pistas y sus soluciones. La ejecución del motor sigue pendiente de verificación.
+Contexto, SQL dinámico parametrizado, enlaces y permisos (15); después administración, y las tres prácticas integradoras. La ejecución real sigue pendiente.
 
 [Libro y recorrido](PLAN-MAESTRO.md) · [Documentación oficial](https://docs.oracle.com/en/database/)
 

@@ -1,6 +1,6 @@
 # 12 · Dependencias y tipos declarados
 
-[← Capítulo 11](11-configuracion-tsc-y-tsconfig-estricto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Compilación y panorama web
+[← Capítulo 11](11-configuracion-tsc-y-tsconfig-estricto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 13 · Compilación y panorama web](13-compilacion-y-panorama-web.md)
 
 **Meta:** Comparar contrato de tipos y comportamiento de una dependencia JavaScript local antes de confiar en ella.
 
@@ -95,12 +95,12 @@ Una biblioteca lib/resta.js exporta restante(total,usado) que retorna total-usad
 
 ### Cierre del módulo 3
 
-Resuelve [la evaluación acumulativa del módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) sin abrir la rectificación. Demuestra capacidades de los capítulos 09–12, registra ayuda y límites del entorno. Usa la rúbrica de 100 puntos: umbral orientativo 80 y todos los requisitos esenciales; si falla alguno, refuerza desde el capítulo 09. Los repasos acumulativos empiezan después de este cierre. El capítulo 13 permanece pendiente.
+Resuelve [la evaluación acumulativa del módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) sin abrir la rectificación. Demuestra capacidades de los capítulos 09–12, registra ayuda y límites del entorno. Usa la rúbrica de 100 puntos: umbral orientativo 80 y todos los requisitos esenciales; si falla alguno, refuerza desde el capítulo 09. Los repasos acumulativos empiezan después de este cierre. Continúa con [el capítulo 13](13-compilacion-y-panorama-web.md) cuando puedas resolver.
 
 **Comprobación editorial 3.2:** diseño, enunciados y fuentes revisados. Consulta [VALIDACION-2026-12-29](../VALIDACION-2026-12-29.md) para distinguir pruebas y límites; validación pedagógica con estudiantes pendiente.
 
 Fuentes: [Declaraciones](https://www.typescriptlang.org/docs/handbook/declaration-files/introduction.html) · [Módulos](https://www.typescriptlang.org/docs/handbook/2/modules.html).
 
-[← Capítulo 11](11-configuracion-tsc-y-tsconfig-estricto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Compilación y panorama web
+[← Capítulo 11](11-configuracion-tsc-y-tsconfig-estricto.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 13 · Compilación y panorama web](13-compilacion-y-panorama-web.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 explico y adapto. Si falta entorno registra ejecución pendiente aparte. [Rúbrica acumulativa](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) para el módulo.

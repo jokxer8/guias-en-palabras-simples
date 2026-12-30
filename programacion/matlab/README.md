@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 12 de 18 capítulos publicados.
+**Estado:** En desarrollo · 14 de 18 capítulos publicados.
 
 Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder elaborar y comprobar un pequeño informe numérico a partir de matrices.
 
@@ -43,7 +43,11 @@ Usa MATLAB de escritorio si ya tienes licencia o MATLAB Online. El acceso instit
 
 12. [Fourier y ecuaciones diferenciales](capitulos/12-fourier-y-ecuaciones-diferenciales.md)
 
-**Siguiente (pendiente):** 13 · Archivos, agrupación y datos grandes.
+13. [Archivos, agrupación y datos grandes](capitulos/13-archivos-agrupacion-y-datos-grandes.md)
+
+14. [Objetos, interfaces, MEX y puertos](capitulos/14-objetos-interfaces-mex-y-puertos.md)
+
+**Siguiente (pendiente):** 15 · Diagnóstico, rendimiento y buenas prácticas.
 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
@@ -64,8 +68,10 @@ Si no tienes acceso a MATLAB, resuelve en papel las matrices, índices y cálcul
 |---|---|---|
 | 01–04 · [cierre](capitulos/04-decisiones-y-ciclos.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-funciones-y-ayuda.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-entorno-y-primer-calculo.md). |
 | 05–08 · [cierre](capitulos/08-graficas-2d-y-subgraficas.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/09-transformaciones-imagenes-y-graficos-3d.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-funciones-y-ayuda.md). |
-| 09–12 · [cierre](capitulos/12-fourier-y-ecuaciones-diferenciales.md) | [Módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | 13 pendiente; refuerza desde [09](capitulos/09-transformaciones-imagenes-y-graficos-3d.md). |
+| 09–12 · [cierre](capitulos/12-fourier-y-ecuaciones-diferenciales.md) | [Módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Siguiente tramo](capitulos/13-archivos-agrupacion-y-datos-grandes.md) si puedes explicar y resolver; si no, refuerza desde [09](capitulos/09-transformaciones-imagenes-y-graficos-3d.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
 **29/12/2026 · 3.2:** 11–12 publicados; módulo 3 cerrado editorialmente. Consulta [evidencia de la tanda](VALIDACION-2026-12-29.md).
+
+**30/12/2026 · 3.2:** 13–14 publicados; módulo 4 en desarrollo (cierra en 15). [Registro de evidencia](VALIDACION-2026-12-30.md).
