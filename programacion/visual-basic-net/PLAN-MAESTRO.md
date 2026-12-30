@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**12 publicados · 6 pendientes.** No necesitas conocimientos previos.
+**14 publicados · 4 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
@@ -18,8 +18,8 @@
 | 10 | [Archivos, compresión y Using](capitulos/10-archivos-compresion-y-using.md) | Guardar y recuperar datos de práctica. | Publicado | 13–14, 25, 27, 44 |
 | 11 | [Errores y depuración](capitulos/11-errores-y-depuracion.md) | Localizar el origen de una excepción. | Publicado | 26, 31, 50 |
 | 12 | [Acceso seguro a datos](capitulos/12-acceso-seguro-a-datos.md) | Leer filas con parámetros. | Publicado | 15–16, 37 (panorama de conexiones) |
-| 13 | Windows Forms y WPF | Conectar una interfaz a sus datos. | Pendiente | 38–43 (panorama de medios y mapas) |
-| 14 | Hilos, tareas y progreso | Separar trabajo de fondo de la interfaz. | Pendiente | 45–49 |
+| 13 | [Windows Forms y WPF](capitulos/13-windows-forms-y-wpf.md) | Conectar una interfaz a sus datos. | Publicado | 38–43 (panorama de medios y mapas) |
+| 14 | [Hilos, tareas y progreso](capitulos/14-hilos-tareas-y-progreso.md) | Separar trabajo de fondo de la interfaz. | Publicado | 45–49 |
 | 15 | Pruebas, mantenimiento y extensiones | Comprobar reglas y reconocer extensibilidad. | Pendiente | 33–35, 50–51 |
 | 16 | Prácticas fáciles | Resolver texto, números y decisiones. | Pendiente | 1–6, 19 |
 | 17 | Prácticas intermedias | Combinar funciones, colecciones y archivos. | Pendiente | 7–27, 36 |
@@ -40,7 +40,7 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 |---|---|---|
 | 01–04 · [cierre](capitulos/04-decisiones-y-cortocircuito.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-fechas-listas-arreglos-y-enumeraciones.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-crea-tu-primer-programa.md). |
 | 05–08 · [cierre](capitulos/08-clases-y-encapsulacion.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/09-genericos-y-linq.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-fechas-listas-arreglos-y-enumeraciones.md). |
-| 09–12 · [cierre](capitulos/12-acceso-seguro-a-datos.md) | [Módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Refuerzo 09](capitulos/09-genericos-y-linq.md); Capítulo 13 pendiente, según la tabla anterior. |
+| 09–12 · [cierre](capitulos/12-acceso-seguro-a-datos.md) | [Módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Refuerzo 09](capitulos/09-genericos-y-linq.md); [Siguiente tramo](capitulos/13-windows-forms-y-wpf.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
@@ -53,3 +53,5 @@ El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance public
 **Corte 29/12, 3.2:** capítulos 11–12 y evaluación del módulo 3 publicados tras revisión documental y contrapruebas de diseño; ejecución específica y observación educativa pendientes.
 
 [Contrapruebas de diseño reproducibles 11–12](practicas/verificar_11_12.py): ejecutar con Python 3 desde la raíz de esta guía; no equivale a ejecutar el lenguaje o la aplicación de esta guía.
+
+**Corte 30/12, 3.2:** capítulos 13–14 publicados con revisión documental y contrapruebas de diseño; ejecución específica y observación educativa pendientes. Módulo 4 abierto hasta 15.

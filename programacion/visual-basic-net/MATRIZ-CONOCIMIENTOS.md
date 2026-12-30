@@ -19,6 +19,9 @@ Esta matriz identifica el núcleo obligatorio (A) de cada lección publicada y s
 | A: Try, Catch, Finally, Parse, excepciones concretas, CLng; B: depurador opcional; D: manejo avanzado. | [11: Las piezas](capitulos/11-errores-y-depuracion.md#las-piezas-que-vas-a-usar) | [Retos 11](capitulos/11-errores-y-depuracion.md#tres-retos-independientes) | [Módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | 02–04 | 2 previsto: texto erróneo y desbordamiento no producen cifra falsa, caso interior y límites. |
 | A: conexión, comando, marcador, parámetro, lector, contador, Using; B: proveedor autorizado y preparación SQL; C: otros motores; D: interfaz. | [12: Las piezas](capitulos/12-acceso-seguro-a-datos.md#las-piezas-que-vas-a-usar) | [Retos 12](capitulos/12-acceso-seguro-a-datos.md#tres-retos-independientes) | [Módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | 09–11 | 2 previsto: cero distinto de ausencia, varias filas y repetición válida, consulta sin mutación. |
 
+| A: controles, eventos, Handles, TryParse, etiqueta, límites; B: diseñador WinForms; C: WPF y XAML como panorama. | [13](capitulos/13-windows-forms-y-wpf.md#las-piezas-que-vas-a-usar) | [Retos 13](capitulos/13-windows-forms-y-wpf.md#tres-retos-independientes) | Módulo 4 (pendiente) | 03–04, 11 | 2 previsto: caso interior y etiqueta obsoleta. |
+| A: Async, Await, Task.Delay, botón, For, Catch, Finally; B: entorno WinForms; C: Task.Run y Progress. | [14](capitulos/14-hilos-tareas-y-progreso.md#las-piezas-que-vas-a-usar) | [Retos 14](capitulos/14-hilos-tareas-y-progreso.md#tres-retos-independientes) | Módulo 4 (pendiente) | 11, 13 | 2 previsto: éxito y error liberan botón, fallo no equivale a éxito. |
+
 ## Límites
 
 - B: entorno autorizado, archivo de práctica y comandos de ejecución que la lección describe. Si falta entorno, conserva evidencia documental sin certificar ejecución.
