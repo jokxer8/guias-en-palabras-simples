@@ -1,6 +1,6 @@
 # 12 · Excepciones, registros de error y paquetes
 
-[← Capítulo 11](11-cursores-y-procesamiento-por-lotes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Objetos, jerarquías y disparadores
+[← Capítulo 11](11-cursores-y-procesamiento-por-lotes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-objetos-jerarquias-y-disparadores.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -88,4 +88,4 @@ Consulta las claves de recuperación en la rectificación solo después de tu in
 
 [Exception handling](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-error-handling.html) · [PL/SQL Packages](https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-packages.html)
 
-[← Capítulo 11](11-cursores-y-procesamiento-por-lotes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Objetos, jerarquías y disparadores
+[← Capítulo 11](11-cursores-y-procesamiento-por-lotes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-objetos-jerarquias-y-disparadores.md)

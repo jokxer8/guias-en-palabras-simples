@@ -18,8 +18,8 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 | 10 | [Procedimientos y funciones](capitulos/10-procedimientos-y-funciones.md) (4, 17) | Publicado |
 | 11 | [Cursores y procesamiento por lotes](capitulos/11-cursores-y-procesamiento-por-lotes.md) (25, 41) | Publicado |
 | 12 | [Excepciones, registros de error y paquetes](capitulos/12-excepciones-registros-de-error-y-paquetes.md) (29–31) | Publicado |
-| 13 | Objetos, jerarquías y disparadores (23, 38–39, 44) | Pendiente |
-| 14 | Diccionario, índices, planes y particiones (5, 27–28, 33 (panorama de particiones)) | Pendiente |
+| 13 | [Objetos, jerarquías y disparadores](capitulos/13-objetos-jerarquias-y-disparadores.md) (23, 38–39, 44) | Publicado |
+| 14 | [Diccionario, índices, planes y particiones](capitulos/14-diccionario-indices-planes-y-particiones.md) (5, 27–28, 33 (panorama de particiones)) | Publicado |
 | 15 | Contexto, SQL dinámico parametrizado, enlaces y permisos (20, 32, 42, 45) | Pendiente |
 | 16 | Data Pump y recuperación; colas y tecnologías antiguas: panorama (34, 37, 40) | Pendiente |
 | 17 | Práctica fácil: catálogo y consultas (integradora) | Pendiente |
@@ -28,7 +28,7 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–12:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–14:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
 
 
 **Empieza aquí:** [preparación desde cero](PREPARA-TU-ENTORNO.md). Distingue la modalidad conceptual de un laboratorio autorizado. No necesitas instalar software para aprender los primeros conceptos; la ejecución sin entorno queda pendiente.
