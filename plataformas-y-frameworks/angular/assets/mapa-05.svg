@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" role="img" aria-labelledby="t d">
+<title id="t">Entradas hacia el hijo, salidas hacia el padre</title><desc id="d">El padre entrega Norte y Sur a dos tarjetas. Al pulsar Sur, el padre recibe Sur y guarda la selección.</desc>
+<rect width="800" height="250" rx="18" fill="#123149"/>
+<defs><marker id="flecha" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#a1d7c1"/></marker></defs>
+<g font-family="sans-serif">
+<text x="32" y="39" font-size="25" font-weight="bold" fill="#fff">Una entrada baja; una salida sube</text>
+<rect x="265" y="59" width="270" height="64" rx="12" fill="#e8f5e9"/>
+<text x="400" y="84" text-anchor="middle" font-size="18" font-weight="bold" fill="#173e32">Componente padre</text>
+<text x="400" y="106" text-anchor="middle" font-size="15" fill="#173e32">Selección: Sur</text>
+<rect x="65" y="175" width="270" height="50" rx="10" fill="#e8f5e9"/>
+<rect x="465" y="175" width="270" height="50" rx="10" fill="#e8f5e9"/>
+<text x="200" y="205" text-anchor="middle" font-size="17" fill="#173e32">Tarjeta Norte</text>
+<text x="600" y="205" text-anchor="middle" font-size="17" fill="#173e32">Tarjeta Sur · pulsada</text>
+<path d="M320 123L200 169M480 123L575 169M630 175L520 128" stroke="#a1d7c1" stroke-width="3" fill="none" marker-end="url(#flecha)"/>
+<text x="190" y="145" font-size="15" fill="#fff">Entrada</text><text x="482" y="157" font-size="15" fill="#fff">Entrada</text><text x="625" y="147" font-size="15" fill="#fff">Salida: Sur</text>
+</g></svg>
