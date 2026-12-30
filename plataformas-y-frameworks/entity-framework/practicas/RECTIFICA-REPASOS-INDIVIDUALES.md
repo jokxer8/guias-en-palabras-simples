@@ -147,3 +147,19 @@ Consulta después de intentar las actividades. Las claves son expectativas razon
 **30 días:** Detalle falta 3, sobra 4; no modificar sin investigar copia y regla.
 
 [Regresa al capítulo](../capitulos/12-distingue-proveedores-y-mapeos-avanzados.md).
+
+<a id="capitulo-13"></a>
+
+## Capítulo 13 · Mide rendimiento y prueba reglas
+
+- **24 h:** >= incluye 5 y 6; > solo 6.
+- **7 días:** Conservar los dos padres y sus recuentos 0 y 2.
+- **30 días:** No es comparación válida: primero corregir identidad y resultados; medir únicamente equivalentes.
+
+<a id="capitulo-14"></a>
+
+## Capítulo 14 · Prácticas fáciles
+
+- **24 h:** Id2 sigue Luz, Id3 pasa Nube.
+- **7 días:** No confirmar persistencia; validar estado de base con contexto independiente cuando proceda.
+- **30 días:** null y ABCD inválidos; ABC válido.

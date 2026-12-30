@@ -22,7 +22,11 @@
 
 12. [Distingue proveedores y mapeos avanzados](12-distingue-proveedores-y-mapeos-avanzados.md)
 
-**Siguiente (pendiente):** 13 · Mide rendimiento y prueba reglas.
+13. [Mide rendimiento y prueba reglas](13-mide-rendimiento-y-prueba-reglas.md)
+
+14. [Prácticas fáciles](14-practicas-faciles.md)
+
+**Siguiente (pendiente):** 15 · Prácticas intermedias.
 
 
 ## Recorrido acumulativo 3.2
@@ -34,6 +38,6 @@ Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.csv) para ident
 - Capítulos 01–04 → [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - Capítulos 05–08 → [evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
-- Capítulos 09–13 → módulo 3 en desarrollo (evaluación y recuperación se publicarán al cierre; no empezar los intervalos de módulo antes).
+- Capítulos 09–13 → [evaluación del módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
