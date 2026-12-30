@@ -1,6 +1,6 @@
 # 12 · Fourier y ecuaciones diferenciales
 
-[← Capítulo 11](11-interpolacion-e-integracion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Archivos, agrupación y datos grandes
+[← Capítulo 11](11-interpolacion-e-integracion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 13 · Archivos, agrupación y datos grandes](13-archivos-agrupacion-y-datos-grandes.md)
 
 **Meta:** Distinguir una frecuencia de una evolución temporal y seleccionar una comprobación numérica apropiada.
 
@@ -79,12 +79,12 @@ Una señal [3 3 3 3] se mide con Fs=4; otra [3 0 -3 0] también. Un depósito ap
 
 ### Cierre del módulo 3
 
-Resuelve [la evaluación acumulativa del módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) sin abrir la rectificación. Demuestra capacidades de los capítulos 09–12, registra ayuda y límites del entorno. Usa la rúbrica de 100 puntos: umbral orientativo 80 y todos los requisitos esenciales; si falla alguno, refuerza desde el capítulo 09. Los repasos acumulativos empiezan después de este cierre. El capítulo 13 permanece pendiente.
+Resuelve [la evaluación acumulativa del módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) sin abrir la rectificación. Demuestra capacidades de los capítulos 09–12, registra ayuda y límites del entorno. Usa la rúbrica de 100 puntos: umbral orientativo 80 y todos los requisitos esenciales; si falla alguno, refuerza desde el capítulo 09. Los repasos acumulativos empiezan después de este cierre. Continúa con [el capítulo 13](13-archivos-agrupacion-y-datos-grandes.md) cuando puedas resolver.
 
 **Comprobación editorial 3.2:** diseño, enunciados y fuentes revisados. Consulta [VALIDACION-2026-12-29](../VALIDACION-2026-12-29.md) para distinguir pruebas y límites; validación pedagógica con estudiantes pendiente.
 
 Fuentes: [fft](https://www.mathworks.com/help/matlab/ref/fft.html) · [ode45](https://www.mathworks.com/help/matlab/ref/ode45.html).
 
-[← Capítulo 11](11-interpolacion-e-integracion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Archivos, agrupación y datos grandes
+[← Capítulo 11](11-interpolacion-e-integracion.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 13 · Archivos, agrupación y datos grandes](13-archivos-agrupacion-y-datos-grandes.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 explico y adapto. Si falta entorno registra ejecución pendiente aparte. [Rúbrica acumulativa](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) para el módulo.
