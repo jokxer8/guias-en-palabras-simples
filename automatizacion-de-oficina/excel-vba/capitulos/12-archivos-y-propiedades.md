@@ -1,6 +1,6 @@
 # 12 · Archivos y propiedades
 
-[← Capítulo 11](11-resumenes-tablas-dinamicas-y-graficos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Automatización entre aplicaciones y binding
+[← Capítulo 11](11-resumenes-tablas-dinamicas-y-graficos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-automatizacion-entre-aplicaciones-y-binding.md)
 
 **Meta:** Identificar el propio libro, comprobar la existencia de un archivo local y distinguir propiedad, ausencia y tamaño cero.
 
@@ -78,8 +78,8 @@ Resuelve con casos ficticios en una copia propia nueva. Anota predicción, proce
 
 **Autonomía formativa (0–4):** 0 todavía no resuelvo; 1 con solución; 2 con pistas; 3 sin ayuda; 4 explico y adapto. Registra el entorno y ayuda por separado.
 
-**Cierre del módulo 3 (09–12).** Intenta la [evaluación acumulativa](../evaluaciones/EVALUACIONES.md#modulo-3) antes de avanzar, con la [rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Elige primero un plan y registra autonomía; consulta las pistas solo tras intentar y rectifica si es necesario. El 80/100 es orientativo y requiere cumplir funcionamiento y seguridad esenciales. Si no puedes explicar una decisión, vuelve al [capítulo 09](09-formato-condicional-y-rangos-combinados.md). La recuperación acumulativa empieza al terminar el módulo; capítulo 13 aún pendiente.
+**Cierre del módulo 3 (09–12).** Intenta la [evaluación acumulativa](../evaluaciones/EVALUACIONES.md#modulo-3) antes de avanzar, con la [rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Elige primero un plan y registra autonomía; consulta las pistas solo tras intentar y rectifica si es necesario. El 80/100 es orientativo y requiere cumplir funcionamiento y seguridad esenciales. Si no puedes explicar una decisión, vuelve al [capítulo 09](09-formato-condicional-y-rangos-combinados.md). La recuperación acumulativa empieza al terminar el módulo; continúa con el [capítulo 13](13-automatizacion-entre-aplicaciones-y-binding.md).
 
 **Comprobación:** revisión documental y contrapruebas de diseño, no ejecución en Excel de escritorio con VBA. Sin observación con estudiantes. Fuentes oficiales consultadas el 29/12/2026: [FullName](https://learn.microsoft.com/en-us/office/vba/api/excel.workbook.fullname) · [Dir](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/dir-function) · [FileLen](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/filelen-function) · [BuiltinDocumentProperties](https://learn.microsoft.com/en-us/office/vba/api/excel.workbook.builtindocumentproperties).
 
-[← Capítulo 11](11-resumenes-tablas-dinamicas-y-graficos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 13 · Automatización entre aplicaciones y binding
+[← Capítulo 11](11-resumenes-tablas-dinamicas-y-graficos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 13 →](13-automatizacion-entre-aplicaciones-y-binding.md)

@@ -90,3 +90,21 @@ Resaltados 2,5,6,2 (0 no): >2 omitiría límites. 0→0, 2→8, 5→20, 6 rechaz
 - 30 días: R9/S5 total14 tras ampliar y refrescar; archivo vacío existe, ausente no.
 
 </details>
+
+<a id="modulo-4"></a>
+
+## Módulo 4
+
+[Volver a la evaluación](EVALUACIONES.md#modulo-4).
+
+Libro devuelve 0 y 6, dos filas. D'Ana devuelve 1, una fila; Nada ninguna. El texto con apóstrofo se suministra mediante el parámetro ?; error de conexión no es resultado vacío. La nota correcta dice Libro: 2 coincidencias, no 6 stock. En enlace tardío Object evita una referencia de compilación a Word pero requiere aplicación presente; temprano Word.Application exige biblioteca referenciada. Usa CreateObject, documento nuevo y Close 0, Quit 0 únicamente propios; si falla creación de documento, doc es Nothing, pero app puede existir y se libera. No alteres origen ni cierres documentos ajenos. Reintenta con dos coincidencias iguales y una consulta ausente; compara también el fallo. Una alternativa válida separa consulta en función propia y presentación en otro procedimiento.
+
+<a id="recuperacion-4"></a>
+
+### Recuperación del módulo 4
+
+- 24 h: Sol 0,2; dos filas, Nada cero filas. Nota «Sol: 2 coincidencias», solo temporal.
+- 7 días: D'Hoja 0,3; dos filas parametrizadas, error distinto; cierra lector y conexión solo si existen y están abiertos.
+- 30 días: Pan 0,5 (dos), Sal 7 (una), Ausente cero; conserva SQL con marcador y usa nueva instancia Word propia. No cerrar sesión ajena.
+
+[Volver a recuperación](EVALUACIONES.md#recuperacion-4).
