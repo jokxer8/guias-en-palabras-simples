@@ -39,3 +39,23 @@
 - 24 h: ausente cuando falso; presente con texto Listo cuando verdadero.
 - 7 días: {{codigo}}. Con X/Y se espera una fila por entrada; con [] ninguna. Se conserva colección e identidad local.
 - 30 días: rechazar. Desde verdadero el botón alterna falso/verdadero; fijo false no vuelve. Desde falso, alternar produce verdadero mientras fijo false no cambia. Nota permanece Pendiente en todos los casos.
+
+<a id="capitulo-05"></a>
+
+## Capítulo 05
+
+[Regresa al capítulo 05](../capitulos/05-clases-estilos-opciones-y-plantillas.md).
+
+- 24 h: presente sin resalte y presente con resalte; no equiparar a ng-if.
+- 7 días: ng-model="panel.turno"; pares turno/nota R2/Guardar y R1/Guardar.
+- 30 días: ng-include="'b.html'"; con true/X se muestra X y hay resalte, con false/Y se muestra Y sin resalte. La condición no elige plantilla ni el texto.
+
+<a id="capitulo-06"></a>
+
+## Capítulo 06
+
+[Regresa al capítulo 06](../capitulos/06-directivas-personalizadas-y-ngmodelcontroller.md).
+
+- 24 h: con ng-model satisface dependencia; sin él no. El contrato no especifica transformación.
+- 7 días: parser, modelo inicial r4 y posterior S5; formatter, modelo inicial r4, vista inicial R4 y modelo posterior s5.
+- 30 días: sustituye formatter por parser; modelo j2/h3 en original y J2/H3 en reparado, nota Sin cambio. Ensayo independiente de nota «otro»: código k1 permanece y nota otro. No deducir que la escritura visible cambió a mayúsculas.

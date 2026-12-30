@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Dos direcciones de transformación</title><desc id="descripcion">El parser transforma desde la vista al modelo; el formatter transforma desde el modelo a la vista. No son equivalentes.</desc>
+<rect width="760" height="440" rx="20" fill="#0e2236"/>
+<g font-family="system-ui,sans-serif" fill="#f7f4e9">
+<text x="40" y="51" font-size="27" font-weight="700">NgModelController: dos sentidos</text>
+<rect x="40" y="79" width="680" height="140" rx="12" fill="#17463c"/>
+<text x="60" y="114" font-size="25" font-weight="700">Al editar · $parsers</text>
+<text x="60" y="159" font-size="22">Vista: b2</text><text x="305" y="159" font-size="26">→</text><text x="470" y="159" font-size="22">Modelo: B2</text>
+<text x="60" y="196" font-size="18">El retorno pasa hacia el dato guardado.</text>
+<rect x="40" y="235" width="680" height="140" rx="12" fill="#21415b"/>
+<text x="60" y="269" font-size="25" font-weight="700">Al mostrar · $formatters</text>
+<text x="60" y="314" font-size="22">Modelo: a1</text><text x="305" y="314" font-size="26">→</text><text x="470" y="314" font-size="22">Vista: A1</text>
+<text x="60" y="351" font-size="18">El dato inicial permanece a1.</text>
+<text x="40" y="421" font-size="18">Traza conceptual con una función de mayúsculas.</text>
+</g></svg>

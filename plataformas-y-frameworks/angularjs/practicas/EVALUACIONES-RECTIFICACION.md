@@ -19,3 +19,26 @@ La tabla de comparación prueba decisiones, no ejecución. Si te guiaste por el 
 - 24 h: versión histórica comprobada de la agenda; conservar para migración; aplicación nueva mantenida con tecnología vigente, sin AngularJS.
 - 7 días: sustituye la propiedad folio por codigo; predice los valores A5/B9 en la plantilla.
 - 30 días: rechaza agregar lista vacía a la recuperación porque recrearía módulo y perdería el registro. Con llamada sin lista y nombres coincidentes se esperan Pausa y Continuar según el valor asignado.
+
+<a id="modulo-2"></a>
+
+## Módulo 2
+
+[← Evaluación](EVALUACIONES-ACUMULATIVAS.md#modulo-2) · [Refuerzo 03](../capitulos/03-reconoce-componentes-y-sus-alias.md) · [Refuerzo 04](../capitulos/04-lee-directivas-de-presentacion-e-interaccion.md) · [Refuerzo 05](../capitulos/05-clases-estilos-opciones-y-plantillas.md) · [Cierre 06](../capitulos/06-directivas-personalizadas-y-ngmodelcontroller.md) · [Rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
+
+1. Etiqueta ficha-estacion, alias ficha. Estado presente siempre. Original desde false: sin clase, clase aplicada, clase aplicada; reparado con ficha.activa = !ficha.activa: sin clase, clase aplicada, sin clase. Desde true la primera pulsación queda true original, false reparado.
+2. Original tras escoger S1/S2: pares S1/S1 y S1/S2. Reparación ng-model="ficha.codigo": S1/Conservar y S2/Conservar. Lista intacta. No importa cómo se visualice la selección inicial defectuosa: las dos elecciones son explícitas.
+3. Original formatter: nota modelo inicial Conservar, vista inicial CONSERVAR, después de cada edición modelo invierno/verano. Reparado parser: modelo inicial Conservar, vista inicial Conservar; ediciones INVIERNO/VERANO. La transformación necesita ngModel del campo, no otro controlador. No se afirma transformación inmediata del texto visible.
+4. Dos instancias de controller poseen propiedades inicializadas separadamente. En primer componente reparado selecciona S2 y escribe «invierno»: S2/INVIERNO. Segundo: S1/Conservar. Conserva el nombre ficha en ambas plantillas; no fija texto ni añade estado compartido.
+
+Si acertaste el botón solo en una pulsación, vuelve a 04; si alteraste nota desde el selector, repasa 05; si cambiaste formatter por parser pero afirmaste mutación inicial, vuelve a 06. Si confundiste la identidad del alias con datos compartidos, repasa 03. Reintento independiente: componente fichaAula con alias sala; opciones A1/A2, codigo=A1, nota='Pendiente', activa=true. Aplica las tres reparaciones a fallos equivalentes, realiza dos pulsaciones y dos selecciones, edita nota a 'tarde' y 'mañana' y comprueba otra instancia antes de comparar. Guarda predicción y explicación, no una copia de esta clave.
+
+<a id="recuperacion-2"></a>
+
+## Recuperación 2
+
+[Regresa a las actividades](EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
+
+- 24 h: falso no clase, verdadero clase, presente siempre. Desde true la inversión pasa false/true; asignación fija true permanece true/true.
+- 7 días: ng-model="zona.elegida"; original pares Z1/Z1, Z1/Z2; reparado Z1/Guardar, Z2/Guardar.
+- 30 días: etiqueta ficha-zona; require ngModel del elemento. Original guarda w2/v5, corregido W2/V5 con parser; ambos modelo inicial z4. En ensayo de nota, código z4 y nota otro. Segunda instancia conserva z4/Conservar; no se comparte dato. Son trazas, no ejecución del legado.
