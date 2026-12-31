@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**14 publicados · 5 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
+**16 publicados · 3 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -20,8 +20,8 @@
 | 12 | [Diagnostica errores y prueba reglas](capitulos/12-diagnostica-errores-y-prueba-reglas.md) | Identificar un error y presentar el resultado de una prueba. | 13 (histórico), 47, 48, 51, 52 | Publicado |
 | 13 | [Coordina tareas, hilos y progreso](capitulos/13-coordina-tareas-hilos-y-progreso.md) | Mostrar progreso sin bloquear una interfaz de práctica. | 31, 38–44 | Publicado |
 | 14 | [Usa HTTP y administra recursos](capitulos/14-usa-http-y-administra-recursos.md) | Leer una respuesta HTTP de prueba gestionando recursos. | 30, 53–57 (correo, servidores y puertos como panorama) | Publicado |
-| 15 | Protege datos y gestiona secretos | Distinguir un hash moderno de una contraseña y de SHA-1 histórico. | 49, 50 (SHA-1 histórico) | Pendiente |
-| 16 | Conoce interoperabilidad y extensibilidad | Explicar compatibilidad y límites de una API exclusiva de Windows. | 10, 11, 20, 21, 23, 27, 35 (panorama) | Pendiente |
+| 15 | [Protege datos y gestiona secretos](capitulos/15-protege-datos-y-gestiona-secretos.md) | Distinguir un hash moderno de una contraseña y de SHA-1 histórico. | 49, 50 (SHA-1 histórico) | Publicado |
+| 16 | [Conoce interoperabilidad y extensibilidad](capitulos/16-conoce-interoperabilidad-y-extensibilidad.md) | Explicar compatibilidad y límites de una API exclusiva de Windows. | 10, 11, 20, 21, 23, 27, 35 (panorama) | Publicado |
 | 17 | Prácticas fáciles | Resolver casos de biblioteca, diagnóstico y tipos con pistas separadas. | Síntesis 1–3 | Pendiente |
 | 18 | Prácticas intermedias | Combinar datos, dependencias y archivos con evidencia. | Síntesis 4–12 | Pendiente |
 | 19 | Prácticas avanzadas | Entregar aplicación local con pruebas, documentación, errores y trazabilidad. | Síntesis 13–16 | Pendiente |
@@ -39,7 +39,7 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 - Capítulos 05–08 → [evaluación del módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
 - Capítulos 09–12 → [evaluación del módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
-- Capítulos 13–16 → módulo 4 en desarrollo; evaluación y recuperación se publicarán al cierre. Los intervalos acumulativos todavía no comienzan.
+- Capítulos 13–16 → [evaluación del módulo 4](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-4).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
 

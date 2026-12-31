@@ -163,3 +163,23 @@ Consulta después de intentar las actividades. Las claves son expectativas razon
 - **24 h:** Id2 sigue Luz, Id3 pasa Nube.
 - **7 días:** No confirmar persistencia; validar estado de base con contexto independiente cuando proceda.
 - **30 días:** null y ABCD inválidos; ABC válido.
+
+<a id="capitulo-15"></a>
+
+## Capítulo 15 · Prácticas intermedias
+
+- **24 h:** 5→0,6→1.
+- **7 días:** Intermedio 2,9; tras rollback 4,9.
+- **30 días:** No; primero recuperar mismo resultado, incluir padre vacío y comprobar migración en copia.
+
+[Regresa al capítulo](../capitulos/15-practicas-intermedias.md).
+
+<a id="capitulo-16"></a>
+
+## Capítulo 16 · Prácticas avanzadas
+
+- **24 h:** Dos; ubicación es valor.
+- **7 días:** Segundo candidato; verifica documentación, versión y consulta real de laboratorio.
+- **30 días:** Conservar ambos Id2,3; comprobar filtro y agrupación, >=0 incluye 1, >=4 vacío; no medir hasta equivalencia.
+
+[Regresa al capítulo](../capitulos/16-practicas-avanzadas.md).

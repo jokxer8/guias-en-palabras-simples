@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**14 publicados · 3 pendientes.** No necesitas conocimientos previos.
+**16 publicados · 1 pendiente.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
@@ -20,8 +20,8 @@
 | 12 | [Archivos y propiedades](capitulos/12-archivos-y-propiedades.md) | Identificar un archivo y metadatos del documento. | Publicado | 16, 22 |
 | 13 | [Automatización entre aplicaciones y binding](capitulos/13-automatizacion-entre-aplicaciones-y-binding.md) | Distinguir referencias tempranas y tardías. | Publicado | 18, 23 |
 | 14 | [SQL local, depuración y seguridad](capitulos/14-sql-local-depuracion-y-seguridad.md) | Consultar datos ficticios con parámetros y revisar errores. | Publicado | 25–31 |
-| 15 | Prácticas fáciles | Crear macros de cálculo y texto. | Pendiente | 1–5, 24 |
-| 16 | Prácticas intermedias | Revisar filas, tablas y duplicados. | Pendiente | 6–15, 19 |
+| 15 | [Prácticas fáciles](capitulos/15-practicas-faciles.md) | Crear macros de cálculo y texto. | Publicado | 1–5, 24 |
+| 16 | [Prácticas intermedias](capitulos/16-practicas-intermedias.md) | Revisar filas, tablas y duplicados. | Publicado | 6–15, 19 |
 | 17 | Prácticas avanzadas | Generar y comprobar un reporte reproducible. | Pendiente | 16–23, 25–31 |
 
 La numeración de la última columna corresponde a los capítulos del [índice de GoalKicker](https://goalkicker.com/ExcelVBABook/). Es una correspondencia temática, no una reproducción del libro. Los temas históricos se revisarán a la luz de la [documentación oficial](https://learn.microsoft.com/en-us/office/vba/api/overview/excel), y los contenidos de panorama no implican instalar servicios. Las tres prácticas finales tendrán enunciados, pistas y soluciones por separado. Los estados no certifican la ejecución cuando la evidencia sigue pendiente.
@@ -49,3 +49,7 @@ Las pruebas se registran con entorno y resultados; si faltan herramientas, conse
 [Contrapruebas de diseño reproducibles 11–12](practicas/verificar_11_12.py): ejecutar con Python 3 desde la raíz de esta guía; no equivale a ejecutar el lenguaje o la aplicación de esta guía.
 
 **Corte 30/12, 3.2:** capítulos 13–14 publicados con revisión documental y contrapruebas de diseño; ejecución específica y observación educativa pendientes. Módulo 4 cerrado editorialmente con evaluación y recuperación.
+
+**Corte 31/12, 3.2:** capítulos 15–16 publicados; prácticas, contrapruebas de diseño y revisión documental. Ejecución específica pendiente. Práctica avanzada pendiente.
+
+[Contrapruebas de diseño reproducibles 15–16](practicas/verificar_15_16.py): ejecutar con Python 3; no equivale a ejecutar el lenguaje ni su interfaz.

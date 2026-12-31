@@ -1,6 +1,6 @@
 # 14 · Hilos, tareas y progreso
 
-[← Capítulo 13](13-windows-forms-y-wpf.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Pruebas, mantenimiento y extensiones
+[← Capítulo 13](13-windows-forms-y-wpf.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente:** [15 · Pruebas, mantenimiento y extensiones](15-pruebas-mantenimiento-y-extensiones.md)
 
 **Meta:** Mostrar progreso sin bloquear deliberadamente la ventana y recuperar el botón al terminar.
 
@@ -81,4 +81,4 @@ Resuelve con datos ficticios. Anota predicción, procedimiento, resultado observ
 
 **Comprobación:** revisión documental y contrapruebas de diseño; ejecución específica pendiente. Sin observación con estudiantes. Fuentes oficiales consultadas el 30/12/2026: [Async en VB](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/concepts/async/) · [Progress](https://learn.microsoft.com/en-us/dotnet/api/system.progress-1).
 
-[← Capítulo 13](13-windows-forms-y-wpf.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Pruebas, mantenimiento y extensiones
+[← Capítulo 13](13-windows-forms-y-wpf.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente:** [15 · Pruebas, mantenimiento y extensiones](15-pruebas-mantenimiento-y-extensiones.md)

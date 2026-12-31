@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 6 de 22 capítulos publicados.
+**Estado:** En desarrollo · 8 de 22 capítulos publicados.
 
 Un portal antiguo puede seguir mostrando formularios y reportes aunque su tecnología haya dejado de recibir soporte oficial. Aprender a leerlo ayuda a entender qué hace, qué conservar y qué sustituir. AngularJS 1.x terminó su soporte oficial en enero de 2022. **No elijas AngularJS para un proyecto nuevo ni publiques una aplicación de práctica.** Angular actual es otro framework.
 
@@ -24,6 +24,8 @@ No se requiere programar ni instalar nada para estos primeros capítulos. [Prepa
 
 5. [Clases, estilos, opciones y plantillas](capitulos/05-clases-estilos-opciones-y-plantillas.md)
 6. [Directivas personalizadas y ngModelController](capitulos/06-directivas-personalizadas-y-ngmodelcontroller.md)
+7. [Filtros y funciones auxiliares](capitulos/07-filtros-y-funciones-auxiliares.md)
+8. [Scope, digest, watch, enlaces y eventos](capitulos/08-scope-digest-watch-enlaces-y-eventos.md)
 
 ## Tu progreso
 

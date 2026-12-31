@@ -1,6 +1,6 @@
 # 14 · Diccionario, índices, planes y particiones
 
-[← Capítulo 13](13-objetos-jerarquias-y-disparadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Contexto, SQL dinámico parametrizado, enlaces y permisos
+[← Capítulo 13](13-objetos-jerarquias-y-disparadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-contexto-sql-dinamico-enlaces-y-permisos.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -71,4 +71,4 @@ Consulta las claves de recuperación en la rectificación solo después del inte
 
 [Diccionario](https://docs.oracle.com/en/database/oracle/oracle-database/26/cncpt/data-dictionary-and-dynamic-performance-views.html) · [Planes](https://docs.oracle.com/en/database/oracle/oracle-database/26/tgsql/generating-and-displaying-execution-plans.html) · [Particiones](https://docs.oracle.com/en/database/oracle/oracle-database/26/vldbg/partition-intro.html)
 
-[← Capítulo 13](13-objetos-jerarquias-y-disparadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Contexto, SQL dinámico parametrizado, enlaces y permisos
+[← Capítulo 13](13-objetos-jerarquias-y-disparadores.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-contexto-sql-dinamico-enlaces-y-permisos.md)

@@ -20,13 +20,13 @@ El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orient
 | 12 | [Réplica, partición y disponibilidad](capitulos/12-replica-particion-y-disponibilidad.md) (15–17) | Publicado |
 | 13 | [Autenticación, autorización y TLS](capitulos/13-autenticacion-autorizacion-y-tls.md) (18–21) | Publicado |
 | 14 | [Copia, restauración y actualización](capitulos/14-copia-restauracion-y-actualizacion.md) (22–23) | Publicado |
-| 15 | Práctica fácil: consulta un catálogo (integradora) | Pendiente |
-| 16 | Práctica intermedia: agrupación y modelo (integradora) | Pendiente |
+| 15 | [Práctica fácil: consulta un catálogo](capitulos/15-practica-facil-consulta-un-catalogo.md) (integradora) | Publicado |
+| 16 | [Práctica intermedia: agrupación y modelo](capitulos/16-practica-intermedia-agrupacion-y-modelo.md) (integradora) | Publicado |
 | 17 | Práctica avanzada: recuperación y permisos (integradora) | Pendiente |
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–14:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–16:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
 
 
 **Empieza aquí:** [preparación desde cero](PREPARA-TU-ENTORNO.md). Distingue la modalidad conceptual de un laboratorio autorizado. No necesitas instalar software para aprender los primeros conceptos; la ejecución sin entorno queda pendiente.

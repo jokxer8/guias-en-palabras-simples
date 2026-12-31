@@ -27,7 +27,11 @@
 
 14. [Usa HTTP y administra recursos](14-usa-http-y-administra-recursos.md)
 
-**Siguiente (pendiente):** 15 · Protege datos y gestiona secretos.
+15. [Protege datos y gestiona secretos](15-protege-datos-y-gestiona-secretos.md)
+
+16. [Conoce interoperabilidad y extensibilidad](16-conoce-interoperabilidad-y-extensibilidad.md)
+
+**Siguiente (pendiente):** 17 · Prácticas fáciles
 
 
 ## Recorrido acumulativo 3.2
@@ -40,6 +44,6 @@ Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.csv) para ident
 - Capítulos 05–08 → [evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
 - Capítulos 09–12 → [evaluación del módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
-- Capítulos 13–16 → módulo 4 en desarrollo; evaluación y recuperación se publicarán al cierre. Los intervalos acumulativos todavía no comienzan.
+- Capítulos 13–16 → [evaluación del módulo 4](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4) → [recuperación](../practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-4).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

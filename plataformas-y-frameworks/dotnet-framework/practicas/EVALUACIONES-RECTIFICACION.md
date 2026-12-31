@@ -102,3 +102,31 @@ Cajas: 0 y 9 excepción de argumento; 4→1, 5→2, 8→2. Variante >=8 rechaza 
 [Regresa a la recuperación](EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
 
 </details>
+
+<a id="modulo-4"></a>
+
+## Módulo 4
+
+<details>
+<summary>Rectificación del monitor</summary>
+
+A sola completa; 1/3 y fallo, C no revisada; espera con await y conserva error. A HTTP muestra aviso; B éxito sin aviso, C error/no éxito 2xx, D fallo transporte sin código. >=200 acepta 300, ignorar contenido acepta 299 vacío; corrige rango y texto, repite 204 vacío y 299 con texto. Tres respuestas A/B/C se liberan en su ámbito; cliente permanece reutilizable, en D no hubo respuesta utilizable.
+
+abc coincide con referencia, abd no aunque longitud sea igual. SHA-256 de abc empieza BA7816BF; la huella no cifra ni acredita origen si no hay referencia autenticada. Contraseña requiere verificador especializado con sal; credencial recuperable requiere almacén protegido. Repite abc con LF, cambia huella. No log de valores.
+
+Solo A candidata aún sin ejecución confirmada. B destino distinto; C arquitecturas no coinciden; D procedencia sin verificar. typeof(int).Name es Int32, no ejecuta lógica de la instancia. Si una variante admite todo x64, aceptaría B/D; corrige verificación conjunta. Repite A con x86 y referencia x64; rechaza mientras no se aclare compatibilidad. Alternativa lista cerrada de implementaciones aprobadas. Registra evidencia y ayuda.
+
+[Regresa al enunciado](EVALUACIONES-ACUMULATIVAS.md#modulo-4).
+
+</details>
+
+<a id="recuperacion-4"></a>
+
+<details>
+<summary>Módulo 4 · Rectificación de recuperación</summary>
+
+24 h: 1/2 y fallo; HTTP 204 válido, no aviso. 7 días: 200 con texto muestra, 500 no; liberar respuestas, conservar cliente; huella autenticada compara, credencial se protege recuperable. 30 días: no cargar COM x86 en mismo proceso x64 ni componente de procedencia desconocida; 300 fuera de éxito; no registrar contraseña; verifica fichas, límites con 299/300 y registro con marcador ficticio.
+
+[Regresa a la recuperación](EVALUACIONES-ACUMULATIVAS.md#recuperacion-4).
+
+</details>

@@ -26,7 +26,11 @@
 
 14. [Prácticas fáciles](14-practicas-faciles.md)
 
-**Siguiente (pendiente):** 15 · Prácticas intermedias.
+15. [Prácticas intermedias](15-practicas-intermedias.md)
+
+16. [Prácticas avanzadas](16-practicas-avanzadas.md)
+
+**Fin del recorrido base:** conserva tu evidencia y vuelve al [Plan Maestro](../PLAN-MAESTRO.md).
 
 
 ## Recorrido acumulativo 3.2

@@ -29,12 +29,15 @@
 
 14. [Hilos, tareas y progreso](14-hilos-tareas-y-progreso.md)
 
-**Siguiente (pendiente):** 15 · Pruebas, mantenimiento y extensiones.
+15. [Pruebas, mantenimiento y extensiones](15-pruebas-mantenimiento-y-extensiones.md)
+16. [Prácticas fáciles](16-practicas-faciles.md)
+
+**Siguiente (pendiente):** 17 · Prácticas intermedias.
 
 
 ## Aprendizaje acumulativo 3.2
 
-Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04, 08 y 12 resuelve las [evaluaciones del recorrido publicado](../practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
+Los capítulos publicados incorporan actividades diferenciadas, pistas progresivas y repaso. Al terminar 04, 08, 12 y 15 resuelve las [evaluaciones del recorrido publicado](../practicas/EVALUACIONES-ACUMULATIVAS.md). Conserva tus predicciones y pruebas; la revisión editorial no acredita aprendizaje ni sustituye la ejecución pendiente.
 
 ## Recorrido y comprobación 3.2
 
@@ -45,5 +48,6 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 | 01–04 · [cierre](04-decisiones-y-cortocircuito.md) | [Módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](05-fechas-listas-arreglos-y-enumeraciones.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](01-crea-tu-primer-programa.md). |
 | 05–08 · [cierre](08-clases-y-encapsulacion.md) | [Módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](09-genericos-y-linq.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](05-fechas-listas-arreglos-y-enumeraciones.md). |
 | 09–12 · [cierre](12-acceso-seguro-a-datos.md) | [Módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Refuerzo 09](09-genericos-y-linq.md); [Siguiente tramo](13-windows-forms-y-wpf.md). |
+| 13–15 · [cierre](15-pruebas-mantenimiento-y-extensiones.md) | [Módulo 4](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4) | [Refuerzo 13](13-windows-forms-y-wpf.md); [Siguiente tramo](16-practicas-faciles.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.

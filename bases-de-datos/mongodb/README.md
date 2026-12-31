@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 14 de 17 capítulos publicados.
+**Estado:** En desarrollo · 16 de 17 capítulos publicados.
 
 Organiza información en documentos.
 
@@ -19,7 +19,7 @@ Una instancia Community de laboratorio ya disponible en tu equipo, cliente mongo
 
 [Abre el primer capítulo](capitulos/01-documentos-colecciones-y-conexion-local.md).
 
-**Último capítulo:** [12 · Réplica, partición y disponibilidad](capitulos/12-replica-particion-y-disponibilidad.md).
+**Último capítulo:** [16 · Práctica intermedia: agrupación y modelo](capitulos/16-practica-intermedia-agrupacion-y-modelo.md).
 
 ## Tu ruta de aprendizaje
 
@@ -47,7 +47,7 @@ Distinguir motor, cliente, base, colección y documento. Identificar versión y 
 
 ## Qué viene después
 
-Las tres prácticas integradoras independientes (15–17) permiten combinar consultas, diseño, seguridad y recuperación. La ejecución del motor sigue pendiente.
+Las prácticas fácil e intermedia (15–16) ya están publicadas; falta la avanzada 17. La ejecución del motor sigue pendiente.
 
 [Libro y recorrido](PLAN-MAESTRO.md) · [Documentación oficial](https://www.mongodb.com/docs/manual/)
 

@@ -47,3 +47,13 @@ Vuelve a resolver un caso del módulo en 7 días y uno nuevo en 30 días. No se 
 Si te atascas, usa las [pistas graduales del módulo 3](EVALUACIONES-PISTAS.md) una por una y registra la ayuda.
 
 Aplica los siete criterios discretos de la rúbrica y el umbral orientativo 80/100 además de todos los esenciales; registra autonomía 0–4 por separado, no califiques ejecución faltante.
+
+<a id="modulo-4"></a>
+
+## Módulo 4 · Capítulos 13–15
+
+[Regresar al capítulo 15](../capitulos/15-diagnostico-rendimiento-y-buenas-practicas.md) · [Refuerzo desde 13](../capitulos/13-archivos-agrupacion-y-datos-grandes.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Pistas](EVALUACIONES-PISTAS.md#modulo-4) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-4) · [Continuación](../capitulos/16-practicas-faciles.md).
+
+Una cooperativa guarda un CSV `salas.csv` con encabezado Sala,Cantidad y filas K,4; L,3; K,0; K,8. Crea tabla y agrupa conservando suma y cantidad de filas por sala. Utiliza el archivo Deposito.m del capítulo 14 para dos depósitos, iniciales K=2 y L=9, y agrega los totales por sala a sus objetos (sin compartir estado). Establece una alerta cuando litros >= 14. Comprueba tres objetos de 13,14,15 con assert; contrasta variante >14 y restaura. Decide si es necesaria una integración externa y cómo comparar tiempo de dos implementaciones que conservan el estado. Entrega tabla, estados, decisiones y pruebas separadas; sin MATLAB registra predicciones. Ayuda permitida: documentación de funciones, no clave. Repasos tras cierre: 24 h, filas K,0 y K,6; 7 días, objetos 5 y 7 agrega 2 al segundo; 30 días, alerta desde 5 prueba 4,5,6 y decide cuándo medir.
+
+**Criterios esenciales:** resuelve cada caso indicado, incluye decisiones, caso defectuoso y restaurado, sin datos ocultos ni afirmaciones de ejecución no efectuada. Aplica rúbrica 80/100 orientativo más esenciales; registra autonomía 0–4 por separado y entorno.

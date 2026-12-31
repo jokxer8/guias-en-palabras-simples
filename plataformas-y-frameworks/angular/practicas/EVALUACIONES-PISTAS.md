@@ -32,3 +32,36 @@ Anota dos tablas separadas: permiso tras cada clic; lista, aviso y claves tras c
 Prepara la condición del aviso con `puestos().length === __`, y compara las dos claves que usarías cuando se invierten filas. Aún debes decidir el criterio de bloqueo, clave y transición del contador.
 
 </details>
+
+<a id="modulo-2"></a>
+## Módulo 2
+
+[Encargo](EVALUACIONES-ACUMULATIVAS.md#modulo-2) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-2).
+
+<details>
+<summary>Pista 1</summary>
+
+Una entrada desciende y una salida se emite; una pipe presenta, una directiva representa y el servicio conserva el saldo.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué ocurre si el segundo nombre cambia pero nadie pulsa? Qué fila empata a 2? Con una ficha alcanza para gastar dos?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza cuatro tablas separadas: nombre/selección; señal/clase/atributo; fuente/vista/aviso; dos lecturas/saldo tras intentos. Varía el caso que discrimina cada defecto.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Completa emisión con la entrada actual, enlace de aria con condición, sort sobre resultado de filter y guarda de servicio con límite __. Comprueba la otra vista sin declarar otro proveedor.
+
+</details>

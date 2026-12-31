@@ -10,8 +10,10 @@
 
 5. [Clases, estilos, opciones y plantillas](05-clases-estilos-opciones-y-plantillas.md)
 6. [Directivas personalizadas y ngModelController](06-directivas-personalizadas-y-ngmodelcontroller.md)
+7. [Filtros y funciones auxiliares](07-filtros-y-funciones-auxiliares.md)
+8. [Scope, digest, watch, enlaces y eventos](08-scope-digest-watch-enlaces-y-eventos.md)
 
-**Siguiente (pendiente):** 07 · Filtros y funciones auxiliares.
+**Siguiente (pendiente):** 09 · Servicios, factories y constantes.
 
 Capítulos 01–02 → [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1).
 
