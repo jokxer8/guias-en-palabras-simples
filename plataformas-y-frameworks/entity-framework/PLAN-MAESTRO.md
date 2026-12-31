@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**14 publicados · 2 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
+**16 publicados · 0 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Representar datos con clases, consultar y guardar datos ficticios con EF6, comprobar el modelo y aprender a mantenerlo.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -20,10 +20,10 @@
 | 12 | [Distingue proveedores y mapeos avanzados](capitulos/12-distingue-proveedores-y-mapeos-avanzados.md) | Verificar compatibilidad de proveedor y explicar mapeos. | 18–21 (según proveedor y compatibilidad) | Publicado |
 | 13 | [Mide rendimiento y prueba reglas](capitulos/13-mide-rendimiento-y-prueba-reglas.md) | Medir una consulta de laboratorio y documentar pruebas. | 22, 23 | Publicado |
 | 14 | [Prácticas fáciles](capitulos/14-practicas-faciles.md) | Resolver casos de entidad y consulta con pistas separadas. | Síntesis 1–4 | Publicado |
-| 15 | Prácticas intermedias | Combinar relaciones y cambios controlados. | Síntesis 5–10 | Pendiente |
-| 16 | Prácticas avanzadas | Entregar un modelo verificable, consultas, pruebas y documentación. | Síntesis 11–13 | Pendiente |
+| 15 | [Prácticas intermedias](capitulos/15-practicas-intermedias.md) | Combinar relaciones y cambios controlados. | Síntesis 5–10 | Publicado |
+| 16 | [Prácticas avanzadas](capitulos/16-practicas-avanzadas.md) | Entregar un modelo verificable, consultas, pruebas y documentación. | Síntesis 11–13 | Publicado |
 
-El recorrido se inspira en el [índice público de GoalKicker](https://goalkicker.com/EntityFrameworkBook/), con temas reorganizados por prerrequisitos y ejemplos propios. Se consulta la [documentación oficial](https://learn.microsoft.com/en-us/ef/ef6/) por capítulo; los apartados históricos se marcan como panorama y no se enseñan como recomendaciones actuales. Las tres prácticas finales tendrán enunciados, pistas y soluciones en archivos separados. Las pendientes indican el orden del aprendizaje, no una fecha. La validación documental es distinta de la ejecución.
+El recorrido se inspira en el [índice público de GoalKicker](https://goalkicker.com/EntityFrameworkBook/), con temas reorganizados por prerrequisitos y ejemplos propios. Se consulta la [documentación oficial](https://learn.microsoft.com/en-us/ef/ef6/) por capítulo; los apartados históricos se marcan como panorama y no se enseñan como recomendaciones actuales. Las tres prácticas finales tienen enunciados, pistas y soluciones en archivos separados. Las pendientes indican el orden del aprendizaje, no una fecha. La validación documental es distinta de la ejecución.
 
 
 ## Recorrido acumulativo 3.2
