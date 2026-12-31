@@ -29,7 +29,10 @@
 
 14. [SQL local, depuración y seguridad](14-sql-local-depuracion-y-seguridad.md)
 
-**Siguiente (pendiente):** 15 · Prácticas fáciles.
+15. [Prácticas fáciles](15-practicas-faciles.md)
+16. [Prácticas intermedias](16-practicas-intermedias.md)
+
+**Siguiente (pendiente):** 17 · Prácticas avanzadas.
 
 ## Recorrido acumulativo 3.2
 

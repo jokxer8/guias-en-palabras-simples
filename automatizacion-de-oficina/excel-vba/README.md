@@ -4,7 +4,7 @@
 
 [← Automatización de oficina](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 14 de 17 capítulos publicados.
+**Estado:** En desarrollo · 16 de 17 capítulos publicados.
 
 Aprende a automatizar acciones repetitivas dentro de Excel con Visual Basic para Aplicaciones (VBA). No es Visual Basic .NET: la macro vive en un libro de Excel y trabaja con su modelo de objetos.
 
@@ -47,7 +47,10 @@ Excel de escritorio con VBA y permiso para crear un libro de práctica .xlsm. Ex
 
 14. [SQL local, depuración y seguridad](capitulos/14-sql-local-depuracion-y-seguridad.md)
 
-Más adelante: Prácticas fáciles.
+15. [Prácticas fáciles](capitulos/15-practicas-faciles.md)
+16. [Prácticas intermedias](capitulos/16-practicas-intermedias.md)
+
+**Siguiente (pendiente):** 17 · Prácticas avanzadas.
 
 **Prueba:** Cambia el saludo de una macro propia, sin modificar hojas.
 
