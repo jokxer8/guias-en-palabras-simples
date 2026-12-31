@@ -1,6 +1,6 @@
 # 14 · Prácticas fáciles
 
-[← Capítulo 13 ](13-mide-rendimiento-y-prueba-reglas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Prácticas intermedias
+[← Capítulo 13 ](13-mide-rendimiento-y-prueba-reglas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-practicas-intermedias.md)
 
 Has recorrido las primeras piezas de EF6: entidades, contexto, persistencia, claves y reglas de modelo. Ahora tú tomas las decisiones. Los tres retos usan datos diferentes y empiezan en papel; solo usa un proyecto de práctica aislado si ya lo tienes preparado. No hay conceptos nuevos ni debes instalar nada.
 
@@ -73,4 +73,4 @@ El repaso acumulativo del módulo comienza después de completar y evaluar el tr
 
 Fuentes: [Mapeo de propiedades EF6](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/types-and-properties) · [Pruebas EF6](https://learn.microsoft.com/en-us/ef/ef6/fundamentals/testing/mocking).
 
-[← Capítulo 13 ](13-mide-rendimiento-y-prueba-reglas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Prácticas intermedias
+[← Capítulo 13 ](13-mide-rendimiento-y-prueba-reglas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-practicas-intermedias.md)
