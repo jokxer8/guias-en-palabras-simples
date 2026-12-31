@@ -1,6 +1,6 @@
 # 14 · Usa HTTP y administra recursos
 
-[← Capítulo 13 ](13-coordina-tareas-hilos-y-progreso.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Protege datos y gestiona secretos
+[← Capítulo 13 ](13-coordina-tareas-hilos-y-progreso.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-protege-datos-y-gestiona-secretos.md)
 
 Una aplicación de escritorio consulta un servicio para leer un aviso. A veces llega una respuesta, otras veces hay error; leer cualquier texto como si fuera éxito produce mensajes engañosos. Trabajaremos únicamente con respuestas ficticias y aprenderemos a distinguir sus estados.
 
@@ -88,4 +88,4 @@ El repaso acumulativo del módulo comienza después de completar y evaluar el tr
 
 Fuentes: [HttpClient en Framework 4.8](https://learn.microsoft.com/en-us/dotnet/api/system.net.http.httpclient?view=netframework-4.8) · [TPL](https://learn.microsoft.com/en-us/dotnet/standard/parallel-programming/task-based-asynchronous-programming).
 
-[← Capítulo 13 ](13-coordina-tareas-hilos-y-progreso.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Protege datos y gestiona secretos
+[← Capítulo 13 ](13-coordina-tareas-hilos-y-progreso.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-protege-datos-y-gestiona-secretos.md)
