@@ -33,3 +33,17 @@ Suma 15 (4+7+4); no 3 ni 4+4, porque el 7 interior cumple. Función devuelve 24 
 24 h: 13 y33. 7 días: 62,63; luego ninguna, COUNT 0. 30 días: 0, ambigüedad, ausencia; no los conviertas en cero. Reintento suma 12 (3+6+3), costos 26 y50; 81,82, luego vacío; 91=0,92=ambiguo,93=ausente.
 
 [Regresa al módulo 3](EVALUACIONES.md#módulo-3) · [Repasa el capítulo 12](../capitulos/12-excepciones-registros-de-error-y-paquetes.md).
+
+
+## Módulo 4
+
+- -1 rechazado; 0 y8 aceptados. SELECT index_name, table_name FROM user_indexes WHERE table_name='INVENTARIO'; no inventar índices devueltos. 59 A; 60,78,119 B. El límite superior excluye igualdad.
+- DECLARE total NUMBER; BEGIN EXECUTE IMMEDIATE 'SELECT :n * :p FROM dual' INTO total USING 4,9; DBMS_OUTPUT.PUT_LINE(total); END; salida esperada 36; con 0 da 0, no ausencia de fila.
+- La identidad es OPERADOR; CATALOGO es esquema de resolución. Destino REMOTO se rechaza mientras no esté registrado y autorizado; no crear enlace ni pedir privilegios amplios.
+- Importación rechazada: 51 falta,52 sobra, PK ausente. Requerir mismo inventario de IDs y valores, metadatos, consulta y permisos en destino aislado. Exportar no prueba restaurar. Si se comprueba solo conteo se acepta el mutante; restaurar regla de comparación de identidades y definición y repetir.
+
+**Recuperación:** 24 h: -2 no,0/3 sí; 19 A,20 B. 7 días: 36 y0; identidad A, esquema B. 30 días: IDs/valores correctos, PK no acreditada, no cerrar recuperación.
+
+**Nueva oportunidad:** -3 no,0 y4 sí; USER_INDEXES con PRODUCTOS; 39 A,40/50 B; 35 y0; identidad LECTOR; rechazar destino desconocido; falta 8, sobra 9 y PK ausente. Registra entorno, ayuda y comparación, no nota por resultados sin motor.
+
+[Volver al módulo 4](EVALUACIONES.md#módulo-4) · [Reforzar desde el capítulo 13](../capitulos/13-objetos-jerarquias-y-disparadores.md)

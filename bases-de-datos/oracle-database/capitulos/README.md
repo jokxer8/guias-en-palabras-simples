@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 14 de 19 capítulos publicados.
+**Estado:** En desarrollo · 16 de 19 capítulos publicados.
 
 1. [Instancia, servicio, esquema y conexión](./01-instancia-servicio-esquema-y-conexion.md)
 2. [Primera consulta: DUAL y tipos](./02-consulta-inicial-dual-y-tipos.md)
@@ -28,10 +28,16 @@
 
 14. [Diccionario, índices, planes y particiones](./14-diccionario-indices-planes-y-particiones.md)
 
+15. [Contexto, SQL dinámico y permisos](./15-contexto-sql-dinamico-enlaces-y-permisos.md)
+
+16. [Data Pump y recuperación: panorama](./16-data-pump-y-recuperacion.md)
+
+   - [Pausa de evaluación del módulo 4](../evaluaciones/EVALUACIONES.md#módulo-4)
+
 Consulta la [ruta completa pendiente](../PLAN-MAESTRO.md).
 
 ## Recorrido recomendado de aprendizaje 3.2
 
 [Preparación desde cero](../PREPARA-TU-ENTORNO.md) · [Mapa de dependencias y evidencias](../DEPENDENCIAS-APRENDIZAJE.md)
 
-Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](../evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](../evaluaciones/EVALUACIONES.md#módulo-2) · [Evaluación 09–12](../evaluaciones/EVALUACIONES.md#módulo-3). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.
+Avanza por cada tramo y prueba el encargo antes de continuar: [Evaluación 01–04](../evaluaciones/EVALUACIONES.md#módulo-1) · [Evaluación 05–08](../evaluaciones/EVALUACIONES.md#módulo-2) · [Evaluación 09–12](../evaluaciones/EVALUACIONES.md#módulo-3) · [Evaluación 13–16](../evaluaciones/EVALUACIONES.md#módulo-4). Si falta el motor, practica en modalidad conceptual; registra la ejecución como pendiente. Las evaluaciones no restringen la navegación ni cambian la numeración.

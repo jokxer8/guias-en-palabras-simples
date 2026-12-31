@@ -9,6 +9,7 @@ Resuelve al final de cada tramo, sin copiar ejemplos. Prepara datos ficticios di
 | 01–04 | [Módulo 1](#módulo-1) · Registro ficticio de visitas |
 | 05–08 | [Módulo 2](#módulo-2) · Registro de inscripciones a clubes |
 | 09–12 | [Módulo 3](#módulo-3) · Caso integrado |
+| 13–16 | [Módulo 4](#módulo-4) · Recuperación de catálogo |
 
 ## Módulo 1
 **Capítulos 01–04 · Registro ficticio de visitas**
@@ -99,6 +100,48 @@ Plantilla parcial: IF cantidad ___ 4 THEN suma := suma + ___; END IF;; SELECT ..
 Antes de mirar la solución, entrega predicción y evidencia. Marca ayuda utilizada y entorno. Utiliza la rúbrica común, 80 puntos orientativos y requisitos esenciales de seguridad y funcionamiento; si falta ejecución, no emitas nota definitiva.
 
 [Rectificación del módulo](RECTIFICA-EVALUACIONES.md#módulo-3) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 12](../capitulos/12-excepciones-registros-de-error-y-paquetes.md) · [Refuerzo desde 09](../capitulos/09-decisiones-bucles-y-colecciones.md) · [Siguiente capítulo 13](../capitulos/13-objetos-jerarquias-y-disparadores.md)
+
+## Módulo 4
+
+**Capítulos 13–16 · Recuperación de catálogo**
+
+En un entorno ficticio de inventario, un disparador debe rechazar cantidades negativas, pero permitir 0. Traza cantidades -1, 0 y 8. Para la tabla INVENTARIO, escribe consulta al diccionario de índices propios. Dos particiones: A con ID <60, B con 60 <= ID <120; asigna 59,60,78,119. Escribe un bloque con SQL dinámico de plantilla fija que calcule 4 paquetes de 9, usando valores vinculados; repite con 0 paquetes. Sesión de ensayo: SESSION_USER=OPERADOR, CURRENT_SCHEMA=CATALOGO; solo lectura local autorizada. Un informe solicita destino REMOTO no registrado: decide si ejecutar. Por último, se exportan objetos y filas 50/0,51/8; el destino ficticio contiene 50/0,52/8 con PK ausente. Decide si aceptar y justifica qué comprobaciones faltan.
+
+**Entrega:** predicción y traza, consulta, bloque, explicación de identidad y autorización, decisión de aceptación y criterio de recuperación aislada. **Esenciales:** límites correctos, datos por separado de consulta, rechazo de destino no autorizado, comparación de IDs y restricción, no operaciones reales. El plan estimado tampoco acredita rendimiento medido. Si no hay Oracle, registra revisión conceptual y ejecución pendiente.
+
+**Recuperación del módulo después de cerrar:** 24 h: cantidades -2,0,3 y particiones A<20/B>=20, IDs 19,20; 7 días: plantilla calcula 3×12, 0×12; usuario A, esquema B: distingue identidad. 30 días: exportación con IDs 1/0,2/5, destino 1/0,2/5 sin PK; decide qué acreditar y qué no.
+
+**Nueva oportunidad:** cantidades -3,0,4; tabla PRODUCTOS, frontera 40 con IDs 39,40,50; bloque 5×7 y 0×7; sesión LECTOR/PRUEBA, destino desconocido; original 7/0,8/3, restaurado 7/0,9/3 con PK ausente.
+
+Abre una pista solo si es necesario:
+
+<details><summary>Pista 1 · módulo 4</summary>
+
+La igualdad pertenece al rango que empieza allí; un valor cero no equivale a una fila ausente.
+
+</details>
+
+<details><summary>Pista 2 · módulo 4</summary>
+
+Qué dato identifica la sesión y qué evidencia confirma autorización sobre el objeto?
+
+</details>
+
+<details><summary>Pista 3 · módulo 4</summary>
+
+Distingue el resultado aritmético de la estructura de la consulta; comprueba también IDs y metadatos de recuperación.
+
+</details>
+
+<details><summary>Pista 4 · módulo 4</summary>
+
+Plantilla parcial: SELECT index_name, table_name FROM ___ WHERE table_name = ___; EXECUTE IMMEDIATE 'SELECT :n * :p FROM dual' INTO total USING ___, ___; inventario de diferencias: falta ___, sobra ___.
+
+</details>
+
+Registra predicción, ayuda utilizada y ambiente. Usa la rúbrica de 100 puntos con umbral orientativo 80 y requisitos esenciales; no califiques pruebas técnicas pendientes.
+
+[Rectificación del módulo](RECTIFICA-EVALUACIONES.md#módulo-4) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Regresar al capítulo 16](../capitulos/16-data-pump-y-recuperacion.md) · [Refuerzo desde 13](../capitulos/13-objetos-jerarquias-y-disparadores.md) · [Plan del siguiente tramo](../PLAN-MAESTRO.md)
 
 ## Cómo valorar el resultado
 
