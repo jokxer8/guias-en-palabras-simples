@@ -1,6 +1,6 @@
 # 14 · Copia, restauración y actualización
 
-[← Capítulo 13](13-autenticacion-autorizacion-y-tls.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Práctica fácil: consulta un catálogo
+[← Capítulo 13](13-autenticacion-autorizacion-y-tls.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-practica-facil-consulta-un-catalogo.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -65,4 +65,4 @@ Consulta las claves de recuperación en la rectificación solo después del inte
 
 [mongodump](https://www.mongodb.com/docs/database-tools/mongodump/) · [mongorestore](https://www.mongodb.com/docs/database-tools/mongorestore/) · [Notas de versión](https://www.mongodb.com/docs/manual/release-notes/)
 
-[← Capítulo 13](13-autenticacion-autorizacion-y-tls.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Práctica fácil: consulta un catálogo
+[← Capítulo 13](13-autenticacion-autorizacion-y-tls.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 15 →](15-practica-facil-consulta-un-catalogo.md)
