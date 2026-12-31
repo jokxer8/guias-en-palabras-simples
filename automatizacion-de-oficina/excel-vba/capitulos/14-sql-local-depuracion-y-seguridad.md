@@ -1,6 +1,6 @@
 # 14 · SQL local, depuración y seguridad
 
-[← Capítulo 13](13-automatizacion-entre-aplicaciones-y-binding.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Prácticas fáciles
+[← Capítulo 13](13-automatizacion-entre-aplicaciones-y-binding.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente:** [15 · Prácticas fáciles](15-practicas-faciles.md)
 
 **Meta:** Consultar filas ficticias con parámetros, distinguir cero de ausencia y liberar recursos.
 
@@ -111,4 +111,4 @@ Resuelve con datos ficticios. Anota predicción, procedimiento, resultado observ
 
 **Comprobación:** revisión documental y contrapruebas de diseño; ejecución específica pendiente. Sin observación con estudiantes. Fuentes oficiales consultadas el 30/12/2026: [CreateParameter](https://learn.microsoft.com/en-us/office/client-developer/access/desktop-database-reference/createparameter-method-ado) · [On Error](https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/on-error-statement).
 
-[← Capítulo 13](13-automatizacion-entre-aplicaciones-y-binding.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Prácticas fáciles
+[← Capítulo 13](13-automatizacion-entre-aplicaciones-y-binding.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente:** [15 · Prácticas fáciles](15-practicas-faciles.md)
