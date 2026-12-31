@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 14 de 19 capítulos publicados.
+**Estado:** En desarrollo · 16 de 19 capítulos publicados.
 
 Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
@@ -42,11 +42,14 @@ Windows compatible, Visual Studio con herramientas de desarrollo .NET Framework 
 
 14. [Usa HTTP y administra recursos](capitulos/14-usa-http-y-administra-recursos.md)
 
+15. [Protege datos y gestiona secretos](capitulos/15-protege-datos-y-gestiona-secretos.md)
+16. [Conoce interoperabilidad y extensibilidad](capitulos/16-conoce-interoperabilidad-y-extensibilidad.md)
+
 Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
 
 **Prueba:** Antes de ejecutar un programa, identifica su destino. Comprueba que diga .NET Framework 4.8 y no .NET 8; son plataformas diferentes.
 
-**Comprobación:** los capítulos 01–14 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
+**Comprobación:** los capítulos 01–16 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
 
 ## Referencias
 
@@ -63,6 +66,6 @@ Consulta la [matriz de conocimientos](MATRIZ-DE-CONOCIMIENTOS.csv) para identifi
 - Capítulos 05–08 → [evaluación del módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
 
 - Capítulos 09–12 → [evaluación del módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
-- Capítulos 13–16 → módulo 4 en desarrollo; evaluación y recuperación se publicarán al cierre. Los intervalos acumulativos todavía no comienzan.
+- Capítulos 13–16 → [evaluación del módulo 4](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4) → [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-4).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.

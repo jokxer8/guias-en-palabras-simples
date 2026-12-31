@@ -163,3 +163,23 @@ Consulta después de intentar las actividades. Las claves son expectativas razon
 - **24 h:** 200 éxito HTTP sin aviso; 500 error HTTP.
 - **7 días:** Cliente permanece durante las dos operaciones, ambas respuestas se liberan; dueño dispone cliente al finalizar.
 - **30 días:** 299 puede mostrar aviso; 300 no, aunque tenga texto.
+
+<a id="capitulo-15"></a>
+
+## Capítulo 15 · Protege datos y gestiona secretos
+
+- **24 h:** No: el LF añade 0A; requiere comprobar hash.
+- **7 días:** Credencial a almacén protegido, PDF hash y comparación; no log de credencial.
+- **30 días:** Coincidencia entre valores recibidos; no identidad del remitente. Obtén referencia autenticada antes de confiar.
+
+[Regresa al capítulo](../capitulos/15-protege-datos-y-gestiona-secretos.md).
+
+<a id="capitulo-16"></a>
+
+## Capítulo 16 · Conoce interoperabilidad y extensibilidad
+
+- **24 h:** No para carga en mismo proceso; revisar contrato y arquitectura.
+- **7 días:** Int16; inspecciona tipo, no crea instancia.
+- **30 días:** Ninguna: una sin procedencia, otra destino distinto; no forzar carga.
+
+[Regresa al capítulo](../capitulos/16-conoce-interoperabilidad-y-extensibilidad.md).

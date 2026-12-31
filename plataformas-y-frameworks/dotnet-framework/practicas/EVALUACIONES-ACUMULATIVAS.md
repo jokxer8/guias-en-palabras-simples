@@ -94,3 +94,33 @@ Los intervalos comienzan tras finalizar módulo y evaluación.
 - **30 días:** Un ejecutable destinado a Framework 4.8 necesita P 1.2 y un colega propone P 2.0 solo .NET 8. Su reporte devuelve todas las filas con mínimo 6, y Cajas(3) devuelve cero. Diseña revisión de tres causas y casos que distinguen regla correcta, sin instalar nada.
 
 [Rectifica después de intentar](EVALUACIONES-RECTIFICACION.md#recuperacion-3).
+
+<a id="modulo-4"></a>
+
+## Módulo 4
+
+**Monitor de avisos de una biblioteca · capítulos 13–16**
+
+Trabaja únicamente con las siguientes trazas y fichas ficticias. La interfaz recibe tres tareas A, B, C. A termina bien; B falla; C queda sin revisar. La etiqueta debe indicar tareas terminadas correctamente sobre total y distinguir el fallo del éxito. Predice el resultado y explica dónde esperar sin bloquear la interfaz.
+
+Un cliente reutilizado recibe A=200 con texto «aviso», B=299 vacío, C=300 con texto y D=sin respuesta por transporte. Regla: muestra aviso únicamente con 2xx y texto no vacío. Traza resultados y ciclo de vida de cada respuesta; contrasta comparación >=200 sin límite y condición que ignora el contenido.
+
+Referencia confiable: archivo de práctica con bytes UTF-8 «abc», sin salto. Dos copias contienen abc y abd. Propón comparación SHA-256 y explica por qué no conserva una credencial ni acredita identidad por sí sola. Una contraseña de usuario y una credencial recuperable exigen mecanismos distintos. No uses secretos reales ni pegues resultados de autenticación.
+
+Fichas de extensiones: aplicación Framework 4.8 x64; A de origen autorizado, Framework 4.8 x64; B aprobada .NET 8 x64; C Framework 4.8 x86 nativa; D Framework 4.8 x64 origen desconocido. Clasifica candidatas sin ejecutar. Describe qué significa typeof(int).Name y si invoca métodos. No cargues componentes.
+
+**Entregable:** predicción, traza, tabla de resultados y razones, variantes rechazadas y reintento. Si hay entorno autorizado, separa estado de ejecución, herramientas y salida real; en papel registra pendiente. **Criterios esenciales:** no ocultar error ni inventar estado HTTP; preservar recursos, no exponer secretos, no aceptar componentes por nombre; corregir comparación y verificar casos nuevos.
+
+**Rúbrica:** comprensión 15, planificación 15, funcionamiento 25, errores y límites 15, organización 10, pruebas 10 y documentación 10, con niveles discretos de la [rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md). Umbral orientativo 80/100 solo con criterios esenciales; no inventes puntuación ni confundas autonomía formativa y ejecución. Ayuda permitida: documentación, capítulos y [pistas](EVALUACIONES-PISTAS.md#modulo-4), registrando grado. [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-4) después de intentar. [Cierre](../capitulos/16-conoce-interoperabilidad-y-extensibilidad.md) · [Refuerzo 13](../capitulos/13-coordina-tareas-hilos-y-progreso.md) · [Próximo tramo](../PLAN-MAESTRO.md).
+
+<a id="recuperacion-4"></a>
+
+### Recuperación del módulo 4
+
+Empieza intervalos tras completar capítulos y evaluación.
+
+- **24 h:** dos tareas, una exitosa y otra fallida; respuesta 204 vacía: explica progreso, estado y aviso.
+- **7 días:** 200 y 500 con texto; una huella de referencia y una credencial recuperable: distingue finalidad, recursos y protección.
+- **30 días:** sistema Framework 4.8 x64 con DLL COM x86 y otra compatible sin origen; informe HTTP 300 con texto; un colega registra la contraseña de servicio. Redacta tres rechazos, alternativas y pruebas sin operar servicios.
+
+[Rectifica después de intentar](EVALUACIONES-RECTIFICACION.md#recuperacion-4).
