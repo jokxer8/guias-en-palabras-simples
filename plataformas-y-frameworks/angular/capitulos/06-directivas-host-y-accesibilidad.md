@@ -1,6 +1,6 @@
 # 06 · Directivas, host y accesibilidad
 
-[← Capítulo 05](05-comunica-componentes-con-entradas-y-salidas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 07 · Pipes, filtros y ordenamiento sin mutaciones
+[← Capítulo 05](05-comunica-componentes-con-entradas-y-salidas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 07](07-pipes-filtros-y-ordenamiento.md)
 
 Un horario permite marcar una sesión como favorita. Queremos que se note tanto por el aspecto de su botón como al usar el teclado o un lector de pantalla. Si copiamos esa lógica en diez botones será más difícil corregirla.
 
@@ -86,6 +86,8 @@ Registra [autonomía 0–4](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#a-
 - **7 días:** señal inicialmente false; tras dos clics, un tercer clic. Anota clase, atributo y nombre visible del botón «Marcar».
 - **30 días:** aula con botón nativo que alterna señal pero host usa clase fija true y aria-pressed correcto. Diseña prueba de ambos estados, repara enlace de clase, verifica diferencia entre estilo y semántica.
 
-[Rectifica repasos individuales](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-06). Módulo 2 en desarrollo; la evaluación acumulativa se prepara tras 08, no se exige conocimiento futuro.
+[Rectifica repasos individuales](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-06). Evaluación del módulo 2 en el cierre de [08](08-servicios-e-inyeccion.md); no se exige antes.
 
 **Fuentes primarias:** [directivas de atributo](https://angular.dev/guide/directives/attribute-directives), [elementos host](https://angular.dev/guide/components/host-elements), [accesibilidad](https://angular.dev/best-practices/a11y), consultadas 30/12/2026. **Evidencia:** lectura y contraste del modelo; ejecución Angular, DOM, navegación por teclado, lector de pantalla y observación con estudiantes pendientes.
+
+[Continúa con el capítulo 07](07-pipes-filtros-y-ordenamiento.md).
