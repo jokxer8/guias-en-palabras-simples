@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 14 de 18 capítulos publicados.
+**Estado:** En desarrollo · 16 de 18 capítulos publicados.
 
 Aprende a escribir programas en Visual Basic .NET desde tu primer mensaje hasta aplicaciones con datos, archivos y pruebas. El lenguaje de esta guía no es VBA: trabaja sobre .NET, no dentro de Excel.
 
@@ -47,7 +47,10 @@ Una computadora con .NET SDK y un editor de texto, o Visual Studio con la carga 
 
 14. [Hilos, tareas y progreso](capitulos/14-hilos-tareas-y-progreso.md)
 
-Más adelante: Pruebas, mantenimiento y extensiones.
+15. [Pruebas, mantenimiento y extensiones](capitulos/15-pruebas-mantenimiento-y-extensiones.md)
+16. [Prácticas fáciles](capitulos/16-practicas-faciles.md)
+
+**Siguiente (pendiente):** 17 · Prácticas intermedias.
 
 **Prueba:** Cambia el mensaje de bienvenida; predice qué se verá.
 
@@ -71,5 +74,6 @@ Puedes predecir resultados en papel. Para validar compilación y ejecución nece
 | 01–04 · [cierre](capitulos/04-decisiones-y-cortocircuito.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-fechas-listas-arreglos-y-enumeraciones.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-crea-tu-primer-programa.md). |
 | 05–08 · [cierre](capitulos/08-clases-y-encapsulacion.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/09-genericos-y-linq.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-fechas-listas-arreglos-y-enumeraciones.md). |
 | 09–12 · [cierre](capitulos/12-acceso-seguro-a-datos.md) | [Módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Refuerzo 09](capitulos/09-genericos-y-linq.md); [Siguiente tramo](capitulos/13-windows-forms-y-wpf.md). |
+| 13–15 · [cierre](capitulos/15-pruebas-mantenimiento-y-extensiones.md) | [Módulo 4](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4) | [Refuerzo 13](capitulos/13-windows-forms-y-wpf.md); [Siguiente tramo](capitulos/16-practicas-faciles.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.

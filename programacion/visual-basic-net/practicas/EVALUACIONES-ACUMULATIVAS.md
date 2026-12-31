@@ -86,3 +86,53 @@ Cuenta los intervalos desde que completes el módulo y su evaluación acumulativ
 - 30 días: una traza muestra solo una fila para Sala en tabla ("Sala",0),("Sala",2),("Otra",4). Diagnostica y comprueba que Nada devuelve cero filas.
 
 [Rectifica después](EVALUACIONES-RECTIFICACION.md#recuperacion-3).
+
+<a id="modulo-4"></a>
+
+## Módulo 4 · Capítulos 13–15
+
+[Regresar al capítulo 15](../capitulos/15-pruebas-mantenimiento-y-extensiones.md) · [Refuerzo desde 13](../capitulos/13-windows-forms-y-wpf.md) · [Rúbrica común](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-4) · [Continuación 16](../capitulos/16-practicas-faciles.md).
+
+Una aplicación ficticia de recepción permite revisar entre 2 y 6 paquetes inclusive. Define la regla en una función Boolean. Prueba 1,2,4,6 y 7 con esperados independientes. En una ventana de ensayo, usa un cuadro de entrada y etiqueta como en 13; prueba también "x" y conserva un mensaje de rechazo que sustituya al de éxito anterior. Si la cantidad es válida, simula progreso mediante un botón y un Label, usando el método del 14 con total igual a la cantidad. Traza 4 paquetes, tanto sin fallo como con excepción de prueba antes de informar el avance 3. Separa progreso, resultado y reactivación del botón. Si no tienes entorno WinForms, entrega traza razonada y declara ejecución pendiente.
+
+**Criterios esenciales:** incluye ambos límites y el interior; no convierte entrada inválida en éxito; conserva espera no bloqueante, informa fallo sin Terminado y restaura botón tanto en éxito como en fallo. Aplica la rúbrica de 100 puntos (80 orientativo con todos los criterios esenciales); conserva autonomía 0–4 y entorno por separado. Ayuda permitida: capítulos 13–15, pistas después del intento; no abras la rectificación hasta terminar la primera traza.
+
+<details>
+<summary>Pista 1</summary>
+
+Una regla de aceptación no equivale a una ventana; prueba primero la función aislada.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué caso interior detecta una función que solo permite 2 y 6? Qué dato no se puede convertir?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Traza por separado etiqueta de resultado, avances lógicos y Enabled, incluyendo la excepción antes del tercer avance.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Esboza TryParse → comprobar ambos límites → Try/For/Await; reserva después un bloque separado de limpieza. Completa cada rama sin copiar la respuesta.
+
+</details>
+
+<a id="recuperacion-4"></a>
+
+### Recuperación del módulo 4
+
+Cuenta desde que completas el módulo y su evaluación.
+
+- 24 h: límite 1–3, entradas 0,1,2,3,4,"x"; indica aceptación o rechazo.
+- 7 días: simula 3 paquetes, fallo antes de informar avance 2; traza estado final.
+- 30 días: botón habilitado solo dentro de Try; límite 3–5, prueba 2,3,4,5,6 y fallo en avance 4 de una cantidad válida de 5. Corrige limpieza sin emitir éxito falso.
+
+[Rectifica después](EVALUACIONES-RECTIFICACION.md#recuperacion-4).

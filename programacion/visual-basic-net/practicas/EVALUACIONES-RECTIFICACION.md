@@ -57,3 +57,29 @@ Lista 3,5,3; una comparación >3 devuelve solo 5. ZIP y fuente devuelven LISTA, 
 - 30 días: If Read o filtro de stock puede perder coincidencia; consulta completa 0 y 2, Nada 0 filas, conserva 3.
 
 </details>
+
+<a id="modulo-4"></a>
+
+## Módulo 4
+
+[Volver al enunciado](EVALUACIONES-ACUMULATIVAS.md#modulo-4) · [Refuerzo](../capitulos/13-windows-forms-y-wpf.md).
+
+<details>
+<summary>Resultado y diagnóstico del módulo</summary>
+
+Las cantidades dan False, True, True, True, False. Una regla cantidad=2 OrElse cantidad=6 pierde 4; corrige cantidad >= 2 AndAlso cantidad <= 6. El texto x no convierte mediante TryParse; muestra rechazo aunque antes hubiera éxito. Para 4, botón deshabilitado, progreso 0/4, 1/4, 2/4, 3/4, 4/4, Terminado, botón habilitado. Con fallo antes de informar el tercero, 0/4, 1/4, 2/4, Falló, botón habilitado. La espera Task.Delay con Await y Finalmente (Finally) separa espera, éxito y limpieza. Mover Terminado a Finally daría éxito falso; conservarlo tras For dentro de Try y habilitar solo en Finally. Reintento: rango 1–4, datos 0,1,3,4,5,"x" y fallo antes de informar el segundo avance de cantidad 3: comprueba ambas ramas. Otra implementación que preserve criterios y estado es válida. No declares ejecución de interfaz por trazarla.
+
+</details>
+
+<a id="recuperacion-4"></a>
+
+### Recuperación del módulo 4
+
+<details>
+<summary>Resultados de los repasos</summary>
+
+- 24 h: rechazo, acepta, acepta, acepta, rechazo, rechazo por formato.
+- 7 días: 0/3, 1/3, Falló; habilitado, no Terminado.
+- 30 días: rechaza 2, acepta 3,4,5, rechaza 6; para 5 avanza 0/5,1/5,2/5,3/5, Falló; habilita en Finally.
+
+</details>
