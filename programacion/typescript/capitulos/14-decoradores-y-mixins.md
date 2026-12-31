@@ -1,6 +1,6 @@
 # 14 · Decoradores y mixins
 
-[← Capítulo 13](13-compilacion-y-panorama-web.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Depuración y pruebas
+[← Capítulo 13](13-compilacion-y-panorama-web.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 15 · Depuración y pruebas](15-depuracion-y-pruebas.md)
 
 **Meta:** Distinguir un comportamiento añadido a una clase de un decorador que envuelve un método.
 
@@ -105,12 +105,12 @@ Razonamiento sin @: método original de una ficha retorna n; un decorador concep
 
 [Ver pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
-**Módulo 4 en desarrollo:** todavía no concluye; la evaluación acumulativa comenzará después del capítulo 15. Resuelve los repasos individuales con lo aprendido hasta aquí.
+**Módulo 4:** al terminar 15, accede a la [evaluación acumulativa](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4). Resuelve tus repasos individuales desde ahora; el reloj del módulo comienza al cerrarlo.
 
 **Comprobación editorial 3.2:** consulta [evidencia de la tanda](../VALIDACION-2026-12-30.md) para distinguir diseño, pruebas y límites; validación con estudiantes pendiente.
 
 Fuentes: [mixins](https://www.typescriptlang.org/docs/handbook/mixins.html) · [decoradores modernos](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-5-0.html#decorators) · [decoradores históricos](https://www.typescriptlang.org/docs/handbook/decorators.html).
 
-[← Capítulo 13](13-compilacion-y-panorama-web.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Depuración y pruebas
+[← Capítulo 13](13-compilacion-y-panorama-web.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 15 · Depuración y pruebas](15-depuracion-y-pruebas.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 explico y adapto. Registra ejecución pendiente aparte. [Rúbrica acumulativa](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) para el módulo.
