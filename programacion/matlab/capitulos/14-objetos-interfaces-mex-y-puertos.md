@@ -1,6 +1,6 @@
 # 14 · Objetos, interfaces, MEX y puertos
 
-[← Capítulo 13](13-archivos-agrupacion-y-datos-grandes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Diagnóstico, rendimiento y buenas prácticas
+[← Capítulo 13](13-archivos-agrupacion-y-datos-grandes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 15 · Diagnóstico, rendimiento y buenas prácticas](15-diagnostico-rendimiento-y-buenas-practicas.md)
 
 **Meta:** Explicar estado independiente de un objeto, su interfaz y cuándo una integración externa no es necesaria.
 
@@ -84,12 +84,12 @@ Un operador agrega 6 al depósito de 2; otro agrega 1 al de 9. Después quiere v
 
 [Ver pistas](../practicas/14-pistas.md) · [Rectifica tu solución](../practicas/14-rectifica-tu-solucion.md)
 
-**Módulo 4 en desarrollo:** todavía no concluye; la evaluación acumulativa comenzará después del capítulo 15. Resuelve los repasos individuales con lo aprendido hasta aquí.
+**Módulo 4:** al terminar 15, accede a la [evaluación acumulativa](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4). Resuelve tus repasos individuales desde ahora; el reloj del módulo comienza al cerrarlo.
 
 **Comprobación editorial 3.2:** consulta [evidencia de la tanda](../VALIDACION-2026-12-30.md) para distinguir diseño, pruebas y límites; validación con estudiantes pendiente.
 
 Fuentes: [classdef](https://www.mathworks.com/help/matlab/ref/classdef.html) · [clases de valor y handle](https://www.mathworks.com/help/matlab/matlab_oop/value-classes.html) · [MEX](https://www.mathworks.com/help/matlab/call-mex-files-1.html).
 
-[← Capítulo 13](13-archivos-agrupacion-y-datos-grandes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 15 · Diagnóstico, rendimiento y buenas prácticas
+[← Capítulo 13](13-archivos-agrupacion-y-datos-grandes.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 15 · Diagnóstico, rendimiento y buenas prácticas](15-diagnostico-rendimiento-y-buenas-practicas.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 explico y adapto. Registra ejecución pendiente aparte. [Rúbrica acumulativa](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) para el módulo.
