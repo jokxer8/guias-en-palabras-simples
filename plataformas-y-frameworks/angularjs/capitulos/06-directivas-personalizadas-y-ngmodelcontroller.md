@@ -123,4 +123,4 @@ Autonomía 0 sin resolver · 1 con solución · 2 con pistas · 3 sin ayuda · 4
 
 Fuentes oficiales históricas: [guía de directivas](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/directive.ngdoc), [ngModel/NgModelController](https://github.com/angular/angular.js/blob/v1.8.3/src/ng/directive/ngModel.js).
 
-**Cierre 03–06:** realiza [evaluación módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) y sus recuperaciones; después, capítulo 07 previsto en el [Plan Maestro](../PLAN-MAESTRO.md).
+**Cierre 03–06:** realiza [evaluación módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) y sus recuperaciones; después, [capítulo 07](07-filtros-y-funciones-auxiliares.md).
