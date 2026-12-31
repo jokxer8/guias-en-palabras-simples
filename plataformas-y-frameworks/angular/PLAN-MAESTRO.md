@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**6 publicados · 18 pendientes.** La meta es construir interfaces verificables y mantenerlas con criterio, sin afirmar dominio profesional solo por completar la lectura.
+**8 publicados · 16 pendientes.** La meta es construir interfaces verificables y mantenerlas con criterio, sin afirmar dominio profesional solo por completar la lectura.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -12,8 +12,8 @@
 | 04 | [Condiciones, listas e identidad estable](capitulos/04-condiciones-listas-e-identidad.md) | Distinguir lista vacía, datos y seguimiento por identificador estable. | 10–12 | Publicado |
 | 05 | [Comunicación entre componentes, entradas, salidas y vista](capitulos/05-comunica-componentes-con-entradas-y-salidas.md) | Comunicar un dato y una acción entre dos piezas. | 3, 8, 51 | Publicado |
 | 06 | [Directivas, host y accesibilidad](capitulos/06-directivas-host-y-accesibilidad.md) | Aplicar una directiva sin perder acceso por teclado. | 4, 9 | Publicado |
-| 07 | Pipes, filtros y ordenamiento sin mutaciones | Ordenar una copia y comprobar que los datos originales no cambian. | 7, 14, 15 | Pendiente |
-| 08 | Servicios e inyección de dependencias | Compartir una responsabilidad mediante un servicio. | 23, 25, 56 | Pendiente |
+| 07 | [Pipes, filtros y ordenamiento sin mutaciones](capitulos/07-pipes-filtros-y-ordenamiento.md) | Ordenar una copia y comprobar que los datos originales no cambian. | 7, 14, 15 | Publicado |
+| 08 | [Servicios e inyección de dependencias](capitulos/08-servicios-e-inyeccion.md) | Compartir una responsabilidad mediante un servicio. | 23, 25, 56 | Publicado |
 | 09 | Ciclo de vida, limpieza y resize | Comprobar alta, cambio de tamaño y limpieza de recursos. | 21, 28 | Pendiente |
 | 10 | Rutas, navegación y páginas hijas | Navegar entre pantallas y una página hija sin perder la ruta esperada. | 17, 18, 50 | Pendiente |
 | 11 | Guards, resolvers y carga diferida | Distinguir navegación permitida de autorización efectiva del servidor. | 18, 32, 48 | Pendiente |
@@ -38,7 +38,7 @@ El [índice público del libro Angular 2+](https://goalkicker.com/Angular2Book/)
 | Tramo previsto | Capacidad acumulativa | Estado |
 |---|---|---|
 | 01 a 04 | Componente, estado y lista con casos discriminantes | Publicado; [evaluación](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) |
-| 05 a 08 | Composición, directivas, pipes y servicio | En desarrollo (05–06 publicados) |
+| 05 a 08 | Composición, directivas, pipes y servicio | Publicado; [evaluación](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) |
 | 09 a 11 | Ciclo de vida y navegación | Pendiente |
 | 12 a 15 | Formularios, datos y estados | Pendiente |
 | 16 a 18 | Organización, rendimiento y mantenimiento | Pendiente |

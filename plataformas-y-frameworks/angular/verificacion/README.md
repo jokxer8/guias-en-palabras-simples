@@ -13,3 +13,7 @@ python3 -B verificacion/verificar_modelo_03_04.py
 ## Módulo 2 en desarrollo · 30 de diciembre de 2026
 
 `python3 -B verificacion/verificar_modelo_05_06.py` extrae de los bloques literales las entradas, receptores, emisión, operaciones de señal y reglas de host. Contrasta 17 casos documentales: selección de dos tarjetas, cambio de entrada, valores fijos incorrectos en emisor/receptor/estado y restauración, alternancia desde ambos estados, mutación de clase/atributo/operación, nombre y foco declarado. No sustituye una compilación TypeScript ni la ejecución de Angular, DOM, interacción con teclado o lector de pantalla. No se instaló ninguna herramienta.
+
+## Módulo 2 · Cierre 31 de diciembre de 2026
+
+`python3 -B verificacion/verificar_modelo_07_08.py`: extracción de la función vista literal, con eliminación de anotaciones de tipos de su firma para ejecutar exclusivamente JavaScript. 11 procesos Node (5 correctos, 3 mutantes detectados y 3 restauraciones). Detectan exclusión del límite, desempate ausente y orden original modificado. Ocho contrastes documentales independientes de saldo y proveedor: interior, igualdad, impar, ausencia de guarda y estado divergente. No acreditan compilación TypeScript, Angular, DI, pipes, navegador ni observación educativa. No se instalaron herramientas.

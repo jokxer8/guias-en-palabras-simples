@@ -59,3 +59,23 @@ Si fallaste, vuelve al concepto anterior y cambia un dato antes de volver a comp
 - 24 h: clase presente y aria-pressed="true"; reflejan la entrada actual.
 - 7 días: desde false, true, false, true; clase presente, ausente, presente y atributo true, false, true. Nombre Marcar constante.
 - 30 días: con false el contorno no debería aplicarse (la clase fija true lo deja). Recupera lectura de la entrada en el enlace de clase; con true la clase reaparece. El atributo representa estado en los dos casos y no sustituye el contraste visual. Comprueba ambos, no solo true.
+
+<a id="capitulo-07"></a>
+
+## Capítulo 07
+
+[Regresa al capítulo](../capitulos/07-pipes-filtros-y-ordenamiento.md).
+
+- 24 h: vista 8 COCO; fuente 8,1.
+- 7 días: claves 4,2,9; fuente 9,2,4.
+- 30 días: con sort original, fuente 3,7. Recupera [...lista].sort(...) para devolver 3,7 y conservar 7,3; comprueba ambos arreglos.
+
+<a id="capitulo-08"></a>
+
+## Capítulo 08
+
+[Regresa al capítulo](../capitulos/08-servicios-e-inyeccion.md).
+
+- 24 h: ambas 4,3,2,1.
+- 7 días: ambas 3,1,1; botón inactivo desde 1.
+- 30 días: retira proveedor local; las dos vistas leen la raíz desde inicio de una sesión nueva. Alterna tres consumos de uno desde 3 y un intento posterior: 3,2,1,0,0 en ambas.

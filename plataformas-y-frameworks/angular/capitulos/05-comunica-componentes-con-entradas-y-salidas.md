@@ -86,7 +86,7 @@ Registra [autonomía 0–4](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#a-
 - **7 días:** dos tarjetas con IDs numéricos 5 y 8; padre carga segunda con 12 antes de pulsarla. Contrasta valor de entrada, selección anterior y nueva salida.
 - **30 días:** un padre usa `(elegido)="guardar('A')"` en dos tarjetas A y B; la hija emite nombre(). Propón cambio mínimo y una prueba que detecta el fallo, incluso si ambas etiquetas visibles son correctas.
 
-[Rectifica repasos individuales](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-05). El módulo 2 (05–08) sigue en desarrollo; su recuperación acumulativa empieza al finalizarlo.
+[Rectifica repasos individuales](../practicas/RECTIFICA-REPASOS-INDIVIDUALES.md#capitulo-05). El módulo 2 (05–08) cierra en [08](08-servicios-e-inyeccion.md); su recuperación acumulativa empieza al finalizarlo.
 
 **Fuentes primarias:** [entradas](https://angular.dev/guide/components/inputs), [salidas](https://angular.dev/guide/components/outputs), [componentes](https://angular.dev/guide/components), consultadas 30/12/2026. **Verificación y evidencia:** contraste documental de datos, eventos y estados. **Pendiente:** compilación y ejecución Angular, navegador y observación con estudiantes.
 
