@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Tres decisiones de un ámbito</title><desc id="descripcion">Editar ficha.estado en un objeto heredado afecta a padre e hijo; watch distingue valor anterior y nuevo; emit sube y broadcast baja en la jerarquía.</desc>
+<rect width="760" height="450" rx="20" fill="#0e2236"/>
+<g font-family="system-ui,sans-serif" fill="#f7f4e9">
+<text x="38" y="51" font-size="27" font-weight="700">Ámbito, cambios y mensajes</text>
+<rect x="38" y="79" width="684" height="104" rx="12" fill="#17463c"/>
+<text x="58" y="113" font-size="23" font-weight="700">Objeto compartido</text>
+<text x="58" y="155" font-size="21">Padre → ficha.estado ← Hijo</text>
+<rect x="38" y="196" width="684" height="104" rx="12" fill="#21415b"/>
+<text x="58" y="231" font-size="23" font-weight="700">Watch durante digest</text>
+<text x="58" y="273" font-size="21">Listo → Pausa: cambio; Pausa → Pausa: no.</text>
+<rect x="38" y="313" width="684" height="102" rx="12" fill="#17463c"/>
+<text x="58" y="348" font-size="23" font-weight="700">Eventos: ruta del mensaje</text>
+<text x="58" y="389" font-size="21">Padre ↑ emit · broadcast ↓ Hijo</text>
+<text x="38" y="440" font-size="18">Notificar no significa editar un dato.</text></g></svg>

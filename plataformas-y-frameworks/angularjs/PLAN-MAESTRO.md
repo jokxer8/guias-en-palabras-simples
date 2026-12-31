@@ -2,7 +2,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**6 publicados · 16 pendientes.** Lectura de legado desde cero; no instalación ni nuevos sistemas públicos con AngularJS.
+**8 publicados · 14 pendientes.** Lectura de legado desde cero; no instalación ni nuevos sistemas públicos con AngularJS.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -12,8 +12,8 @@
 | 04 | [Lee directivas de presentación e interacción](capitulos/04-lee-directivas-de-presentacion-e-interaccion.md) | Predecir qué se muestra y qué cambia por acción. | 4,5,26 | Publicado |
 | 05 | [Clases, estilos, opciones y plantillas](capitulos/05-clases-estilos-opciones-y-plantillas.md) | Identificar estado visual y mantener legibilidad. | 4,25,27,28 | Publicado |
 | 06 | [Directivas personalizadas y ngModelController](capitulos/06-directivas-personalizadas-y-ngmodelcontroller.md) | Leer el contrato de una directiva sin cargar una dependencia externa. | 6,13 | Publicado |
-| 07 | Filtros y funciones auxiliares | Distinguir transformación de presentación y dato original. | 9,10,12,34 | Pendiente |
-| 08 | Scope, digest, watch, enlaces y eventos | Rastrear qué ámbito contiene un dato y cuándo cambia la vista. | 7,21,35,36 | Pendiente |
+| 07 | [Filtros y funciones auxiliares](capitulos/07-filtros-y-funciones-auxiliares.md) | Distinguir transformación de presentación y dato original. | 9,10,12,34 | Publicado |
+| 08 | [Scope, digest, watch, enlaces y eventos](capitulos/08-scope-digest-watch-enlaces-y-eventos.md) | Rastrear qué ámbito contiene un dato y cuándo cambia la vista. | 7,21,35,36 | Publicado |
 | 09 | Servicios, factories y constantes | Separar funciones compartidas de controladores. | 11,17,18 | Pendiente |
 | 10 | Inyección, providers y decoradores | Explicar cómo se obtiene una dependencia. | 20,30,31 | Pendiente |
 | 11 | Datos compartidos y bindings @, <, =, & | Distinguir entrada, salida y referencia compartida. | 22,29 | Pendiente |
@@ -33,7 +33,7 @@
 
 - 01–02 → [módulo 1: reconocer y rastrear](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1), [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - 03–06 → [módulo 2: componentes y directivas](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2), [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
-- 07–11 → módulo 3 (pendiente): estado, servicios y comunicación.
+- 07–11 → módulo 3 (en curso, 07–08 publicados): estado, servicios y comunicación; evaluación tras concluir 11.
 - 12–15 → módulo 4 (pendiente): formularios, rutas y datos simulados.
 - 16–19 → módulo 5 (pendiente): mantenimiento y migración.
 - 20–22 → prácticas integradoras de dificultad creciente, pendientes, con pistas y rectificaciones separadas.

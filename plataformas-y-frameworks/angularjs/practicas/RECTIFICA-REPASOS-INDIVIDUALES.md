@@ -59,3 +59,23 @@
 - 24 h: con ng-model satisface dependencia; sin él no. El contrato no especifica transformación.
 - 7 días: parser, modelo inicial r4 y posterior S5; formatter, modelo inicial r4, vista inicial R4 y modelo posterior s5.
 - 30 días: sustituye formatter por parser; modelo j2/h3 en original y J2/H3 en reparado, nota Sin cambio. Ensayo independiente de nota «otro»: código k1 permanece y nota otro. No deducir que la escritura visible cambió a mayúsculas.
+
+<a id="capitulo-07"></a>
+
+## Capítulo 07
+
+[Regresa al capítulo 07](../capitulos/07-filtros-y-funciones-auxiliares.md).
+
+- 24 h: r4, t9 como presentaciones; originales R4 y T9.
+- 7 días: por contenido Norte, prenorte y norte; con :true solo norte; lista original conserva tres.
+- 30 días: parser desde vista hacia modelo que devuelve mayúsculas (06); filtro que añade prefijo para presentar (07). Inicial modelo a4/presentación ID:a4, después de editar b7 modelo B7/presentación ID:B7; en ensayo c8, C8/ID:C8. El modelo no guarda ID:.
+
+<a id="capitulo-08"></a>
+
+## Capítulo 08
+
+[Regresa al capítulo 08](../capitulos/08-scope-digest-watch-enlaces-y-eventos.md).
+
+- 24 h: x local padre 2, hijo 5; con objeto compartido ambos ficha.x=5.
+- 7 días: inicial A/A cuenta 0; B/A cuenta 1; B repetido no activa listener, sigue 1; C/B cuenta 2.
+- 30 días: ficha compartida n2 en P/Q/S; vista de P N2. Emit desde Q notifica Q y P, no S; mensajes Q/P n2 y S sin mensaje. Con ficha propia antes de editar: P/S conservan m1, Q n2, vista P M1; mensaje sigue llegando a Q/P y no a S. El evento comunica pero no cambia ficha.
