@@ -82,7 +82,7 @@ Trabajas con copia limpia de los dos archivos: (7,2) y (2,2). Prueba tipo incorr
 
 [Ver pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 
-**Módulo 4 en desarrollo:** todavía no concluye; la evaluación acumulativa comenzará después del capítulo 15. Resuelve los repasos individuales con lo aprendido hasta aquí.
+**Módulo 4:** al terminar 15, accede a la [evaluación acumulativa](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4). Resuelve tus repasos individuales desde ahora; el reloj del módulo comienza al cerrarlo.
 
 **Comprobación editorial 3.2:** consulta [evidencia de la tanda](../VALIDACION-2026-12-30.md) para distinguir diseño, pruebas y límites; validación con estudiantes pendiente.
 

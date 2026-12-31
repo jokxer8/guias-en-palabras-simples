@@ -47,3 +47,13 @@ Vuelve a resolver un caso del módulo en 7 días y uno nuevo en 30 días. No se 
 Si te atascas, usa las [pistas graduales del módulo 3](EVALUACIONES-PISTAS.md) una por una y registra la ayuda.
 
 Aplica los siete criterios discretos de la rúbrica y el umbral orientativo 80/100 además de todos los esenciales; registra autonomía 0–4 por separado, no califiques ejecución faltante.
+
+<a id="modulo-4"></a>
+
+## Módulo 4 · Capítulos 13–15
+
+[Regresar al capítulo 15](../capitulos/15-depuracion-y-pruebas.md) · [Refuerzo desde 13](../capitulos/13-compilacion-y-panorama-web.md) · [Rúbrica de 100 puntos](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Pistas](EVALUACIONES-PISTAS.md#modulo-4) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-4) · [Continuación](../capitulos/16-practicas-faciles.md).
+
+Un club presenta reservas en una página. Reutiliza Ficha y conEtiqueta del capítulo 14; crea fichas con valores 0 y 6 y distingue total de etiqueta. Cambia solo etiqueta a "Reservas: " y comprueba ambos totales. Razona un elemento de página con id resumen presente y otro ausente: el capítulo 13 enseña getElementById y guardia null; escribe cómo mostrar la etiqueta sin acceder al elemento ausente. Una regla acepta 1–6 reservas inclusive: diseña pruebas para 0,1,4,6,7 y detecta el mutante <6. Explica por qué un decorador que duplica total no sirve y por qué tsc debe comprobar tipos antes de ejecutar JS; no requiere decorador real, empaquetador ni navegador. Entrega predicciones, decisiones y estados; ayuda permitida documentación oficial, no clave. Repasos al cierre: 24 h ficha ampliada de 3; 7 días elemento ausente con ficha de 0; 30 días límite 2–4 y datos 1,2,3,4,5, decide prueba de compilación independiente.
+
+**Criterios esenciales:** resuelve cada caso indicado, incluye decisiones, caso defectuoso y restaurado, sin datos ocultos ni afirmaciones de ejecución no efectuada. Aplica rúbrica 80/100 orientativo más esenciales; registra autonomía 0–4 por separado y entorno.

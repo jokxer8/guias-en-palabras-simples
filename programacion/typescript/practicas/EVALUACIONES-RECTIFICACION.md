@@ -103,3 +103,16 @@ Para repetir, usa E,2,true y F,4,false con tarifa 4 y el selector en ambos estad
 La firma de tarifa es export function tarifa(n:number):number;. Usa import { tarifa } from "../lib/tarifa.js"; enum Estado { Abierto = "abierto", Cerrado = "cerrado" }; en cobrar primero if (estado === Estado.Cerrado) return "cerrado"; luego if (n === null) return "sin dato"; finalmente return String(tarifa(n)). Cinco salidas: "2", "14", "sin dato", "cerrado", "cerrado". Si usas !n, pierdes cero; si pruebas null antes de Cerrado, el último caso falla. tarifa("4") contradice el contrato, no genera salida nueva; omitir +2 da "0" y "12" sin romper el tipo. Restaura y verifica. Repasos: 8, luego 1 y 9, y comprobar typeof de la salida JS frente a la firma en .d.ts. Reintenta (1,Abierto)→5 y (0,Cerrado)→cerrado.
 
 </details>
+
+<a id="modulo-4"></a>
+
+## Módulo 4
+
+[Regresar al enunciado](EVALUACIONES-ACUMULATIVAS.md#modulo-4) · [Revisar 15](../capitulos/15-depuracion-y-pruebas.md).
+
+<details>
+<summary>Rectificación razonada, después del intento</summary>
+
+Totales 0 y 6, etiquetas iniciales Pendientes: 0 y Pendientes: 6, después Reservas: 0 y Reservas: 6. Solo asigna textContent si el elemento no es null. Regla false,true,true,true,false; mutante falla 6, restaura <=. Decorador de doble altera resultado para 6, no para 0: mixin de presentación basta. Un programa con tipo correcto puede fallar regla, y ejecutar Node sin tsc no prueba tipos. Repasos: Reservas: 3 (o etiqueta inicial si no cambió); elemento ausente no se modifica y total sigue 0; false,true,true,true,false, diagnóstico de tipo separado. Reintenta fichas 2 y 8; comprueba etiqueta nueva y total, y elemento presente/ausente.
+
+</details>
