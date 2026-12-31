@@ -29,3 +29,37 @@ Organiza una tabla con dos coordenadas, dos residuos, áreas por intervalo, índ
 Para comparar la señal usa k = índice menos uno; frecuencia = k por Fs dividido por N. Para el caudal anota cada intervalo como (altura inicial + altura final) por ancho / 2. Completa tus cálculos y elige el máximo sin consultar la respuesta.
 
 </details>
+
+<a id="modulo-4"></a>
+
+## Módulo 4
+
+[Enunciado](EVALUACIONES-ACUMULATIVAS.md#modulo-4) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-4)
+
+<details>
+<summary>Pista 1</summary>
+
+Recupera tabla por etiqueta, retorno de clase de valor y frontera.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+¿Cuántas filas K son válidas aunque una sea cero?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Organiza suma/recuento, estado antes/después y resultados de tres alertas.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Completa depósito = depósito.agregar(…) por cada sala; prueba alertas sobre los tres estados indicados.
+
+</details>

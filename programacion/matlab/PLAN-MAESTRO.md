@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**14 publicados · 4 pendientes.** No necesitas conocimientos previos.
+**16 publicados · 2 pendientes.** No necesitas conocimientos previos.
 
 Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https://goalkicker.com/MATLABBook/) de 2018; números de referencia en la última columna. Se contrasta con la [documentación oficial](https://www.mathworks.com/help/matlab/). Los ejemplos y diagramas son originales; las tecnologías históricas se distinguen de las prácticas actuales.
 
@@ -22,8 +22,8 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 | 12 | [Fourier y ecuaciones diferenciales](capitulos/12-fourier-y-ecuaciones-diferenciales.md) | Reconocer frecuencias y una solución numérica básica. | Publicado | 18–19 |
 | 13 | [Archivos, agrupación y datos grandes](capitulos/13-archivos-agrupacion-y-datos-grandes.md) | Agrupar una tabla e inspeccionar tamaños. | Publicado | 22–23 |
 | 14 | [Objetos, interfaces, MEX y puertos](capitulos/14-objetos-interfaces-mex-y-puertos.md) | Distinguir objeto e interfaz; MEX y puertos como panorama. | Publicado | 9, 24, 28, 31 |
-| 15 | Diagnóstico, rendimiento y buenas prácticas | Medir tiempos y explicar límites; finanzas y paralelismo como panorama; evitar API no documentadas. | Pendiente | 17, 25–27, 29–30, 32–33 |
-| 16 | Prácticas fáciles | Resolver problemas de cálculos, índices y variables. | Pendiente | Síntesis 01–05 |
+| 15 | [Diagnóstico, rendimiento y buenas prácticas](capitulos/15-diagnostico-rendimiento-y-buenas-practicas.md) | Medir tiempos y explicar límites; finanzas y paralelismo como panorama; evitar API no documentadas. | Publicado | 17, 25–27, 29–30, 32–33 |
+| 16 | [Prácticas fáciles](capitulos/16-practicas-faciles.md) | Resolver problemas de cálculos, índices y variables. | Publicado | Síntesis 01–05 |
 | 17 | Prácticas intermedias | Combinar decisiones, funciones, tablas y gráficas. | Pendiente | Síntesis 06–13 |
 | 18 | Prácticas avanzadas | Entregar un informe numérico reproducible. | Pendiente | Síntesis 14–15 |
 
@@ -43,6 +43,7 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 | 01–04 · [cierre](capitulos/04-decisiones-y-ciclos.md) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | [Siguiente tramo](capitulos/05-funciones-y-ayuda.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 01](capitulos/01-entorno-y-primer-calculo.md). |
 | 05–08 · [cierre](capitulos/08-graficas-2d-y-subgraficas.md) | [Módulo 2](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) | [Siguiente tramo](capitulos/09-transformaciones-imagenes-y-graficos-3d.md) si puedes explicar y resolver; si no, refuerza desde [el capítulo 05](capitulos/05-funciones-y-ayuda.md). |
 | 09–12 · [cierre](capitulos/12-fourier-y-ecuaciones-diferenciales.md) | [Módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) | [Siguiente tramo](capitulos/13-archivos-agrupacion-y-datos-grandes.md) si puedes explicar y resolver; si no, refuerza desde [09](capitulos/09-transformaciones-imagenes-y-graficos-3d.md). |
+| 13–15 · [cierre](capitulos/15-diagnostico-rendimiento-y-buenas-practicas.md) | [Módulo 4](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4) | [Prácticas finales](capitulos/16-practicas-faciles.md) si puedes explicar y resolver; si no, refuerza desde [13](capitulos/13-archivos-agrupacion-y-datos-grandes.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
 
@@ -55,3 +56,5 @@ El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance public
 **29/12/2026 · 3.2:** 11–12 publicados; módulo 3 cerrado editorialmente. Consulta [evidencia de la tanda](VALIDACION-2026-12-29.md).
 
 **30/12/2026 · 3.2:** 13–14 publicados; módulo 4 en desarrollo (cierra en 15). [Registro de evidencia](VALIDACION-2026-12-30.md).
+
+**31/12/2026 · 3.2:** 15–16 publicados; módulo 4 cerrado editorialmente y práctica fácil disponible. [Registro de evidencia](VALIDACION-2026-12-31.md).

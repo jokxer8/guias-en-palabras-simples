@@ -43,3 +43,16 @@ Para repetir, usa solicitudes [8 2 8], confirmadas [2 8], duraciones [0 5 7], co
 Giros [3;2] y [-3;-2]. Resolver A\b da [2;3] para [7;11] y [4;1] para [9;7], sustituye cada fila. Estimación en 1 original 2; área 4+9=13 L. Con t=[0 1 5], instante 1 es medición 0; área 2+12=14. trapz(q) daría 5 independientemente del tiempo. FFT magnitudes [0 4 0] y [0 0 8]; índices 2 y 3, frecuencias 1 y 2 Hz. ODE 4→10 y 4→2. No basta que un giro funcione para un solo signo. Repaso: área 4+6=10; giro [-4;1]; FFT [8 0 0] componente constante, estado 2→2. Reintenta t=[0 3 5], q=[4 0 6]: área 6+6=12 y q(1)=8/3.
 
 </details>
+
+<a id="modulo-4"></a>
+
+## Módulo 4
+
+[Regresar al enunciado](EVALUACIONES-ACUMULATIVAS.md#modulo-4) · [Revisar 15](../capitulos/15-diagnostico-rendimiento-y-buenas-practicas.md).
+
+<details>
+<summary>Rectificación razonada, después del intento</summary>
+
+K suma 12 en tres filas, L suma 3 en una; depósitos K=14 y L=12 tras guardar retornos. Alertas 13,14,15: false,true,true; > falla en 14. Sin reasignación K seguiría 2, L 9. No se necesita MEX ni puerto; comprueba equivalencia antes de timeit. Repasos: K 6 y 2 filas; 5 y 9; alerta false,true,true. Reintenta filas K,1; L,2; K,3: K4 en dos filas, L2 en una, depósitos 6 y 11 si mismos iniciales; usa límite 6 para discriminar.
+
+</details>

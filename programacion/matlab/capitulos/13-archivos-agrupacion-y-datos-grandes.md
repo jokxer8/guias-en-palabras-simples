@@ -75,7 +75,7 @@ Datos de dos lotes: lote 1 R,2; R,8; S,6. Lote 2 R,5; S,4; S,2. Calcula totales,
 
 [Ver pistas](../practicas/13-pistas.md) · [Rectifica tu solución](../practicas/13-rectifica-tu-solucion.md)
 
-**Módulo 4 en desarrollo:** todavía no concluye; la evaluación acumulativa comenzará después del capítulo 15. Resuelve los repasos individuales con lo aprendido hasta aquí.
+**Módulo 4:** al terminar 15, accede a la [evaluación acumulativa](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4). Resuelve tus repasos individuales desde ahora; el reloj del módulo comienza al cerrarlo.
 
 **Comprobación editorial 3.2:** consulta [evidencia de la tanda](../VALIDACION-2026-12-30.md) para distinguir diseño, pruebas y límites; validación con estudiantes pendiente.
 
