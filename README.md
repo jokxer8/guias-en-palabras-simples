@@ -2,6 +2,8 @@
 
 # En palabras simples
 
+**Guías educativas** · [Mapa de proyectos Jokxer](https://github.com/jokxer8/jokxer8/blob/main/docs/MAPA-DE-PROYECTOS.md) · [Practicar con código](https://github.com/jokxer8/laboratorio-desarrollo-practico) · [Trabajos académicos](https://github.com/jokxer8/soluciones-programacion-academica)
+
 Guías gratuitas en español para aprender tecnología desde cero. Aquí comprendes, predices, practicas y construyes una solución propia; el propósito es lograr autonomía, no acumular capítulos.
 
 **En palabras simples 3.2** · [Metodología educativa](docs/educacion/METODOLOGIA-EDUCATIVA.md) · [Niveles de competencia](docs/educacion/NIVELES-DE-COMPETENCIA.md) · [Auditoría y seguimiento](docs/educacion/AUDITORIA-PEDAGOGICA.md). El catálogo evoluciona de la estructura 3.0 y la revisión 3.1 a una metodología que prueba errores plausibles, acompaña la dificultad y separa la evidencia técnica del aprendizaje. [Documentación educativa](docs/educacion/README.md). [Registro por capítulo](docs/educacion/revision-integral-2026-12-27/README.md) · [Evaluaciones por guía](docs/educacion/INDICE-EVALUACIONES.md).
