@@ -68,6 +68,7 @@ Estos documentos explican qué se encontró, qué se cambió y qué pudo verific
 | Documento complementario | Qué contiene y cómo utilizarlo |
 |---|---|
 | [PUBLICACION-2026-12-29.md](PUBLICACION-2026-12-29.md) | Segunda tanda 3.2: veinte capítulos, ocho cierres, pruebas, contrastes y límites. |
+| [PUBLICACION-2027-01-01.md](PUBLICACION-2027-01-01.md) | Quinta tanda 3.2: dieciséis capítulos, cinco cierres editoriales y evidencia delimitada. |
 | [PUBLICACION-2026-12-31.md](PUBLICACION-2026-12-31.md) | Cuarta tanda 3.2: veinte capítulos, cierre editorial EF6 y evidencia técnica delimitada. |
 | [PUBLICACION-2026-12-30.md](PUBLICACION-2026-12-30.md) | Tercera tanda 3.2: veinte capítulos, cuatro cierres, pruebas y límites. |
 | [PUBLICACION-2026-12-28.md](PUBLICACION-2026-12-28.md) | Primera publicación ordinaria 3.2: capacidades, casos discriminantes, pruebas técnicas y límites. |
