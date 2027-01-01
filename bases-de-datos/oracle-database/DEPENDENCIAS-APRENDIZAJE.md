@@ -28,4 +28,8 @@ Esta matriz identifica los conceptos protagonistas (A, dominio esperado) por cap
 | Contexto, SQL dinámico y permisos | [15](capitulos/15-contexto-sql-dinamico-enlaces-y-permisos.md) (piezas, ejemplo y retos) | A: capítulos previos de la ruta; B: casos ficticios completos; C: operación real; D: tramos siguientes. | [Módulo 4](evaluaciones/EVALUACIONES.md#módulo-4); diseño documental, ejecución pendiente. |
 | Data Pump y recuperación: panorama | [16](capitulos/16-data-pump-y-recuperacion.md) (piezas, ejemplo y retos) | A: capítulos previos de la ruta; B: casos ficticios completos; C: operación real; D: tramos siguientes. | [Módulo 4](evaluaciones/EVALUACIONES.md#módulo-4); diseño documental, ejecución pendiente. |
 
+| Práctica fácil: catálogo y consultas | [17](capitulos/17-practica-facil-catalogo-y-consultas.md) (piezas, ejemplo y retos) | A: capítulos anteriores; B: datos ficticios completos; C: operación real. | [Rectificación y contraprueba](practicas/17-rectifica-tu-solucion.md#contraprueba-de-diseño); ejecución pendiente. |
+
+| Práctica intermedia: reglas y PL/SQL | [18](capitulos/18-practica-intermedia-reglas-y-plsql.md) (piezas, ejemplo y retos) | A: capítulos anteriores; B: datos ficticios completos; C: operación real. | [Rectificación y contraprueba](practicas/18-rectifica-tu-solucion.md#contraprueba-de-diseño); ejecución pendiente. |
+
 Los conceptos de los capítulos posteriores al último publicado permanecen en el Plan Maestro (D). Los motores/instalaciones de práctica, clientes y datos preparados son auxiliares B; las optimizaciones o técnicas no enseñadas aquí son C, no requisitos. La revisión de estos protagonistas no equivale a una auditoría exhaustiva de todas las dependencias sintácticas.

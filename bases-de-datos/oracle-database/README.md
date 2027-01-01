@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 16 de 19 capítulos publicados.
+**Estado:** En desarrollo · 18 de 19 capítulos publicados.
 
 Consulta y construye con el motor Oracle.
 
@@ -19,7 +19,7 @@ Utiliza Oracle Database Free de laboratorio ya configurado y una cuenta autoriza
 
 [Abre el primer capítulo](capitulos/01-instancia-servicio-esquema-y-conexion.md).
 
-**Último capítulo:** [16 · Data Pump y recuperación: panorama](capitulos/16-data-pump-y-recuperacion.md).
+**Último capítulo:** [18 · Práctica intermedia: reglas y PL/SQL](capitulos/18-practica-intermedia-reglas-y-plsql.md).
 
 ## Tu ruta de aprendizaje
 
@@ -47,7 +47,7 @@ Diferenciar instancia, base, servicio y esquema; aprender dónde introducir una 
 
 ## Qué viene después
 
-Las tres prácticas integradoras 17–19. La ejecución real sigue pendiente.
+Las prácticas fácil e intermedia (17–18) están publicadas; falta la avanzada 19. La ejecución del motor sigue pendiente.
 
 [Libro y recorrido](PLAN-MAESTRO.md) · [Documentación oficial](https://docs.oracle.com/en/database/)
 
