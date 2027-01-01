@@ -1,6 +1,6 @@
 # 08 · Servicios e inyección de dependencias
 
-[← Capítulo 07](07-pipes-filtros-y-ordenamiento.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 09 · Ciclo de vida, limpieza y resize
+[← Capítulo 07](07-pipes-filtros-y-ordenamiento.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 09](09-ciclo-de-vida-limpieza-y-resize.md)
 
 Dos mostradores administran el mismo turno. Si cada pantalla guarda su propia cantidad de fichas, una puede entregarlas mientras la otra sigue mostrando el valor anterior.
 
@@ -83,6 +83,8 @@ Registra [autonomía 0–4](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#a-
 
 ## Cierre del módulo 2
 
-Resuelve la [evaluación específica](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) de composición, semántica de host, vista derivada y responsabilidad compartida. Consulta capítulos 05–08; registra predicción y ayudas usadas. [Rúbrica sobre 100](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#b-evaluación-acumulativa-100-puntos), distinta de autonomía. [Rectificación específica](../practicas/EVALUACIONES-RECTIFICACION.md#modulo-2) tras intentar. Refuerza [composición](05-comunica-componentes-con-entradas-y-salidas.md) y [orden](07-pipes-filtros-y-ordenamiento.md) antes de continuar 09 cuando se publique ([Plan](../PLAN-MAESTRO.md)).
+Resuelve la [evaluación específica](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) de composición, semántica de host, vista derivada y responsabilidad compartida. Consulta capítulos 05–08; registra predicción y ayudas usadas. [Rúbrica sobre 100](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#b-evaluación-acumulativa-100-puntos), distinta de autonomía. [Rectificación específica](../practicas/EVALUACIONES-RECTIFICACION.md#modulo-2) tras intentar. Refuerza [composición](05-comunica-componentes-con-entradas-y-salidas.md) y [orden](07-pipes-filtros-y-ordenamiento.md) antes de continuar [09](09-ciclo-de-vida-limpieza-y-resize.md).
 
 **Fuentes primarias:** [inyección](https://angular.dev/guide/di), [servicios](https://angular.dev/guide/di/creating-and-using-services), consultadas 31/12/2026. **Verificación:** [evidencia documental y contraste de modelos](../verificacion/README.md), no ejecución Angular, DI, DOM ni observación educativa.
+
+[Anterior: 07](07-pipes-filtros-y-ordenamiento.md) · [Siguiente: 09](09-ciclo-de-vida-limpieza-y-resize.md)
