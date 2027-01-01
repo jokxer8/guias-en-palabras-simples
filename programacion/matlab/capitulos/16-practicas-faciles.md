@@ -1,6 +1,6 @@
 # 16 · Prácticas fáciles
 
-[← Capítulo 15](15-diagnostico-rendimiento-y-buenas-practicas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas intermedias
+[← Capítulo 15](15-diagnostico-rendimiento-y-buenas-practicas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 17 · Prácticas intermedias](17-practicas-intermedias.md)
 
 **Meta:** Combinar cálculos, selección de celdas, condiciones y funciones simples sin copiar el caso guiado.
 
@@ -63,12 +63,12 @@ Define función costo(unidades,precio) y calcula dos compras independientes (3,8
 
 [Ver pistas](../practicas/16-pistas.md) · [Rectifica tu solución](../practicas/16-rectifica-tu-solucion.md)
 
-**Práctica final fácil:** revisión de los capítulos 01–05; no abre otro módulo. Registra tus resultados antes de avanzar a 17, todavía pendiente. Retoma la [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) si fallan fundamentos.
+**Práctica final fácil:** revisión de los capítulos 01–05; no abre otro módulo. Registra tus resultados antes de avanzar a [17](17-practicas-intermedias.md). Retoma la [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) si fallan fundamentos.
 
 **Comprobación editorial 3.2:** [registro de evidencia](../VALIDACION-2026-12-31.md); evaluación de estudiantes pendiente.
 
 Fuentes: [Matrices](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html) · [Funciones](https://www.mathworks.com/help/matlab/ref/function.html).
 
-[← Capítulo 15](15-diagnostico-rendimiento-y-buenas-practicas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas intermedias
+[← Capítulo 15](15-diagnostico-rendimiento-y-buenas-practicas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 17 · Prácticas intermedias](17-practicas-intermedias.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 explico y adapto. Registra ejecución pendiente aparte. [Rúbrica acumulativa](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md).
