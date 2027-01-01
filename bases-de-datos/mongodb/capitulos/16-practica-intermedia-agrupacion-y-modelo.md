@@ -1,6 +1,6 @@
 # 16 · Práctica intermedia: agrupación y modelo
 
-[← Capítulo 15](15-practica-facil-consulta-un-catalogo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Práctica avanzada: recuperación y permisos
+[← Capítulo 15](15-practica-facil-consulta-un-catalogo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practica-avanzada-recuperacion-y-permisos.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -72,4 +72,4 @@ Consulta las claves de recuperación después del intento.
 
 [group](https://www.mongodb.com/docs/manual/reference/operator/aggregation/group/) · [sort](https://www.mongodb.com/docs/manual/reference/operator/aggregation/sort/) · [bulkWrite](https://www.mongodb.com/docs/manual/reference/method/db.collection.bulkWrite/)
 
-[← Capítulo 15](15-practica-facil-consulta-un-catalogo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Práctica avanzada: recuperación y permisos
+[← Capítulo 15](15-practica-facil-consulta-un-catalogo.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practica-avanzada-recuperacion-y-permisos.md)

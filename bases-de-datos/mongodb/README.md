@@ -4,7 +4,7 @@
 
 [← Bases de datos](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 16 de 17 capítulos publicados.
+**Estado:** Completado · 17 de 17 capítulos publicados.
 
 Organiza información en documentos.
 
@@ -19,7 +19,7 @@ Una instancia Community de laboratorio ya disponible en tu equipo, cliente mongo
 
 [Abre el primer capítulo](capitulos/01-documentos-colecciones-y-conexion-local.md).
 
-**Último capítulo:** [16 · Práctica intermedia: agrupación y modelo](capitulos/16-practica-intermedia-agrupacion-y-modelo.md).
+**Último capítulo:** [17 · Práctica avanzada: recuperación y permisos](capitulos/17-practica-avanzada-recuperacion-y-permisos.md).
 
 ## Tu ruta de aprendizaje
 
@@ -47,13 +47,13 @@ Distinguir motor, cliente, base, colección y documento. Identificar versión y 
 
 ## Qué viene después
 
-Las prácticas fácil e intermedia (15–16) ya están publicadas; falta la avanzada 17. La ejecución del motor sigue pendiente.
+Las tres prácticas integradoras están publicadas; la ejecución del motor sigue pendiente.
 
 [Libro y recorrido](PLAN-MAESTRO.md) · [Documentación oficial](https://www.mongodb.com/docs/manual/)
 
 ## Evaluaciones acumulativas 3.0
 
-[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08, 09–12, 13–14. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08, 09–12, 13–14. Las prácticas finales 15–17 integran las capacidades de los cuatro módulos y mantienen sus propias rectificaciones.
 
 ## Recorrido recomendado de aprendizaje 3.2
 

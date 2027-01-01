@@ -22,18 +22,18 @@ El [índice del libro de referencia](https://goalkicker.com/MongoDBBook/) orient
 | 14 | [Copia, restauración y actualización](capitulos/14-copia-restauracion-y-actualizacion.md) (22–23) | Publicado |
 | 15 | [Práctica fácil: consulta un catálogo](capitulos/15-practica-facil-consulta-un-catalogo.md) (integradora) | Publicado |
 | 16 | [Práctica intermedia: agrupación y modelo](capitulos/16-practica-intermedia-agrupacion-y-modelo.md) (integradora) | Publicado |
-| 17 | Práctica avanzada: recuperación y permisos (integradora) | Pendiente |
+| 17 | [Práctica avanzada: recuperación y permisos](capitulos/17-practica-avanzada-recuperacion-y-permisos.md) (integradora) | Publicado |
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–16:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–17:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
 
 
 **Empieza aquí:** [preparación desde cero](PREPARA-TU-ENTORNO.md). Distingue la modalidad conceptual de un laboratorio autorizado. No necesitas instalar software para aprender los primeros conceptos; la ejecución sin entorno queda pendiente.
 
 ## Evaluaciones acumulativas 3.0
 
-[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08, 09–12, 13–14. Los siguientes tramos de una guía todavía en desarrollo se evaluarán al publicarse.
+[Resuelve los módulos aquí](evaluaciones/EVALUACIONES.md). Los ejercicios combinan contenidos de la secuencia publicada, con criterios y casos distintos de los ejemplos; sus soluciones permanecen separadas. No modifican la numeración ni acreditan nuevas ejecuciones. Módulos disponibles: 01–04, 05–08, 09–12, 13–14. Las prácticas finales 15–17 integran las capacidades de los cuatro módulos y mantienen sus propias rectificaciones.
 
 ## Recorrido recomendado de aprendizaje 3.2
 
