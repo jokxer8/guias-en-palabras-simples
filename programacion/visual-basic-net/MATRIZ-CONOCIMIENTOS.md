@@ -25,6 +25,9 @@ Esta matriz identifica el núcleo obligatorio (A) de cada lección publicada y s
 | A: pruebas, esperado independiente, límite; C: reflexión/extensión. | [15](capitulos/15-pruebas-mantenimiento-y-extensiones.md#las-piezas-que-vas-a-usar) | [Retos 15](capitulos/15-pruebas-mantenimiento-y-extensiones.md#tres-retos-independientes) | [Módulo 4](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4) | 02–04,07 | 2 previsto: >= frente a > y bono único. |
 | A: texto, multiplicación y condición, repaso 01–04. | [16](capitulos/16-practicas-faciles.md#las-piezas-que-vas-a-usar) | [Retos 16](capitulos/16-practicas-faciles.md#tres-retos-independientes) | [Módulo 1](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) | 01–04 | 2 previsto: cero y cargo único, inclusión de límites. |
 
+| A: diccionario, selección, función y límites; B: consola SDK. | [17](capitulos/17-practicas-intermedias.md#las-piezas-que-vas-a-usar) | [Retos 17](capitulos/17-practicas-intermedias.md#tres-retos-independientes) | [Cierre](practicas/EVALUACIONES-ACUMULATIVAS.md#evaluacion-final) | 06–09,15 | 2 previsto: cero/ausencia, interior, repetición y suplemento único. |
+| A: estado protegido, comprobación y reporte; B: carpeta desechable y SDK. | [18](capitulos/18-practicas-avanzadas.md#las-piezas-que-vas-a-usar) | [Retos 18](capitulos/18-practicas-avanzadas.md#tres-retos-independientes) | [Cierre](practicas/EVALUACIONES-ACUMULATIVAS.md#evaluacion-final) | 08,10,15,17 | 2 previsto: rechazo no muta, independencia, archivo conservado. Modelo, ejecución pendiente. |
+
 ## Límites
 
 - B: entorno autorizado, archivo de práctica y comandos de ejecución que la lección describe. Si falta entorno, conserva evidencia documental sin certificar ejecución.
