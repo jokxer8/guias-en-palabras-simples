@@ -105,4 +105,4 @@ Autonomía 0 sin resolver · 1 con solución · 2 con pistas · 3 sin ayuda · 4
 
 Fuentes oficiales históricas: [scope](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/scope.ngdoc), [rootScope](https://github.com/angular/angular.js/blob/v1.8.3/src/ng/rootScope.js), [directivas y link](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/directive.ngdoc).
 
-**En curso:** módulo 3 (07–11); todavía faltan servicios, inyección y comunicación. Siguiente capítulo 09 según [Plan Maestro](../PLAN-MAESTRO.md).
+**En curso:** módulo 3 (07–11); todavía faltan servicios, inyección y comunicación. [Siguiente → 09 · Servicios, factories y constantes](09-servicios-factories-y-constantes.md).

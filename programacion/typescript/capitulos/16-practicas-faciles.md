@@ -1,6 +1,6 @@
 # 16 · Prácticas fáciles
 
-[← Capítulo 15](15-depuracion-y-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas intermedias
+[← Capítulo 15](15-depuracion-y-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 17 · Prácticas intermedias](17-practicas-intermedias.md)
 
 **Meta:** Resolver cálculos, listas tipadas y funciones sencillas de forma autónoma.
 
@@ -65,12 +65,12 @@ Un envío cobra 7 pesos por pieza. Define una función numérica y calcula pedid
 
 [Ver pistas](../practicas/16-pistas.md) · [Rectifica tu solución](../practicas/16-rectifica-tu-solucion.md)
 
-**Práctica final fácil:** revisión de los capítulos 01–05; no abre otro módulo. Registra tus resultados antes de avanzar a 17, todavía pendiente. Retoma la [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) si fallan fundamentos.
+**Práctica final fácil:** revisión de los capítulos 01–05; no abre otro módulo. Registra tus resultados antes de avanzar a [17](17-practicas-intermedias.md). Retoma la [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) si fallan fundamentos.
 
 **Comprobación editorial 3.2:** [registro de evidencia](../VALIDACION-2026-12-31.md); evaluación de estudiantes pendiente.
 
 Fuentes: [Tipos básicos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html) · [Funciones](https://www.typescriptlang.org/docs/handbook/2/functions.html).
 
-[← Capítulo 15](15-depuracion-y-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas intermedias
+[← Capítulo 15](15-depuracion-y-pruebas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 17 · Prácticas intermedias](17-practicas-intermedias.md)
 
 **Autoevaluación formativa (0–4):** 0 aún no resuelvo; 1 consulté solución; 2 necesité pistas; 3 resuelvo sin ayuda; 4 explico y adapto. Registra ejecución pendiente aparte. [Rúbrica acumulativa](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md).

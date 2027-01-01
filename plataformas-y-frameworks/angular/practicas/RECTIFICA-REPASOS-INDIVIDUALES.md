@@ -79,3 +79,23 @@ Si fallaste, vuelve al concepto anterior y cambia un dato antes de volver a comp
 - 24 h: ambas 4,3,2,1.
 - 7 días: ambas 3,1,1; botón inactivo desde 1.
 - 30 días: retira proveedor local; las dos vistas leen la raíz desde inicio de una sesión nueva. Alterna tres consumos de uno desde 3 y un intento posterior: 3,2,1,0,0 en ambas.
+
+<a id="capitulo-09"></a>
+
+## Capítulo 09
+
+[Regresa al capítulo](../capitulos/09-ciclo-de-vida-limpieza-y-resize.md).
+
+- 24 h: Medición 960, Medición 810, Panel retirado, ningún mensaje a 750.
+- 7 días: amplia a 510, amplia a 500, estrecha a 499, amplia a 501; tras cerrar no hay actualización a 420.
+- 30 días: quedan dos escuchas registradas; un evento produce dos mediciones aun cerrado. Añade ngOnDestroy con removeEventListener y misma función; repite y verifica cero mediciones cerradas.
+
+<a id="capitulo-10"></a>
+
+## Capítulo 10
+
+[Regresa al capítulo](../capitulos/10-rutas-navegacion-y-paginas-hijas.md).
+
+- 24 h: /sala → /sala/mapa, Exposición y Mapa; /sala/horario conserva dirección, Exposición y Horario.
+- 7 días: /sala → /sala/horario; /sala/mapa sigue Mapa; /sala/horario sigue Horario. full preserva los dos destinos explícitos.
+- 30 días: /horario lleva a NoEncontrada; cambia el enlace a /sala/horario y verifica Exposición con Horario. /horario sigue inválida, no se crea una ruta ficticia para ocultar el defecto.

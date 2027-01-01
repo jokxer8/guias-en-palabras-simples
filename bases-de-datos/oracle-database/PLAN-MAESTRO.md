@@ -22,13 +22,13 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 | 14 | [Diccionario, índices, planes y particiones](capitulos/14-diccionario-indices-planes-y-particiones.md) (5, 27–28, 33 (panorama de particiones)) | Publicado |
 | 15 | [Contexto, SQL dinámico parametrizado, enlaces y permisos](capitulos/15-contexto-sql-dinamico-enlaces-y-permisos.md) (20, 32, 42, 45) | Publicado |
 | 16 | [Data Pump y recuperación; colas y tecnologías antiguas: panorama](capitulos/16-data-pump-y-recuperacion.md) (34, 37, 40) | Publicado |
-| 17 | Práctica fácil: catálogo y consultas (integradora) | Pendiente |
-| 18 | Práctica intermedia: reglas y PL/SQL (integradora) | Pendiente |
+| 17 | [Práctica fácil: catálogo y consultas](capitulos/17-practica-facil-catalogo-y-consultas.md) (integradora) | Publicado |
+| 18 | [Práctica intermedia: reglas y PL/SQL](capitulos/18-practica-intermedia-reglas-y-plsql.md) (integradora) | Publicado |
 | 19 | Práctica avanzada: recuperación y permisos (integradora) | Pendiente |
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–16:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–18:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
 
 
 **Empieza aquí:** [preparación desde cero](PREPARA-TU-ENTORNO.md). Distingue la modalidad conceptual de un laboratorio autorizado. No necesitas instalar software para aprender los primeros conceptos; la ejecución sin entorno queda pendiente.

@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**16 publicados · 3 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
+**18 publicados · 1 pendiente.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -22,8 +22,8 @@
 | 14 | [Usa HTTP y administra recursos](capitulos/14-usa-http-y-administra-recursos.md) | Leer una respuesta HTTP de prueba gestionando recursos. | 30, 53–57 (correo, servidores y puertos como panorama) | Publicado |
 | 15 | [Protege datos y gestiona secretos](capitulos/15-protege-datos-y-gestiona-secretos.md) | Distinguir un hash moderno de una contraseña y de SHA-1 histórico. | 49, 50 (SHA-1 histórico) | Publicado |
 | 16 | [Conoce interoperabilidad y extensibilidad](capitulos/16-conoce-interoperabilidad-y-extensibilidad.md) | Explicar compatibilidad y límites de una API exclusiva de Windows. | 10, 11, 20, 21, 23, 27, 35 (panorama) | Publicado |
-| 17 | Prácticas fáciles | Resolver casos de biblioteca, diagnóstico y tipos con pistas separadas. | Síntesis 1–3 | Pendiente |
-| 18 | Prácticas intermedias | Combinar datos, dependencias y archivos con evidencia. | Síntesis 4–12 | Pendiente |
+| 17 | [Prácticas fáciles](capitulos/17-practicas-faciles.md) | Resolver casos de biblioteca, diagnóstico y tipos con pistas separadas. | Síntesis 1–3 | Publicado |
+| 18 | [Prácticas intermedias](capitulos/18-practicas-intermedias.md) | Combinar datos, dependencias y archivos con evidencia. | Síntesis 4–12 | Publicado |
 | 19 | Prácticas avanzadas | Entregar aplicación local con pruebas, documentación, errores y trazabilidad. | Síntesis 13–16 | Pendiente |
 
 El recorrido se inspira en el [índice público de GoalKicker](https://goalkicker.com/DotNETFrameworkBook/), con temas reorganizados por prerrequisitos y ejemplos propios. Se consulta la [documentación oficial](https://learn.microsoft.com/en-us/dotnet/framework/get-started/overview) por capítulo; los apartados históricos se marcan como panorama y no se enseñan como recomendaciones actuales. Las tres prácticas finales tendrán enunciados, pistas y soluciones en archivos separados. Las pendientes indican el orden del aprendizaje, no una fecha. La validación documental es distinta de la ejecución.

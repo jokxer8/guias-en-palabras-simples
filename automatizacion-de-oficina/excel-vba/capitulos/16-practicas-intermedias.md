@@ -1,6 +1,6 @@
 # 16 · Prácticas intermedias
 
-[← Capítulo 15](15-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas avanzadas
+[← Capítulo 15](15-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 17 · Prácticas avanzadas](17-practicas-avanzadas.md)
 
 **Meta:** Recorrer filas, distinguir visibilidad de datos y señalar todas las coincidencias sin borrar.
 
@@ -73,4 +73,4 @@ Anota predicción, procedimiento, resultados, ayuda recibida y razón de tu deci
 
 **Comprobación:** revisión documental y contrapruebas de diseño; ejecución específica pendiente. Sin observación con estudiantes. Fuentes oficiales: [Referencia 1](https://learn.microsoft.com/en-us/office/vba/api/excel.range.autofilter) · [Referencia 2](https://learn.microsoft.com/en-us/office/vba/api/excel.worksheetfunction.countif).
 
-[← Capítulo 15](15-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas avanzadas
+[← Capítulo 15](15-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 17 · Prácticas avanzadas](17-practicas-avanzadas.md)

@@ -24,6 +24,10 @@ Esta matriz identifica el núcleo obligatorio (A) de cada lección publicada y s
 | Depuración y pruebas | [15](capitulos/15-depuracion-y-pruebas.md) | [Retos 15](capitulos/15-depuracion-y-pruebas.md#prácticas-independientes) | [Módulo 4](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4) | [13](capitulos/13-compilacion-y-panorama-web.md), [14](capitulos/14-decoradores-y-mixins.md) | 2 (autonomía en este alcance): Distinguir error de tipo y de comportamiento, diseñar pruebas discriminantes y recuperar una ejecución correcta. |
 | Prácticas fáciles | [16](capitulos/16-practicas-faciles.md) | [Retos 16](capitulos/16-practicas-faciles.md#prácticas-independientes) | Práctica final fácil, [rectificación 16](practicas/16-rectifica-tu-solucion.md) | [01](capitulos/01-entorno-y-primer-programa.md), [02](capitulos/02-variables-y-tipos-basicos.md), [03](capitulos/03-arrays-tuplas-y-literales.md), [04](capitulos/04-condiciones-uniones-null-y-estrechamiento.md), [05](capitulos/05-funciones-y-retorno.md) | 2 (autonomía en este alcance): Resolver cálculos, listas tipadas y funciones sencillas de forma autónoma. |
 
+| Prácticas intermedias | [17](capitulos/17-practicas-intermedias.md) | [Retos 17](capitulos/17-practicas-intermedias.md#prácticas-independientes) | Práctica final, [rectificación 17](practicas/17-rectifica-tu-solucion.md) | [16](capitulos/16-practicas-faciles.md) | 2 (autonomía en este alcance): Combinar contratos de objetos, funciones y genéricos conservando cero y ausencia como estados distintos. |
+
+| Prácticas avanzadas | [18](capitulos/18-practicas-avanzadas.md) | [Retos 18](capitulos/18-practicas-avanzadas.md#prácticas-independientes) | Práctica final, [rectificación 18](practicas/18-rectifica-tu-solucion.md) | [17](capitulos/17-practicas-intermedias.md) | 2 (autonomía en este alcance): Entregar una regla comprobable con contrato, diagnóstico de tipos y pruebas de comportamiento separadas. |
+
 ## Límites
 
 - B: entorno autorizado, archivo de práctica y comandos de ejecución que la lección describe. Si falta entorno, conserva evidencia documental sin certificar ejecución.

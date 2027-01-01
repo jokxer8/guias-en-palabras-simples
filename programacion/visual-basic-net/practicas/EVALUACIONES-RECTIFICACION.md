@@ -83,3 +83,22 @@ Las cantidades dan False, True, True, True, False. Una regla cantidad=2 OrElse c
 - 30 días: rechaza 2, acepta 3,4,5, rechaza 6; para 5 avanza 0/5,1/5,2/5,3/5, Falló; habilita en Finally.
 
 </details>
+
+<a id="evaluacion-final"></a>
+
+## Evaluación final
+
+[Volver al encargo](EVALUACIONES-ACUMULATIVAS.md#evaluacion-final) · [Cierre](../capitulos/18-practicas-avanzadas.md)
+
+<details>
+<summary>Contrasta después del intento</summary>
+
+A True/4, False/4, True/9, False/9; B True/3, False/3, True/5. Reporte A=9 B=5. Si File.Exists devuelve True, no escribas; compara FIJO. Repite: A True/3, True/5, False/5; B False/0, True/4. Si se suma antes de validar, el rechazo de 6 en A da 10; corrige la posición de asignación y vuelve a comprobar.
+
+Recuperación: True/2, False/2, True/4.
+
+7 días: A True/2, False/2, True/6; B True/6, False/6.
+
+30 días: A True/4, False/4, True/7; B True/2, False/2. Validar antes de sumar; comprobar File.Exists, no tocar CONSERVAR.
+
+</details>

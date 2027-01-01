@@ -1,6 +1,6 @@
 # 16 · Conoce interoperabilidad y extensibilidad
 
-[← Capítulo 15](15-protege-datos-y-gestiona-secretos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas fáciles
+[← Capítulo 15](15-protege-datos-y-gestiona-secretos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practicas-faciles.md)
 
 Una aplicación antigua debe exportar un aviso a texto o pedir ayuda a un componente de Windows. No conviene que cualquier nombre escrito por un usuario haga ejecutar código nuevo. Aprenderás a leer tipos y elegir una extensión conocida sin acoplar toda la aplicación.
 
@@ -82,4 +82,4 @@ Demuestra espera y estado de recursos (13–14), elección de protección (15) y
 
 Fuentes: [Reflexión](https://learn.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/reflection) · [Interoperabilidad](https://learn.microsoft.com/en-us/dotnet/framework/interop/) · [Métodos de extensión](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods).
 
-[← Capítulo 15](15-protege-datos-y-gestiona-secretos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas fáciles
+[← Capítulo 15](15-protege-datos-y-gestiona-secretos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practicas-faciles.md)

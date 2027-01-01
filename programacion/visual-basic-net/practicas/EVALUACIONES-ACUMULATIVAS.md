@@ -136,3 +136,19 @@ Cuenta desde que completas el módulo y su evaluación.
 - 30 días: botón habilitado solo dentro de Try; límite 3–5, prueba 2,3,4,5,6 y fallo en avance 4 de una cantidad válida de 5. Corrige limpieza sin emitir éxito falso.
 
 [Rectifica después](EVALUACIONES-RECTIFICACION.md#recuperacion-4).
+
+<a id="evaluacion-final"></a>
+
+## Evaluación final de la ruta
+
+[Volver al cierre](../capitulos/18-practicas-avanzadas.md) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectifica](EVALUACIONES-RECTIFICACION.md#evaluacion-final) · [Refuerzo](../capitulos/17-practicas-intermedias.md)
+
+Dos cajas con capacidad 9, A pide 4,6,5,0; B pide 3,7,2. Entrega código con pruebas de estado anterior/posterior, saldo y Boolean por movimiento. Guarda informe de ambos saldos en carpeta desechable, destino primero ausente y luego existente con texto FIJO. No sobrescribas. Repite con capacidad 5: A pide 3,2,1; B pide 0,4. Criterios esenciales: rechazo conserva estado; igualdad válida, instancias independientes; destino protegido.
+
+Intenta sin ayuda; anota predicciones, alternativa defectuosa y reparación, instrucciones y entorno. Se permite consultar capítulos; después del intento abre pistas o rectificación y registra ayuda. Usa la rúbrica de 100 puntos y 80 orientativo con todos los esenciales. Autonomía 0–4 y entorno se registran aparte.
+
+**Recuperación final (24 h tras completar):** Capacidad 4, solicita 2,3,2; indica estado final. **7 días:** capacidad 6; dos cajas A: 2,5,4, B: 6,1. Verifica saldos.
+
+**30 días:** capacidad 7, A: 4,4,3; B: 2,6. Destino informe.txt ya contiene CONSERVAR; demuestra diagnóstico de rechazo que modifica estado y protege archivo.
+
+[Rectifica después](EVALUACIONES-RECTIFICACION.md#evaluacion-final).

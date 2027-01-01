@@ -1,6 +1,6 @@
 # 16 · Prácticas fáciles
 
-[← Capítulo 15](15-pruebas-mantenimiento-y-extensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas intermedias
+[← Capítulo 15](15-pruebas-mantenimiento-y-extensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 17 · Prácticas intermedias](17-practicas-intermedias.md)
 
 **Meta:** Resolver texto, números y condiciones básicas con decisiones propias.
 
@@ -68,4 +68,4 @@ Anota predicción, procedimiento, resultados, ayuda recibida y razón de tu deci
 
 **Comprobación:** revisión documental y contrapruebas de diseño; ejecución específica pendiente. Sin observación con estudiantes. Fuentes oficiales: [Referencia 1](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language-features/operators-and-expressions/) · [Referencia 2](https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/statements/if-then-else-statement).
 
-[← Capítulo 15](15-pruebas-mantenimiento-y-extensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Prácticas intermedias
+[← Capítulo 15](15-pruebas-mantenimiento-y-extensiones.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 17 · Prácticas intermedias](17-practicas-intermedias.md)

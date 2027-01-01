@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 16 de 17 capítulos publicados.
+**Estado:** Completado · 17 de 17 capítulos publicados.
 
 1. [Documentos, colecciones y conexión local](./01-documentos-colecciones-y-conexion-local.md)
 2. [Inserta y consulta documentos](./02-inserta-y-consulta-documentos.md)
@@ -33,7 +33,9 @@
 
 16. [Práctica intermedia: agrupación y modelo](./16-practica-intermedia-agrupacion-y-modelo.md)
 
-Consulta la [ruta completa pendiente](../PLAN-MAESTRO.md).
+17. [Práctica avanzada: recuperación y permisos](./17-practica-avanzada-recuperacion-y-permisos.md)
+
+Consulta la [ruta completa](../PLAN-MAESTRO.md).
 
 ## Recorrido recomendado de aprendizaje 3.2
 

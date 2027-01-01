@@ -1,6 +1,6 @@
 # 16 · Data Pump y recuperación: panorama
 
-[← Capítulo 15](15-contexto-sql-dinamico-enlaces-y-permisos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Práctica fácil: catálogo y consultas
+[← Capítulo 15](15-contexto-sql-dinamico-enlaces-y-permisos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practica-facil-catalogo-y-consultas.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -67,4 +67,4 @@ Consulta las claves de recuperación después del intento.
 
 [Data Pump Export](https://docs.oracle.com/en/database/oracle/oracle-database/26/sutil/starting-oracle-data-pump.export.html) · [Data Pump Import](https://docs.oracle.com/en/database/oracle/oracle-database/26/sutil/starting-oracle-data-pump-import.html) · [Recuperación](https://docs.oracle.com/en/database/oracle/oracle-database/26/bradv/introduction-backup-recovery.html)
 
-[← Capítulo 15](15-contexto-sql-dinamico-enlaces-y-permisos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 17 · Práctica fácil: catálogo y consultas
+[← Capítulo 15](15-contexto-sql-dinamico-enlaces-y-permisos.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Capítulo 17 →](17-practica-facil-catalogo-y-consultas.md)

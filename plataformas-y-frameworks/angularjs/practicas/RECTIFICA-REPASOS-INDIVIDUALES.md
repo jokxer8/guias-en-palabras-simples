@@ -79,3 +79,23 @@
 - 24 h: x local padre 2, hijo 5; con objeto compartido ambos ficha.x=5.
 - 7 días: inicial A/A cuenta 0; B/A cuenta 1; B repetido no activa listener, sigue 1; C/B cuenta 2.
 - 30 días: ficha compartida n2 en P/Q/S; vista de P N2. Emit desde Q notifica Q y P, no S; mensajes Q/P n2 y S sin mensaje. Con ficha propia antes de editar: P/S conservan m1, Q n2, vista P M1; mensaje sigue llegando a Q/P y no a S. El evento comunica pero no cambia ficha.
+
+<a id="capitulo-09"></a>
+
+## Capítulo 09
+
+[Regresa al capítulo 09](../capitulos/09-servicios-factories-y-constantes.md).
+
+- 24 h: 24, luego 6; regla fija da 24.
+- 7 días: factory devuelve objeto texto Norte; service construye instancia texto Sur.
+- 30 días: primero 8 y 20, después 12 y 20; comparten cálculo, cada ámbito conserva su propiedad.
+
+<a id="capitulo-10"></a>
+
+## Capítulo 10
+
+[Regresa al capítulo 10](../capitulos/10-inyeccion-providers-y-decoradores.md).
+
+- 24 h: ciudad Lunes, dia Santo Domingo; invierte anotación a CIUDAD, DIA.
+- 7 días: config pide codigoProvider; consumidor pide codigo y lee B.
+- 30 días: Zona: Norte en ambos, luego Zona: Sur en ambos; la variante fija no cambia y se detecta con Sur.

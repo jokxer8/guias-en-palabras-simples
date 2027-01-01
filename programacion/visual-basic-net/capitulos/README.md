@@ -32,7 +32,10 @@
 15. [Pruebas, mantenimiento y extensiones](15-pruebas-mantenimiento-y-extensiones.md)
 16. [Prácticas fáciles](16-practicas-faciles.md)
 
-**Siguiente (pendiente):** 17 · Prácticas intermedias.
+17. [Prácticas intermedias](17-practicas-intermedias.md)
+18. [Prácticas avanzadas](18-practicas-avanzadas.md)
+
+**Recorrido editorial completo.** Ejecución técnica y observación pedagógica pendientes.
 
 
 ## Aprendizaje acumulativo 3.2
@@ -51,3 +54,5 @@ Los capítulos publicados incorporan actividades diferenciadas, pistas progresiv
 | 13–15 · [cierre](15-pruebas-mantenimiento-y-extensiones.md) | [Módulo 4](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-4) | [Refuerzo 13](13-windows-forms-y-wpf.md); [Siguiente tramo](16-practicas-faciles.md). |
 
 El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance publicado, no certifican nivel profesional ni resultados de estudiantes.
+
+[Evaluación final](../practicas/EVALUACIONES-ACUMULATIVAS.md#evaluacion-final) · [Cierre de la ruta](18-practicas-avanzadas.md).

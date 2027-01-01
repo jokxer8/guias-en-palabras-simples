@@ -173,3 +173,7 @@ La auditoría independiente del corte 7db4ab41 valoró el diseño con 8,9/10 (no
 ## 31 de diciembre · Cuarta tanda ordinaria 3.2
 
 [Registro de publicación](PUBLICACION-2026-12-31.md): 20 capítulos, 60 prácticas, seis evaluaciones acumulativas. 406 capítulos en 26 guías; EF6 16/16, nueve rutas activas. Se corrigió un duplicado de la tabla global de prácticas finales; los tres números de cierre se muestran de manera independiente. 95/95 evaluaciones con enlace y rectificación directa, 4.944 ayudas en 1.236 grupos, 30 unitarias, 0 errores/avisos; dos señales Vita justificadas. Pruebas documentales, modelos y ejecución literal acotada informadas por separado. No se acredita ejecución de entornos específicos ausentes ni resultados de estudiantes.
+
+## 1 de enero de 2027 · Quinta tanda ordinaria 3.2
+
+[Registro de publicación](PUBLICACION-2027-01-01.md): 16 capítulos, 48 prácticas y 192 pistas; cinco rutas completas editorialmente. 422 capítulos, 26 guías, 95 evaluaciones modulares con enlace y rectificación directa; dos encargos integradores finales adicionales (VB.NET y Excel VBA). 5.136 ayudas en 1.284 grupos completos, 30 unitarias, 0 errores/avisos estructurales y las dos señales Vita justificadas. 17 SVG revisados. Se mantienen separadas la revisión documental, los modelos, la ejecución en Node y la validación en el entorno específico. La observación pedagógica continúa pendiente.

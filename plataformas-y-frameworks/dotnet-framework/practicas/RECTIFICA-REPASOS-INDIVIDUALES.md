@@ -183,3 +183,23 @@ Consulta después de intentar las actividades. Las claves son expectativas razon
 - **30 días:** Ninguna: una sin procedencia, otra destino distinto; no forzar carga.
 
 [Regresa al capítulo](../capitulos/16-conoce-interoperabilidad-y-extensibilidad.md).
+
+<a id="capitulo-17"></a>
+
+## Capítulo 17 · Prácticas fáciles
+
+- **24 h:** No; destino distinto aunque lenguaje coincida.
+- **7 días:** Lógica; se espera 8, añade 0 × 4.
+- **30 días:** A  B conserva dos espacios; 0,00 y 0.00.
+
+[Regresa al capítulo](../capitulos/17-practicas-faciles.md).
+
+<a id="capitulo-18"></a>
+
+## Capítulo 18 · Prácticas intermedias
+
+- **24 h:** 1,4; original intacto.
+- **7 días:** Rechazar, preservar originales y repetir en carpeta nueva cotejando ambos.
+- **30 días:** A error sin total; B total 0. Mantener contrato que distingue presencia.
+
+[Regresa al capítulo](../capitulos/18-practicas-intermedias.md).

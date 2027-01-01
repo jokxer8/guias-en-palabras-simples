@@ -108,3 +108,22 @@ Libro devuelve 0 y 6, dos filas. D'Ana devuelve 1, una fila; Nada ninguna. El te
 - 30 días: Pan 0,5 (dos), Sal 7 (una), Ausente cero; conserva SQL con marcador y usa nueva instancia Word propia. No cerrar sesión ajena.
 
 [Volver a recuperación](EVALUACIONES.md#recuperacion-4).
+
+<a id="evaluacion-final"></a>
+
+## Evaluación final
+
+[Volver al encargo](EVALUACIONES.md#evaluacion-final) · [Cierre](../capitulos/17-practicas-avanzadas.md)
+
+<details>
+<summary>Contrasta después del intento</summary>
+
+Antes Norte10, Sur7,total17; recuentos 3 y 2. Después Norte10, Sur12,total22; recuentos 3 y 3. Rango completo A2:A7/B2:B7 tras agregar; tabla dinámica fuente A1:B7, operación Suma. Gráfico debe mostrar 10 y 12. Una agregación Contar muestra 3 y 3 tras cambio; si Sur sigue 7 actualiza rango y tabla. Nunca elimina filas repetidas ni la de cero.
+
+Recuperación: X=8,Y=4,total12; 2 y 1 filas.
+
+7 días: A2,B4 antes, A10,B4 después; total6→14; recuentos A2→3,B2.
+
+30 días: X4,Y10,total14; usa Suma y amplía origen al nuevo registro. No elimines X/2 repetido.
+
+</details>

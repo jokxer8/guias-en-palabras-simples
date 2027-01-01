@@ -31,7 +31,10 @@
 
 16. [Conoce interoperabilidad y extensibilidad](16-conoce-interoperabilidad-y-extensibilidad.md)
 
-**Siguiente (pendiente):** 17 · Prácticas fáciles
+17. [Prácticas fáciles](17-practicas-faciles.md)
+18. [Prácticas intermedias](18-practicas-intermedias.md)
+
+**Siguiente (pendiente):** 19 · Prácticas avanzadas
 
 
 ## Recorrido acumulativo 3.2

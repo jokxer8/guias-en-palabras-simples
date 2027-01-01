@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**16 publicados · 2 pendientes.** No necesitas conocimientos previos.
+**18 publicados · 0 pendientes.** No necesitas conocimientos previos.
 
 Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https://goalkicker.com/TypeScriptBook2/) de 2018; números de referencia en la última columna. Se contrasta con la [documentación oficial](https://www.typescriptlang.org/docs/handbook/intro.html). Los ejemplos y diagramas son originales; las tecnologías históricas se distinguen de las prácticas actuales.
 
@@ -24,10 +24,10 @@ Ruta original adaptada al [índice Notes for Professionals de GoalKicker](https:
 | 14 | [Decoradores y mixins](capitulos/14-decoradores-y-mixins.md) | Distinguir sintaxis histórica y moderna de decoradores y composición. | Publicado | 8, 18 |
 | 15 | [Depuración y pruebas](capitulos/15-depuracion-y-pruebas.md) | Distinguir fallo de tipo y de comportamiento; TSLint histórico. | Publicado | 27, 29–30 |
 | 16 | [Prácticas fáciles](capitulos/16-practicas-faciles.md) | Resolver operaciones, variables y listas tipadas. | Publicado | Síntesis 01–05 |
-| 17 | Prácticas intermedias | Combinar objetos, clases y funciones genéricas. | Pendiente | Síntesis 06–12 |
-| 18 | Prácticas avanzadas | Organizar proyecto, comprobar tipos y probar comportamiento. | Pendiente | Síntesis 13–15 |
+| 17 | [Prácticas intermedias](capitulos/17-practicas-intermedias.md) | Combinar objetos, clases y funciones genéricas. | Publicado | Síntesis 06–12 |
+| 18 | [Prácticas avanzadas](capitulos/18-practicas-avanzadas.md) | Organizar proyecto, comprobar tipos y probar comportamiento. | Publicado | Síntesis 13–15 |
 
-Las prácticas finales serán distintas entre sí y tendrán pistas y soluciones en archivos separados. Las pendientes indican el orden de aprendizaje, no una fecha.
+Las prácticas finales son distintas entre sí y tienen pistas y soluciones en archivos separados. El cierre editorial no implica validación de ejecución ni aprendizaje.
 
 ## Registro de validación
 
@@ -74,3 +74,5 @@ El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance public
 **30/12/2026 · 3.2:** 13–14 publicados; módulo 4 en desarrollo (cierra en 15). [Registro de evidencia](VALIDACION-2026-12-30.md).
 
 **31/12/2026 · 3.2:** 15–16 publicados; módulo 4 cerrado editorialmente y práctica fácil disponible. [Registro de evidencia](VALIDACION-2026-12-31.md).
+
+**01/01/2027 · 3.2:** recorrido editorial finalizado (18/18); prácticas intermedia y avanzada, pistas y rectificaciones. [Registro de evidencia](VALIDACION-2027-01-01.md).

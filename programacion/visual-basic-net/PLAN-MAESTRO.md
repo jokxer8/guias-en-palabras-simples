@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**16 publicados · 2 pendientes.** No necesitas conocimientos previos.
+**18 publicados · 0 pendientes.** No necesitas conocimientos previos.
 
 | Capítulo | Tema | Comprueba que puedes… | Estado | Correspondencia al índice consultado |
 |---:|---|---|---|---|
@@ -22,8 +22,8 @@
 | 14 | [Hilos, tareas y progreso](capitulos/14-hilos-tareas-y-progreso.md) | Separar trabajo de fondo de la interfaz. | Publicado | 45–49 |
 | 15 | [Pruebas, mantenimiento y extensiones](capitulos/15-pruebas-mantenimiento-y-extensiones.md) | Comprobar reglas y reconocer extensibilidad. | Publicado | 33–35, 50–51 |
 | 16 | [Prácticas fáciles](capitulos/16-practicas-faciles.md) | Resolver texto, números y decisiones. | Publicado | 1–6, 19 |
-| 17 | Prácticas intermedias | Combinar funciones, colecciones y archivos. | Pendiente | 7–27, 36 |
-| 18 | Prácticas avanzadas | Entregar programa con datos y pruebas. | Pendiente | 38–51 |
+| 17 | [Prácticas intermedias](capitulos/17-practicas-intermedias.md) | Combinar funciones, colecciones y archivos. | Publicado | 7–27, 36 |
+| 18 | [Prácticas avanzadas](capitulos/18-practicas-avanzadas.md) | Entregar programa con datos y pruebas. | Publicado | 38–51 |
 
 La numeración de la última columna corresponde a los capítulos del [índice de GoalKicker](https://goalkicker.com/VisualBasic_NETBook/). Es una correspondencia temática, no una reproducción del libro. Los temas históricos se revisarán a la luz de la [documentación oficial](https://learn.microsoft.com/en-us/dotnet/visual-basic/), y los contenidos de panorama no implican instalar servicios. Las tres prácticas finales tendrán enunciados, pistas y soluciones por separado. Los estados no certifican la ejecución cuando la evidencia sigue pendiente.
 
@@ -60,3 +60,7 @@ El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance public
 **Corte 31/12, 3.2:** capítulos 15–16 publicados; prácticas, contrapruebas de diseño y revisión documental. Ejecución específica pendiente. Módulo 4 cerrado editorialmente con evaluación.
 
 [Contrapruebas de diseño reproducibles 15–16](practicas/verificar_15_16.py): ejecutar con Python 3; no equivale a ejecutar el lenguaje ni su interfaz.
+
+**Corte 01/01/2027, 3.2:** ruta editorial completa; contrapruebas de diseño del cierre, no ejecución de entorno específico ni validación pedagógica.
+
+[Contrapruebas de diseño reproducibles](practicas/verificar_17_18.py): requiere Python 3 como verificador auxiliar; no ejecuta el lenguaje de la guía.
