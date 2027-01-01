@@ -14,7 +14,10 @@
 7. [Pipes, filtros y ordenamiento sin mutaciones](07-pipes-filtros-y-ordenamiento.md)
 8. [Servicios e inyección de dependencias](08-servicios-e-inyeccion.md)
 
-**Siguiente (pendiente):** 09 · Ciclo de vida, limpieza y resize.
+9. [Ciclo de vida, limpieza y resize](09-ciclo-de-vida-limpieza-y-resize.md)
+10. [Rutas, navegación y páginas hijas](10-rutas-navegacion-y-paginas-hijas.md)
+
+**Siguiente (pendiente):** 11 · Guards, resolvers y carga diferida.
 
 [Preparación inicial](../PREPARA-TU-ENTORNO.md) · [Matriz](../MATRIZ-DE-CONOCIMIENTOS.csv)
 

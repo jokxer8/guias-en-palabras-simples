@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 8 de 24 capítulos publicados.
+**Estado:** En desarrollo · 10 de 24 capítulos publicados.
 
 Una página estática puede mostrar horarios. Una interfaz que controla turnos debe actualizar estados, responder a acciones y comprobar entradas. Aprenderás a construir esas piezas, entender por qué se comportan de una forma y demostrar su funcionamiento con datos ficticios. El recorrido parte de cero y avanza hacia componentes, navegación, formularios, servicios, accesibilidad y pruebas. La guía no equivale a una certificación.
 
@@ -26,9 +26,12 @@ Una página estática puede mostrar horarios. Una interfaz que controla turnos d
 7. [Pipes, filtros y ordenamiento sin mutaciones](capitulos/07-pipes-filtros-y-ordenamiento.md).
 8. [Servicios e inyección de dependencias](capitulos/08-servicios-e-inyeccion.md).
 
+9. [Ciclo de vida, limpieza y resize](capitulos/09-ciclo-de-vida-limpieza-y-resize.md).
+10. [Rutas, navegación y páginas hijas](capitulos/10-rutas-navegacion-y-paginas-hijas.md).
+
 **Prueba:** predice si cambiar el encabezado de una tarjeta cambia también el nombre de su pestaña. Después contrasta las dos piezas y conserva una ficha de decisión.
 
-**Evidencia para guardar:** predicción, código o traza, resultado, ayuda utilizada y limitaciones de entorno. Los capítulos 01–08 tienen revisión documental; hay [modelos contrastados de 03–08](verificacion/README.md), ejecución Angular pendiente. No hay observación con estudiantes.
+**Evidencia para guardar:** predicción, código o traza, resultado, ayuda utilizada y limitaciones de entorno. Los capítulos 01–10 tienen revisión documental; hay [modelos contrastados de 03–10](verificacion/README.md), ejecución Angular pendiente. No hay observación con estudiantes.
 
 ## Aprendizaje por etapas
 

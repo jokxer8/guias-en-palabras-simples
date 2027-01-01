@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**8 publicados · 16 pendientes.** La meta es construir interfaces verificables y mantenerlas con criterio, sin afirmar dominio profesional solo por completar la lectura.
+**10 publicados · 14 pendientes.** La meta es construir interfaces verificables y mantenerlas con criterio, sin afirmar dominio profesional solo por completar la lectura.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -14,8 +14,8 @@
 | 06 | [Directivas, host y accesibilidad](capitulos/06-directivas-host-y-accesibilidad.md) | Aplicar una directiva sin perder acceso por teclado. | 4, 9 | Publicado |
 | 07 | [Pipes, filtros y ordenamiento sin mutaciones](capitulos/07-pipes-filtros-y-ordenamiento.md) | Ordenar una copia y comprobar que los datos originales no cambian. | 7, 14, 15 | Publicado |
 | 08 | [Servicios e inyección de dependencias](capitulos/08-servicios-e-inyeccion.md) | Compartir una responsabilidad mediante un servicio. | 23, 25, 56 | Publicado |
-| 09 | Ciclo de vida, limpieza y resize | Comprobar alta, cambio de tamaño y limpieza de recursos. | 21, 28 | Pendiente |
-| 10 | Rutas, navegación y páginas hijas | Navegar entre pantallas y una página hija sin perder la ruta esperada. | 17, 18, 50 | Pendiente |
+| 09 | [Ciclo de vida, limpieza y resize](capitulos/09-ciclo-de-vida-limpieza-y-resize.md) | Comprobar alta, cambio de tamaño y limpieza de recursos. | 21, 28 | Publicado |
+| 10 | [Rutas, navegación y páginas hijas](capitulos/10-rutas-navegacion-y-paginas-hijas.md) | Navegar entre pantallas y una página hija sin perder la ruta esperada. | 17, 18, 50 | Publicado |
 | 11 | Guards, resolvers y carga diferida | Distinguir navegación permitida de autorización efectiva del servidor. | 18, 32, 48 | Pendiente |
 | 12 | Formularios dirigidos por plantilla | Validar entradas sencillas y conservar un aviso de error. | 27, 29 | Pendiente |
 | 13 | Formularios reactivos y validación | Expresar validación en un modelo reactivo y comprobar casos límite. | 16, 27, 35 | Pendiente |
@@ -39,7 +39,7 @@ El [índice público del libro Angular 2+](https://goalkicker.com/Angular2Book/)
 |---|---|---|
 | 01 a 04 | Componente, estado y lista con casos discriminantes | Publicado; [evaluación](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) |
 | 05 a 08 | Composición, directivas, pipes y servicio | Publicado; [evaluación](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) |
-| 09 a 11 | Ciclo de vida y navegación | Pendiente |
+| 09 a 11 | Ciclo de vida y navegación | En desarrollo (09–10 publicados; 11 pendiente) |
 | 12 a 15 | Formularios, datos y estados | Pendiente |
 | 16 a 18 | Organización, rendimiento y mantenimiento | Pendiente |
 | 19 a 21 | Accesibilidad, seguridad y pruebas | Pendiente |
