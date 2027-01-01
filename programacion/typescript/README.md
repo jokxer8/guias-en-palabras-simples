@@ -4,7 +4,7 @@
 
 [← Programación](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 16 de 18 capítulos publicados.
+**Estado:** Completada editorialmente · 18 de 18 capítulos publicados.
 
 Empieza desde cero, sin suponer que sabes programar. Aprenderás paso a paso hasta poder construir un programa organizado y comprobar sus reglas de tipos y comportamiento.
 
@@ -51,7 +51,11 @@ Un navegador con conexión permite usar el Playground oficial sin instalación. 
 
 16. [Prácticas fáciles](capitulos/16-practicas-faciles.md)
 
-**Siguiente (pendiente):** 17 · Prácticas intermedias.
+17. [Prácticas intermedias](capitulos/17-practicas-intermedias.md)
+
+18. [Prácticas avanzadas](capitulos/18-practicas-avanzadas.md)
+
+**Recorrido publicado completo:** 18 capítulos. La validación en el entorno y el aprendizaje individual se registran aparte.
 
 **Prueba:** predice el resultado, cambia un dato y explica la diferencia. Cada capítulo tiene una práctica con pistas y rectificación separadas. Consulta el plan completo para ver las tres prácticas finales.
 
@@ -86,3 +90,5 @@ El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance public
 **30/12/2026 · 3.2:** 13–14 publicados; módulo 4 en desarrollo (cierra en 15). [Registro de evidencia](VALIDACION-2026-12-30.md).
 
 **31/12/2026 · 3.2:** 15–16 publicados; módulo 4 cerrado editorialmente y práctica fácil disponible. [Registro de evidencia](VALIDACION-2026-12-31.md).
+
+**01/01/2027 · 3.2:** prácticas finales intermedias y avanzadas publicadas. [Registro de evidencia](VALIDACION-2027-01-01.md).

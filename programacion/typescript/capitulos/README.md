@@ -33,7 +33,11 @@
 
 16. [Prácticas fáciles](16-practicas-faciles.md)
 
-**Siguiente (pendiente):** 17 · Prácticas intermedias.
+17. [Prácticas intermedias](17-practicas-intermedias.md)
+
+18. [Prácticas avanzadas](18-practicas-avanzadas.md)
+
+**Recorrido publicado completo:** 18 capítulos. La validación en el entorno y el aprendizaje individual se registran aparte.
 
 
 ## Aprendizaje acumulativo 3.2
@@ -58,3 +62,5 @@ El recorrido no bloquea el acceso. Las evaluaciones comprueban el alcance public
 **30/12/2026 · 3.2:** 13–14 publicados; módulo 4 en desarrollo (cierra en 15). [Registro de evidencia](../VALIDACION-2026-12-30.md).
 
 **31/12/2026 · 3.2:** 15–16 publicados; módulo 4 cerrado editorialmente y práctica fácil disponible. [Registro de evidencia](../VALIDACION-2026-12-31.md).
+
+**01/01/2027 · 3.2:** prácticas finales intermedias y avanzadas publicadas. [Registro de evidencia](../VALIDACION-2027-01-01.md).
