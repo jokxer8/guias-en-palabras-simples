@@ -194,3 +194,19 @@ Cuenta desde que completes el módulo y evaluación.
 - 30 días: datos Pan/0, Sal/7, Pan/5. Un programa concatena texto en SQL y cierra el Word que estaba abierto. Corrige ambos y prueba Pan, Sal y Ausente.
 
 [Rectifica después](RECTIFICA-EVALUACIONES.md#recuperacion-4).
+
+<a id="evaluacion-final"></a>
+
+## Evaluación final de la ruta
+
+[Volver al cierre](../capitulos/17-practicas-avanzadas.md) · [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md) · [Rectifica](RECTIFICA-EVALUACIONES.md#evaluacion-final) · [Refuerzo](../capitulos/17-practicas-avanzadas.md)
+
+Datos con encabezados Categoria/Importe: Norte/2, Sur/7, Norte/2, Sur/0, Norte/6. Agrega Sur/5 en fila 7 de copia. Entrega macro con SumIf, tabla dinámica de Suma y gráfico; verifica totales y recuentos antes/después, comprueba que las filas originales permanecen y documenta el cambio de origen. Criterios esenciales: preservar datos, suma no recuento, conservar cero y repetición, actualizar origen.
+
+Intenta sin ayuda; anota predicciones, alternativa defectuosa y reparación, instrucciones y entorno. Se permite consultar capítulos; después del intento abre pistas o rectificación y registra ayuda. Usa la rúbrica de 100 puntos y 80 orientativo con todos los esenciales. Autonomía 0–4 y entorno se registran aparte.
+
+**Recuperación final (24 h tras completar):** X/0,Y/4,X/8; suma y recuento por grupo. **7 días:** A/1,B/4,A/1,B/0; agrega A/8. Contrasta sumas y recuentos.
+
+**30 días:** X/2,Y/3,X/2; agrega Y/7. Informe usa Contar y origen inicial. Explica dos correcciones, preserva filas y calcula nuevo total.
+
+[Rectifica después](RECTIFICA-EVALUACIONES.md#evaluacion-final).

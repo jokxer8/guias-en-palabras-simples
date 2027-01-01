@@ -32,7 +32,9 @@
 15. [Prácticas fáciles](15-practicas-faciles.md)
 16. [Prácticas intermedias](16-practicas-intermedias.md)
 
-**Siguiente (pendiente):** 17 · Prácticas avanzadas.
+17. [Prácticas avanzadas](17-practicas-avanzadas.md)
+
+**Recorrido editorial completo.** Ejecución técnica y observación pedagógica pendientes.
 
 ## Recorrido acumulativo 3.2
 
@@ -46,3 +48,5 @@ Consulta la [matriz de conocimientos](../MATRIZ-DE-CONOCIMIENTOS.csv) para ident
 - Capítulos 13–14 → [evaluación del módulo 4](../evaluaciones/EVALUACIONES.md#modulo-4) → [recuperación](../evaluaciones/EVALUACIONES.md#recuperacion-4).
 
 Las pruebas se registran con entorno y resultados; si faltan herramientas, conserva la predicción documental y marca la ejecución pendiente.
+
+[Evaluación final](../evaluaciones/EVALUACIONES.md#evaluacion-final) · [Cierre de la ruta](17-practicas-avanzadas.md).
