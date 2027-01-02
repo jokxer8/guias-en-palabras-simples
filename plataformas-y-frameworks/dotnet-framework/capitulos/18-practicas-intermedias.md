@@ -1,6 +1,6 @@
 # 18 · Prácticas intermedias
 
-[← Capítulo 17](17-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 19 · Prácticas avanzadas
+[← Capítulo 17](17-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [19 · Prácticas avanzadas →](19-practicas-avanzadas.md)
 
 Una biblioteca desea emitir un listado filtrado, guardar una copia verificable y cambiar una fuente de precios sin tocar el cálculo. Resolverás tres situaciones distintas combinando colecciones, archivos, dependencias y pruebas. No hay que conectarse a una base real.
 
@@ -71,4 +71,4 @@ Regla: total = cantidad × precio, cantidad entera ≥0; si cantidad negativa o 
 
 Fuentes: [LINQ Where](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.where?view=netframework-4.8) · [Enumerable.ThenBy](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.thenby?view=netframework-4.8) · [File.ReadAllText](https://learn.microsoft.com/en-us/dotnet/api/system.io.file.readalltext?view=netframework-4.8) · [Parámetros ADO.NET](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/configuring-parameters-and-parameter-data-types).
 
-[← Capítulo 17](17-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 19 · Prácticas avanzadas
+[← Capítulo 17](17-practicas-faciles.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [19 · Prácticas avanzadas →](19-practicas-avanzadas.md)
