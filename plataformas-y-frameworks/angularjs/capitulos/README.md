@@ -14,9 +14,13 @@
 8. [Scope, digest, watch, enlaces y eventos](08-scope-digest-watch-enlaces-y-eventos.md)
 9. [Servicios, factories y constantes](09-servicios-factories-y-constantes.md)
 10. [Inyección, providers y decoradores](10-inyeccion-providers-y-decoradores.md)
+11. [Datos compartidos y bindings @, <, =, &](11-datos-compartidos-y-bindings.md)
+12. [Formularios y validación](12-formularios-y-validacion.md)
 
-**Siguiente (pendiente):** 11 · Datos compartidos y bindings @, <, =, &.
+**Siguiente (pendiente):** 13 · Consulta el Plan Maestro.
 
 Capítulos 01–02 → [evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1).
 
 Capítulos 03–06 → [evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2).
+
+[Evaluación del módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3).

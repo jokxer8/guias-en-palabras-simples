@@ -24,11 +24,11 @@ El [índice del libro de referencia](https://goalkicker.com/OracleDatabaseBook/)
 | 16 | [Data Pump y recuperación; colas y tecnologías antiguas: panorama](capitulos/16-data-pump-y-recuperacion.md) (34, 37, 40) | Publicado |
 | 17 | [Práctica fácil: catálogo y consultas](capitulos/17-practica-facil-catalogo-y-consultas.md) (integradora) | Publicado |
 | 18 | [Práctica intermedia: reglas y PL/SQL](capitulos/18-practica-intermedia-reglas-y-plsql.md) (integradora) | Publicado |
-| 19 | Práctica avanzada: recuperación y permisos (integradora) | Pendiente |
+| 19 | [Práctica avanzada: recuperación y permisos](capitulos/19-practica-avanzada-recuperacion-y-permisos.md) (integradora) | Publicado |
 
 **Pendiente** indica orden, no fecha. Los tres ejercicios integradores cierran la ruta con enunciado, pistas y solución separados.
 
-**Capítulos 01–18:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
+**Capítulos 01–19:** referencias oficiales cotejadas; ejecución en motor desechable pendiente. Los resultados indicados son esperados.
 
 
 **Empieza aquí:** [preparación desde cero](PREPARA-TU-ENTORNO.md). Distingue la modalidad conceptual de un laboratorio autorizado. No necesitas instalar software para aprender los primeros conceptos; la ejecución sin entorno queda pendiente.

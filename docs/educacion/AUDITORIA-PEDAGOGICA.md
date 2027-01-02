@@ -177,3 +177,7 @@ La auditoría independiente del corte 7db4ab41 valoró el diseño con 8,9/10 (no
 ## 1 de enero de 2027 · Quinta tanda ordinaria 3.2
 
 [Registro de publicación](PUBLICACION-2027-01-01.md): 16 capítulos, 48 prácticas y 192 pistas; cinco rutas completas editorialmente. 422 capítulos, 26 guías, 95 evaluaciones modulares con enlace y rectificación directa; dos encargos integradores finales adicionales (VB.NET y Excel VBA). 5.136 ayudas en 1.284 grupos completos, 30 unitarias, 0 errores/avisos estructurales y las dos señales Vita justificadas. 17 SVG revisados. Se mantienen separadas la revisión documental, los modelos, la ejecución en Node y la validación en el entorno específico. La observación pedagógica continúa pendiente.
+
+## 2 de enero de 2027 · Sexta tanda ordinaria 3.2
+
+[Registro de publicación](PUBLICACION-2027-01-02.md): 16 capítulos, 48 prácticas y tres evaluaciones acumulativas. 438 capítulos en 31 guías; 98/98 módulos con enlaces y rectificaciones directas; 5.340 pistas, 1.335 grupos completos. 30 unitarias y cero avisos/errores estructurales. Seis señales candidatas conservadas: dos justificadas de Vita y cuatro de rutas nuevas cuyos primeros módulos todavía no cierran. La ejecución literal de Perl, los contrastes de diseño, la revisión de SVG y el aprendizaje individual se mantienen separados.

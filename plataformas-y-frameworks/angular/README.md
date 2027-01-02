@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 10 de 24 capítulos publicados.
+**Estado:** En desarrollo · 12 de 24 capítulos publicados.
 
 Una página estática puede mostrar horarios. Una interfaz que controla turnos debe actualizar estados, responder a acciones y comprobar entradas. Aprenderás a construir esas piezas, entender por qué se comportan de una forma y demostrar su funcionamiento con datos ficticios. El recorrido parte de cero y avanza hacia componentes, navegación, formularios, servicios, accesibilidad y pruebas. La guía no equivale a una certificación.
 
@@ -28,10 +28,12 @@ Una página estática puede mostrar horarios. Una interfaz que controla turnos d
 
 9. [Ciclo de vida, limpieza y resize](capitulos/09-ciclo-de-vida-limpieza-y-resize.md).
 10. [Rutas, navegación y páginas hijas](capitulos/10-rutas-navegacion-y-paginas-hijas.md).
+11. [Guards, resolvers y carga diferida](capitulos/11-guards-resolvers-y-carga-diferida.md)
+12. [Formularios dirigidos por plantilla](capitulos/12-formularios-dirigidos-por-plantilla.md)
 
 **Prueba:** predice si cambiar el encabezado de una tarjeta cambia también el nombre de su pestaña. Después contrasta las dos piezas y conserva una ficha de decisión.
 
-**Evidencia para guardar:** predicción, código o traza, resultado, ayuda utilizada y limitaciones de entorno. Los capítulos 01–10 tienen revisión documental; hay [modelos contrastados de 03–10](verificacion/README.md), ejecución Angular pendiente. No hay observación con estudiantes.
+**Evidencia para guardar:** predicción, código o traza, resultado, ayuda utilizada y limitaciones de entorno. Los capítulos 01–12 tienen revisión documental; hay [modelos contrastados de 03–12](verificacion/README.md), ejecución Angular pendiente. No hay observación con estudiantes.
 
 ## Aprendizaje por etapas
 
@@ -42,3 +44,5 @@ El [Plan Maestro](PLAN-MAESTRO.md) reserva los tres últimos capítulos para pr�
 ## Referencias
 
 [Angular oficial](https://angular.dev/overview) · [Versiones](https://angular.dev/reference/versions) · [Índice histórico de referencia](https://goalkicker.com/Angular2Book/).
+
+[Evaluación del módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3).

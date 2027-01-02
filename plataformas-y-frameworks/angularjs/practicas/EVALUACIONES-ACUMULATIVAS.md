@@ -115,3 +115,15 @@ El reloj comienza al completar 03–06 y resolver esta evaluación.
 - **30 días:** registro app.component de fichaZona, con alias panel, cada instancia inicia codigo='z4' y nota='Conservar'; input codigo usa directiva mayúsculas con require ngModel y formatter, nota no usa directiva. Debe guardar código en mayúsculas solo al editar. Repara y contrasta w2/v5 en una instancia, y nota «otro» en un ensayo distinto; registra estado de segunda instancia. Indica la etiqueta del componente y el contrato de dependencia. No ejecutes AngularJS.
 
 [Rectifica después de intentar](EVALUACIONES-RECTIFICACION.md#recuperacion-2).
+
+<a id="modulo-3"></a>
+## Módulo 3 · Capítulos 07–11
+
+[Retorno al cierre 11](../capitulos/11-datos-compartidos-y-bindings.md) · [Pistas](EVALUACIONES-PISTAS.md#modulo-3) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-3).
+
+Un visor de archivo antiguo incluye filtro de etiquetas, factory que multiplica cantidad por factor, proveedor configurable y componente. Filtro convierte a mayúsculas sin escribir en fuente; etiquetas iniciales ['Mapa','Libro']. Factory factor 2 calcula cantidades 0,3. Un proveedor inicia zona Norte, config cambia a Sur, $get devuelve {texto:zona}; decorador adapta a «Zona: » + texto. Componente recibe ficha < (id 7, estado A), salida & vm.recibe(codigo); en ensayo separado reasigna objeto y modifica estado a B. Traza filtro y fuente, dos resultados del servicio, texto con y sin configuración, efectos de referencia y salida con locales {id:7} y después {codigo:7}. Detecta fallos: modificación de fuente, factor fijo incorrecto, decorador que fija Norte, mutación de referencia y clave de salida errónea. Explica un digest después de cambio del padre.
+
+**Entregable:** tablas, predicción, reparación, explicación y evidencia del entorno. Ayuda: consulta los capítulos ya publicados y pistas después de intentar. **Esenciales:** transformación no destructiva, servicio compartido, fases de dependencia, referencias y salida correctas. [Rúbrica](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#b-evaluación-acumulativa-100-puntos): comprensión 15, planificación 15, funcionamiento 25, errores 15, organización 10, pruebas 10, explicación 10; ≥80 y esenciales observados; sin ejecución real no se acredita esa parte.
+
+<a id="recuperacion-3"></a>
+**Recuperación después del cierre:** 24 h: factor 3 con 0 y 2, compón salida codigo=4. 7 días: proveedor Norte configurado Este y filtro de nombres Sol/Luna, traza original y adaptado. 30 días: entrada < con ficha 8/Nuevo pasa a Cerrado por mutación; propón salida para que padre decida y contrasta ID 8 y 10. [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-3) · [Refuerzo 09](../capitulos/09-servicios-factories-y-constantes.md) · [Refuerzo 10](../capitulos/10-inyeccion-providers-y-decoradores.md) · [Continúa 12](../capitulos/12-formularios-y-validacion.md).

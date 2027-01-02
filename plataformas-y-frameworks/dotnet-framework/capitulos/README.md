@@ -34,7 +34,9 @@
 17. [Prácticas fáciles](17-practicas-faciles.md)
 18. [Prácticas intermedias](18-practicas-intermedias.md)
 
-**Siguiente (pendiente):** 19 · Prácticas avanzadas
+19. [Prácticas avanzadas](19-practicas-avanzadas.md)
+
+**Ruta completada editorialmente**
 
 
 ## Recorrido acumulativo 3.2

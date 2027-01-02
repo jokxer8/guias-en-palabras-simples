@@ -2,7 +2,7 @@
 
 [← Portada de la guía](../README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Catálogo](../../../README.md)
 
-**Estado:** En desarrollo · 18 de 19 capítulos publicados.
+**Estado:** Completa editorialmente · 19 de 19 capítulos publicados.
 
 1. [Instancia, servicio, esquema y conexión](./01-instancia-servicio-esquema-y-conexion.md)
 2. [Primera consulta: DUAL y tipos](./02-consulta-inicial-dual-y-tipos.md)
@@ -38,7 +38,9 @@
 
 18. [Práctica intermedia: reglas y PL/SQL](./18-practica-intermedia-reglas-y-plsql.md)
 
-Consulta la [ruta completa pendiente](../PLAN-MAESTRO.md).
+19. [Práctica avanzada: recuperación y permisos](./19-practica-avanzada-recuperacion-y-permisos.md)
+
+Consulta la [ruta completa](../PLAN-MAESTRO.md).
 
 ## Recorrido recomendado de aprendizaje 3.2
 

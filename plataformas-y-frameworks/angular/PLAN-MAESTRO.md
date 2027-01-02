@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**10 publicados · 14 pendientes.** La meta es construir interfaces verificables y mantenerlas con criterio, sin afirmar dominio profesional solo por completar la lectura.
+**12 publicados · 12 pendientes.** La meta es construir interfaces verificables y mantenerlas con criterio, sin afirmar dominio profesional solo por completar la lectura.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -16,8 +16,8 @@
 | 08 | [Servicios e inyección de dependencias](capitulos/08-servicios-e-inyeccion.md) | Compartir una responsabilidad mediante un servicio. | 23, 25, 56 | Publicado |
 | 09 | [Ciclo de vida, limpieza y resize](capitulos/09-ciclo-de-vida-limpieza-y-resize.md) | Comprobar alta, cambio de tamaño y limpieza de recursos. | 21, 28 | Publicado |
 | 10 | [Rutas, navegación y páginas hijas](capitulos/10-rutas-navegacion-y-paginas-hijas.md) | Navegar entre pantallas y una página hija sin perder la ruta esperada. | 17, 18, 50 | Publicado |
-| 11 | Guards, resolvers y carga diferida | Distinguir navegación permitida de autorización efectiva del servidor. | 18, 32, 48 | Pendiente |
-| 12 | Formularios dirigidos por plantilla | Validar entradas sencillas y conservar un aviso de error. | 27, 29 | Pendiente |
+| 11 | [Guards, resolvers y carga diferida](capitulos/11-guards-resolvers-y-carga-diferida.md) | Distinguir navegación permitida de autorización efectiva del servidor. | 18, 32, 48 | Publicado |
+| 12 | [Formularios dirigidos por plantilla](capitulos/12-formularios-dirigidos-por-plantilla.md) | Validar entradas sencillas y conservar un aviso de error. | 27, 29 | Publicado |
 | 13 | Formularios reactivos y validación | Expresar validación en un modelo reactivo y comprobar casos límite. | 16, 27, 35 | Pendiente |
 | 14 | Observables, RxJS, HTTP y errores | Consumir datos ficticios, distinguir vacío, carga y fallo. | 22, 43 | Pendiente |
 | 15 | CRUD con API simulada y estados de interfaz | Crear, editar y retirar datos simulados, con estados verificables. | 36, 38 | Pendiente |
@@ -39,8 +39,8 @@ El [índice público del libro Angular 2+](https://goalkicker.com/Angular2Book/)
 |---|---|---|
 | 01 a 04 | Componente, estado y lista con casos discriminantes | Publicado; [evaluación](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) |
 | 05 a 08 | Composición, directivas, pipes y servicio | Publicado; [evaluación](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2) |
-| 09 a 11 | Ciclo de vida y navegación | En desarrollo (09–10 publicados; 11 pendiente) |
-| 12 a 15 | Formularios, datos y estados | Pendiente |
+| 09 a 11 | Ciclo de vida y navegación | Publicado; [evaluación](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3) |
+| 12 a 15 | Formularios, datos y estados | En desarrollo (12 publicado) |
 | 16 a 18 | Organización, rendimiento y mantenimiento | Pendiente |
 | 19 a 21 | Accesibilidad, seguridad y pruebas | Pendiente |
 | 22 a 24 | Prácticas integradas por dificultad | Pendiente |

@@ -65,3 +65,36 @@ Compara el atributo ng-model del selector con el párrafo que debe actualizar. S
 Usa tres tablas independientes: anterior→posterior para activa; codigo/nota al seleccionar; valor inicial y edición para transformación. Completa las reparaciones usando inversión, destino de la ficha y flecha vista→modelo; reserva otra fila para la segunda instancia.
 
 </details>
+
+<a id="modulo-3"></a>
+## Módulo 3
+
+[Encargo](EVALUACIONES-ACUMULATIVAS.md#modulo-3) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-3).
+
+<details>
+<summary>Pista 1</summary>
+
+El filtro presenta; el servicio calcula; config prepara; el binding enlaza.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Qué etiqueta cambia en la fuente? Qué pasa con config Sur y con factor cero de entrada?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Separa tablas de filtro, servicio/proveedor y referencias/acción.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Completa factor*__, prefijo + $delegate.__ y local { __: this.ficha.id }.
+
+</details>

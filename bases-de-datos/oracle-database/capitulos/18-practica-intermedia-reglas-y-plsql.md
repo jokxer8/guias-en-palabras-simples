@@ -1,6 +1,6 @@
 # 18 · Práctica intermedia: reglas y PL/SQL
 
-[← Capítulo 17](17-practica-facil-catalogo-y-consultas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 19 · Práctica avanzada: recuperación y permisos
+[← Capítulo 17](17-practica-facil-catalogo-y-consultas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [19 · Práctica avanzada: recuperación y permisos →](19-practica-avanzada-recuperacion-y-permisos.md)
 
 ## Antes de empezar: recupera y anticipa
 
@@ -90,4 +90,4 @@ Consulta las claves de recuperación después del intervalo. Repite los retos si
 
 [PL/SQL: subprogramas](https://docs.oracle.com/en/database/oracle/oracle-database/26/lnpls/plsql-subprograms.html) · [Excepciones](https://docs.oracle.com/en/database/oracle/oracle-database/26/lnpls/pl-sql-error-handling.html) · [ROLLBACK](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/ROLLBACK.html)
 
-[← Capítulo 17](17-practica-facil-catalogo-y-consultas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 19 · Práctica avanzada: recuperación y permisos
+[← Capítulo 17](17-practica-facil-catalogo-y-consultas.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [19 · Práctica avanzada: recuperación y permisos →](19-practica-avanzada-recuperacion-y-permisos.md)

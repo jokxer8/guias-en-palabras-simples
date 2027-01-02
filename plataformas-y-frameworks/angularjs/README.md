@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 10 de 22 capítulos publicados.
+**Estado:** En desarrollo · 12 de 22 capítulos publicados.
 
 Un portal antiguo puede seguir mostrando formularios y reportes aunque su tecnología haya dejado de recibir soporte oficial. Aprender a leerlo ayuda a entender qué hace, qué conservar y qué sustituir. AngularJS 1.x terminó su soporte oficial en enero de 2022. **No elijas AngularJS para un proyecto nuevo ni publiques una aplicación de práctica.** Angular actual es otro framework.
 
@@ -28,6 +28,8 @@ No se requiere programar ni instalar nada para estos primeros capítulos. [Prepa
 8. [Scope, digest, watch, enlaces y eventos](capitulos/08-scope-digest-watch-enlaces-y-eventos.md)
 9. [Servicios, factories y constantes](capitulos/09-servicios-factories-y-constantes.md)
 10. [Inyección, providers y decoradores](capitulos/10-inyeccion-providers-y-decoradores.md)
+11. [Datos compartidos y bindings @, <, =, &](capitulos/11-datos-compartidos-y-bindings.md)
+12. [Formularios y validación](capitulos/12-formularios-y-validacion.md)
 
 ## Tu progreso
 
@@ -40,3 +42,5 @@ Registra una predicción, la justificación y el resultado antes de consultar pi
 **Verificación:** contraste documental de AngularJS 1.8.3; lectura y trazas conceptuales. Ejecución con AngularJS y validación pedagógica pendientes.
 
 Referencias: [Fin de soporte](https://docs.angularjs.org/misc/version-support-status), [guía oficial histórica](https://docs.angularjs.org/guide), [índice de referencia](https://goalkicker.com/AngularJSBook/).
+
+[Evaluación del módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3).

@@ -99,3 +99,13 @@
 - 24 h: ciudad Lunes, dia Santo Domingo; invierte anotación a CIUDAD, DIA.
 - 7 días: config pide codigoProvider; consumidor pide codigo y lee B.
 - 30 días: Zona: Norte en ambos, luego Zona: Sur en ambos; la variante fija no cambia y se detecta con Sur.
+
+<a id="capitulo-11"></a>
+## Capítulo 11
+
+[Retorno](../capitulos/11-datos-compartidos-y-bindings.md). Título Taller; padre 5 y local 8. Mutación deja estado listo en padre; reemplazo local no altera padre. Usa clave como nombre del local; recibe 12 y 19.
+
+<a id="capitulo-12"></a>
+## Capítulo 12
+
+[Retorno](../capitulos/12-formularios-y-validacion.md). Vacío required, AB minlength, ABC válido, ABCDEFG maxlength. Último AB,AB,ABCD. Cambia referencia a registro.codigo y conserva validación del envío.

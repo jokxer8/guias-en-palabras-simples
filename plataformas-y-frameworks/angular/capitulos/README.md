@@ -16,9 +16,13 @@
 
 9. [Ciclo de vida, limpieza y resize](09-ciclo-de-vida-limpieza-y-resize.md)
 10. [Rutas, navegación y páginas hijas](10-rutas-navegacion-y-paginas-hijas.md)
+11. [Guards, resolvers y carga diferida](11-guards-resolvers-y-carga-diferida.md)
+12. [Formularios dirigidos por plantilla](12-formularios-dirigidos-por-plantilla.md)
 
-**Siguiente (pendiente):** 11 · Guards, resolvers y carga diferida.
+**Siguiente (pendiente):** 13 · Consulta el Plan Maestro.
 
 [Preparación inicial](../PREPARA-TU-ENTORNO.md) · [Matriz](../MATRIZ-DE-CONOCIMIENTOS.csv)
 
 [Evaluación del módulo 1](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1) · [Evaluación del módulo 2](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2).
+
+[Evaluación del módulo 3](../practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3).

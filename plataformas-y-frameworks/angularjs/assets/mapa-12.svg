@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" role="img" aria-labelledby="t d">
+<title id="t">Control de formulario</title><desc id="d">Estado: Válido: registra; Error: conserva último.</desc>
+<rect width="800" height="270" rx="18" fill="#123149"/>
+<g font-family="sans-serif"><text x="32" y="43" font-size="28" font-weight="bold" fill="#fff">Control de formulario</text>
+<rect x="240" y="65" width="320" height="68" rx="12" fill="#e0ebf2"/>
+<text x="400" y="107" text-anchor="middle" font-size="24" fill="#123149">Estado</text>
+<path d="M400 133v16H190v22m210 -22H610v22" stroke="#fff" stroke-width="3" fill="none"/>
+<path d="M183 163l7 8 7 -8m406 0l7 8 7 -8" stroke="#fff" stroke-width="3" fill="none"/>
+<rect x="20" y="171" width="360" height="76" rx="12" fill="#e8f5e9"/><rect x="420" y="171" width="360" height="76" rx="12" fill="#f8f3e8"/>
+<text x="200" y="217" text-anchor="middle" font-size="22" fill="#173e32">Válido: registra</text><text x="600" y="217" text-anchor="middle" font-size="22" fill="#123149">Error: conserva último</text></g></svg>

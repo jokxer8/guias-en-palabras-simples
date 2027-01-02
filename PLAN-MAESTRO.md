@@ -31,13 +31,18 @@ Cada publicación futura debe pasar la lista 3.2 **antes** de incorporarse a mai
 | MATLAB desde cero | 18 | 0 | [Entorno y primer cálculo](programacion/matlab/capitulos/01-entorno-y-primer-calculo.md) | [Plan Maestro](programacion/matlab/PLAN-MAESTRO.md) |
 | TypeScript desde cero | 18 | 0 | [JavaScript, TypeScript y primer programa](programacion/typescript/capitulos/01-entorno-y-primer-programa.md) | [Plan Maestro](programacion/typescript/PLAN-MAESTRO.md) |
 | Visual Basic .NET desde cero | 18 | 0 | [Crea tu primer programa](programacion/visual-basic-net/capitulos/01-crea-tu-primer-programa.md) | [Plan Maestro](programacion/visual-basic-net/PLAN-MAESTRO.md) |
+| Haskell desde cero | 2 | 22 | [Punto de partida](programacion/haskell/capitulos/01-entorno-y-primer-programa.md) | [Plan Maestro](programacion/haskell/PLAN-MAESTRO.md) |
+| Perl desde cero | 2 | 18 | [Punto de partida](programacion/perl/capitulos/01-entorno-y-primer-script.md) | [Plan Maestro](programacion/perl/PLAN-MAESTRO.md) |
+| R desde cero | 2 | 26 | [Punto de partida](programacion/r/capitulos/01-entorno-y-primer-calculo.md) | [Plan Maestro](programacion/r/PLAN-MAESTRO.md) |
+| Ruby desde cero | 2 | 20 | [Punto de partida](programacion/ruby/capitulos/01-entorno-y-primer-programa.md) | [Plan Maestro](programacion/ruby/PLAN-MAESTRO.md) |
 | MongoDB desde cero | 17 | 0 | [Documentos, colecciones y conexión local](bases-de-datos/mongodb/capitulos/01-documentos-colecciones-y-conexion-local.md) | [Plan Maestro](bases-de-datos/mongodb/PLAN-MAESTRO.md) |
-| Oracle Database desde cero | 18 | 1 | [Instancia, servicio, esquema y conexión](bases-de-datos/oracle-database/capitulos/01-instancia-servicio-esquema-y-conexion.md) | [Plan Maestro](bases-de-datos/oracle-database/PLAN-MAESTRO.md) |
+| Oracle Database desde cero | 19 | 0 | [Instancia, servicio, esquema y conexión](bases-de-datos/oracle-database/capitulos/01-instancia-servicio-esquema-y-conexion.md) | [Plan Maestro](bases-de-datos/oracle-database/PLAN-MAESTRO.md) |
 | Excel VBA desde cero | 17 | 0 | [Crea una macro de práctica segura](automatizacion-de-oficina/excel-vba/capitulos/01-crea-una-macro-de-practica-segura.md) | [Plan Maestro](automatizacion-de-oficina/excel-vba/PLAN-MAESTRO.md) |
-| .NET Framework desde cero | 18 | 1 | [Distingue el lenguaje, la biblioteca y el CLR](plataformas-y-frameworks/dotnet-framework/capitulos/01-distingue-lenguaje-biblioteca-y-clr.md) | [Plan Maestro](plataformas-y-frameworks/dotnet-framework/PLAN-MAESTRO.md) |
+| .NET Framework desde cero | 19 | 0 | [Distingue el lenguaje, la biblioteca y el CLR](plataformas-y-frameworks/dotnet-framework/capitulos/01-distingue-lenguaje-biblioteca-y-clr.md) | [Plan Maestro](plataformas-y-frameworks/dotnet-framework/PLAN-MAESTRO.md) |
 | Entity Framework 6 desde cero | 16 | 0 | [Distingue entidad, contexto y ORM](plataformas-y-frameworks/entity-framework/capitulos/01-distingue-entidad-contexto-y-orm.md) | [Plan Maestro](plataformas-y-frameworks/entity-framework/PLAN-MAESTRO.md) |
-| Angular desde cero | 10 | 14 | [Punto de partida](plataformas-y-frameworks/angular/capitulos/01-que-es-angular-y-primera-app.md) | [Plan Maestro](plataformas-y-frameworks/angular/PLAN-MAESTRO.md) |
-| AngularJS desde cero | 10 | 12 | [Punto de partida](plataformas-y-frameworks/angularjs/capitulos/01-reconoce-angularjs-y-el-legado.md) | [Plan Maestro](plataformas-y-frameworks/angularjs/PLAN-MAESTRO.md) |
+| Angular desde cero | 12 | 12 | [Punto de partida](plataformas-y-frameworks/angular/capitulos/01-que-es-angular-y-primera-app.md) | [Plan Maestro](plataformas-y-frameworks/angular/PLAN-MAESTRO.md) |
+| AngularJS desde cero | 12 | 10 | [Punto de partida](plataformas-y-frameworks/angularjs/capitulos/01-reconoce-angularjs-y-el-legado.md) | [Plan Maestro](plataformas-y-frameworks/angularjs/PLAN-MAESTRO.md) |
+| Ruby on Rails desde cero | 2 | 24 | [Punto de partida](plataformas-y-frameworks/ruby-on-rails/capitulos/01-que-es-rails-y-la-web.md) | [Plan Maestro](plataformas-y-frameworks/ruby-on-rails/PLAN-MAESTRO.md) |
 | Git desde cero | 13 | 0 | [Guarda tu primer cambio](control-de-versiones/git/capitulos/01-primer-historial-local.md) | [Plan Maestro de Git](control-de-versiones/git/PLAN-MAESTRO.md) |
 | GitHub desde cero | 29 | 0 | [Crea tu repositorio con un README](control-de-versiones/github/capitulos/01-repositorio-y-readme.md) | [Plan Maestro de GitHub](control-de-versiones/github/PLAN-MAESTRO.md) |
 | Linux de 0 a profesional | 21 | 0 | [Distingue núcleo, distribución y escritorio](sistemas-operativos/linux/capitulos/01-que-es-linux.md) | [Plan Maestro de Linux](sistemas-operativos/linux/PLAN-MAESTRO.md) |
@@ -82,13 +87,18 @@ Después conserva las cuatro preguntas: **¿Por qué?**, **¿Para qué?**, **¿C
 | [MATLAB desde cero](programacion/matlab/PLAN-MAESTRO.md) | Ruta publicada | [18 · Prácticas avanzadas](programacion/matlab/capitulos/18-practicas-avanzadas.md) |
 | [TypeScript desde cero](programacion/typescript/PLAN-MAESTRO.md) | Ruta publicada | [18 · Prácticas avanzadas](programacion/typescript/capitulos/18-practicas-avanzadas.md) |
 | [Visual Basic .NET desde cero](programacion/visual-basic-net/PLAN-MAESTRO.md) | Ruta publicada | [18 · Prácticas avanzadas](programacion/visual-basic-net/capitulos/18-practicas-avanzadas.md) |
+| [Haskell desde cero](programacion/haskell/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](programacion/haskell/capitulos/02-valores-tipos-y-funciones.md) | 03 · Funciones, patrón y guardas (pendiente) |
+| [Perl desde cero](programacion/perl/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](programacion/perl/capitulos/02-escalares-interpolacion-y-operadores.md) | 03 · Texto, comillas y conversiones (pendiente) |
+| [R desde cero](programacion/r/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](programacion/r/capitulos/02-variables-tipos-y-operadores.md) | 03 · Vectores, índices y reciclaje (pendiente) |
+| [Ruby desde cero](programacion/ruby/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](programacion/ruby/capitulos/02-variables-numeros-y-texto.md) | 03 · Conversiones, símbolos y alcance (pendiente) |
 | [MongoDB desde cero](bases-de-datos/mongodb/PLAN-MAESTRO.md) | Ruta publicada | [17 · Práctica avanzada: recuperación y permisos](bases-de-datos/mongodb/capitulos/17-practica-avanzada-recuperacion-y-permisos.md) |
-| [Oracle Database desde cero](bases-de-datos/oracle-database/PLAN-MAESTRO.md) | Publicados 01–18 · [último capítulo](bases-de-datos/oracle-database/capitulos/18-practica-intermedia-reglas-y-plsql.md) | 19 · Práctica avanzada (pendiente) |
+| [Oracle Database desde cero](bases-de-datos/oracle-database/PLAN-MAESTRO.md) | Ruta publicada | [19 · Práctica avanzada](bases-de-datos/oracle-database/capitulos/19-practica-avanzada-recuperacion-y-permisos.md) |
 | [Excel VBA desde cero](automatizacion-de-oficina/excel-vba/PLAN-MAESTRO.md) | Ruta publicada | [17 · Prácticas avanzadas](automatizacion-de-oficina/excel-vba/capitulos/17-practicas-avanzadas.md) |
-| [.NET Framework desde cero](plataformas-y-frameworks/dotnet-framework/PLAN-MAESTRO.md) | Publicados 01–18 · [último capítulo](plataformas-y-frameworks/dotnet-framework/capitulos/18-practicas-intermedias.md) | 19 · Prácticas avanzadas (pendiente) |
+| [.NET Framework desde cero](plataformas-y-frameworks/dotnet-framework/PLAN-MAESTRO.md) | Ruta publicada | [19 · Práctica avanzada](plataformas-y-frameworks/dotnet-framework/capitulos/19-practicas-avanzadas.md) |
 | [Entity Framework 6 desde cero](plataformas-y-frameworks/entity-framework/PLAN-MAESTRO.md) | Ruta publicada | [16 · Prácticas avanzadas](plataformas-y-frameworks/entity-framework/capitulos/16-practicas-avanzadas.md) |
-| [Angular desde cero](plataformas-y-frameworks/angular/PLAN-MAESTRO.md) | Publicados 01–10 · [último capítulo](plataformas-y-frameworks/angular/capitulos/10-rutas-navegacion-y-paginas-hijas.md) | 11 · Guards, resolvers y carga diferida (pendiente) |
-| [AngularJS desde cero](plataformas-y-frameworks/angularjs/PLAN-MAESTRO.md) | Publicados 01–10 · [último capítulo](plataformas-y-frameworks/angularjs/capitulos/10-inyeccion-providers-y-decoradores.md) | 11 · Datos compartidos y bindings (pendiente) |
+| [Angular desde cero](plataformas-y-frameworks/angular/PLAN-MAESTRO.md) | Publicados 01–12 · [último capítulo](plataformas-y-frameworks/angular/capitulos/12-formularios-dirigidos-por-plantilla.md) | 13 · Consulta el Plan Maestro (pendiente) |
+| [AngularJS desde cero](plataformas-y-frameworks/angularjs/PLAN-MAESTRO.md) | Publicados 01–12 · [último capítulo](plataformas-y-frameworks/angularjs/capitulos/12-formularios-y-validacion.md) | 13 · Consulta el Plan Maestro (pendiente) |
+| [Ruby on Rails desde cero](plataformas-y-frameworks/ruby-on-rails/PLAN-MAESTRO.md) | Publicados 01–02 · [último capítulo](plataformas-y-frameworks/ruby-on-rails/capitulos/02-entorno-y-primer-recurso.md) | 03 · Rutas y controladores (pendiente) |
 | [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/git/capitulos/13-practicas-dificiles-recupera-y-entrega-una-revision.md) |
 | [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](control-de-versiones/github/capitulos/29-practicas-dificiles-entrega-y-corrige-una-version.md) |
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | Ruta publicada | [Práctica final](sistemas-operativos/linux/capitulos/21-practicas-dificiles-recupera-un-servicio-de-laboratorio.md) |
@@ -101,7 +111,7 @@ Después conserva las cuatro preguntas: **¿Por qué?**, **¿Para qué?**, **¿C
 | [LaTeX desde cero](documentacion-tecnica/latex/PLAN-MAESTRO.md) | Ruta publicada | [15 · Práctica avanzada: entrega reproducible más presentación](documentacion-tecnica/latex/capitulos/15-practica-avanzada-entrega-reproducible-y-presentacion.md) |
 | [PowerShell desde cero](sistemas-operativos/powershell/PLAN-MAESTRO.md) | Ruta publicada | [14 · Práctica avanzada: comando de revisión con WhatIf, Pester y salida auditable](sistemas-operativos/powershell/capitulos/14-practica-avanzada-comando-de-revision-auditable.md) |
 
-Git, GitHub, Linux, Bash y las cuatro rutas de Programación están publicados hasta su práctica final. SQL, MySQL, PostgreSQL, SQL Server, LaTeX y PowerShell ya tienen publicada su práctica final. Python tiene sus 18 capítulos publicados, incluidas las tres prácticas finales. Entity Framework 6 ya tiene sus 16 capítulos y tres prácticas finales publicadas. MATLAB, TypeScript, Visual Basic .NET, MongoDB y Excel VBA también cuentan con sus tres prácticas finales publicadas. Oracle Database y .NET Framework tienen pendiente la práctica avanzada; Angular moderno y AngularJS heredado continúan sus rutas independientes; AngularJS no se recomienda para proyectos nuevos. Sus planes distinguen las tecnologías y ordenan los requisitos antes de las prácticas finales. Las prácticas de cierre progresan según cada ruta. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
+Git, GitHub, Linux, Bash y las cuatro rutas de Programación están publicados hasta su práctica final. SQL, MySQL, PostgreSQL, SQL Server, LaTeX y PowerShell ya tienen publicada su práctica final. Python tiene sus 18 capítulos publicados, incluidas las tres prácticas finales. Entity Framework 6 ya tiene sus 16 capítulos y tres prácticas finales publicadas. MATLAB, TypeScript, Visual Basic .NET, MongoDB y Excel VBA también cuentan con sus tres prácticas finales publicadas. Oracle Database y .NET Framework completaron sus tres prácticas finales; las cinco nuevas rutas Haskell, Perl, R, Ruby y Ruby on Rails empiezan con dos capítulos cada una; Angular moderno y AngularJS heredado continúan sus rutas independientes; AngularJS no se recomienda para proyectos nuevos. Sus planes distinguen las tecnologías y ordenan los requisitos antes de las prácticas finales. Las prácticas de cierre progresan según cada ruta. PS Vita sigue una ruta de mantenimiento independiente. Los capítulos pendientes indican orden, no fechas de publicación.
 
 ## Cierre práctico de cada guía
 
@@ -121,6 +131,10 @@ Cada guía termina con tres capítulos de práctica que van **después de la rut
 | [MATLAB desde cero](programacion/matlab/PLAN-MAESTRO.md) | 16 | 17 | 18 |
 | [TypeScript desde cero](programacion/typescript/PLAN-MAESTRO.md) | 16 | 17 | 18 |
 | [Visual Basic .NET desde cero](programacion/visual-basic-net/PLAN-MAESTRO.md) | 16 | 17 | 18 |
+| [Haskell desde cero](programacion/haskell/PLAN-MAESTRO.md) | 22 | 23 | 24 |
+| [Perl desde cero](programacion/perl/PLAN-MAESTRO.md) | 18 | 19 | 20 |
+| [R desde cero](programacion/r/PLAN-MAESTRO.md) | 26 | 27 | 28 |
+| [Ruby desde cero](programacion/ruby/PLAN-MAESTRO.md) | 20 | 21 | 22 |
 | [MongoDB desde cero](bases-de-datos/mongodb/PLAN-MAESTRO.md) | 15 | 16 | 17 |
 | [Oracle Database desde cero](bases-de-datos/oracle-database/PLAN-MAESTRO.md) | 17 | 18 | 19 |
 | [Excel VBA desde cero](automatizacion-de-oficina/excel-vba/PLAN-MAESTRO.md) | 15 | 16 | 17 |
@@ -128,6 +142,7 @@ Cada guía termina con tres capítulos de práctica que van **después de la rut
 | [Entity Framework 6 desde cero](plataformas-y-frameworks/entity-framework/PLAN-MAESTRO.md) | 14 | 15 | 16 |
 | [Angular desde cero](plataformas-y-frameworks/angular/PLAN-MAESTRO.md) | 22 | 23 | 24 |
 | [AngularJS desde cero](plataformas-y-frameworks/angularjs/PLAN-MAESTRO.md) | 20 | 21 | 22 |
+| [Ruby on Rails desde cero](plataformas-y-frameworks/ruby-on-rails/PLAN-MAESTRO.md) | 24 | 25 | 26 |
 | [Git desde cero](control-de-versiones/git/PLAN-MAESTRO.md) | 11 | 12 | 13 |
 | [GitHub desde cero](control-de-versiones/github/PLAN-MAESTRO.md) | 27 | 28 | 29 |
 | [Linux de 0 a profesional](sistemas-operativos/linux/PLAN-MAESTRO.md) | 19 | 20 | 21 |
@@ -241,3 +256,5 @@ En la revisión anterior se revisaron los 35 capítulos que estaban publicados, 
 **31 de diciembre, cuarta tanda 3.2:** [registro y pruebas](docs/educacion/PUBLICACION-2026-12-31.md). Veinte capítulos nuevos, 406 en 26 guías, 95 evaluaciones acumulativas. EF6 termina editorialmente sus 16 capítulos; las otras siete rutas anteriores llegan a 16 y Angular/AngularJS a 08. La ejecución específica sigue pendiente donde no se dispone del entorno; no se acredita competencia ni aprendizaje con estudiantes.
 
 **1 de enero de 2027, quinta tanda 3.2:** [registro y pruebas](docs/educacion/PUBLICACION-2027-01-01.md). Dieciséis capítulos nuevos; 422 en 26 guías. MATLAB, TypeScript, Visual Basic .NET, Excel VBA y MongoDB completan las tres prácticas finales. Oracle Database y .NET Framework quedan a un capítulo de su cierre, Angular y AngularJS a 14 y 12 respectivamente. Se mantienen los límites de ejecución y la validación con estudiantes pendiente.
+
+**2 de enero de 2027, sexta tanda 3.2:** [registro y pruebas](docs/educacion/PUBLICACION-2027-01-02.md). Dieciséis capítulos, 438 en 31 guías; Oracle Database y .NET Framework completan sus prácticas finales, Angular y AngularJS alcanzan 12; Haskell, Perl, R, Ruby y Ruby on Rails inician 01–02. 98 evaluaciones acumulativas. Perl ejecutado localmente; los demás resultados se distinguen de ejecución específica. 132 capítulos pendientes en siete rutas activas (PS Vita independiente).

@@ -1,6 +1,6 @@
 # 10 · Rutas, navegación y páginas hijas
 
-[← Capítulo 09](09-ciclo-de-vida-limpieza-y-resize.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · **Siguiente (pendiente):** 11 · Guards, resolvers y carga diferida
+[← Capítulo 09](09-ciclo-de-vida-limpieza-y-resize.md) · [Capítulos](README.md) · [Plan Maestro](../PLAN-MAESTRO.md) · [Siguiente: 11](11-guards-resolvers-y-carga-diferida.md)
 
 Un centro de visitas tiene una entrada y una sala de exposición. La sala puede mostrar a su vez un mapa o un horario. Si la persona cambia de página quiere volver atrás sin perder la dirección. Angular puede relacionar esas direcciones con componentes en una sola aplicación.
 
@@ -94,4 +94,6 @@ Registra [autonomía 0–4](../../../docs/educacion/RUBRICAS-DE-EVALUACION.md#a-
 
 **Fuentes primarias:** [rutas](https://angular.dev/guide/routing/define-routes), [navegar](https://angular.dev/guide/routing/navigate-to-routes), [redirecciones](https://angular.dev/guide/routing/redirecting-routes), consultadas 01/01/2027. **Verificación:** [modelo y contraste aislado](../verificacion/README.md), no ejecución de Angular, navegador o servidor.
 
-[Anterior: 09](09-ciclo-de-vida-limpieza-y-resize.md) · [Siguiente: plan del capítulo 11](../PLAN-MAESTRO.md)
+[Anterior: 09](09-ciclo-de-vida-limpieza-y-resize.md) · [Siguiente: 11](11-guards-resolvers-y-carga-diferida.md)
+
+[Siguiente: capítulo 11](11-guards-resolvers-y-carga-diferida.md)

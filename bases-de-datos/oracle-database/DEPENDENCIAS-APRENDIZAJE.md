@@ -32,4 +32,6 @@ Esta matriz identifica los conceptos protagonistas (A, dominio esperado) por cap
 
 | Práctica intermedia: reglas y PL/SQL | [18](capitulos/18-practica-intermedia-reglas-y-plsql.md) (piezas, ejemplo y retos) | A: capítulos anteriores; B: datos ficticios completos; C: operación real. | [Rectificación y contraprueba](practicas/18-rectifica-tu-solucion.md#contraprueba-de-diseño); ejecución pendiente. |
 
+| Práctica avanzada: recuperación y permisos | [19](capitulos/19-practica-avanzada-recuperacion-y-permisos.md) (piezas, ejemplo y retos) | A: 04,15,16; B: fichas ficticias completas; C: operación real opcional. | [Rectificación y contraprueba](practicas/19-rectifica-tu-solucion.md#contraprueba-de-diseño); ejecución Oracle pendiente. |
+
 Los conceptos de los capítulos posteriores al último publicado permanecen en el Plan Maestro (D). Los motores/instalaciones de práctica, clientes y datos preparados son auxiliares B; las optimizaciones o técnicas no enseñadas aquí son C, no requisitos. La revisión de estos protagonistas no equivale a una auditoría exhaustiva de todas las dependencias sintácticas.

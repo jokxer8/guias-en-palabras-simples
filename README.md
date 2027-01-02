@@ -8,7 +8,7 @@ Guías gratuitas en español para aprender tecnología desde cero. Aquí compren
 
 **En palabras simples 3.2** · [Metodología educativa](docs/educacion/METODOLOGIA-EDUCATIVA.md) · [Niveles de competencia](docs/educacion/NIVELES-DE-COMPETENCIA.md) · [Auditoría y seguimiento](docs/educacion/AUDITORIA-PEDAGOGICA.md). El catálogo evoluciona de la estructura 3.0 y la revisión 3.1 a una metodología que prueba errores plausibles, acompaña la dificultad y separa la evidencia técnica del aprendizaje. [Documentación educativa](docs/educacion/README.md). [Registro por capítulo](docs/educacion/revision-integral-2026-12-27/README.md) · [Evaluaciones por guía](docs/educacion/INDICE-EVALUACIONES.md).
 
-**422 capítulos en 26 guías.** Veintiuna rutas editorialmente completas, 4 en desarrollo y el recorrido independiente de PlayStation Vita.
+**438 capítulos en 31 guías.** Veintitrés rutas editorialmente completas, 7 en desarrollo y el recorrido independiente de PlayStation Vita.
 
 [Elige tu guía](#elige-tu-guía) · [Cómo estudiar aquí](#cómo-estudiar-aquí) · [Plan Maestro](PLAN-MAESTRO.md)
 
@@ -34,7 +34,7 @@ Busca por tema. Si no sabes nada de programación, [empieza con lápiz y papel](
 
 ### [Programación](programacion/README.md)
 
-Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **125 capítulos** en ocho guías: Algoritmia 13, C 14, C++ 13, C# 13, Python 18, MATLAB 18, TypeScript 18 y Visual Basic .NET 18.
+Aprende a resolver problemas y a escribir tus primeros programas. Programación reúne **133 capítulos** en doce guías: Algoritmia 13, C 14, C++ 13, C# 13, Python 18, MATLAB 18, TypeScript 18, Visual Basic .NET 18, Haskell 2, Perl 2, R 2 y Ruby 2.
 
 - **[Algoritmia desde cero](programacion/algoritmia/README.md):** Aprende a convertir un problema en pasos que puedas comprobar, antes de escribir código.
 - **[C desde cero](programacion/c/README.md):** Escribe programas pequeños y aprende cómo C guarda y maneja los datos.
@@ -44,6 +44,11 @@ Aprende a resolver problemas y a escribir tus primeros programas. Programación 
 - **[MATLAB desde cero](programacion/matlab/README.md):** Aprende a calcular con matrices y visualizar datos. Completa editorialmente, 18 capítulos.
 - **[TypeScript desde cero](programacion/typescript/README.md):** Aprende a detectar errores de tipos antes de ejecutar JavaScript. Completa editorialmente, 18 capítulos.
 - **[Visual Basic .NET desde cero](programacion/visual-basic-net/README.md):** Aprende a escribir aplicaciones .NET con una sintaxis textual clara. Completa editorialmente, 18 capítulos.
+
+- **[Haskell desde cero](programacion/haskell/README.md):** Aprende a expresar reglas con funciones puras, tipos y composición. En desarrollo, 2 de 24 capítulos.
+- **[Perl desde cero](programacion/perl/README.md):** Aprende a procesar texto con Perl 5. En desarrollo, 2 de 20 capítulos.
+- **[R desde cero](programacion/r/README.md):** Aprende a calcular e interpretar datos estadísticos. En desarrollo, 2 de 28 capítulos.
+- **[Ruby desde cero](programacion/ruby/README.md):** Aprende a escribir programas y trabajar con objetos. En desarrollo, 2 de 22 capítulos.
 
 ### [Control de versiones](control-de-versiones/README.md)
 
@@ -58,7 +63,7 @@ Aprende a resolver problemas y a escribir tus primeros programas. Programación 
 
 ### [Bases de datos](bases-de-datos/README.md)
 
-Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Las cuatro rutas anteriores están completas, con 15 capítulos cada una. También puedes comenzar [MongoDB](bases-de-datos/mongodb/README.md) para trabajar con documentos u [Oracle Database](bases-de-datos/oracle-database/README.md) para trabajar con SQL y PL/SQL en su entorno. MongoDB tiene sus 17 capítulos publicados y Oracle Database llega a 18 de 19. La ejecución de cada motor se registra por separado.
+Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por el motor que usarás: [MySQL](bases-de-datos/mysql/README.md), [PostgreSQL](bases-de-datos/postgresql/README.md) o [SQL Server](bases-de-datos/sql-server/README.md). Las cuatro rutas anteriores están completas, con 15 capítulos cada una. También puedes comenzar [MongoDB](bases-de-datos/mongodb/README.md) para trabajar con documentos u [Oracle Database](bases-de-datos/oracle-database/README.md) para trabajar con SQL y PL/SQL en su entorno. MongoDB tiene sus 17 capítulos publicados y Oracle Database tiene sus 19 capítulos publicados. La ejecución de cada motor se registra por separado.
 
 ### [Documentación técnica](documentacion-tecnica/README.md)
 
@@ -74,11 +79,13 @@ Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por
 
 ### [Plataformas y frameworks](plataformas-y-frameworks/README.md)
 
-- **[.NET Framework](plataformas-y-frameworks/dotnet-framework/README.md)** · En desarrollo, 18 capítulos. Distingue el Framework clásico de Windows de .NET moderno y aprende a ejecutar aplicaciones en su entorno.
+- **[.NET Framework](plataformas-y-frameworks/dotnet-framework/README.md)** · Completa editorialmente, 19 capítulos. Distingue el Framework clásico de Windows de .NET moderno y aprende a ejecutar aplicaciones en su entorno.
 - **[Entity Framework 6](plataformas-y-frameworks/entity-framework/README.md)** · Completa editorialmente, 16 capítulos. Aprende a representar datos con objetos, consultas y un contexto EF6, sin confundirlo con EF Core.
 
-- **[Angular](plataformas-y-frameworks/angular/README.md)** · En desarrollo, 10 capítulos. Construye interfaces web modernas a partir de componentes y plantillas.
-- **[AngularJS](plataformas-y-frameworks/angularjs/README.md)** · En desarrollo, 10 capítulos. Comprende código heredado y prepara su mantenimiento o migración; sin soporte oficial desde enero de 2022.
+- **[Angular](plataformas-y-frameworks/angular/README.md)** · En desarrollo, 12 capítulos. Construye interfaces web modernas a partir de componentes y plantillas.
+- **[AngularJS](plataformas-y-frameworks/angularjs/README.md)** · En desarrollo, 12 capítulos. Comprende código heredado y prepara su mantenimiento o migración; sin soporte oficial desde enero de 2022.
+
+- **[Ruby on Rails](plataformas-y-frameworks/ruby-on-rails/README.md)** · En desarrollo, 2 de 26 capítulos. Construye una aplicación web con Ruby; distingue el lenguaje del framework.
 
 ## Cómo estudiar aquí
 
@@ -92,7 +99,7 @@ Elige [SQL](bases-de-datos/sql/README.md) para aprender el lenguaje, o entra por
 
 ## Comprueba tu autonomía
 
-La metodología 3.2 mantiene las prácticas graduadas y exige pistas específicas, rectificaciones razonadas, recuperación con datos definidos y evaluación acumulativa conectada a cada módulo. Escala formativa 0–4 de autonomía y rúbrica de evaluación sobre 100 puntos se registran por separado. [Elige la evaluación de tu guía](docs/educacion/INDICE-EVALUACIONES.md) cuando hayas estudiado los capítulos asociados. Hay 95 evaluaciones acumulativas de módulos, además de encargos integradores finales en algunas rutas. Angular moderno dispone de dos cierres (01–04 y 05–08); las rutas completadas conservan sus tres prácticas finales y las rectificaciones correspondientes. Las soluciones están separadas. La [validación pedagógica](docs/educacion/VALIDACION-PEDAGOGICA.md) todavía está pendiente; no se han medido resultados de estudiantes.
+La metodología 3.2 mantiene las prácticas graduadas y exige pistas específicas, rectificaciones razonadas, recuperación con datos definidos y evaluación acumulativa conectada a cada módulo. Escala formativa 0–4 de autonomía y rúbrica de evaluación sobre 100 puntos se registran por separado. [Elige la evaluación de tu guía](docs/educacion/INDICE-EVALUACIONES.md) cuando hayas estudiado los capítulos asociados. Hay 98 evaluaciones acumulativas de módulos, además de encargos integradores finales en algunas rutas. Angular moderno dispone de tres cierres (01–04, 05–08 y 09–11); las rutas completadas conservan sus tres prácticas finales y las rectificaciones correspondientes. Las soluciones están separadas. La [validación pedagógica](docs/educacion/VALIDACION-PEDAGOGICA.md) todavía está pendiente; no se han medido resultados de estudiantes.
 
 ## Cómo encontrar lo que sigue
 
