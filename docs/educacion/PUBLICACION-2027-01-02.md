@@ -38,3 +38,5 @@ Fuentes: índice público de GoalKicker de cada guía y documentación oficial v
 ## Control de calidad
 
 30 pruebas unitarias generales; 438/438 capítulos con pistas y rectificación, 5.340 pistas (1.335 grupos de cuatro), 98/98 módulos con enlace directo y rectificación específica. El detector conserva seis señales: dos de prioridad de seguridad de Vita previamente justificadas, cuatro de ausencia de archivo acumulativo de Haskell/R/Ruby/Rails porque sus primeros módulos cierran en 04, 05, 04 y 04, respectivamente. No se considera que una ausencia de cierre futuro sea una evaluación realizada. Cero errores y avisos estructurales. Revisión visual local a 380 px de 22 SVG; las cinco portadas de apertura se alinearon al formato editorial existente (900 × 218, jerarquía común y subtítulo propio). No sustituye observación del lector real.
+
+Revisión posterior a la fusión: la vista real de GitHub reveló que cuatro filas nuevas del catálogo de Programación se mostraban como texto por una línea en blanco. Se retiró el separador y se comprobó de nuevo el control de enlaces.

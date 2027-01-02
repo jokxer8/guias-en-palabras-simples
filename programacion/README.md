@@ -24,7 +24,6 @@ Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C
 | [MATLAB](matlab/README.md) | calcular con matrices y visualizar datos. |
 | [TypeScript](typescript/README.md) | detectar errores de tipos antes de ejecutar JavaScript. |
 | [Visual Basic .NET](visual-basic-net/README.md) | escribir aplicaciones .NET con una sintaxis textual clara. |
-
 | [Haskell](haskell/README.md) | expresar reglas con funciones puras, tipos y composición. |
 | [Perl](perl/README.md) | procesar texto con Perl 5. |
 | [R](r/README.md) | calcular e interpretar datos estadísticos. |
