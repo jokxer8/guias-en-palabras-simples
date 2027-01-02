@@ -2,7 +2,7 @@
 
 [← Portada](README.md) · [Capítulos](capitulos/README.md) · [Catálogo](../../README.md)
 
-**18 publicados · 1 pendiente.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
+**19 publicados · 0 pendientes.** No necesitas conocimientos previos: cada término se presenta antes del primer ejemplo. Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -24,7 +24,7 @@
 | 16 | [Conoce interoperabilidad y extensibilidad](capitulos/16-conoce-interoperabilidad-y-extensibilidad.md) | Explicar compatibilidad y límites de una API exclusiva de Windows. | 10, 11, 20, 21, 23, 27, 35 (panorama) | Publicado |
 | 17 | [Prácticas fáciles](capitulos/17-practicas-faciles.md) | Resolver casos de biblioteca, diagnóstico y tipos con pistas separadas. | Síntesis 1–3 | Publicado |
 | 18 | [Prácticas intermedias](capitulos/18-practicas-intermedias.md) | Combinar datos, dependencias y archivos con evidencia. | Síntesis 4–12 | Publicado |
-| 19 | Prácticas avanzadas | Entregar aplicación local con pruebas, documentación, errores y trazabilidad. | Síntesis 13–16 | Pendiente |
+| 19 | [Prácticas avanzadas](capitulos/19-practicas-avanzadas.md) | Entregar aplicación local con pruebas, documentación, errores y trazabilidad. | Síntesis 13–16 | Publicado |
 
 El recorrido se inspira en el [índice público de GoalKicker](https://goalkicker.com/DotNETFrameworkBook/), con temas reorganizados por prerrequisitos y ejemplos propios. Se consulta la [documentación oficial](https://learn.microsoft.com/en-us/dotnet/framework/get-started/overview) por capítulo; los apartados históricos se marcan como panorama y no se enseñan como recomendaciones actuales. Las tres prácticas finales tendrán enunciados, pistas y soluciones en archivos separados. Las pendientes indican el orden del aprendizaje, no una fecha. La validación documental es distinta de la ejecución.
 

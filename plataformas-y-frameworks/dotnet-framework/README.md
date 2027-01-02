@@ -4,7 +4,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**Estado:** En desarrollo · 18 de 19 capítulos publicados.
+**Estado:** Completa editorialmente · 19 de 19 capítulos publicados.
 
 Reconocer, ejecutar y mantener una aplicación de Windows con .NET Framework, sin confundirla con .NET moderno.
 
@@ -48,11 +48,13 @@ Windows compatible, Visual Studio con herramientas de desarrollo .NET Framework 
 17. [Prácticas fáciles](capitulos/17-practicas-faciles.md)
 18. [Prácticas intermedias](capitulos/18-practicas-intermedias.md)
 
-Más adelante recorrerás el Plan Maestro completo, hasta las tres prácticas finales con pistas y soluciones separadas.
+19. [Prácticas avanzadas](capitulos/19-practicas-avanzadas.md)
+
+La ruta está completa editorialmente, incluidas las tres prácticas finales con pistas y soluciones separadas.
 
 **Prueba:** Antes de ejecutar un programa, identifica su destino. Comprueba que diga .NET Framework 4.8 y no .NET 8; son plataformas diferentes.
 
-**Comprobación:** los capítulos 01–18 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
+**Comprobación:** los capítulos 01–19 se han revisado documentalmente; la ejecución real en Windows queda pendiente.
 
 ## Referencias
 

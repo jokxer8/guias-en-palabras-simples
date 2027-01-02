@@ -99,3 +99,13 @@ Si fallaste, vuelve al concepto anterior y cambia un dato antes de volver a comp
 - 24 h: /sala → /sala/mapa, Exposición y Mapa; /sala/horario conserva dirección, Exposición y Horario.
 - 7 días: /sala → /sala/horario; /sala/mapa sigue Mapa; /sala/horario sigue Horario. full preserva los dos destinos explícitos.
 - 30 días: /horario lleva a NoEncontrada; cambia el enlace a /sala/horario y verifica Exposición con Horario. /horario sigue inválida, no se crea una ruta ficticia para ocultar el defecto.
+
+<a id="capitulo-11"></a>
+## Capítulo 11
+
+[Retorno](../capitulos/11-guards-resolvers-y-carga-diferida.md). 2 no, 3/4 sí. 0 cancela al hijo, 1 lo activa y resuelve Mapa listo. Con 3 va a /a, no a /b; ningún permiso del cliente autoriza datos privados por sí solo.
+
+<a id="capitulo-12"></a>
+## Capítulo 12
+
+[Retorno](../capitulos/12-formularios-dirigidos-por-plantilla.md). 1 y 5 válidos; 0 y 6 no. Último 3,3,2. Cambia método a <=4 y entero: 4 sí,5 y 3.5 no; conserva resultado.

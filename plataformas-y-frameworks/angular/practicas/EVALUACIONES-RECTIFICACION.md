@@ -74,3 +74,14 @@ Botón disabled si restantes < 2. Ambos 3,1,1,1 durante los intentos, desde exac
 **Recuperación:** 24 h: Hilo al segundo clic; ambos saldos 2,1,0. 7 días: visible 1,2,9, fuente 9,2,1; favorito false después del clic, clase ausente y atributo false. 30 días: con proveedor local hay gasto duplicable y vistas divergentes; sort sobre el original produce 1,9 y pierde orden 9,1. Usa el servicio raíz y copia; desde 2 con gasto de dos, ambos 2,0,0, original intacto; botón false sin clase, atributo false y segundo estado true tras activación.
 
 Reintenta con dos tarjetas «Café»/«Té» y cambio a «Agua», lista (8,'M',3),(2,'M',3),(9,'N',12), mínimo 3, saldo 4 y gasto dos; exige las mismas capacidades. Los modelos son documentales; sin Angular o navegador, la parte técnica sigue pendiente. Registra la ayuda y vuelve al cierre.
+
+<a id="modulo-3"></a>
+## Módulo 3
+
+[Encargo](EVALUACIONES-ACUMULATIVAS.md#modulo-3) · [Retorno al cierre](../capitulos/11-guards-resolvers-y-carga-diferida.md).
+
+Listeners 1,1,0,0,1; /sala conduce a /sala/mapa con padre Sala e hija Mapa, /sala/horario mantiene padre e hija Horario, /otra muestra error. Con 1 no se activa mapa ni resolver, 2 y 3 sí y se obtiene Mapa disponible. El mutante sin limpieza deja listener activo al cerrar, el comodín primero captura rutas reconocidas y >2 rechaza el caso frontera. Retira el mismo listener, mueve comodín al final y devuelve >=2; comprueba también servidor.
+
+**Recuperación:** 0→1→0; 0 no, 1 sí. /sala/horario y /sala/mapa. Repara >=4 y quita listener al cerrar; 3 no, 4 y 5 sí; 1→0.
+
+Registra las ayudas usadas y repite los casos de recuperación. [Refuerzo](../capitulos/09-ciclo-de-vida-limpieza-y-resize.md) · [Continúa 12](../capitulos/12-formularios-dirigidos-por-plantilla.md). Modelo documental, sin ejecución del framework.

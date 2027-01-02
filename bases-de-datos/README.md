@@ -4,7 +4,7 @@
 
 [← Catálogo](../README.md) · [Plan Maestro general](../PLAN-MAESTRO.md)
 
-**5 guías completas editorialmente y 1 en desarrollo · 95 capítulos publicados.**
+**6 guías completas editorialmente · 96 capítulos publicados.**
 
 ## SQL no es lo mismo que un motor
 
@@ -30,4 +30,4 @@
 - [MongoDB desde cero](mongodb/README.md): distingue documentos, colecciones y consultas.
 - [Oracle Database desde cero](oracle-database/README.md): distingue instancia, servicio, esquema y una consulta inicial.
 
-Las cinco rutas completas cierran con prácticas fácil, intermedia y avanzada; los enunciados, pistas y soluciones están separados. Publicación completa no equivale a comprobación de todos los motores: consulta las evidencias en cada Plan Maestro.
+Las seis rutas completas cierran con prácticas fácil, intermedia y avanzada; los enunciados, pistas y soluciones están separados. Publicación completa no equivale a comprobación de todos los motores: consulta las evidencias en cada Plan Maestro.

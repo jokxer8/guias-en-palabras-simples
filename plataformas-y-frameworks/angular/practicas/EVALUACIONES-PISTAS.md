@@ -65,3 +65,36 @@ Traza cuatro tablas separadas: nombre/selección; señal/clase/atributo; fuente/
 Completa emisión con la entrada actual, enlace de aria con condición, sort sobre resultado de filter y guarda de servicio con límite __. Comprueba la otra vista sin declarar otro proveedor.
 
 </details>
+
+<a id="modulo-3"></a>
+## Módulo 3
+
+[Encargo](EVALUACIONES-ACUMULATIVAS.md#modulo-3) · [Rectificación](EVALUACIONES-RECTIFICACION.md#modulo-3).
+
+<details>
+<summary>Pista 1</summary>
+
+Un recurso adquirido requiere limpieza; el comodín tiene lugar y la guardia tiene frontera.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Cuántos listeners quedan al cerrar? Qué ocurre con 2 fichas?
+
+</details>
+
+<details>
+<summary>Pista 3</summary>
+
+Haz tres tablas: listeners, URLs solicitadas/finales y decisión de acceso.
+
+</details>
+
+<details>
+<summary>Pista 4</summary>
+
+Compara retirar la misma función, comodín en __ y fichas __ 2.
+
+</details>

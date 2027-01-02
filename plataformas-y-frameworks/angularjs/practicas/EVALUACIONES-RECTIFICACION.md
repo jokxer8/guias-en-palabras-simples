@@ -42,3 +42,14 @@ Si acertaste el botón solo en una pulsación, vuelve a 04; si alteraste nota de
 - 24 h: falso no clase, verdadero clase, presente siempre. Desde true la inversión pasa false/true; asignación fija true permanece true/true.
 - 7 días: ng-model="zona.elegida"; original pares Z1/Z1, Z1/Z2; reparado Z1/Guardar, Z2/Guardar.
 - 30 días: etiqueta ficha-zona; require ngModel del elemento. Original guarda w2/v5, corregido W2/V5 con parser; ambos modelo inicial z4. En ensayo de nota, código z4 y nota otro. Segunda instancia conserva z4/Conservar; no se comparte dato. Son trazas, no ejecución del legado.
+
+<a id="modulo-3"></a>
+## Módulo 3
+
+[Encargo](EVALUACIONES-ACUMULATIVAS.md#modulo-3) · [Retorno al cierre](../capitulos/11-datos-compartidos-y-bindings.md).
+
+Vista MAPA, LIBRO; fuente Mapa, Libro. Resultados 0,6; texto Zona: Sur y Zona: Norte sin config. Reasignación local conserva id 7/estado A del padre, mutación compartida cambia estado B. La salida con {id:7} no suministra codigo; con {codigo:7} recibe 7. Un digest comprueba enlaces y actualiza vista cuando corresponde; no crea copias de objetos. Para detectar el factor fijo equivocado usa 3, para decorador fijo prueba Sur, para filtro comprueba fuente y para salida usa otro ID. Repara conservando fuente y contrato.
+
+**Recuperación:** 0 y 6, recibe 4. Texto Zona: Este, vista SOL/LUNA, fuente Sol/Luna. Evita mutación y emite acción con clave codigo y estado solicitado; usa 8 y 10 sin fijar ID.
+
+Registra las ayudas usadas y repite los casos de recuperación. [Refuerzo](../capitulos/09-servicios-factories-y-constantes.md) · [Continúa 12](../capitulos/12-formularios-y-validacion.md). Modelo documental, sin ejecución del framework.

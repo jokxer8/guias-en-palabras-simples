@@ -6,11 +6,11 @@
 
 Aprende a resolver un problema pequeño antes de escribir un programa grande. Las guías parten de cero y cada capítulo termina con una prueba corta para que puedas comprobar si entendiste lo que hiciste.
 
-**8 guías completas editorialmente · 125 capítulos publicados · Cada guía tiene su propio recorrido.**
+**8 guías completas editorialmente y 4 en desarrollo · 133 capítulos publicados · Cada guía tiene su propio recorrido.**
 
-## Una misma pregunta, ocho herramientas
+## Una misma pregunta, doce herramientas
 
-Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C te obliga a validar números y archivos; C++ da herramientas para organizar colecciones; C# permite modelar tareas y comprobar cambios en JSON; Python permite empezar con un cálculo y luego revisar archivos de datos. MATLAB añade cálculos por matrices; TypeScript describe los tipos antes de ejecutar JavaScript; Visual Basic .NET ofrece otra manera de escribir aplicaciones de .NET.
+Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C te obliga a validar números y archivos; C++ da herramientas para organizar colecciones; C# permite modelar tareas y comprobar cambios en JSON; Python permite empezar con un cálculo y luego revisar archivos de datos. MATLAB añade cálculos por matrices; TypeScript describe los tipos antes de ejecutar JavaScript; Visual Basic .NET ofrece otra manera de escribir aplicaciones de .NET. Haskell permite expresar reglas como funciones; Perl facilita procesar texto; R está orientado al análisis estadístico y Ruby ayuda a representar objetos y comportamientos de manera clara.
 
 ## Elige la guía por lo que quieres hacer
 
@@ -25,6 +25,11 @@ Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C
 | [TypeScript](typescript/README.md) | detectar errores de tipos antes de ejecutar JavaScript. |
 | [Visual Basic .NET](visual-basic-net/README.md) | escribir aplicaciones .NET con una sintaxis textual clara. |
 
+| [Haskell](haskell/README.md) | expresar reglas con funciones puras, tipos y composición. |
+| [Perl](perl/README.md) | procesar texto con Perl 5. |
+| [R](r/README.md) | calcular e interpretar datos estadísticos. |
+| [Ruby](ruby/README.md) | escribir programas y trabajar con objetos. |
+
 ## ¿Cuál se ajusta a lo que quieres hacer?
 
 - **[Algoritmia desde cero](algoritmia/README.md).** Si no sabes cómo convertir una idea en instrucciones, empieza aquí. Con papel y lápiz aprenderás a describir los datos, el orden de los pasos y el resultado. [Empezar](algoritmia/capitulos/01-datos-pasos-y-resultado.md) · [Plan Maestro](algoritmia/PLAN-MAESTRO.md).
@@ -36,6 +41,11 @@ Para organizar un inventario, Algoritmia te ayuda a decidir qué regla seguir; C
 - **[MATLAB desde cero](matlab/README.md).** Si quieres calcular con matrices y visualizar datos, empieza por esta ruta. [Empezar](matlab/capitulos/01-entorno-y-primer-calculo.md) · [Plan Maestro](matlab/PLAN-MAESTRO.md).
 - **[TypeScript desde cero](typescript/README.md).** Si quieres detectar errores de tipos antes de ejecutar JavaScript, empieza por esta ruta. [Empezar](typescript/capitulos/01-entorno-y-primer-programa.md) · [Plan Maestro](typescript/PLAN-MAESTRO.md).
 - **[Visual Basic .NET desde cero](visual-basic-net/README.md).** Si quieres escribir aplicaciones .NET con una sintaxis textual clara, empieza por esta ruta. [Empezar](visual-basic-net/capitulos/01-crea-tu-primer-programa.md) · [Plan Maestro](visual-basic-net/PLAN-MAESTRO.md).
+
+- **[Haskell desde cero](haskell/README.md).** Para expresar reglas con funciones puras, tipos y composición. [Empezar](haskell/capitulos/01-entorno-y-primer-programa.md) · [Plan Maestro](haskell/PLAN-MAESTRO.md).
+- **[Perl desde cero](perl/README.md).** Para procesar texto con Perl 5. [Empezar](perl/capitulos/01-entorno-y-primer-script.md) · [Plan Maestro](perl/PLAN-MAESTRO.md).
+- **[R desde cero](r/README.md).** Para calcular e interpretar datos estadísticos. [Empezar](r/capitulos/01-entorno-y-primer-calculo.md) · [Plan Maestro](r/PLAN-MAESTRO.md).
+- **[Ruby desde cero](ruby/README.md).** Para escribir programas y trabajar con objetos. [Empezar](ruby/capitulos/01-entorno-y-primer-programa.md) · [Plan Maestro](ruby/PLAN-MAESTRO.md).
 
 ## Pruébalo antes de elegir un lenguaje
 

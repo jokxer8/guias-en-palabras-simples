@@ -2,7 +2,7 @@
 
 [← Plataformas y frameworks](../README.md) · [Catálogo](../../README.md) · [Capítulos](capitulos/README.md) · [Plan Maestro](PLAN-MAESTRO.md)
 
-**10 publicados · 12 pendientes.** Lectura de legado desde cero; no instalación ni nuevos sistemas públicos con AngularJS.
+**12 publicados · 10 pendientes.** Lectura de legado desde cero; no instalación ni nuevos sistemas públicos con AngularJS.
 
 | Capítulo | Tema | Comprueba que puedes… | Índice de referencia | Estado |
 |---:|---|---|---|---|
@@ -16,8 +16,8 @@
 | 08 | [Scope, digest, watch, enlaces y eventos](capitulos/08-scope-digest-watch-enlaces-y-eventos.md) | Rastrear qué ámbito contiene un dato y cuándo cambia la vista. | 7,21,35,36 | Publicado |
 | 09 | [Servicios, factories y constantes](capitulos/09-servicios-factories-y-constantes.md) | Separar funciones compartidas de controladores. | 11,17,18 | Publicado |
 | 10 | [Inyección, providers y decoradores](capitulos/10-inyeccion-providers-y-decoradores.md) | Explicar cómo se obtiene una dependencia. | 20,30,31 | Publicado |
-| 11 | Datos compartidos y bindings @, <, =, & | Distinguir entrada, salida y referencia compartida. | 22,29 | Pendiente |
-| 12 | Formularios y validación | Contrastar entradas válidas e inválidas sin datos reales. | 23 | Pendiente |
+| 11 | [Datos compartidos y bindings @, <, =, &](capitulos/11-datos-compartidos-y-bindings.md) | Distinguir entrada, salida y referencia compartida. | 22,29 | Publicado |
+| 12 | [Formularios y validación](capitulos/12-formularios-y-validacion.md) | Contrastar entradas válidas e inválidas sin datos reales. | 23 | Publicado |
 | 13 | Rutas ngRoute, ng-view y panorama ui-router | Seguir vistas de rutas ficticias, no confundirlas con permisos. | 24,28,33,41 | Pendiente |
 | 14 | Promesas $q y $http con backend simulado | Rastrear éxito, error y espera mediante un backend simulado sin red. | 19,38,42 | Pendiente |
 | 15 | Tablas, filtros y paginación | Comprobar filtro, página y orden con datos ficticios. | 47 | Pendiente |
@@ -33,8 +33,8 @@
 
 - 01–02 → [módulo 1: reconocer y rastrear](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-1), [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-1).
 - 03–06 → [módulo 2: componentes y directivas](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-2), [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-2).
-- 07–11 → módulo 3 (en curso, 07–10 publicados): estado, servicios y comunicación; evaluación tras concluir 11.
-- 12–15 → módulo 4 (pendiente): formularios, rutas y datos simulados.
+- 07–11 → [módulo 3](practicas/EVALUACIONES-ACUMULATIVAS.md#modulo-3): estado, servicios y comunicación; [recuperación](practicas/EVALUACIONES-ACUMULATIVAS.md#recuperacion-3).
+- 12–15 → módulo 4 (en curso, 12 publicado): formularios, rutas y datos simulados.
 - 16–19 → módulo 5 (pendiente): mantenimiento y migración.
 - 20–22 → prácticas integradoras de dificultad creciente, pendientes, con pistas y rectificaciones separadas.
 
