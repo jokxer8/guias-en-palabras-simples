@@ -85,4 +85,6 @@ Autonomía 0 sin resolver · 1 con solución · 2 con pistas · 3 sin ayuda · 4
 
 Fuentes oficiales históricas: [inyección](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/di.ngdoc), [proveedores](https://github.com/angular/angular.js/blob/v1.8.3/docs/content/guide/providers.ngdoc) e [inyector](https://github.com/angular/angular.js/blob/v1.8.3/src/auto/injector.js).
 
-**En curso:** módulo 3 (07–11); siguiente 11, datos compartidos y bindings, según el [Plan Maestro](../PLAN-MAESTRO.md).
+**Módulo 3:** continúa al [capítulo 11, datos compartidos y bindings](11-datos-compartidos-y-bindings.md).
+
+[Siguiente: capítulo 11](11-datos-compartidos-y-bindings.md)
